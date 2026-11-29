@@ -5,11 +5,13 @@ Default (what we publish): print SINGLE-sided; sheet k carries page N+1-k on the
 13|12 for N=24). Cut the whole stack down the middle: the right-hand pile is pages 1..N/2 in order, the left-hand pile is
 N..N/2+1, so turn it over to get N/2+1..N and put it behind the first pile. Glue or bind at the left edge.
 --fold: saddle-stitch order for double-sided printing (flip on the short edge), fold the stack in half. The first sheet has a blank back
-(blank page after the cover and before the last page)."""
+(blank page after the cover and before the last page).
+--dedication page.pdf (with --fold): puts that one-page PDF (a dedication) on the blank page after the cover; the back of the first sheet is then printed too."""
 import sys
 from pypdf import PdfReader, PdfWriter, PageObject, Transformation
 
 FOLD = '--fold' in sys.argv
+DED = PdfReader(sys.argv[sys.argv.index('--dedication') + 1]).pages[0] if '--dedication' in sys.argv else None
 src = PdfReader(sys.argv[1])
 n = len(src.pages)
 w, h = (float(x) for x in (src.pages[0].mediabox.width, src.pages[0].mediabox.height))
@@ -18,7 +20,7 @@ if FOLD and n >= 3:
     # follows the cover and another one comes before the last page; spare blanks to make a multiple of 4 sit before the last page too
     total = (n + 2 + 3) // 4 * 4
     order = [0, None] + list(range(1, n - 1)) + [None] * (total - n - 1) + [n - 1]
-    get = lambda i: src.pages[order[i]] if order[i] is not None else None
+    get = lambda i: DED if (i == 1 and DED is not None) else (src.pages[order[i]] if order[i] is not None else None)
 else:
     total = (n + 3) // 4 * 4 if FOLD else (n + 1) // 2 * 2   # blanks: multiple of 4 (fold) / even (plain)
     get = lambda i: src.pages[i] if i < n else None
