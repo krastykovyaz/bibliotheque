@@ -10,6 +10,10 @@ QUOTA: requests are paced (--rpm, default 6 a minute), a 429 answer is obeyed (i
 quota is used up the run stops cleanly (exit code 3) with every finished segment kept in segments_gemini/: start it again after
 the quota resets (midnight Pacific time) and it carries on where it stopped. Nothing is ever made twice.
 
+English re-voicing (the published Kokoro files are never touched):
+  BOOK_LANG=en python make_audio_gemini.py --chunk --script <Prefix>_voice_script.json --voices voices_gemini_en.json \
+      --name <Prefix>_GEMINI_audiobook --seg-dir segments_gemini_en        (gemini_daily.sh does this for a queue line "<slug> <Prefix> en")
+
 Voices: voices_gemini.json maps each speaker to {"voice": "<Gemini voice>", "style": "<how to say it>"}. If it does not exist it is
 made from voices_kokoro.json (female/male kept, narrator warm) and saved, so you can edit it."""
 import argparse, base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request
@@ -71,6 +75,12 @@ def make_voices():
 
 
 voices = json.load(open(a.voices, encoding="utf-8")) if os.path.exists(a.voices) else make_voices()
+# a voices entry {"as": "OTHER"} makes the speaker read with OTHER's voice AND count as OTHER when chunks are planned (e.g. a character's thoughts), so
+# no extra speaker change (and no extra request) is spent on it
+for _r in rows:
+    _as = voices.get(_r["speaker"], {}).get("as")
+    if _as:
+        _r["speaker"] = _as
 
 _last = [0.0]
 

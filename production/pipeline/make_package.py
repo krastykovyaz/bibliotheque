@@ -11,7 +11,8 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 LEAD = 1.0  # the picture changes this many seconds before a new part is heard (same value as make_video.py)
 LANG = os.environ.get("BOOK_LANG", "en")     # "ru": Russian description, subtitles and thumbnail, from the Russian voice script and timing (<prefix>_RU_...)
 RU = LANG == "ru"
-TAG = "_RU" if RU else ""
+TAG = "_RU" if RU else os.environ.get("BOOK_TAG", "")     # BOOK_TAG=_GEMINI: files of the English Gemini re-voicing (<Prefix>_GEMINI.srt, <Prefix>_GEMINI_youtube_description.txt)
+KIDS = bool(B.get("kids"))
 NAMES = B["ru"]["names"] if RU else B["names"]
 
 MODE = os.environ.get("PKG_MODE", "all")      # "all", "text" (subtitles + description; no Chrome needed) or "thumb" (thumbnail only; needs no audio)
@@ -80,17 +81,20 @@ if MODE != "thumb":
         chapters.append(f"{h}:{m:02d}:{s:02d} " if h else f"{m:02d}:{s:02d} ")
         chapters[-1] += f"{'Часть' if RU else 'Part'} {p['part']}: {NAMES[p['part']]}"
     R = B.get("ru", {})
-    desc = f"""{R['title']}. {R['author']}: аудиокнига для детей, сказка для совместного слушания, около {mins} мин.
+    intro = (f"{R['title']}. {R['author']}: аудиокнига для детей, сказка для совместного слушания, около {mins} мин." if KIDS else
+             f"{R['title']}. {R['author']}: аудиокнига на русском языке, полный текст автора, около {mins} мин. Голоса сделаны с помощью ИИ.")
+    outro = ("Слушайте и читайте вместе: иллюстрированное издание для чтения (PDF и книжка для печати) есть на сайте Bibliothèque.\n    Текст сказки и PDF: " if KIDS else
+             "Читайте и слушайте: иллюстрированное издание для чтения (PDF и книжка для печати) есть на сайте Bibliothèque.\n    Текст и PDF: ")
+    desc = f"""{intro}
 
     {R['description']}
 
     Главы
     {chr(10).join(chapters)}
 
-    Слушайте и читайте вместе: иллюстрированное издание для чтения (PDF и книжка для печати) есть на сайте Bibliothèque.
-    Текст сказки и PDF: https://biblio.unilu.space/ru/book/{B['slug']}/
+    {outro}https://biblio.unilu.space/ru/book/{B['slug']}/
 
-    {R.get('hashtags', '#сказка #аудиокнига #длядетей')}
+    {R.get('hashtags', '#сказка #аудиокнига #длядетей' if KIDS else '#аудиокнига #русскаяклассика #общественноедостояние')}
     """ if RU else f"""{B['title']} by {B['author']} ({B['year']}), a full-cast audiobook in English, about {mins} minutes.
 
     {B['summary']}
@@ -105,9 +109,9 @@ if MODE != "thumb":
     """
     desc = "\n".join(l.lstrip() for l in desc.split("\n"))     # the text above is indented in the source: no line may start with a space (YouTube chapters need 00:00 at the start of a line)
     open(os.path.join(BASE, f"{B['prefix']}{TAG}_youtube_description.txt"), "w", encoding="utf-8").write(
-        (f"TITLE\n{B['ru']['title']} | {B['ru']['author']} | Аудиокнига для детей\n\nDESCRIPTION\n" + desc +
+        (f"TITLE\n{B['ru']['title']} | {B['ru']['author']} | {'Аудиокнига для детей' if KIDS else 'Аудиокнига (по-русски)'}\n\nDESCRIPTION\n" + desc +
          "\nTAGS\n" + ", ".join(B["ru"].get("tags", [])) + "\n\n"
-         f"THUMBNAIL\n{B['prefix']}{TAG}_thumbnail.png (1280x720)\n\nNOTES FOR UPLOAD\nSet the video to Unlisted or Public in YouTube Studio after uploading; tick the altered or synthetic content disclosure (AI voice); mark it as made for kids.\n") if RU else
+         f"THUMBNAIL\n{B['prefix']}{TAG}_thumbnail.png (1280x720)\n\nNOTES FOR UPLOAD\nSet the video to Unlisted or Public in YouTube Studio after uploading; tick the altered or synthetic content disclosure (AI voice){'; mark it as made for kids' if KIDS else ''}.\n") if RU else
         (f"TITLE\n{B['title']} | {B['author']} | Full-Cast Audiobook (English)\n\nDESCRIPTION\n" + desc +
         "\nTAGS\n" + ", ".join(B["tags"]) + "\n\n"
         f"THUMBNAIL\n{B['prefix']}_thumbnail.png (1280x720)\n\nNOTES FOR UPLOAD\nSet the video to Unlisted or Public in YouTube Studio after uploading with the script; tick the altered or synthetic content disclosure (AI voices).\n"))

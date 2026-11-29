@@ -222,7 +222,7 @@ def render_scene(args):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    TAG = "_RU" if LANG == "ru" else ""
+    TAG = "_RU" if LANG == "ru" else os.environ.get("BOOK_TAG", "")     # BOOK_TAG=_GEMINI: the English Gemini re-voicing (<Prefix>_GEMINI_audiobook.mp3 -> <Prefix>_GEMINI_YouTube.mp4)
     ap.add_argument("--timing", default=f"{B['prefix']}{TAG}_audiobook_timing.json")
     ap.add_argument("--audio", default=f"{B['prefix']}{TAG}_audiobook.mp3")
     ap.add_argument("--out", default=f"{B['prefix']}{TAG}_YouTube.mp4")
