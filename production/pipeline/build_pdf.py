@@ -13,7 +13,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 LANG = os.environ.get("BOOK_LANG", "en")      # "en": the English translation; "ru": the Russian original (source_clean.json)
 R = B.get("ru", {}) if LANG == "ru" else {}
 TITLE, AUTHOR = R.get("title", B["title"]), R.get("author", B["author"])
-OUT_PDF = os.path.join(BASE, f"{B['prefix']}_A5_reading{'_ru' if LANG == 'ru' else ''}.pdf")
+OUT_PDF = os.environ.get("BOOK_OUT") or os.path.join(BASE, f"{B['prefix']}_A5_reading{'_ru' if LANG == 'ru' else ''}.pdf")
 
 if LANG == "ru":
     T = {x["part"]: x["paragraphs"] for x in json.load(open(os.path.join(BASE, "source_clean.json"), encoding="utf-8"))}
@@ -179,7 +179,7 @@ if pages != pages2 or n1 != n2:
 def last_page_overflows():
     """True when the last page (the one framed page with the notes and 'Next on the shelf') spills onto a second page."""
     doc = pymupdf.open(OUT_PDF)
-    key = lastpage.T[LANG]["notes"].upper().replace(" ", "")
+    key = lastpage.T[LANG]["read" if os.environ.get("GIFT_LAYOUT") else "notes"].upper().replace(" ", "")
     for i in range(len(doc) - 1, -1, -1):
         if key in doc[i].get_text().upper().replace(" ", "").replace("\n", ""):
             return i != len(doc) - 1

@@ -18,7 +18,8 @@ w, h = (float(x) for x in (src.pages[0].mediabox.width, src.pages[0].mediabox.he
 if FOLD and n >= 3:
     # two-sided: the first sheet is printed on one side only (cover and last page outside; the back of the sheet is blank): a blank page
     # follows the cover and another one comes before the last page; spare blanks to make a multiple of 4 sit before the last page too
-    total = (n + 2 + 3) // 4 * 4
+    # with a dedication page the blank after the cover is the dedication, so only the padding to a multiple of 4 is blank (fewer empty sides)
+    total = (n + 1 + 3) // 4 * 4 if DED is not None else (n + 2 + 3) // 4 * 4
     order = [0, None] + list(range(1, n - 1)) + [None] * (total - n - 1) + [n - 1]
     get = lambda i: DED if (i == 1 and DED is not None) else (src.pages[order[i]] if order[i] is not None else None)
 else:

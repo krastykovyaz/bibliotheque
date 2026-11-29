@@ -58,7 +58,22 @@ def next_book(title_en, lang):
     return None
 
 
+GIFT_CSS = """
+.notesp{break-before:page}
+.notesp h2{font-size:13pt;letter-spacing:.2em;text-transform:uppercase;text-align:center;font-weight:600;color:#1d2340;margin:0 0 6mm}
+.notesp dl{margin:0;font-size:9pt;line-height:1.4;display:grid;grid-template-columns:30mm 1fr;column-gap:3mm;row-gap:1.6mm}.notesp dt{font-weight:600;overflow-wrap:anywhere}.notesp dd{margin:0}
+.notesp .credits{margin-top:6mm;font-size:8.4pt;line-height:1.5;color:#6b5a4a;text-align:left}
+.back.gift{border:0;border-radius:0;height:209.4mm;display:flex;flex-direction:column;justify-content:center;padding:20mm 20mm}
+.back.gift .qr{margin:0 0 14mm}.back.gift .qr .item img{width:32mm;height:32mm}.back.gift .qr .item b{font-size:10pt}.back.gift .qr .item span{font-size:8pt}
+.back.gift .next{margin-top:0}
+"""
+
+
 def section(lang, slug, title_en, glossary, credits, compact=False):
+    """GIFT_LAYOUT=1 (personal gift booklets only): the notes (glossary, credits) on a page of their own after the text, then a last page
+    without a frame that holds only the QR codes and 'Next on the shelf'."""
+    if os.environ.get("GIFT_LAYOUT"):
+        return gift_sections(lang, slug, title_en, glossary, credits)
     t = T[lang]
     video, book_url = site_info(slug, lang)
     items = []
@@ -81,3 +96,20 @@ CSS += """
 .back.tight h2{margin-bottom:2mm}.back.tight .qr{margin-bottom:2mm}.back.tight .qr .item img{width:18mm;height:18mm}
 .back.tight dl{font-size:6.8pt;line-height:1.15;row-gap:.4mm}.back.tight .credits{font-size:6.4pt;margin-top:1.5mm}.back.tight .next{margin-top:2mm;padding-top:1.5mm}
 """
+
+
+def gift_sections(lang, slug, title_en, glossary, credits):
+    t = T[lang]
+    video, book_url = site_info(slug, lang)
+    items = ([(t["watch"], video)] if video else []) + [(t["read"], book_url)]
+    shown = lambda u: html.escape(u.replace("https://www.", "").replace("https://", "").rstrip("/"))
+    row = "".join(f'<div class="item"><img src="{qr_png(u)}" alt=""><b>{html.escape(lbl)}</b><span>{shown(u)}</span></div>' for lbl, u in items)
+    gl = "".join(f"<dt>{html.escape(k)}</dt><dd>{v}</dd>" for k, v in glossary)
+    nb = next_book(title_en, lang)
+    nxt = f'<div class="next"><small>{t["next"]}</small><i>{html.escape(nb[0])}</i><em>{html.escape(nb[1])} · biblio.unilu.space</em></div>' if nb else ""
+    notes = f'<section class="notesp"><h2>{t["notes"]}</h2>' + (f"<dl>{gl}</dl>" if gl else "") + f'<p class="credits">{html.escape(credits)}</p></section>'
+    back = f'<section class="back gift"><div class="qr"><div class="row">{row}</div></div>{nxt}</section>'
+    return notes + back
+
+
+CSS += GIFT_CSS
