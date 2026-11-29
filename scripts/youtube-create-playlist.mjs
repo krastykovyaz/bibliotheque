@@ -13,7 +13,7 @@ const tok = await r.json();
 if (!tok.access_token) { console.error('sign-in failed:', tok.error_description || tok.error); process.exit(1); }
 const res = await fetch('https://www.googleapis.com/youtube/v3/playlists?part=snippet,status', { method: 'POST',
   headers: { authorization: 'Bearer ' + tok.access_token, 'content-type': 'application/json' },
-  body: JSON.stringify({ snippet: { title, description, defaultLanguage: 'en' }, status: { privacyStatus: privacy } }) });
+  body: JSON.stringify({ snippet: { title, description, defaultLanguage: process.env.PLAYLIST_LANG || 'en' }, status: { privacyStatus: privacy } }) });
 const j = await res.json();
 if (!res.ok) { console.error('failed:', JSON.stringify(j).slice(0, 400)); process.exit(1); }
 console.log('playlist id:', j.id);
