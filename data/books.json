@@ -675,5 +675,38 @@
       }
     },
     "kids": true
+  },
+  {
+    "id": "little-humpbacked-horse",
+    "author": {
+      "en": "Pyotr Yershov",
+      "ru": "Пётр Ершов"
+    },
+    "year": 1834,
+    "cover": "/covers/little-humpbacked-horse.webp",
+    "languages": {
+      "en": {
+        "title": "The Little Humpbacked Horse",
+        "description": "Three brothers watch the wheat field by night, and only Ivan the fool catches the thief: a white mare, who gives him two golden-maned horses and a little humpbacked horse with ears a yard long. Ivan sells the horses to the Tsar and becomes his groom, and his jealous rival sends him after the Firebird, then the Tsar-Maiden, then her ring from the bottom of the sea. A talking whale with a village on his back, the Moon and the Sun, thirty ships, and three cauldrons later, Ivan himself becomes the Tsar. Pyotr Yershov's fairy tale in verse (1834), in simple English verse for children and for listening together, as a full-cast audiobook in two parts with many illustrations.",
+        "youtube": "https://www.youtube.com/watch?v=sdHu_MdGbMs",
+        "pdf": "/pdf/little-humpbacked-horse-en.pdf",
+        "text": "texts/little-humpbacked-horse-en.txt",
+        "parts": [
+          {
+            "title": "Part 1: Golden Horses and Firebird",
+            "youtube": "https://www.youtube.com/watch?v=sdHu_MdGbMs"
+          },
+          {
+            "title": "Part 2: Tsar-Maiden and the Whale",
+            "youtube": "https://www.youtube.com/watch?v=HQRqtG6xmTU"
+          }
+        ],
+        "booklet": "/pdf/little-humpbacked-horse-en-booklet.pdf",
+        "bookletDuplex": "/pdf/little-humpbacked-horse-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/little-humpbacked-horse-en-a4.pdf",
+        "textNote": "English verse written for children from the Russian original, a free rendering that keeps the story and its order of events but not the rhymes of the original."
+      }
+    },
+    "kids": true
   }
 ]
