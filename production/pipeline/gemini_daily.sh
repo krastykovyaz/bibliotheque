@@ -18,7 +18,10 @@ if [ -f "$LOCK" ] && kill -0 "$(cat "$LOCK" 2>/dev/null)" 2>/dev/null; then log 
 echo $$ > "$LOCK"
 trap 'rm -f "$LOCK"' EXIT
 log "run start (pid $$)"
-export GEMINI_TTS_MODEL=gemini-3.1-flash-tts-preview BOOK_LANG=ru
+export BOOK_LANG=ru
+# Models are tried in a cycle: when one has used up its daily quota (exit code 3) the next one goes on with the same book, then the next book.
+# The user accepted that a model may change a word here and there; the Russian text files stay the original.
+MODELS="gemini-3.8-flash-tts gemini-3.1-flash-tts-preview gemini-2.5-flash-preview-tts"
 
 start_chain() {   # slug Prefix: video + package in the background, one render at a time, no delivery
   local slug=$1 P=$2 d=$ROOT/$1
@@ -48,12 +51,17 @@ need = {r["speaker"] for r in json.load(open(sys.argv[1], encoding="utf-8")) if 
 sys.exit(0 if all(v.get(s, {}).get("voice") for s in need) else 1)
 PY
   then log "$slug: voices_gemini.json does not cover every speaker yet, skipped for today"; continue; fi
-  log "$slug: audio (chunk mode)"
-  BOOK_DIR=$PWD nice -n 10 ../venv/bin/python ../pipeline/make_audio_gemini.py --chunk --script "${P}_voice_script_ru.json" \
-    --voices voices_gemini.json --name "${P}_RU_audiobook" --seg-dir segments_gemini_ru > run_audio_ru_daily.log 2>&1
-  rc=$?
-  log "$slug: audio script exit code $rc ($(grep -c '^  chunk ' run_audio_ru_daily.log) chunks reported this run)"
-  if [ $rc -eq 3 ]; then log "daily quota used up: stopping for today"; break; fi
+  rc=3
+  for M in $MODELS; do
+    log "$slug: audio (chunk mode) with $M"
+    GEMINI_TTS_MODEL=$M BOOK_DIR=$PWD nice -n 10 ../venv/bin/python ../pipeline/make_audio_gemini.py --chunk --script "${P}_voice_script_ru.json" \
+      --voices voices_gemini.json --name "${P}_RU_audiobook" --seg-dir segments_gemini_ru > run_audio_ru_daily.log 2>&1
+    rc=$?
+    log "$slug: $M exit code $rc ($(grep -c '^  chunk ' run_audio_ru_daily.log) chunks reported this run)"
+    [ $rc -eq 3 ] && { log "$slug: $M quota used up, next model"; continue; }
+    break
+  done
+  if [ $rc -eq 3 ]; then log "all models' quotas used up: stopping for today"; break; fi
   if [ $rc -eq 0 ] && [ -s "${P}_RU_audiobook.mp3" ]; then log "$slug: audio finished"; start_chain "$slug" "$P"; else log "$slug: audio not finished (see $slug/run_audio_ru_daily.log)"; fi
 done < "$ROOT/pipeline/gemini_queue.txt"
 log "run end"
