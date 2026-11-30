@@ -75,7 +75,7 @@ PY
   for M in $MODELS; do
     log "$TAGL: audio (chunk mode) with $M"
     GEMINI_TTS_MODEL=$M BOOK_DIR=$PWD nice -n 10 ../venv/bin/python ../pipeline/make_audio_gemini.py --chunk --script "$SCRIPT" \
-      --voices "$VOICES" --name "$NAME" --seg-dir "$SEG" > "$ALOG" 2>&1
+      --voices "$VOICES" --name "$NAME" --seg-dir "$SEG" > "$ALOG" 2>&1 < /dev/null
     rc=$?
     log "$TAGL: $M exit code $rc ($(grep -c '^  chunk ' "$ALOG") chunks reported this run)"
     [ $rc -eq 3 ] && { log "$TAGL: $M quota used up, next model"; continue; }
