@@ -1,0 +1,396 @@
+{
+  "slug": "filipok",
+  "prefix": "Filipok",
+  "lang": "en",
+  "title": "Filipok",
+  "author": "Leo Tolstoy",
+  "author_ru": "Лев Толстой",
+  "year": 1875,
+  "title_original": "Филипок",
+  "publication_note": "a short true story («быль») for children, 1875",
+  "source_note": "Text from ru.wikisource.org, page «Филипок (Толстой)» (the source named there: the Russian Virtual Library, rvb.ru, edition of 1982).",
+  "translated_from": "the Russian original",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+  ],
+  "names": {
+    "I": "Left at Home",
+    "II": "The Dogs",
+    "III": "At the School Door",
+    "IV": "The Teacher",
+    "V": "The Letters"
+  },
+  "art": {
+    "I": "1_cap",
+    "II": "3_street",
+    "III": "6_door",
+    "IV": "8_teacher",
+    "V": "10_letters"
+  },
+  "art_alt": {
+    "1_cap": "Filipok holds his little cap by the door of his house; his mother, in a red kerchief, gently stops him with her hand while the other children walk off toward the school on the hill",
+    "2_stove": "Grandmother sleeps on top of the big warm stove; Filipok, in his father's big cap that slips over his eyes, tiptoes across the room with a finger on his lips",
+    "3_street": "Filipok walks down his own village street in his big cap, with two friendly dogs trotting beside him; the church and school stand on the hill, and two strange dogs peep out from a gate far ahead",
+    "4_chase": "Filipok runs along the road, his cap flying, with Zhuchka and the big dog Volchok bounding after him with their tongues out",
+    "5_man": "A kind man with a beard stands with his hand out and shoos the two dogs away, who slink off looking sheepish; Filipok gathers up his coat to run",
+    "6_door": "Filipok stands in front of the school porch holding his cap tight, too shy to go in; he imagines the teacher and the dogs, and a woman with a bucket speaks kindly to him",
+    "7_classroom": "The school is full of children, all talking at once, and the teacher in a red scarf walks among them; little Filipok peeks in through the door holding his cap",
+    "8_teacher": "Filipok stands in the doorway with tears on his cheeks, too frightened to speak; the teacher in the red scarf bends down and gently strokes his head",
+    "9_bench": "Filipok sits on the bench next to his big brother Kostyushka, while the children point and the kind teacher promises to ask his mother to let him come to school",
+    "10_letters": "At the blackboard the teacher shows Filipok the letters; Filipok points and reads his own name out loud syllable by syllable while the children laugh kindly",
+    "11_boast": "Filipok puffs out his chest and proudly says he is a clever boy, while the smiling teacher laughs and shakes one finger, and the children giggle",
+    "12_together": "On a sunny autumn morning Filipok walks to school with the other children, all in a happy row with their bags; he holds his brother's hand, and the school stands ahead"
+  },
+  "focus": {
+    "1_cap": [
+      [
+        0.45,
+        0.6
+      ],
+      [
+        0.6,
+        0.6
+      ],
+      [
+        0.88,
+        0.55
+      ]
+    ],
+    "2_stove": [
+      [
+        0.2,
+        0.35
+      ],
+      [
+        0.6,
+        0.65
+      ],
+      [
+        0.85,
+        0.4
+      ]
+    ],
+    "3_street": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.6,
+        0.6
+      ],
+      [
+        0.92,
+        0.55
+      ]
+    ],
+    "4_chase": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.78,
+        0.6
+      ],
+      [
+        0.3,
+        0.6
+      ]
+    ],
+    "5_man": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.9,
+        0.6
+      ]
+    ],
+    "6_door": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.72,
+        0.55
+      ],
+      [
+        0.15,
+        0.5
+      ]
+    ],
+    "7_classroom": [
+      [
+        0.15,
+        0.6
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "8_teacher": [
+      [
+        0.58,
+        0.55
+      ],
+      [
+        0.78,
+        0.4
+      ],
+      [
+        0.2,
+        0.6
+      ]
+    ],
+    "9_bench": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.62,
+        0.5
+      ],
+      [
+        0.88,
+        0.5
+      ]
+    ],
+    "10_letters": [
+      [
+        0.3,
+        0.4
+      ],
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.88,
+        0.6
+      ]
+    ],
+    "11_boast": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.7,
+        0.45
+      ],
+      [
+        0.12,
+        0.6
+      ]
+    ],
+    "12_together": [
+      [
+        0.45,
+        0.6
+      ],
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.15,
+        0.6
+      ]
+    ]
+  },
+  "fx": {
+    "1_cap": "leaves",
+    "2_stove": "flicker",
+    "3_street": "leaves",
+    "4_chase": "leaves",
+    "5_man": "leaves",
+    "6_door": "leaves",
+    "7_classroom": "flicker",
+    "8_teacher": "flicker",
+    "9_bench": "flicker",
+    "10_letters": "flicker",
+    "11_boast": "flicker",
+    "12_together": "leaves"
+  },
+  "scenes": [
+    {
+      "id": 2,
+      "art": "1_cap"
+    },
+    {
+      "id": 7,
+      "art": "2_stove"
+    },
+    {
+      "id": 8,
+      "art": "3_street"
+    },
+    {
+      "id": 9,
+      "art": "4_chase"
+    },
+    {
+      "id": 10,
+      "art": "5_man"
+    },
+    {
+      "id": 13,
+      "art": "6_door"
+    },
+    {
+      "id": 19,
+      "art": "7_classroom"
+    },
+    {
+      "id": 20,
+      "art": "8_teacher"
+    },
+    {
+      "id": 28,
+      "art": "9_bench"
+    },
+    {
+      "id": 30,
+      "art": "10_letters"
+    },
+    {
+      "id": 38,
+      "art": "11_boast"
+    },
+    {
+      "id": 46,
+      "art": "12_together"
+    }
+  ],
+  "figures": [
+    {
+      "part": "I",
+      "after": 1,
+      "art": "2_stove",
+      "caption": "Father is in the forest, Mother is at work, and Grandmother is asleep on the stove.",
+      "caption_ru": "Отец в лесу, мать на работе, а бабушка спит на печке."
+    },
+    {
+      "part": "III",
+      "after": 2,
+      "art": "7_classroom",
+      "caption": "The school is full of children, and the teacher in the red scarf walks among them.",
+      "caption_ru": "Школа полна ребят, а посередине ходит учитель в красном шарфе."
+    },
+    {
+      "part": "V",
+      "after": 4,
+      "art": "11_boast",
+      "caption": "“I am ever so quick!” says Filipok.",
+      "caption_ru": "«Я страсть какой ловкий!» — говорит Филипок."
+    }
+  ],
+  "glossary": [
+    [
+      "Filipok",
+      "the little, affectionate form of the name Philip, used for a small boy."
+    ],
+    [
+      "Kostyushka",
+      "the affectionate form of Kostya, which is short for Konstantin: Filipok's older brother."
+    ],
+    [
+      "Zhuchka and Volchok",
+      "dogs' names: Zhuchka means “little beetle”, a usual name for a small dog, and Volchok means “little wolf”."
+    ],
+    [
+      "stove",
+      "in a Russian village house a big brick stove warmed the whole room, and grandmothers liked to sleep on the warm top of it."
+    ],
+    [
+      "village school",
+      "in Tolstoy's time a village school was often one room, where children of different ages sat together and one teacher taught them all."
+    ],
+    [
+      "spelling the name",
+      "children learned to read by saying each letter and then the syllable it makes. Filipok gets the syllables of his name a little mixed up, and that is why everyone smiles."
+    ],
+    [
+      "the prayer to the Mother of God",
+      "a short prayer that Russian children learned by heart; Filipok says it with all the words in the wrong places."
+    ]
+  ],
+  "thumb_art": "8_teacher",
+  "thumb_position": "78% 65%",
+  "thumb_sub": "A SHORT STORY FOR CHILDREN<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#ffe6c0",
+    "#fff6e0"
+  ],
+  "kids": true,
+  "summary": "Little Filipok wants to go to school like the big children, but his mother says he is too small. One day he goes anyway, past barking dogs and through his own shyness. A warm, true little story by Leo Tolstoy, for children and for listening together.",
+  "site_description": "All the children go to school, and little Filipok wants to go too, but his mother says he is too small. When the house is empty he puts on his father's big cap and sets off by himself. He runs from two barking dogs, he is afraid of the teacher, and he is too shy to say a word. Leo Tolstoy's short true story of 1875, for children and for listening together, in a full-cast English audiobook with a free illustrated PDF.",
+  "tags": [
+    "Tolstoy",
+    "Leo Tolstoy",
+    "Filipok",
+    "short story",
+    "bedtime story",
+    "story for kids",
+    "children's audiobook",
+    "audiobook",
+    "full cast audiobook",
+    "going to school",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#kidsstory #bedtimestory #audiobook #Tolstoy #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "text_note": "",
+  "ru": {
+    "title": "Филипок",
+    "author": "Лев Толстой",
+    "names": {
+      "I": "Дома",
+      "II": "Собаки",
+      "III": "У дверей школы",
+      "IV": "Учитель",
+      "V": "Буквы"
+    },
+    "note": "Быль Льва Толстого (1875) в издании для чтения вслух, с иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org, страница «Филипок (Толстой)»; источник, указанный на странице: Русская виртуальная библиотека (rvb.ru), издание 1982 года.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст рассказа находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Все ребята идут в школу, и маленький Филипок хочет с ними, но мать говорит, что он ещё мал. Когда дома никого нет, он надевает отцовскую шапку и идёт один: мимо злых собак, мимо страха перед учителем. Короткая быль Льва Толстого (1875), чтобы слушать вместе с детьми.",
+    "hashtags": "#рассказдлядетей #аудиокнига #длядетей #Филипок #Толстой #русскаялитература",
+    "thumb_sub": "РАССКАЗ ДЛЯ ДЕТЕЙ<br>АУДИОКНИГА",
+    "tags": [
+      "Толстой",
+      "Лев Толстой",
+      "Филипок",
+      "рассказы Толстого для детей",
+      "рассказ для детей",
+      "быль",
+      "аудиокнига для детей",
+      "аудиорассказ",
+      "слушать рассказ",
+      "школа",
+      "русская литература"
+    ]
+  },
+  "shot_seconds": 9
+}
