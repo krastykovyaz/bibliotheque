@@ -1,0 +1,1634 @@
+{
+  "slug": "white-poodle",
+  "prefix": "White_Poodle",
+  "lang": "en",
+  "title": "White Poodle",
+  "author": "Alexander Kuprin",
+  "author_ru": "Александр Куприн",
+  "year": 1904,
+  "title_original": "Белый пудель",
+  "publication_note": "a story for children, 1904",
+  "source_note": "Text from ru.wikisource.org, page «Белый пудель (Куприн)», the edition of the Library of World Literature for Children, vol. 14 (Moscow, Detskaya literatura, 1983), modern spelling.",
+  "translated_from": "the Russian original",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI"
+  ],
+  "names": {
+    "I": "The Little Troupe",
+    "II": "A Hot Day on the Shore",
+    "III": "The Villa “Friendship”",
+    "IV": "Not Everything Is for Sale",
+    "V": "Arto Is Gone",
+    "VI": "The Night in the Garden"
+  },
+  "art": {
+    "I": "01_path",
+    "II": "04_olive_path",
+    "III": "10_garden",
+    "IV": "28_yk_comes",
+    "V": "33_lunch",
+    "VI": "39_coffeehouse"
+  },
+  "art_alt": {
+    "01_path": "A little troupe walks along a narrow path above the blue sea: Arto the white poodle runs in front, twelve-year-old Sergey carries a rolled carpet and a bird cage, and old Grandfather comes last with a barrel organ on his back",
+    "02_organ": "Close to the old barrel organ: its wooden box with two shiny pipes, one of them silent, and Grandfather Lodyzhkin smiling at it and shaking his head; Arto and Sergey wait beside him",
+    "03_trio": "The three friends at rest in a green olive grove: Grandfather strokes Arto, and Sergey sits next to them with the little goldfinch cage",
+    "04_olive_path": "On a hot day the path winds under hundred-year-old olive trees above the sea; Sergey waits and mops his face while Grandfather catches up, and Arto pants with his pink tongue out; little cicadas sing in the grass",
+    "05_fountain": "Sergey presses his face to the railing of a rich garden and points at golden fish swimming in a fountain, with peach trees and roses all around; Grandfather smiles beside him",
+    "06_south_dreams": "Grandfather tells Sergey about the warm south; in a big thought bubble stand tall palm trees, oranges and lemons, a ship and a sunny harbour",
+    "07_coppers": "Grandfather jingles a few small coins in his pocket and counts them cheerfully on the road outside a villa gate; Sergey holds out his hat and Arto sits by",
+    "08_lady_balcony": "A kind-looking lady in a hat leans over her balcony and drops one small white coin into Sergey's hat; Grandfather and Arto look up, hoping for something good",
+    "09_gate": "A lace-like iron gate with a sign, “Villa Friendship”; behind it a gardener waters roses with a long hose and the sun makes a rainbow in the spray; Sergey reads the sign to Grandfather",
+    "10_garden": "Inside the garden of Villa Friendship: crunchy gravel paths, pink seashells, bright flowers, a fountain and two shiny mirror balls in which the little troupe looks upside down; the villa terrace is far behind",
+    "11_tantrum": "Out onto the sunny terrace burst Trilly, a curly-haired boy in a sailor suit, shouting and kicking on the floor, while a footman, two maids, a governess, his mother and a doctor all crowd around him",
+    "12_lady_kneels": "Trilly's mother kneels on the terrace in her pale-blue gown with a medicine spoon, begging him gently while he rolls on the floor; the doctor spreads his hands and the footman holds a little tray",
+    "13_whisper": "Sergey whispers to Grandfather as they stand at the edge of the terrace and watch the commotion; Arto sits between them with his head tilted, and the garden is bright around them",
+    "14_footman": "The fat old footman, with long grey side-whiskers and his eyes wide, comes rolling down from the terrace with his arms stretched out to shoo the organ-grinder away; Grandfather steps back, holding his organ",
+    "15_called_back": "The round footman hurries after the players across the garden, bouncing like a rubber ball with his side-whiskers flying, calling them back; Grandfather, Sergey and Arto turn around in surprise",
+    "16_audience": "The whole household gathers at the terrace railing to watch the show: Trilly, his mother, the doctor, the gardener with his hose, and the big bearded yard-keeper in a pink shirt with black dots; Grandfather turns the organ in front",
+    "17_acrobat": "Sergey the acrobat in his patched suit performs on his little carpet, juggling bottle, candles and balls and tossing kisses to the audience on the terrace while Grandfather turns the crank",
+    "18_arto_tricks": "Arto the poodle stands up on his hind legs and dances for the audience while Grandfather holds a thin whip over his head and Sergey takes over the organ",
+    "19_wants_dog": "A loud scream from the terrace: little Trilly stamps his feet and points at Arto, who has dropped Grandfather's cap and hides behind his master's legs",
+    "20_bargain": "The lady, the doctor and the footman lean over the railing and offer money for the dog, while Grandfather stands below with his cap in his hand, looking puzzled and Arto sits at his side",
+    "21_not_for_sale": "Grandfather puts his cap back on and stands tall and proud: he does not sell dogs; Sergey and Arto stand close beside him, and the yard-keeper waits in the background",
+    "22_uproar": "A hubbub on the terrace: Trilly splashes a glass of water at his governess, the lady holds her head, the doctor hums like a bumblebee, and the yard-keeper starts walking toward the players",
+    "23_chased_out": "The players hurry out through the garden toward the gate, Arto running in front with his tail between his legs, while the big yard-keeper walks behind them, shooing them along",
+    "24_laughing_walk": "Out on the road in the sunshine Grandfather and Sergey look at each other and burst out laughing; Arto trots between them wagging his fluffy tail",
+    "25_shore": "A quiet pebble beach: the sea splashes softly on smooth round stones, dolphins roll in the water far out, and little pink-sailed fishing boats stand still on the horizon; the troupe comes down the sandy path",
+    "26_swim": "Sergey splashes in the sea, turning a somersault in the foam, while Grandfather wades in up to his knees with a happy groan and Arto barks anxiously on the beach",
+    "27_arto_shakes": "Sergey has thrown Arto into the sea and the wet poodle scrambles out and shakes himself, sending a cloud of sparkling drops all over Grandfather and Sergey, who laugh",
+    "28_yk_comes": "A big figure in a pink shirt with black dots hurries down the sandy path toward the beach, waving both arms; Grandfather and Sergey look up from the pebbles with puzzled faces, and Arto looks too",
+    "29_shore_talk": "On the beach the big yard-keeper sits on the stones right beside Grandfather and talks and talks, poking the air with his fingers, while Grandfather calmly ties the belt of his trousers; Sergey frowns and Arto listens",
+    "30_sausage": "The yard-keeper pulls a piece of sausage out of his pocket and tosses it; Arto leaps up and catches it in the air, wagging his tail, while Grandfather listens with folded arms",
+    "31_friend": "Grandfather stands as tall as his bent back allows and asks the yard-keeper for how much he would sell his dearest friend; above him in a bubble shines the moon; the yard-keeper scratches his head, embarrassed",
+    "32_yk_thinks": "The troupe trudges back up the road in the afternoon sun and Sergey looks over his shoulder: far below, the big yard-keeper stands thoughtfully scratching his head, a little sausage drawn in his thought",
+    "33_lunch": "Lunch at a cool spring under crooked oaks: Grandfather breaks the loaf in three, and the three friends eat bread, red tomatoes and cheese by the stream; Arto holds his piece of bread under his paws",
+    "34_nap": "After lunch Grandfather and Sergey lie asleep on the grass in the shade of the oaks, jackets under their heads; in a dream bubble a boy in pink and gold tights takes a bow in a great circus; Arto, far off, is trotting away with a backward glance",
+    "35_search": "Sergey runs up and down the stream bank and the white road, cupping his hands and whistling for Arto; the road is long and bright and empty, and Grandfather hurries after him with small, worried steps",
+    "36_sausage_clue": "Grandfather crouches in the white dust of the road and points with a shaking hand at a half-eaten end of sausage and a trail of paw prints; Sergey stands over him with a hard, angry look",
+    "37_passport": "Grandfather sits by the road and whispers his secret to Sergey: his passport belongs to someone else; a small thought bubble shows a little book with a stamp and a question mark; Sergey listens, sad and loyal",
+    "38_gate_dusk": "At dusk the two of them stand sadly in front of the tightly shut iron gate of Villa Friendship, hoping to see Arto or hear his bark; the garden behind the gate is quiet and the cypresses stand dark and still against a pink sky",
+    "39_coffeehouse": "Night in the Turkish coffee house “Yildiz” (it means “star”): workmen, stonecutters and wanderers sleep in rows on the benches and the floor in pale moonlight; Sergey tiptoes out in his acrobat suit while the sleepy owner Ibrahim holds the door",
+    "40_night_road": "A silvery night: Sergey runs along the white road under the big moon, his own short shadow running ahead; the sea shines with a silver path, Mount Ai-Petri stands like a cut-out of silver paper, and a little bird in the bush sings, “I'm sleeping”",
+    "41_gate_night": "Sergey stands before the tall iron lace gate at night; the water under the wooden bridge is dark, wisteria curls around the gate, and moonlight lies on it in soft glowing patches; he whispers that he will climb it anyway",
+    "42_climb": "High on the stone arch above the gate, Sergey hangs on by his fingertips with his legs dangling on the garden side, feeling for a foothold in the moonlight; the garden below is dark and quiet",
+    "43_night_garden": "A garden at night, fairy-tale beautiful: flowers lean together and whisper, slim cypresses nod their sharp tops, fireflies glow, and a tired little bird on a bush keeps saying “I'm sleeping”; Sergey stands small on the gravel",
+    "44_dark_house": "The big sleeping villa at night with all its windows dark; Sergey, very small in front of it, wonders where to look for Arto; the moon shines on the roof and the front door",
+    "45_cellar": "Behind the villa Sergey presses his face to a small square vent of a stone cellar and whistles softly; from inside a fluffy white nose and a paw peep out and a happy, tearful bark echoes round the moonlit garden",
+    "46_arto_out": "The cellar door bangs open and out jumps Arto like a white bouncing ball with a bit of rope dangling from his neck; the big yard-keeper in his white nightshirt stands in the doorway with his arms up, and Sergey, frozen with surprise, opens his mouth to cry out",
+    "47_run": "Sergey and Arto race along a narrow moonlit lane between a high white wall and a row of cypresses, the cypress needles brushing their faces; far behind, the yard-keeper tramps after them",
+    "48_rest_tree": "Out of breath, Sergey sits under a tree with his arms round his knees and his eyes shut, and Arto whimpers softly with his muzzle in the boy's knees; behind the branches a big dark shape is looking for them",
+    "49_wall": "Sergey lifts Arto onto a low white wall; the clever poodle scrambles up, wagging his tail and barking in triumph, and Sergey climbs up after him as a big figure peeks through the parting cypress branches; on the road beyond lies the silver moonlight",
+    "50_run_home": "Free at last, Sergey and Arto race together down the white moonlit road between dark bushes, Arto bouncing up to lick Sergey's face, his ears and the bit of rope flying",
+    "51_spring_drink": "At the cool spring where they had lunch, the boy and the white poodle drink side by side, pushing each other away and coming back for more; the dawn is just starting to turn the sky pale gold behind the oaks",
+    "52_reunion": "Back in the coffee house Arto finds Grandfather among the sleepers and licks his cheeks, eyes, nose and mouth with joyful squeals; Grandfather wakes, sees the rope on the poodle's neck and the dusty boy asleep beside him with arms flung wide, and understands everything"
+  },
+  "focus": {
+    "01_path": [
+      [
+        0.2,
+        0.66
+      ],
+      [
+        0.55,
+        0.66
+      ],
+      [
+        0.82,
+        0.62
+      ]
+    ],
+    "02_organ": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.76,
+        0.62
+      ]
+    ],
+    "03_trio": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.78,
+        0.6
+      ]
+    ],
+    "04_olive_path": [
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.55,
+        0.62
+      ],
+      [
+        0.85,
+        0.6
+      ]
+    ],
+    "05_fountain": [
+      [
+        0.36,
+        0.55
+      ],
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.82,
+        0.55
+      ]
+    ],
+    "06_south_dreams": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.25,
+        0.65
+      ],
+      [
+        0.8,
+        0.65
+      ]
+    ],
+    "07_coppers": [
+      [
+        0.45,
+        0.6
+      ],
+      [
+        0.2,
+        0.55
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "08_lady_balcony": [
+      [
+        0.55,
+        0.3
+      ],
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.75,
+        0.6
+      ]
+    ],
+    "09_gate": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.28,
+        0.65
+      ],
+      [
+        0.75,
+        0.7
+      ]
+    ],
+    "10_garden": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.25,
+        0.65
+      ],
+      [
+        0.8,
+        0.55
+      ]
+    ],
+    "11_tantrum": [
+      [
+        0.38,
+        0.62
+      ],
+      [
+        0.62,
+        0.6
+      ],
+      [
+        0.88,
+        0.55
+      ]
+    ],
+    "12_lady_kneels": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.7,
+        0.5
+      ],
+      [
+        0.2,
+        0.6
+      ]
+    ],
+    "13_whisper": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.8,
+        0.55
+      ]
+    ],
+    "14_footman": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.65,
+        0.58
+      ],
+      [
+        0.9,
+        0.6
+      ]
+    ],
+    "15_called_back": [
+      [
+        0.3,
+        0.62
+      ],
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.82,
+        0.62
+      ]
+    ],
+    "16_audience": [
+      [
+        0.7,
+        0.45
+      ],
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.25,
+        0.6
+      ]
+    ],
+    "17_acrobat": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.3,
+        0.62
+      ],
+      [
+        0.78,
+        0.55
+      ]
+    ],
+    "18_arto_tricks": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.28,
+        0.6
+      ],
+      [
+        0.78,
+        0.6
+      ]
+    ],
+    "19_wants_dog": [
+      [
+        0.6,
+        0.45
+      ],
+      [
+        0.3,
+        0.62
+      ],
+      [
+        0.85,
+        0.55
+      ]
+    ],
+    "20_bargain": [
+      [
+        0.7,
+        0.45
+      ],
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.18,
+        0.55
+      ]
+    ],
+    "21_not_for_sale": [
+      [
+        0.45,
+        0.5
+      ],
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.65,
+        0.6
+      ]
+    ],
+    "22_uproar": [
+      [
+        0.6,
+        0.5
+      ],
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.85,
+        0.6
+      ]
+    ],
+    "23_chased_out": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.25,
+        0.62
+      ],
+      [
+        0.8,
+        0.55
+      ]
+    ],
+    "24_laughing_walk": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.78,
+        0.6
+      ]
+    ],
+    "25_shore": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.25,
+        0.7
+      ],
+      [
+        0.8,
+        0.45
+      ]
+    ],
+    "26_swim": [
+      [
+        0.55,
+        0.55
+      ],
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.82,
+        0.75
+      ]
+    ],
+    "27_arto_shakes": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.25,
+        0.7
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "28_yk_comes": [
+      [
+        0.7,
+        0.35
+      ],
+      [
+        0.4,
+        0.7
+      ],
+      [
+        0.2,
+        0.65
+      ]
+    ],
+    "29_shore_talk": [
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.3,
+        0.68
+      ],
+      [
+        0.75,
+        0.65
+      ]
+    ],
+    "30_sausage": [
+      [
+        0.55,
+        0.55
+      ],
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "31_friend": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.7,
+        0.6
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "32_yk_thinks": [
+      [
+        0.25,
+        0.65
+      ],
+      [
+        0.55,
+        0.5
+      ],
+      [
+        0.85,
+        0.6
+      ]
+    ],
+    "33_lunch": [
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.25,
+        0.62
+      ],
+      [
+        0.8,
+        0.65
+      ]
+    ],
+    "34_nap": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.85,
+        0.62
+      ]
+    ],
+    "35_search": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.6,
+        0.55
+      ],
+      [
+        0.88,
+        0.55
+      ]
+    ],
+    "36_sausage_clue": [
+      [
+        0.45,
+        0.75
+      ],
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.78,
+        0.6
+      ]
+    ],
+    "37_passport": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.55,
+        0.25
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "38_gate_dusk": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.25,
+        0.7
+      ],
+      [
+        0.75,
+        0.65
+      ]
+    ],
+    "39_coffeehouse": [
+      [
+        0.3,
+        0.62
+      ],
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.88,
+        0.6
+      ]
+    ],
+    "40_night_road": [
+      [
+        0.25,
+        0.65
+      ],
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "41_gate_night": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.2,
+        0.7
+      ],
+      [
+        0.8,
+        0.7
+      ]
+    ],
+    "42_climb": [
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.7,
+        0.65
+      ]
+    ],
+    "43_night_garden": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.25,
+        0.55
+      ],
+      [
+        0.78,
+        0.5
+      ]
+    ],
+    "44_dark_house": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.3,
+        0.75
+      ],
+      [
+        0.75,
+        0.3
+      ]
+    ],
+    "45_cellar": [
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "46_arto_out": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.62,
+        0.62
+      ],
+      [
+        0.85,
+        0.55
+      ]
+    ],
+    "47_run": [
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.85,
+        0.55
+      ]
+    ],
+    "48_rest_tree": [
+      [
+        0.45,
+        0.7
+      ],
+      [
+        0.7,
+        0.4
+      ],
+      [
+        0.2,
+        0.6
+      ]
+    ],
+    "49_wall": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.78,
+        0.55
+      ]
+    ],
+    "50_run_home": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.25,
+        0.65
+      ],
+      [
+        0.78,
+        0.6
+      ]
+    ],
+    "51_spring_drink": [
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.25,
+        0.55
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "52_reunion": [
+      [
+        0.45,
+        0.6
+      ],
+      [
+        0.7,
+        0.6
+      ],
+      [
+        0.2,
+        0.55
+      ]
+    ]
+  },
+  "fx": {
+    "01_path": "leaves",
+    "03_trio": "leaves",
+    "04_olive_path": "leaves",
+    "05_fountain": "leaves",
+    "06_south_dreams": "leaves",
+    "07_coppers": "leaves",
+    "08_lady_balcony": "leaves",
+    "09_gate": "leaves",
+    "10_garden": "leaves",
+    "13_whisper": "leaves",
+    "14_footman": "leaves",
+    "15_called_back": "leaves",
+    "23_chased_out": "leaves",
+    "24_laughing_walk": "leaves",
+    "33_lunch": "leaves",
+    "34_nap": "leaves",
+    "35_search": "leaves",
+    "39_coffeehouse": "flicker",
+    "51_spring_drink": "leaves",
+    "52_reunion": "flicker"
+  },
+  "scenes": [
+    {
+      "id": 2,
+      "art": "01_path"
+    },
+    {
+      "id": 3,
+      "art": "02_organ"
+    },
+    {
+      "id": 7,
+      "art": "03_trio"
+    },
+    {
+      "id": 8,
+      "art": "04_olive_path"
+    },
+    {
+      "id": 27,
+      "art": "05_fountain"
+    },
+    {
+      "id": 31,
+      "art": "06_south_dreams"
+    },
+    {
+      "id": 44,
+      "art": "07_coppers"
+    },
+    {
+      "id": 46,
+      "art": "08_lady_balcony"
+    },
+    {
+      "id": 50,
+      "art": "07_coppers"
+    },
+    {
+      "id": 54,
+      "art": "09_gate"
+    },
+    {
+      "id": 64,
+      "art": "10_garden"
+    },
+    {
+      "id": 66,
+      "art": "11_tantrum"
+    },
+    {
+      "id": 70,
+      "art": "12_lady_kneels"
+    },
+    {
+      "id": 76,
+      "art": "13_whisper"
+    },
+    {
+      "id": 86,
+      "art": "10_garden"
+    },
+    {
+      "id": 89,
+      "art": "14_footman"
+    },
+    {
+      "id": 105,
+      "art": "15_called_back"
+    },
+    {
+      "id": 120,
+      "art": "16_audience"
+    },
+    {
+      "id": 121,
+      "art": "17_acrobat"
+    },
+    {
+      "id": 123,
+      "art": "18_arto_tricks"
+    },
+    {
+      "id": 137,
+      "art": "19_wants_dog"
+    },
+    {
+      "id": 156,
+      "art": "20_bargain"
+    },
+    {
+      "id": 173,
+      "art": "21_not_for_sale"
+    },
+    {
+      "id": 178,
+      "art": "22_uproar"
+    },
+    {
+      "id": 196,
+      "art": "23_chased_out"
+    },
+    {
+      "id": 198,
+      "art": "24_laughing_walk"
+    },
+    {
+      "id": 210,
+      "art": "25_shore"
+    },
+    {
+      "id": 214,
+      "art": "26_swim"
+    },
+    {
+      "id": 232,
+      "art": "27_arto_shakes"
+    },
+    {
+      "id": 233,
+      "art": "28_yk_comes"
+    },
+    {
+      "id": 238,
+      "art": "28_yk_comes"
+    },
+    {
+      "id": 246,
+      "art": "29_shore_talk"
+    },
+    {
+      "id": 262,
+      "art": "30_sausage"
+    },
+    {
+      "id": 276,
+      "art": "31_friend"
+    },
+    {
+      "id": 293,
+      "art": "32_yk_thinks"
+    },
+    {
+      "id": 294,
+      "art": "33_lunch"
+    },
+    {
+      "id": 308,
+      "art": "34_nap"
+    },
+    {
+      "id": 313,
+      "art": "35_search"
+    },
+    {
+      "id": 328,
+      "art": "36_sausage_clue"
+    },
+    {
+      "id": 347,
+      "art": "37_passport"
+    },
+    {
+      "id": 383,
+      "art": "38_gate_dusk"
+    },
+    {
+      "id": 394,
+      "art": "39_coffeehouse"
+    },
+    {
+      "id": 401,
+      "art": "40_night_road"
+    },
+    {
+      "id": 404,
+      "art": "41_gate_night"
+    },
+    {
+      "id": 407,
+      "art": "42_climb"
+    },
+    {
+      "id": 409,
+      "art": "43_night_garden"
+    },
+    {
+      "id": 413,
+      "art": "44_dark_house"
+    },
+    {
+      "id": 419,
+      "art": "45_cellar"
+    },
+    {
+      "id": 431,
+      "art": "46_arto_out"
+    },
+    {
+      "id": 436,
+      "art": "47_run"
+    },
+    {
+      "id": 440,
+      "art": "48_rest_tree"
+    },
+    {
+      "id": 441,
+      "art": "49_wall"
+    },
+    {
+      "id": 443,
+      "art": "50_run_home"
+    },
+    {
+      "id": 444,
+      "art": "51_spring_drink"
+    },
+    {
+      "id": 445,
+      "art": "52_reunion"
+    }
+  ],
+  "episodes": [
+    {
+      "title": "The Troupe and the Spoiled Boy",
+      "from_part": "I",
+      "to_part": "III",
+      "thumb_art": "18_arto_tricks",
+      "title_ru": "Труппа и капризный мальчик",
+      "blurb": "A little troupe of wandering players walks along the Crimean coast: old Grandfather with his barrel organ, twelve-year-old Sergey the acrobat, and Arto the white poodle. At the Villa Friendship a spoiled boy wants the dog. A tale for children and for listening together.",
+      "blurb_ru": "Бродячая труппа идёт вдоль крымского берега: старый шарманщик, двенадцатилетний акробат Сергей и белый пудель Арто. На даче «Дружба» капризный мальчик требует собаку. Рассказ для детей и для совместного слушания.",
+      "chapters": [
+        [
+          "I",
+          1,
+          "A little troupe on the road",
+          "Бродячая труппа"
+        ],
+        [
+          "I",
+          2,
+          "The old organ",
+          "Старая шарманка"
+        ],
+        [
+          "II",
+          1,
+          "A hot day by the sea",
+          "Жаркий день у моря"
+        ],
+        [
+          "II",
+          13,
+          "The count's park",
+          "Графский парк"
+        ],
+        [
+          "II",
+          15,
+          "Dreams of the warm south",
+          "Мечты о тёплом юге"
+        ],
+        [
+          "II",
+          26,
+          "The lady with the little coin",
+          "Барыня и дырявый гривенник"
+        ],
+        [
+          "II",
+          32,
+          "Villa Friendship",
+          "Дача «Дружба»"
+        ],
+        [
+          "III",
+          3,
+          "Trilly's tantrum",
+          "Капризы Трилли"
+        ],
+        [
+          "III",
+          17,
+          "The organ plays",
+          "Шарманка заиграла"
+        ],
+        [
+          "III",
+          35,
+          "Sergey the acrobat",
+          "Акробат Сергей"
+        ],
+        [
+          "III",
+          37,
+          "Arto's tricks",
+          "Номера Арто"
+        ],
+        [
+          "III",
+          44,
+          "I want the dog!",
+          "Хочу собаку!"
+        ],
+        [
+          "III",
+          62,
+          "The dog is not for sale",
+          "Собака не продаётся"
+        ],
+        [
+          "III",
+          70,
+          "Chased out",
+          "Прогнали"
+        ],
+        [
+          "III",
+          77,
+          "A swim in the sea",
+          "Купание в море"
+        ]
+      ]
+    },
+    {
+      "title": "The Stolen Dog and the Night Rescue",
+      "from_part": "IV",
+      "to_part": "VI",
+      "thumb_art": "50_run_home",
+      "title_ru": "Пропавший друг и ночное спасение",
+      "blurb": "The yard-keeper comes down to the shore with an offer, and Grandfather answers that not everything that can be bought is for sale. But while the old man and the boy sleep by a spring, Arto disappears. That night Sergey climbs the iron gate of Villa Friendship to bring his friend home. A tale for children and for listening together.",
+      "blurb_ru": "Дворник спускается к морю с предложением, а дедушка отвечает, что не всё продаётся, что покупается. Но пока старик и мальчик спят у источника, Арто пропадает. Ночью Сергей перелезает через ворота дачи «Дружба», чтобы вернуть друга. Рассказ для детей и для совместного слушания.",
+      "chapters": [
+        [
+          "IV",
+          1,
+          "The yard-keeper on the shore",
+          "Дворник на берегу"
+        ],
+        [
+          "IV",
+          15,
+          "The sausage",
+          "Колбаса"
+        ],
+        [
+          "IV",
+          24,
+          "Not everything is for sale",
+          "Не всё продаётся"
+        ],
+        [
+          "V",
+          1,
+          "Lunch by the spring",
+          "Завтрак у источника"
+        ],
+        [
+          "V",
+          7,
+          "The nap",
+          "Сон под дубами"
+        ],
+        [
+          "V",
+          12,
+          "Arto is gone",
+          "Арто пропал"
+        ],
+        [
+          "V",
+          38,
+          "Grandfather's secret",
+          "Дедушкин секрет"
+        ],
+        [
+          "VI",
+          1,
+          "Night in the coffee house",
+          "Ночь в кофейной"
+        ],
+        [
+          "VI",
+          6,
+          "The moonlit road",
+          "Лунная дорога"
+        ],
+        [
+          "VI",
+          11,
+          "Over the gate",
+          "Через ворота"
+        ],
+        [
+          "VI",
+          21,
+          "The cellar",
+          "Подвал"
+        ],
+        [
+          "VI",
+          28,
+          "The yard-keeper wakes",
+          "Дворник"
+        ],
+        [
+          "VI",
+          35,
+          "Over the wall",
+          "Через стену"
+        ],
+        [
+          "VI",
+          39,
+          "The spring at dawn",
+          "Источник на рассвете"
+        ],
+        [
+          "VI",
+          40,
+          "Together again",
+          "Снова вместе"
+        ]
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "part": "I",
+      "after": 3,
+      "art": "02_organ",
+      "caption": "The old barrel organ wheezes and coughs, but Grandfather loves it like a friend.",
+      "caption_ru": "Старая шарманка хрипит и кашляет, но дедушка любит её, как друга."
+    },
+    {
+      "part": "I",
+      "after": 6,
+      "art": "03_trio",
+      "caption": "Grandfather, Sergey and Arto: three friends and one old organ.",
+      "caption_ru": "Дедушка, Сергей и Арто: трое друзей и одна старая шарманка."
+    },
+    {
+      "part": "II",
+      "after": 14,
+      "art": "05_fountain",
+      "caption": "“Golden fish in the fountain, Grandfather! Honestly, golden ones!”",
+      "caption_ru": "«Дедушка, в фонтане золотые рыбы! Ей-богу, золотые!»"
+    },
+    {
+      "part": "II",
+      "after": 19,
+      "art": "06_south_dreams",
+      "caption": "Grandfather tells Sergey about palm trees, oranges and the warm south.",
+      "caption_ru": "Дедушка рассказывает Сергею про пальмы, апельсины и тёплый юг."
+    },
+    {
+      "part": "II",
+      "after": 25,
+      "art": "07_coppers",
+      "caption": "Seven kopecks in all, but Grandfather never turns up his nose at a small coin.",
+      "caption_ru": "Всего семь копеек, но дедушка не гнушается и малой монетой."
+    },
+    {
+      "part": "II",
+      "after": 29,
+      "art": "08_lady_balcony",
+      "caption": "The kind-looking lady throws down one old coin with a hole in it.",
+      "caption_ru": "Добрая с виду барыня бросает старый дырявый гривенник."
+    },
+    {
+      "part": "II",
+      "after": 36,
+      "art": "09_gate",
+      "caption": "“Villa Friendship”: the lace-iron gate, the gardener and a little rainbow.",
+      "caption_ru": "«Дача Дружба»: кружевные ворота, садовник и маленькая радуга."
+    },
+    {
+      "part": "III",
+      "after": 4,
+      "art": "11_tantrum",
+      "caption": "Out onto the terrace burst Trilly, and everyone runs after him.",
+      "caption_ru": "На террасу вылетает Трилли, а за ним бегут все."
+    },
+    {
+      "part": "III",
+      "after": 9,
+      "art": "12_lady_kneels",
+      "caption": "“Would you like Mamma to kneel in front of you, Trilly?”",
+      "caption_ru": "«Хочешь, Трилли, мама станет перед тобой на колени?»"
+    },
+    {
+      "part": "III",
+      "after": 22,
+      "art": "14_footman",
+      "caption": "The fat footman rolls down from the balcony to chase the players away.",
+      "caption_ru": "Толстый лакей скатывается с балкона, чтобы прогнать артистов."
+    },
+    {
+      "part": "III",
+      "after": 34,
+      "art": "16_audience",
+      "caption": "At last the whole household watches the show.",
+      "caption_ru": "Наконец весь дом смотрит представление."
+    },
+    {
+      "part": "III",
+      "after": 36,
+      "art": "17_acrobat",
+      "caption": "Sergey juggles a bottle, candles and an umbrella, and sends the audience two kisses.",
+      "caption_ru": "Сергей жонглирует бутылкой, свечами и зонтом и посылает публике два поцелуя."
+    },
+    {
+      "part": "III",
+      "after": 42,
+      "art": "18_arto_tricks",
+      "caption": "Arto stands on his hind legs and dances for Grandfather's whip.",
+      "caption_ru": "Арто встаёт на задние лапы и танцует перед дедушкиным хлыстом."
+    },
+    {
+      "part": "III",
+      "after": 47,
+      "art": "19_wants_dog",
+      "caption": "“I want the dog! Trilly wants the do-o-og!”",
+      "caption_ru": "«Хочу собаку! Трилли хочет соба-аку!»"
+    },
+    {
+      "part": "III",
+      "after": 62,
+      "art": "21_not_for_sale",
+      "caption": "“I do not trade in dogs, madam.”",
+      "caption_ru": "«Собаками, барыня, не торгую»."
+    },
+    {
+      "part": "III",
+      "after": 71,
+      "art": "23_chased_out",
+      "caption": "Out through the garden, with the yard-keeper walking behind.",
+      "caption_ru": "Прочь по саду, а сзади шагает дворник."
+    },
+    {
+      "part": "III",
+      "after": 78,
+      "art": "25_shore",
+      "caption": "A quiet pebble beach, dolphins far out, and little boats on the horizon.",
+      "caption_ru": "Тихий галечный берег, вдали дельфины и лодки на горизонте."
+    },
+    {
+      "part": "III",
+      "after": 87,
+      "art": "26_swim",
+      "caption": "Sergey turns somersaults in the sea; Arto does not like the salty water.",
+      "caption_ru": "Сергей кувыркается в море; Арто не любит солёную воду."
+    },
+    {
+      "part": "III",
+      "after": 92,
+      "art": "27_arto_shakes",
+      "caption": "The wet poodle shakes himself, and everyone gets sprinkled.",
+      "caption_ru": "Мокрый пудель отряхивается, и брызги летят на всех."
+    },
+    {
+      "part": "IV",
+      "after": 8,
+      "art": "29_shore_talk",
+      "caption": "The yard-keeper sits down on the stones and talks and talks.",
+      "caption_ru": "Дворник присел на камни рядом со стариком и всё говорит и говорит."
+    },
+    {
+      "part": "IV",
+      "after": 15,
+      "art": "30_sausage",
+      "caption": "A piece of sausage flies through the air, and Arto catches it.",
+      "caption_ru": "Кусок колбасы летит по воздуху, и Арто ловит его."
+    },
+    {
+      "part": "IV",
+      "after": 32,
+      "art": "32_yk_thinks",
+      "caption": "Back up the road; far below, the yard-keeper scratches his head.",
+      "caption_ru": "Обратно по дороге; далеко внизу дворник чешет затылок."
+    },
+    {
+      "part": "V",
+      "after": 8,
+      "art": "34_nap",
+      "caption": "Grandfather dreams of a circus, and Arto slips quietly away.",
+      "caption_ru": "Дедушке снится цирк, а Арто тихонько уходит."
+    },
+    {
+      "part": "V",
+      "after": 15,
+      "art": "35_search",
+      "caption": "Sergey whistles and calls, but the white road is empty.",
+      "caption_ru": "Сергей свистит и зовёт, но белая дорога пуста."
+    },
+    {
+      "part": "V",
+      "after": 27,
+      "art": "36_sausage_clue",
+      "caption": "In the dust lie an end of sausage and a trail of paw prints.",
+      "caption_ru": "В пыли лежат кусок колбасы и цепочка собачьих следов."
+    },
+    {
+      "part": "V",
+      "after": 40,
+      "art": "37_passport",
+      "caption": "Grandfather's secret: his passport belongs to somebody else.",
+      "caption_ru": "Дедушкин секрет: паспорт у него чужой."
+    },
+    {
+      "part": "V",
+      "after": 49,
+      "art": "38_gate_dusk",
+      "caption": "At dusk the gate of “Friendship” is shut tight.",
+      "caption_ru": "В сумерках ворота «Дружбы» крепко заперты."
+    },
+    {
+      "part": "VI",
+      "after": 6,
+      "art": "40_night_road",
+      "caption": "A silver night: the moon, the sea, Mount Ai-Petri, and a little bird that says “I'm sleeping”.",
+      "caption_ru": "Серебряная ночь: луна, море, гора Ай-Петри и птичка, которая твердит «Сплю»."
+    },
+    {
+      "part": "VI",
+      "after": 12,
+      "art": "42_climb",
+      "caption": "Sergey hangs from the stone arch, feeling for a foothold.",
+      "caption_ru": "Сергей повис на каменной арке и ищет ногой опору."
+    },
+    {
+      "part": "VI",
+      "after": 16,
+      "art": "43_night_garden",
+      "caption": "The garden at night, fairy-tale beautiful.",
+      "caption_ru": "Сад ночью, сказочно красивый."
+    },
+    {
+      "part": "VI",
+      "after": 24,
+      "art": "45_cellar",
+      "caption": "A white nose and a paw peep out of the cellar vent.",
+      "caption_ru": "Из подвальной отдушины выглядывают белый нос и лапа."
+    },
+    {
+      "part": "VI",
+      "after": 30,
+      "art": "46_arto_out",
+      "caption": "Arto leaps out like a white bouncing ball, with a bit of rope on his neck.",
+      "caption_ru": "Арто выскакивает белым прыгающим комком, с обрывком верёвки на шее."
+    },
+    {
+      "part": "VI",
+      "after": 34,
+      "art": "47_run",
+      "caption": "Along the narrow lane between the wall and the cypresses.",
+      "caption_ru": "По узкому проходу между стеной и кипарисами."
+    },
+    {
+      "part": "VI",
+      "after": 36,
+      "art": "49_wall",
+      "caption": "Over the low wall: first Arto, then Sergey.",
+      "caption_ru": "Через низкую стену: сначала Арто, потом Сергей."
+    },
+    {
+      "part": "VI",
+      "after": 39,
+      "art": "51_spring_drink",
+      "caption": "At the spring the boy and the dog drink side by side.",
+      "caption_ru": "У источника мальчик и собака пьют рядом."
+    },
+    {
+      "part": "VI",
+      "after": 42,
+      "art": "52_reunion",
+      "caption": "Arto finds Grandfather and licks his cheeks, his eyes, his nose.",
+      "caption_ru": "Арто находит дедушку и лижет ему щёки, глаза и нос."
+    }
+  ],
+  "glossary": [
+    [
+      "Arto",
+      "the name of the white poodle. A poodle is a curly-haired dog that is easy to teach; this one is clipped to look like a little lion, with a fluffy mane and shaved legs."
+    ],
+    [
+      "Sergey and Seryozha",
+      "Seryozha is the affectionate, everyday form of Sergey, the way Grandfather talks to the boy."
+    ],
+    [
+      "barrel organ",
+      "a music box on a strap: you turn a handle and a little drum with pins plays the tune through pipes. Wandering musicians, the organ-grinders, carried one from town to town and played for coins."
+    ],
+    [
+      "Crimea",
+      "a peninsula in the Black Sea with warm summers, mountains and the sea. Rich families built their summer villas (“dachas”) along the southern shore. Miskhor and Alupka are small places there, and Ai-Petri is the mountain with two jagged peaks."
+    ],
+    [
+      "kopeck and rouble",
+      "Russian money of the time. A rouble is a hundred kopecks. Seven kopecks bought a little bread; Grandfather's three hundred roubles would have been a fortune."
+    ],
+    [
+      "villa",
+      "a big summer house with a garden. The villa in this story is called “Friendship”, which is why Grandfather thinks it will bring luck."
+    ],
+    [
+      "cypress",
+      "a tall, thin, dark-green evergreen tree that grows by the Mediterranean and Black Seas. In the evening the cypresses look like long green candles."
+    ],
+    [
+      "yard-keeper",
+      "a man who looks after a big house and its yard, opens the gates and keeps order. In Russian he is called a “dvornik”."
+    ],
+    [
+      "passport",
+      "in old Russia a paper that said who a person was and where he lived. Without it the police could send a wanderer away, so Grandfather is afraid to go to them. His own passport was lost, and the one he carries belongs to another man."
+    ],
+    [
+      "magistrate",
+      "a judge for small, everyday quarrels. Sergey wants to take the stolen dog case to him."
+    ],
+    [
+      "coffee house",
+      "a simple Turkish inn where travellers could drink coffee and sleep on benches for a few coins. This one is called “Yildiz”, which means “star”."
+    ]
+  ],
+  "thumb_art": "03_trio",
+  "thumb_position": "50% 62%",
+  "thumb_sub": "A STORY FOR CHILDREN<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#cfeaff",
+    "#fff0d0"
+  ],
+  "kids": true,
+  "summary": "Old Grandfather, young Sergey and a white poodle called Arto wander along the Crimean coast, giving little shows for a few coins. When a rich, spoiled boy at a grand villa demands the dog, the old man answers that a friend is not for sale. A warm, funny, exciting story by Alexander Kuprin, for children and for listening together.",
+  "site_description": "Along the sunny shore of Crimea walk three wandering players: old Grandfather Lodyzhkin with his wheezing barrel organ, twelve-year-old Sergey the acrobat, and Arto, a white poodle clipped like a lion. At the Villa Friendship a spoiled boy screams for the dog, and the rich family offers money; but Grandfather will not sell his friend. Then the dog disappears, and Sergey climbs a high iron gate in the dark to bring him back. Alexander Kuprin's much-loved story of 1904, for children and for listening together, in a full-cast English audiobook with a free illustrated PDF.",
+  "tags": [
+    "Kuprin",
+    "Alexander Kuprin",
+    "White Poodle",
+    "Belyi pudel",
+    "dog story",
+    "story for kids",
+    "bedtime story",
+    "children's audiobook",
+    "audiobook",
+    "full cast audiobook",
+    "Crimea",
+    "friendship",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#kidsstory #bedtimestory #audiobook #Kuprin #dogs #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "text_note": "",
+  "ru": {
+    "title": "Белый пудель",
+    "author": "Александр Куприн",
+    "names": {
+      "I": "Бродячая труппа",
+      "II": "Жаркий день у моря",
+      "III": "Дача «Дружба»",
+      "IV": "Не всё продаётся",
+      "V": "Арто пропал",
+      "VI": "Ночью в саду"
+    },
+    "note": "Рассказ Александра Куприна (1904) в издании для чтения вслух, с иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org, страница «Белый пудель (Куприн)», издание «Библиотека мировой литературы для детей», т. 14 (Москва, Детская литература, 1983), современная орфография.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст рассказа находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "По солнечному берегу Крыма идут бродячие артисты: старый шарманщик Лодыжкин, двенадцатилетний акробат Сергей и белый пудель Арто. На даче «Дружба» капризный мальчик требует собаку, и богатая семья предлагает деньги, но дедушка не продаёт друга. А потом Арто пропадает, и ночью Сергей перелезает через высокие ворота, чтобы вернуть его. Рассказ Александра Куприна (1904), чтобы слушать вместе с детьми.",
+    "hashtags": "#рассказдлядетей #аудиокнига #длядетей #БелыйПудель #Куприн #русскаялитература",
+    "thumb_sub": "РАССКАЗ ДЛЯ ДЕТЕЙ<br>АУДИОКНИГА",
+    "tags": [
+      "Куприн",
+      "Александр Куприн",
+      "Белый пудель",
+      "рассказы Куприна",
+      "рассказ для детей",
+      "рассказ о собаке",
+      "аудиокнига для детей",
+      "аудиорассказ",
+      "слушать рассказ",
+      "дружба",
+      "Крым",
+      "русская литература"
+    ]
+  },
+  "shot_seconds": 12
+}
