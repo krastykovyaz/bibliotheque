@@ -1,0 +1,44 @@
+#!/bin/bash
+# Runs on the main server after bibliotheque-process-incoming uploaded a video (installed as /usr/local/bin/bibliotheque-link-uploaded).
+#   bibliotheque-link-uploaded <slug> <result file>
+# If the book is already on the site and its video link for that language is still a PLACEHOLDER, it writes the new
+# YouTube link into data/books.json, builds the site, pushes the commit and replaces the live site.
+# The video is private at this point, so the page keeps showing "video coming soon" until it is set to Public.
+# Series (slug ending in -epN) and books that are not on the site yet are left alone (logged).
+# Needs: deploy key /root/.ssh/bibliotheque_deploy (write access to this one repository only).
+slug="$1"; res="$2"
+LOG=/var/log/bibliotheque-upload.log
+log() { echo "$(date -Is) link $slug: $*" >> "$LOG"; }
+exec 9>/run/bibliotheque-link.lock; flock 9
+case "$slug" in *-ep[0-9]*) log "series part, not linked automatically"; exit 0;; esac
+export PATH=/opt/node/bin:$PATH
+export GIT_SSH_COMMAND="ssh -i /root/.ssh/bibliotheque_deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o BatchMode=yes"
+TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
+git clone -q git@github.com:krastykovyaz/bibliotheque.git "$TMP/src" 2>>"$LOG" || { log "clone failed"; exit 1; }
+cd "$TMP/src" || exit 1
+python3 - "$slug" "$res" <<'PY' >> "$LOG" 2>&1
+import json, re, sys
+slug, res = sys.argv[1:3]
+txt = open(res, encoding="utf-8", errors="replace").read()
+vid = re.search(r"Video id: (\S+)", txt); title = re.search(r"^Title:\s*(.*)$", txt, re.M)
+if not vid or not title: print("no video id or title in result"); sys.exit(2)
+lang = "ru" if re.search("[А-Яа-яЁё]", title.group(1)) else "en"
+d = json.load(open("data/books.json", encoding="utf-8"))
+b = next((x for x in d if x["id"] == slug), None)
+if not b or lang not in b["languages"]: print(f"{slug}/{lang} is not on the site yet, nothing linked"); sys.exit(3)
+l = b["languages"][lang]
+if "PLACEHOLDER" not in l.get("youtube", ""): print(f"{slug}/{lang} already has a video link, nothing changed"); sys.exit(3)
+l["youtube"] = "https://www.youtube.com/watch?v=" + vid.group(1)
+open("data/books.json", "w", encoding="utf-8").write(json.dumps(d, indent=2, ensure_ascii=False) + "\n")
+print(f"{slug}/{lang} linked to {vid.group(1)}")
+PY
+rc=$?; [ $rc -eq 0 ] || exit 0
+git -c user.name=krastykovyaz -c user.email=krastykovyaz@users.noreply.github.com commit -qam "$slug: video link (private upload, linked automatically)" || exit 1
+# build with a memory cap so a failed build can never take the live site down
+if ! systemd-run --quiet --wait --collect -p MemoryMax=650M -p WorkingDirectory="$TMP/src" -E PATH="$PATH" -E SITE_URL=https://biblio.unilu.space \
+     /bin/bash -c 'npm ci --no-audit --no-fund >/dev/null 2>&1 && npm run build >/dev/null 2>&1'; then log "build failed, nothing pushed"; exit 1; fi
+git pull --rebase -q 2>>"$LOG" && git push -q 2>>"$LOG" || { log "push failed"; exit 1; }
+rm -rf /opt/bibliotheque/dist.new && cp -a dist /opt/bibliotheque/dist.new \
+  && git -C /opt/bibliotheque pull --ff-only -q \
+  && cd /opt/bibliotheque && rm -rf dist.old && mv dist dist.old && mv dist.new dist && systemctl restart bibliotheque && rm -rf dist.old \
+  && log "linked, pushed, site rebuilt" || log "site swap failed"
