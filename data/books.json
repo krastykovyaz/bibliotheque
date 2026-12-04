@@ -730,5 +730,37 @@
       }
     },
     "kids": true
+  },
+  {
+    "id": "white-poodle",
+    "author": {
+      "en": "Alexander Kuprin",
+      "ru": "Александр Куприн"
+    },
+    "year": 1904,
+    "cover": "/covers/white-poodle.webp",
+    "languages": {
+      "en": {
+        "title": "White Poodle",
+        "description": "Along the sunny shore of Crimea walk three wandering players: old Grandfather Lodyzhkin with his wheezing barrel organ, twelve-year-old Sergey the acrobat, and Arto, a white poodle clipped like a lion. At the Villa Friendship a spoiled boy screams for the dog, and the rich family offers money; but Grandfather will not sell his friend. Then the dog disappears, and Sergey climbs a high iron gate in the dark to bring him back. Alexander Kuprin's much-loved story of 1904, for children and for listening together, in a full-cast English audiobook with a free illustrated PDF.",
+        "youtube": "https://www.youtube.com/watch?v=lRBFH4IX3nE",
+        "pdf": "/pdf/white-poodle-en.pdf",
+        "text": "texts/white-poodle-en.txt",
+        "parts": [
+          {
+            "title": "Part 1: The Troupe and the Spoiled Boy",
+            "youtube": "https://www.youtube.com/watch?v=lRBFH4IX3nE"
+          },
+          {
+            "title": "Part 2: The Stolen Dog and the Night Rescue",
+            "youtube": "https://www.youtube.com/watch?v=Zcp7HZlEx24"
+          }
+        ],
+        "booklet": "/pdf/white-poodle-en-booklet.pdf",
+        "bookletDuplex": "/pdf/white-poodle-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/white-poodle-en-a4.pdf"
+      }
+    },
+    "kids": true
   }
 ]
