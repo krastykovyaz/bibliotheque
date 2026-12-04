@@ -12,7 +12,7 @@ say() { echo "[$(date +%H:%M:%S)] $*"; }
 fail() { say "STOPPED: $*"; echo "$*" > CHAIN_FAILED; exit 1; }
 rm -f CHAIN_FAILED
 say "waiting for the other books' chains and jobs to finish"
-while pgrep -f '^(/bin/)?bash (\./|\.\./pipeline/)?chain_(split_on_server|on_server|ru)\.sh|^flock .*chain_ru\.sh|python[0-9.]* .*(make_audio_kokoro|make_audio_gemini|make_video)\.py'  > /dev/null; do sleep 120; done
+while pgrep -f '^(/bin/)?bash (\./|\.\./pipeline/)?chain_(split_on_server|on_server|ru)\.sh|^flock .*chain_ru\.sh|python[0-9.]* .*(make_audio_kokoro|make_video)\.py'  > /dev/null; do sleep 120; done
 say "no other job is running; waiting for 8 GB of free disk if needed"
 while [ "$(df --output=avail -BG ~ | tail -1 | tr -dc 0-9)" -lt 8 ]; do sleep 600; done   # a 12-minute video needs about 3 GB (the disk was nearly full on 2026-12-04)
 say "starting"
