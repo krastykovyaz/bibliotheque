@@ -759,8 +759,19 @@
         "booklet": "/pdf/white-poodle-en-booklet.pdf",
         "bookletDuplex": "/pdf/white-poodle-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/white-poodle-en-a4.pdf"
+      },
+      "ru": {
+        "title": "Белый пудель",
+        "description": "По солнечному берегу Крыма идут бродячие артисты: старый шарманщик Лодыжкин, двенадцатилетний акробат Сергей и белый пудель Арто. На даче «Дружба» капризный мальчик требует собаку, и богатая семья предлагает деньги, но дедушка не продаёт друга. А потом Арто пропадает, и ночью Сергей перелезает через высокие ворота, чтобы вернуть его. Рассказ Александра Куприна (1904), чтобы слушать вместе с детьми.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/white-poodle-ru.pdf",
+        "text": "texts/white-poodle-ru.txt",
+        "booklet": "/pdf/white-poodle-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/white-poodle-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/white-poodle-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/white-poodle-ru.webp"
   }
 ]
