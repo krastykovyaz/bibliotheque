@@ -1,0 +1,545 @@
+{
+  "slug": "the-frog-traveller",
+  "prefix": "The_Frog_Traveller",
+  "lang": "en",
+  "title": "The Frog Traveller",
+  "author": "Vsevolod Garshin",
+  "author_ru": "Всеволод Гаршин",
+  "year": 1887,
+  "title_original": "Лягушка-путешественница",
+  "publication_note": "a tale for children, 1887",
+  "source_note": "Text from ru.wikisource.org, page «Лягушка-путешественница (Гаршин)» (the source named there: Maxim Moshkov's library, az.lib.ru; first printed in the magazine «Rodnik», 1887).",
+  "translated_from": "the Russian original",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV"
+  ],
+  "names": {
+    "I": "Rain in the Marsh",
+    "II": "The Frog's Clever Idea",
+    "III": "Over the Villages",
+    "IV": "“It Is I!”"
+  },
+  "art": {
+    "I": "01_marsh",
+    "II": "05_asks",
+    "III": "10_proud",
+    "IV": "14_fall"
+  },
+  "art_alt": {
+    "01_marsh": "A quiet autumn marsh in light rain: reeds and round lily pads, a few small green frogs sitting among them, and one plump frog on a flat old snag with her eyes shut, enjoying the drizzle",
+    "02_snag": "Close to the old snag: the frog sits on its branch with raindrops sliding down her shiny green back, eyes half closed and a happy little smile, lily pads and reeds around her",
+    "03_ducks_sky": "High in a pale autumn sky a flock of round brown-and-green ducks flies in a V, wings up and down, with little whooshing lines behind them, above the golden fields",
+    "04_ducks_land": "The ducks have landed in the marsh and gather around the snag, quacking together; the frog peeks out from behind the snag with only her round eyes above the water, curious",
+    "05_asks": "The frog climbs onto the snag and asks politely; the ducks, big and fluffy, crowd round her in a ring, flapping their wings and shouting happily about the warm south",
+    "06_south": "In a big round dream-bubble the warm south: palm trees, a sunny blue marsh full of fat worms and clouds of tiny midges, while the frog on the snag listens with shining eyes and a fat duck explains",
+    "07_thinking": "The clever frog has dived and buried herself in the soft mud at the bottom of the marsh to think: only her eyes and a thought-bubble with a bright light-bulb and a stick show, and the ducks wait up above",
+    "08_idea": "The frog bursts out of the water, her face shining with joy: she has an idea! Two ducks hold a little stick in their beaks to show how she will hang on in the middle, and all the other ducks cheer",
+    "09_flight": "Up in the high blue sky two ducks carry a little stick in their beaks, and in the middle, hanging on by her mouth, the frog travels along with her eyes wide and her legs dangling, while the whole flock flies behind and golden fields and rivers unroll far below",
+    "10_proud": "The frog hangs on the stick with her jaws tightly shut and a very proud look in her eyes, while the ducks all around her wink and say she is the cleverest frog; golden clouds float by",
+    "11_villages": "The ducks fly over harvested fields, yellow woods and a village full of haystacks; far below, people with flails thresh rye on a threshing floor, and the frog, now hanging head first, looks down in wonder",
+    "12_low": "The ducks have come down lower: over a village street children run along and point up at the funny sight of a frog carried by ducks, with their arms out and wide-open mouths, while hens and a dog look up too",
+    "13_grownups": "In another village grown-ups in kerchiefs and caps stand at their gates with hands to their eyes, all pointing up in amazement at the ducks and the frog, a woman with a basket and an old man with a long beard among them",
+    "14_fall": "The frog has opened her mouth to shout and slips off the stick, tumbling head over heels through the air with her four legs kicking; a duck swoops to catch her but misses, and the village below looks tiny",
+    "15_pond": "Splash! The frog lands in a muddy village pond with a big round splash of water; she bobs up with her mouth open and shouts, while reeds sway and the village houses stand at the edge",
+    "16_tale": "On the bank of the pond the village frogs sit in a ring with wide, wondering eyes; the proud frog stands in the middle with her chest puffed out, and in a bubble she tells them of ducks, the warm south and a flight over fields",
+    "17_ducks_go": "At sunset the frog sits alone on the bank of the village pond, looking up with a little hopeful smile at a flock of ducks, tiny against the golden sky, flying on to the south and not coming back"
+  },
+  "focus": {
+    "01_marsh": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.3,
+        0.72
+      ],
+      [
+        0.72,
+        0.55
+      ]
+    ],
+    "02_snag": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.35,
+        0.7
+      ],
+      [
+        0.68,
+        0.35
+      ]
+    ],
+    "03_ducks_sky": [
+      [
+        0.4,
+        0.35
+      ],
+      [
+        0.7,
+        0.4
+      ],
+      [
+        0.2,
+        0.55
+      ]
+    ],
+    "04_ducks_land": [
+      [
+        0.65,
+        0.55
+      ],
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.88,
+        0.7
+      ]
+    ],
+    "05_asks": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.78,
+        0.6
+      ]
+    ],
+    "06_south": [
+      [
+        0.28,
+        0.35
+      ],
+      [
+        0.7,
+        0.6
+      ],
+      [
+        0.5,
+        0.75
+      ]
+    ],
+    "07_thinking": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.25,
+        0.35
+      ],
+      [
+        0.78,
+        0.3
+      ]
+    ],
+    "08_idea": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.78,
+        0.55
+      ]
+    ],
+    "09_flight": [
+      [
+        0.45,
+        0.4
+      ],
+      [
+        0.25,
+        0.5
+      ],
+      [
+        0.78,
+        0.35
+      ]
+    ],
+    "10_proud": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.2,
+        0.5
+      ],
+      [
+        0.82,
+        0.5
+      ]
+    ],
+    "11_villages": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.62,
+        0.45
+      ],
+      [
+        0.85,
+        0.65
+      ]
+    ],
+    "12_low": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.2,
+        0.75
+      ],
+      [
+        0.82,
+        0.72
+      ]
+    ],
+    "13_grownups": [
+      [
+        0.55,
+        0.55
+      ],
+      [
+        0.18,
+        0.7
+      ],
+      [
+        0.85,
+        0.7
+      ]
+    ],
+    "14_fall": [
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.25,
+        0.3
+      ],
+      [
+        0.7,
+        0.75
+      ]
+    ],
+    "15_pond": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.22,
+        0.7
+      ],
+      [
+        0.8,
+        0.55
+      ]
+    ],
+    "16_tale": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.7
+      ],
+      [
+        0.82,
+        0.4
+      ]
+    ],
+    "17_ducks_go": [
+      [
+        0.7,
+        0.3
+      ],
+      [
+        0.35,
+        0.72
+      ],
+      [
+        0.55,
+        0.55
+      ]
+    ]
+  },
+  "fx": {
+    "01_marsh": "rain",
+    "02_snag": "rain",
+    "03_ducks_sky": "leaves",
+    "09_flight": "leaves",
+    "10_proud": "leaves",
+    "11_villages": "leaves",
+    "12_low": "leaves",
+    "13_grownups": "leaves",
+    "14_fall": "leaves",
+    "15_pond": "leaves",
+    "17_ducks_go": "leaves"
+  },
+  "scenes": [
+    {
+      "id": 2,
+      "art": "01_marsh"
+    },
+    {
+      "id": 3,
+      "art": "02_snag"
+    },
+    {
+      "id": 8,
+      "art": "03_ducks_sky"
+    },
+    {
+      "id": 9,
+      "art": "04_ducks_land"
+    },
+    {
+      "id": 17,
+      "art": "05_asks"
+    },
+    {
+      "id": 23,
+      "art": "06_south"
+    },
+    {
+      "id": 40,
+      "art": "07_thinking"
+    },
+    {
+      "id": 41,
+      "art": "08_idea"
+    },
+    {
+      "id": 44,
+      "art": "09_flight"
+    },
+    {
+      "id": 47,
+      "art": "10_proud"
+    },
+    {
+      "id": 53,
+      "art": "11_villages"
+    },
+    {
+      "id": 58,
+      "art": "12_low"
+    },
+    {
+      "id": 63,
+      "art": "13_grownups"
+    },
+    {
+      "id": 72,
+      "art": "14_fall"
+    },
+    {
+      "id": 75,
+      "art": "15_pond"
+    },
+    {
+      "id": 78,
+      "art": "16_tale"
+    },
+    {
+      "id": 82,
+      "art": "17_ducks_go"
+    }
+  ],
+  "figures": [
+    {
+      "part": "I",
+      "after": 4,
+      "art": "02_snag",
+      "caption": "The frog sits on the old snag and enjoys the warm drizzle.",
+      "caption_ru": "Лягушка сидит на коряге и наслаждается тёплым дождиком."
+    },
+    {
+      "part": "I",
+      "after": 7,
+      "art": "04_ducks_land",
+      "caption": "The ducks come down in the marsh, and the frog peeks out.",
+      "caption_ru": "Утки спустились в болото, а лягушка выглядывает."
+    },
+    {
+      "part": "II",
+      "after": 5,
+      "art": "06_south",
+      "caption": "“And are there plenty of midges and gnats there?”",
+      "caption_ru": "«А много ли там мошек и комаров?»"
+    },
+    {
+      "part": "II",
+      "after": 13,
+      "art": "07_thinking",
+      "caption": "Under the water the frog thinks for five minutes.",
+      "caption_ru": "Под водой лягушка думает пять минут."
+    },
+    {
+      "part": "II",
+      "after": 15,
+      "art": "09_flight",
+      "caption": "Two ducks carry the stick, and the frog hangs on in the middle.",
+      "caption_ru": "Две утки несут прутик, а лягушка висит посередине."
+    },
+    {
+      "part": "III",
+      "after": 4,
+      "art": "11_villages",
+      "caption": "Over the reaped fields and the villages full of haystacks.",
+      "caption_ru": "Над сжатыми полями и деревнями со скирдами."
+    },
+    {
+      "part": "III",
+      "after": 7,
+      "art": "12_low",
+      "caption": "“Look, look! Ducks are carrying a frog!”",
+      "caption_ru": "«Смотрите, смотрите! Утки лягушку несут!»"
+    },
+    {
+      "part": "III",
+      "after": 9,
+      "art": "13_grownups",
+      "caption": "“What a wonder!” cry the grown-ups.",
+      "caption_ru": "«Вот чудо-то!» — кричат взрослые."
+    },
+    {
+      "part": "IV",
+      "after": 4,
+      "art": "15_pond",
+      "caption": "Splash! The frog lands in the muddy village pond.",
+      "caption_ru": "Бултых! Лягушка упала в грязный деревенский пруд."
+    },
+    {
+      "part": "IV",
+      "after": 6,
+      "art": "16_tale",
+      "caption": "She tells the village frogs her wonderful story.",
+      "caption_ru": "Она рассказывает деревенским лягушкам свою чудную историю."
+    },
+    {
+      "part": "IV",
+      "after": 8,
+      "art": "17_ducks_go",
+      "caption": "The ducks never came back.",
+      "caption_ru": "Но утки уж никогда не вернулись."
+    }
+  ],
+  "glossary": [
+    [
+      "snag",
+      "an old tree trunk or a big branch that sticks up out of the water of a pond or a marsh."
+    ],
+    [
+      "marsh",
+      "a wet, soft place full of reeds, where frogs, ducks and midges like to live."
+    ],
+    [
+      "the South",
+      "the warm lands far away where many birds spend the winter, because the north gets too cold for them."
+    ],
+    [
+      "verst",
+      "an old Russian measure of distance, a little more than a kilometre: three thousand versts is a very long journey, about two thousand miles."
+    ],
+    [
+      "flail",
+      "a wooden tool, a stick that swings on a short rope, with which villagers beat the ears of grain to get the seeds out. This work is called threshing."
+    ],
+    [
+      "haystack",
+      "a big, round heap of hay or of sheaves of grain, piled up in the field after the harvest."
+    ],
+    [
+      "paper puppet",
+      "a toy made of paper with a string, whose arms and legs jump about when you pull it. That is how the frog dangles."
+    ],
+    [
+      "Ladies Ducks",
+      "a very polite way of speaking: the frog is being careful with the big strangers."
+    ]
+  ],
+  "thumb_art": "09_flight",
+  "thumb_position": "60% 40%",
+  "thumb_sub": "A TALE FOR CHILDREN<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#bfe4f6",
+    "#fff2d6"
+  ],
+  "kids": true,
+  "summary": "A clever, boastful little frog wants to fly south with the ducks, and she thinks of a splendid way: she will hang on to a stick that two ducks carry. But what happens when she cannot keep her wonderful secret? A gentle, funny tale by Vsevolod Garshin, for children and for listening together.",
+  "site_description": "On a rainy autumn day a flock of ducks lands in a marsh, and a little frog hears about the warm South. She wants to go too, but she has no wings. After five minutes of thinking in the mud she has a splendid idea: two ducks will carry a stick in their beaks, and she will hang on to the middle. All she must do is keep her mouth shut. Vsevolod Garshin's funny and warm tale of 1887, for children and for listening together, in a full-cast English audiobook with a free illustrated PDF.",
+  "tags": [
+    "Garshin",
+    "Vsevolod Garshin",
+    "The Frog Traveller",
+    "The Frog and the Ducks",
+    "fairy tale",
+    "bedtime story",
+    "story for kids",
+    "children's audiobook",
+    "audiobook",
+    "full cast audiobook",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#kidsstory #bedtimestory #audiobook #Garshin #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "text_note": "",
+  "ru": {
+    "title": "Лягушка-путешественница",
+    "author": "Всеволод Гаршин",
+    "names": {
+      "I": "Дождь в болоте",
+      "II": "Хитрая выдумка",
+      "III": "Над деревнями",
+      "IV": "«Это я!»"
+    },
+    "note": "Сказка Всеволода Гаршина (1887) в издании для чтения вслух, с иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org, страница «Лягушка-путешественница (Гаршин)»; источник, указанный на странице: Библиотека Максима Мошкова (az.lib.ru); впервые — в журнале «Родник», 1887.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст сказки находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Дождливым осенним днём на болото садится стая уток, и лягушка-квакушка узнаёт про тёплый юг. Крыльев у неё нет, но, подумав пять минут в иле, она придумывает превосходный способ: две утки понесут в клювах прутик, а она прицепится посередине. Нужно только молчать. Весёлая и тёплая сказка Всеволода Гаршина (1887), чтобы слушать вместе с детьми.",
+    "hashtags": "#сказкадлядетей #аудиокнига #длядетей #Гаршин #лягушкапутешественница #русскаялитература",
+    "thumb_sub": "СКАЗКА ДЛЯ ДЕТЕЙ<br>АУДИОКНИГА",
+    "tags": [
+      "Гаршин",
+      "Всеволод Гаршин",
+      "Лягушка-путешественница",
+      "сказки Гаршина",
+      "сказка для детей",
+      "аудиосказка",
+      "аудиокнига для детей",
+      "слушать сказку",
+      "лягушка и утки",
+      "русская литература"
+    ]
+  },
+  "shot_seconds": 12
+}
