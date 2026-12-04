@@ -825,8 +825,19 @@
         "booklet": "/pdf/ushinsky-stories-en-booklet.pdf",
         "bookletDuplex": "/pdf/ushinsky-stories-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/ushinsky-stories-en-a4.pdf"
+      },
+      "ru": {
+        "title": "Рассказы Ушинского",
+        "description": "Двадцать четыре коротких рассказа и басни Константина Ушинского для самых маленьких: хитрый кот Васька, петушок, который мирит семью, лиса и журавль, хвастливый гусь, пчёлки в поисках первого цветка, рубашка, которая выросла в поле, и верный конь, позвонивший в вечевой колокол. Добрые, весёлые, чтобы слушать вместе с детьми.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/ushinsky-stories-ru.pdf",
+        "text": "texts/ushinsky-stories-ru.txt",
+        "booklet": "/pdf/ushinsky-stories-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/ushinsky-stories-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/ushinsky-stories-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/ushinsky-stories-ru.webp"
   }
 ]
