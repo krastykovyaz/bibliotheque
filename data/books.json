@@ -806,5 +806,27 @@
     },
     "kids": true,
     "coverRu": "/covers/the-frog-traveller-ru.webp"
+  },
+  {
+    "id": "ushinsky-stories",
+    "author": {
+      "en": "Konstantin Ushinsky",
+      "ru": "Константин Ушинский"
+    },
+    "year": 1864,
+    "cover": "/covers/ushinsky-stories.webp",
+    "languages": {
+      "en": {
+        "title": "The Stories of Ushinsky",
+        "description": "Twenty-four short tales and fables by Konstantin Ushinsky (1823-1871), the teacher who wrote the first Russian readers for children, told in a full-cast English audiobook with a free illustrated PDF. In the farmyard we meet Vaska the cat, Peter the rooster and a hen who hatches a duckling; in the tales and fables a fox invites a crane to dinner and a turnip will not come out of the ground; through the year the bees look for the first flower and Tanya learns how a shirt grows in a field; and in the last part we hear about the Wind and the Sun, the two ploughs, the children in the grove, and the blind horse Catch-the-Wind who rang the town bell. For children and for listening together.",
+        "youtube": "https://www.youtube.com/watch?v=IbAe5cufR8c",
+        "pdf": "/pdf/ushinsky-stories-en.pdf",
+        "text": "texts/ushinsky-stories-en.txt",
+        "booklet": "/pdf/ushinsky-stories-en-booklet.pdf",
+        "bookletDuplex": "/pdf/ushinsky-stories-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/ushinsky-stories-en-a4.pdf"
+      }
+    },
+    "kids": true
   }
 ]
