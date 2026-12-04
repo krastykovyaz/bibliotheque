@@ -792,8 +792,19 @@
         "booklet": "/pdf/the-frog-traveller-en-booklet.pdf",
         "bookletDuplex": "/pdf/the-frog-traveller-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/the-frog-traveller-en-a4.pdf"
+      },
+      "ru": {
+        "title": "Лягушка-путешественница",
+        "description": "Дождливым осенним днём на болото садится стая уток, и лягушка-квакушка узнаёт про тёплый юг. Крыльев у неё нет, но, подумав пять минут в иле, она придумывает превосходный способ: две утки понесут в клювах прутик, а она прицепится посередине. Нужно только молчать. Весёлая и тёплая сказка Всеволода Гаршина (1887), чтобы слушать вместе с детьми.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/the-frog-traveller-ru.pdf",
+        "text": "texts/the-frog-traveller-ru.txt",
+        "booklet": "/pdf/the-frog-traveller-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/the-frog-traveller-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/the-frog-traveller-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/the-frog-traveller-ru.webp"
   }
 ]
