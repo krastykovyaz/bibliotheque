@@ -1,0 +1,747 @@
+{
+  "slug": "krylov-fables",
+  "prefix": "Krylov_Fables",
+  "lang": "en",
+  "title": "Fables for Children",
+  "author": "Ivan Krylov",
+  "author_ru": "Иван Крылов",
+  "year": 1809,
+  "title_original": "Басни",
+  "publication_note": "23 fables in verse chosen for small children from Krylov's nine books of fables (1809-1843)",
+  "source_note": "Texts from ru.wikisource.org, pages named «Title (Крылов)» (23 pages), after I. A. Krylov, Works in two volumes (Moscow, Goslitizdat, 1955) and Complete Works (1945-1946, 1946); the spelling of each page is kept as it stands there. The fables «The Dragonfly and the Ant» and «The Wolf and the Crane» go back to Aesop and La Fontaine; Krylov retold them in his own way.",
+  "translated_from": "the Russian original",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV"
+  ],
+  "names": {
+    "I": "Flatterers, Boasters and Sour Grapes",
+    "II": "Work, Friends and Thanks",
+    "III": "The Strong, the Small and the Proud",
+    "IV": "Clever Heads and Simple Ways"
+  },
+  "art": {
+    "I": "01_crow_fox",
+    "II": "07_dragonfly_ant",
+    "III": "12_wolf_lamb",
+    "IV": "18_cat_cook"
+  },
+  "art_alt": {
+    "01_crow_fox": "A friendly fox looks up at a crow on a spruce branch who holds a big piece of cheese in her beak, in a sunny forest clearing",
+    "02_fox_grapes": "A hungry fox stands under a garden trellis and looks up at big purple grapes hanging far above her, and she shrugs with a smile",
+    "03_frog_ox": "On a green meadow a big friendly ox grazes calmly while a small frog puffs herself up and a friend frog watches beside a little pond",
+    "04_monkey_mirror": "A monkey points at her own face in a big golden mirror and tells a kindly bear, who gently smiles, in a cosy room with a window",
+    "05_elephant_pug": "On a sunny town street a gentle grey elephant walks along while a little pug barks at it and a small dog and a crowd of children look on",
+    "06_monkey_glasses": "A monkey in a tree tries on a pair of glasses upside down, sniffs another pair and has more glasses scattered around her",
+    "07_dragonfly_ant": "A little green dragonfly in a warm scarf knocks at the door of a cosy anthill where a friendly ant stands with a lantern, in soft winter snow",
+    "08_quartet": "Under a linden tree a monkey, a donkey, a goat and a bear sit on the grass with fiddles and a double bass, while a nightingale on a branch listens",
+    "09_swan_pike_crab": "A swan flaps up toward the clouds, a crab scuttles backward and a pike pulls toward the pond, while the three of them are harnessed to one little cart",
+    "10_leaves_roots": "A big leafy tree shows the sunny leaves above and, in a cut-away of the ground, the smiling roots that feed it below",
+    "11_pig_oak": "A round pink pig naps and digs under a huge old oak full of acorns, while a raven on a branch calls down to warn her",
+    "12_wolf_lamb": "A white lamb drinks from a clear brook while a grey wolf on the bank talks with him, and the lamb looks up politely",
+    "13_lion_mouse": "A kind golden lion sits by his tree and a tiny mouse on a root politely asks if she may live in the hollow nearby",
+    "14_mouse_rat": "A little mouse runs in with the news to a wise grey rat by a hole in a cosy cellar wall, and they talk it over together",
+    "15_wolf_crane": "A grey wolf sits with his mouth open politely and a tall crane gently reaches in with her long beak to help, in a green wood",
+    "16_siskin_dove": "A small yellow-green siskin looks out of a little net-covered box while a young grey dove stands beside it, chuckling and puffed up with pride",
+    "17_donkey_nightingale": "A nightingale sings on a blossoming branch with golden notes drifting around, while a grey donkey listens with big ears, a shepherd and sheep nearby",
+    "18_cat_cook": "In a cosy kitchen a round cook in a tall white hat wags a spoon at a grey cat, who sits happily with his chicken and listens to the long speech",
+    "19_two_dogs": "A fluffy little white dog sits on a soft cushion in a window and a shaggy yard dog wags his tail outside by the fence, and they chat happily",
+    "20_museum_elephant": "A cheerful man with a magnifying glass studies a tiny ladybird in a museum, while a big kind elephant stands right behind him and he does not notice",
+    "21_casket": "In a cosy room a wise mechanic with big glasses frowns over a pretty wooden casket, while a little girl simply presses the small catch and it opens",
+    "22_two_barrels": "Two friendly barrels travel along a country road, one bumping and clattering in a cloud of dust and the other rolling along quietly, and a passer-by steps aside",
+    "23_kite_butterfly": "A paper kite with a smiling face soars high on its string above a field, and a little butterfly dances freely down below among the flowers"
+  },
+  "focus": {
+    "01_crow_fox": [
+      [
+        0.55,
+        0.3
+      ],
+      [
+        0.35,
+        0.75
+      ],
+      [
+        0.7,
+        0.6
+      ]
+    ],
+    "02_fox_grapes": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.3,
+        0.75
+      ],
+      [
+        0.75,
+        0.5
+      ]
+    ],
+    "03_frog_ox": [
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.28,
+        0.7
+      ],
+      [
+        0.45,
+        0.8
+      ]
+    ],
+    "04_monkey_mirror": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.7,
+        0.6
+      ],
+      [
+        0.3,
+        0.75
+      ]
+    ],
+    "05_elephant_pug": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.2,
+        0.78
+      ],
+      [
+        0.78,
+        0.7
+      ]
+    ],
+    "06_monkey_glasses": [
+      [
+        0.45,
+        0.45
+      ],
+      [
+        0.65,
+        0.75
+      ],
+      [
+        0.3,
+        0.8
+      ]
+    ],
+    "07_dragonfly_ant": [
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.78,
+        0.75
+      ]
+    ],
+    "08_quartet": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.6
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "09_swan_pike_crab": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.3,
+        0.35
+      ],
+      [
+        0.8,
+        0.7
+      ]
+    ],
+    "10_leaves_roots": [
+      [
+        0.5,
+        0.3
+      ],
+      [
+        0.5,
+        0.75
+      ],
+      [
+        0.78,
+        0.55
+      ]
+    ],
+    "11_pig_oak": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.3,
+        0.78
+      ],
+      [
+        0.7,
+        0.3
+      ]
+    ],
+    "12_wolf_lamb": [
+      [
+        0.35,
+        0.65
+      ],
+      [
+        0.7,
+        0.6
+      ],
+      [
+        0.5,
+        0.85
+      ]
+    ],
+    "13_lion_mouse": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.72,
+        0.75
+      ],
+      [
+        0.5,
+        0.35
+      ]
+    ],
+    "14_mouse_rat": [
+      [
+        0.4,
+        0.7
+      ],
+      [
+        0.7,
+        0.7
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "15_wolf_crane": [
+      [
+        0.55,
+        0.45
+      ],
+      [
+        0.25,
+        0.7
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "16_siskin_dove": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.7,
+        0.6
+      ],
+      [
+        0.5,
+        0.85
+      ]
+    ],
+    "17_donkey_nightingale": [
+      [
+        0.35,
+        0.35
+      ],
+      [
+        0.7,
+        0.7
+      ],
+      [
+        0.5,
+        0.8
+      ]
+    ],
+    "18_cat_cook": [
+      [
+        0.7,
+        0.6
+      ],
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.5,
+        0.35
+      ]
+    ],
+    "19_two_dogs": [
+      [
+        0.35,
+        0.45
+      ],
+      [
+        0.7,
+        0.75
+      ],
+      [
+        0.5,
+        0.8
+      ]
+    ],
+    "20_museum_elephant": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.3,
+        0.8
+      ]
+    ],
+    "21_casket": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.72,
+        0.65
+      ],
+      [
+        0.55,
+        0.35
+      ]
+    ],
+    "22_two_barrels": [
+      [
+        0.35,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "23_kite_butterfly": [
+      [
+        0.65,
+        0.25
+      ],
+      [
+        0.35,
+        0.75
+      ],
+      [
+        0.75,
+        0.7
+      ]
+    ]
+  },
+  "fx": {
+    "01_crow_fox": "leaves",
+    "02_fox_grapes": "leaves",
+    "03_frog_ox": "leaves",
+    "04_monkey_mirror": "flicker",
+    "06_monkey_glasses": "leaves",
+    "07_dragonfly_ant": "snow",
+    "08_quartet": "leaves",
+    "10_leaves_roots": "leaves",
+    "11_pig_oak": "leaves",
+    "12_wolf_lamb": "leaves",
+    "13_lion_mouse": "leaves",
+    "14_mouse_rat": "flicker",
+    "15_wolf_crane": "leaves",
+    "16_siskin_dove": "leaves",
+    "17_donkey_nightingale": "leaves",
+    "18_cat_cook": "flicker",
+    "21_casket": "flicker",
+    "23_kite_butterfly": "leaves"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "art": "01_crow_fox"
+    },
+    {
+      "id": 8,
+      "art": "02_fox_grapes"
+    },
+    {
+      "id": 12,
+      "art": "03_frog_ox"
+    },
+    {
+      "id": 24,
+      "art": "04_monkey_mirror"
+    },
+    {
+      "id": 31,
+      "art": "05_elephant_pug"
+    },
+    {
+      "id": 35,
+      "art": "06_monkey_glasses"
+    },
+    {
+      "id": 41,
+      "art": "07_dragonfly_ant"
+    },
+    {
+      "id": 52,
+      "art": "08_quartet"
+    },
+    {
+      "id": 62,
+      "art": "09_swan_pike_crab"
+    },
+    {
+      "id": 66,
+      "art": "10_leaves_roots"
+    },
+    {
+      "id": 76,
+      "art": "11_pig_oak"
+    },
+    {
+      "id": 84,
+      "art": "12_wolf_lamb"
+    },
+    {
+      "id": 99,
+      "art": "13_lion_mouse"
+    },
+    {
+      "id": 107,
+      "art": "14_mouse_rat"
+    },
+    {
+      "id": 115,
+      "art": "15_wolf_crane"
+    },
+    {
+      "id": 119,
+      "art": "16_siskin_dove"
+    },
+    {
+      "id": 123,
+      "art": "17_donkey_nightingale"
+    },
+    {
+      "id": 130,
+      "art": "18_cat_cook"
+    },
+    {
+      "id": 142,
+      "art": "19_two_dogs"
+    },
+    {
+      "id": 153,
+      "art": "20_museum_elephant"
+    },
+    {
+      "id": 161,
+      "art": "21_casket"
+    },
+    {
+      "id": 170,
+      "art": "22_two_barrels"
+    },
+    {
+      "id": 173,
+      "art": "23_kite_butterfly"
+    }
+  ],
+  "figures": [
+    {
+      "part": "I",
+      "after": 6,
+      "art": "02_fox_grapes",
+      "caption": "The hungry Fox cannot reach the grapes.",
+      "caption_ru": "Голодная Лисица не может достать виноград."
+    },
+    {
+      "part": "I",
+      "after": 8,
+      "art": "03_frog_ox",
+      "caption": "A little Frog puffs herself up to be as big as the Ox.",
+      "caption_ru": "Лягушка надувается, чтобы стать такой же большой, как Вол."
+    },
+    {
+      "part": "I",
+      "after": 12,
+      "art": "04_monkey_mirror",
+      "caption": "The Monkey does not see that the funny face is her own.",
+      "caption_ru": "Мартышка не видит, что смешная рожа в зеркале — её собственная."
+    },
+    {
+      "part": "I",
+      "after": 16,
+      "art": "05_elephant_pug",
+      "caption": "A little Pug barks and barks at the passing Elephant.",
+      "caption_ru": "Моська лает на проходящего Слона."
+    },
+    {
+      "part": "I",
+      "after": 19,
+      "art": "06_monkey_glasses",
+      "caption": "The Monkey tries on her glasses in every wrong way.",
+      "caption_ru": "Мартышка примеряет очки совсем не так, как нужно."
+    },
+    {
+      "part": "II",
+      "after": 5,
+      "art": "08_quartet",
+      "caption": "The Monkey, the Donkey, the Goat and the Bear want to play a quartet.",
+      "caption_ru": "Мартышка, Осёл, Козёл и Мишка затеяли играть квартет."
+    },
+    {
+      "part": "II",
+      "after": 11,
+      "art": "09_swan_pike_crab",
+      "caption": "The Swan pulls up, the Crab pulls back, the Pike pulls toward the water.",
+      "caption_ru": "Лебедь рвётся в облака, Рак пятится назад, а Щука тянет в воду."
+    },
+    {
+      "part": "II",
+      "after": 14,
+      "art": "10_leaves_roots",
+      "caption": "The proud Leaves forget about the Roots that feed them.",
+      "caption_ru": "Гордые Листья забыли о Корнях, которые их кормят."
+    },
+    {
+      "part": "II",
+      "after": 18,
+      "art": "11_pig_oak",
+      "caption": "The Pig digs up the Oak's roots, and the Raven warns her.",
+      "caption_ru": "Свинья подрывает корни Дуба, а Ворон её предостерегает."
+    },
+    {
+      "part": "III",
+      "after": 8,
+      "art": "13_lion_mouse",
+      "caption": "A little Mouse asks the proud Lion if she may live near him.",
+      "caption_ru": "Мышка просит гордого Льва позволить ей поселиться поблизости."
+    },
+    {
+      "part": "III",
+      "after": 14,
+      "art": "14_mouse_rat",
+      "caption": "The Mouse brings news, but the Rat is more careful.",
+      "caption_ru": "Мышь принесла новость, но Крыса осторожнее."
+    },
+    {
+      "part": "III",
+      "after": 17,
+      "art": "15_wolf_crane",
+      "caption": "The Crane helps the Wolf, but gets no thanks.",
+      "caption_ru": "Журавль помог Волку, а благодарности не дождался."
+    },
+    {
+      "part": "III",
+      "after": 20,
+      "art": "16_siskin_dove",
+      "caption": "A young Dove laughs at the Siskin in the trap.",
+      "caption_ru": "Молодой Голубь смеётся над Чижом в ловушке."
+    },
+    {
+      "part": "III",
+      "after": 23,
+      "art": "17_donkey_nightingale",
+      "caption": "The Nightingale sings, and the Donkey gives his opinion.",
+      "caption_ru": "Соловей поёт, а Осёл высказывает своё мнение."
+    },
+    {
+      "part": "IV",
+      "after": 7,
+      "art": "19_two_dogs",
+      "caption": "Barbos the yard dog meets his old friend Zhuzhu in the window.",
+      "caption_ru": "Дворовый Барбос встречает старую знакомую Жужу в окне."
+    },
+    {
+      "part": "IV",
+      "after": 13,
+      "art": "20_museum_elephant",
+      "caption": "A visitor sees every tiny insect in the museum, but not the Elephant.",
+      "caption_ru": "Посетитель заметил в музее каждую букашку, а Слона не приметил."
+    },
+    {
+      "part": "IV",
+      "after": 16,
+      "art": "21_casket",
+      "caption": "The wise Mechanic cannot open a casket that simply has a catch.",
+      "caption_ru": "Мудрый Механик не может открыть ларчик, который открывался просто."
+    },
+    {
+      "part": "IV",
+      "after": 21,
+      "art": "22_two_barrels",
+      "caption": "One empty barrel clatters along, the full one rolls quietly.",
+      "caption_ru": "Пустая бочка грохочет, а полная катится тихо."
+    },
+    {
+      "part": "IV",
+      "after": 23,
+      "art": "23_kite_butterfly",
+      "caption": "The Paper Kite boasts to the Butterfly, but the Butterfly flies free.",
+      "caption_ru": "Бумажный Змей хвастает перед Мотыльком, а Мотылёк летит на свободе."
+    }
+  ],
+  "glossary": [
+    [
+      "fable",
+      "a short story, often in verse, in which animals act like people; at the end there is a lesson, called the moral."
+    ],
+    [
+      "moral",
+      "the lesson at the end of a fable. Krylov usually puts it in two or three lines, at the beginning or at the end."
+    ],
+    [
+      "Krylov",
+      "Ivan Krylov (say KRIH-lov), 1769-1844, the most loved fable writer in Russia; he took some of his stories from Aesop and La Fontaine and made them Russian."
+    ],
+    [
+      "Pug",
+      "a small, flat-faced dog with a curly tail, a lapdog."
+    ],
+    [
+      "Crane",
+      "a very tall bird with long legs and a long neck and beak."
+    ],
+    [
+      "Nightingale",
+      "a small brown bird that sings beautifully, mostly at dusk and dawn."
+    ],
+    [
+      "quartet",
+      "a piece of music for four players, or the four players themselves. A string quartet needs two fiddles, an alto and a bass."
+    ],
+    [
+      "casket",
+      "a small, beautiful box for treasures, with a lid and a catch."
+    ],
+    [
+      "ox",
+      "a big, strong farm animal like a bull, used to pull ploughs and carts."
+    ],
+    [
+      "Museum of Curiosities",
+      "in the fable, the Kunstkamera, a museum in St Petersburg, full of rare animals, insects, and strange things."
+    ],
+    [
+      "Bruin",
+      "an old, friendly name for a bear in stories."
+    ],
+    [
+      "breeze",
+      "a light, soft wind. Krylov's Russian word, zephyr, was the name of the gentle west wind."
+    ],
+    [
+      "spruce",
+      "a tall evergreen tree with needles, like a Christmas tree."
+    ]
+  ],
+  "thumb_art": "01_crow_fox",
+  "thumb_position": "50% 60%",
+  "thumb_sub": "23 FABLES IN VERSE<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#bfe4f6",
+    "#fff2d6"
+  ],
+  "kids": true,
+  "summary": "Twenty-three of Ivan Krylov's best-loved fables, in verse, for small children: the crow and the cheese, the dragonfly and the ant, the quartet of the monkey, the donkey, the goat and the bear, the elephant and the pug, and many more. Each little animal story ends with a moral. For listening together.",
+  "site_description": "Twenty-three fables of Ivan Krylov (1769-1844), the Russian fable writer every child knows, in a full-cast English audiobook with a free illustrated PDF. A fox flatters a crow into dropping her cheese; a hungry fox decides the grapes are sour; a monkey tries on glasses upside down; a pug barks at an elephant; four musicians cannot find the right seats for their quartet; a swan, a pike and a crab pull a cart in three directions; and a clever mechanic cannot open a casket that opens quite simply. Four parts, with a picture for every fable. Each ends with its moral. For children and for listening together.",
+  "tags": [
+    "Krylov",
+    "Ivan Krylov",
+    "Krylov fables",
+    "fables for children",
+    "Russian fables",
+    "The Crow and the Fox",
+    "The Dragonfly and the Ant",
+    "The Quartet",
+    "The Elephant and the Pug",
+    "bedtime stories",
+    "story for kids",
+    "children's audiobook",
+    "audiobook",
+    "full cast audiobook",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#kidsstory #bedtimestory #audiobook #Krylov #fables #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "text_note": "English verse written for children from the Russian original: a free rendering that keeps each story, its animals and its moral, but not the rhymes of the original; a few harsh moments (the wolf's threats, the frog's end, the lion's cage) are told more gently.",
+  "ru": {
+    "title": "Басни для детей",
+    "author": "Иван Крылов",
+    "names": {
+      "I": "Льстецы, хвастуны и зелёный виноград",
+      "II": "Труд, дружба и благодарность",
+      "III": "Сильные, слабые и гордые",
+      "IV": "Умные головы и простые дела"
+    },
+    "note": "Двадцать три басни Ивана Андреевича Крылова для малышей, в издании для чтения вслух, с иллюстрациями.",
+    "source_note": "Тексты с ru.wikisource.org, страницы вида «Название (Крылов)» (23 страницы), по изданиям: И. А. Крылов. Сочинения в двух томах (М.: ГИХЛ, 1955), Полное собрание сочинений (1945—1946, 1946); орфография каждой страницы сохранена как на сайте. Басни «Стрекоза и Муравей» и «Волк и Журавль» восходят к Эзопу и Лафонтену.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Тексты находятся в общественном достоянии. Названия частей, подписи и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Двадцать три басни Ивана Андреевича Крылова для самых маленьких: ворона и лисица с кусочком сыра, стрекоза и муравей, квартет из мартышки, осла, козла и косолапого Мишки, слон и моська и другие. В конце каждой басни есть мораль. Чтобы слушать вместе с детьми.",
+    "hashtags": "#басни #аудиокнига #длядетей #Крылов #русскаялитература #сказкадлядетей",
+    "thumb_sub": "23 БАСНИ В СТИХАХ<br>АУДИОКНИГА",
+    "tags": [
+      "Крылов",
+      "Иван Крылов",
+      "басни Крылова",
+      "басни для детей",
+      "Ворона и Лисица",
+      "Стрекоза и Муравей",
+      "Квартет",
+      "Слон и Моська",
+      "аудиокнига для детей",
+      "слушать басни",
+      "русская литература"
+    ]
+  },
+  "shot_seconds": 15
+}
