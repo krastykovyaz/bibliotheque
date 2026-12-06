@@ -7,7 +7,7 @@
 # <Prefix>_RU_thumbnail.png and video_assets_ru/ (BOOK_LANG=ru make_video_assets.py) into the book folder here.
 # Playlist / placement of Russian kids videos is not decided: it is not handled here.
 set -u
-SLUG=$1; PREFIX=$2; INBOX=${3:-$SLUG-ru}; DELIVER=${DELIVER:-no}; WORKERS=${WORKERS:-4}
+SLUG=$1; PREFIX=$2; INBOX=${3:-$SLUG-ru}; DELIVER=${DELIVER:-yes}; WORKERS=${WORKERS:-4}
 cd ~/bibliotheque-production/$SLUG || exit 1
 export BOOK_DIR=$PWD BOOK_LANG=ru
 say() { echo "[$(date +%H:%M:%S)] $*"; }
