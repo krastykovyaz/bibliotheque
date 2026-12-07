@@ -7,6 +7,7 @@
 # Series (slug ending in -epN) and books that are not on the site yet are left alone (logged).
 # Needs: deploy key /root/.ssh/bibliotheque_deploy (write access to this one repository only).
 slug="$1"; res="$2"
+slug="${slug%-ru}"   # Russian videos arrive as <slug>-ru; the language is read from the title
 LOG=/var/log/bibliotheque-upload.log
 log() { echo "$(date -Is) link $slug: $*" >> "$LOG"; }
 exec 9>/run/bibliotheque-link.lock; flock 9

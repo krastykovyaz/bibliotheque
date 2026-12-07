@@ -13,6 +13,7 @@ export BOOK_DIR=$PWD BOOK_LANG=ru
 say() { echo "[$(date +%H:%M:%S)] $*"; }
 fail() { say "STOPPED: $*"; echo "$*" > CHAIN_RU_FAILED; exit 1; }
 rm -f CHAIN_RU_FAILED
+[ -e UPLOADED_RU ] && { say "already uploaded"; exit 0; }
 say "waiting for the Russian audio"
 while ( for p in $(pgrep -f make_audio_gemini); do [ "$(readlink /proc/$p/cwd)" = "$PWD" ] && exit 0; done; exit 1 ); do sleep 30; done   # only this book's own audio job
 A_=${PREFIX}_RU_audiobook
@@ -52,4 +53,6 @@ say "delivered and verified; dropping READY"
 : > READY
 rsync -a -e "$SSHO" READY deliver@31.207.7.3:$INBOX/ || fail "could not drop the READY marker"
 rm -f READY
-say "done: the main server takes it from here"
+../pipeline/wait_uploaded.sh $INBOX || fail "not uploaded; the video is kept here"
+: > UPLOADED_RU; rm -rf ${PREFIX}_RU_YouTube.mp4 video_only.mp4 scenes
+say "done: uploaded (private), local video removed"
