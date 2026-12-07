@@ -1129,5 +1129,27 @@
       }
     },
     "coverRu": "/covers/the-blind-musician-ru.webp"
+  },
+  {
+    "id": "childhood",
+    "author": {
+      "en": "Leo Tolstoy",
+      "ru": "Лев Толстой"
+    },
+    "year": 1852,
+    "cover": "/covers/childhood.webp",
+    "languages": {
+      "en": {
+        "title": "Childhood",
+        "description": "Tolstoy's first published work (1852), the first part of his autobiographical trilogy. Nikolenka Irtenev, ten years old, tells the happiest and saddest days of his boyhood: the German tutor Karl Ivanych, Maman at the tea table, Papa the gambler, a holy fool at night, a hunt, a first love, a children's ball in Moscow, and the death of his mother. The book is Tolstoy's farewell to a lost paradise of childhood.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/childhood-en.pdf",
+        "text": "texts/childhood-en.txt",
+        "booklet": "/pdf/childhood-en-booklet.pdf",
+        "bookletDuplex": "/pdf/childhood-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/childhood-en-a4.pdf",
+        "textNote": "German and French phrases are given in English."
+      }
+    }
   }
 ]
