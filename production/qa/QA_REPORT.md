@@ -19,6 +19,9 @@ print order of booklets, thumbnails, whether the translation is accurate sentenc
 ## 0. Fixed today
 
 - The Lady with the Little Dog: "Aweek had passed" → "A week" (English), "ИАнна" → "И Анна" (Russian). Seen fixed on the live site.
+- Section 2 (Russian text errors) fixed in the sources and reading texts; the Russian PDFs and booklets of Poor Folk and
+  A Month in the Country were rebuilt. Still open: the Russian PDF of The Lady with the Little Dog keeps "как- то",
+  "как- будто", "два- три" (that PDF was made by hand, before the pipeline). The rebuilt PDF pages were not looked at.
 
 ## 1. Checked list
 
