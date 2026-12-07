@@ -2,7 +2,7 @@
 # English re-voicing with Gemini (the published Kokoro files are never touched), runs ON aak-llm in the BOOK FOLDER (started by gemini_daily.sh
 # after the audio <Prefix>_GEMINI_audiobook.mp3 is finished, inside "flock gemini_render.lock", so one render at a time):
 #   waits for this book's audio job, renders the video with the Gemini audio and the video_assets of the Kokoro video,
-#   makes the subtitles and the description (PKG_MODE=text, files with the GEMINI infix), then STOPS. Nothing is delivered or uploaded.
+#   makes the subtitles and the description (PKG_MODE=text, files with the GEMINI infix), uploads PRIVATE and deletes the local video.
 #   cd ~/bibliotheque-production/<slug> && ../pipeline/chain_en_gemini.sh <slug> <Prefix>
 # Output: <Prefix>_GEMINI_YouTube.mp4, <Prefix>_GEMINI.srt, <Prefix>_GEMINI_youtube_description.txt. The thumbnail is the Kokoro one (<Prefix>_thumbnail.png).
 set -u
@@ -12,6 +12,7 @@ export BOOK_DIR=$PWD BOOK_LANG=en BOOK_TAG=_GEMINI
 say() { echo "[$(date +%H:%M:%S)] $*"; }
 fail() { say "STOPPED: $*"; echo "$*" > CHAIN_EN_GEMINI_FAILED; exit 1; }
 rm -f CHAIN_EN_GEMINI_FAILED
+[ -e UPLOADED_EN_GEMINI ] && { say "already uploaded"; exit 0; }
 say "waiting for the English Gemini audio"
 while ( for p in $(pgrep -f make_audio_gemini); do [ "$(readlink /proc/$p/cwd)" = "$PWD" ] && exit 0; done; exit 1 ); do sleep 30; done   # only this book's own audio job
 A_=${PREFIX}_GEMINI_audiobook
@@ -31,4 +32,19 @@ A=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $A_.mp3)
 python3 -c "import sys; sys.exit(0 if abs($V-$A) < 0.5 else 1)" || fail "video $V s and audio $A s differ by more than half a second"
 say "video ok: $V s (audio $A s)"
 PKG_MODE=text ../venv/bin/python ../pipeline/make_package.py > run_package_en_gemini.log 2>&1 || fail "subtitles/description failed (see run_package_en_gemini.log)"
-say "package ready: ${PREFIX}_GEMINI_YouTube.mp4, ${PREFIX}_GEMINI_youtube_description.txt, ${PREFIX}_GEMINI.srt (thumbnail: the Kokoro ${PREFIX}_thumbnail.png). Nothing delivered or uploaded: stopping here."
+say "package ready"
+# upload as PRIVATE (it replaces the Kokoro video once the user makes it public), then delete the local video
+[ -s ${PREFIX}_thumbnail.png ] || fail "the thumbnail ${PREFIX}_thumbnail.png is missing"
+INBOX=$SLUG-gemini
+SSHO="ssh -i $HOME/.ssh/id_ed25519_bibliotheque_deliver -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20"
+FILES="${PREFIX}_GEMINI_YouTube.mp4 ${PREFIX}_GEMINI_youtube_description.txt ${PREFIX}_thumbnail.png"
+say "sending to the main server: $INBOX"
+for i in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" $FILES deliver@31.207.7.3:$INBOX/ && break; sleep 30; done
+DIFF=$(rsync -ac --dry-run -i -e "$SSHO" $FILES deliver@31.207.7.3:$INBOX/ | grep -c '^[<>]')
+[ "$DIFF" = "0" ] || fail "the copy on the main server differs ($DIFF files)"
+: > READY
+rsync -a -e "$SSHO" READY deliver@31.207.7.3:$INBOX/ || fail "could not drop the READY marker"
+rm -f READY
+../pipeline/wait_uploaded.sh $INBOX || fail "not uploaded; the video is kept here"
+: > UPLOADED_EN_GEMINI; rm -f ${PREFIX}_GEMINI_YouTube.mp4
+say "done: uploaded (private), local video removed"
