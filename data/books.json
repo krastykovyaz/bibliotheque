@@ -1411,8 +1411,19 @@
         "booklet": "/pdf/the-black-hen-en-booklet.pdf",
         "bookletDuplex": "/pdf/the-black-hen-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/the-black-hen-en-a4.pdf"
+      },
+      "ru": {
+        "title": "Чёрная курица, или Подземные жители",
+        "description": "Мальчик Алёша спасает любимую чёрную курочку, а она оказывается министром маленького подземного народа. Волшебная повесть Антония Погорельского (1829) о дружбе, данном слове и о том, как портит человека гордость. Чтобы читать и слушать вместе с детьми.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/the-black-hen-ru.pdf",
+        "text": "texts/the-black-hen-ru.txt",
+        "booklet": "/pdf/the-black-hen-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/the-black-hen-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/the-black-hen-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/the-black-hen-ru.webp"
   }
 ]
