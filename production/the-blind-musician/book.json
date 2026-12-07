@@ -1,0 +1,2778 @@
+{
+  "slug": "the-blind-musician",
+  "prefix": "The_Blind_Musician",
+  "lang": "en",
+  "title": "The Blind Musician",
+  "author": "Vladimir Korolenko",
+  "author_ru": "Владимир Короленко",
+  "year": 1886,
+  "title_original": "Слепой музыкант",
+  "publication_note": "first published in the newspaper «Русские ведомости», 1886; revised in «Русская мысль» the same year; enlarged for the sixth edition, 1898",
+  "source_note": "Text from ru.wikisource.org, after V. G. Korolenko, Complete Works (St Petersburg: A. F. Marx, 1914), in modern spelling.",
+  "translated_from": "the Russian original",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII"
+  ],
+  "names": {
+    "I": "Born in the Dark",
+    "II": "Iokhim's Pipe",
+    "III": "Evelina",
+    "IV": "The Colours",
+    "V": "By the Old Mill",
+    "VI": "The Bell-Tower and the Road",
+    "VII": "The Son",
+    "VIII": "Epilogue: The Debut"
+  },
+  "art": {
+    "I": "flood_panorama",
+    "II": "stable_moon",
+    "III": "sunset_two",
+    "IV": "stork_piano",
+    "V": "mill_hands",
+    "VI": "two_blind",
+    "VII": "doctor_infant",
+    "VIII": "kiev_hall"
+  },
+  "art_alt": {
+    "alms": "Pyotr puts money into a beggar's bowl",
+    "autumn_steppe": "The family carriage crosses the autumn steppe",
+    "bandurist": "Pyotr imagines himself a blind bandura player singing to the village",
+    "battle": "A battlefield in smoke: Maxim falls beside his horse",
+    "beech_alley": "Pyotr alone in an alley of beeches; through a window his mother and Evelina",
+    "beggars_music": "As Pyotr plays, the blind beggars seem to rise from the music",
+    "belfry_view": "The view from the belfry at sunset with a cloud in the east",
+    "birth": "A candle-lit bedroom at midnight: the young mother asleep, the midwife holding the new-born",
+    "blind_beggars": "Three blind beggars with wooden bowls sit by a stone pillar",
+    "boarding_piano": "A stern music mistress stands over a schoolgirl at the piano",
+    "books_lamp": "Maxim studying heaps of books by lamplight",
+    "boys_garden": "Village boys play while the blind boy stands apart, listening",
+    "bright_window": "The boy turns his face to a bright window he cannot see",
+    "britzka": "The Stavruchenkos arrive in their carriage",
+    "carried": "Iokhim carries the boy through the night garden to the lit window",
+    "child_keys": "The boy touches the piano keys alone while his mother watches",
+    "closed_piano": "Brother and sister sit gravely by the closed piano",
+    "coin_road": "A coin lies at the old man's feet as Maxim drives away",
+    "colour_talk": "Maxim explains the colours to Pyotr by the fire",
+    "contracts": "Young Maxim among the booths of the Kiev fair",
+    "convalescent": "Maxim sits by the convalescent",
+    "cossacks": "The song as a picture: reapers on a hill and Cossack horsemen passing below at sunset",
+    "cradle": "A mother bends over a cradle by a bright window with beeches outside",
+    "crag": "The boy on a high bank clinging to his mother as pebbles fall into the river",
+    "dark_stair": "On the dark tower stair Yegor holds a banknote to his cheek",
+    "decision": "Evelina announces her decision to her old parents",
+    "doctor": "A doctor with a candle examines the child's eyes",
+    "doctor_infant": "A doctor examines the infant's eyes in a shaft of daylight",
+    "embrace": "Pyotr and Evelina close together by the moonlit pond",
+    "evelina_doll": "Little Evelina with her fair plait walks among flowers with a doll",
+    "evening_garden": "The young people talk in the evening garden; Pyotr sits apart at a window",
+    "faint": "The boy lies in a faint on the grass under a dazzling sun",
+    "fair_band": "The little band of blind musicians plays at a fair",
+    "family_evening": "Pyotr broods at the piano while the others sit silent",
+    "fingers_face": "The little blind boy feels his mother's face with his fingers",
+    "fingers_music": "Fingers reading music in raised print",
+    "flood_panorama": "The spring flood with the last ice floes, black fields and thatched huts; three figures on the hill",
+    "garden_pipe": "The mother stops in the night garden to listen to the pipe",
+    "girl_hillock": "A girl stops below the hillock where the boy plays his pipe at sunset",
+    "hand_on_keys": "Evelina presses Pyotr's hand on the keys",
+    "hillock_climb": "The mother leads the boy up a green hillock above the river, Maxim following on crutches",
+    "horse_ride": "The boy rides a quiet white horse beside Iokhim",
+    "iokhim_calls": "Iokhim calls the children from the ridge at dusk",
+    "july_dawn": "At dawn two blind wanderers pass the family carriage",
+    "kandyba_cottage": "Pyotr sits with Fyodor Kandyba and his kobza by a new cottage",
+    "khvedko": "The boy feels the face of an old Cossack who weeps",
+    "kiev_hall": "Evelina leads the young musician onto the platform of a crowded hall in Kiev",
+    "kurgan": "The boy alone on an ancient mound in the windy steppe",
+    "lamp_room": "Pyotr and Evelina come in from the terrace into the lamp-lit room",
+    "late_autumn": "Red fruit on black earth and the first snow",
+    "library": "Uncle Maxim, grey and one-legged, smokes among his books, his crutches beside him",
+    "maxim_back": "Grey Maxim on crutches enters at the back of the hall",
+    "maxim_blaze": "Maxim turns on Pyotr beside the beggars",
+    "maxim_comfort": "Maxim comforts Evelina by the window",
+    "maxim_tears": "Old Maxim bows his head and weeps",
+    "meteor": "A falling star over the terrace where the families sit",
+    "mill_hands": "Pyotr and Evelina by the dam at night",
+    "mill_morning": "Pyotr by the mill on a bright morning",
+    "monastery_gate": "The party at the monastery gates in the low sun",
+    "moon_yard": "Pyotr alone in the snowy yard turns his face to the moon",
+    "morning_bed": "Pyotr lies awake as the morning comes in from the garden",
+    "morning_dream": "The boy runs to his mother in the morning to tell his dream",
+    "music_vision": "Wind, forest and waves rise out of the piano",
+    "needlework": "The mother at her embroidery while Maxim talks to her",
+    "night_bench": "Evelina comes upon Maxim and Anna Mikhailovna on a bench at night",
+    "night_camp": "A night camp in the steppe by a fire and ox-carts",
+    "night_window": "The boy in bed listens to a pipe from the stable on a moonlit night",
+    "novice": "A thin blind bell-ringer unlocks the tower among children",
+    "old_estate": "The old house years later among dark beeches",
+    "old_grave": "The family round a sunken gravestone among thistles",
+    "old_mill": "Pyotr by the old mill at night",
+    "outburst": "Pyotr cries out while snow drives past the window",
+    "piano_cart": "Men unload a piano from a cart in the yard",
+    "piano_dusk": "Pyotr starts up from the piano at dusk",
+    "piano_lamp": "Pyotr at the open piano by lamplight",
+    "piano_peal": "Pyotr imitates a peal of bells on the piano",
+    "pilgrim_church": "Crowds of pilgrims before the old church in early spring",
+    "playing": "The mother plays the piano; Maxim and the boy listen",
+    "pyotr_portrait": "Pyotr, pale, with large unmoving eyes, in the dusk",
+    "radiance": "Pyotr's face lit as sound turns into light",
+    "reading_stone": "Pyotr reads the carved letters with his fingers",
+    "ride_home": "The carriage drives home in the dusk",
+    "riders": "Riders and the carriage approach an old monastery",
+    "roman": "Broad, pock-marked Roman comes out to calm Yegor",
+    "sickroom": "Pyotr lies ill while his mother and Evelina tend him",
+    "small_bells": "Yegor plays two small bright bells",
+    "smoke_room": "Evelina and Maxim, wreathed in pipe smoke",
+    "snow_estate": "The house under deep snow",
+    "snow_return": "Pyotr comes home through the snow with two blind companions",
+    "song_hay": "Iokhim sings lying on his bench while the boy and Maxim sit on the hay",
+    "spring_window": "Icicles drip outside a sunny window; the mother and the boy stand by it",
+    "stable_maxim": "Maxim on crutches speaks to Iokhim in the stable",
+    "stable_moon": "The boy finds Iokhim and his pipe in the moonlit stable",
+    "steppe_pipe": "The boy plays his pipe alone in the evening steppe",
+    "stork_piano": "The boy strokes a young stork while his mother strikes a note and Maxim stops in the doorway",
+    "stork_porch": "The boy spreads his arms to show the size of a stork on its pole",
+    "storm_cloud": "Evelina describes a great storm cloud to the boy",
+    "sunbeam": "A beam of winter sun creeps towards the sleeping Pyotr as his mother watches",
+    "sunset_two": "Two children sit together on the hillock as the sun goes down",
+    "swan_pond": "The two children sit quietly by a pond with a swan",
+    "table_debate": "Old Stavruchenko argues with Maxim across the table",
+    "tavern": "Iokhim plays the fiddle at a village dance",
+    "three_blind": "Pyotr walks the road behind two blind singers",
+    "touch_face": "The boy touches the startled girl's face",
+    "two_blind": "Two blind young men stand in the same pose in the arches of the belfry",
+    "vision": "A vision of sun, river, road and the line of blind singers",
+    "wall_fly": "The boy reaches towards a fly buzzing on the wall",
+    "wall_verse": "Fingers on a verse cut into the tower wall, Yegor beside",
+    "wattle_fence": "Pyotr on horseback stops to listen by a wattle fence",
+    "willow_pipe": "Iokhim on the river bank cuts a pipe by a willow and water-lilies",
+    "window_evening": "The mother at the window listens to the pipe from the stable",
+    "winter_mill": "Pyotr walks to the dark water by the mill in winter",
+    "yard_handshake": "Evelina gives her hand to Uncle Maxim in the yard",
+    "yard_stick": "The thin boy crosses the yard, tapping with a stick",
+    "yaskulsky_cottage": "The old Yaskulskys in their small clean cottage with icons and bunches of herbs",
+    "yaskulsky_speech": "Pan Yaskulsky holds forth with his hand on his daughter's shoulder"
+  },
+  "figures": [
+    {
+      "part": "I",
+      "after": 33,
+      "art": "library",
+      "caption": "Uncle Maxim among his books",
+      "caption_ru": "Дядя Максим среди книг"
+    },
+    {
+      "part": "I",
+      "after": 54,
+      "art": "spring_window",
+      "caption": "The first sounds of spring",
+      "caption_ru": "Первые звуки весны"
+    },
+    {
+      "part": "II",
+      "after": 23,
+      "art": "willow_pipe",
+      "caption": "Iokhim chooses a willow stem",
+      "caption_ru": "Иохим выбирает вербу для дудки"
+    },
+    {
+      "part": "II",
+      "after": 41,
+      "art": "playing",
+      "caption": "The piano from the city",
+      "caption_ru": "Венское фортепиано"
+    },
+    {
+      "part": "II",
+      "after": 90,
+      "art": "cossacks",
+      "caption": "“On the hill the reapers reap”",
+      "caption_ru": "«Ой, там на горі, тай женці жнуть»"
+    },
+    {
+      "part": "III",
+      "after": 12,
+      "art": "girl_hillock",
+      "caption": "A girl on the hillock",
+      "caption_ru": "Девочка на холме"
+    },
+    {
+      "part": "III",
+      "after": 60,
+      "art": "touch_face",
+      "caption": "He comes to know her face",
+      "caption_ru": "Он узнаёт её лицо"
+    },
+    {
+      "part": "IV",
+      "after": 43,
+      "art": "meteor",
+      "caption": "The falling star",
+      "caption_ru": "Упавшая звезда"
+    },
+    {
+      "part": "V",
+      "after": 18,
+      "art": "evening_garden",
+      "caption": "An evening in the garden",
+      "caption_ru": "Вечер в саду"
+    },
+    {
+      "part": "V",
+      "after": 83,
+      "art": "old_mill",
+      "caption": "The old mill at night",
+      "caption_ru": "Старая мельница ночью"
+    },
+    {
+      "part": "V",
+      "after": 145,
+      "art": "piano_lamp",
+      "caption": "Pyotr at the piano",
+      "caption_ru": "Пётр за фортепиано"
+    },
+    {
+      "part": "VI",
+      "after": 21,
+      "art": "old_grave",
+      "caption": "The grave of the blind bandura player",
+      "caption_ru": "Могила слепого бандуриста"
+    },
+    {
+      "part": "VI",
+      "after": 91,
+      "art": "wall_verse",
+      "caption": "The verse cut in the wall",
+      "caption_ru": "Стих на стене колокольни"
+    },
+    {
+      "part": "VI",
+      "after": 187,
+      "art": "winter_mill",
+      "caption": "Winter by the mill",
+      "caption_ru": "Зима у мельницы"
+    },
+    {
+      "part": "VI",
+      "after": 287,
+      "art": "blind_beggars",
+      "caption": "The blind beggars by the pillar",
+      "caption_ru": "Слепые нищие у столба"
+    },
+    {
+      "part": "VI",
+      "after": 340,
+      "art": "three_blind",
+      "caption": "On the road with the blind",
+      "caption_ru": "В дороге со слепцами"
+    },
+    {
+      "part": "VII",
+      "after": 3,
+      "art": "kandyba_cottage",
+      "caption": "At Fyodor Kandyba’s cottage",
+      "caption_ru": "У хаты Фёдора Кандыбы"
+    },
+    {
+      "part": "VIII",
+      "after": 18,
+      "art": "beggars_music",
+      "caption": "The song of the blind",
+      "caption_ru": "Песня слепых"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "art": "birth"
+    },
+    {
+      "id": 16,
+      "art": "cradle"
+    },
+    {
+      "id": 29,
+      "art": "doctor"
+    },
+    {
+      "id": 37,
+      "art": "contracts"
+    },
+    {
+      "id": 38,
+      "art": "battle"
+    },
+    {
+      "id": 43,
+      "art": "library"
+    },
+    {
+      "id": 50,
+      "art": "needlework"
+    },
+    {
+      "id": 68,
+      "art": "fingers_face"
+    },
+    {
+      "id": 71,
+      "art": "wall_fly"
+    },
+    {
+      "id": 74,
+      "art": "spring_window"
+    },
+    {
+      "id": 85,
+      "art": "hillock_climb"
+    },
+    {
+      "id": 89,
+      "art": "flood_panorama"
+    },
+    {
+      "id": 92,
+      "art": "hillock_climb"
+    },
+    {
+      "id": 95,
+      "art": "faint"
+    },
+    {
+      "id": 97,
+      "art": "books_lamp"
+    },
+    {
+      "id": 105,
+      "art": "stork_porch"
+    },
+    {
+      "id": 111,
+      "art": "yard_stick"
+    },
+    {
+      "id": 121,
+      "art": "crag"
+    },
+    {
+      "id": 126,
+      "art": "yard_stick"
+    },
+    {
+      "id": 128,
+      "art": "night_window"
+    },
+    {
+      "id": 138,
+      "art": "garden_pipe"
+    },
+    {
+      "id": 143,
+      "art": "tavern"
+    },
+    {
+      "id": 145,
+      "art": "willow_pipe"
+    },
+    {
+      "id": 148,
+      "art": "song_hay"
+    },
+    {
+      "id": 150,
+      "art": "stable_moon"
+    },
+    {
+      "id": 158,
+      "art": "boarding_piano"
+    },
+    {
+      "id": 166,
+      "art": "piano_cart"
+    },
+    {
+      "id": 169,
+      "art": "playing"
+    },
+    {
+      "id": 176,
+      "art": "window_evening"
+    },
+    {
+      "id": 188,
+      "art": "playing"
+    },
+    {
+      "id": 194,
+      "art": "carried"
+    },
+    {
+      "id": 198,
+      "art": "child_keys"
+    },
+    {
+      "id": 207,
+      "art": "stable_maxim"
+    },
+    {
+      "id": 232,
+      "art": "song_hay"
+    },
+    {
+      "id": 237,
+      "art": "cossacks"
+    },
+    {
+      "id": 243,
+      "art": "khvedko"
+    },
+    {
+      "id": 245,
+      "art": "horse_ride"
+    },
+    {
+      "id": 247,
+      "art": "steppe_pipe"
+    },
+    {
+      "id": 251,
+      "art": "boys_garden"
+    },
+    {
+      "id": 253,
+      "art": "yaskulsky_cottage"
+    },
+    {
+      "id": 255,
+      "art": "evelina_doll"
+    },
+    {
+      "id": 256,
+      "art": "girl_hillock"
+    },
+    {
+      "id": 283,
+      "art": "girl_hillock"
+    },
+    {
+      "id": 324,
+      "art": "touch_face"
+    },
+    {
+      "id": 336,
+      "art": "girl_hillock"
+    },
+    {
+      "id": 355,
+      "art": "sunset_two"
+    },
+    {
+      "id": 405,
+      "art": "iokhim_calls"
+    },
+    {
+      "id": 430,
+      "art": "yard_handshake"
+    },
+    {
+      "id": 446,
+      "art": "yaskulsky_speech"
+    },
+    {
+      "id": 455,
+      "art": "storm_cloud"
+    },
+    {
+      "id": 458,
+      "art": "swan_pond"
+    },
+    {
+      "id": 463,
+      "art": "morning_dream"
+    },
+    {
+      "id": 478,
+      "art": "stork_piano"
+    },
+    {
+      "id": 489,
+      "art": "closed_piano"
+    },
+    {
+      "id": 502,
+      "art": "bright_window"
+    },
+    {
+      "id": 511,
+      "art": "kurgan"
+    },
+    {
+      "id": 514,
+      "art": "meteor"
+    },
+    {
+      "id": 529,
+      "art": "old_estate"
+    },
+    {
+      "id": 537,
+      "art": "britzka"
+    },
+    {
+      "id": 540,
+      "art": "cossacks"
+    },
+    {
+      "id": 551,
+      "art": "evening_garden"
+    },
+    {
+      "id": 576,
+      "art": "pyotr_portrait"
+    },
+    {
+      "id": 601,
+      "art": "evening_garden"
+    },
+    {
+      "id": 606,
+      "art": "beech_alley"
+    },
+    {
+      "id": 613,
+      "art": "smoke_room"
+    },
+    {
+      "id": 616,
+      "art": "evening_garden"
+    },
+    {
+      "id": 636,
+      "art": "night_bench"
+    },
+    {
+      "id": 653,
+      "art": "old_mill"
+    },
+    {
+      "id": 670,
+      "art": "bandurist"
+    },
+    {
+      "id": 690,
+      "art": "mill_hands"
+    },
+    {
+      "id": 733,
+      "art": "embrace"
+    },
+    {
+      "id": 740,
+      "art": "lamp_room"
+    },
+    {
+      "id": 746,
+      "art": "piano_lamp"
+    },
+    {
+      "id": 749,
+      "art": "fingers_music"
+    },
+    {
+      "id": 752,
+      "art": "table_debate"
+    },
+    {
+      "id": 757,
+      "art": "music_vision"
+    },
+    {
+      "id": 771,
+      "art": "hand_on_keys"
+    },
+    {
+      "id": 776,
+      "art": "morning_bed"
+    },
+    {
+      "id": 784,
+      "art": "mill_morning"
+    },
+    {
+      "id": 786,
+      "art": "autumn_steppe"
+    },
+    {
+      "id": 790,
+      "art": "riders"
+    },
+    {
+      "id": 799,
+      "art": "wattle_fence"
+    },
+    {
+      "id": 803,
+      "art": "old_grave"
+    },
+    {
+      "id": 823,
+      "art": "reading_stone"
+    },
+    {
+      "id": 841,
+      "art": "monastery_gate"
+    },
+    {
+      "id": 867,
+      "art": "riders"
+    },
+    {
+      "id": 878,
+      "art": "novice"
+    },
+    {
+      "id": 910,
+      "art": "dark_stair"
+    },
+    {
+      "id": 926,
+      "art": "wall_verse"
+    },
+    {
+      "id": 936,
+      "art": "belfry_view"
+    },
+    {
+      "id": 938,
+      "art": "two_blind"
+    },
+    {
+      "id": 954,
+      "art": "small_bells"
+    },
+    {
+      "id": 994,
+      "art": "roman"
+    },
+    {
+      "id": 1007,
+      "art": "ride_home"
+    },
+    {
+      "id": 1012,
+      "art": "family_evening"
+    },
+    {
+      "id": 1036,
+      "art": "smoke_room"
+    },
+    {
+      "id": 1061,
+      "art": "maxim_comfort"
+    },
+    {
+      "id": 1073,
+      "art": "snow_estate"
+    },
+    {
+      "id": 1075,
+      "art": "winter_mill"
+    },
+    {
+      "id": 1083,
+      "art": "snow_estate"
+    },
+    {
+      "id": 1090,
+      "art": "sunbeam"
+    },
+    {
+      "id": 1100,
+      "art": "moon_yard"
+    },
+    {
+      "id": 1107,
+      "art": "family_evening"
+    },
+    {
+      "id": 1121,
+      "art": "colour_talk"
+    },
+    {
+      "id": 1146,
+      "art": "piano_peal"
+    },
+    {
+      "id": 1169,
+      "art": "colour_talk"
+    },
+    {
+      "id": 1186,
+      "art": "late_autumn"
+    },
+    {
+      "id": 1200,
+      "art": "outburst"
+    },
+    {
+      "id": 1221,
+      "art": "pilgrim_church"
+    },
+    {
+      "id": 1227,
+      "art": "blind_beggars"
+    },
+    {
+      "id": 1236,
+      "art": "maxim_blaze"
+    },
+    {
+      "id": 1251,
+      "art": "alms"
+    },
+    {
+      "id": 1256,
+      "art": "sickroom"
+    },
+    {
+      "id": 1273,
+      "art": "convalescent"
+    },
+    {
+      "id": 1301,
+      "art": "piano_dusk"
+    },
+    {
+      "id": 1303,
+      "art": "july_dawn"
+    },
+    {
+      "id": 1305,
+      "art": "three_blind"
+    },
+    {
+      "id": 1309,
+      "art": "coin_road"
+    },
+    {
+      "id": 1328,
+      "art": "fair_band"
+    },
+    {
+      "id": 1329,
+      "art": "night_camp"
+    },
+    {
+      "id": 1330,
+      "art": "snow_return"
+    },
+    {
+      "id": 1334,
+      "art": "piano_lamp"
+    },
+    {
+      "id": 1335,
+      "art": "decision"
+    },
+    {
+      "id": 1337,
+      "art": "kandyba_cottage"
+    },
+    {
+      "id": 1340,
+      "art": "doctor_infant"
+    },
+    {
+      "id": 1352,
+      "art": "radiance"
+    },
+    {
+      "id": 1360,
+      "art": "vision"
+    },
+    {
+      "id": 1380,
+      "art": "kiev_hall"
+    },
+    {
+      "id": 1389,
+      "art": "maxim_back"
+    },
+    {
+      "id": 1402,
+      "art": "beggars_music"
+    },
+    {
+      "id": 1408,
+      "art": "maxim_tears"
+    }
+  ],
+  "focus": {
+    "alms": [
+      [
+        0.59,
+        0.57
+      ],
+      [
+        0.4,
+        0.61
+      ],
+      [
+        0.81,
+        0.66
+      ]
+    ],
+    "autumn_steppe": [
+      [
+        0.6,
+        0.67
+      ],
+      [
+        0.38,
+        0.56
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "bandurist": [
+      [
+        0.53,
+        0.71
+      ],
+      [
+        0.15,
+        0.64
+      ],
+      [
+        0.33,
+        0.64
+      ]
+    ],
+    "battle": [
+      [
+        0.15,
+        0.25
+      ],
+      [
+        0.74,
+        0.51
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "beech_alley": [
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.79,
+        0.48
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "beggars_music": [
+      [
+        0.49,
+        0.49
+      ],
+      [
+        0.15,
+        0.38
+      ],
+      [
+        0.78,
+        0.38
+      ]
+    ],
+    "belfry_view": [
+      [
+        0.21,
+        0.74
+      ],
+      [
+        0.81,
+        0.74
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "birth": [
+      [
+        0.83,
+        0.64
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "blind_beggars": [
+      [
+        0.35,
+        0.61
+      ],
+      [
+        0.51,
+        0.61
+      ],
+      [
+        0.68,
+        0.61
+      ]
+    ],
+    "boarding_piano": [
+      [
+        0.76,
+        0.59
+      ],
+      [
+        0.46,
+        0.7
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "books_lamp": [
+      [
+        0.49,
+        0.61
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "boys_garden": [
+      [
+        0.79,
+        0.61
+      ],
+      [
+        0.15,
+        0.65
+      ],
+      [
+        0.3,
+        0.61
+      ]
+    ],
+    "bright_window": [
+      [
+        0.5,
+        0.57
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "britzka": [
+      [
+        0.62,
+        0.65
+      ],
+      [
+        0.79,
+        0.66
+      ],
+      [
+        0.41,
+        0.65
+      ]
+    ],
+    "carried": [
+      [
+        0.35,
+        0.58
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "child_keys": [
+      [
+        0.85,
+        0.49
+      ],
+      [
+        0.44,
+        0.69
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "closed_piano": [
+      [
+        0.74,
+        0.6
+      ],
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "coin_road": [
+      [
+        0.26,
+        0.61
+      ],
+      [
+        0.44,
+        0.64
+      ],
+      [
+        0.85,
+        0.68
+      ]
+    ],
+    "colour_talk": [
+      [
+        0.26,
+        0.59
+      ],
+      [
+        0.53,
+        0.59
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "contracts": [
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.15,
+        0.66
+      ],
+      [
+        0.33,
+        0.66
+      ]
+    ],
+    "convalescent": [
+      [
+        0.23,
+        0.57
+      ],
+      [
+        0.47,
+        0.57
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "cossacks": [
+      [
+        0.15,
+        0.76
+      ],
+      [
+        0.44,
+        0.76
+      ],
+      [
+        0.62,
+        0.76
+      ]
+    ],
+    "cradle": [
+      [
+        0.23,
+        0.61
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "crag": [
+      [
+        0.21,
+        0.25
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "dark_stair": [
+      [
+        0.41,
+        0.43
+      ],
+      [
+        0.63,
+        0.36
+      ],
+      [
+        0.15,
+        0.67
+      ]
+    ],
+    "decision": [
+      [
+        0.35,
+        0.59
+      ],
+      [
+        0.78,
+        0.62
+      ],
+      [
+        0.54,
+        0.63
+      ]
+    ],
+    "doctor": [
+      [
+        0.72,
+        0.6
+      ],
+      [
+        0.35,
+        0.61
+      ],
+      [
+        0.5,
+        0.64
+      ]
+    ],
+    "doctor_infant": [
+      [
+        0.59,
+        0.6
+      ],
+      [
+        0.16,
+        0.63
+      ],
+      [
+        0.79,
+        0.66
+      ]
+    ],
+    "embrace": [
+      [
+        0.4,
+        0.48
+      ],
+      [
+        0.56,
+        0.58
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "evelina_doll": [
+      [
+        0.5,
+        0.54
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "evening_garden": [
+      [
+        0.52,
+        0.66
+      ],
+      [
+        0.15,
+        0.25
+      ],
+      [
+        0.66,
+        0.69
+      ]
+    ],
+    "faint": [
+      [
+        0.65,
+        0.6
+      ],
+      [
+        0.15,
+        0.25
+      ],
+      [
+        0.85,
+        0.65
+      ]
+    ],
+    "fair_band": [
+      [
+        0.34,
+        0.66
+      ],
+      [
+        0.62,
+        0.64
+      ],
+      [
+        0.15,
+        0.64
+      ]
+    ],
+    "family_evening": [
+      [
+        0.32,
+        0.66
+      ],
+      [
+        0.54,
+        0.66
+      ],
+      [
+        0.79,
+        0.66
+      ]
+    ],
+    "fingers_face": [
+      [
+        0.43,
+        0.47
+      ],
+      [
+        0.33,
+        0.62
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "fingers_music": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "flood_panorama": [
+      [
+        0.15,
+        0.7
+      ],
+      [
+        0.31,
+        0.73
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "garden_pipe": [
+      [
+        0.33,
+        0.61
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "girl_hillock": [
+      [
+        0.24,
+        0.64
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "hand_on_keys": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "hillock_climb": [
+      [
+        0.27,
+        0.66
+      ],
+      [
+        0.45,
+        0.57
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "horse_ride": [
+      [
+        0.5,
+        0.59
+      ],
+      [
+        0.71,
+        0.63
+      ],
+      [
+        0.15,
+        0.66
+      ]
+    ],
+    "iokhim_calls": [
+      [
+        0.78,
+        0.25
+      ],
+      [
+        0.27,
+        0.64
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "july_dawn": [
+      [
+        0.23,
+        0.68
+      ],
+      [
+        0.71,
+        0.72
+      ],
+      [
+        0.54,
+        0.65
+      ]
+    ],
+    "kandyba_cottage": [
+      [
+        0.46,
+        0.71
+      ],
+      [
+        0.81,
+        0.71
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "khvedko": [
+      [
+        0.62,
+        0.44
+      ],
+      [
+        0.28,
+        0.67
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "kiev_hall": [
+      [
+        0.41,
+        0.39
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "kurgan": [
+      [
+        0.49,
+        0.35
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "lamp_room": [
+      [
+        0.83,
+        0.62
+      ],
+      [
+        0.4,
+        0.63
+      ],
+      [
+        0.16,
+        0.48
+      ]
+    ],
+    "late_autumn": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "library": [
+      [
+        0.4,
+        0.58
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "maxim_back": [
+      [
+        0.85,
+        0.56
+      ],
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "maxim_blaze": [
+      [
+        0.85,
+        0.59
+      ],
+      [
+        0.68,
+        0.61
+      ],
+      [
+        0.39,
+        0.65
+      ]
+    ],
+    "maxim_comfort": [
+      [
+        0.41,
+        0.56
+      ],
+      [
+        0.56,
+        0.63
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "maxim_tears": [
+      [
+        0.49,
+        0.49
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "meteor": [
+      [
+        0.48,
+        0.67
+      ],
+      [
+        0.66,
+        0.67
+      ],
+      [
+        0.85,
+        0.68
+      ]
+    ],
+    "mill_hands": [
+      [
+        0.24,
+        0.6
+      ],
+      [
+        0.38,
+        0.61
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "mill_morning": [
+      [
+        0.27,
+        0.63
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "monastery_gate": [
+      [
+        0.66,
+        0.68
+      ],
+      [
+        0.47,
+        0.71
+      ],
+      [
+        0.19,
+        0.7
+      ]
+    ],
+    "moon_yard": [
+      [
+        0.54,
+        0.61
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "morning_bed": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "morning_dream": [
+      [
+        0.61,
+        0.6
+      ],
+      [
+        0.47,
+        0.67
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "music_vision": [
+      [
+        0.5,
+        0.81
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "needlework": [
+      [
+        0.29,
+        0.59
+      ],
+      [
+        0.74,
+        0.6
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "night_bench": [
+      [
+        0.59,
+        0.63
+      ],
+      [
+        0.44,
+        0.64
+      ],
+      [
+        0.15,
+        0.68
+      ]
+    ],
+    "night_camp": [
+      [
+        0.68,
+        0.66
+      ],
+      [
+        0.35,
+        0.68
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "night_window": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "novice": [
+      [
+        0.56,
+        0.58
+      ],
+      [
+        0.15,
+        0.76
+      ],
+      [
+        0.79,
+        0.76
+      ]
+    ],
+    "old_estate": [
+      [
+        0.26,
+        0.7
+      ],
+      [
+        0.84,
+        0.68
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "old_grave": [
+      [
+        0.21,
+        0.67
+      ],
+      [
+        0.85,
+        0.68
+      ],
+      [
+        0.56,
+        0.5
+      ]
+    ],
+    "old_mill": [
+      [
+        0.23,
+        0.63
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "outburst": [
+      [
+        0.33,
+        0.54
+      ],
+      [
+        0.76,
+        0.57
+      ],
+      [
+        0.56,
+        0.6
+      ]
+    ],
+    "piano_cart": [
+      [
+        0.85,
+        0.68
+      ],
+      [
+        0.29,
+        0.68
+      ],
+      [
+        0.63,
+        0.68
+      ]
+    ],
+    "piano_dusk": [
+      [
+        0.56,
+        0.56
+      ],
+      [
+        0.83,
+        0.69
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "piano_lamp": [
+      [
+        0.47,
+        0.63
+      ],
+      [
+        0.81,
+        0.68
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "piano_peal": [
+      [
+        0.39,
+        0.66
+      ],
+      [
+        0.74,
+        0.65
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "pilgrim_church": [
+      [
+        0.15,
+        0.77
+      ],
+      [
+        0.37,
+        0.76
+      ],
+      [
+        0.57,
+        0.77
+      ]
+    ],
+    "playing": [
+      [
+        0.35,
+        0.63
+      ],
+      [
+        0.81,
+        0.67
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "pyotr_portrait": [
+      [
+        0.5,
+        0.47
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "radiance": [
+      [
+        0.5,
+        0.48
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "reading_stone": [
+      [
+        0.66,
+        0.28
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "ride_home": [
+      [
+        0.69,
+        0.7
+      ],
+      [
+        0.33,
+        0.77
+      ],
+      [
+        0.53,
+        0.59
+      ]
+    ],
+    "riders": [
+      [
+        0.35,
+        0.64
+      ],
+      [
+        0.15,
+        0.7
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "roman": [
+      [
+        0.55,
+        0.55
+      ],
+      [
+        0.78,
+        0.62
+      ],
+      [
+        0.4,
+        0.8
+      ]
+    ],
+    "sickroom": [
+      [
+        0.39,
+        0.51
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "small_bells": [
+      [
+        0.33,
+        0.57
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "smoke_room": [
+      [
+        0.66,
+        0.57
+      ],
+      [
+        0.33,
+        0.59
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "snow_estate": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "snow_return": [
+      [
+        0.28,
+        0.65
+      ],
+      [
+        0.62,
+        0.67
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "song_hay": [
+      [
+        0.15,
+        0.25
+      ],
+      [
+        0.29,
+        0.63
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "spring_window": [
+      [
+        0.24,
+        0.6
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "stable_maxim": [
+      [
+        0.68,
+        0.59
+      ],
+      [
+        0.44,
+        0.59
+      ],
+      [
+        0.19,
+        0.53
+      ]
+    ],
+    "stable_moon": [
+      [
+        0.6,
+        0.64
+      ],
+      [
+        0.35,
+        0.68
+      ],
+      [
+        0.85,
+        0.58
+      ]
+    ],
+    "steppe_pipe": [
+      [
+        0.41,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "stork_piano": [
+      [
+        0.62,
+        0.65
+      ],
+      [
+        0.85,
+        0.56
+      ],
+      [
+        0.36,
+        0.67
+      ]
+    ],
+    "stork_porch": [
+      [
+        0.47,
+        0.63
+      ],
+      [
+        0.61,
+        0.66
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "storm_cloud": [
+      [
+        0.33,
+        0.43
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "sunbeam": [
+      [
+        0.62,
+        0.6
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "sunset_two": [
+      [
+        0.54,
+        0.46
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "swan_pond": [
+      [
+        0.21,
+        0.61
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "table_debate": [
+      [
+        0.21,
+        0.57
+      ],
+      [
+        0.78,
+        0.57
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "tavern": [
+      [
+        0.41,
+        0.59
+      ],
+      [
+        0.83,
+        0.62
+      ],
+      [
+        0.15,
+        0.68
+      ]
+    ],
+    "three_blind": [
+      [
+        0.3,
+        0.61
+      ],
+      [
+        0.45,
+        0.62
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "touch_face": [
+      [
+        0.43,
+        0.53
+      ],
+      [
+        0.31,
+        0.62
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "two_blind": [
+      [
+        0.33,
+        0.58
+      ],
+      [
+        0.68,
+        0.58
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "vision": [
+      [
+        0.74,
+        0.73
+      ],
+      [
+        0.29,
+        0.7
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "wall_fly": [
+      [
+        0.33,
+        0.59
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "wall_verse": [
+      [
+        0.83,
+        0.53
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "wattle_fence": [
+      [
+        0.19,
+        0.69
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "willow_pipe": [
+      [
+        0.69,
+        0.57
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "window_evening": [
+      [
+        0.23,
+        0.51
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "winter_mill": [
+      [
+        0.29,
+        0.59
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "yard_handshake": [
+      [
+        0.56,
+        0.63
+      ],
+      [
+        0.4,
+        0.68
+      ],
+      [
+        0.77,
+        0.67
+      ]
+    ],
+    "yard_stick": [
+      [
+        0.49,
+        0.59
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ]
+    ],
+    "yaskulsky_cottage": [
+      [
+        0.27,
+        0.63
+      ],
+      [
+        0.77,
+        0.63
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ],
+    "yaskulsky_speech": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.72,
+        0.63
+      ],
+      [
+        0.3,
+        0.5
+      ]
+    ]
+  },
+  "fx": {
+    "snow_estate": "snow",
+    "winter_mill": "snow",
+    "snow_return": "snow",
+    "late_autumn": "snow",
+    "riders": "leaves",
+    "wattle_fence": "leaves",
+    "old_grave": "leaves",
+    "monastery_gate": "leaves",
+    "kandyba_cottage": "leaves",
+    "birth": "flicker",
+    "doctor": "flicker",
+    "books_lamp": "flicker",
+    "yaskulsky_cottage": "flicker",
+    "tavern": "flicker",
+    "song_hay": "flicker",
+    "lamp_room": "flicker",
+    "piano_lamp": "flicker",
+    "table_debate": "flicker",
+    "family_evening": "flicker",
+    "colour_talk": "flicker",
+    "night_camp": "flicker",
+    "decision": "flicker",
+    "kiev_hall": "flicker",
+    "maxim_back": "flicker",
+    "beggars_music": "flicker",
+    "maxim_tears": "flicker"
+  },
+  "episodes": [
+    {
+      "title": "Born in the Dark",
+      "from_part": "I",
+      "to_part": "I",
+      "thumb_art": "fingers_face",
+      "blurb": "A child is born blind into a quiet country house in the south-west of the Empire. His mother, and an old soldier of Garibaldi with one leg, set about teaching him a world he will never see.",
+      "chapters": [
+        [
+          "I",
+          2,
+          "A child is born"
+        ],
+        [
+          "I",
+          31,
+          "Uncle Maxim"
+        ],
+        [
+          "I",
+          53,
+          "Hands and hearing"
+        ],
+        [
+          "I",
+          60,
+          "The first spring"
+        ],
+        [
+          "I",
+          83,
+          "The stork"
+        ]
+      ]
+    },
+    {
+      "title": "Iokhim's Pipe",
+      "from_part": "II",
+      "to_part": "II",
+      "thumb_art": "stable_moon",
+      "blurb": "From the stable at night comes the sound of a willow pipe, and the boy goes to find it. His mother, jealous, sends to the city for a piano.",
+      "chapters": [
+        [
+          "II",
+          3,
+          "Fear of the unknown"
+        ],
+        [
+          "II",
+          21,
+          "The pipe in the stable"
+        ],
+        [
+          "II",
+          38,
+          "The piano"
+        ],
+        [
+          "II",
+          84,
+          "The old songs"
+        ]
+      ]
+    },
+    {
+      "title": "Evelina",
+      "from_part": "III",
+      "to_part": "IV",
+      "thumb_art": "touch_face",
+      "blurb": "A little girl from the neighbouring farm hears him playing on the hillock. Chapters three and four: a friendship, a stork, the colours he cannot imagine, and a falling star.",
+      "chapters": [
+        [
+          "III",
+          2,
+          "Riding and the steppe"
+        ],
+        [
+          "III",
+          12,
+          "The girl on the hillock"
+        ],
+        [
+          "III",
+          134,
+          "A new friend"
+        ],
+        [
+          "IV",
+          2,
+          "Questions of light"
+        ],
+        [
+          "IV",
+          49,
+          "The falling star"
+        ]
+      ]
+    },
+    {
+      "title": "By the Old Mill",
+      "from_part": "V",
+      "to_part": "V",
+      "thumb_art": "embrace",
+      "blurb": "Years pass. Young guests bring talk of a wide and busy world, and Pyotr feels how little room there is in it for him. By the old mill at night he and Evelina find their answer.",
+      "chapters": [
+        [
+          "V",
+          3,
+          "Years later"
+        ],
+        [
+          "V",
+          11,
+          "The visitors"
+        ],
+        [
+          "V",
+          53,
+          "A hard talk"
+        ],
+        [
+          "V",
+          91,
+          "By the mill"
+        ],
+        [
+          "V",
+          148,
+          "At the piano"
+        ]
+      ]
+    },
+    {
+      "title": "The Bell-Tower",
+      "from_part": "VI",
+      "to_part": "VI",
+      "to_paragraph": 227,
+      "thumb_art": "two_blind",
+      "blurb": "A journey to an old monastery, a blind bandura player's grave, and in the bell-tower a blind ringer whose bitterness Pyotr recognises as his own. Then a long dark winter.",
+      "chapters": [
+        [
+          "VI",
+          2,
+          "Morning and the road"
+        ],
+        [
+          "VI",
+          23,
+          "The old grave"
+        ],
+        [
+          "VI",
+          65,
+          "The bell-ringers"
+        ],
+        [
+          "VI",
+          153,
+          "After the tower"
+        ],
+        [
+          "VI",
+          190,
+          "Winter"
+        ]
+      ]
+    },
+    {
+      "title": "The Road of the Blind",
+      "from_part": "VI",
+      "from_paragraph": 228,
+      "to_part": "VIII",
+      "thumb_art": "beggars_music",
+      "blurb": "Maxim tries to explain colour; the blind beggars sing at the church wall; Pyotr takes to the road. Then a wedding, a son, and the evening in Kiev when the blind musician first plays to a crowd.",
+      "chapters": [
+        [
+          "VI",
+          228,
+          "The colours"
+        ],
+        [
+          "VI",
+          289,
+          "The beggars"
+        ],
+        [
+          "VI",
+          348,
+          "On the road"
+        ],
+        [
+          "VII",
+          2,
+          "The son"
+        ],
+        [
+          "VIII",
+          1,
+          "The debut"
+        ]
+      ]
+    }
+  ],
+  "glossary": [
+    [
+      "South-Western country",
+      "the south-western provinces of the Russian Empire, now part of Ukraine, where the story is set."
+    ],
+    [
+      "the Contracts",
+      "the once famous winter fair in Kiev (author’s note)."
+    ],
+    [
+      "stork on a wheel",
+      "in Ukraine and Poland tall poles with old cart-wheels on top are set up for storks to build on (author’s note)."
+    ],
+    [
+      "pyka",
+      "a mocking Ukrainian word for a face (author’s note)."
+    ],
+    [
+      "leaseholder",
+      "in the South-Western country estates were often leased: the leaseholder paid the owner a fixed sum and managed the land for his own profit (author’s note)."
+    ],
+    [
+      "Candlemas taper",
+      "a wax candle lit during great storms, and put into the hands of the dying (author’s note)."
+    ],
+    [
+      "Sadyk Pasha",
+      "Czajkowski, a Ukrainian romantic who dreamed of organising the Cossacks in Turkey as an independent force (author’s note)."
+    ],
+    [
+      "Garibaldi",
+      "the Italian general whose volunteers fought for the unification of Italy."
+    ],
+    [
+      "Pan, Pani",
+      "the Polish and Ukrainian forms of Mr and Mrs, used for the gentry."
+    ],
+    [
+      "bandura, kobza",
+      "Ukrainian stringed instruments of the lute family, played by wandering, often blind, singers."
+    ],
+    [
+      "kurgan",
+      "an ancient burial mound of the steppe."
+    ],
+    [
+      "verst",
+      "a Russian measure of distance, a little over a kilometre."
+    ]
+  ],
+  "thumb_art": "pyotr_portrait",
+  "thumb_position": "50% 50%",
+  "thumb_sub": "A NOVELLA<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#0b1030",
+    "#4a2e58"
+  ],
+  "summary": "A boy born blind in a Ukrainian country house learns the world through sound: a stableman’s willow pipe, his mother’s piano, a neighbour’s daughter. Korolenko’s best-loved story is about the longing for a light one has never seen, and about the way out of one’s own sorrow.",
+  "site_description": "Pyotr is born blind into a quiet landowner’s family in the south-west of the Russian Empire. His uncle Maxim, who left a leg on an Italian battlefield, resolves that the boy shall not grow up a helpless invalid. Pyotr learns the world by ear: the flood in spring, the willow pipe of the groom Iokhim, the piano, the voice of the girl Evelina. But as he grows, the longing for a light he has never seen grows with him, until he meets other blind men and learns whose sorrow is greater than his own. Vladimir Korolenko’s “study”, first printed in 1886.",
+  "tags": [
+    "Korolenko",
+    "Vladimir Korolenko",
+    "The Blind Musician",
+    "audiobook",
+    "full cast audiobook",
+    "novella",
+    "classic literature",
+    "Russian literature",
+    "Ukraine",
+    "music",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Korolenko #audiobook #classicliterature #russianliterature #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "ru": {
+    "title": "Слепой музыкант",
+    "author": "Владимир Короленко",
+    "names": {
+      "I": "Рождение во тьме",
+      "II": "Дудка Иохима",
+      "III": "Эвелина",
+      "IV": "Краски",
+      "V": "У старой мельницы",
+      "VI": "Колокольня и дорога",
+      "VII": "Сын",
+      "VIII": "Эпилог. Дебют"
+    },
+    "note": "Этюд. Издание для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org, по изданию: В. Г. Короленко, Полное собрание сочинений (СПб.: Т-во А. Ф. Маркс, 1914), в современной орфографии.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст повести находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Мальчик, родившийся слепым, узнаёт мир через звуки: дудку конюха Иохима, фортепиано матери, голос соседской девочки Эвелины. Самая известная повесть Короленко о тяге к свету, которого человек никогда не видел, и о выходе из своего горя к чужому.",
+    "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+    "hashtags": "#Короленко #аудиокнига #русскаяклассика #общественноедостояние",
+    "tags": [
+      "Короленко",
+      "Слепой музыкант",
+      "аудиокнига",
+      "аудиокнига на русском",
+      "русская классика",
+      "повесть",
+      "читаем вслух"
+    ]
+  }
+}
