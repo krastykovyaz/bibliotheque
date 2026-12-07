@@ -1359,5 +1359,27 @@
     },
     "kids": true,
     "coverRu": "/covers/the-three-bears-ru.webp"
+  },
+  {
+    "id": "the-sparrow",
+    "author": {
+      "en": "Ivan Turgenev",
+      "ru": "Иван Тургенев"
+    },
+    "year": 1878,
+    "cover": "/covers/the-sparrow.webp",
+    "languages": {
+      "en": {
+        "title": "The Sparrow",
+        "description": "Coming home from hunting, a man sees his dog creeping towards a baby sparrow that has fallen from the nest. Then an old sparrow drops from the tree and stands before the dog to save his child. Turgenev's famous poem in prose about courage and love, very short, for children and for reading together.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/the-sparrow-en.pdf",
+        "text": "texts/the-sparrow-en.txt",
+        "booklet": "/pdf/the-sparrow-en-booklet.pdf",
+        "bookletDuplex": "/pdf/the-sparrow-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/the-sparrow-en-a4.pdf"
+      }
+    },
+    "kids": true
   }
 ]
