@@ -12,6 +12,10 @@ LOG=/var/log/bibliotheque-upload.log
 log() { echo "$(date -Is) link $slug: $*" >> "$LOG"; }
 exec 9>/run/bibliotheque-link.lock; flock 9
 case "$slug" in *-ep[0-9]*) log "series part, not linked automatically"; exit 0;; esac
+# Switched off on 2026-12-07: a full clone and a site build need about 4 GB, and the server's disk cannot take that.
+# Links are added from the owner's computer instead (data/books.json, then scripts/deploy-site.sh).
+# To switch it on again on a bigger disk, remove the next line.
+log "automatic linking is off (disk too small), video id in $res"; exit 0
 export PATH=/opt/node/bin:$PATH
 export GIT_SSH_COMMAND="ssh -i /root/.ssh/bibliotheque_deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o BatchMode=yes"
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
