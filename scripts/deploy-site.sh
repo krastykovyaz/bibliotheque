@@ -13,7 +13,9 @@ echo "building from a fresh clone of $REPO for $URL ..."
 git clone -q --depth 1 "$REPO" "$TMP/src"   # the build needs no history; a full clone is over 1 GB and broke off
 (cd "$TMP/src" && npm ci --no-audit --no-fund >/dev/null 2>&1 && SITE_URL="$URL" npm run build >/dev/null)
 ssh_() { ssh -i "$KEY" -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 "$SERVER" "$@"; }
-ssh_ 'git -C /opt/bibliotheque pull --ff-only -q; rm -rf /opt/bibliotheque/dist.new; mkdir -p /opt/bibliotheque/dist.new'
-COPYFILE_DISABLE=1 tar -C "$TMP/src/dist" -cf - . | ssh_ 'tar -C /opt/bibliotheque/dist.new -xf -'
+ssh_ 'git -C /opt/bibliotheque pull --ff-only -q; rm -rf /opt/bibliotheque/dist.new; cp -al /opt/bibliotheque/dist /opt/bibliotheque/dist.new'
+# dist.new starts as hard links to the live files, and only changed files are sent: the disk is too small for a second full copy.
+# No -t/-p: rsync must not touch an unchanged file, which the live site shares; a changed one is written anew, not in place.
+rsync -rlz --checksum --delete -e "ssh -i $KEY -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20" "$TMP/src/dist/" "$SERVER:/opt/bibliotheque/dist.new/"
 ssh_ 'cd /opt/bibliotheque && rm -rf dist.old && mv dist dist.old && mv dist.new dist && systemctl restart bibliotheque && sleep 3 && echo "service: $(systemctl is-active bibliotheque)" && rm -rf dist.old'
 curl -s -o /dev/null -m 20 -w "live site $URL/: %{http_code}\n" "$URL/"
