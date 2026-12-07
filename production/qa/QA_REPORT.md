@@ -97,11 +97,19 @@ if the two languages should stand line against line.
 | the-islanders | ok (one "**" left in the text) |
 | a-common-story | **not ok**, see below |
 
-**A Common Story.** Part XVI: the English drops sentences in at least six paragraphs (for example paragraph 20 of the part:
-31 English words for 93 Russian; the story of Alexander's errand and the Thursday evening is missing). Part XVIII: the
-Russian "source" itself reads like a retelling, not Goncharov's text ("Тётка уговорила его, хоть он и ворчал, что не хочет
-в эту толпу…"). Both need a comparison with the original before this book is published. Its nine videos are already
-uploaded (private) with this text.
+**A Common Story** (compared in full with the ru.wikisource text on 7 December):
+
+- It is an abridged edition by design (`build_inputs.py`; the note in book.json says so). The novel has 97,033 Russian
+  words, ours has 62,233.
+- Parts I-XIII (all of Part One of the novel) and the Epilogue (XX): complete, every paragraph is the original word for word.
+- Parts XIV-XIX (Part Two of the novel): 9,579 of 46,936 original words kept (20%), joined by 69 "bridge" paragraphs
+  (2,596 words) **written by us in Russian**, not by Goncharov. They are printed in the Russian text without any mark.
+- English against Russian: complete everywhere except part XVI, where 6 paragraphs (15, 19, 37, 41, 44, 74) are
+  shortened in English although the Russian paragraph is printed whole (about 230 words missing in all).
+- The nine videos (private) read this abridged text.
+
+To decide before publishing: keep it abridged and mark the bridges, or translate Part Two in full (about 37,000 more
+Russian words, roughly 5 more hours of audio and new videos for parts 6-9).
 
 ## 4. Missing pieces
 
