@@ -19,7 +19,15 @@
     "XVII",
     "XVIII",
     "XIX",
-    "XX"
+    "XX",
+    "XXI",
+    "XXII",
+    "XXIII",
+    "XXIV",
+    "XXV",
+    "XXVI",
+    "XXVII",
+    "XXVIII"
   ],
   "names": {
     "I": "The Parting of Anna Pavlovna",
@@ -35,13 +43,21 @@
     "XI": "Yes or No",
     "XII": "Midnight Visitor",
     "XIII": "The Magic Circle",
-    "XIV": "A Lesson in Friendship",
-    "XV": "The Burnt Manuscript",
-    "XVI": "The Widow and the Vases",
-    "XVII": "The Lying Sofa and the Pike",
-    "XVIII": "The Concert and the Fireside",
-    "XIX": "Home at Grachi",
-    "XX": "The Epilogue: A Common Story"
+    "XIV": "Sorrow in Velvet",
+    "XV": "A Lesson in Friendship",
+    "XVI": "The Burnt Manuscript",
+    "XVII": "The Widow and the Vases",
+    "XVIII": "A Heart Raised on Novels",
+    "XIX": "The Word Is Found: Boredom",
+    "XX": "On the Sofa",
+    "XXI": "The Pike and Antigone",
+    "XXII": "The Summerhouse",
+    "XXIII": "The Concert and the Fireside",
+    "XXIV": "A Heavy Cross",
+    "XXV": "Home at Grachi",
+    "XXVI": "The Cure",
+    "XXVII": "Back to the Whirlpool",
+    "XXVIII": "The Epilogue: A Common Story"
   },
   "art": {
     "I": "packing_room",
@@ -57,13 +73,21 @@
     "XI": "lyubetsky_drawing_room",
     "XII": "uncle_study_night",
     "XIII": "corridor_door",
-    "XIV": "uncle_drawing_room",
-    "XV": "alexander_fireplace",
-    "XVI": "tafaeva_salon",
-    "XVII": "river_fishing",
-    "XVIII": "uncle_drawing_room",
-    "XIX": "grachi_lake_balcony",
-    "XX": "uncle_study_doctor"
+    "XIV": "aunt_alone_velvet",
+    "XV": "uncle_drawing_room",
+    "XVI": "alexander_fireplace",
+    "XVII": "tafaeva_salon",
+    "XVIII": "yulia_reading_novels",
+    "XIX": "tafaeva_boudoir",
+    "XX": "alexander_room",
+    "XXI": "river_fishing",
+    "XXII": "garden_arbour_dusk",
+    "XXIII": "uncle_drawing_room",
+    "XXIV": "heavy_cross",
+    "XXV": "grachi_lake_balcony",
+    "XXVI": "anton_dinner_yevsey",
+    "XXVII": "lime_garden_summer",
+    "XXVIII": "uncle_study_doctor"
   },
   "scenes": [
     {
@@ -383,171 +407,615 @@
       "art": "uncle_drawing_room"
     },
     {
-      "id": 2770,
-      "art": "uncle_study"
-    },
-    {
-      "id": 2776,
-      "art": "dining_table"
-    },
-    {
-      "id": 2778,
+      "id": 2775,
       "art": "uncle_drawing_room"
     },
     {
-      "id": 2885,
-      "art": "night_bedroom"
+      "id": 2796,
+      "art": "aunt_alone_velvet"
     },
     {
-      "id": 2887,
-      "art": "uncle_drawing_room"
-    },
-    {
-      "id": 2892,
-      "art": "night_bedroom"
-    },
-    {
-      "id": 2908,
-      "art": "alexander_fireplace"
-    },
-    {
-      "id": 2925,
-      "art": "uncle_drawing_room"
-    },
-    {
-      "id": 2938,
+      "id": 2801,
       "art": "tafaeva_salon"
     },
     {
-      "id": 2967,
+      "id": 2810,
+      "art": "aunt_alone_velvet"
+    },
+    {
+      "id": 2818,
       "art": "uncle_drawing_room"
     },
     {
-      "id": 2996,
-      "art": "tafaeva_boudoir"
+      "id": 2824,
+      "art": "nevsky_walk"
     },
     {
-      "id": 3005,
-      "art": "tafaeva_boudoir"
+      "id": 2830,
+      "art": "friend_card_party"
     },
     {
-      "id": 3023,
-      "art": "petersburg_street"
+      "id": 2836,
+      "art": "aunt_alone_velvet"
+    },
+    {
+      "id": 2839,
+      "art": "wife_request"
+    },
+    {
+      "id": 2886,
+      "art": "uncle_study"
+    },
+    {
+      "id": 2907,
+      "art": "wife_request"
+    },
+    {
+      "id": 2927,
+      "art": "dining_table"
+    },
+    {
+      "id": 2931,
+      "art": "uncle_drawing_room"
+    },
+    {
+      "id": 2952,
+      "art": "reading_scraps"
+    },
+    {
+      "id": 2979,
+      "art": "uncle_drawing_room"
+    },
+    {
+      "id": 3001,
+      "art": "uncle_pacing"
     },
     {
       "id": 3027,
-      "art": "tafaeva_boudoir"
+      "art": "reading_scraps"
     },
     {
-      "id": 3041,
-      "art": "alexander_room"
+      "id": 3047,
+      "art": "fable_beasts"
     },
     {
-      "id": 3088,
+      "id": 3084,
+      "art": "uncle_pacing"
+    },
+    {
+      "id": 3102,
       "art": "uncle_drawing_room"
     },
     {
-      "id": 3103,
-      "art": "alexander_room"
-    },
-    {
-      "id": 3132,
-      "art": "river_fishing"
-    },
-    {
-      "id": 3212,
-      "art": "garden_arbour_dusk"
-    },
-    {
-      "id": 3225,
-      "art": "autumn_riverbank"
-    },
-    {
-      "id": 3237,
-      "art": "alexander_room"
-    },
-    {
-      "id": 3239,
-      "art": "concert_hall"
-    },
-    {
-      "id": 3241,
+      "id": 3130,
       "art": "uncle_drawing_room"
     },
     {
-      "id": 3285,
-      "art": "farewell_hall"
+      "id": 3150,
+      "art": "mother_letter"
+    },
+    {
+      "id": 3195,
+      "art": "aunt_nephew_sofa"
+    },
+    {
+      "id": 3233,
+      "art": "uncle_pacing"
+    },
+    {
+      "id": 3267,
+      "art": "uncle_drawing_room"
     },
     {
       "id": 3295,
-      "art": "diligence_road"
-    },
-    {
-      "id": 3303,
-      "art": "grachi_lake_balcony"
-    },
-    {
-      "id": 3308,
-      "art": "breakfast_table"
-    },
-    {
-      "id": 3314,
-      "art": "grachi_porch"
-    },
-    {
-      "id": 3335,
-      "art": "evening_parlor"
-    },
-    {
-      "id": 3357,
-      "art": "breakfast_table"
-    },
-    {
-      "id": 3359,
-      "art": "evening_parlor"
-    },
-    {
-      "id": 3381,
-      "art": "grachi_bedroom"
-    },
-    {
-      "id": 3401,
-      "art": "lime_garden_summer"
-    },
-    {
-      "id": 3407,
       "art": "night_bedroom"
     },
     {
-      "id": 3410,
-      "art": "uncle_study_doctor"
+      "id": 3300,
+      "art": "uncle_drawing_room"
     },
     {
-      "id": 3460,
+      "id": 3317,
       "art": "uncle_drawing_room"
+    },
+    {
+      "id": 3338,
+      "art": "uncle_drawing_room"
+    },
+    {
+      "id": 3362,
+      "art": "mother_letter"
+    },
+    {
+      "id": 3372,
+      "art": "night_bedroom"
+    },
+    {
+      "id": 3395,
+      "art": "letter_reading"
+    },
+    {
+      "id": 3418,
+      "art": "letter_reading"
+    },
+    {
+      "id": 3433,
+      "art": "alexander_fireplace"
+    },
+    {
+      "id": 3457,
+      "art": "alexander_fireplace"
+    },
+    {
+      "id": 3492,
+      "art": "surkov_dandy"
+    },
+    {
+      "id": 3504,
+      "art": "tafaeva_boudoir"
+    },
+    {
+      "id": 3509,
+      "art": "fireside_commission"
+    },
+    {
+      "id": 3537,
+      "art": "tafaeva_salon"
     },
     {
       "id": 3560,
-      "art": "boudoir_fireplace"
-    },
-    {
-      "id": 3570,
       "art": "uncle_drawing_room"
     },
     {
-      "id": 3626,
-      "art": "alexander_arrives"
+      "id": 3584,
+      "art": "tafaeva_salon"
     },
     {
-      "id": 3703,
-      "art": "boudoir_fireplace"
+      "id": 3600,
+      "art": "surkov_dandy"
+    },
+    {
+      "id": 3654,
+      "art": "yulia_alexander_sofa"
+    },
+    {
+      "id": 3676,
+      "art": "uncle_drawing_room"
+    },
+    {
+      "id": 3709,
+      "art": "surkov_complains"
+    },
+    {
+      "id": 3730,
+      "art": "uncle_ash_flowers"
+    },
+    {
+      "id": 3746,
+      "art": "cab_liteynaya"
+    },
+    {
+      "id": 3752,
+      "art": "yulia_reading_novels"
+    },
+    {
+      "id": 3762,
+      "art": "french_tutor_notebook"
+    },
+    {
+      "id": 3773,
+      "art": "german_tutor_cupboard"
+    },
+    {
+      "id": 3778,
+      "art": "french_tutor_notebook"
+    },
+    {
+      "id": 3783,
+      "art": "yulia_debut"
     },
     {
       "id": 3789,
-      "art": "uncle_study_doctor"
+      "art": "tafaeva_boudoir"
+    },
+    {
+      "id": 3793,
+      "art": "summer_walk_fireworks"
+    },
+    {
+      "id": 3815,
+      "art": "summer_walk_fireworks"
+    },
+    {
+      "id": 3824,
+      "art": "uncle_drawing_room"
     },
     {
       "id": 3839,
+      "art": "tafaeva_boudoir"
+    },
+    {
+      "id": 3849,
+      "art": "tafaeva_salon"
+    },
+    {
+      "id": 3860,
+      "art": "magic_circle_visions"
+    },
+    {
+      "id": 3866,
+      "art": "tafaeva_boudoir"
+    },
+    {
+      "id": 3873,
+      "art": "yulia_alexander_sofa"
+    },
+    {
+      "id": 3906,
+      "art": "tafaeva_boudoir"
+    },
+    {
+      "id": 3930,
+      "art": "petersburg_street"
+    },
+    {
+      "id": 3939,
+      "art": "tafaeva_boudoir"
+    },
+    {
+      "id": 3972,
+      "art": "yulia_fury"
+    },
+    {
+      "id": 4002,
+      "art": "alexander_room"
+    },
+    {
+      "id": 4039,
+      "art": "uncle_nephew_rescue"
+    },
+    {
+      "id": 4097,
+      "art": "uncle_drawing_room"
+    },
+    {
+      "id": 4125,
+      "art": "alexander_room"
+    },
+    {
+      "id": 4170,
+      "art": "sofa_dispute"
+    },
+    {
+      "id": 4185,
+      "art": "sofa_dispute"
+    },
+    {
+      "id": 4197,
+      "art": "alexander_wasted_face"
+    },
+    {
+      "id": 4228,
+      "art": "restaurant_revels"
+    },
+    {
+      "id": 4237,
+      "art": "night_bedroom"
+    },
+    {
+      "id": 4242,
+      "art": "alexander_brooding_night"
+    },
+    {
+      "id": 4250,
+      "art": "sofa_dispute"
+    },
+    {
+      "id": 4257,
+      "art": "lime_garden_summer"
+    },
+    {
+      "id": 4260,
+      "art": "concert_hall"
+    },
+    {
+      "id": 4273,
+      "art": "kostyakov_peski"
+    },
+    {
+      "id": 4280,
+      "art": "river_fishing"
+    },
+    {
+      "id": 4297,
+      "art": "river_fishing"
+    },
+    {
+      "id": 4310,
+      "art": "kostyakov_scolds"
+    },
+    {
+      "id": 4330,
+      "art": "kostyakov_scolds"
+    },
+    {
+      "id": 4347,
+      "art": "idyllic_fisherman"
+    },
+    {
+      "id": 4385,
+      "art": "liza_profile_wind"
+    },
+    {
+      "id": 4393,
+      "art": "river_fishing"
+    },
+    {
+      "id": 4438,
+      "art": "idyllic_fisherman"
+    },
+    {
+      "id": 4441,
+      "art": "samovar_on_bank"
+    },
+    {
+      "id": 4457,
+      "art": "childe_harold_bench"
+    },
+    {
+      "id": 4484,
+      "art": "childe_harold_bench"
+    },
+    {
+      "id": 4502,
+      "art": "alexander_hurries_to_river"
+    },
+    {
+      "id": 4516,
+      "art": "alexander_hurries_to_river"
+    },
+    {
+      "id": 4565,
+      "art": "liza_waiting_sunset"
+    },
+    {
+      "id": 4573,
+      "art": "liza_waiting_sunset"
+    },
+    {
+      "id": 4576,
+      "art": "childe_harold_bench"
+    },
+    {
+      "id": 4599,
+      "art": "path_to_summerhouse"
+    },
+    {
+      "id": 4605,
+      "art": "garden_arbour_dusk"
+    },
+    {
+      "id": 4615,
+      "art": "garden_arbour_dusk"
+    },
+    {
+      "id": 4630,
+      "art": "drawbridge_leap"
+    },
+    {
+      "id": 4641,
+      "art": "autumn_riverbank"
+    },
+    {
+      "id": 4666,
+      "art": "alexander_room"
+    },
+    {
+      "id": 4688,
+      "art": "concert_hall"
+    },
+    {
+      "id": 4693,
+      "art": "concert_hall"
+    },
+    {
+      "id": 4700,
+      "art": "uncle_drawing_room"
+    },
+    {
+      "id": 4742,
+      "art": "fireside_confession"
+    },
+    {
+      "id": 4751,
+      "art": "aunt_nephew_sofa"
+    },
+    {
+      "id": 4758,
+      "art": "fireside_confession"
+    },
+    {
+      "id": 4780,
+      "art": "heavy_cross"
+    },
+    {
+      "id": 4805,
+      "art": "nephew_accuses"
+    },
+    {
+      "id": 4824,
+      "art": "heavy_cross"
+    },
+    {
+      "id": 4837,
+      "art": "nephew_accuses"
+    },
+    {
+      "id": 4871,
+      "art": "uncle_sermon"
+    },
+    {
+      "id": 4875,
+      "art": "heavy_cross"
+    },
+    {
+      "id": 4900,
+      "art": "uncle_sermon"
+    },
+    {
+      "id": 4919,
+      "art": "farewell_hall"
+    },
+    {
+      "id": 4959,
+      "art": "diligence_road"
+    },
+    {
+      "id": 4968,
+      "art": "grachi_lake_balcony"
+    },
+    {
+      "id": 4976,
+      "art": "grachi_storm_village"
+    },
+    {
+      "id": 4985,
+      "art": "breakfast_table"
+    },
+    {
+      "id": 5007,
+      "art": "karpovna_poor_house"
+    },
+    {
+      "id": 5021,
+      "art": "anna_dream_lake"
+    },
+    {
+      "id": 5032,
+      "art": "grove_road"
+    },
+    {
+      "id": 5057,
+      "art": "grachi_porch"
+    },
+    {
+      "id": 5088,
+      "art": "agrafena_room"
+    },
+    {
+      "id": 5114,
+      "art": "grachi_lake_balcony"
+    },
+    {
+      "id": 5116,
+      "art": "evening_parlor"
+    },
+    {
+      "id": 5173,
+      "art": "yevsey_boots_petersburg"
+    },
+    {
+      "id": 5200,
+      "art": "evening_parlor"
+    },
+    {
+      "id": 5238,
+      "art": "anton_dinner_yevsey"
+    },
+    {
+      "id": 5270,
+      "art": "petersburg_street"
+    },
+    {
+      "id": 5299,
+      "art": "restaurant_revels"
+    },
+    {
+      "id": 5324,
+      "art": "breakfast_table"
+    },
+    {
+      "id": 5340,
+      "art": "evening_parlor"
+    },
+    {
+      "id": 5366,
+      "art": "evening_parlor"
+    },
+    {
+      "id": 5401,
+      "art": "village_church_vespers"
+    },
+    {
+      "id": 5416,
+      "art": "grachi_bedroom"
+    },
+    {
+      "id": 5446,
+      "art": "lime_garden_summer"
+    },
+    {
+      "id": 5449,
+      "art": "father_planting_limes"
+    },
+    {
+      "id": 5462,
+      "art": "village_street_window"
+    },
+    {
+      "id": 5472,
+      "art": "alexander_window_bored"
+    },
+    {
+      "id": 5480,
+      "art": "alexander_desk_candle"
+    },
+    {
+      "id": 5486,
+      "art": "alexander_balcony_sunset"
+    },
+    {
+      "id": 5489,
+      "art": "anton_dinner_yevsey"
+    },
+    {
+      "id": 5490,
+      "art": "alexander_desk_candle"
+    },
+    {
+      "id": 5495,
+      "art": "yellow_flower_letter"
+    },
+    {
+      "id": 5498,
+      "art": "uncle_study_doctor"
+    },
+    {
+      "id": 5548,
+      "art": "uncle_drawing_room"
+    },
+    {
+      "id": 5648,
+      "art": "boudoir_fireplace"
+    },
+    {
+      "id": 5658,
+      "art": "uncle_drawing_room"
+    },
+    {
+      "id": 5714,
+      "art": "alexander_arrives"
+    },
+    {
+      "id": 5791,
+      "art": "boudoir_fireplace"
+    },
+    {
+      "id": 5877,
+      "art": "uncle_study_doctor"
+    },
+    {
+      "id": 5927,
       "art": "study_embrace"
     }
   ],
@@ -612,8 +1080,8 @@
   "ru": {
     "title": "Обыкновенная история",
     "author": "Иван Гончаров",
-    "note": "Роман в сокращённом издании для чтения: первая часть и эпилог целиком, вторая часть сокращена, между отрывками стоят краткие пересказы.",
-    "source_note": "Текст с ru.wikisource.org, по изданию: И. А. Гончаров, Собрание сочинений в восьми томах, т. 1 (М.: Гослитиздат, 1952). Первая часть романа (части I–XIII здесь) и эпилог даны полностью; вторая часть (части XIV–XIX здесь) сокращена примерно до четверти, между выбранными отрывками стоят краткие пересказы.",
+    "note": "Полный текст романа для чтения: обе части и эпилог, без сокращений. Деление на 28 частей с названиями сделано для этого издания.",
+    "source_note": "Текст с ru.wikisource.org, по изданию: И. А. Гончаров, Собрание сочинений в восьми томах, т. 1 (М.: Гослитиздат, 1952). Роман дан полностью: первая часть (части I–XIII здесь), вторая часть (части XIV–XXVII) и эпилог (часть XXVIII).",
     "contents": "Содержание",
     "back": "О тексте",
     "small": "Текст романа находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
@@ -632,13 +1100,21 @@
       "XI": "Да или нет",
       "XII": "Полуночный гость",
       "XIII": "Магический круг",
-      "XIV": "Урок дружбы",
-      "XV": "Сожжённая рукопись",
-      "XVI": "Вдова и вазы",
-      "XVII": "Диван и щука",
-      "XVIII": "Концерт и камин",
-      "XIX": "Возвращение в Грачи",
-      "XX": "Эпилог: Обыкновенная история"
+      "XIV": "Страдания под бархатом",
+      "XV": "Урок дружбы",
+      "XVI": "Сожжённая рукопись",
+      "XVII": "Вдова и вазы",
+      "XVIII": "Сердце, воспитанное романами",
+      "XIX": "Слово найдено: скука",
+      "XX": "На диване",
+      "XXI": "Щука и Антигона",
+      "XXII": "Беседка",
+      "XXIII": "Концерт и камин",
+      "XXIV": "Тяжкий крест",
+      "XXV": "Возвращение в Грачи",
+      "XXVI": "Лечение",
+      "XXVII": "Обратно в омут",
+      "XXVIII": "Эпилог: Обыкновенная история"
     }
   },
   "art_desc": {
@@ -670,18 +1146,71 @@
     "supper_table": "A small table laid for a late supper in the study: cold turkey, cutlets, a bottle of Lafite with a green seal, glasses; the uncle in his dressing gown eats calmly while the nephew sits untouched across from him. Lamplight, wry comic mood.",
     "corridor_door": "The study door ajar onto a dark corridor, a lit lamp inside; a faint female silhouette and a trail of dress hem vanishing in the shadow, the two men frozen and turned toward the door. Night, suspense with humour.",
     "uncle_drawing_room": "Lizaveta Alexandrovna's elegant boudoir in the afternoon: she sits with embroidery by a window, and young Alexander in a dark frock coat stands before her with a theatrically gloomy pose; velvet curtains, rich furniture, small ornaments, soft grey Petersburg light.",
+    "aunt_alone_velvet": "A young, beautiful woman in a dark silk dress sits alone in a luxurious Petersburg boudoir, her eyes closed and her hands idle in her lap, surrounded by velvet, costly trinkets, porcelain and gilt furniture that only make the room feel colder. Grey window light, quiet sadness.",
+    "tafaeva_salon": "An evening reception in a Petersburg drawing room of the 1840s: a composed, well-dressed man of about forty warmly shakes the hand of a flattered young guest and leads him towards his own young wife, who watches her husband with a searching, disappointed look. Candles, mirrors, polite smiles.",
+    "friend_card_party": "A bachelor's room at night full of cigar smoke: about ten men sit round green card tables under candles, the cheerful host laughing over his cards, while a gloomy young man sits quite alone on a sofa at the side with his hat on his knees. Decanters and a supper table in the background.",
+    "wife_request": "Pyotr Ivanych's study in the daytime: a young wife leans coaxingly on the edge of her husband's heavy desk, and he, in a dressing gown, half pulls a wallet from his pocket with a puzzled, good-humoured frown. Ledgers, an inkstand, bookcases, calm light.",
     "dining_table": "A well-set dinner table in the Aduyevs' dining room after the meal: crystal decanters, bottles, plates, a silent young man in a dark coat rolling bread pellets at one end, the uncle and aunt seated across; candles, evening mood.",
-    "alexander_fireplace": "A dim room lit by the glow of a fireplace: a young man with tongs standing helplessly over a burning thick notebook, an older man in an armchair calmly pushing it deeper into the coals with a cane; flames, smoke, black ash, drawn curtains.",
-    "tafaeva_salon": "Evening reception in a widow's elegant Petersburg drawing room: a dozen guests in groups, a bearded foreigner, an officer, a dandy with a cane and a huge tie-pin, a pale young woman at the centre, candlelight, a tall window overlooking a house opposite, mood of comic rivalry.",
-    "tafaeva_boudoir": "A pale young woman's boudoir in Petersburg: sofa, shawl, a fireplace, piano, a clock on the wall, a young man and a languid woman sitting together, tender lamplight, a feeling of closeness turning to oppression.",
+    "reading_scraps": "A drawing room after dinner: a young man stands by the lamp holding two small leaves of paper taken from his pocketbook and reads from them with a bitter, solemn face; his uncle in an armchair laughs a quiet, measured laugh, and his aunt looks up from her needlework. Warm lamplight.",
+    "uncle_pacing": "The uncle, risen from his armchair, paces up and down the drawing room with his hands behind his back and a shrug of the shoulders; torn scraps of paper lie on the carpet, the nephew stands by the dark window, and the wife holds out her hands towards her husband. Evening, lamplight.",
+    "fable_beasts": "A whimsical picture: a row of well-dressed Petersburg ladies and gentlemen of the 1840s at an evening party, each casting on the wall behind them the shadow of a fable animal, a fox, an ass, a wolf, a monkey; in the foreground a young man points at them scornfully. Candlelight, satirical mood.",
+    "mother_letter": "A young man stands by a small writing bureau and covers his face with an open letter in an old-fashioned hand; the aunt beside him touches his sleeve, and the uncle watches from his armchair with a calm, slightly ironic look. Evening lamp, hushed mood.",
+    "aunt_nephew_sofa": "The aunt and her nephew alone on a sofa in the lamplit drawing room after the uncle has left: she gives him her hand, he sits bowed and crushed, a closed door behind them. Tender, quiet, a little sad.",
+    "letter_reading": "A bachelor’s room at night in 1840s Petersburg: a pale young man stands by a single candle reading a letter aloud, his voice failing, while his uncle sits in an armchair in a greatcoat, smoking a cigar and tapping a cane against his boot; a returned packet lies open on the table.",
+    "alexander_fireplace": "A young man in a fury pulls open the drawers of a writing desk and flings notebooks, loose sheets and scraps into a blazing fireplace, paper flying through the air; his uncle, seated calmly, holds out one more sheet of verses and pokes with his cane in the wastepaper basket under the table; night, firelight, 1840s Petersburg.",
+    "surkov_dandy": "A portrait of a Petersburg dandy of the 1840s, nearly forty: tall, rosy and sleek, with curled hair, a fashionable tailcoat, a bright waistcoat and a huge tie-pin, holding theatre tickets and a bouquet and smiling with self-satisfaction before a smart carriage and a pair of horses; light, comic mood.",
+    "fireside_commission": "Two armchairs drawn close together before a dying fire with a heap of black paper ash in the grate: the uncle leans forward, smiling shrewdly with one finger raised, while the nephew looks up at the ceiling in bewilderment; night, the room lit only by embers and one candle, 1840s Petersburg.",
+    "yulia_alexander_sofa": "The pale young widow and the fair-haired young man deep in talk side by side on a sofa in her drawing room, while the snubbed dandy hovers behind them hat in hand, ignored. Warm candlelight, quiet comedy.",
+    "surkov_complains": "A study in Petersburg: the dandy Surkov shouting and gesticulating in a rage, the calm uncle rolled back from him in his armchair with a pen still in his hand, papers on the desk. Daylight, comic mood.",
+    "uncle_ash_flowers": "The uncle’s drawing room: Pyotr Ivanych carelessly tapping cigar ash into a flower pot on the windowsill while his young wife reproaches him, the nephew sitting with bowed head, one leg crossed over the other. Winter afternoon light.",
+    "cab_liteynaya": "A young man in a greatcoat riding in a hired sledge-cab along a snowy Petersburg street at dusk, lost in happy thought, the bearded cabman turning round to ask the way, lamps being lit along the house fronts.",
+    "yulia_reading_novels": "A pale, dreamy girl of the 1830s curled in a window seat devouring a French novel, a pile of romances beside her, an untouched grammar on the table, sunset behind a merchant’s house across the street. Soft melancholy light.",
+    "french_tutor_notebook": "A schoolroom in a wealthy Petersburg house: an elegant French tutor with a thin notebook patting the hand of his blushing girl pupil, the parents hovering respectfully in the doorway. Daylight, gentle satire.",
+    "german_tutor_cupboard": "A poor German teacher’s garret: he stands before a broken cupboard with its door leaning against the wall, old boots, a sugar loaf, a decanter and a coffee mill pulled out on the floor, slapping two dusty books together, a cloud of dust over his head. Comic, dim light.",
+    "yulia_debut": "A Petersburg ballroom of the 1830s: a pale, pensive girl of eighteen with an airy waist drifting past, a stout official of forty-five with a cross at his neck gazing at her from the card table. Chandeliers, gentle irony.",
+    "tafaeva_boudoir": "A pale young woman’s boudoir in Petersburg: sofa, shawl, a fireplace, piano, a clock on the wall, a young man and a languid woman sitting together, tender lamplight, a feeling of closeness turning to oppression.",
+    "summer_walk_fireworks": "A summer evening in a park outside Petersburg: far from the crowd watching fireworks and a band, a young couple strolling arm in arm, glimpsed between the trees. Soft twilight, idyllic.",
+    "magic_circle_visions": "The young man sitting silent on the sofa beside the contented pale woman, staring into the distance, where faint visions float: laughing friends, a brilliant ball, his busy uncle at a desk, an abandoned pile of papers. Lamplight, wistful.",
+    "yulia_fury": "The boudoir by day: the pale woman transformed by rage and despair, curls loose, eyes burning, arm raised in threat, the young man standing wooden and cold, shifting from foot to foot, hat in hand. Harsh light, drama.",
+    "uncle_nephew_rescue": "The nephew’s lodging: the uncle seated calmly, amused, while the young man paces the room clutching his hat in agitation; in the doorway a servant with his hand thrust inside a polished boot. Grey winter daylight, wry comedy.",
+    "sofa_dispute": "The same untidy bachelor's room: the uncle, neat in a tailcoat, sitting upright on a chair and arguing with one finger raised, the nephew in a worn dressing gown slumped on the sofa with his arms folded, a draughts board and a fishing rod in the corner, dull daylight.",
+    "alexander_wasted_face": "Close view of a young man of the 1840s with a thin face, sunken eyes and early lines on his forehead, laughing bitterly and offering a cigar, while his elderly uncle leans forward and studies him with alarm; a shabby room, flat grey light.",
+    "restaurant_revels": "A private room in a Petersburg restaurant at night in the 1840s: young men in tailcoats round a table crowded with bottles, raising foaming glasses and smashing them on the floor, candles guttering, one pale young man among them looking away, feverish gaiety.",
+    "alexander_brooding_night": "A young man lying awake on a sofa in the dark, one hand pressed to his heart; above him, like smoke, a faint vision of a garden path with a girl in a light dress smiling at another man; cold moonlight from the window.",
+    "lime_garden_summer": "A daydream of a quiet Russian country estate in the 1840s: a manor house above a lake among lime trees, a young squire on the porch with a wife and children, peasants bowing, roses along the fence; soft, hazy, idealised light, the edges of the picture dissolving into mist.",
+    "concert_hall": "A crowded Petersburg evening party, people laughing and chattering in groups under chandeliers, and one pale young man in a black tailcoat standing apart by a column with half-closed, sleepy eyes, already turning towards the door.",
+    "kostyakov_peski": "A quiet street of wooden houses in the Sands district of Petersburg: an old man in a patent-leather cap and a dressing gown belted with a pocket handkerchief strolling along and looking with interest at a funeral procession passing by; a cook at a gate, summer day.",
     "river_fishing": "A summer riverbank with willows, an old angler in a leather cap with a battery of fishing rods and a young man leaning on a tree, a large pike thrashing in the water, a tall girl with a parasol and her elderly father watching from behind, afternoon sun.",
+    "kostyakov_scolds": "An old angler in a quilted coat and leather cap angrily straightening six fishing rods on the bank and scolding over his shoulder, an old gentleman in a white smock listening politely, and in the background a gloomy young man sitting apart on a bench under a tree.",
+    "idyllic_fisherman": "A young man dressed with care for fishing, a new coat and a little blue kerchief at his neck, his hair curled, sitting under a tree in a picturesque pose and looking away, while a girl with a parasol flushes with anger and her old father bows; summer afternoon by the river.",
+    "liza_profile_wind": "A tall girl in a silk mantilla standing sideways on a riverbank and leaning on her old father's arm, the wind lifting a curl from her face and playing with her dress as she gazes at the water; a young man on a bench watching her and knocking the heads off flowers with a switch.",
+    "samovar_on_bank": "A steaming samovar on a small table set on the grass by a river, a girl pouring tea, an old angler in a leather cap holding out his glass for rum, an old gentleman in a white smock, and a young man standing aside refusing a cup; summer evening.",
+    "childe_harold_bench": "A bench under a tree by a small brook: a young man holding an open French volume of Byron and laying his hand on the hand of a girl who looks up at him; the brook running shallow and bright between green banks, a scrap of sky reflected in it.",
+    "alexander_hurries_to_river": "A young man striding quickly along a field path towards a river, pulling by the sleeve an old angler loaded with rods and a pail; ahead, by the trees on the bank, the small figures of a girl and her father coming to meet them; warm evening light.",
+    "liza_waiting_sunset": "An open droshky rolling along a road by the river at sunset, an old angler with a bundle of rods chattering, a young man beside him smiling to himself with half-closed eyes; behind them, far off, a girl's light figure at a garden fence.",
+    "path_to_summerhouse": "A girl in a light dress leading the way along a path at the edge of a field towards a wooden summerhouse in the corner of a garden, glancing back timidly; a young man following close behind her, his eyes on her shoulders; evening.",
     "garden_arbour_dusk": "A garden summerhouse at dusk in August, an old man in a white blouse sitting in the dark corner and a young man in a coat frozen in the doorway, lanterns not yet lit, shadows of trees.",
+    "drawbridge_leap": "A black river at night with long misshapen shadows on the waves and a wooden pontoon bridge parting in the middle to let barges through, a young man in a coat caught in mid-leap over the widening gap of black water, a sleepy watchman with a lantern on the far half, masts of barges gliding past.",
     "autumn_riverbank": "A bleak autumn riverbank, bare trees, yellow leaves on the ground, a lead-grey river and sky, a girl in a short jacket with a kerchief on a bench, her father in a greatcoat reaching out to lead her home, a rowing boat drawn up on the shore.",
-    "concert_hall": "A crowded Petersburg concert hall by chandelier light, a thin German violinist on the platform with raised bow, rows of silhouetted listeners, a young man pale and bowed beside a pillar, a lady beside him.",
+    "fireside_confession": "A young man in a black tailcoat and white gloves sitting by the fireplace of a Petersburg drawing room late at night, staring into the flames as he speaks, his face tired and wooden; a young woman in an evening dress listens from the armchair opposite, alarmed, one candle on the mantelpiece.",
+    "heavy_cross": "Pyotr Ivanych, grey at the temples and bent almost double, shuffling into the drawing room in a dressing gown with one hand pressed to the small of his back; his young wife hurries to him with a cushion, the nephew rises from his chair by the fire. Night, lamplight, wry mood.",
+    "nephew_accuses": "The nephew standing by the mantelpiece and speaking calmly and bitterly down to his uncle, who sits sunk in a deep armchair with a cushion behind him and a footstool under his feet, grimacing; the wife stands between them and watches her husband intently.",
+    "uncle_sermon": "Pyotr Ivanych leaning forward in his armchair in spite of the pain, finger raised, lecturing his nephew about work, ranks and money; behind him through a doorway a study desk heaped with papers and a lamp; the young man listens with lowered eyes.",
     "farewell_hall": "The uncle's hall by day, a young man in a travelling coat taking leave, a weeping woman with a handkerchief, a stern gentleman holding the young man's hands, a trunk by the door, grey light from a window.",
     "diligence_road": "A lumbering coach leaving the city at dawn, a young man leaning from the window with his arms spread towards open fields, a servant on the box, grey rooftops behind, pale golden sky ahead.",
+    "grachi_storm_village": "A Russian village street of the 1840s under a leaden storm sky, a whirlwind driving a pillar of dust, hens and cocks blown along with their tails fanned out, a peasant woman with water pails holding down her skirt, a foolish ram standing calmly in the middle of the road, first lightning over thatched roofs.",
+    "karpovna_poor_house": "A poor gentry house in the Russian provinces of the 1840s, crooked door frames, a sagging floor and a leaking roof, a table with soup, curd tarts and mutton, a tired young mother surrounded by five small children, a stout guest in a frock coat being pressed to stay while a lame piebald horse waits outside.",
+    "anna_dream_lake": "A dream scene in pale misty colours: an old lady in a cap sitting in her parlour, a maid opposite her holding an empty tray, and in the doorway a sad pale young man pointing through the window to a dark lake with a whirlpool, an icon lamp burning before Our Lady of Kazan.",
+    "yevsey_boots_petersburg": "A bachelor's lodging in 1840s Petersburg in the morning, a manservant kneeling in the entry polishing a row of gleaming boots with blacking, and through the open door his thin young master bent over a desk heaped with papers, grey city roofs in the window.",
+    "anton_dinner_yevsey": "A manor dining room in the afternoon, a stout grey-haired gentleman with a napkin tucked into his cravat eating half a roast sucking pig with cucumbers and cabbage soup, a thin manservant standing before him answering questions with a glass in his hand, comic and homely.",
+    "village_church_vespers": "The inside of a small Russian village church at sunset, slanting rays on the gold mountings of the icons, a grey-haired priest and a sexton at the altar, a few old women in white kerchiefs prostrate by the door, an old lady near the choir and a pale young man standing alone at the entrance, jackdaws in the dome.",
     "grachi_bedroom": "A young man's bedroom in a country house at early morning light, a pale young man sitting up in bed in alarm, a hunched old woman in a white kerchief slipping out of the door, herbs scattered on the pillow, a lace curtain at the window.",
-    "lime_garden_summer": "A country garden in summer with old lime trees and a balcony, a plump contented young man in a loose dressing gown sitting beside his mother, the lake sparkling behind, a village with hens and a cart in the distance, golden calm.",
+    "father_planting_limes": "A memory in warm faded colours: a young country gentleman in shirtsleeves planting lime saplings in a manor garden, wiping the sweat from his brow and smiling up at his young pregnant wife who sits watching him from the balcony, the lake behind.",
+    "village_street_window": "The view from a manor window on to a Russian village street, painted like a Teniers scene: a yard dog asleep by his kennel, hens and fighting cocks, a herd driven to pasture, peasants with rakes and scythes, a cart of hay on a little bridge, flaxen children wading in puddles under a grey sky.",
+    "alexander_window_bored": "A young man grown stout, in a loose dressing gown, sitting silent and listless at a manor window in autumn, looking past the lime trees and the grey lake, books and unfinished papers pushed aside on the sill, a mood of restlessness.",
+    "alexander_desk_candle": "A young man writing at a wooden desk by a window at dusk, a candle and sheets of paper, a dried yellow flower pressed in a book, the lake and linden trees outside in twilight, a mourning ribbon on the chair, quiet resolve.",
+    "alexander_balcony_sunset": "A young man in mourning black standing on the manor balcony at sunset with a letter in his hand, looking calmly across the lake to a far road leading away through the grove, the empty armchair of his mother beside him, a clear, grave and hopeful light.",
+    "yellow_flower_letter": "A close view of a writing desk in a country house: a dried yellow water lily laid on a sealed letter addressed to Petersburg, beside it a faded old love note and a jar of honey and dried raspberries, the lake glimmering through the window.",
     "uncle_study_doctor": "A grand Petersburg study in the morning: a grey-whiskered, slightly stooping gentleman in a frock coat paces by a large desk and heavy curtains, while a short stout doctor in a buttoned frock coat with a cross on his neck sits in an armchair, one leg crossed over the other; muted, sober light.",
     "boudoir_fireplace": "The same boudoir: the gentleman leans on the mantelpiece of a marble fireplace, gazing in anguish at his silent, listless wife on the sofa; a cold hearth, a ticking clock, shadows heavy on the walls.",
     "alexander_arrives": "A cheerful stout, balding man with a small round belly and an order at his neck bursts into the boudoir, radiant, kissing the lady's hand while the grey-whiskered uncle looks on with a raised eyebrow; bright morning sun at last in the room.",
@@ -696,7 +1225,7 @@
   "year": 1847,
   "title_original": "Обыкновенная история",
   "publication_note": "first published in «Современник» (The Contemporary), 1847",
-  "source_note": "Text from ru.wikisource.org, after I. A. Goncharov, Collected Works in eight volumes, vol. 1 (Moscow: Goslitizdat, 1952). Abridged edition: Parts I to XIII (the whole of Part One of the novel) and the Epilogue are complete; Part Two of the novel (Parts XIV to XIX here) is shortened to about a quarter, with short summaries between the chosen passages.",
+  "source_note": "Text from ru.wikisource.org, after I. A. Goncharov, Collected Works in eight volumes, vol. 1 (Moscow: Goslitizdat, 1952). The complete novel: Part One (Parts I to XIII here), Part Two (Parts XIV to XXVII) and the Epilogue (Part XXVIII), translated paragraph for paragraph.",
   "translated_from": "the Russian original",
   "thumb_art": "petersburg_street",
   "thumb_position": "50% 50%",
@@ -706,7 +1235,7 @@
     "#c9b48a"
   ],
   "summary": "A romantic young man leaves his mother's country estate for Petersburg, where his dry, practical uncle sets out to cure him of dreams, love and poetry. Goncharov's first novel, funny and bitter at once.",
-  "site_description": "Alexander Aduyev, twenty and full of poetry, leaves his doting mother in the village of Grachi for Petersburg, where his uncle Pyotr Ivanych, a cool man of business, tries to cure him of friendship, love and verse. Goncharov's 1847 novel, in an abridged full-cast audiobook in English: Part One and the Epilogue complete, Part Two shortened.",
+  "site_description": "Alexander Aduyev, twenty and full of poetry, leaves his doting mother in the village of Grachi for Petersburg, where his uncle Pyotr Ivanych, a cool man of business, tries to cure him of friendship, love and verse. Goncharov's 1847 novel, complete and unabridged, in a full-cast audiobook in English: both parts and the Epilogue, in fourteen videos.",
   "tags": [
     "Goncharov",
     "Ivan Goncharov",
@@ -723,52 +1252,105 @@
   ],
   "hashtags": "#Goncharov #audiobook #classicliterature #Russianliterature #publicdomain",
   "playlist": "PLVuswr3XMg9E",
-  "text_note": "Abridged edition: Part One of the novel and the Epilogue are complete; Part Two of the novel (here Parts XIV to XIX) is cut to about a quarter, keeping its main scenes, with short summaries between them.",
+  "text_note": "The complete novel, unabridged: Part One (here Parts I to XIII), Part Two (Parts XIV to XXVII) and the Epilogue, translated paragraph for paragraph. The division into 28 titled parts was made for this edition.",
   "art_alt": {
-    "grachi_yard_dawn": "T",
-    "agrafena_room": "A",
-    "packing_room": "A",
-    "grachi_lake_balcony": "V",
-    "grachi_porch": "T",
-    "breakfast_table": "A",
-    "grove_road": "A",
-    "evening_parlor": "A",
-    "uncle_study": "A",
-    "alexander_room": "A",
-    "petersburg_street": "A",
-    "bronze_horseman": "S",
-    "department_hall": "A",
-    "office_desk": "A",
-    "nevsky_walk": "A",
-    "night_bedroom": "A",
-    "uncle_study_shards": "T",
-    "restaurant_counter": "A",
-    "river_boat": "A",
-    "dacha_garden_gate": "A",
-    "lyubetsky_drawing_room": "A",
-    "riverbank_twilight": "T",
-    "dacha_courtyard_riders": "T",
-    "stair_porter": "A",
-    "uncle_study_night": "P",
-    "supper_table": "A",
-    "corridor_door": "T",
-    "uncle_drawing_room": "L",
-    "dining_table": "A",
-    "alexander_fireplace": "A",
-    "tafaeva_salon": "E",
-    "tafaeva_boudoir": "A",
-    "river_fishing": "A",
-    "garden_arbour_dusk": "A",
-    "autumn_riverbank": "A",
-    "concert_hall": "A",
-    "farewell_hall": "T",
-    "diligence_road": "A",
-    "grachi_bedroom": "A",
-    "lime_garden_summer": "A",
-    "uncle_study_doctor": "A",
-    "boudoir_fireplace": "T",
-    "alexander_arrives": "A",
-    "study_embrace": "I"
+    "grachi_yard_dawn": "The yard of a modest country manor in the village of Grachi at dawn:",
+    "agrafena_room": "A cramped warm housekeeper's room behind a big whitewashed stove:",
+    "packing_room": "A country house bedroom in morning light:",
+    "grachi_lake_balcony": "View from a balcony over an old manor garden of lime trees, lilac and wild rose, a lake half golden and half dark blue, ripening fields rising like an amphitheatre to a d",
+    "grachi_porch": "The front porch of a small manor house on a summer morning:",
+    "breakfast_table": "A heavy farewell breakfast in a country dining room:",
+    "grove_road": "A dusty country road at the edge of a birch grove at midday:",
+    "evening_parlor": "A quiet parlor of a country house at evening:",
+    "uncle_study": "A bachelor’s apartment in Petersburg on a winter morning, 1840s:",
+    "alexander_room": "A small plain rented room in Petersburg, narrow window facing a brick wall and chimneys, a young man in a blue frock coat sitting on a narrow bed with a letter and a pen,",
+    "petersburg_street": "A busy grey Petersburg street under a heavy sky, endless rows of identical stone houses with four rows of windows, hurried silhouetted pedestrians hardly looking at each ",
+    "bronze_horseman": "Senate Square in Petersburg at the end of a day, the bronze rider on his rock silhouetted against a glowing sky, the Neva and Admiralty spire in the distance, a young man",
+    "department_hall": "A huge government office hall in Petersburg, rows of desks with scratching clerks in worn frock coats, towering stacks of papers and cupboards, a stout important chief in",
+    "office_desk": "A clerk’s desk in a crowded government office, a young man bent over a mountain of paper copying with a quill, a candle, tears glittering on his lashes, rows of anonymous",
+    "nevsky_walk": "A spring afternoon on a broad Petersburg avenue:",
+    "night_bedroom": "A small bachelor bedroom in Petersburg at night:",
+    "uncle_study_shards": "The same Petersburg study, a few moments after a small disaster:",
+    "restaurant_counter": "A cramped restaurant in Petersburg at about four in the afternoon:",
+    "river_boat": "A rowing boat on the broad Neva on a hot summer evening:",
+    "dacha_garden_gate": "A garden by the river at a country house on a Petersburg island, a summer evening:",
+    "lyubetsky_drawing_room": "A cosy, tastefully furnished country drawing room in summer evening light:",
+    "riverbank_twilight": "The bank of the Neva in the white-night half-light:",
+    "dacha_courtyard_riders": "The yard of a dacha in sunlight:",
+    "stair_porter": "A stone stairwell at night:",
+    "uncle_study_night": "Pyotr Ivanych’s study late at night:",
+    "supper_table": "A small table laid for a late supper in the study:",
+    "corridor_door": "The study door ajar onto a dark corridor, a lit lamp inside;",
+    "uncle_drawing_room": "Lizaveta Alexandrovna's elegant boudoir in the afternoon:",
+    "aunt_alone_velvet": "A young, beautiful woman in a dark silk dress sits alone in a luxurious Petersburg boudoir, her eyes closed and her hands idle in her lap, surrounded by velvet, costly tr",
+    "tafaeva_salon": "An evening reception in a Petersburg drawing room of the 1840s:",
+    "friend_card_party": "A bachelor's room at night full of cigar smoke:",
+    "wife_request": "Pyotr Ivanych's study in the daytime:",
+    "dining_table": "A well-set dinner table in the Aduyevs' dining room after the meal:",
+    "reading_scraps": "A drawing room after dinner:",
+    "uncle_pacing": "The uncle, risen from his armchair, paces up and down the drawing room with his hands behind his back and a shrug of the shoulders;",
+    "fable_beasts": "A whimsical picture:",
+    "mother_letter": "A young man stands by a small writing bureau and covers his face with an open letter in an old-fashioned hand;",
+    "aunt_nephew_sofa": "The aunt and her nephew alone on a sofa in the lamplit drawing room after the uncle has left:",
+    "letter_reading": "A bachelor’s room at night in 1840s Petersburg:",
+    "alexander_fireplace": "A young man in a fury pulls open the drawers of a writing desk and flings notebooks, loose sheets and scraps into a blazing fireplace, paper flying through the air;",
+    "surkov_dandy": "A portrait of a Petersburg dandy of the 1840s, nearly forty:",
+    "fireside_commission": "Two armchairs drawn close together before a dying fire with a heap of black paper ash in the grate:",
+    "yulia_alexander_sofa": "The pale young widow and the fair-haired young man deep in talk side by side on a sofa in her drawing room, while the snubbed dandy hovers behind them hat in hand, ignore",
+    "surkov_complains": "A study in Petersburg:",
+    "uncle_ash_flowers": "The uncle’s drawing room:",
+    "cab_liteynaya": "A young man in a greatcoat riding in a hired sledge-cab along a snowy Petersburg street at dusk, lost in happy thought, the bearded cabman turning round to ask the way, l",
+    "yulia_reading_novels": "A pale, dreamy girl of the 1830s curled in a window seat devouring a French novel, a pile of romances beside her, an untouched grammar on the table, sunset behind a merch",
+    "french_tutor_notebook": "A schoolroom in a wealthy Petersburg house:",
+    "german_tutor_cupboard": "A poor German teacher’s garret:",
+    "yulia_debut": "A Petersburg ballroom of the 1830s:",
+    "tafaeva_boudoir": "A pale young woman’s boudoir in Petersburg:",
+    "summer_walk_fireworks": "A summer evening in a park outside Petersburg:",
+    "magic_circle_visions": "The young man sitting silent on the sofa beside the contented pale woman, staring into the distance, where faint visions float:",
+    "yulia_fury": "The boudoir by day:",
+    "uncle_nephew_rescue": "The nephew’s lodging:",
+    "sofa_dispute": "The same untidy bachelor's room:",
+    "alexander_wasted_face": "Close view of a young man of the 1840s with a thin face, sunken eyes and early lines on his forehead, laughing bitterly and offering a cigar, while his elderly uncle lean",
+    "restaurant_revels": "A private room in a Petersburg restaurant at night in the 1840s:",
+    "alexander_brooding_night": "A young man lying awake on a sofa in the dark, one hand pressed to his heart;",
+    "lime_garden_summer": "A daydream of a quiet Russian country estate in the 1840s:",
+    "concert_hall": "A crowded Petersburg evening party, people laughing and chattering in groups under chandeliers, and one pale young man in a black tailcoat standing apart by a column with",
+    "kostyakov_peski": "A quiet street of wooden houses in the Sands district of Petersburg:",
+    "river_fishing": "A summer riverbank with willows, an old angler in a leather cap with a battery of fishing rods and a young man leaning on a tree, a large pike thrashing in the water, a t",
+    "kostyakov_scolds": "An old angler in a quilted coat and leather cap angrily straightening six fishing rods on the bank and scolding over his shoulder, an old gentleman in a white smock liste",
+    "idyllic_fisherman": "A young man dressed with care for fishing, a new coat and a little blue kerchief at his neck, his hair curled, sitting under a tree in a picturesque pose and looking away",
+    "liza_profile_wind": "A tall girl in a silk mantilla standing sideways on a riverbank and leaning on her old father's arm, the wind lifting a curl from her face and playing with her dress as s",
+    "samovar_on_bank": "A steaming samovar on a small table set on the grass by a river, a girl pouring tea, an old angler in a leather cap holding out his glass for rum, an old gentleman in a w",
+    "childe_harold_bench": "A bench under a tree by a small brook:",
+    "alexander_hurries_to_river": "A young man striding quickly along a field path towards a river, pulling by the sleeve an old angler loaded with rods and a pail;",
+    "liza_waiting_sunset": "An open droshky rolling along a road by the river at sunset, an old angler with a bundle of rods chattering, a young man beside him smiling to himself with half-closed ey",
+    "path_to_summerhouse": "A girl in a light dress leading the way along a path at the edge of a field towards a wooden summerhouse in the corner of a garden, glancing back timidly;",
+    "garden_arbour_dusk": "A garden summerhouse at dusk in August, an old man in a white blouse sitting in the dark corner and a young man in a coat frozen in the doorway, lanterns not yet lit, sha",
+    "drawbridge_leap": "A black river at night with long misshapen shadows on the waves and a wooden pontoon bridge parting in the middle to let barges through, a young man in a coat caught in m",
+    "autumn_riverbank": "A bleak autumn riverbank, bare trees, yellow leaves on the ground, a lead-grey river and sky, a girl in a short jacket with a kerchief on a bench, her father in a greatco",
+    "fireside_confession": "A young man in a black tailcoat and white gloves sitting by the fireplace of a Petersburg drawing room late at night, staring into the flames as he speaks, his face tired",
+    "heavy_cross": "Pyotr Ivanych, grey at the temples and bent almost double, shuffling into the drawing room in a dressing gown with one hand pressed to the small of his back;",
+    "nephew_accuses": "The nephew standing by the mantelpiece and speaking calmly and bitterly down to his uncle, who sits sunk in a deep armchair with a cushion behind him and a footstool unde",
+    "uncle_sermon": "Pyotr Ivanych leaning forward in his armchair in spite of the pain, finger raised, lecturing his nephew about work, ranks and money;",
+    "farewell_hall": "The uncle's hall by day, a young man in a travelling coat taking leave, a weeping woman with a handkerchief, a stern gentleman holding the young man's hands, a trunk by t",
+    "diligence_road": "A lumbering coach leaving the city at dawn, a young man leaning from the window with his arms spread towards open fields, a servant on the box, grey rooftops behind, pale",
+    "grachi_storm_village": "A Russian village street of the 1840s under a leaden storm sky, a whirlwind driving a pillar of dust, hens and cocks blown along with their tails fanned out, a peasant wo",
+    "karpovna_poor_house": "A poor gentry house in the Russian provinces of the 1840s, crooked door frames, a sagging floor and a leaking roof, a table with soup, curd tarts and mutton, a tired youn",
+    "anna_dream_lake": "A dream scene in pale misty colours:",
+    "yevsey_boots_petersburg": "A bachelor's lodging in 1840s Petersburg in the morning, a manservant kneeling in the entry polishing a row of gleaming boots with blacking, and through the open door his",
+    "anton_dinner_yevsey": "A manor dining room in the afternoon, a stout grey-haired gentleman with a napkin tucked into his cravat eating half a roast sucking pig with cucumbers and cabbage soup, ",
+    "village_church_vespers": "The inside of a small Russian village church at sunset, slanting rays on the gold mountings of the icons, a grey-haired priest and a sexton at the altar, a few old women ",
+    "grachi_bedroom": "A young man's bedroom in a country house at early morning light, a pale young man sitting up in bed in alarm, a hunched old woman in a white kerchief slipping out of the ",
+    "father_planting_limes": "A memory in warm faded colours:",
+    "village_street_window": "The view from a manor window on to a Russian village street, painted like a Teniers scene:",
+    "alexander_window_bored": "A young man grown stout, in a loose dressing gown, sitting silent and listless at a manor window in autumn, looking past the lime trees and the grey lake, books and unfin",
+    "alexander_desk_candle": "A young man writing at a wooden desk by a window at dusk, a candle and sheets of paper, a dried yellow flower pressed in a book, the lake and linden trees outside in twil",
+    "alexander_balcony_sunset": "A young man in mourning black standing on the manor balcony at sunset with a letter in his hand, looking calmly across the lake to a far road leading away through the gro",
+    "yellow_flower_letter": "A close view of a writing desk in a country house:",
+    "uncle_study_doctor": "A grand Petersburg study in the morning:",
+    "boudoir_fireplace": "The same boudoir:",
+    "alexander_arrives": "A cheerful stout, balding man with a small round belly and an order at his neck bursts into the boudoir, radiant, kissing the lady's hand while the grey-whiskered uncle l",
+    "study_embrace": "In the study the two men, uncle and nephew, embrace awkwardly in the middle of the room, an open ledger and pen on the desk, a coin and a banknote glinting;"
   },
   "focus": {
     "agrafena_room": [
@@ -799,7 +1381,63 @@
         0.7
       ]
     ],
+    "alexander_balcony_sunset": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "alexander_brooding_night": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "alexander_desk_candle": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
     "alexander_fireplace": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "alexander_hurries_to_river": [
       [
         0.5,
         0.6
@@ -827,7 +1465,7 @@
         0.4
       ]
     ],
-    "autumn_riverbank": [
+    "alexander_wasted_face": [
       [
         0.3,
         0.55
@@ -841,7 +1479,7 @@
         0.72
       ]
     ],
-    "boudoir_fireplace": [
+    "alexander_window_bored": [
       [
         0.68,
         0.55
@@ -855,7 +1493,7 @@
         0.7
       ]
     ],
-    "breakfast_table": [
+    "anna_dream_lake": [
       [
         0.5,
         0.6
@@ -869,7 +1507,119 @@
         0.5
       ]
     ],
+    "anton_dinner_yevsey": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "aunt_alone_velvet": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "aunt_nephew_sofa": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "autumn_riverbank": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "boudoir_fireplace": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "breakfast_table": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
     "bronze_horseman": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "cab_liteynaya": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "childe_harold_bench": [
       [
         0.38,
         0.7
@@ -981,7 +1731,7 @@
         0.5
       ]
     ],
-    "evening_parlor": [
+    "drawbridge_leap": [
       [
         0.38,
         0.7
@@ -995,7 +1745,7 @@
         0.4
       ]
     ],
-    "farewell_hall": [
+    "evening_parlor": [
       [
         0.3,
         0.55
@@ -1009,7 +1759,119 @@
         0.72
       ]
     ],
+    "fable_beasts": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "farewell_hall": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "father_planting_limes": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "fireside_commission": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "fireside_confession": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "french_tutor_notebook": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "friend_card_party": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
     "garden_arbour_dusk": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "german_tutor_cupboard": [
       [
         0.68,
         0.55
@@ -1065,7 +1927,7 @@
         0.72
       ]
     ],
-    "grachi_yard_dawn": [
+    "grachi_storm_village": [
       [
         0.68,
         0.55
@@ -1079,7 +1941,7 @@
         0.7
       ]
     ],
-    "grove_road": [
+    "grachi_yard_dawn": [
       [
         0.5,
         0.6
@@ -1093,7 +1955,7 @@
         0.5
       ]
     ],
-    "lime_garden_summer": [
+    "grove_road": [
       [
         0.38,
         0.7
@@ -1107,7 +1969,175 @@
         0.4
       ]
     ],
+    "heavy_cross": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "idyllic_fisherman": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "karpovna_poor_house": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "kostyakov_peski": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "kostyakov_scolds": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "letter_reading": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "lime_garden_summer": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "liza_profile_wind": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "liza_waiting_sunset": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
     "lyubetsky_drawing_room": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "magic_circle_visions": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "mother_letter": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "nephew_accuses": [
       [
         0.3,
         0.55
@@ -1177,7 +2207,7 @@
         0.72
       ]
     ],
-    "petersburg_street": [
+    "path_to_summerhouse": [
       [
         0.68,
         0.55
@@ -1191,7 +2221,7 @@
         0.7
       ]
     ],
-    "restaurant_counter": [
+    "petersburg_street": [
       [
         0.5,
         0.6
@@ -1205,7 +2235,7 @@
         0.5
       ]
     ],
-    "river_boat": [
+    "reading_scraps": [
       [
         0.38,
         0.7
@@ -1219,7 +2249,7 @@
         0.4
       ]
     ],
-    "river_fishing": [
+    "restaurant_counter": [
       [
         0.3,
         0.55
@@ -1233,7 +2263,7 @@
         0.72
       ]
     ],
-    "riverbank_twilight": [
+    "restaurant_revels": [
       [
         0.68,
         0.55
@@ -1247,7 +2277,7 @@
         0.7
       ]
     ],
-    "stair_porter": [
+    "river_boat": [
       [
         0.5,
         0.6
@@ -1261,7 +2291,7 @@
         0.5
       ]
     ],
-    "study_embrace": [
+    "river_fishing": [
       [
         0.38,
         0.7
@@ -1275,7 +2305,119 @@
         0.4
       ]
     ],
+    "riverbank_twilight": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "samovar_on_bank": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "sofa_dispute": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "stair_porter": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "study_embrace": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "summer_walk_fireworks": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
     "supper_table": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "surkov_complains": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "surkov_dandy": [
       [
         0.3,
         0.55
@@ -1317,7 +2459,63 @@
         0.5
       ]
     ],
+    "uncle_ash_flowers": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
     "uncle_drawing_room": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "uncle_nephew_rescue": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "uncle_pacing": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "uncle_sermon": [
       [
         0.38,
         0.7
@@ -1386,6 +2584,132 @@
         0.55,
         0.4
       ]
+    ],
+    "village_church_vespers": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "village_street_window": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "wife_request": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "yellow_flower_letter": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "yevsey_boots_petersburg": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "yulia_alexander_sofa": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "yulia_debut": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "yulia_fury": [
+      [
+        0.38,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.55,
+        0.4
+      ]
+    ],
+    "yulia_reading_novels": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
     ]
   },
   "fx": {
@@ -1399,7 +2723,24 @@
     "agrafena_room": "flicker",
     "uncle_study_shards": "flicker",
     "lyubetsky_drawing_room": "flicker",
-    "autumn_riverbank": "leaves"
+    "friend_card_party": "flicker",
+    "reading_scraps": "flicker",
+    "uncle_pacing": "flicker",
+    "mother_letter": "flicker",
+    "aunt_nephew_sofa": "flicker",
+    "letter_reading": "flicker",
+    "fireside_commission": "flicker",
+    "yulia_alexander_sofa": "flicker",
+    "magic_circle_visions": "flicker",
+    "restaurant_revels": "flicker",
+    "fireside_confession": "flicker",
+    "heavy_cross": "flicker",
+    "nephew_accuses": "flicker",
+    "uncle_sermon": "flicker",
+    "village_church_vespers": "flicker",
+    "alexander_desk_candle": "flicker",
+    "autumn_riverbank": "leaves",
+    "cab_liteynaya": "snow"
   },
   "episodes": [
     {
@@ -1431,41 +2772,175 @@
       "thumb_art": "dacha_garden_gate"
     },
     {
-      "title": "The Poet's Private World",
-      "blurb": "Alexander in love: moonlight, verses, rowing on the river and a new, glittering rival at the gate.",
+      "title": "Nadenka: Yes or No",
+      "blurb": "Alexander in love: moonlight, verses and rowing on the river; then a glittering rival rides up to the gate, and a question that Nadenka will not answer.",
       "from_part": "IX",
-      "to_part": "X",
+      "to_part": "XI",
       "thumb_art": "river_boat"
     },
     {
-      "title": "Yes or No",
-      "blurb": "A love that cannot be settled, a bitter night of questions, and the uncle's midnight supper.",
-      "from_part": "XI",
-      "to_part": "XII",
+      "title": "Midnight Visitor",
+      "blurb": "A bitter night in the uncle's study, a duel talked away over a late supper, and the aunt's gentle word. The end of Part One of the novel.",
+      "from_part": "XII",
+      "to_part": "XIII",
       "thumb_art": "uncle_study_night"
     },
     {
-      "title": "The Magic Circle",
-      "blurb": "The aunt's gentle intervention, and the uncle's lesson in friendship begins.",
-      "from_part": "XIII",
-      "to_part": "XIV",
-      "thumb_art": "uncle_drawing_room"
+      "title": "A Lesson in Friendship",
+      "blurb": "Part Two of the novel opens a year later: the aunt's quiet sorrow among her velvet, a friend with no time for friendship, and the uncle's evening lesson on friends, fables and a mother's letter.",
+      "from_part": "XIV",
+      "to_part": "XV",
+      "thumb_art": "aunt_alone_velvet"
     },
     {
-      "title": "Ashes and Illusions",
-      "blurb": "The abridged second part of the novel: a burnt manuscript, a charming widow, a day of fishing and a concert, told through its best scenes.",
-      "from_part": "XV",
-      "to_part": "XVIII",
+      "title": "The Burnt Manuscript",
+      "blurb": "An editor's verdict, a bonfire of poems and stories, and a commission from the uncle: to draw the young widow Yulia Tafaeva away from his partner Surkov.",
+      "from_part": "XVI",
+      "to_part": "XVII",
       "thumb_art": "alexander_fireplace"
     },
     {
-      "title": "Home to Grachi, and the Epilogue",
-      "blurb": "Alexander goes back to his mother's house, and years later the two men meet again in Petersburg.",
-      "from_part": "XIX",
-      "to_part": "XX",
+      "title": "A Heart Raised on Novels",
+      "blurb": "Yulia's upbringing among tutors and French romances, a jealous happiness for two, and the word that ends it: boredom.",
+      "from_part": "XVIII",
+      "to_part": "XIX",
+      "thumb_art": "yulia_reading_novels"
+    },
+    {
+      "title": "The Pike and Antigone",
+      "blurb": "Alexander gives up career, society and hope for a sofa and a fishing rod, until a girl and her father stop on the bank to watch his float.",
+      "from_part": "XX",
+      "to_part": "XXI",
+      "thumb_art": "river_fishing"
+    },
+    {
+      "title": "The Summerhouse",
+      "blurb": "Liza by the river, a meeting in the summerhouse that ends in shame, a leap over the parting bridge, and a violin that breaks him open.",
+      "from_part": "XXII",
+      "to_part": "XXIII",
+      "thumb_art": "garden_arbour_dusk"
+    },
+    {
+      "title": "Home at Grachi",
+      "blurb": "The last argument with the uncle, now bent double by his back; then, eight years after he came, Alexander leaves Petersburg, and his mother waits through a storm for his carriage.",
+      "from_part": "XXIV",
+      "to_part": "XXV",
+      "thumb_art": "diligence_road"
+    },
+    {
+      "title": "Back to the Whirlpool",
+      "blurb": "Anton Ivanych questions Yevsey over dinner, Anna Pavlovna tries to cure her son with food and prayer, and after a year and a half of quiet he writes to Petersburg again.",
+      "from_part": "XXVI",
+      "to_part": "XXVII",
+      "thumb_art": "lime_garden_summer"
+    },
+    {
+      "title": "The Epilogue",
+      "blurb": "Some four years later: Pyotr Ivanych, at the height of his career, is ready to give it up for his wife's health, and Alexander arrives with news of his own.",
+      "from_part": "XXVIII",
+      "to_part": "XXVIII",
       "thumb_art": "uncle_study_doctor"
     }
   ],
   "no_booklet": true,
-  "series_playlist": "PLMqS3SdirikY"
+  "art_pool_keys": [
+    "agrafena_room",
+    "alexander_arrives",
+    "alexander_balcony_sunset",
+    "alexander_brooding_night",
+    "alexander_desk_candle",
+    "alexander_fireplace",
+    "alexander_hurries_to_river",
+    "alexander_room",
+    "alexander_wasted_face",
+    "alexander_window_bored",
+    "anna_dream_lake",
+    "anton_dinner_yevsey",
+    "aunt_alone_velvet",
+    "aunt_nephew_sofa",
+    "autumn_riverbank",
+    "boudoir_fireplace",
+    "breakfast_table",
+    "bronze_horseman",
+    "cab_liteynaya",
+    "childe_harold_bench",
+    "concert_hall",
+    "corridor_door",
+    "dacha_courtyard_riders",
+    "dacha_garden_gate",
+    "department_hall",
+    "diligence_road",
+    "dining_table",
+    "drawbridge_leap",
+    "evening_parlor",
+    "fable_beasts",
+    "farewell_hall",
+    "father_planting_limes",
+    "fireside_commission",
+    "fireside_confession",
+    "french_tutor_notebook",
+    "friend_card_party",
+    "garden_arbour_dusk",
+    "german_tutor_cupboard",
+    "grachi_bedroom",
+    "grachi_lake_balcony",
+    "grachi_porch",
+    "grachi_storm_village",
+    "grachi_yard_dawn",
+    "grove_road",
+    "heavy_cross",
+    "idyllic_fisherman",
+    "karpovna_poor_house",
+    "kostyakov_peski",
+    "kostyakov_scolds",
+    "letter_reading",
+    "lime_garden_summer",
+    "liza_profile_wind",
+    "liza_waiting_sunset",
+    "lyubetsky_drawing_room",
+    "magic_circle_visions",
+    "mother_letter",
+    "nephew_accuses",
+    "nevsky_walk",
+    "night_bedroom",
+    "office_desk",
+    "packing_room",
+    "path_to_summerhouse",
+    "petersburg_street",
+    "reading_scraps",
+    "restaurant_counter",
+    "restaurant_revels",
+    "river_boat",
+    "river_fishing",
+    "riverbank_twilight",
+    "samovar_on_bank",
+    "sofa_dispute",
+    "stair_porter",
+    "study_embrace",
+    "summer_walk_fireworks",
+    "supper_table",
+    "surkov_complains",
+    "surkov_dandy",
+    "tafaeva_boudoir",
+    "tafaeva_salon",
+    "uncle_ash_flowers",
+    "uncle_drawing_room",
+    "uncle_nephew_rescue",
+    "uncle_pacing",
+    "uncle_sermon",
+    "uncle_study",
+    "uncle_study_doctor",
+    "uncle_study_night",
+    "uncle_study_shards",
+    "village_church_vespers",
+    "village_street_window",
+    "wife_request",
+    "yellow_flower_letter",
+    "yevsey_boots_petersburg",
+    "yulia_alexander_sofa",
+    "yulia_debut",
+    "yulia_fury",
+    "yulia_reading_novels"
+  ],
+  "series_playlist_abridged": "PLMqS3SdirikY"
 }

@@ -1,0 +1,31 @@
+# merges the many picture keys proposed per chapter into one shared set of pictures
+MERGE = {
+ "uncle_study_evening": "uncle_study", "uncle_study_morning": "uncle_study", "uncle_house_evening": "uncle_drawing_room",
+ "aunt_drawing_room": "uncle_drawing_room", "lizaveta_boudoir": "uncle_drawing_room",
+ "sasha_room": "alexander_room", "alexander_study": "alexander_room", "alexander_rooms": "alexander_room", "alexander_room_sofa": "alexander_room",
+ "alexander_lodging": "night_bedroom",
+ "petersburg_street_day": "petersburg_street", "dacha_garden": "dacha_garden_gate", "boat_dawn": "river_boat",
+ "dacha_drawing_room": "lyubetsky_drawing_room", "lyubetsky_town_parlour": "lyubetsky_drawing_room",
+ "grachi_yard_cart": "grachi_yard_dawn", "anna_room_servants": "evening_parlor", "mother_son_talk": "evening_parlor",
+ "anna_parlor_breakfast": "breakfast_table", "garden_lake_view": "grachi_lake_balcony", "grachi_hall_arrival": "grachi_porch",
+ "alexander_room_morning": "grachi_bedroom", "tafaeva_blizzard_evening": "tafaeva_boudoir",
+ "alexander_fury": "uncle_study_night", "uncle_lecture": "uncle_study_night", "alexander_tears": "uncle_study_night", "aunt_comforts": "uncle_study_night",
+ "bedroom_couple": "corridor_door", "burning_letter": "boudoir_fireplace", "study_private_talk": "uncle_study_doctor",
+ # Part Two of the novel, complete edition (Parts XIV to XXVII): the same room and mood share one picture
+ "alexander_posing": "uncle_drawing_room", "cool_husband": "tafaeva_salon", "nevsky_friend": "nevsky_walk",
+ "lizaveta_listening": "uncle_drawing_room", "krylov_fables": "reading_scraps", "uncle_stern": "uncle_pacing", "best_friend_aunt": "uncle_drawing_room", "uncle_hat": "uncle_pacing",
+ "editor_letter": "mother_letter", "alexander_stunned": "letter_reading", "papers_into_fire": "alexander_fireplace",
+ "surkov_cane": "surkov_dandy",
+ "russian_teacher_books": "french_tutor_notebook", "sunset_hill": "summer_walk_fireworks",
+ "jealous_evening_party": "tafaeva_salon", "boudoir_sofa_cushion": "yulia_alexander_sofa", "yulia_piano_shawl": "tafaeva_boudoir",
+ "alexander_renounces": "sofa_dispute", "alexander_alone_books": "night_bedroom", "alexander_sofa_despair": "sofa_dispute",
+ "district_idyll_dream": "lime_garden_summer", "alexander_crowd_ennui": "concert_hall",
+ "liza_father_appear": "river_fishing", "perch_and_peasant": "kostyakov_scolds", "liza_with_rod": "river_fishing", "liza_under_tree_work": "idyllic_fisherman",
+ "liza_listens_trustfully": "childe_harold_bench", "liza_meets_on_road": "alexander_hurries_to_river", "alexander_drives_home": "liza_waiting_sunset",
+ "alexander_returns_arms_crossed": "childe_harold_bench", "father_reproaches": "garden_arbour_dusk",
+ "violinist_bow": "concert_hall", "aunt_pleads": "aunt_nephew_sofa", "fireside_silence": "fireside_confession",
+ "wife_deep_look": "heavy_cross", "uncle_careless": "nephew_accuses", "wife_questions": "heavy_cross", "go_to_country": "uncle_sermon",
+ "yevsey_agrafena_reunion": "agrafena_room", "petersburg_food_shops": "petersburg_street", "petersburg_german_feast": "restaurant_revels",
+ "anton_everywhere": "anton_dinner_yevsey",
+}
+def M(k): return MERGE.get(k, k)
