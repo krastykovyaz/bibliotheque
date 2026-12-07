@@ -1013,5 +1013,52 @@
       }
     },
     "coverRu": "/covers/a-common-story-ru.webp"
+  },
+  {
+    "id": "the-blind-musician",
+    "author": {
+      "en": "Vladimir Korolenko",
+      "ru": "Владимир Короленко"
+    },
+    "year": 1886,
+    "cover": "/covers/the-blind-musician.webp",
+    "languages": {
+      "en": {
+        "title": "The Blind Musician",
+        "description": "Pyotr is born blind into a quiet landowner’s family in the south-west of the Russian Empire. His uncle Maxim, who left a leg on an Italian battlefield, resolves that the boy shall not grow up a helpless invalid. Pyotr learns the world by ear: the flood in spring, the willow pipe of the groom Iokhim, the piano, the voice of the girl Evelina. But as he grows, the longing for a light he has never seen grows with him, until he meets other blind men and learns whose sorrow is greater than his own. Vladimir Korolenko’s “study”, first printed in 1886.",
+        "youtube": "https://www.youtube.com/watch?v=IN8QHRIKbWA",
+        "pdf": "/pdf/the-blind-musician-en.pdf",
+        "text": "texts/the-blind-musician-en.txt",
+        "parts": [
+          {
+            "title": "Part 1: Born in the Dark",
+            "youtube": "https://www.youtube.com/watch?v=IN8QHRIKbWA"
+          },
+          {
+            "title": "Part 2: Iokhim's Pipe",
+            "youtube": "https://www.youtube.com/watch?v=G8d5EV-kihA"
+          },
+          {
+            "title": "Part 3: Evelina",
+            "youtube": "https://www.youtube.com/watch?v=Tg2ieJRtCok"
+          },
+          {
+            "title": "Part 4: By the Old Mill",
+            "youtube": "https://www.youtube.com/watch?v=VsWSI6HDDk4"
+          },
+          {
+            "title": "Part 5: The Bell-Tower",
+            "youtube": "https://www.youtube.com/watch?v=a5GGQCkOi4Q"
+          },
+          {
+            "title": "Part 6: The Road of the Blind",
+            "youtube": "https://www.youtube.com/watch?v=03zufxp8h4g"
+          }
+        ],
+        "booklet": "/pdf/the-blind-musician-en-booklet.pdf",
+        "bookletDuplex": "/pdf/the-blind-musician-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/the-blind-musician-en-a4.pdf"
+      }
+    }
   }
 ]
