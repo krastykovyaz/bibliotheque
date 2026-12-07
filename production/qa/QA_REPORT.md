@@ -108,8 +108,9 @@ if the two languages should stand line against line.
   shortened in English although the Russian paragraph is printed whole (about 230 words missing in all).
 - The nine videos (private) read this abridged text.
 
-To decide before publishing: keep it abridged and mark the bridges, or translate Part Two in full (about 37,000 more
-Russian words, roughly 5 more hours of audio and new videos for parts 6-9).
+**Done on 7 December:** the user chose the full text. Part Two is translated in full, the book rebuilt as 28 parts in
+14 videos (commit d19a799). Render queued; nothing about the new videos is verified yet. The nine old private videos of the
+abridged version are still on YouTube.
 
 ## 4. Missing pieces
 
