@@ -89,6 +89,20 @@ For Snow-Maiden the voice also says about 170 words more than the reading text o
 Tsar Saltan 941/996, Balda 196/189). Word counts are normal, so lines were joined, not dropped. Low priority; only matters
 if the two languages should stand line against line.
 
+3.4 **Books uploaded but not on the site** (English text checked on 7 December against the Russian source, same script checks):
+
+| Book | Result |
+|---|---|
+| childhood, children-chekhov, ruslan-and-ludmila, the-blind-musician | ok |
+| the-islanders | ok (one "**" left in the text) |
+| a-common-story | **not ok**, see below |
+
+**A Common Story.** Part XVI: the English drops sentences in at least six paragraphs (for example paragraph 20 of the part:
+31 English words for 93 Russian; the story of Alexander's errand and the Thursday evening is missing). Part XVIII: the
+Russian "source" itself reads like a retelling, not Goncharov's text ("Тётка уговорила его, хоть он и ворчал, что не хочет
+в эту толпу…"). Both need a comparison with the original before this book is published. Its nine videos are already
+uploaded (private) with this text.
+
 ## 4. Missing pieces
 
 4.1 **Tsar Saltan has no English video.** The English page was added only so the Russian one could go up.
