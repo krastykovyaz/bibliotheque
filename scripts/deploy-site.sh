@@ -10,7 +10,7 @@ URL=${SITE_URL:-https://biblio.unilu.space}
 REPO=${REPO_URL:-https://github.com/krastykovyaz/bibliotheque.git}
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 echo "building from a fresh clone of $REPO for $URL ..."
-git clone -q "$REPO" "$TMP/src"
+git clone -q --depth 1 "$REPO" "$TMP/src"   # the build needs no history; a full clone is over 1 GB and broke off
 (cd "$TMP/src" && npm ci --no-audit --no-fund >/dev/null 2>&1 && SITE_URL="$URL" npm run build >/dev/null)
 ssh_() { ssh -i "$KEY" -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 "$SERVER" "$@"; }
 ssh_ 'git -C /opt/bibliotheque pull --ff-only -q; rm -rf /opt/bibliotheque/dist.new; mkdir -p /opt/bibliotheque/dist.new'
