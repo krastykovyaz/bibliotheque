@@ -1,0 +1,1792 @@
+{
+ "findings": [
+  {
+   "book": "lady-with-the-little-dog",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "lady-with-the-little-dog",
+   "lang": "ru",
+   "code": "HYPHEN_SPACE",
+   "what": "a hyphen followed by a space inside a word or pair (3 places)",
+   "sample": "есною женщиной этот опыт как- то ускользал из памяти, и х | оволок с таким чувством, как- будто только что проснулся. И  | ь к нему в Москву. Раз в два- три мес"
+  },
+  {
+   "book": "how-much-land",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (4)",
+   "sample": "Много | человеку | земли | нужно"
+  },
+  {
+   "book": "how-much-land",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "poor-folk",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "poor-folk",
+   "lang": "ru",
+   "code": "NO_SPACE_AFTER_PUNCT",
+   "what": "no space after a punctuation mark (1 places)",
+   "sample": " государыня и любезный друг,Варвара Алексеевна!"
+  },
+  {
+   "book": "poor-folk",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (2 paragraphs)",
+   "sample": "— А что, душечка, не приказать ли для дорогого гостя самоварчик поставить? — ска"
+  },
+  {
+   "book": "vanka",
+   "lang": "en",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (1 paragraphs)",
+   "sample": "Dear grandfather, and when the gentry have their Christmas tree with presents, t"
+  },
+  {
+   "book": "vanka",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "vanka",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (1 paragraphs)",
+   "sample": "Милый дедушка, а когда у господ будет елка с гостинцами, возьми мне золоченный о"
+  },
+  {
+   "book": "boy-at-christs-tree",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "wonderful-doctor",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "the-blizzard",
+   "lang": "en",
+   "code": "MARKUP_LEFT",
+   "what": "markup or a footnote mark left in the text (2 places)",
+   "sample": "state in the province of ***. | other in the province of ***, and did not see how th"
+  },
+  {
+   "book": "the-blizzard",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "the-blizzard",
+   "lang": "ru",
+   "code": "MARKUP_LEFT",
+   "what": "markup or a footnote mark left in the text (3 places)",
+   "sample": "брый Гаврила Гаврилович Р**. Он славился во всей окр | инаний, и поехали жить в ***ское поместье. | риловна жила с матерью в *** губернии, и не видала, "
+  },
+  {
+   "book": "night-before-christmas",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "the-overcoat",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "the-girl-snow-maiden",
+   "lang": "en/ru",
+   "code": "LENGTH_RATIO",
+   "what": "English/Russian word ratio is 1.66 (usual 1.2-1.5): something may be missing or doubled",
+   "sample": ""
+  },
+  {
+   "book": "the-sleeping-princess",
+   "lang": "en",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (12 paragraphs)",
+   "sample": "Will come to you. I know.”"
+  },
+  {
+   "book": "the-sleeping-princess",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (11 paragraphs)",
+   "sample": "У тебя родится дочь». —"
+  },
+  {
+   "book": "the-sleeping-princess",
+   "lang": "en/ru",
+   "code": "PARAGRAPHS_DIFFER",
+   "what": "English has 276 paragraphs, Russian 366",
+   "sample": ""
+  },
+  {
+   "book": "grey-neck",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (1 paragraphs)",
+   "sample": "— Пусть ее шуба с воротником вместе еще погуляет в лесу. Главное: внучки вот как"
+  },
+  {
+   "book": "dead-princess-and-seven-knights",
+   "lang": "en",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (35 paragraphs)",
+   "sample": "The rosiest and whitest, say?”"
+  },
+  {
+   "book": "dead-princess-and-seven-knights",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (5)",
+   "sample": "Сказка | мёртвой | царевне | семи | богатырях"
+  },
+  {
+   "book": "dead-princess-and-seven-knights",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (32 paragraphs)",
+   "sample": "Всех румяней и белее?»"
+  },
+  {
+   "book": "dead-princess-and-seven-knights",
+   "lang": "en/ru",
+   "code": "PARAGRAPHS_DIFFER",
+   "what": "English has 417 paragraphs, Russian 552",
+   "sample": ""
+  },
+  {
+   "book": "borodino",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "makar-chudra",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "makar-chudra",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (2 paragraphs)",
+   "sample": "И снова уж лежит девка не шевелясь да усмехается молча. Мы смотрим, что будет, а"
+  },
+  {
+   "book": "a-month-in-the-country",
+   "lang": "en",
+   "code": "REPEATED_WORD",
+   "what": "the same word twice in a row (1 places)",
+   "sample": "ooking at him.) You know that that girl, Vera, loves him..."
+  },
+  {
+   "book": "a-month-in-the-country",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (6)",
+   "sample": "Месяц | деревне | Месяц | деревне | Месяц"
+  },
+  {
+   "book": "a-month-in-the-country",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "a-month-in-the-country",
+   "lang": "ru",
+   "code": "HYPHEN_SPACE",
+   "what": "a hyphen followed by a space inside a word or pair (4 places)",
+   "sample": "ушаю-с. Вот не думал, не гадал- цап-царап, рассказывай… Позв | ушаю, батюшка…» А какое: слушаю- просто ничего не понял. Посмотр |  говорите! Как можно! Но послу"
+  },
+  {
+   "book": "a-month-in-the-country",
+   "lang": "ru",
+   "code": "NO_SPACE_AFTER_PUNCT",
+   "what": "no space after a punctuation mark (1 places)",
+   "sample": "… я влюблена в него, что ли?Помолчав. И ты еще сомневае"
+  },
+  {
+   "book": "a-month-in-the-country",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (1 paragraphs)",
+   "sample": "НАТАЛЬЯ ПЕТРОВНА. О! я еще не так слаба! Пойдем» Вера. (Направляется к кабинету."
+  },
+  {
+   "book": "a-month-in-the-country",
+   "lang": "ru",
+   "code": "PDF_LONGER_THAN_TEXT",
+   "what": "the PDF has 41800 words, the reading text 29245",
+   "sample": ""
+  },
+  {
+   "book": "olesya",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "the-scarlet-flower",
+   "lang": "en/ru",
+   "code": "LENGTH_RATIO",
+   "what": "English/Russian word ratio is 0.98 (usual 1.2-1.5): something may be missing or doubled",
+   "sample": ""
+  },
+  {
+   "book": "little-humpbacked-horse",
+   "lang": "en",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (194 paragraphs)",
+   "sample": "And lie in wait for the wicked thief.”"
+  },
+  {
+   "book": "filipok",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (5)",
+   "sample": "Филипок | Филипок | Толстой | Филипок | Толстой"
+  },
+  {
+   "book": "white-poodle",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (8)",
+   "sample": "Белый | пудель | Белый | пудель | Куприн"
+  },
+  {
+   "book": "white-poodle",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "white-poodle",
+   "lang": "ru",
+   "code": "PDF_LONGER_THAN_TEXT",
+   "what": "the PDF has 13454 words, the reading text 9480",
+   "sample": ""
+  },
+  {
+   "book": "the-frog-traveller",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (8)",
+   "sample": "Лягушка | путешественница | Лягушка | путешественница | Гаршин"
+  },
+  {
+   "book": "the-frog-traveller",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "ushinsky-stories",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (20)",
+   "sample": "Рассказы | Ушинского | Проза | Константина | Дмитриевича"
+  },
+  {
+   "book": "ushinsky-stories",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "ushinsky-stories",
+   "lang": "ru",
+   "code": "PDF_LONGER_THAN_TEXT",
+   "what": "the PDF has 6435 words, the reading text 4266",
+   "sample": ""
+  },
+  {
+   "book": "the-lion-and-the-little-dog",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (10)",
+   "sample": "Лев | собачка | Лев | собачка | Толстой"
+  },
+  {
+   "book": "the-lion-and-the-little-dog",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "the-tale-of-the-priest-and-his-workman-balda",
+   "lang": "en",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (21 paragraphs)",
+   "sample": "What are you looking for? Come, do say!”"
+  },
+  {
+   "book": "the-tale-of-the-priest-and-his-workman-balda",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (17)",
+   "sample": "Сказка | попе | работнике | его | Балде"
+  },
+  {
+   "book": "the-tale-of-the-priest-and-his-workman-balda",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "the-tale-of-the-priest-and-his-workman-balda",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (18 paragraphs)",
+   "sample": "Чего ты взыскался?»"
+  },
+  {
+   "book": "the-tale-of-the-priest-and-his-workman-balda",
+   "lang": "en/ru",
+   "code": "LENGTH_RATIO",
+   "what": "English/Russian word ratio is 1.75 (usual 1.2-1.5): something may be missing or doubled",
+   "sample": ""
+  },
+  {
+   "book": "krylov-fables",
+   "lang": "en",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (46 paragraphs)",
+   "sample": "You would be queen of all the birds!”"
+  },
+  {
+   "book": "krylov-fables",
+   "lang": "ru",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "krylov-fables",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (45 paragraphs)",
+   "sample": "Ведь ты б у нас была царь-птица!»"
+  },
+  {
+   "book": "krylov-fables",
+   "lang": "ru",
+   "code": "PDF_LONGER_THAN_TEXT",
+   "what": "the PDF has 4774 words, the reading text 3043",
+   "sample": ""
+  },
+  {
+   "book": "the-tale-of-tsar-saltan",
+   "lang": "en",
+   "code": "NO_VIDEO",
+   "what": "no video yet (placeholder link)",
+   "sample": ""
+  },
+  {
+   "book": "the-tale-of-tsar-saltan",
+   "lang": "en",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (59 paragraphs)",
+   "sample": "With pies and puddings, all things good!”"
+  },
+  {
+   "book": "the-tale-of-tsar-saltan",
+   "lang": "en",
+   "code": "PDF_CYRILLIC",
+   "what": "Russian words in the English PDF (14)",
+   "sample": "Сказка | царе | Салтане | сыне | его"
+  },
+  {
+   "book": "the-tale-of-tsar-saltan",
+   "lang": "ru",
+   "code": "QUOTE_CLOSES_UNOPENED",
+   "what": "a closing quote without an opening one (60 paragraphs)",
+   "sample": "Приготовила б я пир»."
+  },
+  {
+   "book": "the-tale-of-tsar-saltan",
+   "lang": "en/ru",
+   "code": "PARAGRAPHS_DIFFER",
+   "what": "English has 941 paragraphs, Russian 996",
+   "sample": ""
+  }
+ ],
+ "summary": {
+  "lady-with-the-little-dog": {
+   "en": {
+    "parts": 4,
+    "paras": 128,
+    "words": 6271,
+    "heads": [
+     "I · Yalta",
+     "II · Oreanda",
+     "III · The Grey Fence",
+     "IV · Moscow"
+    ],
+    "first": [
+     "It was said that a new face ",
+     "A week had passed since they",
+     "At home in Moscow everything",
+     "And Anna Sergeyevna began to"
+    ],
+    "pdf_pages": 23,
+    "pdf_words": 6528
+   },
+   "ru": {
+    "parts": 4,
+    "paras": 128,
+    "words": 5230,
+    "heads": [
+     "I · Ялта",
+     "II · Ореанда",
+     "III · Серый забор",
+     "IV · Москва"
+    ],
+    "first": [
+     "Говорили, что на набережной ",
+     "Прошла неделя после знакомст",
+     "Дома в Москве уже всё было п",
+     "И Анна Сергеевна стала приез"
+    ],
+    "pdf_pages": 24,
+    "pdf_words": 5550
+   }
+  },
+  "how-much-land": {
+   "en": {
+    "parts": 9,
+    "paras": 92,
+    "words": 5605,
+    "heads": [
+     "I · Two Sisters",
+     "II · Land of His Own",
+     "III · Cramped",
+     "IV · A Thousand Roubles",
+     "V · The Bashkirs",
+     "VI · The Price of a Day",
+     "VII · The Dream",
+     "VIII · The Long Walk",
+     "IX · Sunset"
+    ],
+    "first": [
+     "An elder sister came from th",
+     "A small lady of the manor li",
+     "So Pakhom lived, and was gla",
+     "Pakhom arrived at the new pl",
+     "Pakhom asked how to get ther",
+     "The Bashkirs were arguing, w",
+     "Pakhom lay down on the feath",
+     "The Bashkirs gathered, mount",
+     "Pakhom goes straight toward "
+    ],
+    "pdf_pages": 27,
+    "pdf_words": 6005
+   },
+   "ru": {
+    "parts": 9,
+    "paras": 92,
+    "words": 3790,
+    "heads": [
+     "I · Две сестры",
+     "II · Своя земля",
+     "III · Теснота",
+     "IV · Тысяча рублей",
+     "V · Башкиры",
+     "VI · Цена одного дня",
+     "VII · Сон",
+     "VIII · Долгий путь",
+     "IX · Закат"
+    ],
+    "first": [
+     "Приехала из города старшая с",
+     "Жила рядом с мужиками барынь",
+     "Живет так Пахом, радуется. В",
+     "Приехал Пахом на новые места",
+     "Расспросил Пахом, как проеха",
+     "Спорят башкирцы, вдруг идет ",
+     "Лег Пахом на пуховики, и не ",
+     "Собрались башкирцы, сели — к",
+     "Идет Пахом прямо на шихан, и"
+    ],
+    "pdf_pages": 25,
+    "pdf_words": 5299
+   }
+  },
+  "poor-folk": {
+   "en": {
+    "parts": 9,
+    "paras": 396,
+    "words": 52307,
+    "heads": [
+     "I · April",
+     "II · May",
+     "III · The Notebook",
+     "IV · June",
+     "V · July",
+     "VI · Early August",
+     "VII · Mid-August",
+     "VIII · September",
+     "IX · The Last Letters"
+    ],
+    "first": [
+     "April 8",
+     "May 20",
+     "June 1",
+     "June 11",
+     "July 1",
+     "August 1",
+     "August 11",
+     "September 3",
+     "September 27"
+    ],
+    "pdf_pages": 167,
+    "pdf_words": 53524
+   },
+   "ru": {
+    "parts": 9,
+    "paras": 396,
+    "words": 41871,
+    "heads": [
+     "I · Апрель",
+     "II · Май",
+     "III · Тетрадь",
+     "IV · Июнь",
+     "V · Июль",
+     "VI · Начало августа",
+     "VII · Середина августа",
+     "VIII · Сентябрь",
+     "IX · Последние письма"
+    ],
+    "first": [
+     "Апреля 8",
+     "Мая 20",
+     "Июня 1",
+     "Июня 11",
+     "Июля 1",
+     "Августа 1",
+     "Августа 11",
+     "Сентября 3",
+     "Сентября 27"
+    ],
+    "pdf_pages": 169,
+    "pdf_words": 56369
+   }
+  },
+  "vanka": {
+   "en": {
+    "parts": 6,
+    "paras": 23,
+    "words": 1611,
+    "heads": [
+     "I · Christmas Eve",
+     "II · The Village",
+     "III · The Letter",
+     "IV · The Christmas Tree",
+     "V · The Post Box",
+     "VI · The Dream"
+    ],
+    "first": [
+     "Vanka Zhukov, a nine-year-ol",
+     "Now, no doubt, his grandfath",
+     "Vanka sighed, dipped his pen",
+     "Vanka sighed convulsively an",
+     "“Come, dear grandfather,” Va",
+     "Lulled by sweet hopes, an ho"
+    ],
+    "pdf_pages": 15,
+    "pdf_words": 1887
+   },
+   "ru": {
+    "parts": 6,
+    "paras": 23,
+    "words": 1166,
+    "heads": [
+     "I · Сочельник",
+     "II · Деревня",
+     "III · Письмо",
+     "IV · Ёлка",
+     "V · Почтовый ящик",
+     "VI · Сон"
+    ],
+    "first": [
+     "Ванька Жуков, девятилетний м",
+     "Теперь, наверно, дед стоит у",
+     "Ванька вздохнул, умокнул пер",
+     "Ванька судорожно вздохнул и ",
+     "«Приезжай, милый дедушка, — ",
+     "Убаюканный сладкими надеждам"
+    ],
+    "pdf_pages": 15,
+    "pdf_words": 1655
+   }
+  },
+  "boy-at-christs-tree": {
+   "en": {
+    "parts": 5,
+    "paras": 14,
+    "words": 2338,
+    "heads": [
+     "I · The Boy with His Hand Out",
+     "II · The Cellar",
+     "III · The City",
+     "IV · Christ's Tree",
+     "V · The Writer's Word"
+    ],
+    "first": [
+     "Children are a strange peopl",
+     "But I am a novelist, and it ",
+     "Lord, what a city! He had ne",
+     "He crouched down and curled ",
+     "And down below, in the morni"
+    ],
+    "pdf_pages": 16,
+    "pdf_words": 2678
+   },
+   "ru": {
+    "parts": 5,
+    "paras": 14,
+    "words": 1841,
+    "heads": [
+     "I · Мальчик с ручкой",
+     "II · Подвал",
+     "III · Город",
+     "IV · Христова ёлка",
+     "V · Слово писателя"
+    ],
+    "first": [
+     "Дети странный народ, они сня",
+     "Но я романист, и, кажется, о",
+     "Господи, какой город! Никогд",
+     "Присел он и скорчился, а сам",
+     "А внизу наутро дворники нашл"
+    ],
+    "pdf_pages": 15,
+    "pdf_words": 2600
+   }
+  },
+  "wonderful-doctor": {
+   "en": {
+    "parts": 5,
+    "paras": 61,
+    "words": 3213,
+    "heads": [
+     "I · The Shop Window",
+     "II · The Cellar",
+     "III · The Garden",
+     "IV · The Doctor",
+     "V · The Name"
+    ],
+    "first": [
+     "The following story is not t",
+     "The Merzalovs had been livin",
+     "For about ten minutes no one",
+     "There was something so calm ",
+     "Since it was impossible to m"
+    ],
+    "pdf_pages": 20,
+    "pdf_words": 3521
+   },
+   "ru": {
+    "parts": 5,
+    "paras": 61,
+    "words": 2485,
+    "heads": [
+     "I · Витрина",
+     "II · Подвал",
+     "III · Сад",
+     "IV · Доктор",
+     "V · Имя"
+    ],
+    "first": [
+     "Следующий рассказ не есть пл",
+     "Уже более года жили Мерцалов",
+     "Минут десять никто не мог пр",
+     "В необыкновенном лице незнак",
+     "Так как в темноте нельзя был"
+    ],
+    "pdf_pages": 20,
+    "pdf_words": 3349
+   }
+  },
+  "the-blizzard": {
+   "en": {
+    "parts": 7,
+    "paras": 48,
+    "words": 4461,
+    "heads": [
+     "I · The Lovers",
+     "II · The Eve",
+     "III · The Blizzard",
+     "IV · The Fever",
+     "V · The Return of the Regiments",
+     "VI · The Garden",
+     "VII · The Church"
+    ],
+    "first": [
+     "Horses race over the hillock",
+     "On the eve of the decisive d",
+     "But no sooner had Vladimir d",
+     "But let us return to the goo",
+     "Suitors circled here too aro",
+     "The old lady was sitting alo",
+     "“At the beginning of 1812,” "
+    ],
+    "pdf_pages": 25,
+    "pdf_words": 4835
+   },
+   "ru": {
+    "parts": 7,
+    "paras": 48,
+    "words": 3431,
+    "heads": [
+     "I · Влюблённые",
+     "II · Канун",
+     "III · Метель",
+     "IV · Горячка",
+     "V · Возвращение полков",
+     "VI · Сад",
+     "VII · Церковь"
+    ],
+    "first": [
+     "Кони мчатся по буграм, Топчу",
+     "Накануне решительного дня, М",
+     "Но едва Владимир выехал за о",
+     "Но возвратимся к добрым нена",
+     "Женихи кружились и тут около",
+     "Старушка сидела однажды одна",
+     "«В начале 1812 года», сказал"
+    ],
+    "pdf_pages": 25,
+    "pdf_words": 4652
+   }
+  },
+  "night-before-christmas": {
+   "en": {
+    "parts": 8,
+    "paras": 252,
+    "words": 17249,
+    "heads": [
+     "I · The Stolen Moon",
+     "II · Oksana and Solokha",
+     "III · The Blizzard",
+     "IV · Solokha's Visitors",
+     "V · The Devil's Bargain",
+     "VI · The Sacks",
+     "VII · To Petersburg",
+     "VIII · Christmas Morning"
+    ],
+    "first": [
+     "The last day before Christma",
+     "Now let us see what the beau",
+     "In fact, no sooner had the b",
+     "The devil meanwhile had grow",
+     "Songs and shouts rang out ev",
+     "Oksana stood a long time, po",
+     "At first it seemed terrifyin",
+     "“Drowned! By God, drowned! M"
+    ],
+    "pdf_pages": 66,
+    "pdf_words": 17913
+   },
+   "ru": {
+    "parts": 8,
+    "paras": 252,
+    "words": 13638,
+    "heads": [
+     "I · Украденный месяц",
+     "II · Оксана и Солоха",
+     "III · Метель",
+     "IV · Гости Солохи",
+     "V · Договор с чертом",
+     "VI · Мешки",
+     "VII · В Петербург",
+     "VIII · Утро Рождества"
+    ],
+    "first": [
+     "Последний день перед Рождест",
+     "Теперь посмотрим, что делает",
+     "В самом деле, едва только по",
+     "Черт между тем не на шутку р",
+     "Шумнее и шумнее раздавались ",
+     "Долго стояла Оксана, раздумы",
+     "Сначала страшно показалось В",
+     "— Утонул! ей-богу, утонул! в"
+    ],
+    "pdf_pages": 65,
+    "pdf_words": 17890
+   }
+  },
+  "the-overcoat": {
+   "en": {
+    "parts": 10,
+    "paras": 112,
+    "words": 12764,
+    "heads": [
+     "I · A Certain Clerk",
+     "II · The Copyist",
+     "III · The Frost and the Tailor",
+     "IV · The Savings",
+     "V · The New Overcoat",
+     "VI · The Party",
+     "VII · The Empty Square",
+     "VIII · The Important Person",
+     "IX · The Fever",
+     "X · The Ghost"
+    ],
+    "first": [
+     "In a certain department... b",
+     "It would be hard to find any",
+     "There is in Petersburg a mig",
+     "It was then that Akaky Akaki",
+     "He brought it in the morning",
+     "Where exactly the clerk who ",
+     "Now they became still more s",
+     "Which post exactly the Impor",
+     "Thanks to the generous assis",
+     "But who could have imagined "
+    ],
+    "pdf_pages": 54,
+    "pdf_words": 13347
+   },
+   "ru": {
+    "parts": 10,
+    "paras": 112,
+    "words": 10023,
+    "heads": [
+     "I · Один чиновник",
+     "II · Переписчик",
+     "III · Мороз и портной",
+     "IV · Копилка",
+     "V · Новая шинель",
+     "VI · Вечер",
+     "VII · Пустая площадь",
+     "VIII · Значительное лицо",
+     "IX · Горячка",
+     "X · Привидение"
+    ],
+    "first": [
+     "В департаменте… но лучше не ",
+     "Вряд ли где можно было найти",
+     "Есть в Петербурге сильный вр",
+     "Тут-то увидел Акакий Акакиев",
+     "Он принес ее поутру, перед с",
+     "Где именно жил пригласивший ",
+     "Теперь они сделались еще глу",
+     "Какая именно и в чем состоял",
+     "Благодаря великодушному вспо",
+     "Но кто бы мог вообразить, чт"
+    ],
+    "pdf_pages": 56,
+    "pdf_words": 13158
+   }
+  },
+  "the-girl-snow-maiden": {
+   "en": {
+    "parts": 7,
+    "paras": 42,
+    "words": 1469,
+    "heads": [
+     "I · The Snowball",
+     "II · The Snow-Maiden",
+     "III · Zhuchka and the Fox",
+     "IV · The Berries",
+     "V · Up in the Tree",
+     "VI · Zhuchka Comes",
+     "VII · Home Again"
+    ],
+    "first": [
+     "Once upon a time there lived",
+     "And the little girl spoke to",
+     "Everything went well for the",
+     "Summer came, and the berries",
+     "Then she heard twigs crackli",
+     "Then, far away in the forest",
+     "So they came home. The old m"
+    ],
+    "pdf_pages": 18,
+    "pdf_words": 1940
+   },
+   "ru": {
+    "parts": 7,
+    "paras": 42,
+    "words": 884,
+    "heads": [
+     "I · Снежный комочек",
+     "II · Снегурочка",
+     "III · Жучка и лиса",
+     "IV · Ягоды",
+     "V · На дереве",
+     "VI · Жучка идёт на помощь",
+     "VII · Снова дома"
+    ],
+    "first": [
+     "Жили-были старик со старухой",
+     "— Я девочка Снегурочка, из в",
+     "Все шло у стариков как по ма",
+     "Пришло лето, стали ягоды пос",
+     "— О чем, девица, о чем, крас",
+     "— Гам, гам, гам! — залаяла с",
+     "Пришли они домой; старики с "
+    ],
+    "pdf_pages": 17,
+    "pdf_words": 1469
+   }
+  },
+  "the-sleeping-princess": {
+   "en": {
+    "parts": 5,
+    "paras": 276,
+    "words": 1766,
+    "heads": [
+     "I · The Princess Is Born",
+     "II · The Spell",
+     "III · The Long Sleep",
+     "IV · The Prince and the Old Man",
+     "V · The Waking"
+    ],
+    "first": [
+     "Once there lived a good King",
+     "Ten young fairies gave their",
+     "Her father, coming home, gre",
+     "What happened then? One spri",
+     "Through the palace the Princ"
+    ],
+    "pdf_pages": 24,
+    "pdf_words": 2268
+   },
+   "ru": {
+    "parts": 5,
+    "paras": 366,
+    "words": 1456,
+    "heads": [
+     "I · Рождение царевны",
+     "II · Заклятие",
+     "III · Долгий сон",
+     "IV · Царевич и старик",
+     "V · Пробуждение"
+    ],
+    "first": [
+     "Жил-был добрый царь Матвей;",
+     "Словом, десять молодых",
+     "Возвращаясь во дворец,",
+     "Что ж случилося? В один",
+     "Весь дворец обходит он;"
+    ],
+    "pdf_pages": 28,
+    "pdf_words": 2154
+   }
+  },
+  "moroz-ivanovich": {
+   "en": {
+    "parts": 8,
+    "paras": 74,
+    "words": 2936,
+    "heads": [
+     "I · The Two Girls",
+     "II · The Well",
+     "III · Moroz Ivanovich",
+     "IV · The Questions",
+     "V · Three Days",
+     "VI · Lenivitsa Goes",
+     "VII · The Dinner",
+     "VIII · The Reward"
+    ],
+    "first": [
+     "Nothing comes to us for free",
+     "One day Rukodelnitsa had a b",
+     "Rukodelnitsa walked on. And ",
+     "He lifted up his snowy feath",
+     "Meanwhile Rukodelnitsa tidie",
+     "“There, Lenivitsa, you see w",
+     "Lenivitsa went off, and on t",
+     "On the third day Lenivitsa c"
+    ],
+    "pdf_pages": 23,
+    "pdf_words": 3405
+   },
+   "ru": {
+    "parts": 8,
+    "paras": 74,
+    "words": 2219,
+    "heads": [
+     "I · Две девочки",
+     "II · Колодец",
+     "III · Мороз Иванович",
+     "IV · Вопросы",
+     "V · Три дня",
+     "VI · Ленивица идёт",
+     "VII · Обед",
+     "VIII · Награда"
+    ],
+    "first": [
+     "Нам даром, без труда ничего ",
+     "Однажды с Рукодельницей беда",
+     "Рукодельница идет дальше. См",
+     "Тут он приподнял свою снежну",
+     "Рукодельница меж тем всё в д",
+     "— Вот видишь ты, Ленивица, ч",
+     "Пошла Ленивица, а дорогой ду",
+     "На третий день приходит Лени"
+    ],
+    "pdf_pages": 23,
+    "pdf_words": 3162
+   }
+  },
+  "grey-neck": {
+   "en": {
+    "parts": 4,
+    "paras": 80,
+    "words": 3335,
+    "heads": [
+     "I · The Birds Get Ready",
+     "II · Left Behind",
+     "III · The Frozen River",
+     "IV · The Old Hunter"
+    ],
+    "first": [
+     "The first cold of autumn tur",
+     "As the day of parting came n",
+     "The river where Grey Neck wa",
+     "In all likelihood the Fox wo"
+    ],
+    "pdf_pages": 24,
+    "pdf_words": 3840
+   },
+   "ru": {
+    "parts": 4,
+    "paras": 80,
+    "words": 2574,
+    "heads": [
+     "I · Птицы собираются",
+     "II · Одна",
+     "III · Замерзающая река",
+     "IV · Старичок-охотник"
+    ],
+    "first": [
+     "Первый осенний холод, от кот",
+     "Старая Утка ввиду близившейс",
+     "Река, на которой осталась Се",
+     "По всей вероятности, Лиса и "
+    ],
+    "pdf_pages": 23,
+    "pdf_words": 3614
+   }
+  },
+  "dead-princess-and-seven-knights": {
+   "en": {
+    "parts": 8,
+    "paras": 417,
+    "words": 2746,
+    "heads": [
+     "I · The Queen and the Mirror",
+     "II · Into the Forest",
+     "III · The House in the Wood",
+     "IV · The Seven Brothers",
+     "V · The Old Beggar-Woman",
+     "VI · The Crystal Coffin",
+     "VII · The Sun, the Moon and the Wind",
+     "VIII · The Wedding"
+    ],
+    "first": [
+     "The Tsar kissed his queen go",
+     "Before the wedding party, th",
+     "But the princess, lost, walk",
+     "Day after day went by, flash",
+     "Meanwhile the wicked queen",
+     "At that very time the brothe",
+     "Meanwhile Prince Yelisey",
+     "The wind ran on. The prince "
+    ],
+    "pdf_pages": 33,
+    "pdf_words": 3434
+   },
+   "ru": {
+    "parts": 8,
+    "paras": 552,
+    "words": 2185,
+    "heads": [
+     "I · Царица и зеркальце",
+     "II · В лес",
+     "III · Дом в лесу",
+     "IV · Семь братьев",
+     "V · Старая нищенка",
+     "VI · Хрустальный гроб",
+     "VII · Солнце, месяц и ветер",
+     "VIII · Свадьба"
+    ],
+    "first": [
+     "Царь с царицею простился,",
+     "На девичник собираясь,",
+     "Но невеста молодая,",
+     "День за днём идёт, мелькая,",
+     "Между тем царица злая,",
+     "Братья в ту пору домой",
+     "За невестою своей",
+     "Ветер дале побежал."
+    ],
+    "pdf_pages": 38,
+    "pdf_words": 3265
+   }
+  },
+  "borodino": {
+   "en": {
+    "parts": 7,
+    "paras": 30,
+    "words": 1548,
+    "heads": [
+     "I · The Poet and the Poem",
+     "II · The Battle of 1812",
+     "III · The Question",
+     "IV · The Eve",
+     "V · The Battle",
+     "VI · The Evening",
+     "VII · After the Poem"
+    ],
+    "first": [
+     "Mikhail Lermontov was born i",
+     "In June 1812 the army of the",
+     "“Tell me, uncle, was it not ",
+     "“We retreated for a long tim",
+     "“And hardly had the sky begu",
+     "“Then dusk fell. We were all",
+     "That was Borodino: ninety-ei"
+    ],
+    "pdf_pages": 17,
+    "pdf_words": 1967
+   },
+   "ru": {
+    "parts": 7,
+    "paras": 30,
+    "words": 1247,
+    "heads": [
+     "I · Поэт и стихотворение",
+     "II · Сражение 1812 года",
+     "III · Вопрос",
+     "IV · Накануне",
+     "V · Бой",
+     "VI · Вечер",
+     "VII · После стихотворения"
+    ],
+    "first": [
+     "Михаил Лермонтов родился в М",
+     "В июне 1812 года армия франц",
+     "«Скажи-ка, дядя, ведь не дар",
+     "Мы долго молча отступали, / ",
+     "И только небо засветилось, /",
+     "Вот смерклось. Были все гото",
+     "Таково «Бородино»: девяносто"
+    ],
+    "pdf_pages": 17,
+    "pdf_words": 1805
+   }
+  },
+  "makar-chudra": {
+   "en": {
+    "parts": 6,
+    "paras": 91,
+    "words": 5313,
+    "heads": [
+     "I · The Old Gypsy",
+     "II · Radda",
+     "III · Loiko Zobar",
+     "IV · The Song and the Whip",
+     "V · The Ravine",
+     "VI · The Knife"
+    ],
+    "first": [
+     "A damp, cold wind blew from ",
+     "“There lived in the world a ",
+     "“Yes! So one night we are si",
+     "“Every vein in your body und",
+     "“Loiko walked, dragging one ",
+     "“I returned to the camp and "
+    ],
+    "pdf_pages": 25,
+    "pdf_words": 5655
+   },
+   "ru": {
+    "parts": 6,
+    "paras": 91,
+    "words": 4236,
+    "heads": [
+     "I · Старый цыган",
+     "II · Радда",
+     "III · Лойко Зобар",
+     "IV · Песня и кнут",
+     "V · Овраг",
+     "VI · Нож"
+    ],
+    "first": [
+     "С моря дул влажный, холодный",
+     "«Был на свете Зобар, молодой",
+     "— Да! Так вот раз ночью сиди",
+     "Каждая жила в твоем теле пон",
+     "«Шел Лойко нога за ногу, пов",
+     "Воротился я в табор и расска"
+    ],
+    "pdf_pages": 25,
+    "pdf_words": 5685
+   }
+  },
+  "a-month-in-the-country": {
+   "en": {
+    "parts": 5,
+    "paras": 1798,
+    "words": 35684,
+    "heads": [
+     "I · The Drawing-Room",
+     "II · The Garden",
+     "III · The Confession",
+     "IV · The Stone Hall",
+     "V · The Parting"
+    ],
+    "first": [
+     "The scene is a drawing-room.",
+     "The scene is a garden. To th",
+     "The same set as in the first",
+     "The scene is a large empty e",
+     "The same set as in the first"
+    ],
+    "pdf_pages": 147,
+    "pdf_words": 36415
+   },
+   "ru": {
+    "parts": 5,
+    "paras": 1798,
+    "words": 29245,
+    "heads": [
+     "I · Гостиная",
+     "II · Сад",
+     "III · Признание",
+     "IV · Сени",
+     "V · Прощание"
+    ],
+    "first": [
+     "Театр представляет гостиную.",
+     "Театр представляет сад. Напр",
+     "Та же декорация, как в перво",
+     "Театр представляет большие п",
+     "Та же декорация, как в перво"
+    ],
+    "pdf_pages": 148,
+    "pdf_words": 41800
+   }
+  },
+  "olesya": {
+   "en": {
+    "parts": 14,
+    "paras": 724,
+    "words": 27255,
+    "heads": [
+     "I · The Forester's Lessons",
+     "II · The Witch of the Marsh",
+     "III · The Cabin on Hen's Legs",
+     "IV · The Cards",
+     "V · The Charm",
+     "VI · Evenings in the Forest",
+     "VII · Notice to Quit",
+     "VIII · The Constable and the Gun",
+     "IX · The Fever",
+     "X · The Moonlit Clearing",
+     "XI · A Proposal",
+     "XII · Trinity Day",
+     "XIII · The Hare and the Wolf",
+     "XIV · The Hail"
+    ],
+    "first": [
+     "My servant, cook and hunting",
+     "Yarmola squatted in front of",
+     "Three days later it grew war",
+     "Spring came early that year,",
+     "At this time the old woman s",
+     "From that day I became a fre",
+     "One day, when I came as usua",
+     "It was a grey, warm morning.",
+     "Yevpsikhy Afrikanovich kept ",
+     "Five more days passed, and I",
+     "Almost a whole month the nai",
+     "The day after this meeting f",
+     "It is impossible to describe",
+     "I was already riding up to P"
+    ],
+    "pdf_pages": 111,
+    "pdf_words": 28174
+   },
+   "ru": {
+    "parts": 14,
+    "paras": 724,
+    "words": 23124,
+    "heads": [
+     "I · Уроки лесника",
+     "II · Ведьма из болота",
+     "III · Избушка на курьих ножках",
+     "IV · Карты",
+     "V · Колдовство",
+     "VI · Вечера в лесу",
+     "VII · Приказ выселяться",
+     "VIII · Урядник и ружьё",
+     "IX · Лихорадка",
+     "X · Лунная просека",
+     "XI · Предложение",
+     "XII · Троицын день",
+     "XIII · Заяц и волк",
+     "XIV · Град"
+    ],
+    "first": [
+     "Мой слуга, повар и спутник п",
+     "Ярмола сидел на корточках пе",
+     "Дня через три потеплело. Одн",
+     "Весна наступила в этом году ",
+     "В это время старуха разостла",
+     "С этого дня я стал частым го",
+     "Однажды, когда я, по обыкнов",
+     "Было серенькое теплое утро. ",
+     "Евпсихий Африканович сдержал",
+     "Прошло еще пять дней, и я на",
+     "Почти целый месяц продолжала",
+     "На другой день после этого с",
+     "Невозможно описать того сост",
+     "Я подъезжал уже к Переброду,"
+    ],
+    "pdf_pages": 116,
+    "pdf_words": 30297
+   }
+  },
+  "the-scarlet-flower": {
+   "en": {
+    "parts": 9,
+    "paras": 120,
+    "words": 6778,
+    "heads": [
+     "I · The Three Gifts",
+     "II · The Shining Palace",
+     "III · The Scarlet Flower",
+     "IV · The Youngest Daughter",
+     "V · A New Home",
+     "VI · The Voice in the Garden",
+     "VII · The Beast Shows Himself",
+     "VIII · Three Days at Home",
+     "IX · The Spell Is Broken"
+    ],
+    "first": [
+     "Once upon a time, in a faraw",
+     "The merchant travelled in fa",
+     "He got up. His clothes were ",
+     "No sooner had the merchant p",
+     "She found herself in the pal",
+     "She began to ask him for thi",
+     "The young merchant's daughte",
+     "She promised, with solemn wo",
+     "When the real hour came, the"
+    ],
+    "pdf_pages": 46,
+    "pdf_words": 7547
+   },
+   "ru": {
+    "parts": 9,
+    "paras": 120,
+    "words": 6925,
+    "heads": [
+     "I · Три подарка",
+     "II · Волшебный дворец",
+     "III · Аленький цветочек",
+     "IV · Младшая дочь",
+     "V · Новый дом",
+     "VI · Голос в саду",
+     "VII · Лесной зверь показывается",
+     "VIII · Три дня дома",
+     "IX · Колдовство кончилось"
+    ],
+    "first": [
+     "В некиим царстве, в некиим г",
+     "Вот ездит честной купец по ч",
+     "Встал он со кровати высокой,",
+     "И только честной купец успел",
+     "Очутилась она во дворце звер",
+     "Стала она его о том молить и",
+     "Не убоялась, не устрашилась,",
+     "Стала она заверять словами з",
+     "И когда пришел настоящий час"
+    ],
+    "pdf_pages": 52,
+    "pdf_words": 9181
+   }
+  },
+  "little-humpbacked-horse": {
+   "en": {
+    "parts": 3,
+    "paras": 2504,
+    "words": 13992,
+    "heads": [
+     "I · Ivan and the Golden Horses",
+     "II · The Firebird and the Tsar-Maiden",
+     "III · The Whale, the Moon and the Cauldrons"
+    ],
+    "first": [
+     "Here the tale begins to be t",
+     "The tale is told quickly,",
+     "Until now Makar dug his kitc"
+    ],
+    "pdf_pages": 111,
+    "pdf_words": 14907
+   }
+  },
+  "filipok": {
+   "en": {
+    "parts": 5,
+    "paras": 17,
+    "words": 641,
+    "heads": [
+     "I · Left at Home",
+     "II · The Dogs",
+     "III · At the School Door",
+     "IV · The Teacher",
+     "V · The Letters"
+    ],
+    "first": [
+     "There was a boy, and his nam",
+     "The school was beyond the vi",
+     "He ran all the way to the sc",
+     "“What do you want?” the teac",
+     "The teacher began to show Fi"
+    ],
+    "pdf_pages": 12,
+    "pdf_words": 1048
+   }
+  },
+  "white-poodle": {
+   "en": {
+    "parts": 6,
+    "paras": 264,
+    "words": 11717,
+    "heads": [
+     "I · The Little Troupe",
+     "II · A Hot Day on the Shore",
+     "III · The Villa “Friendship”",
+     "IV · Not Everything Is for Sale",
+     "V · Arto Is Gone",
+     "VI · The Night in the Garden"
+    ],
+    "first": [
+     "Along narrow mountain paths,",
+     "The path ran along a high cl",
+     "The garden paths were strewn",
+     "The yard-keeper kept shoutin",
+     "Grandfather Lodyzhkin had lo",
+     "In silence they reached Alup"
+    ],
+    "pdf_pages": 70,
+    "pdf_words": 12878
+   },
+   "ru": {
+    "parts": 6,
+    "paras": 264,
+    "words": 9480,
+    "heads": [
+     "I · Бродячая труппа",
+     "II · Жаркий день у моря",
+     "III · Дача «Дружба»",
+     "IV · Не всё продаётся",
+     "V · Арто пропал",
+     "VI · Ночью в саду"
+    ],
+    "first": [
+     "Узкими горными тропинками, о",
+     "Тропинка шла вдоль высокого ",
+     "Дорожки сада были усыпаны ро",
+     "Дворник продолжал кричать, с",
+     "У дедушки Лодыжкина был давн",
+     "Молча дошли они до Алупки. Д"
+    ],
+    "pdf_pages": 70,
+    "pdf_words": 13454
+   }
+  },
+  "the-frog-traveller": {
+   "en": {
+    "parts": 4,
+    "paras": 44,
+    "words": 1679,
+    "heads": [
+     "I · Rain in the Marsh",
+     "II · The Frog's Clever Idea",
+     "III · Over the Villages",
+     "IV · “It Is I!”"
+    ],
+    "first": [
+     "Once upon a time there lived",
+     "“Ladies Ducks!” the frog dar",
+     "“How splendidly I thought of",
+     "“It is I! It is I!”"
+    ],
+    "pdf_pages": 20,
+    "pdf_words": 2197
+   },
+   "ru": {
+    "parts": 4,
+    "paras": 44,
+    "words": 1348,
+    "heads": [
+     "I · Дождь в болоте",
+     "II · Хитрая выдумка",
+     "III · Над деревнями",
+     "IV · «Это я!»"
+    ],
+    "first": [
+     "Жила-была на свете лягушка-к",
+     "— Госпожи утки! — осмелилась",
+     "«Вот как я превосходно приду",
+     "— Это я! Я!"
+    ],
+    "pdf_pages": 20,
+    "pdf_words": 2032
+   }
+  },
+  "ushinsky-stories": {
+   "en": {
+    "parts": 4,
+    "paras": 179,
+    "words": 5843,
+    "heads": [
+     "I · In the Farmyard",
+     "II · Tales and Fables",
+     "III · Through the Year",
+     "IV · Work and Kindness"
+    ],
+    "first": [
+     "Vaska the Cat",
+     "Mistress Fox",
+     "The Forest in Summer",
+     "The Wind and the Sun"
+    ],
+    "pdf_pages": 50,
+    "pdf_words": 7019
+   },
+   "ru": {
+    "parts": 4,
+    "paras": 179,
+    "words": 4266,
+    "heads": [
+     "I · Во дворе",
+     "II · Сказки и басни",
+     "III · Круглый год",
+     "IV · Труд и доброта"
+    ],
+    "first": [
+     "Васька",
+     "Лиса Патрикеевна",
+     "В лесу летом",
+     "Ветер и солнце"
+    ],
+    "pdf_pages": 50,
+    "pdf_words": 6435
+   }
+  },
+  "the-lion-and-the-little-dog": {
+   "en": {
+    "parts": 3,
+    "paras": 17,
+    "words": 486,
+    "heads": [
+     "I · A New Friend",
+     "II · A Year in One Cage",
+     "III · The Lion's Sorrow"
+    ],
+    "first": [
+     "In London there was a show o",
+     "In the evening, when the lio",
+     "After a year the little dog "
+    ],
+    "pdf_pages": 14,
+    "pdf_words": 919
+   },
+   "ru": {
+    "parts": 3,
+    "paras": 17,
+    "words": 319,
+    "heads": [
+     "I · Новый друг",
+     "II · Год в одной клетке",
+     "III · Горе льва"
+    ],
+    "first": [
+     "В Лондоне показывали диких з",
+     "Вечером, когда лев лег спать",
+     "Через год собачка заболела и"
+    ],
+    "pdf_pages": 14,
+    "pdf_words": 623
+   }
+  },
+  "the-tale-of-the-priest-and-his-workman-balda": {
+   "en": {
+    "parts": 3,
+    "paras": 196,
+    "words": 1572,
+    "heads": [
+     "I · A Workman for the Priest",
+     "II · The Devils by the Sea",
+     "III · The Grey Mare and the Three Flicks"
+    ],
+    "first": [
+     "Once there lived a priest, t",
+     "Balda did not argue. Off he ",
+     "“No,” said Balda, “now it's "
+    ],
+    "pdf_pages": 19,
+    "pdf_words": 2107
+   },
+   "ru": {
+    "parts": 3,
+    "paras": 189,
+    "words": 898,
+    "heads": [
+     "I · Работник для попа",
+     "II · Черти на берегу моря",
+     "III · Сивая кобыла и три щелка"
+    ],
+    "first": [
+     "Жил-был поп,",
+     "Балда, с попом понапрасну не",
+     "— «Нет,— говорит Балда, —"
+    ],
+    "pdf_pages": 19,
+    "pdf_words": 1537
+   }
+  },
+  "krylov-fables": {
+   "en": {
+    "parts": 4,
+    "paras": 558,
+    "words": 3919,
+    "heads": [
+     "I · Flatterers, Boasters and Sour Grapes",
+     "II · Work, Friends and Thanks",
+     "III · The Strong, the Small and the Proud",
+     "IV · Clever Heads and Simple Ways"
+    ],
+    "first": [
+     "The Crow and the Fox",
+     "The Dragonfly and the Ant",
+     "The Wolf and the Lamb",
+     "The Cat and the Cook"
+    ],
+    "pdf_pages": 40,
+    "pdf_words": 5031
+   },
+   "ru": {
+    "parts": 4,
+    "paras": 563,
+    "words": 3043,
+    "heads": [
+     "I · Льстецы, хвастуны и зелёный виноград",
+     "II · Труд, дружба и благодарность",
+     "III · Сильные, слабые и гордые",
+     "IV · Умные головы и простые дела"
+    ],
+    "first": [
+     "Ворона и Лисица",
+     "Стрекоза и Муравей",
+     "Волк и Ягнёнок",
+     "Кот и Повар"
+    ],
+    "pdf_pages": 40,
+    "pdf_words": 4774
+   }
+  },
+  "the-tale-of-tsar-saltan": {
+   "en": {
+    "parts": 8,
+    "paras": 941,
+    "words": 5432,
+    "heads": [
+     "I · The Three Sisters",
+     "II · The Letter and the Barrel",
+     "III · The Swan and the Kite",
+     "IV · The Town of Prince Gvidon",
+     "V · The Squirrel with Golden Nuts",
+     "VI · The Thirty-three Knights",
+     "VII · The Swan Princess",
+     "VIII · The Feast"
+    ],
+    "first": [
+     "Three girls sat spinning, si",
+     "Then war broke out. Tsar Sal",
+     "In the blue sky the stars sh",
+     "The swan flew away.",
+     "Again the prince walks by th",
+     "The prince walks by the blue",
+     "The prince walks by the blue",
+     "The wind blows gaily, the sh"
+    ],
+    "pdf_pages": 57,
+    "pdf_words": 6252
+   },
+   "ru": {
+    "parts": 8,
+    "paras": 996,
+    "words": 4028,
+    "heads": [
+     "I · Три сестры",
+     "II · Письмо и бочка",
+     "III · Лебедь и коршун",
+     "IV · Город князя Гвидона",
+     "V · Белка с золотыми орешками",
+     "VI · Тридцать три богатыря",
+     "VII · Царевна Лебедь",
+     "VIII · Пир"
+    ],
+    "first": [
+     "Три девицы под окном",
+     "В те поры война была.",
+     "В синем небе звёзды блещут,",
+     "Улетела лебедь-птица,",
+     "Снова князь у моря ходит,",
+     "Князь у синя моря ходит,",
+     "Князь у синя моря ходит,",
+     "Ветер весело шумит,"
+    ],
+    "pdf_pages": 59,
+    "pdf_words": 5654
+   }
+  }
+ }
+}
