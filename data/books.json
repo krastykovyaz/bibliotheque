@@ -1444,8 +1444,19 @@
         "booklet": "/pdf/the-alyonushka-tales-en-booklet.pdf",
         "bookletDuplex": "/pdf/the-alyonushka-tales-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/the-alyonushka-tales-en-a4.pdf"
+      },
+      "ru": {
+        "title": "Алёнушкины сказки",
+        "description": "Сказки Мамина-Сибиряка для его маленькой дочери, книга для детей и для семейного чтения и слушания. Пока Алёнушка засыпает, один глазок и одно ушко за другим, мы встречаем храброго Зайца, Козявочку, комариное войско и Медведя, игрушки на Ванькиных именинах, последнюю Муху, Ворону и Канарейку, гордого Индюка, Молочко и Кашку, а в конце летим вокруг света на Божьей Коровке.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/the-alyonushka-tales-ru.pdf",
+        "text": "texts/the-alyonushka-tales-ru.txt",
+        "booklet": "/pdf/the-alyonushka-tales-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/the-alyonushka-tales-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/the-alyonushka-tales-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/the-alyonushka-tales-ru.webp"
   }
 ]
