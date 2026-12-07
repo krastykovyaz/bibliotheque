@@ -1345,8 +1345,19 @@
         "booklet": "/pdf/the-three-bears-en-booklet.pdf",
         "bookletDuplex": "/pdf/the-three-bears-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/the-three-bears-en-a4.pdf"
+      },
+      "ru": {
+        "title": "Три медведя",
+        "description": "Девочка заблудилась в лесу и пришла к домику. На столе три чашки с похлебкой, у стола три стула, в спальне три кровати. Она всё перепробовала и уснула в самой маленькой кроватке, а тут вернулись три медведя. Сказка Льва Толстого для самых маленьких.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/the-three-bears-ru.pdf",
+        "text": "texts/the-three-bears-ru.txt",
+        "booklet": "/pdf/the-three-bears-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/the-three-bears-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/the-three-bears-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/the-three-bears-ru.webp"
   }
 ]
