@@ -1378,8 +1378,19 @@
         "booklet": "/pdf/the-sparrow-en-booklet.pdf",
         "bookletDuplex": "/pdf/the-sparrow-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/the-sparrow-en-a4.pdf"
+      },
+      "ru": {
+        "title": "Воробей",
+        "description": "Охотник видит, как его собака крадётся к птенцу, выпавшему из гнезда. И тут старый воробей камнем падает перед самой её мордой, чтобы спасти своё детище. Знаменитое стихотворение в прозе Тургенева о смелости и любви.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/the-sparrow-ru.pdf",
+        "text": "texts/the-sparrow-ru.txt",
+        "booklet": "/pdf/the-sparrow-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/the-sparrow-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/the-sparrow-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/the-sparrow-ru.webp"
   }
 ]
