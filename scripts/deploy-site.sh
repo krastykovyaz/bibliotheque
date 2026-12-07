@@ -17,5 +17,7 @@ ssh_ 'git -C /opt/bibliotheque pull --ff-only -q; rm -rf /opt/bibliotheque/dist.
 # dist.new starts as hard links to the live files, and only changed files are sent: the disk is too small for a second full copy.
 # No -t/-p: rsync must not touch an unchanged file, which the live site shares; a changed one is written anew, not in place.
 rsync -rlz --checksum --delete -e "ssh -i $KEY -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20" "$TMP/src/dist/" "$SERVER:/opt/bibliotheque/dist.new/"
+# The PDFs and pictures are in the checkout (public/) and again in the build (dist/client): keep one copy on disk, hard-linked.
+ssh_ 'cd /opt/bibliotheque && find public -type f -size +64k -print0 | while IFS= read -r -d "" f; do t="dist.new/client/${f#public/}"; if [ -f "$t" ] && ! [ "$t" -ef "$f" ] && cmp -s "$f" "$t"; then ln -f "$f" "$t"; fi; done'
 ssh_ 'cd /opt/bibliotheque && rm -rf dist.old && mv dist dist.old && mv dist.new dist && systemctl restart bibliotheque && sleep 3 && echo "service: $(systemctl is-active bibliotheque)" && rm -rf dist.old'
 curl -s -o /dev/null -m 20 -w "live site $URL/: %{http_code}\n" "$URL/"
