@@ -1326,5 +1326,27 @@
     },
     "kids": true,
     "coverRu": "/covers/the-tale-of-the-golden-cockerel-ru.webp"
+  },
+  {
+    "id": "the-three-bears",
+    "author": {
+      "en": "Leo Tolstoy",
+      "ru": "Лев Толстой"
+    },
+    "year": 1875,
+    "cover": "/covers/the-three-bears.webp",
+    "languages": {
+      "en": {
+        "title": "The Three Bears",
+        "description": "A little girl gets lost in the forest and comes to a little house. On the table stand three bowls of soup, by the table three chairs, in the bedroom three beds. She tries them all, and falls asleep in the smallest bed, and then the three bears come home. Leo Tolstoy's short telling of the old tale, written for his New Primer, for children and for listening together.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/the-three-bears-en.pdf",
+        "text": "texts/the-three-bears-en.txt",
+        "booklet": "/pdf/the-three-bears-en-booklet.pdf",
+        "bookletDuplex": "/pdf/the-three-bears-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/the-three-bears-en-a4.pdf"
+      }
+    },
+    "kids": true
   }
 ]
