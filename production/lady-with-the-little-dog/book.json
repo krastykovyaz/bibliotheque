@@ -1,0 +1,487 @@
+{
+  "slug": "lady-with-the-little-dog",
+  "prefix": "Lady_with_the_Little_Dog",
+  "lang": "en",
+  "title": "The Lady with the Little Dog",
+  "author": "Anton Chekhov",
+  "author_ru": "Антон Чехов",
+  "year": 1899,
+  "title_original": "Дама с собачкой",
+  "publication_note": "first published in «Русская мысль», 1899",
+  "source_note": "The English and Russian texts as published on the Bibliothèque site.",
+  "translated_from": "the Russian original",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV"
+  ],
+  "names": {
+    "I": "Yalta",
+    "II": "Oreanda",
+    "III": "The Grey Fence",
+    "IV": "Moscow"
+  },
+  "art": {
+    "I": "01_seafront",
+    "II": "05_pier",
+    "III": "10_moscow",
+    "IV": "17_snowwalk"
+  },
+  "art_alt": {
+    "01_seafront": "The seafront at Yalta: a lady in a beret with a white spitz, a man at a table of the pavilion",
+    "02_wife": "A Moscow drawing room: a tall dark-browed woman reading, her husband by the door",
+    "03_garden": "Dinner in a garden at evening: two neighbouring tables and a white spitz between them",
+    "04_moonsea": "A man and a lady with her little dog walking by the moonlit sea",
+    "05_pier": "The smart crowd on the pier at sunset as the steamer comes in",
+    "06_room": "A hotel room by candlelight, a watermelon on the table, two people sitting apart",
+    "07_oreanda": "Dawn at Oreanda: a bench near the church, the sea in the mist, white clouds on the mountains",
+    "08_waterfall": "A summer outing to a waterfall, a red parasol",
+    "09_station": "A night platform: the lit train leaving, a man standing alone, telegraph wires and falling leaves",
+    "10_moscow": "Moscow in winter: white roofs, a bell tower, a sleigh, a man in a fur coat",
+    "11_study": "A study with a fire: a man in an armchair and the faint figure of the lady he remembers",
+    "12_club": "A snowy night outside the Doctors' Club, a man calling from a sleigh",
+    "13_hotel": "A grey hotel room with a grey floor, a bed and a dusty inkwell with a headless rider",
+    "14_fence": "A long grey fence studded with nails, a house, an old woman and a white spitz",
+    "15_theatre": "A provincial theatre: chandelier, red curtain, boxes and the full stalls",
+    "16_stairs": "A gloomy theatre staircase where a man and a woman have stopped, schoolboys smoking above",
+    "17_snowwalk": "A man walking his daughter to school through large wet snow",
+    "18_bazaar": "A room at the Slavyansky Bazaar: a woman in a grey dress at the window, tea on the table",
+    "19_mirror": "A mirror: a man with greying hair holding a woman by the shoulders",
+    "20_window": "Two people at a window over the winter city at evening, two birds in the sky"
+  },
+  "focus": {
+    "01_seafront": [
+      [
+        0.6,
+        0.68
+      ],
+      [
+        0.15,
+        0.7
+      ],
+      [
+        0.8,
+        0.3
+      ]
+    ],
+    "02_wife": [
+      [
+        0.45,
+        0.65
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.2,
+        0.4
+      ]
+    ],
+    "03_garden": [
+      [
+        0.5,
+        0.8
+      ],
+      [
+        0.22,
+        0.65
+      ],
+      [
+        0.78,
+        0.65
+      ]
+    ],
+    "04_moonsea": [
+      [
+        0.53,
+        0.75
+      ],
+      [
+        0.66,
+        0.28
+      ],
+      [
+        0.2,
+        0.55
+      ]
+    ],
+    "05_pier": [
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.8,
+        0.55
+      ],
+      [
+        0.2,
+        0.7
+      ]
+    ],
+    "06_room": [
+      [
+        0.5,
+        0.68
+      ],
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.72,
+        0.65
+      ]
+    ],
+    "07_oreanda": [
+      [
+        0.52,
+        0.75
+      ],
+      [
+        0.14,
+        0.55
+      ],
+      [
+        0.65,
+        0.4
+      ]
+    ],
+    "08_waterfall": [
+      [
+        0.34,
+        0.75
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.2,
+        0.4
+      ]
+    ],
+    "09_station": [
+      [
+        0.7,
+        0.7
+      ],
+      [
+        0.2,
+        0.62
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "10_moscow": [
+      [
+        0.27,
+        0.7
+      ],
+      [
+        0.57,
+        0.4
+      ],
+      [
+        0.75,
+        0.8
+      ]
+    ],
+    "11_study": [
+      [
+        0.52,
+        0.7
+      ],
+      [
+        0.8,
+        0.68
+      ],
+      [
+        0.3,
+        0.6
+      ]
+    ],
+    "12_club": [
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.68,
+        0.75
+      ],
+      [
+        0.2,
+        0.4
+      ]
+    ],
+    "13_hotel": [
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.74,
+        0.6
+      ],
+      [
+        0.48,
+        0.35
+      ]
+    ],
+    "14_fence": [
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.4,
+        0.75
+      ],
+      [
+        0.25,
+        0.4
+      ]
+    ],
+    "15_theatre": [
+      [
+        0.5,
+        0.75
+      ],
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.88,
+        0.3
+      ]
+    ],
+    "16_stairs": [
+      [
+        0.4,
+        0.65
+      ],
+      [
+        0.82,
+        0.3
+      ],
+      [
+        0.38,
+        0.25
+      ]
+    ],
+    "17_snowwalk": [
+      [
+        0.53,
+        0.72
+      ],
+      [
+        0.2,
+        0.4
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "18_bazaar": [
+      [
+        0.48,
+        0.65
+      ],
+      [
+        0.8,
+        0.7
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "19_mirror": [
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.3,
+        0.7
+      ]
+    ],
+    "20_window": [
+      [
+        0.44,
+        0.7
+      ],
+      [
+        0.64,
+        0.25
+      ],
+      [
+        0.6,
+        0.55
+      ]
+    ]
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "art": "01_seafront"
+    },
+    {
+      "id": 6,
+      "art": "02_wife"
+    },
+    {
+      "id": 10,
+      "art": "03_garden"
+    },
+    {
+      "id": 24,
+      "art": "04_moonsea"
+    },
+    {
+      "id": 28,
+      "art": "05_pier"
+    },
+    {
+      "id": 40,
+      "art": "06_room"
+    },
+    {
+      "id": 68,
+      "art": "07_oreanda"
+    },
+    {
+      "id": 80,
+      "art": "08_waterfall"
+    },
+    {
+      "id": 85,
+      "art": "09_station"
+    },
+    {
+      "id": 96,
+      "art": "10_moscow"
+    },
+    {
+      "id": 98,
+      "art": "11_study"
+    },
+    {
+      "id": 101,
+      "art": "12_club"
+    },
+    {
+      "id": 109,
+      "art": "13_hotel"
+    },
+    {
+      "id": 111,
+      "art": "14_fence"
+    },
+    {
+      "id": 124,
+      "art": "15_theatre"
+    },
+    {
+      "id": 132,
+      "art": "16_stairs"
+    },
+    {
+      "id": 152,
+      "art": "17_snowwalk"
+    },
+    {
+      "id": 159,
+      "art": "18_bazaar"
+    },
+    {
+      "id": 170,
+      "art": "19_mirror"
+    },
+    {
+      "id": 175,
+      "art": "20_window"
+    }
+  ],
+  "fx": {
+    "06_room": "flicker",
+    "09_station": "leaves",
+    "10_moscow": "snow",
+    "11_study": "flicker",
+    "12_club": "snow",
+    "14_fence": "snow",
+    "17_snowwalk": "snow"
+  },
+  "glossary": [
+    [
+      "Vernet’s pavilion",
+      "a well-known café on the Yalta seafront."
+    ],
+    [
+      "hard sign",
+      "a silent letter of old Russian spelling; leaving it out was a mark of advanced views."
+    ],
+    [
+      "lorgnette",
+      "spectacles held to the eyes by a handle."
+    ],
+    [
+      "Zemstvo",
+      "the elected local council of a district or province."
+    ],
+    [
+      "selyanka",
+      "a hearty Russian dish of cabbage with meat or fish, served in the pan."
+    ],
+    [
+      "The Geisha",
+      "a popular English operetta of 1896 by Sidney Jones."
+    ],
+    [
+      "Slavyansky Bazaar",
+      "a famous hotel and restaurant in central Moscow."
+    ]
+  ],
+  "thumb_art": "04_moonsea",
+  "thumb_position": "54% 50%",
+  "thumb_sub": "FULL-CAST AUDIOBOOK<br>IN ENGLISH",
+  "summary": "On holiday in Yalta, Dmitri Gurov, a married man from Moscow, makes the acquaintance of a young woman who walks along the seafront with a little white dog. He expects a brief summer adventure. Back in the Moscow winter he finds that he cannot forget her. Chekhov's best-known love story, about two lives, one open and one secret.",
+  "tags": [
+    "Chekhov",
+    "Anton Chekhov",
+    "The Lady with the Little Dog",
+    "The Lady with the Dog",
+    "audiobook",
+    "full cast audiobook",
+    "short story",
+    "love story",
+    "classic literature",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Chekhov #audiobook #classicliterature #shortstory #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "ru": {
+    "title": "Дама с собачкой",
+    "author": "Антон Чехов",
+    "names": {
+      "I": "Ялта",
+      "II": "Ореанда",
+      "III": "Серый забор",
+      "IV": "Москва"
+    },
+    "description": "На отдыхе в Ялте женатый банкир Дмитрий Гуров замечает на набережной молодую женщину с белым шпицем. Лёгкий курортный роман неожиданно перерастает в чувство, о котором оба не смели мечтать. Вернувшись в Москву и Петербург, они понимают, что не могут друг друга забыть. Тихий шедевр Чехова о том, как жить честно в жизни, построенной на мелком обмане."
+  }
+}
