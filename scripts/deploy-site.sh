@@ -11,8 +11,8 @@ REPO=${REPO_URL:-https://github.com/krastykovyaz/bibliotheque.git}
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 echo "building from a fresh clone of $REPO for $URL ..."
 git clone -q --depth 1 "$REPO" "$TMP/src"   # the build needs no history; a full clone is over 1 GB and broke off
+rm -rf "$TMP/src/public/pdf"   # the server keeps no PDFs (downloads come from the git repository); they must not be in the build either
 (cd "$TMP/src" && npm ci --no-audit --no-fund >/dev/null 2>&1 && SITE_URL="$URL" npm run build >/dev/null)
-rm -rf "$TMP/src/dist/client/pdf"   # the server keeps no PDFs: downloads come from the git repository
 ssh_() { ssh -i "$KEY" -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 "$SERVER" "$@"; }
 ssh_ 'git -C /opt/bibliotheque pull --ff-only -q; rm -rf /opt/bibliotheque/dist.new; cp -al /opt/bibliotheque/dist /opt/bibliotheque/dist.new'
 # dist.new starts as hard links to the live files, and only changed files are sent: the disk is too small for a second full copy.

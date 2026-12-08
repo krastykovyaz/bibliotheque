@@ -5,6 +5,6 @@ import { pdfLink } from '../../lib/i18n';
 export const prerender = false;
 
 export const GET: APIRoute = ({ params, redirect }) => {
-  const file = params.file ?? '';
-  return /^[a-z0-9._-]+\.pdf$/i.test(file) ? redirect(pdfLink('/pdf/' + file), 302) : new Response('Not found', { status: 404 });
+  const name = params.name ?? '';
+  return /^[a-z0-9._-]+$/i.test(name) ? redirect(pdfLink(`/pdf/${name}.pdf`), 302) : new Response('Not found', { status: 404 });
 };
