@@ -101,11 +101,14 @@ CSS += """
 def gift_sections(lang, slug, title_en, glossary, credits):
     t = T[lang]
     video, book_url = site_info(slug, lang)
-    items = ([(t["watch"], video)] if video else []) + [(t["read"], book_url)]
+    # no video yet: one code for the book page, which plays the video once it is there, so the booklet can be printed now
+    items = [(t["watch"], video), (t["read"], book_url)] if video else [("Слушать и читать" if lang == "ru" else "Listen and read", book_url)]
     shown = lambda u: html.escape(u.replace("https://www.", "").replace("https://", "").rstrip("/"))
     row = "".join(f'<div class="item"><img src="{qr_png(u)}" alt=""><b>{html.escape(lbl)}</b><span>{shown(u)}</span></div>' for lbl, u in items)
     gl = "".join(f"<dt>{html.escape(k)}</dt><dd>{v}</dd>" for k, v in glossary)
-    nb = next_book(title_en, lang)
+    # a children's gift does not announce the next book on the shelf: it may be a grown-up one
+    kids = any(b["id"] == slug and b.get("kids") for b in json.load(open(os.path.join(ROOT, "data/books.json"), encoding="utf-8")))
+    nb = None if kids else next_book(title_en, lang)
     nxt = f'<div class="next"><small>{t["next"]}</small><i>{html.escape(nb[0])}</i><em>{html.escape(nb[1])} · biblio.unilu.space</em></div>' if nb else ""
     notes = f'<section class="notesp"><h2>{t["notes"]}</h2>' + (f"<dl>{gl}</dl>" if gl else "") + f'<p class="credits">{html.escape(credits)}</p></section>'
     back = f'<section class="back gift"><div class="qr"><div class="row">{row}</div></div>{nxt}</section>'
