@@ -95,6 +95,8 @@ PY
     rc=$?
     log "$TAGL: $M exit code $rc ($(grep -c '^  chunk ' "$ALOG") chunks reported this run)"
     [ $rc -eq 3 ] && { log "$TAGL: $M quota used up, next model"; continue; }
+    # one model may refuse a passage (no audio, e.g. its safety filter on a classic) that another model reads
+    [ $rc -ne 0 ] && grep -q "no audio in the answer" "$ALOG" && { log "$TAGL: $M gave no audio for a passage, next model"; continue; }
     break
   done
   if [ $rc -eq 3 ]; then log "all models' quotas used up: stopping for today"; break; fi
