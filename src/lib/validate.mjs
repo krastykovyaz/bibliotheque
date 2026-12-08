@@ -21,6 +21,8 @@ export function parseYouTubeId(url) {
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
 
 export function validateBooks(books, publicDir, dataDir) {
+  // The main server keeps no public/pdf folder (downloads come from the git repository), so PDF files are only checked where the folder is.
+  const pdfMissing = (p) => fs.existsSync(path.join(publicDir, 'pdf')) && !fs.existsSync(path.join(publicDir, p));
   const errors = [];
   const warnings = [];
   if (!Array.isArray(books) || books.length === 0) {
@@ -52,21 +54,21 @@ export function validateBooks(books, publicDir, dataDir) {
       }
       if (l && l.pdf !== undefined) {
         if (!isStr(l.pdf) || !l.pdf.startsWith('/')) err(`languages.${code}.pdf`, 'must be a path like "/pdf/name.pdf"');
-        else if (!fs.existsSync(path.join(publicDir, l.pdf))) err(`languages.${code}.pdf`, `file not found: public${l.pdf}`);
+        else if (pdfMissing(l.pdf)) err(`languages.${code}.pdf`, `file not found: public${l.pdf}`);
       }
       if (l && l.booklet !== undefined) {
         if (l.pdf === undefined) err(`languages.${code}.booklet`, 'needs a "pdf" field next to it');
         else if (!isStr(l.booklet) || !l.booklet.startsWith('/')) err(`languages.${code}.booklet`, 'must be a path like "/pdf/name-booklet.pdf"');
-        else if (!fs.existsSync(path.join(publicDir, l.booklet))) err(`languages.${code}.booklet`, `file not found: public${l.booklet}`);
+        else if (pdfMissing(l.booklet)) err(`languages.${code}.booklet`, `file not found: public${l.booklet}`);
       }
       if (l && l.pdfA4 !== undefined) {
         if (!isStr(l.pdfA4) || !l.pdfA4.startsWith('/')) err(`languages.${code}.pdfA4`, 'must be a path like "/pdf/name-a4.pdf"');
-        else if (!fs.existsSync(path.join(publicDir, l.pdfA4))) err(`languages.${code}.pdfA4`, `file not found: public${l.pdfA4}`);
+        else if (pdfMissing(l.pdfA4)) err(`languages.${code}.pdfA4`, `file not found: public${l.pdfA4}`);
       }
       if (l && l.bookletDuplex !== undefined) {
         if (l.booklet === undefined) err(`languages.${code}.bookletDuplex`, 'needs a "booklet" field next to it');
         else if (!isStr(l.bookletDuplex) || !l.bookletDuplex.startsWith('/')) err(`languages.${code}.bookletDuplex`, 'must be a path like "/pdf/name-booklet-duplex.pdf"');
-        else if (!fs.existsSync(path.join(publicDir, l.bookletDuplex))) err(`languages.${code}.bookletDuplex`, `file not found: public${l.bookletDuplex}`);
+        else if (pdfMissing(l.bookletDuplex)) err(`languages.${code}.bookletDuplex`, `file not found: public${l.bookletDuplex}`);
       }
       if (l && l.text !== undefined) {
         if (!isStr(l.text) || l.text.startsWith('/')) err(`languages.${code}.text`, 'must be a path like "texts/name.txt", relative to the data folder');
