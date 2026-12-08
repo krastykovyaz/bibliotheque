@@ -1,7 +1,7 @@
 """The last page of every reading PDF: notes (glossary), "Listen to this book" with QR codes (the video and the book page on the
 site), credits, and "Next on the shelf". Used by build_pdf.py (as the back section) and add_last_page.py (as a page appended to a
 PDF we did not build). Needs the `qrcode` package (in the pipeline venv)."""
-import base64, io, json, html, os
+import base64, io, json, html, os, urllib.parse, urllib.request
 import qrcode
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -98,17 +98,19 @@ CSS += """
 """
 
 
-def hidden_videos():
+def visible(url):
+    """True only if YouTube shows the video to a stranger (a private one would be a dead code on paper)."""
     try:
-        return {l.split(" | ")[0] for l in open(os.path.join(ROOT, "production/qa/hidden_kokoro_2026-12-07.txt"), encoding="utf-8") if not l.startswith("#")}
-    except OSError:
-        return set()
+        q = urllib.parse.urlencode({"format": "json", "url": url})
+        return urllib.request.urlopen("https://www.youtube.com/oembed?" + q, timeout=20).status == 200
+    except Exception:
+        return False
 
 
 def gift_sections(lang, slug, title_en, glossary, credits):
     t = T[lang]
     video, book_url = site_info(slug, lang)
-    if video and video.split("v=")[-1] in hidden_videos():     # an old voice that was taken off YouTube: a dead code on paper
+    if video and not visible(video):     # a private or removed video: a dead code on paper
         video = None
     # no video yet: one code for the book page, which plays the video once it is there, so the booklet can be printed now
     items = [(t["watch"], video), (t["read"], book_url)] if video else [("Слушать и читать" if lang == "ru" else "Listen and read", book_url)]
