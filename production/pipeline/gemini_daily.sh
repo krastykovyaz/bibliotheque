@@ -24,8 +24,21 @@ log "run start (pid $$)"
 # The user accepted that a model may change a word here and there; the Russian text files stay the original.
 MODELS="gemini-3.8-flash-tts gemini-3.1-flash-tts-preview gemini-2.5-flash-preview-tts"
 
+is_series() { python3 -c "import json,sys; sys.exit(0 if len(json.load(open(sys.argv[1]+'/book.json')).get('episodes') or [])>1 else 1)" "$1" 2>/dev/null; }
+
 start_chain() {   # slug Prefix [lang]: video + package in the background, one render at a time, no delivery
   local slug=$1 P=$2 L=${3:-ru} d=$ROOT/$1
+  if is_series "$d"; then   # a long book: several videos, one chain for both languages
+    local done_=UPLOADED_RU fail_=CHAIN_RU_FAILED started=CHAIN_RU_STARTED log_=chain_ru.log
+    [ "$L" = en ] && { done_=UPLOADED_EN_GEMINI; fail_=CHAIN_EN_GEMINI_FAILED; started=CHAIN_EN_GEMINI_STARTED; log_=chain_en_gemini.log; }
+    [ -e "$d/$done_" ] && return
+    [ -e "$d/$fail_" ] && { log "$slug ($L): the video chain failed earlier ($fail_), not restarting"; return; }
+    [ -e "$d/$started" ] && return
+    : > "$d/$started"
+    ( cd "$d" && WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ../pipeline/chain_series.sh "$slug" "$P" "$L" > "$log_" 2>&1 < /dev/null & )
+    log "$slug ($L): series chain started in the background (waits for the render lock)"
+    return
+  fi
   if [ "$L" = en ]; then
     [ -e "$d/UPLOADED_EN_GEMINI" ] && return
     [ -s "$d/${P}_GEMINI_YouTube.mp4" ] && return
@@ -62,6 +75,7 @@ while read -r slug P L; do
   cd "$d" || continue
   if [ -s "$NAME.mp3" ] && [ -s "${NAME}_timing.json" ]; then start_chain "$slug" "$P" "$L"; continue; fi
   miss=""
+  if is_series "$d"; then CHAINF=../pipeline/chain_series.sh; TH=""; [ "$L" = ru ] && TH=_RU; [ -s "${P}${TH}_EP1_thumbnail.png" ] || miss=" ${P}${TH}_EP1_thumbnail.png"; fi
   for f in "$VOICES" "$SCRIPT" "$CHAINF"; do [ -s "$f" ] || miss="$miss $f"; done
   [ -d "$ASSETS" ] || miss="$miss $ASSETS"
   [ -n "$miss" ] && { log "$TAGL: not ready (missing:$miss), skipped for today"; continue; }
