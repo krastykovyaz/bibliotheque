@@ -22,3 +22,6 @@ production/*/book.html
 production/pipeline/__pycache__/
 production/*/.started
 production/*/.venvpath
+
+# PDFs live in the "pdf" release of the GitHub repository, not in git (publish_to_site.py uploads them)
+public/pdf/

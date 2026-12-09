@@ -1,4 +1,4 @@
-// The server keeps no PDFs (small disk): an old direct link to /pdf/<name>.pdf is sent on to the file in the git repository.
+// The server keeps no PDFs (small disk): an old direct link to /pdf/<name>.pdf is sent on to the file in the pdf release.
 import type { APIRoute } from 'astro';
 import { pdfLink } from '../../lib/i18n';
 

@@ -122,7 +122,12 @@ if "Complete!" not in out:
     sys.exit("the site build did not complete:\n" + out[-600:])
 print("build ok")
 
-sh(["git", "add", "data/books.json", "data/queue.json", f"data/texts/{slug}-{lang}.txt", f"public/covers/{slug}.webp", f"public/pdf/{slug}-{lang}.pdf", f"public/pdf/{slug}-{lang}-a4.pdf"] + ([] if NOBOOK else [f"public/pdf/{slug}-{lang}-booklet.pdf", f"public/pdf/{slug}-{lang}-booklet-duplex.pdf"]) + ([f"public/covers/{slug}-ru.webp"] if RU and os.path.exists(RUCOVER) else []))
+# PDFs are not kept in git any more (the repository was near GitHub's size advice): they go to the "pdf" release, and the site links there (src/lib/i18n.ts)
+_pdfs = [f"public/pdf/{slug}-{lang}.pdf", f"public/pdf/{slug}-{lang}-a4.pdf"] + ([] if NOBOOK else [f"public/pdf/{slug}-{lang}-booklet.pdf", f"public/pdf/{slug}-{lang}-booklet-duplex.pdf"])
+_env = dict(os.environ); _env.pop("GH_TOKEN", None); _env.pop("GITHUB_TOKEN", None)
+subprocess.run(["gh", "release", "upload", "pdf", "--repo", "krastykovyaz/bibliotheque", "--clobber"] + _pdfs, cwd=ROOT, env=_env, check=True)
+print("PDFs uploaded to the pdf release")
+sh(["git", "add", "data/books.json", "data/queue.json", f"data/texts/{slug}-{lang}.txt", f"public/covers/{slug}.webp"] + ([f"public/covers/{slug}-ru.webp"] if RU and os.path.exists(RUCOVER) else []))
 sh(["git", "commit", "-q", "-m", f"Add {B['title']} by {B['author']} to the shelf\n\nCover, reading text and PDFs, made with the book pipeline.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"])
 env = dict(os.environ)
 env.pop("GH_TOKEN", None)
