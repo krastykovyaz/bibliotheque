@@ -68,6 +68,7 @@ figure.inline figcaption{font-style:italic;font-size:8.5pt;line-height:1.25;text
 .part p.first{text-indent:0}
 .part p.lh{text-indent:0;text-align:center;font-size:8.6pt;letter-spacing:.2em;text-transform:uppercase;color:#6b5a4a;margin:5mm 0 2.5mm;break-after:avoid;orphans:2;widows:2}
 .part p.first::first-letter{float:left;font-size:3.5em;line-height:.82;padding:.05em .09em 0 0;color:#9c4a2e;font-weight:600}
+.part p.nocap::first-letter{float:none;font-size:inherit;line-height:inherit;padding:0;color:inherit;font-weight:inherit}
 .back{page:front;break-before:page;padding-top:14mm}
 .back h2{font-size:13pt;letter-spacing:.2em;text-transform:uppercase;text-align:center;font-weight:600;color:#1d2340;margin:0 0 9mm}
 .back dl{margin:0;font-size:9.4pt;line-height:1.45}.back dt{font-weight:600;float:left;clear:left;width:30mm}.back dd{margin:0 0 2.6mm 32mm}
@@ -113,7 +114,7 @@ def page_html(page_numbers):
             if t.startswith("§ "):       # a letter heading (its date) or a section marker
                 ps.append(f'<p class="lh">{html.escape(t[2:])}</p>')
             else:
-                ps.append(f'<p class="{"" if seen else "first"}">{html.escape(t)}</p>'); seen = True
+                ps.append(f'<p class="{"" if seen else ("first nocap" if t.lstrip()[:1] in "—–-…" else "first")}">{html.escape(t)}</p>'); seen = True
                 n += 1
                 for f in figs.get(n, []):
                     cap = (f.get("caption_ru") if LANG == "ru" else None) or f.get("caption", "")
