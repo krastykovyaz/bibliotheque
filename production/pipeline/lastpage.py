@@ -118,7 +118,7 @@ def gift_sections(lang, slug, title_en, glossary, credits):
     row = "".join(f'<div class="item"><img src="{qr_png(u)}" alt=""><b>{html.escape(lbl)}</b><span>{shown(u)}</span></div>' for lbl, u in items)
     gl = "".join(f"<dt>{html.escape(k)}</dt><dd>{v}</dd>" for k, v in glossary)
     nxt = ""     # gifts do not announce the next book on the shelf (it may not suit the person)
-    notes = f'<section class="notesp"><h2>{t["notes"]}</h2>' + (f"<dl>{gl}</dl>" if gl else "") + f'<p class="credits">{html.escape(credits)}</p></section>'
+    notes = f'<section class="notesp"><h2>{t["notes"]}</h2>' + (f"<dl>{gl}</dl>" if gl else "") + '</section>'     # gifts carry no source/credits line (the user asked to remove it)
     back = f'<section class="back gift"><div class="qr"><div class="row">{row}</div></div>{nxt}</section>'
     return notes + back
 

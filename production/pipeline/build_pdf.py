@@ -131,7 +131,7 @@ def page_html(page_numbers):
 <section class="cover"><img src="art/png/{COVER}_print.png" alt="{TITLE}"></section>
 <section class="titlepage"><div class="by">{AUTHOR.upper()}</div><h1>{TITLE}</h1><div class="rule"></div><div class="rule s"></div>
 {"<p class=\"note\">" + html.escape(R["note"]) + "</p>" if R else ""}
-<p class="src">{html.escape(R["source_note"]) if R else "Original: «" + B['title_original'] + "», " + str(B['year']) + ". " + B['source_note']}</p></section>
+<p class="src">{"" if (R and os.environ.get("GIFT_LAYOUT")) else html.escape(R["source_note"]) if R else "Original: «" + B['title_original'] + "», " + str(B['year']) + "." + ("" if os.environ.get("GIFT_LAYOUT") else " " + B['source_note'])}</p></section>
 <section class="toc"><h2>{R.get("contents", "Contents")}</h2><ol>{toc}</ol></section>
 {''.join(parts)}
 {BACK}
