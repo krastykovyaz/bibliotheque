@@ -125,7 +125,11 @@ print("build ok")
 # PDFs are not kept in git any more (the repository was near GitHub's size advice): they go to the "pdf" release, and the site links there (src/lib/i18n.ts)
 _pdfs = [f"public/pdf/{slug}-{lang}.pdf", f"public/pdf/{slug}-{lang}-a4.pdf"] + ([] if NOBOOK else [f"public/pdf/{slug}-{lang}-booklet.pdf", f"public/pdf/{slug}-{lang}-booklet-duplex.pdf"])
 _env = dict(os.environ); _env.pop("GH_TOKEN", None); _env.pop("GITHUB_TOKEN", None)
-subprocess.run(["gh", "release", "upload", "pdf", "--repo", "krastykovyaz/bibliotheque", "--clobber"] + _pdfs, cwd=ROOT, env=_env, check=True)
+# The first "pdf" release is full (GitHub allows 1000 assets): books listed in data/pdf2-slugs.json go to "pdf2" (see src/lib/i18n.ts).
+_p2 = os.path.join(ROOT, "data", "pdf2-slugs.json")
+_slugs2 = json.load(open(_p2)) if os.path.exists(_p2) else []
+_rel = "pdf2" if slug in _slugs2 else "pdf"
+subprocess.run(["gh", "release", "upload", _rel, "--repo", "krastykovyaz/bibliotheque", "--clobber"] + _pdfs, cwd=ROOT, env=_env, check=True)
 print("PDFs uploaded to the pdf release")
 sh(["git", "add", "data/books.json", "data/queue.json", f"data/texts/{slug}-{lang}.txt", f"public/covers/{slug}.webp"] + ([f"public/covers/{slug}-ru.webp"] if RU and os.path.exists(RUCOVER) else []))
 sh(["git", "commit", "-q", "-m", f"Add {B['title']} by {B['author']} to the shelf\n\nCover, reading text and PDFs, made with the book pipeline.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"])
