@@ -31,7 +31,6 @@ const { item: next } = nextBook();
 
 <Layout lang={lang} path="/" title={`${t.site}: ${t.tagline}`} description={t.intro}>
   <h1>{t.tagline}</h1>
-  <p class="lead">{t.intro}</p>
   <p class="visually-hidden" role="status" data-search-status data-template={t.searchStatus}></p>
   <p class="note js-only" data-search-empty hidden>{t.searchEmpty}</p>
   <SortBar lang={lang} />

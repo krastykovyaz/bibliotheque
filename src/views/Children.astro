@@ -19,7 +19,6 @@ const planned = childAuthors.flatMap((a) => a.works.filter((w) => !onShelf.has(n
 
 <Layout lang={lang} path="/children/" title={`${t.childrenTitle} | ${t.site}`} description={t.childrenIntro.slice(0, 155).replace(/\s+\S*$/, '') + '…'}>
   <h1>{t.childrenTitle}</h1>
-  <p class="lead">{t.childrenIntro}</p>
   <SortBar lang={lang} />
   <ul class="grid" data-sort-grid>
     {
