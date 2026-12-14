@@ -974,13 +974,10 @@ main.wrap {
   display: none;
 }
 .sortbar {
-  justify-content: flex-start;
+  justify-content: flex-end; /* "Sort by" and "Show" sit together on the right */
   gap: 0.7rem 1.6rem;
 }
-.sortbar .sort-field + .sort-field {
-  margin-left: auto; /* "Show" on the right side of the same line */
-}
-.sortbar .sort-field + .sort-field .dd-list {
+.sortbar .dd-list {
   left: auto;
   right: 0;
 }
