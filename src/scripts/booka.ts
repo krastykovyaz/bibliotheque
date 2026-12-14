@@ -66,10 +66,45 @@ if (root && reopen) {
   };
   const jump = () => { if (calm) return; hero.classList.add('jump'); setTimeout(() => hero.classList.remove('jump'), 1200); };
 
+
+  // ---- moving her over the page: press, drag, release (a click without moving is a touch). The place is remembered.
+  let moved = false;
+  const place = (x: number, y: number) => {
+    const w = root.offsetWidth, hgt = root.offsetHeight;
+    x = Math.max(4, Math.min(innerWidth - w - 4, x));
+    y = Math.max(4, Math.min(innerHeight - hgt - 4, y));
+    root.style.left = x + 'px'; root.style.top = y + 'px'; root.style.right = 'auto'; root.style.bottom = 'auto';
+    root.classList.toggle('below', y < 120);
+    return [x, y];
+  };
+  try {
+    const s = JSON.parse(localStorage.getItem('booka-pos') ?? 'null');
+    if (s) place(s.x * innerWidth, s.y * innerHeight);
+  } catch {}
+  addEventListener('resize', () => { if (root.style.left) { const r = root.getBoundingClientRect(); place(r.left, r.top); } });
+  hero.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0) return;
+    const r = root.getBoundingClientRect();
+    const dx = e.clientX - r.left, dy = e.clientY - r.top, sx = e.clientX, sy = e.clientY;
+    moved = false;
+    hero.setPointerCapture(e.pointerId);
+    const move = (m: PointerEvent) => {
+      if (!moved && Math.hypot(m.clientX - sx, m.clientY - sy) < 6) return;
+      if (!moved) { moved = true; root.classList.add('dragging'); hero.classList.remove('jump'); bubble.classList.remove('on'); speaking = false; }
+      place(m.clientX - dx, m.clientY - dy);
+    };
+    const up = () => {
+      hero.removeEventListener('pointermove', move); hero.removeEventListener('pointerup', up); hero.removeEventListener('pointercancel', up);
+      root.classList.remove('dragging');
+      if (moved) { const b = root.getBoundingClientRect(); try { localStorage.setItem('booka-pos', JSON.stringify({ x: b.left / innerWidth, y: b.top / innerHeight })); } catch {} }
+    };
+    hero.addEventListener('pointermove', move); hero.addEventListener('pointerup', up); hero.addEventListener('pointercancel', up);
+  });
+
   // Touch: the pointer over her (or a tap) makes her jump; a click or tap makes her speak.
-  hero.addEventListener('mouseenter', () => { if (!calm && !touch) hero.classList.add('jump'); });
+  hero.addEventListener('mouseenter', () => { if (!calm && !touch && !root.classList.contains('dragging')) hero.classList.add('jump'); });
   hero.addEventListener('mouseleave', () => hero.classList.remove('jump'));
-  hero.addEventListener('click', () => { jump(); say(); });
+  hero.addEventListener('click', () => { if (moved) { moved = false; return; } jump(); say(); });
 
   // On her own, now and then (not while the page is hidden).
   const idle = () => setTimeout(() => { if (!document.hidden && !root.hasAttribute('data-off')) say(); idle(); }, 14000 + Math.random() * 14000);
