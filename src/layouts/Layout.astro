@@ -2,6 +2,7 @@
 import '@fontsource-variable/caveat';
 import '@fontsource-variable/nunito';
 import '../styles/global.css';
+import Booka from '../components/Booka.astro';
 import { ui, pageUrl, asset, type UiLang } from '../lib/i18n';
 
 interface Props {
@@ -93,8 +94,10 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     <footer class="site-footer">
       <div class="wrap"><p>{t.footer}</p></div>
     </footer>
+    <Booka lang={lang} />
   <script>
     import '../scripts/search.ts';
+    import '../scripts/booka.ts';
   </script>
   </body>
 </html>

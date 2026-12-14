@@ -1,0 +1,81 @@
+// Booka, the helper in the corner (markup: components/Booka.astro).
+// Visitors cannot talk to her. They can only move the mouse (she turns toward it, mouse left: left, right: right)
+// and touch her (hover or tap: she jumps and says something). Everything she says is static text from the page.
+interface Offer { text: string; url: string }
+interface Cfg { hello: string[]; tips: string[]; offers: Offer[] }
+
+const root = document.querySelector<HTMLElement>('[data-booka]');
+const reopen = document.querySelector<HTMLElement>('[data-booka-reopen]');
+if (root && reopen) {
+  const cfg: Cfg = JSON.parse(root.dataset.cfg ?? '{}');
+  const hero = root.querySelector<HTMLElement>('.booka-hero')!;
+  const bubble = root.querySelector<HTMLElement>('.booka-bubble')!;
+  const closeBtn = root.querySelector<HTMLElement>('.booka-close')!;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const touch = matchMedia('(hover: none)').matches;
+  const pick = <X,>(a: X[]): X => a[Math.floor(Math.random() * a.length)];
+
+  // ---- hide / show
+  const setOff = (off: boolean) => {
+    root.toggleAttribute('data-off', off);
+    reopen.hidden = !off;
+    try { off ? localStorage.setItem('booka-off', '1') : localStorage.removeItem('booka-off'); } catch {}
+  };
+  let off = false;
+  try { off = localStorage.getItem('booka-off') === '1'; } catch {}
+  setOff(off);
+  closeBtn.addEventListener('click', () => { bubble.classList.remove('on'); setOff(true); });
+  reopen.addEventListener('click', () => setOff(false));
+
+  // ---- turning toward the mouse
+  if (!calm && !touch) {
+    document.addEventListener('mousemove', (e) => {
+      const r = hero.getBoundingClientRect();
+      const k = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (innerWidth * 0.35)));
+      hero.style.transform = `perspective(800px) rotateY(${-k * 32}deg)`;
+    });
+  }
+
+  // ---- blinking
+  if (!calm) {
+    const blink = () => { hero.classList.add('blink'); setTimeout(() => hero.classList.remove('blink'), 130); };
+    const loop = () => setTimeout(() => { if (!document.hidden) { blink(); if (Math.random() < 0.25) setTimeout(blink, 260); } loop(); }, 2200 + Math.random() * 4300);
+    loop();
+  }
+
+  // ---- talking: a greeting, a tip or an offer of a book (a link); always static text
+  let speaking = false;
+  let n = 0;
+  const speak = (text: string, url?: string) => {
+    if (speaking) return;
+    speaking = true;
+    if (url) { const a = document.createElement('a'); a.href = url; a.textContent = text; bubble.replaceChildren(a); }
+    else bubble.textContent = text;
+    bubble.classList.add('on');
+    if (!calm) hero.classList.add('talk');
+    const ms = Math.max(3000, text.length * 85) + (url ? 2500 : 0);
+    setTimeout(() => hero.classList.remove('talk'), Math.min(ms - 300, 3800));
+    setTimeout(() => { bubble.classList.remove('on'); speaking = false; }, ms);
+  };
+  // Every third time she says hello; otherwise a tip or an offer, different each time.
+  const say = () => {
+    n++;
+    if (n % 3 === 1) return speak(pick(cfg.hello));
+    if (n % 3 === 2 && cfg.offers.length) { const o = pick(cfg.offers); return speak(o.text, o.url); }
+    speak(pick(cfg.tips.length ? cfg.tips : cfg.hello));
+  };
+  const jump = () => { if (calm) return; hero.classList.add('jump'); setTimeout(() => hero.classList.remove('jump'), 1200); };
+
+  // Touch: the pointer over her (or a tap) makes her jump; a click or tap makes her speak.
+  hero.addEventListener('mouseenter', () => { if (!calm && !touch) hero.classList.add('jump'); });
+  hero.addEventListener('mouseleave', () => hero.classList.remove('jump'));
+  hero.addEventListener('click', () => { jump(); say(); });
+
+  // On her own, now and then (not while the page is hidden).
+  const idle = () => setTimeout(() => { if (!document.hidden && !root.hasAttribute('data-off')) say(); idle(); }, 14000 + Math.random() * 14000);
+  idle();
+  // A hello shortly after the page opens, once per visit.
+  let greeted = false;
+  try { greeted = sessionStorage.getItem('booka-hello') === '1'; sessionStorage.setItem('booka-hello', '1'); } catch {}
+  if (!greeted && !root.hasAttribute('data-off')) setTimeout(() => { n = 0; say(); }, 2500);
+}
