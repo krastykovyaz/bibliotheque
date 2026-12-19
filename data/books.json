@@ -726,9 +726,20 @@
         "bookletDuplex": "/pdf/little-humpbacked-horse-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/little-humpbacked-horse-en-a4.pdf",
         "textNote": "English verse written for children from the Russian original, a free rendering that keeps the story and its order of events but not the rhymes of the original."
+      },
+      "ru": {
+        "title": "Конёк-Горбунок",
+        "description": "Три брата сторожат пшеницу, и только Иван-дурак ловит ночную гостью: белую кобылицу, которая дарит ему двух золотогривых коней и конька-горбунка. Иван становится царским конюшим, а завистливый спальник посылает его за Жар-птицей, за Царь-девицей и за её перстнем со дна моря. Сказка в стихах Петра Ершова, чтобы слушать вместе с детьми.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/little-humpbacked-horse-ru.pdf",
+        "text": "texts/little-humpbacked-horse-ru.txt",
+        "booklet": "/pdf/little-humpbacked-horse-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/little-humpbacked-horse-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/little-humpbacked-horse-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/little-humpbacked-horse-ru.webp"
   },
   {
     "id": "filipok",
@@ -748,9 +759,20 @@
         "booklet": "/pdf/filipok-en-booklet.pdf",
         "bookletDuplex": "/pdf/filipok-en-booklet-duplex.pdf",
         "pdfA4": "/pdf/filipok-en-a4.pdf"
+      },
+      "ru": {
+        "title": "Филипок",
+        "description": "Все ребята идут в школу, и маленький Филипок хочет с ними, но мать говорит, что он ещё мал. Когда дома никого нет, он надевает отцовскую шапку и идёт один: мимо злых собак, мимо страха перед учителем. Короткая быль Льва Толстого (1875), чтобы слушать вместе с детьми.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/filipok-ru.pdf",
+        "text": "texts/filipok-ru.txt",
+        "booklet": "/pdf/filipok-ru-booklet.pdf",
+        "bookletDuplex": "/pdf/filipok-ru-booklet-duplex.pdf",
+        "pdfA4": "/pdf/filipok-ru-a4.pdf"
       }
     },
-    "kids": true
+    "kids": true,
+    "coverRu": "/covers/filipok-ru.webp"
   },
   {
     "id": "white-poodle",
