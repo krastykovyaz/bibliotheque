@@ -197,6 +197,18 @@ def frame_at(f, scene, art_img, strip, title_img, art):
     return out
 
 
+OVERLAYS = []      # [(t0, t1, image, fade seconds)]: full-frame cards that fade in and out over the picture (timing json "cards")
+
+
+def with_cards(f, fr):
+    t = f / FPS
+    for t0, t1, img, fd in OVERLAYS:
+        a = min(1.0, (t - t0) / fd, (t1 - t) / fd) if t1 < 1e8 else min(1.0, (t - t0) / fd)
+        if a > 0:
+            fr = cv2.addWeighted(img, a, fr, 1 - a, 0) if a < 1 else img
+    return fr
+
+
 def load(scene):
     title = cv2.imread(f"{ASSETS}/title_card.png")
     if scene["part"] is None:
@@ -213,7 +225,7 @@ def render_scene(args):
            "-sc_threshold", "0", "-bf", "2", "-threads", "4", "-video_track_timescale", "15360", out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(scene["f0"], scene["f1"]):
-        p.stdin.write(frame_at(f, scene, art_img, strip, title, art).tobytes())
+        p.stdin.write(with_cards(f, frame_at(f, scene, art_img, strip, title, art)).tobytes())
     p.stdin.close()
     if p.wait() != 0:
         raise SystemExit(f"ffmpeg failed on {scene['name']}")
@@ -230,6 +242,8 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=9)
     a = ap.parse_args()
     timing = json.load(open(a.timing))
+    for c in timing.get("cards", []):      # optional cards from the timing json: {"png": "video_assets/intro_info.png", "t0": 6, "t1": 24, "fade": 1.5}
+        OVERLAYS.append((c["t0"], c["t1"], cv2.imread(c["png"]), c.get("fade", 1.5)))
     scenes, total_frames = plan_scenes(timing) if SCENES else plan_letters(timing) if POOL else plan(timing)
     for i, s in enumerate(scenes):
         s["part_index"] = i

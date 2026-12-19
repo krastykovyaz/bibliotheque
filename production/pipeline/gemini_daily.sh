@@ -54,7 +54,7 @@ start_chain() {   # slug Prefix [lang]: video + package in the background, one r
   [ -e "$d/CHAIN_RU_STARTED" ] && [ ! -e "$d/CHAIN_RU_FAILED" ] && return
   [ -e "$d/CHAIN_RU_FAILED" ] && { log "$slug: the video chain failed earlier (CHAIN_RU_FAILED), not restarting"; return; }
   : > "$d/CHAIN_RU_STARTED"
-  ( cd "$d" && DELIVER=yes WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ./chain_ru.sh "$slug" "$P" > chain_ru.log 2>&1 < /dev/null & )
+  ( cd "$d" && DELIVER=yes WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ../pipeline/chain_ru_gemini.sh "$slug" "$P" > chain_ru.log 2>&1 < /dev/null & )
   log "$slug: video chain started in the background (waits for the render lock)"
 }
 

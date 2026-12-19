@@ -43,6 +43,10 @@ for i, ep in enumerate(eps, 1):
     else:
         a, b = ep["letters"]
         t0 = lstart(a); t1 = lstart(b + 1) if b < len(letters) else timing["total"]
+    cuts = timing.get("episode_cuts")      # with music every video has its own intro and ending: cut inside the music between two videos
+    if cuts and len(cuts) == N + 1:
+        t0, t1 = cuts[i - 1], cuts[i]
+        if timing.get("episode_ends"): t1 = timing["episode_ends"][i - 1]      # optional: end earlier than the next video's start (drops a silent tail)
     out = os.path.join(BASE, f"{P}{TAG}_EP{i}.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0:.3f}", "-to", f"{t1:.3f}", "-i", os.path.join(BASE, f"{P}{TAG}_YouTube.mp4"),
                     "-c", "copy", "-avoid_negative_ts", "make_zero", "-movflags", "+faststart", out], check=True)
@@ -55,7 +59,7 @@ for i, ep in enumerate(eps, 1):
                 chapters.append(f"{stamp(0 if ci == 0 else max(0.0, pstart(cp, cpar) - t0))} {ctitle}")
         else:
           for q in range(pa, pb + 1):
-            chapters.append(f"{stamp(max(0.0, pstart(parts_order[q]) - t0))} " + (NAMES[parts_order[q]] if RU else f"Part {parts_order[q]}: {NAMES[parts_order[q]]}"))
+            chapters.append(f"{stamp(0 if q == pa else max(0.0, pstart(parts_order[q]) - t0))} " + (NAMES[parts_order[q]] if RU else f"Part {parts_order[q]}: {NAMES[parts_order[q]]}"))
     else:
       for n in range(a, b + 1):
         head = letters[n - 1][1].split(".")[0]
@@ -104,6 +108,9 @@ Read the text and download the book (PDF): https://biblio.unilu.space/book/{B['s
 {B['hashtags']}
 """
         tags = B["tags"]
+    if timing.get("music"):
+        credit = timing.get("music_credit_ru" if RU else "music_credit", "")
+        desc = desc.replace("\nЧитать и скачать книгу" if RU else "\nRead the text and download", (f"\nМузыка: {credit}.\n" if RU else f"\nMusic: {credit}.\n") + ("\nЧитать и скачать книгу" if RU else "\nRead the text and download"), 1)
     open(os.path.join(BASE, f"{P}{TAG}_EP{i}_youtube_description.txt"), "w", encoding="utf-8").write(
         f"TITLE\n{title}\n\nDESCRIPTION\n{desc}\nTAGS\n{', '.join(tags)}\n")
     print(f"part {i}: {stamp(t0)}-{stamp(t1)} = {dur / 60:.1f} min, {len(chapters)} chapters -> {out}")

@@ -21,6 +21,10 @@ say "audio ready: $(ffprobe -v error -show_entries format=duration -of csv=p=0 $
 [ -d video_assets ] || fail "video_assets is missing"
 if [ ! -s ${PREFIX}_GEMINI_YouTube.mp4 ]; then
   while [ "$(df --output=avail -BG ~ | tail -1 | tr -dc 0-9)" -lt 6 ]; do sleep 600; done   # needs about 6 GB free for the render (the disk was nearly full on 2026-11-28)
+  # music: warm-up intro, quiet under the voice, swells in longer pauses between the parts, ending (the voice-only audio and timing are kept as *_voice*)
+  [ -s ${A_}_voice.mp3 ] || { cp $A_.mp3 ${A_}_voice.mp3; cp ${A_}_timing.json ${A_}_voice_timing.json; }
+  ../venv/bin/python ../pipeline/add_music.py --src ${A_}_voice.mp3 --timing ${A_}_voice_timing.json --out $A_.mp3 --out-timing ${A_}_timing.json || fail "adding the music failed"
+  say "music added: $(ffprobe -v error -show_entries format=duration -of csv=p=0 $A_.mp3) s"
   say "rendering the video"
   rm -rf scenes video_only.mp4
   nice -n 5 ../venv/bin/python ../pipeline/make_video.py --workers $WORKERS > run_video_en_gemini.log 2>&1
@@ -33,6 +37,9 @@ python3 -c "import sys; sys.exit(0 if abs($V-$A) < 0.5 else 1)" || fail "video $
 say "video ok: $V s (audio $A s)"
 PKG_MODE=text ../venv/bin/python ../pipeline/make_package.py > run_package_en_gemini.log 2>&1 || fail "subtitles/description failed (see run_package_en_gemini.log)"
 say "package ready"
+# HOLD (default): the user looks at the video before it goes to YouTube. Upload later with: HOLD_UPLOAD=no ../pipeline/chain_en_gemini.sh <slug> <Prefix> (it reuses the video)
+if [ "${HOLD_UPLOAD:-yes}" = yes ]; then : > AWAITING_REVIEW; say "HOLD: video ready for review, not uploaded (AWAITING_REVIEW)"; exit 0; fi
+rm -f AWAITING_REVIEW
 # upload as PRIVATE (it replaces the Kokoro video once the user makes it public), then delete the local video
 [ -s ${PREFIX}_thumbnail.png ] || fail "the thumbnail ${PREFIX}_thumbnail.png is missing"
 INBOX=$SLUG-gemini

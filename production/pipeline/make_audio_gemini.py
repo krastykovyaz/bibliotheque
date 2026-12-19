@@ -19,6 +19,8 @@ made from voices_kokoro.json (female/male kept, narrator warm) and saved, so you
 import argparse, base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 import numpy as np
 import soundfile as sf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from noise_tail import cut_noise_tail
 
 PAUSE_SEGMENT, PAUSE_PARAGRAPH, PAUSE_PART = 0.30, 0.75, 2.5
 TARGET_RMS, EDGE, KEEP = 0.065, 0.012, 0.04
@@ -223,6 +225,7 @@ def run_chunks():
             t0 = time.time()
             for tryno in (1, 2):
                 samples = trim_and_level(synth(text, None, "", speech=cfg, max_empty=3), SR_API)
+                samples, _cut = cut_noise_tail(samples, SR_API)      # gemini-3.8 ends many chunks with a burst of white noise
                 n_new += 1
                 cps = nchar / (len(samples) / SR_API)
                 if 8 <= cps <= 22:
@@ -236,6 +239,7 @@ def run_chunks():
                        "seconds": round(len(samples) / SR_API, 3), "chars_per_second": round(cps, 2)}, open(man, "w"))
             print(f"  chunk {first}: {len(ids)} rows, {nchar} chars, {len(samples) / SR_API:.0f} s ({cps:.1f} chars/s); {n_new} requests this run", flush=True)
         data, sr = sf.read(path, dtype="float32")
+        data, _ = cut_noise_tail(data, sr)      # also for chunks made earlier (nothing happens when there is no noise tail)
         done.append((ch, data, sr))
         total += len(data) / sr
         if a.test_seconds and total >= a.test_seconds:

@@ -74,6 +74,9 @@ if MODE != "thumb":
     # ------------------------------------------------------------------ description with chapters
     total = timing["total"]
     mins = int(round(total / 60))
+    MUSIC = (f"Music: {timing.get('music_credit', 'Robert Schumann, Scenes from Childhood (Musopen recordings, public domain)')}.\n\n" if timing.get("music") else "")
+    if RU and MUSIC:
+        MUSIC = f"Музыка: {timing.get('music_credit_ru', '')}.\n\n"
     chapters = []
     for i, p in enumerate(timing["parts"]):
         t = 0 if i == 0 else max(0, int(math.floor(p["start"] - LEAD)))
@@ -92,7 +95,7 @@ if MODE != "thumb":
     Главы
     {chr(10).join(chapters)}
 
-    {outro}https://biblio.unilu.space/ru/book/{B['slug']}/
+    {MUSIC}{outro}https://biblio.unilu.space/ru/book/{B['slug']}/
 
     {R.get('hashtags', '#сказка #аудиокнига #длядетей' if KIDS else '#аудиокнига #русскаяклассика #общественноедостояние')}
     """ if RU else f"""{B['title']} by {B['author']} ({B['year']}), a full-cast audiobook in English, about {mins} minutes.
@@ -102,7 +105,7 @@ if MODE != "thumb":
     Chapters
     {chr(10).join(chapters)}
 
-    Listen with the text: the illustrated reading edition (A5 PDF and a printable A4 booklet) is available on the Bibliothèque site.
+    {MUSIC}Listen with the text: the illustrated reading edition (A5 PDF and a printable A4 booklet) is available on the Bibliothèque site.
     Read the text and download the book (PDF): https://biblio.unilu.space/book/{B['slug']}/
 
     {B['hashtags']}

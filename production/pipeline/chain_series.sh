@@ -25,6 +25,12 @@ A_=${PREFIX}${TAG}_audiobook
 say "audio ready: $(ffprobe -v error -show_entries format=duration -of csv=p=0 $A_.mp3) s"
 ASSETS=video_assets; [ "$L" = ru ] && ASSETS=video_assets_ru
 [ -d $ASSETS ] || fail "$ASSETS is missing"
+# music: the voice-only audio is kept as _voice; every video gets its own intro (with the info card) and ending (with the QR card)
+if [ ! -s ${A_}_voice.mp3 ]; then cp $A_.mp3 ${A_}_voice.mp3; cp ${A_}_timing.json ${A_}_voice_timing.json; fi
+if ! grep -q '"music": true' ${A_}_timing.json; then
+  rm -f ${PREFIX}${TAG}_YouTube.mp4
+  ../venv/bin/python ../pipeline/add_music.py --src ${A_}_voice.mp3 --timing ${A_}_voice_timing.json --out $A_.mp3 --out-timing ${A_}_timing.json || fail "adding the music failed"
+fi
 V=${PREFIX}${TAG}_YouTube.mp4
 if [ ! -s $V ]; then
   while [ "$(df --output=avail -BG ~ | tail -1 | tr -dc 0-9)" -lt 12 ]; do say "waiting for 12 GB of free disk"; sleep 600; done
@@ -42,6 +48,9 @@ PKG_MODE=text ../venv/bin/python ../pipeline/make_package.py > run_package${TAG}
 ../venv/bin/python ../pipeline/split_episodes.py > run_split${TAG}.log 2>&1 || fail "split failed (run_split${TAG}.log)"
 cat run_split${TAG}.log
 [ "${SPLIT_ONLY:-}" = yes ] && { say "SPLIT_ONLY: stopping before delivery"; exit 0; }
+# HOLD (default): the parts wait for review; upload later with HOLD_UPLOAD=no
+if [ "${HOLD_UPLOAD:-yes}" = yes ]; then : > AWAITING_REVIEW$TAG; say "HOLD: $N parts ready for review, not uploaded"; exit 0; fi
+rm -f AWAITING_REVIEW$TAG
 SSHO="ssh -i $HOME/.ssh/id_ed25519_bibliotheque_deliver -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20"
 for i in $(seq 1 $N); do
   if [ -e UPLOADED_EP$i$TAG ]; then rm -f ${PREFIX}${TAG}_EP$i.mp4; continue; fi
