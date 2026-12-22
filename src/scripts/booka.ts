@@ -121,5 +121,8 @@ if (root && reopen) {
   // A hello shortly after the page opens, once per visit.
   let greeted = false;
   try { greeted = sessionStorage.getItem('booka-hello') === '1'; sessionStorage.setItem('booka-hello', '1'); } catch {}
-  if (!greeted && !root.hasAttribute('data-off')) setTimeout(() => { n = 0; say(); }, 2500);
+  // On a book's page she pops up with the offer to give it, after a short pause; elsewhere she greets once.
+  const onBook = /\/book\/[^/]+/.test(location.pathname);
+  if (onBook) setTimeout(() => { if (!root.hasAttribute('data-off')) { jump(); offerGift(); } }, 3000);
+  else if (!greeted && !root.hasAttribute('data-off')) setTimeout(() => { n = 0; say(); }, 2500);
 }
