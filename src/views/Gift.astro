@@ -27,7 +27,9 @@ const list = books
   .sort((a, b) => a.title.localeCompare(b.title, lang));
 ---
 
-<Layout lang={lang} path="/gift/" title={s.title} description={s.intro} noindex>
+<Layout lang={lang} path="/gift/" title={s.title} description={s.intro} noindex
+  image={asset(`/gift-og-${lang}.jpg`)}
+  share={lang === 'ru' ? { title: 'Вам подарок в матрёшке', description: 'Откройте матрёшку: внутри поздравление и книга.' } : { title: 'A present in a matryoshka', description: 'Open the matryoshka: a greeting and a book are inside.' }}>
   <div class="gift" data-gift data-copied={s.copied} data-books={JSON.stringify(list)}>
     <h1 data-heading data-gave={s.gave}>{s.title}</h1>
     <p data-intro data-short={s.short}>{s.intro}</p>

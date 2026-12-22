@@ -12,10 +12,12 @@ interface Props {
   title: string;
   description: string;
   image?: string;
+  // for pages whose link is meant to be sent to someone: its own preview title and text, with a large picture
+  share?: { title: string; description: string };
   ogType?: string;
   noindex?: boolean;
 }
-const { lang, path, title, description, image, ogType = 'website', noindex = false } = Astro.props;
+const { lang, path, title, description, image, ogType = 'website', noindex = false, share } = Astro.props;
 const t = ui[lang];
 const enUrl = pageUrl('en', path);
 const ruUrl = pageUrl('ru', path);
@@ -48,12 +50,14 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     <meta name="theme-color" content="#f6e0d8" />
     <meta property="og:site_name" content={t.site} />
     <meta property="og:type" content={ogType} />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:title" content={share?.title ?? title} />
+    <meta property="og:description" content={share?.description ?? description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === 'ru' ? 'ru_RU' : 'en_US'} />
     {image && <meta property="og:image" content={abs(image)} />}
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content={share ? 'summary_large_image' : 'summary'} />
+    {share && <meta property="og:image:width" content="1200" />}
+    {share && <meta property="og:image:height" content="630" />}
     {
       /* Runs before paint: marks JS as available and honours a shared ?lang=en|ru link
          by moving to the same page in that interface language. */
