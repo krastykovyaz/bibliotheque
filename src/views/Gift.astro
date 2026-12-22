@@ -1,0 +1,459 @@
+---
+// Local demo of "give a book": a gift link and a printable dedication page. The message travels only in the
+// address after "#", so it never reaches the server.
+import Layout from '../layouts/Layout.astro';
+import { pageUrl, type UiLang } from '../lib/i18n';
+import { books, inLang, authorIn, coverIn } from '../lib/books';
+import { asset } from '../lib/i18n';
+import { statSync } from 'node:fs';
+import { picks } from '../lib/picks';
+
+interface Props { lang: UiLang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const s = ru
+  ? { title: 'Подарить книгу в матрёшке', intro: 'Выберите книгу, напишите пару слов и отправьте ссылку.', short: 'Напишите пару слов и отправьте ссылку.', book: 'Книга', pick: 'Выберите книгу', find: 'Название или автор', none: 'Такой книги нет', to: 'Кому', from: 'От кого', msg: 'Посвящение', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована, отправьте её', see: 'Посмотреть, что увидят', print: 'Сохранить титульный лист в PDF', open: 'Открыть книгу', for: 'Кому:', by: 'Дарит:', gave: 'Вам подарили книгу', own: 'Подарить свою', toPh: 'Маша', fromPh: 'дедушка Саша', msgPh: 'С днём рождения! Пусть эта история будет с тобой.' }
+  : { title: 'Give a book in a matryoshka', intro: 'Choose a book, write a few words and send the link.', short: 'Write a few words and send the link.', book: 'Book', pick: 'Choose a book', find: 'Title or author', none: 'No such book', to: 'For', from: 'From', msg: 'Dedication', copy: 'Copy the gift link', copied: 'Link copied, now send it', see: 'See what they will get', print: 'Save the title page as PDF', open: 'Open the book', for: 'For', by: 'From', gave: 'You have been given a book', own: 'Give one yourself', toPh: 'Masha', fromPh: 'Grandpa Sasha', msgPh: 'Happy birthday! May this story stay with you.' };
+const h = ru
+  ? { head: 'Не знаете, что подарить?', who: 'Кому', child: 'Ребёнку', adult: 'Взрослому', mood: 'Что любит', warm: 'Доброе', funny: 'Смешное', magic: 'Сказки и чудеса', love: 'Про любовь', adventure: 'Приключения', deep: 'Подумать о жизни', long: 'Читать', any: 'Неважно', short: 'За вечер', big: 'Долго' }
+  : { head: 'Not sure what to give?', who: 'For', child: 'A child', adult: 'A grown-up', mood: 'They like', warm: 'Something kind', funny: 'Something funny', magic: 'Fairy tales', love: 'Love stories', adventure: 'Adventure', deep: 'Big questions', long: 'Length', any: 'Any', short: 'One evening', big: 'A long read' };
+// Size of the reading text in the reader's language, to tell a short story from a long novel.
+const size = (t?: string) => { try { return t ? statSync(`data/${t}`).size : 0; } catch { return 0; } };
+const w = ru
+  ? { hello: 'С днём рождения!', present: 'Вам подарок', open: 'Открыть матрёшку', next: 'Нажмите на матрёшку', author: 'Автор', book: 'Книга', read: 'Открыть книгу', more: 'Следующая матрёшка' }
+  : { hello: 'Happy birthday!', present: 'A present for you', open: 'Open the matryoshka', next: 'Tap the matryoshka', author: 'Author', book: 'The book', read: 'Open the book', more: 'The next matryoshka' };
+const list = books
+  .map((b) => ({ id: b.id, title: inLang(b, lang).title, author: authorIn(b, lang), cover: asset(coverIn(b, lang)), href: pageUrl(lang, `/book/${b.id}/`), read: (inLang(b, lang) as any).readingParts?.length ? pageUrl(lang, `/read/${b.id}/${b.languages[lang] ? lang : 'en'}/`) : '', size: size((inLang(b, lang) as any).text) / (ru ? 2 : 1) }))
+  .sort((a, b) => a.title.localeCompare(b.title, lang));
+---
+
+<Layout lang={lang} path="/gift/" title={s.title} description={s.intro} noindex>
+  <div class="gift" data-gift data-copied={s.copied} data-books={JSON.stringify(list)}>
+    <h1 data-heading data-gave={s.gave}>{s.title}</h1>
+    <p data-intro data-short={s.short}>{s.intro}</p>
+    <div class="unwrap" data-unwrap data-words={JSON.stringify(w)} hidden aria-live="polite">
+      <div class="scene" data-scene="0">
+        <div class="nest big" data-nest>
+          <div class="inside"><div>
+            <p class="u-line" data-u-to></p>
+            <p class="u-hello" data-u-msg></p>
+            <p class="u-line" data-u-from></p>
+          </div></div>
+          <button type="button" class="doll head" data-doll aria-label={w.open}><span class="half top"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+          <button type="button" class="doll" data-doll tabindex="-1" aria-hidden="true"><span class="half bottom"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+        </div>
+        <button type="button" class="btn" data-hint data-open-doll>{w.open}</button>
+        <button type="button" class="btn after" data-next hidden>{w.more}</button>
+      </div>
+      <div class="scene" data-scene="1" hidden>
+        <div class="nest" data-nest>
+          <div class="inside"><div>
+            <p class="u-label">{w.author}</p>
+            <p class="u-big" data-u-author></p>
+          </div></div>
+          <button type="button" class="doll head" data-doll aria-label={w.next}><span class="half top"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+          <button type="button" class="doll" data-doll tabindex="-1" aria-hidden="true"><span class="half bottom"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+        </div>
+        <p class="u-hint" data-hint>{w.next}</p>
+        <button type="button" class="btn after" data-next hidden>{w.more}</button>
+      </div>
+      <div class="scene" data-scene="2" hidden>
+        <div class="nest small" data-nest>
+          <div class="inside"><div>
+            <a class="u-link" data-u-link><img class="u-cover" data-u-cover alt="" /></a>
+          </div></div>
+          <button type="button" class="doll head" data-doll aria-label={w.next}><span class="half top"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+          <button type="button" class="doll" data-doll tabindex="-1" aria-hidden="true"><span class="half bottom"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+        </div>
+        <p class="u-hint" data-hint>{w.next}</p>
+        <a class="btn after" data-u-open hidden>{w.read}</a>
+      </div>
+    </div>
+    <div class="gift-grid">
+      <form class="gift-form" data-form>
+        <fieldset class="picker" data-picker data-picks={JSON.stringify(picks)}>
+          <legend>{h.head}</legend>
+          <p><b>{h.who}</b>
+            <label><input type="radio" name="who" value="child" />{h.child}</label>
+            <label><input type="radio" name="who" value="adult" />{h.adult}</label></p>
+          <p data-moods hidden><b>{h.mood}</b>
+            {(['warm', 'funny', 'magic', 'love', 'adventure', 'deep'] as const).map((m) => <label data-mood={m}><input type="radio" name="mood" value={m} />{h[m]}</label>)}</p>
+          <p data-moods hidden><b>{h.long}</b>
+            <label><input type="radio" name="len" value="any" checked />{h.any}</label>
+            <label><input type="radio" name="len" value="short" />{h.short}</label>
+            <label><input type="radio" name="len" value="big" />{h.big}</label></p>
+          <div class="picker-out" data-out></div>
+        </fieldset>
+        <div class="bookfield" data-bookfield data-none={s.none} data-pick={s.pick}>
+          <span id="gift-book-label">{s.book}</span>
+          <input type="hidden" name="b" value="" />
+          <div class="dd">
+            <button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="gift-book-label gift-book-current" data-book-btn>
+              <span id="gift-book-current" data-book-current></span>
+              <svg class="dd-chevron" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 5l4.5 4.5L11.5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </button>
+            <div class="book-panel" data-book-panel hidden>
+              <input type="search" data-book-search placeholder={s.find} aria-label={s.find} aria-controls="gift-book-list" autocomplete="off" />
+              <ul class="dd-list" id="gift-book-list" role="listbox" aria-labelledby="gift-book-label" data-book-list>
+                {list.map((b) => (
+                  <li role="option" id={`gift-opt-${b.id}`} data-value={b.id} data-find={`${b.title} ${b.author}`.toLowerCase().replaceAll('ё', 'е')} aria-selected="false">
+                    <span>{b.title}<small>{b.author}</small></span>
+                  </li>
+                ))}
+              </ul>
+              <p class="book-none" data-book-none hidden>{s.none}</p>
+            </div>
+          </div>
+        </div>
+        <label>{s.to}<input name="to" maxlength="60" placeholder={s.toPh} /></label>
+        <label>{s.from}<input name="from" maxlength="60" placeholder={s.fromPh} /></label>
+        <label>{s.msg}<textarea name="m" rows="4" maxlength="400" placeholder={s.msgPh}></textarea></label>
+        <button type="button" class="btn" data-copy>{s.copy}</button>
+        <a class="btn btn-secondary gift-see" data-see target="_blank" rel="noopener">{s.see}</a>
+        <input class="gift-link" data-link readonly hidden aria-label={s.copy} />
+        <p role="status" data-status></p>
+      </form>
+      <div>
+        <div class="gift-page" data-page>
+          <img data-cover alt="" />
+          <p class="gift-book" data-title></p>
+          <p class="gift-author" data-author></p>
+          <p class="gift-to"><span>{s.for}</span> <b data-to></b></p>
+          <p class="gift-msg" data-msg></p>
+          <p class="gift-from"><span>{s.by}</span> <b data-from></b></p>
+        </div>
+        <p class="gift-actions">
+          <a class="btn" data-open>{s.open}</a>
+          <button type="button" class="btn btn-secondary" data-print>{s.print}</button>
+          <a data-own hidden href={pageUrl(lang, '/gift/')}>{s.own}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</Layout>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-gift]')!;
+  const books: { id: string; title: string; author: string; cover: string; href: string; read: string; size: number }[] = JSON.parse(root.dataset.books!);
+  const form = root.querySelector<HTMLFormElement>('[data-form]')!;
+  const q = <T extends HTMLElement = HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
+  const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+  const names = ['b', 'to', 'from', 'm'];
+  const received = new URLSearchParams(location.hash.slice(1));
+  const isGift = books.some((b) => b.id === received.get('b'));
+  if (isGift) unwrap();
+  function unwrap() {
+    const box = q('[data-unwrap]');
+    const words = JSON.parse(box.dataset.words!);
+    const book = books.find((b) => b.id === received.get('b'))!;
+    const text = (n: string, max: number) => (received.get(n) ?? '').trim().slice(0, max);
+    q('[data-u-msg]').textContent = text('m', 400) || words.hello;
+    q('[data-u-to]').textContent = text('to', 60) ? `${text('to', 60)}!` : words.present;
+    q('[data-u-from]').textContent = text('from', 60) ? `— ${text('from', 60)}` : '';
+    q('[data-u-author]').textContent = book.author;
+    q<HTMLImageElement>('[data-u-cover]').src = book.cover;
+    q<HTMLImageElement>('[data-u-cover]').alt = `${book.title}, ${book.author}`; // the title is on the cover itself
+    q<HTMLAnchorElement>('[data-u-open]').href = book.read || book.href;
+    q<HTMLAnchorElement>('[data-u-link]').href = book.read || book.href;
+    box.querySelectorAll('button[data-next]').forEach((btn) => btn.addEventListener('click', () => {
+      // The next step follows from the step the button is on, so a repeated press cannot skip past the last one.
+      const step = Number(btn.closest<HTMLElement>('[data-scene]')!.dataset.scene) + 1;
+      const body = btn.closest('[data-scene]')!.querySelector<HTMLElement>('.doll:not(.head)')!;
+      const from = body.getBoundingClientRect();
+      box.querySelectorAll<HTMLElement>('[data-scene]').forEach((el) => (el.hidden = el.dataset.scene !== String(step)));
+      passOn(box.querySelector<HTMLElement>(`[data-scene="${step}"]`)!, body, from);
+    }));
+    // The next, smaller doll jumps up out of the big one and lands where it will be opened.
+    function passOn(scene: HTMLElement, body: HTMLElement, from: DOMRect) {
+      scene.style.animation = 'none';
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const nest = scene.querySelector<HTMLElement>('[data-nest]')!;
+      const to = nest.getBoundingClientRect();
+      const dx = from.left + from.width / 2 - (to.left + to.width / 2);
+      const dy = from.bottom - to.bottom; // the dolls scale from their feet, so this is the same floor
+      const at = (x: number, y: number, rest: string) => `translate(${x}px, ${y}px) ${rest}`;
+      // The big doll's body stays for a moment while the small one leaves it.
+      const ghost = body.cloneNode(true) as HTMLElement;
+      Object.assign(ghost.style, { position: 'fixed', left: `${from.left}px`, top: `${from.top}px`, width: `${from.width}px`, zIndex: '3', pointerEvents: 'none' });
+      box.append(ghost);
+      // The old body stays in front while the small doll climbs out of it, then leaves it the floor.
+      ghost.animate(
+        [{ transform: 'none', opacity: 1 }, { transform: 'scale(1.07, 0.9)', opacity: 1, offset: 0.1 }, { transform: 'none', opacity: 1, offset: 0.25 }, { transform: 'none', opacity: 1, offset: 0.55 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0, offset: 0.75 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0 }],
+        { duration: 1600, fill: 'forwards' }).finished.then(() => ghost.remove());
+      nest.style.position = 'relative';
+      nest.style.zIndex = '2';
+      nest.animate(
+        [{ transform: at(dx, dy - 20, 'scale(0.4)') }, { transform: at(dx, dy - 20, 'scale(0.4)'), offset: 0.1, easing: 'ease-out' }, { transform: at(0, dy - from.height, 'scale(0.85)'), offset: 0.55, easing: 'ease-in' }, { transform: at(0, 0, 'scale(1.06, 0.94)'), offset: 0.88 }, { transform: at(0, 0, 'scale(1)') }],
+        { duration: 1600 });
+    }
+    // A tap opens the matryoshka: the halves part and what was inside comes out.
+    box.querySelectorAll<HTMLButtonElement>('[data-doll]').forEach((doll) => doll.addEventListener('click', () => {
+      const scene = doll.closest<HTMLElement>('[data-scene]')!;
+      doll.closest('[data-nest]')!.classList.add('open');
+      scene.querySelector<HTMLElement>('[data-hint]')!.hidden = true;
+      scene.querySelector<HTMLElement>('.after')!.hidden = false;
+      if (scene.dataset.scene === '2') grow(scene);
+    }));
+    // The last present, the cover, climbs out of the doll and keeps coming until it nearly fills the card.
+    function grow(scene: HTMLElement) {
+      const link = scene.querySelector<HTMLElement>('[data-u-link]')!;
+      const inside = scene.querySelector<HTMLElement>('.inside')!;
+      const holder = inside.firstElementChild as HTMLElement;
+      const body = scene.querySelector<HTMLElement>('.doll:not(.head)')!;
+      // No step-by-step reveal here: the cover itself is the one movement.
+      inside.style.transition = 'none';
+      Object.assign(holder.style, { transition: 'none', opacity: '1', transform: 'none', overflow: 'visible' });
+      const card = scene.getBoundingClientRect();
+      const cover = link.getBoundingClientRect();
+      const doll = body.getBoundingClientRect();
+      const side = scene.offsetWidth; // the whole frame; the card clips the corners
+      link.querySelector('img')!.style.borderRadius = '0';
+      const x = doll.left + doll.width / 2 - (cover.left + cover.width / 2);
+      const from = doll.top + doll.height / 2 - (cover.top + cover.height / 2);
+      const to = card.top + card.height / 2 - (cover.top + cover.height / 2);
+      const at = (dx: number, dy: number, size: number) => `translate(${dx}px, ${dy}px) scale(${size / cover.width})`;
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      // The body stays in front while the cover rises from it; then the cover comes forward.
+      Object.assign(body.style, { position: 'relative', zIndex: '3' });
+      setTimeout(() => {
+        inside.style.zIndex = '4';
+        scene.classList.add('grown'); // the doll gives way
+      }, still ? 0 : 1900);
+      link.animate(
+        [{ transform: at(x, from, doll.width * 0.3) }, { transform: at(x, from - doll.height, doll.width * 0.85), offset: 0.3 }, { transform: at(0, to, side) }],
+        { duration: still ? 1 : 4500, delay: still ? 0 : 600, easing: 'ease-in-out', fill: 'both' });
+    }
+    box.querySelector('[data-open-doll]')!.addEventListener('click', () => box.querySelector<HTMLButtonElement>('[data-scene="0"] [data-doll]')!.click());
+    box.hidden = false;
+    for (const sel of ['.gift-grid', '[data-heading]', '[data-intro]']) q(sel).hidden = true;
+    document.querySelector('[data-booka]')?.setAttribute('data-off', ''); // one matryoshka on the screen at a time
+  }
+  const wanted = new URLSearchParams(location.search).get('book');
+  if (!received.get('b') && books.some((b) => b.id === wanted)) {
+    field('b').value = wanted!;
+    q('[data-bookfield]').hidden = true; // came from a book page: the book is already chosen
+    q('[data-picker]').hidden = true;
+    q('[data-intro]').textContent = q('[data-intro]').dataset.short!;
+  }
+  function draw() {
+    const book = books.find((b) => b.id === field('b').value); // none until the giver chooses
+    if (book) {
+      const author = document.createElement('small');
+      author.textContent = book.author;
+      q('[data-book-current]').replaceChildren(book.title, author);
+    } else q('[data-book-current]').textContent = q('[data-bookfield]').dataset.pick!;
+    for (const o of options) o.setAttribute('aria-selected', String(o.dataset.value === book?.id));
+    for (const sel of ['[data-cover]', '[data-title]', '[data-author]']) q(sel).hidden = !book;
+    // Nothing to send or open before a book is chosen.
+    for (const sel of ['[data-copy]', '[data-see]', '[data-open]', '[data-print]']) {
+      q(sel).toggleAttribute('disabled', !book);
+      q(sel).classList.toggle('is-off', !book);
+    }
+    if (book) {
+      q<HTMLImageElement>('[data-cover]').src = book.cover;
+      q('[data-title]').textContent = book.title;
+      q('[data-author]').textContent = book.author;
+    }
+    for (const [sel, n] of [['[data-to]', 'to'], ['[data-msg]', 'm'], ['[data-from]', 'from']]) {
+      const v = field(n).value.trim() || field(n).placeholder;
+      q(sel).textContent = v;
+      (n === 'm' ? q(sel) : q(sel).parentElement!).hidden = !v;
+    }
+    if (book) q<HTMLAnchorElement>('[data-open]').href = book.href;
+    else q('[data-open]').removeAttribute('href');
+    const p = new URLSearchParams(names.map((n) => [n, field(n).value.trim()]).filter(([, v]) => v));
+    q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
+    if (book) q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
+    else q('[data-see]').removeAttribute('href');
+  }
+  const picker = q('[data-picker]');
+  const picks: Record<string, Record<string, string[]>> = JSON.parse(picker.dataset.picks!);
+  const chosen = (n: string) => picker.querySelector<HTMLInputElement>(`input[name="${n}"]:checked`)?.value;
+  function suggest() {
+    const who = chosen('who');
+    if (!who) return;
+    picker.querySelectorAll<HTMLElement>('[data-moods]').forEach((el) => (el.hidden = false));
+    picker.querySelectorAll<HTMLElement>('[data-mood]').forEach((el) => (el.hidden = !picks[who][el.dataset.mood!]));
+    const mood = chosen('mood');
+    const out = q('[data-out]');
+    out.replaceChildren();
+    if (!mood || !picks[who][mood]) return;
+    const all = picks[who][mood].map((id) => books.find((b) => b.id === id)).filter((b) => !!b);
+    const len = chosen('len');
+    // English bytes of text: up to 110 thousand is about an evening, over 150 thousand a long read.
+    const fit = all.filter((b) => (len === 'short' ? b.size <= 110000 : len === 'big' ? b.size > 150000 : true));
+    // A different three each time the choice is made again.
+    for (const b of (fit.length ? fit : all).sort(() => Math.random() - 0.5).slice(0, 3)) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = `${b.title} · ${b.author}`;
+      btn.addEventListener('click', () => {
+        field('b').value = b.id;
+        out.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === btn)));
+        draw();
+      });
+      out.append(btn);
+    }
+  }
+  picker.addEventListener('change', suggest);
+  // The book list, in the site's own style, with search.
+  const bookBtn = q<HTMLButtonElement>('[data-book-btn]');
+  const panel = q('[data-book-panel]');
+  const search = q<HTMLInputElement>('[data-book-search]');
+  const options = [...root.querySelectorAll<HTMLLIElement>('[data-book-list] li')];
+  const shown = () => options.filter((o) => !o.hidden);
+  let active: HTMLLIElement | undefined;
+  function mark(o?: HTMLLIElement) {
+    active?.classList.remove('is-active');
+    active = o;
+    o?.classList.add('is-active');
+    o?.scrollIntoView({ block: 'nearest' });
+    if (o) search.setAttribute('aria-activedescendant', o.id);
+    else search.removeAttribute('aria-activedescendant');
+  }
+  function toggle(open: boolean) {
+    panel.hidden = !open;
+    bookBtn.setAttribute('aria-expanded', String(open));
+    if (!open) return;
+    search.value = '';
+    filter();
+    search.focus();
+  }
+  function filter() {
+    const text = search.value.trim().toLowerCase().replaceAll('ё', 'е');
+    for (const o of options) o.hidden = o.dataset.value === field('b').value || !o.dataset.find!.includes(text);
+    q('[data-book-none]').hidden = shown().length > 0;
+    mark(shown()[0]);
+  }
+  function choose(o?: HTMLLIElement) {
+    if (!o) return;
+    field('b').value = o.dataset.value!;
+    draw();
+    toggle(false);
+    bookBtn.focus();
+  }
+  bookBtn.addEventListener('click', () => toggle(panel.hidden));
+  bookBtn.addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') { e.preventDefault(); toggle(true); } });
+  search.addEventListener('input', (e) => { e.stopPropagation(); filter(); });
+  search.addEventListener('keydown', (e) => {
+    const list = shown();
+    const i = active ? list.indexOf(active) : -1;
+    if (e.key === 'ArrowDown') mark(list[Math.min(i + 1, list.length - 1)]);
+    else if (e.key === 'ArrowUp') mark(list[Math.max(i - 1, 0)]);
+    else if (e.key === 'Enter') choose(active);
+    else if (e.key === 'Escape') { toggle(false); bookBtn.focus(); }
+    else if (e.key === 'Tab') return toggle(false);
+    else return;
+    e.preventDefault();
+  });
+  q('[data-book-list]').addEventListener('click', (e) => choose((e.target as HTMLElement).closest('li') ?? undefined));
+  document.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('[data-bookfield]') && !panel.hidden) toggle(false); });
+  form.addEventListener('input', draw);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  q('[data-copy]').addEventListener('click', async () => {
+    const link = q<HTMLInputElement>('[data-link]');
+    try { await navigator.clipboard.writeText(link.value); q('[data-status]').textContent = root.dataset.copied!; } catch { link.hidden = false; link.select(); }
+  });
+  q('[data-print]').addEventListener('click', () => window.print());
+  window.addEventListener('hashchange', () => location.reload());
+  draw();
+</script>
+
+<style>
+  .gift-grid { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); align-items: start; }
+  .is-received .gift-grid { grid-template-columns: minmax(0, 28rem); justify-content: center; }
+  .gift-form[hidden] { display: none; }
+  .gift-form { display: grid; gap: 0.9rem; }
+  .gift-form label[hidden] { display: none; }
+  .gift-form label { display: grid; gap: 0.25rem; font-weight: 700; }
+  .gift-form :is(input:not([type='radio']), textarea) { font: inherit; padding: 0.55rem 0.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--card); color: var(--text); width: 100%; min-width: 0; }
+  .picker { border: 1px dashed var(--line); border-radius: 0.8rem; padding: 0.5rem 1rem 0.75rem; min-width: 0; }
+  .picker[hidden], .picker p[hidden], .picker label[hidden] { display: none; }
+  .picker legend { font: 700 1.5rem var(--font-title); padding: 0 0.35rem; }
+  .picker p { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin: 0.5rem 0; }
+  .picker p b { flex: 1 0 100%; }
+  .gift-form .picker label { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 400; border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.75rem; background: var(--card); cursor: pointer; }
+  .gift-form .picker label[hidden] { display: none; }
+  .gift-form .picker label:has(:checked) { background: var(--accent); color: var(--on-accent); }
+  .gift-form .picker input { width: auto; position: absolute; opacity: 0; }
+  .gift-form .picker label:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .picker-out { display: grid; gap: 0.4rem; }
+  .picker-out :global(button) { font: inherit; font-weight: 700; text-align: left; padding: 0.55rem 0.9rem; border-radius: 0.6rem; border: 2px solid var(--accent); background: var(--card); color: var(--accent); cursor: pointer; }
+  .picker-out :global(button[aria-pressed='true']) { background: var(--accent); color: var(--on-accent); }
+  .gift-grid[hidden], .unwrap[hidden], .scene[hidden], h1[hidden], p[hidden] { display: none; }
+  .unwrap { max-width: 28rem; margin: 1.5rem auto; text-align: center; overflow-wrap: anywhere; }
+  .scene { overflow: hidden; background: var(--card); border: 2px solid var(--line); border-radius: 1rem; padding: 2rem 1.25rem; animation: appear 0.5s ease-out; }
+  .u-line { font-size: 1.25rem; margin: 0.25rem 0; }
+  .u-hello { font: 700 2.4rem/1.2 var(--font-title); white-space: pre-line; margin: 1rem 0; }
+  .u-label { color: var(--muted); margin: 0.75rem 0 0; }
+  .u-big { font: 700 2.4rem/1.15 var(--font-title); margin: 0; }
+  .u-hint { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 0; }
+  .u-cover { width: 11rem; margin: 0 auto; border-radius: 0.3rem; }
+  .scene .btn { margin-top: 1.5rem; }
+  .scene:not([hidden]) { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; position: relative; min-height: 28rem; padding-top: 1rem; padding-bottom: 5.25rem; }
+  .scene > [data-hint], .scene > .after { position: absolute; bottom: 1rem; left: 50%; translate: -50% 0; margin: 0; white-space: nowrap; }
+  .scene > [data-hint][hidden], .scene > .after[hidden] { display: none; }
+  .nest { --w: 11rem; width: var(--w); margin: 0 auto; }
+  .nest.big { --w: 16.5rem; }
+  .nest.small { --w: 8rem; }
+  .doll { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; transform-origin: 50% 100%; transition: transform 0.7s cubic-bezier(0.3, 1.5, 0.5, 1); }
+  .nest:not(.open) { animation: wobble 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
+  .half { display: block; overflow: hidden; }
+  .half img { display: block; width: 100%; max-width: none; height: auto; }
+  .half.top { aspect-ratio: 283 / 176; }
+  .half.bottom { aspect-ratio: 283 / 164; }
+  .half.bottom img { margin-top: -62.19%; } /* show only the lower part of the same picture */
+  .inside { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.6s ease 0.45s, margin 0.6s ease 0.45s; width: max(100%, 16rem); margin-inline: calc((100% - max(100%, 16rem)) / 2); }
+  .inside > div { overflow: hidden; min-height: 0; opacity: 0; transform: scale(0.4); transition: opacity 0.5s ease 0.65s, transform 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) 0.65s; }
+  .nest.open .inside { grid-template-rows: 1fr; }
+  .nest.open .inside > div { opacity: 1; transform: none; }
+  .nest.open .doll { cursor: default; outline: none; pointer-events: none; }
+  /* The head tips over the right edge of the seam and drops beside the body. */
+  .doll.head { position: relative; z-index: 2; transform-origin: 96% 100%; }
+  .nest.open .doll.head { animation: head-off 0.8s cubic-bezier(0.45, 0, 0.7, 1) forwards; }
+  @keyframes head-off { 20% { transform: rotate(-8deg); } 55% { transform: translate(8%, 10%) rotate(70deg); } 80% { transform: translate(-8%, 112%) rotate(120deg) scale(0.82); } 90% { transform: translate(-8%, 104%) rotate(108deg) scale(0.82); } 100% { transform: translate(-8%, 112%) rotate(115deg) scale(0.82); } }
+  .nest.open .inside { margin-bottom: calc(0.75rem - var(--w) * 176 / 283); position: relative; z-index: 1; } /* right above the doll */
+  .nest.open:not(.big):not(.small) .inside { margin-bottom: calc(5.25rem - var(--w) * 176 / 283); } /* the author: a little higher */
+  .doll:focus, .doll:focus-visible { outline: none !important; box-shadow: none; }
+  .doll:focus-visible img { filter: brightness(1.12); }
+  .after[hidden] { display: none; }
+  .u-link { display: block; width: fit-content; margin: 0 auto; position: relative; }
+  .scene.grown .inside { z-index: 4; }
+  .scene.grown .inside > div { overflow: visible; }
+  .scene .doll { transition: opacity 3s ease, transform 0.7s cubic-bezier(0.3, 1.5, 0.5, 1); }
+  .scene.grown .doll { opacity: 0; pointer-events: none; }
+  .scene.grown .doll.head { animation-fill-mode: forwards; }
+  @keyframes appear { from { opacity: 0; transform: scale(0.85); } }
+  @media (prefers-reduced-motion: reduce) { .nest, .scene { animation: none !important; } .nest.open .doll.head { animation-duration: 0.01s !important; } .doll, .inside, .inside > div { transition: none !important; } }
+  .bookfield { display: grid; gap: 0.25rem; font-weight: 700; }
+  .bookfield[hidden], .book-panel[hidden], .gift-form [data-book-list] li[hidden], .book-none[hidden] { display: none; }
+  .bookfield .dd-btn { width: 100%; justify-content: space-between; text-align: left; gap: 0.75rem; }
+  .book-panel { position: absolute; z-index: 20; top: calc(100% + 0.4rem); left: 0; right: 0; background: var(--card); border: 2px solid var(--line); border-radius: 14px; box-shadow: 0 12px 28px rgba(61, 38, 32, 0.25); padding: 0.5rem; }
+  .book-panel .dd-list { position: static; max-height: 18rem; overflow-y: auto; border: 0; box-shadow: none; padding: 0; margin: 0.5rem 0 0; background: none; min-width: 0; width: 100%; }
+  .book-panel li small { display: block; font-weight: 400; opacity: 0.8; }
+  .book-panel li span:last-child { white-space: normal; }
+  .book-none { margin: 0.5rem; font-weight: 400; }
+  .book-panel input:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent; }
+  .bookfield .dd-btn { border-radius: 14px; line-height: 1.35; padding-block: 0.55rem; }
+  .bookfield [data-book-current] { min-width: 0; }
+  .bookfield [data-book-current] :global(small) { display: block; font-weight: 400; color: var(--muted); }
+  .bookfield .dd-chevron { flex: none; }
+  .gift .is-off { opacity: 0.45; pointer-events: none; }
+  .gift-page img[hidden] { display: none; }
+  .gift-link { font-size: 0.85rem; }
+  .gift-see { text-align: center; }
+  .gift-page { background: var(--card); border: 1px solid var(--line); border-radius: 0.8rem; padding: 2rem 1.5rem; text-align: center; overflow-wrap: anywhere; }
+  .gift-page img { width: 11rem; margin: 0 auto 1rem; border-radius: 0.3rem; }
+  .gift-page p { margin: 0.3rem 0; }
+  .gift-book { font: 700 2rem/1.1 var(--font-title); }
+  .gift-author { color: var(--muted); }
+  .gift-to { font-size: 1.3rem; margin-top: 1.5rem !important; }
+  .gift-msg { font: 700 1.6rem/1.25 var(--font-title); white-space: pre-line; margin: 1rem 0 !important; }
+  .gift-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: center; margin-top: 1.25rem; }
+  .gift-form .btn { justify-content: center; }
+  @media print {
+    :global(body > :not(main)), h1, [data-intro], .gift-form, .gift-actions { display: none !important; }
+    .gift-grid { display: block; }
+    .gift-page { border: 0; background: none; }
+  }
+</style>

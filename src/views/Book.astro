@@ -147,6 +147,9 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
                 </div>
               )}
               </div>
+              <p class="gift-row" lang={lang}>
+                <a class="btn btn-secondary" href={`${pageUrl(lang, '/gift/')}?book=${book.id}`}>{lang === 'ru' ? 'Подарить эту книгу в матрёшке' : 'Give this book in a matryoshka'}</a>
+              </p>
               {/* With JavaScript the player below replaces the "Watch on YouTube" button (hidden in CSS); without JavaScript there is no player, so the button stays. */}
               {/* The YouTube player is created only after the visitor clicks (see src/scripts/book.ts). */}
               {l.parts ? (

@@ -74,6 +74,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
         <nav class="nav" aria-label={t.site}>
           <a href={pageUrl(lang, '/')}>{t.home}</a>
           <a href={pageUrl(lang, '/children/')}>{t.children}</a>
+          <a href={pageUrl(lang, '/gift/')}>{lang === 'ru' ? 'Подарить' : 'Gift'}</a>
           <a href={pageUrl(lang, '/about/')}>{t.about}</a>
           <a href={pageUrl(lang, '/settings/')}>{t.settings}</a>
         </nav>

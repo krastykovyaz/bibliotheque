@@ -729,9 +729,6 @@ main.wrap {
 .actions .download {
   margin-top: 0;
 }
-.actions .download {
-  margin-left: auto;
-}
 .actions details > .preview-box,
 .actions details > .download-box {
   position: absolute;
@@ -988,4 +985,8 @@ main.wrap {
   display: flex;
   justify-content: flex-end;
   margin: 1.25rem 0 0;
+}
+
+.gift-row {
+  margin: 0.75rem 0 0;
 }

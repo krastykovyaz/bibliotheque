@@ -2,7 +2,7 @@
 // Visitors cannot talk to her. They can only move the mouse (she turns toward it, mouse left: left, right: right)
 // and touch her (hover or tap: she jumps and says something). Everything she says is static text from the page.
 interface Offer { text: string; url: string }
-interface Cfg { hello: string[]; tips: string[]; offers: Offer[] }
+interface Cfg { hello: string[]; tips: string[]; offers: Offer[]; gift: { text: string; textThis: string; url: string } }
 
 const root = document.querySelector<HTMLElement>('[data-booka]');
 const reopen = document.querySelector<HTMLElement>('[data-booka-reopen]');
@@ -45,6 +45,7 @@ if (root && reopen) {
 
   // ---- talking: a greeting, a tip or an offer of a book (a link); always static text
   let speaking = false;
+  let hush: ReturnType<typeof setTimeout> | undefined;
   let n = 0;
   const speak = (text: string, url?: string) => {
     if (speaking) return;
@@ -55,7 +56,8 @@ if (root && reopen) {
     if (!calm) hero.classList.add('talk');
     const ms = Math.max(3000, text.length * 85) + (url ? 2500 : 0);
     setTimeout(() => hero.classList.remove('talk'), Math.min(ms - 300, 3800));
-    setTimeout(() => { bubble.classList.remove('on'); speaking = false; }, ms);
+    clearTimeout(hush);
+    hush = setTimeout(() => { bubble.classList.remove('on'); speaking = false; }, ms);
   };
   // Every third time she says hello; otherwise a tip or an offer, different each time.
   const say = () => {
@@ -63,6 +65,13 @@ if (root && reopen) {
     if (n % 3 === 1) return speak(pick(cfg.hello));
     if (n % 3 === 2 && cfg.offers.length) { const o = pick(cfg.offers); return speak(o.text, o.url); }
     speak(pick(cfg.tips.length ? cfg.tips : cfg.hello));
+  };
+  // A click or tap on her: she offers to give a book as a present (this one, on a book's own pages).
+  const offerGift = () => {
+    if (location.pathname.includes('/gift/')) return say();
+    const id = location.pathname.match(/\/(?:book|read)\/([^/]+)/)?.[1];
+    speaking = false;
+    speak(id ? cfg.gift.textThis : cfg.gift.text, id ? `${cfg.gift.url}?book=${id}` : cfg.gift.url);
   };
   const jump = () => { if (calm) return; hero.classList.add('jump'); setTimeout(() => hero.classList.remove('jump'), 1200); };
 
@@ -104,7 +113,7 @@ if (root && reopen) {
   // Touch: the pointer over her (or a tap) makes her jump; a click or tap makes her speak.
   hero.addEventListener('mouseenter', () => { if (!calm && !touch && !root.classList.contains('dragging')) hero.classList.add('jump'); });
   hero.addEventListener('mouseleave', () => hero.classList.remove('jump'));
-  hero.addEventListener('click', () => { if (moved) { moved = false; return; } jump(); say(); });
+  hero.addEventListener('click', () => { if (moved) { moved = false; return; } jump(); offerGift(); });
 
   // On her own, now and then (not while the page is hidden).
   const idle = () => setTimeout(() => { if (!document.hidden && !root.hasAttribute('data-off')) say(); idle(); }, 14000 + Math.random() * 14000);

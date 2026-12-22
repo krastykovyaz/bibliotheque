@@ -8,12 +8,14 @@ const { lang } = Astro.props;
 const T = {
   en: {
     name: 'Booka', close: 'Hide Booka', open: 'Show Booka',
+    gift: 'Give someone a book in a matryoshka?', giftThis: 'Give this book to someone in a matryoshka?',
     hello: ['Hello! I am Booka.', 'Hi there, I am Booka. Come and see what is on the shelf.', 'Hello, I am Booka. I look after this shelf.'],
     tips: ['A short story is a good start for tonight.', 'I love a book that ends with a quiet sigh.', 'Everything here is free and in the public domain.'],
     offers: ['Psst… have you read {b}?', 'Try {b}. I think you will like it.', 'Tonight I would pick {b}.', '{b} is waiting for you on the shelf.'],
   },
   ru: {
     name: 'Бука', close: 'Скрыть Буку', open: 'Показать Буку',
+    gift: 'Подарить кому-нибудь книгу в матрёшке?', giftThis: 'Подарить кому-нибудь эту книгу в матрёшке?',
     hello: ['Привет! Я Бука.', 'Здравствуйте, я Бука. Загляните, что у нас на полке.', 'Привет, я Бука. Я присматриваю за этой полкой.'],
     tips: ['Короткий рассказ — хорошее начало вечера.', 'Люблю книги, которые заканчиваются тихим вздохом.', 'Всё здесь бесплатно и в общественном достоянии.'],
     offers: ['Псст… а вы читали «{b}»?', 'Попробуйте «{b}». Думаю, вам понравится.', 'Сегодня вечером я бы выбрала «{b}».', '«{b}» ждёт вас на полке.'],
@@ -23,7 +25,7 @@ const T = {
 const PICKS = ['lady-with-the-little-dog', 'the-overcoat', 'how-much-land', 'the-queen-of-spades', 'the-nose', 'mumu', 'kashtanka', 'the-bronze-horseman', 'the-scarlet-flower', 'childhood', 'the-gentleman-from-san-francisco', 'the-blizzard', 'vanka', 'olesya', 'the-three-bears'];
 const offers = PICKS.map((id) => books.find((b) => b.id === id)).filter((b) => b !== undefined)
   .map((b, i) => ({ text: T.offers[i % T.offers.length].replace('{b}', inLang(b!, lang).title.replace(/[.!?…]+$/, '')), url: pageUrl(lang, '/book/' + b!.id + '/') }));
-const cfg = { hello: T.hello, tips: T.tips, offers };
+const cfg = { hello: T.hello, tips: T.tips, offers, gift: { text: T.gift, textThis: T.giftThis, url: pageUrl(lang, '/gift/') } };
 ---
 
 <aside class="booka" data-booka data-cfg={JSON.stringify(cfg)} aria-label={T.name}>
