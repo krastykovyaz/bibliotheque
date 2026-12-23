@@ -12,8 +12,8 @@ interface Props { lang: UiLang }
 const { lang } = Astro.props;
 const ru = lang === 'ru';
 const s = ru
-  ? { title: 'Подарить книгу в матрёшке', intro: 'Выберите книгу, напишите пару слов и отправьте ссылку.', short: 'Напишите пару слов и отправьте ссылку.', book: 'Книга', pick: 'Выберите книгу', find: 'Название или автор', none: 'Такой книги нет', to: 'Кому', from: 'От кого', msg: 'Посвящение', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована, отправьте её', see: 'Посмотреть, что увидят', print: 'Сохранить титульный лист в PDF', download: 'Скачать книгу в подарок (PDF)', format: 'В каком виде', screen: 'Читать с экрана', paper: 'Напечатать книжечкой', paperHint: 'Листы A4, печать с двух сторон с переворотом по длинному краю. Сложите стопку пополам.', readyPaper: 'Книжка скачана, посвящение на обороте обложки.', making: 'Готовим книгу, это может занять минуту…', ready: 'Книга скачана, посвящение на второй странице.', failed: 'Не получилось скачать книгу. Попробуйте ещё раз.', open: 'Открыть книгу', for: 'Кому:', by: 'Дарит:', gave: 'Вам подарили книгу', own: 'Подарить свою', toPh: 'Маша', fromPh: 'дедушка Саша', msgPh: 'С днём рождения! Пусть эта история будет с тобой.' }
-  : { title: 'Give a book in a matryoshka', intro: 'Choose a book, write a few words and send the link.', short: 'Write a few words and send the link.', book: 'Book', pick: 'Choose a book', find: 'Title or author', none: 'No such book', to: 'For', from: 'From', msg: 'Dedication', copy: 'Copy the gift link', copied: 'Link copied, now send it', see: 'See what they will get', print: 'Save the title page as PDF', download: 'Download the book as a gift (PDF)', format: 'Format', screen: 'To read on a screen', paper: 'To print as a little book', paperHint: 'A4 sheets, printed on both sides, flipped on the long edge. Fold the stack in half.', readyPaper: 'The booklet is downloaded; your dedication is inside the cover.', making: 'Preparing the book, this may take a minute…', ready: 'The book is downloaded; your dedication is on page two.', failed: 'The book could not be downloaded. Please try again.', open: 'Open the book', for: 'For', by: 'From', gave: 'You have been given a book', own: 'Give one yourself', toPh: 'Masha', fromPh: 'Grandpa Sasha', msgPh: 'Happy birthday! May this story stay with you.' };
+  ? { title: 'Подарить книгу в матрёшке', intro: 'Выберите книгу, напишите пару слов и отправьте ссылку.', short: 'Напишите пару слов и отправьте ссылку.', book: 'Книга', pick: 'Выберите книгу', find: 'Название или автор', none: 'Такой книги нет', to: 'Кому', from: 'От кого', msg: 'Посвящение', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована, отправьте её', see: 'Посмотреть, что увидят', postcard: 'Скачать открытку', postcardReady: 'Открытка скачана, её можно отправить или напечатать.', download: 'Скачать книгу в подарок (PDF)', format: 'В каком виде', screen: 'Читать с экрана', paper: 'Напечатать книжечкой', paperHint: 'Листы A4, печать с двух сторон с переворотом по длинному краю. Сложите стопку пополам.', readyPaper: 'Книжка скачана, посвящение на обороте обложки.', making: 'Готовим книгу, это может занять минуту…', ready: 'Книга скачана, посвящение на второй странице.', failed: 'Не получилось скачать книгу. Попробуйте ещё раз.', open: 'Открыть книгу', for: 'Кому:', by: 'Дарит:', gave: 'Вам подарили книгу', own: 'Подарить свою', toPh: 'Маша', fromPh: 'дедушка Саша', msgPh: 'С днём рождения! Пусть эта история будет с тобой.' }
+  : { title: 'Give a book in a matryoshka', intro: 'Choose a book, write a few words and send the link.', short: 'Write a few words and send the link.', book: 'Book', pick: 'Choose a book', find: 'Title or author', none: 'No such book', to: 'For', from: 'From', msg: 'Dedication', copy: 'Copy the gift link', copied: 'Link copied, now send it', see: 'See what they will get', postcard: 'Download a postcard', postcardReady: 'The postcard is downloaded; send it or print it.', download: 'Download the book as a gift (PDF)', format: 'Format', screen: 'To read on a screen', paper: 'To print as a little book', paperHint: 'A4 sheets, printed on both sides, flipped on the long edge. Fold the stack in half.', readyPaper: 'The booklet is downloaded; your dedication is inside the cover.', making: 'Preparing the book, this may take a minute…', ready: 'The book is downloaded; your dedication is on page two.', failed: 'The book could not be downloaded. Please try again.', open: 'Open the book', for: 'For', by: 'From', gave: 'You have been given a book', own: 'Give one yourself', toPh: 'Masha', fromPh: 'Grandpa Sasha', msgPh: 'Happy birthday! May this story stay with you.' };
 const h = ru
   ? { head: 'Не знаете, что подарить?', who: 'Кому', child: 'Ребёнку', adult: 'Взрослому', mood: 'Что любит', warm: 'Доброе', funny: 'Смешное', magic: 'Сказки и чудеса', love: 'Про любовь', adventure: 'Приключения', deep: 'Подумать о жизни', long: 'Читать', any: 'Неважно', short: 'За вечер', big: 'Долго' }
   : { head: 'Not sure what to give?', who: 'For', child: 'A child', adult: 'A grown-up', mood: 'They like', warm: 'Something kind', funny: 'Something funny', magic: 'Fairy tales', love: 'Love stories', adventure: 'Adventure', deep: 'Big questions', long: 'Length', any: 'Any', short: 'One evening', big: 'A long read' };
@@ -133,7 +133,7 @@ const list = books
             <p data-paper-hint hidden>{s.paperHint}</p>
           </fieldset>
           <button type="button" class="btn btn-secondary" data-download data-ready-paper={s.readyPaper} data-making={s.making} data-ready={s.ready} data-failed={s.failed} data-doll-src={asset('/booka.webp')} data-to-label={s.for} data-from-label={s.by}>{s.download}</button>
-          <button type="button" class="btn btn-secondary" data-print>{s.print}</button>
+          <button type="button" class="btn btn-secondary" data-postcard data-ready={s.postcardReady}>{s.postcard}</button>
           <p class="gift-link" data-download-status aria-live="polite"></p>
           <a data-own hidden href={pageUrl(lang, '/gift/')}>{s.own}</a>
         </div>
@@ -255,7 +255,7 @@ const list = books
     for (const o of options) o.setAttribute('aria-selected', String(o.dataset.value === book?.id));
     for (const sel of ['[data-cover]', '[data-title]', '[data-author]']) q(sel).hidden = !book;
     // Nothing to send or open before a book is chosen.
-    for (const sel of ['[data-copy]', '[data-see]', '[data-open]', '[data-print]', '[data-download]']) {
+    for (const sel of ['[data-copy]', '[data-see]', '[data-open]', '[data-postcard]', '[data-download]']) {
       q(sel).toggleAttribute('disabled', !book);
       q(sel).classList.toggle('is-off', !book);
     }
@@ -368,7 +368,20 @@ const list = books
     const link = q<HTMLInputElement>('[data-link]');
     try { await navigator.clipboard.writeText(link.value); q('[data-status]').textContent = root.dataset.copied!; } catch { link.hidden = false; link.select(); }
   });
-  q('[data-print]').addEventListener('click', () => window.print());
+  const postcard = q<HTMLButtonElement>('[data-postcard]');
+  postcard.addEventListener('click', async () => {
+    const book = books.find((b) => b.id === field('b').value);
+    if (!book) return;
+    const status = q('[data-download-status]');
+    try {
+      const { downloadPostcard } = await import('../scripts/giftpdf');
+      await downloadPostcard({ cover: book.cover, links: [q<HTMLInputElement>('[data-link]').value, new URL(book.href, location.origin).href], fileName: `${book.id}-postcard.png`, doll: download.dataset.dollSrc!, to: field('to').value.trim(), from: field('from').value.trim(), message: field('m').value.trim(), title: book.title, author: book.author, labels: { to: download.dataset.toLabel!, from: download.dataset.fromLabel! } });
+      status.textContent = postcard.dataset.ready!;
+    } catch (e) {
+      console.error(e);
+      status.textContent = download.dataset.failed!;
+    }
+  });
   const download = q<HTMLButtonElement>('[data-download]');
   q('[data-format]').addEventListener('change', () => {
     q('[data-paper-hint]').hidden = !q<HTMLInputElement>('input[value="paper"]').checked;
@@ -493,9 +506,4 @@ const list = books
   .gift-msg { font: 700 1.6rem/1.25 var(--font-title); white-space: pre-line; margin: 1rem 0 !important; }
   .gift-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: center; margin-top: 1.25rem; }
   .gift-form .btn { justify-content: center; }
-  @media print {
-    :global(body > :not(main)), h1, [data-intro], .gift-form, .gift-actions { display: none !important; }
-    .gift-grid { display: block; }
-    .gift-page { border: 0; background: none; }
-  }
 </style>
