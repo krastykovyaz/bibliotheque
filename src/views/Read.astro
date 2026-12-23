@@ -25,6 +25,10 @@ const at = (n: number) => (n <= 1 ? base : `${base}${n}/`);
 const bookUrl = `${pageUrl(lang, `/book/${book.id}/`)}?lang=${code}`;
 const words = pages.reduce((n, p) => n + p.words, 0);
 const minutes = Math.max(1, Math.round(words / 200));
+// The jump list: every page of a short book; of a long one the pages nearby and round numbers. A full list on every
+// page grew with the square of the book's length (gigabytes of HTML for the long novels).
+const step = Math.max(1, Math.ceil(total / 200) * 10);
+const jumps = pages.map((_, i) => i + 1).filter((n) => total <= 40 || n === 1 || n === total || Math.abs(n - pageNo) <= 5 || n % step === 0);
 const first = parts[0]?.paragraphs[0] ?? '';
 const label = fill(t.readPage, { n: String(pageNo), total: String(total) });
 const path = `/read/${book.id}/${code}/${pageNo > 1 ? `${pageNo}/` : ''}`;
@@ -90,7 +94,7 @@ const description = pageNo > 1 ? `${l.title}, ${author}: ${label}.` : `${l.title
     <details class="reader-jump" lang={lang}>
       <summary>{t.readPages}</summary>
       <ol>
-        {pages.map((_, i) => <li><a href={at(i + 1)} aria-current={i + 1 === pageNo ? 'page' : undefined}>{i + 1}</a></li>)}
+        {jumps.map((n) => <li><a href={at(n)} aria-current={n === pageNo ? 'page' : undefined}>{n}</a></li>)}
       </ol>
     </details>
 
