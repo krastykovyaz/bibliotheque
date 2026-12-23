@@ -106,10 +106,10 @@ function save(blob: Blob, fileName: string) {
 function qr(links: string[]) {
   for (const [i, link] of links.entries()) {
     try {
-      const code = qrcode(0, 'Q');
+      const code = qrcode(0, 'M'); // still covers the small picture in the middle, with fewer squares
       code.addData(link);
       code.make();
-      if (code.getModuleCount() <= 89 || i === links.length - 1) return code;
+      if (code.getModuleCount() <= 81 || i === links.length - 1) return code;
     } catch (e) {
       if (i === links.length - 1) throw e; // too long for any QR code
     }
@@ -122,7 +122,7 @@ export async function downloadPostcard(g: Omit<Gift, 'url' | 'booklet'> & { cove
   const w = 1748, h = 1240;
   const script = "'Caveat Variable', cursive";
   const serif = "'Lora Variable', Georgia, serif";
-  const all = [g.to, g.from, g.message, g.title, g.author, g.labels.to, g.labels.from].join(' ');
+  const all = [g.to, g.from, g.message, g.labels.to, g.labels.from].join(' ');
   await Promise.all([document.fonts.load(`700 80px ${script}`, all), document.fonts.load(`40px ${serif}`, all)]);
   const load = async (src: string) => { const i = new Image(); i.src = src; await i.decode(); return i; };
   const [cover, doll] = await Promise.all([load(g.cover), load(g.doll)]);
@@ -144,7 +144,7 @@ export async function downloadPostcard(g: Omit<Gift, 'url' | 'booklet'> & { cove
   const x = 1250, width = 780;
   c.textAlign = 'center';
   c.textBaseline = 'alphabetic';
-  let y = 200;
+  let y = 340;
   const write = (text: string, font: string, color: string, step: number) => {
     c.font = font;
     c.fillStyle = color;
@@ -154,34 +154,25 @@ export async function downloadPostcard(g: Omit<Gift, 'url' | 'booklet'> & { cove
   if (g.message) {
     y += 25;
     let size = 70;
-    const room = h - y - 560;
+    const room = h - y - 520;
     c.font = `700 ${size}px ${script}`;
     while (size > 24 && lines(c, g.message, width).length * size * 1.15 > room) c.font = `700 ${(size -= 2)}px ${script}`;
     write(g.message, `700 ${size}px ${script}`, '#3d2620', size * 1.15);
   }
   if (g.from) { y += 25; write(`${g.labels.from} ${g.from}`, `700 60px ${script}`, '#7a2e22', 68); }
-  // The bottom strip: title and author, and the QR code to scan.
+  // The QR code under the greeting.
   const code = qr(g.links), n = code.getModuleCount();
-  const cell = Math.floor(400 / (n + 4)), side = cell * (n + 4);
-  const left = w - 90 - side, top = h - 80 - side;
+  const side = 300, cell = side / (n + 4);
+  const at = (k: number) => Math.round((k + 2) * cell); // whole pixels, so the squares touch
+  const left = x - side / 2, top = h - 110 - side;
   c.fillStyle = '#3d2620'; // dark on the card's own colour, no white box
-  for (let row = 0; row < n; row++) for (let col = 0; col < n; col++) if (code.isDark(row, col)) c.fillRect(left + (col + 2) * cell, top + (row + 2) * cell, cell, cell);
+  for (let row = 0; row < n; row++) for (let col = 0; col < n; col++) if (code.isDark(row, col)) c.fillRect(left + at(col), top + at(row), at(col + 1) - at(col), at(row + 1) - at(row));
   // The matryoshka in the middle: under a quarter of the width, which the code's error correction makes up for.
   const hole = Math.round(n * 0.24) * cell, mid = side / 2;
   c.fillStyle = '#fdf6f0';
   c.fillRect(left + mid - hole / 2, top + mid - hole / 2, hole, hole);
   const dh = hole * 0.96, dw = dh * (doll.naturalWidth / doll.naturalHeight);
   c.drawImage(doll, left + mid - dw / 2, top + mid - dh / 2, dw, dh);
-  const tx = (860 + left) / 2, room2 = left - 890;
-  const small = (text: string, font: string, color: string, step: number) => {
-    c.font = font;
-    c.fillStyle = color;
-    for (const line of lines(c, text, room2)) { c.fillText(line, tx, y); y += step; }
-  };
-  y = h - 240;
-  small(g.title, `600 38px ${serif}`, '#3d2620', 46);
-  small(g.author, `30px ${serif}`, '#6b5a4a', 40);
-
   const blob = await new Promise<Blob>((done, fail) => canvas.toBlob((b) => (b ? done(b) : fail(new Error('canvas'))), 'image/png'));
   save(blob, g.fileName);
 }
