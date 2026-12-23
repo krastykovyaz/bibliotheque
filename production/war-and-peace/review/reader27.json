@@ -1,0 +1,31 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"2.3.IX","ru_par":1,"en_par":1,"kind":"addition","ru":"Сам Наполеон, заметив ее в театре, спросил кто она и оценил ее красоту.","en":"Napoleon himself had noticed her in the theater and said of her: “C’est un superbe animal.”","note":"Maude gives Napoleon's actual remark, which the Russian text of this edition does not quote."},
+{"chapter":"2.3.VI","ru_par":9,"en_par":9,"kind":"mistranslation","ru":"комиссия законов существует 50 лет","en":"the Commission had existed for a hundred and fifty years","note":"Number differs. Maude and the usual editions have 150; the Russian text here has 50, possibly a lost digit in the source. Not changed."},
+{"chapter":"2.3.VII","ru_par":3,"en_par":3,"kind":"other","ru":"с десяти членов","en":"from a dozen members","note":"Ten became a dozen; minor."}
+],
+"ru_fixes": [
+{"chapter":"2.3.V","old":"какое он испытывая накануне","new":"какое он испытывал накануне","why":"wrong verb form (typo)"},
+{"chapter":"2.3.V","old":"о существовании которые он вновь","new":"о существовании которых он вновь","why":"wrong case ending (typo)"},
+{"chapter":"2.3.IX","old":"всем был одинакова рад","new":"всем был одинаково рад","why":"adverb typo"}
+],
+"en_fixes": [
+{"chapter":"2.3.IX","old":"“d’ une femme charmante","new":"“d’une femme charmante","why":"stray space"},
+{"chapter":"2.3.IX","old":"[(2) “Of a charming woman","new":"[“Of a charming woman","why":"stray footnote marker (2)"},
+{"chapter":"2.3.IX","old":"as she is lovely.”](2) The","new":"as she is lovely.”] The","why":"stray footnote marker (2) after bracket"},
+{"chapter":"2.3.VIII","old":"true path self-knowledge","new":"true path of self-knowledge","why":"missing word 'of'"}
+],
+"ru_source_decisions": [],
+"captions": {
+"2.3.IV": {"en":"Andrew at Arakchéev's reception room","ru":"Князь Андрей в приемной Аракчеева"},
+"2.3.V": {"en":"Andrew meets Speránski at Kochubéy's","ru":"Знакомство со Сперанским у Кочубея"},
+"2.3.VI": {"en":"Andrew's admiration for Speránski","ru":"Увлечение князя Андрея Сперанским"},
+"2.3.VII": {"en":"Pierre's speech to the Masonic lodge","ru":"Речь Пьера в масонской ложе"},
+"2.3.VIII": {"en":"Pierre's diary and reunion with Hélène","ru":"Дневник Пьера и примирение с Элен"},
+"2.3.IX": {"en":"Hélène's salon and Pierre's doubts","ru":"Салон Элен и сомнения Пьера"}
+},
+"uncertain": ["2.3.VI par 9: '50 лет' versus Maude's 'a hundred and fifty years'; left unchanged, possibly a lost digit in both Russian sources."],
+"source_notes": "No Russian source disagreements were listed for these chapters. Alignment was correct everywhere (multi-paragraph groups are consistent). In 2.3.IX the EN text carries stray footnote artifacts '(2)' around the bracketed translation.",
+"coverage": "All six chapters (2.3.IV to 2.3.IX) read in full, every group in both languages."
+}

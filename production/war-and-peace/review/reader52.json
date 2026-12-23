@@ -1,0 +1,131 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.3.XVII",
+   "replace_groups_from_index": 28,
+   "replace_groups_to_index": 28,
+   "new_groups": [
+    {
+     "ru": [
+      28,
+      29
+     ],
+     "en": [
+      30
+     ]
+    },
+    {
+     "ru": [
+      30
+     ],
+     "en": [
+      31
+     ]
+    }
+   ],
+   "why": "EN[30] holds RU[28] and RU[29] (Efim, departure), EN[31] is only RU[30] (Natasha in the carriage); the machine group lumped RU[30] with them."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.3.XVI",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "помощника начальника штаба второго корпуса",
+   "en": "assistant commander of the first division of the Second Army",
+   "note": "Russian is a chain of posts (assistant to the chief of staff, first section, of the second corps); Maude garbles it ('Army', 'division'). Her own wording, minor."
+  },
+  {
+   "chapter": "3.3.XIX",
+   "ru_par": 5,
+   "en_par": 7,
+   "kind": "addition",
+   "ru": "(no Russian paragraph)",
+   "en": "Every Russian looking at Moscow feels her to be a mother; every foreigner who sees her ... must feel her feminine character, and Napoleon felt it.",
+   "note": "This sentence is in Tolstoy's text (after 'дыхание этого большого и красивого тела') but missing from both Russian sources given here; looks like a gap in the Russian base text, not an English addition."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.3.XVII",
+   "old": "ходила но гостиной",
+   "new": "ходила по гостиной",
+   "why": "typo: 'но' for 'по'"
+  },
+  {
+   "chapter": "3.3.XVI",
+   "old": "что они раньте не взялись",
+   "new": "что они раньше не взялись",
+   "why": "typo: 'раньте' for 'раньше'"
+  },
+  {
+   "chapter": "3.3.XIX",
+   "old": "par I’ennemi",
+   "new": "par l’ennemi",
+   "why": "capital I instead of lowercase l in French"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.3.XIX",
+   "old": "[(2) “House of my Mother.”](2)",
+   "new": "[“House of my Mother.”]",
+   "why": "stray footnote markers (2) left in the English"
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "3.3.XIV",
+   "ru_par": 0,
+   "decision": "ws",
+   "note": "WS has Latin 'M-me', AZ has Cyrillic 'М' before '-me'; Latin is right (French Madame), as elsewhere in the chapter."
+  },
+  {
+   "chapter": "3.3.XVI",
+   "ru_par": 26,
+   "decision": "ws",
+   "note": "WS 'боясь слабеть' vs AZ 'боясь ослабеть'; both read fine and Maude ('afraid of weakening') fits either; left unchanged."
+  }
+ ],
+ "captions": {
+  "3.3.XIV": {
+   "en": "Packing at the Rostóvs'; Prince Andrew arrives",
+   "ru": "Сборы Ростовых; приезд князя Андрея"
+  },
+  "3.3.XV": {
+   "en": "Moscow's last day; carts for the wounded",
+   "ru": "Последний день Москвы; подводы раненым"
+  },
+  "3.3.XVI": {
+   "en": "Berg's visit; Natásha wins the carts",
+   "ru": "Визит Берга; Наташа отдаёт подводы"
+  },
+  "3.3.XVII": {
+   "en": "The Rostóvs leave; meeting Pierre",
+   "ru": "Отъезд Ростовых; встреча с Пьером"
+  },
+  "3.3.XVIII": {
+   "en": "Pierre in Bazdéev's empty house",
+   "ru": "Пьер в пустом доме Баздеева"
+  },
+  "3.3.XIX": {
+   "en": "Napoleon on Poklónny Hill awaits boyars",
+   "ru": "Наполеон на Поклонной горе ждёт бояр"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "3.3.XVI",
+   "ru_par": 19,
+   "note": "'к чорту, к чорту, к чорту и к к чорту' has a doubled 'к'; both sources agree, may be Tolstoy's stammer or an old misprint; not changed."
+  },
+  {
+   "chapter": "3.3.XVIII",
+   "en_par": 29,
+   "note": "Maude 'Súkharev market' where Russian has 'у Сухаревой башни'; Maude's choice, not changed."
+  }
+ ],
+ "source_notes": "Chapter 3.3.XIV in the file runs RU[0..23]; XV starts a new G0 numbering inside the same chapter file in the combined printout but each file is separate. Russian 3.3.XIX lacks the 'Всякий русский, глядя на Москву...' paragraph that Maude has.",
+ "coverage": "All six chapters (3.3.XIV-XIX) read fully, every group, both languages; plus a scripted scan for doubled words, stray stars, footnote markers and spacing."
+}

@@ -1,0 +1,23 @@
+{
+"alignment_fixes": [],
+"differences": [],
+"ru_fixes": [
+{"chapter":"4.1.IX","old":"подсудимого и: привели его","new":"подсудимого и привели его","why":"stray colon"},
+{"chapter":"4.1.X","old":"Оба. они в эту одну минуту","new":"Оба они в эту одну минуту","why":"stray full stop"},
+{"chapter":"4.1.X","old":"— вы то, что вы говорите,]","new":"— вы не то, что вы говорите,]","why":"Tolstoy's bracketed translation of 'Vous n'êtes pas ce que vous dites' lacks the negation (Maude: 'You are not what you say')"},
+{"chapter":"4.1.X","old":"такой?]Пьер молчал","new":"такой?] Пьер молчал","why":"missing space after bracket"},
+{"chapter":"4.1.X","old":"разумеется!]—сказал Даву","new":"разумеется!] — сказал Даву","why":"missing spaces around dash"}
+],
+"en_fixes": [],
+"ru_source_decisions": [],
+"captions": {
+"4.1.VII": {"en":"Nicholas meets Princess Mary in Vorónezh","ru":"Николай и княжна Марья в Воронеже"},
+"4.1.VIII": {"en":"Sónya's letter and the Tróitsa vision","ru":"Письмо Сони и видение в Троице"},
+"4.1.IX": {"en":"Pierre in the guardhouse and examined","ru":"Пьер под арестом и на допросе"},
+"4.1.X": {"en":"Pierre before Marshal Davout","ru":"Пьер перед маршалом Даву"},
+"4.1.XI": {"en":"The execution of the prisoners","ru":"Расстрел пленных"}
+},
+"uncertain": ["4.1.IX/X: the Russian chapter division puts the first examination of Pierre and the move to Crimean ford in IX and the Davout interview in X; matches English content, no issue."],
+"source_notes": "No RUSSIAN SOURCE DISAGREEMENTS in any of my files. Systematic: French lines with bracketed translations in 4.1.X (G7, G12) are Tolstoy's footnotes grouped inline, legitimate.",
+"coverage": "All five chapters (4.1.VII-XI) read in full, every group both languages; no skimming."
+}

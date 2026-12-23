@@ -1,0 +1,40 @@
+{
+"realign": [
+{"egid":894,"ru_from":3835,"ru_to":3863,"why":"English also renders 'why do you scold me / tears / I won't sing' from R3837, R3861-3863, not only R3835"},
+{"egid":1024,"ru_from":4270,"ru_to":4279,"why":"'Passion may melt... Can you not give me any?' is R4276-4279 (hope/ice-melting, 'А ты не можешь?'), omitted shown as omitted"},
+{"egid":1056,"ru_from":4361,"ru_to":4361,"why":"'Against his will he felt impelled...' renders the tail of R4361 (impatience, wanted to speak); R4362 belongs to E1057"},
+{"egid":1062,"ru_from":4388,"ru_to":4388,"why":"English only has 'Pitiless woman' (R4388); R4389-4392 (property speech, his reply) are not rendered"}
+],
+"diff_fixes": [
+{"id":226,"action":"delete","why":"lilac curtain and week-long glance are in R4116 itself; English is a faithful condensation"},
+{"id":209,"action":"edit","kind":"mistranslated","note":"In E862 English adds Vera ('Vera and I will not go'); R3767 has only Marfenka speaking of herself ('я тоже боюсь')"}
+],
+"differences_add": [
+{"egid":916,"ru":[3987,3987],"kind":"mistranslated","ru_text":"А дела нет, один мираж!","en_text":"Work, not appearances, he repeated","note":"Meaning inverted/garbled: Russian says there is no real work, only a mirage"},
+{"egid":922,"ru":[4062,4062],"kind":"mistranslated","ru_text":"несколько тачек","en_text":"some cars","note":"'тачки' are wheelbarrows, not cars"},
+{"egid":935,"ru":[4076,4076],"kind":"mistranslated","ru_text":"я нешто его боюсь!","en_text":"I am afraid of him","note":"Russian is a dismissive 'am I afraid of him?' (not really); English turns it into a statement of fear and adds 'restless'"},
+{"egid":947,"ru":[4094,4094],"kind":"other","ru_text":"ведь вы у бабушки живете","en_text":"You live with your Aunt","note":"Translator renders бабушка as Aunt here (Grandmother elsewhere in chunk)"},
+{"egid":964,"ru":[4114,4114],"kind":"mistranslated","ru_text":"— А может быть, — равнодушно заметил Марк","en_text":"remarked Raisky indifferently","note":"Speaker wrong: Mark says it, Raisky answers in R4115"},
+{"egid":966,"ru":[4117,4117],"kind":"mistranslated","ru_text":"Райский вдруг зорко на него взглянул","en_text":"Raisky rose, furious","note":"Raisky only looks sharply at Mark; no rising or fury here"},
+{"egid":996,"ru":[4171,4171],"kind":"added","ru_text":"отрицательно покачал головой","en_text":"I have no inclination to go, he murmured","note":"English gives him words; Russian is a silent shake of the head"},
+{"egid":997,"ru":[4189,4189],"kind":"mistranslated","ru_text":"тяжело жить на свете... с боку на бок придется перевалиться","en_text":"You are indeed weighed down with work","note":"Sarcasm about turning over in bed lost; replaced by 'weighed down with work'"},
+{"egid":999,"ru":[4191,4191],"kind":"mistranslated","ru_text":"растянулся в сенях","en_text":"slept in the family carriage itself","note":"Entry hall became a carriage"},
+{"egid":1006,"ru":[4214,4214],"kind":"mistranslated","ru_text":"Райский упал с облаков","en_text":"Raisky looked at her fixedly","note":"Idiom (fell from the clouds, deflated) lost"},
+{"egid":1010,"ru":[4224,4224],"kind":"mistranslated","ru_text":"раза два-три","en_text":"Three or four times a week","note":"Number changed (two or three)"},
+{"egid":1024,"ru":[4274,4274],"kind":"mistranslated","ru_text":"ты бы не замечала и не знала этого","en_text":"you would know it","note":"Meaning reversed: Russian says she would not notice or know"},
+{"egid":1028,"ru":[4283,4283],"kind":"added","ru_text":"Что это они — как будто сговорились с Беловодовой","en_text":"Unmanned by terror, he collected his strength to say breathlessly","note":"Raisky's thought about Belovodova replaced by invented narration"},
+{"egid":1056,"ru":[4361,4361],"kind":"mistranslated","ru_text":"нетерпение. Ему все хотелось высказаться","en_text":"impelled to seek another argument with her","note":"Russian: impatience, wish to speak out; not a wish to argue"},
+{"egid":1063,"ru":[4393,4393],"kind":"mistranslated","ru_text":"Что-то блеснуло в ее глазах. Он взглянул, но поздно","en_text":"She had seen the glance, and lowered her eyes","note":"Roles swapped: the flash is in Vera's eyes, he looked too late; E1062 gives the blaze to Raisky"},
+{"egid":1074,"ru":[4413,4413],"kind":"mistranslated","ru_text":"Не мудрая дева! у меня нет этого елея","en_text":"I have not 'received this baptism'","note":"Parable of the wise virgins (oil) turned into baptism; 'not a wise virgin' lost"}
+],
+"ru_fixes": [
+{"gid":4035,"old":"миражем делая","new":"миражем дела\""},
+{"gid":4050,"old":"больше ничего От этого","new":"больше ничего. От этого"},
+{"gid":4119,"old":"это значила бы","new":"это значило бы"},
+{"gid":4225,"old":"от него о робости","new":"от него от робости"}
+],
+"en_fixes": [
+{"egid":894,"old":"sew embroider","new":"sew, embroider"}
+],
+"summary": "Alignment of chunk 06 was reliable: 4 range corrections in 215 paragraphs (E894 too narrow, E1024 too narrow, E1056 and E1062 shifted/too wide); 1 DIFF deleted, 1 edited. The English is a tight, mostly literal rendering of the retained dialogue but with a number of mistranslations (wheelbarrows as cars, a speaker swap in E964, reversed 'you would not know it', glance roles swapped, 'елей' as baptism); the whole Opyonkin chapter (R3894-3980) and the yard portraits are omitted."
+}

@@ -1,0 +1,6 @@
+# On the Eve (Turgenev, 1860): progress notes (resume here)
+Slug on-the-eve, prefix On_the_Eve. Source: ru.wikisource.org «Накануне (Тургенев)/Глава 1..35» (raw/w1..w35.html), compared word by word with az.lib.ru/t/turgenew_i_s/text_0030.shtml (raw/lib_eve.html, cp1251) by compare_source.py. 35 chapters (I-XXXV; XXXV is the last chapter/epilogue as published; no separate epilogue exists).
+Done: clean_source.py (8 listed fixes, each restores a word; footer paragraph of ch. XXXII dropped; signature "Е.»." of Elena's letter restored in XXXV) -> source_clean.json; tr/01..07 (EN, seven translators' blocks, check_tr.py OK), tr/gloss_*.txt, tr/titles_*.txt, tr/speakers_07.txt (H = LUPOYAROV); build_inputs.py (translation_en.json, scenes.json, voice scripts EN+RU, voices_gemini*.json, glossary_all.txt; Russian cut with ru_split + DP aligner + CUTS table; auto_cuts.txt lists DP cuts).
+Art: eve_common.py (cast + places), art_1..art_7.py (one per translation block; each exports SCENES_N, PART_ART_N, FIGURES_N) -> make_art.py (master + covers) -> art/*.svg, render.py -> art/png.
+Episodes (7, cut at translators' blocks): I-V, VI-X, XI-XV, XVI-XX, XXI-XXV, XXVI-XXXI, XXXII-XXXV.
+Run: ./build_all.sh. No audio/video/upload/publish was done.

@@ -1,0 +1,60 @@
+{
+ "splits": [],
+ "realign": [],
+ "differences": [
+  {
+   "chapter": "7.III",
+   "ru_index": 30,
+   "kind": "mistranslated",
+   "ru": "а он князь",
+   "en": "he is a falcon",
+   "note": "Garnett turns 'prince' into 'falcon' (RU 19 has 'prince' correctly)"
+  },
+  {
+   "chapter": "8.I",
+   "ru_index": 9,
+   "kind": "mistranslated",
+   "ru": "Реализм, Кузьма Кузьмич, реализм!",
+   "en": "A tragedy, Kuzma Kuzmitch, a tragedy!",
+   "note": "'realism' replaced by 'tragedy'"
+  },
+  {
+   "chapter": "8.I",
+   "ru_index": 9,
+   "kind": "compressed",
+   "ru": "трое состукнулись лбами ... два лба",
+   "en": "a struggle of three ... tug-of-war between two",
+   "note": "forehead-clash joke flattened, 'one forehead mine, the other that monster' lost"
+  },
+  {
+   "chapter": "8.II",
+   "ru_index": 9,
+   "kind": "mistranslated",
+   "ru": "страшные трагедии устраивает ... реализм",
+   "en": "tragedies real life contrives",
+   "note": "'realism' rendered as 'real life'"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "7.III",
+   "ru_index": 101,
+   "old": "pаздражительно",
+   "new": "раздражительно"
+  },
+  {
+   "chapter": "7.IV",
+   "ru_index": 10,
+   "old": "соблюл ecu",
+   "new": "соблюл еси"
+  },
+  {
+   "chapter": "8.I",
+   "ru_index": 1,
+   "old": "полученном тою месяц",
+   "new": "полученном ею месяц"
+  }
+ ],
+ "en_fixes": [],
+ "summary": "Alignment of chunk 11 (7.III, 7.IV, 8.I, 8.II) is accurate throughout: every paragraph, dialogue line and long monologue matches, so no realign or split is needed. Garnett is very faithful here, with almost no omissions; the only real differences are 'realism' turned into 'tragedy'/'real life', 'prince' turned into 'falcon', and the flattened forehead joke. Three source typos found in the Russian (Latin p, Latin 'ecu', 'тою')."
+}

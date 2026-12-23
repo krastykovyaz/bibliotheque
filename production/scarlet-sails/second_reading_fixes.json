@@ -1,0 +1,23 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "He went down into the sloop’s boat, where",
+   "new": "He went down into the boat, where",
+   "why": "'шлюп' here is the rowing boat; the ship is a galliot, there is no sloop",
+   "severity": "minor"
+  },
+  {
+   "old": "a ball of marmots",
+   "new": "a ball of ground squirrels",
+   "why": "суслики are ground squirrels, not marmots",
+   "severity": "minor"
+  },
+  {
+   "old": "“In that case, how many yards?”",
+   "new": "“In that case, how many metres?”",
+   "why": "метров; next line answers in metres",
+   "severity": "minor"
+  }
+ ]
+}

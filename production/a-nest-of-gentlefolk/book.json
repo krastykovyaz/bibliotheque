@@ -1,0 +1,6452 @@
+{
+ "slug": "a-nest-of-gentlefolk",
+ "prefix": "A_Nest_of_Gentlefolk",
+ "lang": "en",
+ "title": "A Nest of Gentlefolk",
+ "author": "Ivan Turgenev",
+ "author_ru": "Иван Тургенев",
+ "year": 1859,
+ "title_original": "Дворянское гнездо",
+ "publication_note": "first published in 1859 in the magazine «Современник»",
+ "source_note": "Russian text from ru.wikisource.org («Дворянское гнездо», chapters I-XLV and the Epilogue), compared word for word with az.lib.ru; only two scan errors of the Wikisource copy were restored (each restores a word; none removes one), and the Epilogue is numbered XLVI here, in the order of the chapters. The English translation was made for this edition, paragraph for paragraph; French, German and Italian phrases are left as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII",
+  "XXIV",
+  "XXV",
+  "XXVI",
+  "XXVII",
+  "XXVIII",
+  "XXIX",
+  "XXX",
+  "XXXI",
+  "XXXII",
+  "XXXIII",
+  "XXXIV",
+  "XXXV",
+  "XXXVI",
+  "XXXVII",
+  "XXXVIII",
+  "XXXIX",
+  "XL",
+  "XLI",
+  "XLII",
+  "XLIII",
+  "XLIV",
+  "XLV",
+  "XLVI"
+ ],
+ "names": {
+  "I": "A Spring Evening at the Window",
+  "II": "Gedeonovsky Brings News",
+  "III": "The Horseman",
+  "IV": "Panshin",
+  "V": "Old Lemm",
+  "VI": "The Sonata",
+  "VII": "Lavretsky Returns",
+  "VIII": "The Lavretskys",
+  "IX": "The Old Man’s Anger",
+  "X": "The Anglomaniac",
+  "XI": "Fedya",
+  "XII": "The Student in Moscow",
+  "XIII": "The General’s Daughter",
+  "XIV": "The Spartan’s Visit",
+  "XV": "Marriage and Paris",
+  "XVI": "The Note",
+  "XVII": "The Morning After",
+  "XVIII": "The Road to Lavriki",
+  "XIX": "Glafira’s House",
+  "XX": "The First Morning at Lavriki",
+  "XXI": "Lavriki Set in Order",
+  "XXII": "Lemm Talks of Music",
+  "XXIII": "Under the Old Lime-Tree",
+  "XXIV": "Liza and Her Mother",
+  "XXV": "Mikhalevich",
+  "XXVI": "A Day at Vasilyevskoye",
+  "XXVII": "The Carriage in the Dark",
+  "XXVIII": "Lemm Leaves",
+  "XXIX": "Marya Dmitrievna Relents",
+  "XXX": "Lavretsky Alone",
+  "XXXI": "Doubt",
+  "XXXII": "Hard Days",
+  "XXXIII": "A Hot Evening",
+  "XXXIV": "The Night Garden",
+  "XXXV": "Liza’s Upbringing",
+  "XXXVI": "The Wife Returns",
+  "XXXVII": "Wandering Through the Town",
+  "XXXVIII": "A Trying Day",
+  "XXXIX": "Varvara Pavlovna Calls",
+  "XL": "Preference and Music",
+  "XLI": "A Day and a Half at Vasilyevskoye",
+  "XLII": "The Last Meeting",
+  "XLIII": "Marya Dmitrievna’s Study",
+  "XLIV": "Sunday",
+  "XLV": "Marfa Timofeevna Pleads",
+  "XLVI": "Epilogue"
+ },
+ "art": {
+  "I": "01_window_evening",
+  "II": "01_gedeonovsky_visit",
+  "III": "01_orlando_street",
+  "IV": "01_panshin_father",
+  "V": "01_lemm_wanderer",
+  "VI": "01_piano_sonata",
+  "VII": "02_porch_meeting",
+  "VIII": "02_ancestors",
+  "IX": "02_pyotr_wrath",
+  "X": "02_anglomaniac_return",
+  "XI": "03_emblems_book",
+  "XII": "03_moscow_lodging",
+  "XIII": "03_korobyin_house",
+  "XIV": "03_korobyin_drawing_room",
+  "XV": "03_wedding",
+  "XVI": "03_note_closeup",
+  "XVII": "04_kalitin_porch_morning",
+  "XVIII": "04_tarantass_steppe",
+  "XIX": "04_glafira_house_rooms",
+  "XX": "04_window_stillness",
+  "XXI": "04_anton_tales",
+  "XXII": "04_calash_stars",
+  "XXIII": "04_tea_under_linden",
+  "XXIV": "05_kalitin_drawing_room",
+  "XXV": "05_mikhalevich_arrives",
+  "XXVI": "05_vasilyevskoye_visit",
+  "XXVII": "05_night_carriage",
+  "XXVIII": "05_lemm_parting",
+  "XXIX": "06_garden_avenue_day",
+  "XXX": "06_lavretsky_lodging_mirror",
+  "XXXI": "06_lavretsky_thinks_night",
+  "XXXII": "06_post_office_waiting",
+  "XXXIII": "06_summer_evening_debate",
+  "XXXIV": "06_nightingale_quiet_hearts",
+  "XXXV": "07_liza_childhood_house",
+  "XXXVI": "07_vasilyevskoye_anton",
+  "XXXVII": "07_night_streets",
+  "XXXVIII": "07_garden_panshin",
+  "XXXIX": "08_drawing_room_arrival",
+  "XL": "08_panshin_enters",
+  "XLI": "08_lavretsky_vasilyevskoye",
+  "XLII": "08_lodgings_justine",
+  "XLIII": "09_marya_study",
+  "XLIV": "09_church_sunday",
+  "XLV": "09_lizas_room",
+  "XLVI": "09_epilogue_panshin"
+ },
+ "figures": [
+  {
+   "part": "V",
+   "after": 1,
+   "art": "01_lemm_portrait",
+   "caption": "Old Lemm",
+   "caption_ru": "Старик Лемм"
+  },
+  {
+   "part": "VIII",
+   "after": 1,
+   "art": "02_night_abduction",
+   "caption": "The elopement",
+   "caption_ru": "Побег"
+  },
+  {
+   "part": "XV",
+   "after": 1,
+   "art": "03_paris_salon",
+   "caption": "A Paris salon",
+   "caption_ru": "Парижская гостиная"
+  },
+  {
+   "part": "XXVI",
+   "after": 3,
+   "art": "05_liza_raft",
+   "caption": "On the raft",
+   "caption_ru": "На плоту"
+  },
+  {
+   "part": "XXV",
+   "after": 4,
+   "art": "05_night_argument",
+   "caption": "A night of argument",
+   "caption_ru": "Ночной спор"
+  },
+  {
+   "part": "XXXIV",
+   "after": 13,
+   "art": "06_garden_bench_love",
+   "caption": "The garden bench",
+   "caption_ru": "Скамья в саду"
+  },
+  {
+   "part": "XXXIV",
+   "after": 32,
+   "art": "06_lemm_room_moonlight",
+   "caption": "Lemm’s cantata",
+   "caption_ru": "Кантата Лемма"
+  },
+  {
+   "part": "XXXV",
+   "after": 3,
+   "art": "07_agafya_and_liza",
+   "caption": "Agafya and Liza",
+   "caption_ru": "Агафья и Лиза"
+  },
+  {
+   "part": "XXXIX",
+   "after": 33,
+   "art": "08_varvara_at_piano",
+   "caption": "Varvara Pavlovna at the piano",
+   "caption_ru": "Варвара Павловна у рояля"
+  },
+  {
+   "part": "XLII",
+   "after": 20,
+   "art": "08_liza_lavretsky_parting",
+   "caption": "The last meeting",
+   "caption_ru": "Последнее свидание"
+  },
+  {
+   "part": "XLV",
+   "after": 23,
+   "art": "09_aunt_pleads",
+   "caption": "Marfa Timofeevna pleads",
+   "caption_ru": "Мольба Марфы Тимофеевны"
+  },
+  {
+   "part": "XLVI",
+   "after": 34,
+   "art": "09_convent_choir",
+   "caption": "The convent",
+   "caption_ru": "Монастырь"
+  },
+  {
+   "part": "XLVI",
+   "after": 32,
+   "art": "09_bench_farewell",
+   "caption": "The old bench",
+   "caption_ru": "Старая скамья"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_window_evening"
+  },
+  {
+   "id": 3,
+   "art": "01_kalitin_house"
+  },
+  {
+   "id": 8,
+   "art": "01_marya_young"
+  },
+  {
+   "id": 9,
+   "art": "01_marfa_portrait"
+  },
+  {
+   "id": 33,
+   "art": "01_gedeon_street"
+  },
+  {
+   "id": 42,
+   "art": "01_gedeonovsky_visit"
+  },
+  {
+   "id": 78,
+   "art": "01_marfa_stocking"
+  },
+  {
+   "id": 90,
+   "art": "01_gedeonovsky_whisper"
+  },
+  {
+   "id": 109,
+   "art": "01_orlando_window"
+  },
+  {
+   "id": 119,
+   "art": "01_orlando_street"
+  },
+  {
+   "id": 139,
+   "art": "01_panshin_enters"
+  },
+  {
+   "id": 140,
+   "art": "01_panshin_father"
+  },
+  {
+   "id": 141,
+   "art": "01_panshin_society"
+  },
+  {
+   "id": 142,
+   "art": "01_panshin_greets"
+  },
+  {
+   "id": 146,
+   "art": "01_panshin_gedeon"
+  },
+  {
+   "id": 160,
+   "art": "01_panshin_romance"
+  },
+  {
+   "id": 163,
+   "art": "01_lemm_doorway"
+  },
+  {
+   "id": 178,
+   "art": "01_lemm_blushes"
+  },
+  {
+   "id": 190,
+   "art": "01_lemm_wanderer"
+  },
+  {
+   "id": 191,
+   "art": "01_lemm_portrait"
+  },
+  {
+   "id": 192,
+   "art": "01_cantata_title"
+  },
+  {
+   "id": 193,
+   "art": "01_piano_sonata"
+  },
+  {
+   "id": 211,
+   "art": "01_piano_hands"
+  },
+  {
+   "id": 235,
+   "art": "01_adagio_closed"
+  },
+  {
+   "id": 243,
+   "art": "01_album_drawing"
+  },
+  {
+   "id": 251,
+   "art": "01_lemm_leaves"
+  },
+  {
+   "id": 264,
+   "art": "01_courtyard_gate"
+  },
+  {
+   "id": 283,
+   "art": "01_stranger_gate"
+  },
+  {
+   "id": 284,
+   "art": "02_porch_meeting"
+  },
+  {
+   "id": 294,
+   "art": "02_drawing_room_arrival"
+  },
+  {
+   "id": 306,
+   "art": "02_awkward_talk"
+  },
+  {
+   "id": 321,
+   "art": "02_marya_sighs"
+  },
+  {
+   "id": 331,
+   "art": "02_lavretsky_portrait"
+  },
+  {
+   "id": 333,
+   "art": "02_marfa_embraces"
+  },
+  {
+   "id": 357,
+   "art": "02_terrace_tea"
+  },
+  {
+   "id": 363,
+   "art": "02_night_two_rooms"
+  },
+  {
+   "id": 366,
+   "art": "02_ancestors"
+  },
+  {
+   "id": 367,
+   "art": "02_old_family_house"
+  },
+  {
+   "id": 368,
+   "art": "02_princess_kubensky"
+  },
+  {
+   "id": 369,
+   "art": "02_ivan_and_father"
+  },
+  {
+   "id": 374,
+   "art": "02_ivan_and_mother"
+  },
+  {
+   "id": 375,
+   "art": "02_ivan_and_malanya"
+  },
+  {
+   "id": 376,
+   "art": "02_father_fury"
+  },
+  {
+   "id": 385,
+   "art": "02_night_abduction"
+  },
+  {
+   "id": 386,
+   "art": "02_ivan_bows_pestovs"
+  },
+  {
+   "id": 387,
+   "art": "02_ivan_departs"
+  },
+  {
+   "id": 388,
+   "art": "02_london_beauty"
+  },
+  {
+   "id": 389,
+   "art": "02_pyotr_wrath"
+  },
+  {
+   "id": 394,
+   "art": "02_malanya_study"
+  },
+  {
+   "id": 398,
+   "art": "02_old_man_and_child"
+  },
+  {
+   "id": 402,
+   "art": "02_deathbed_anna"
+  },
+  {
+   "id": 407,
+   "art": "02_mezzanine_rooms"
+  },
+  {
+   "id": 408,
+   "art": "02_glafira_rules"
+  },
+  {
+   "id": 409,
+   "art": "02_return_1812"
+  },
+  {
+   "id": 410,
+   "art": "02_malanya_dying"
+  },
+  {
+   "id": 411,
+   "art": "02_funeral_malanya"
+  },
+  {
+   "id": 414,
+   "art": "02_pyotr_last_days"
+  },
+  {
+   "id": 415,
+   "art": "02_anglomaniac_return"
+  },
+  {
+   "id": 420,
+   "art": "02_ivan_reforms"
+  },
+  {
+   "id": 423,
+   "art": "02_new_household"
+  },
+  {
+   "id": 426,
+   "art": "03_emblems_book"
+  },
+  {
+   "id": 429,
+   "art": "03_childhood_room"
+  },
+  {
+   "id": 430,
+   "art": "03_spartan_boy"
+  },
+  {
+   "id": 435,
+   "art": "03_ivan_petrovich_fallen"
+  },
+  {
+   "id": 436,
+   "art": "03_blind_father"
+  },
+  {
+   "id": 438,
+   "art": "03_balcony_death"
+  },
+  {
+   "id": 441,
+   "art": "03_moscow_lodging"
+  },
+  {
+   "id": 442,
+   "art": "03_student_lavretsky"
+  },
+  {
+   "id": 443,
+   "art": "03_theatre_box"
+  },
+  {
+   "id": 444,
+   "art": "03_theatre_eyes"
+  },
+  {
+   "id": 445,
+   "art": "03_mikhalevich_praise"
+  },
+  {
+   "id": 450,
+   "art": "03_korobyin_house"
+  },
+  {
+   "id": 451,
+   "art": "03_general_ball"
+  },
+  {
+   "id": 452,
+   "art": "03_varvara_institute"
+  },
+  {
+   "id": 453,
+   "art": "03_korobyin_drawing_room"
+  },
+  {
+   "id": 456,
+   "art": "03_wedding"
+  },
+  {
+   "id": 457,
+   "art": "03_honeymoon_carriage"
+  },
+  {
+   "id": 458,
+   "art": "03_lavriki_arrival"
+  },
+  {
+   "id": 459,
+   "art": "03_honeymoon_lavriki"
+  },
+  {
+   "id": 464,
+   "art": "03_petersburg_salon"
+  },
+  {
+   "id": 465,
+   "art": "03_petersburg_study"
+  },
+  {
+   "id": 466,
+   "art": "03_paris_street"
+  },
+  {
+   "id": 467,
+   "art": "03_paris_salon"
+  },
+  {
+   "id": 468,
+   "art": "03_paris_reading"
+  },
+  {
+   "id": 474,
+   "art": "03_note_closeup"
+  },
+  {
+   "id": 476,
+   "art": "03_ernest_note_shock"
+  },
+  {
+   "id": 479,
+   "art": "03_wandering_night"
+  },
+  {
+   "id": 486,
+   "art": "03_letter_to_wife"
+  },
+  {
+   "id": 487,
+   "art": "03_italian_town"
+  },
+  {
+   "id": 488,
+   "art": "03_return_o"
+  },
+  {
+   "id": 489,
+   "art": "04_kalitin_porch_morning"
+  },
+  {
+   "id": 511,
+   "art": "04_drawing_room_marya"
+  },
+  {
+   "id": 523,
+   "art": "04_marfa_room_household"
+  },
+  {
+   "id": 524,
+   "art": "04_marfa_lavretsky_talk"
+  },
+  {
+   "id": 545,
+   "art": "04_snuffbox_tease"
+  },
+  {
+   "id": 571,
+   "art": "04_marfa_farewell"
+  },
+  {
+   "id": 576,
+   "art": "04_tarantass_steppe"
+  },
+  {
+   "id": 577,
+   "art": "04_steppe_thought_liza"
+  },
+  {
+   "id": 581,
+   "art": "04_arrival_vasilyevskoye"
+  },
+  {
+   "id": 586,
+   "art": "04_anton_greets"
+  },
+  {
+   "id": 597,
+   "art": "04_glafira_house_rooms"
+  },
+  {
+   "id": 600,
+   "art": "04_old_garden_pond"
+  },
+  {
+   "id": 601,
+   "art": "04_hen_dinner_anton"
+  },
+  {
+   "id": 604,
+   "art": "04_anton_sleeps_yard"
+  },
+  {
+   "id": 605,
+   "art": "04_window_stillness"
+  },
+  {
+   "id": 608,
+   "art": "04_swallows_river_thought"
+  },
+  {
+   "id": 623,
+   "art": "04_anton_tales"
+  },
+  {
+   "id": 630,
+   "art": "04_old_papers_almanacs"
+  },
+  {
+   "id": 639,
+   "art": "04_parents_portraits"
+  },
+  {
+   "id": 643,
+   "art": "04_anton_divorce"
+  },
+  {
+   "id": 656,
+   "art": "04_lemm_night_walk"
+  },
+  {
+   "id": 659,
+   "art": "04_lemm_second_evening"
+  },
+  {
+   "id": 660,
+   "art": "04_calash_stars"
+  },
+  {
+   "id": 694,
+   "art": "04_study_nightingale"
+  },
+  {
+   "id": 699,
+   "art": "04_lemm_bedside"
+  },
+  {
+   "id": 702,
+   "art": "04_tea_under_linden"
+  },
+  {
+   "id": 727,
+   "art": "04_dinner_invitation"
+  },
+  {
+   "id": 738,
+   "art": "05_kalitin_drawing_room"
+  },
+  {
+   "id": 763,
+   "art": "05_forgive_outburst"
+  },
+  {
+   "id": 782,
+   "art": "05_invitation"
+  },
+  {
+   "id": 798,
+   "art": "05_marfa_declines"
+  },
+  {
+   "id": 803,
+   "art": "05_mikhalevich_arrives"
+  },
+  {
+   "id": 806,
+   "art": "05_poem_reading"
+  },
+  {
+   "id": 811,
+   "art": "05_night_argument"
+  },
+  {
+   "id": 830,
+   "art": "05_voltairean"
+  },
+  {
+   "id": 847,
+   "art": "05_sluggard"
+  },
+  {
+   "id": 869,
+   "art": "05_cockcrow_dawn"
+  },
+  {
+   "id": 880,
+   "art": "05_poor_mikhalevich"
+  },
+  {
+   "id": 882,
+   "art": "05_parting_talk"
+  },
+  {
+   "id": 897,
+   "art": "05_mikhalevich_departs"
+  },
+  {
+   "id": 906,
+   "art": "05_vasilyevskoye_visit"
+  },
+  {
+   "id": 909,
+   "art": "05_fishing_pond"
+  },
+  {
+   "id": 915,
+   "art": "05_liza_raft"
+  },
+  {
+   "id": 948,
+   "art": "05_willow_talk"
+  },
+  {
+   "id": 969,
+   "art": "05_reeds_water"
+  },
+  {
+   "id": 986,
+   "art": "05_hat_on_branch"
+  },
+  {
+   "id": 1003,
+   "art": "05_night_carriage"
+  },
+  {
+   "id": 1008,
+   "art": "05_night_ride_alone"
+  },
+  {
+   "id": 1017,
+   "art": "05_night_ride_home"
+  },
+  {
+   "id": 1018,
+   "art": "05_newspaper"
+  },
+  {
+   "id": 1020,
+   "art": "05_lemm_parting"
+  },
+  {
+   "id": 1032,
+   "art": "05_panshin_charm"
+  },
+  {
+   "id": 1037,
+   "art": "05_kalitin_soiree"
+  },
+  {
+   "id": 1038,
+   "art": "05_teapot_note"
+  },
+  {
+   "id": 1052,
+   "art": "05_cards_parting"
+  },
+  {
+   "id": 1060,
+   "art": "05_sleepless_night"
+  },
+  {
+   "id": 1063,
+   "art": "06_garden_avenue_day"
+  },
+  {
+   "id": 1084,
+   "art": "06_garden_liza_reproach"
+  },
+  {
+   "id": 1097,
+   "art": "06_garden_hands_clasped"
+  },
+  {
+   "id": 1125,
+   "art": "06_garden_flowerbed_confession"
+  },
+  {
+   "id": 1157,
+   "art": "06_garden_plea"
+  },
+  {
+   "id": 1171,
+   "art": "06_garden_hands_seized"
+  },
+  {
+   "id": 1181,
+   "art": "06_lavretsky_lodging_mirror"
+  },
+  {
+   "id": 1188,
+   "art": "06_drawing_room_piquet"
+  },
+  {
+   "id": 1205,
+   "art": "06_marfa_room_cards"
+  },
+  {
+   "id": 1219,
+   "art": "06_liza_chair_edge"
+  },
+  {
+   "id": 1231,
+   "art": "06_piano_evening"
+  },
+  {
+   "id": 1262,
+   "art": "06_lavretsky_thinks_night"
+  },
+  {
+   "id": 1268,
+   "art": "06_liza_evening_parting"
+  },
+  {
+   "id": 1281,
+   "art": "06_church_mass_light"
+  },
+  {
+   "id": 1286,
+   "art": "06_church_porch_spring"
+  },
+  {
+   "id": 1287,
+   "art": "06_post_office_waiting"
+  },
+  {
+   "id": 1312,
+   "art": "06_vespers_dining_room"
+  },
+  {
+   "id": 1316,
+   "art": "06_vespers_tea_priest"
+  },
+  {
+   "id": 1317,
+   "art": "06_liza_deep_look"
+  },
+  {
+   "id": 1318,
+   "art": "06_summer_evening_debate"
+  },
+  {
+   "id": 1335,
+   "art": "06_debate_standoff"
+  },
+  {
+   "id": 1336,
+   "art": "06_panshin_vexed"
+  },
+  {
+   "id": 1351,
+   "art": "06_beside_marfa_cards"
+  },
+  {
+   "id": 1354,
+   "art": "06_nightingale_quiet_hearts"
+  },
+  {
+   "id": 1355,
+   "art": "06_night_field_gate"
+  },
+  {
+   "id": 1359,
+   "art": "06_garden_bench_midnight"
+  },
+  {
+   "id": 1364,
+   "art": "06_liza_white_doorway"
+  },
+  {
+   "id": 1376,
+   "art": "06_garden_bench_love"
+  },
+  {
+   "id": 1405,
+   "art": "06_night_street_lemm_window"
+  },
+  {
+   "id": 1419,
+   "art": "06_lemm_room_moonlight"
+  },
+  {
+   "id": 1437,
+   "art": "07_liza_childhood_house"
+  },
+  {
+   "id": 1442,
+   "art": "07_agafya_young"
+  },
+  {
+   "id": 1443,
+   "art": "07_agafya_cattleyard"
+  },
+  {
+   "id": 1444,
+   "art": "07_agafya_devout"
+  },
+  {
+   "id": 1446,
+   "art": "07_agafya_and_liza"
+  },
+  {
+   "id": 1449,
+   "art": "07_agafya_teaches_prayer"
+  },
+  {
+   "id": 1452,
+   "art": "07_liza_grown"
+  },
+  {
+   "id": 1453,
+   "art": "07_vasilyevskoye_anton"
+  },
+  {
+   "id": 1456,
+   "art": "07_drawing_room_varvara"
+  },
+  {
+   "id": 1461,
+   "art": "07_varvara_confession"
+  },
+  {
+   "id": 1469,
+   "art": "07_lavretsky_at_door"
+  },
+  {
+   "id": 1482,
+   "art": "07_ada_shown"
+  },
+  {
+   "id": 1495,
+   "art": "07_varvara_bedchamber"
+  },
+  {
+   "id": 1503,
+   "art": "07_night_streets"
+  },
+  {
+   "id": 1510,
+   "art": "07_lemm_window"
+  },
+  {
+   "id": 1515,
+   "art": "07_lemm_room"
+  },
+  {
+   "id": 1544,
+   "art": "07_lavretsky_writes_note"
+  },
+  {
+   "id": 1545,
+   "art": "07_lemm_returns"
+  },
+  {
+   "id": 1548,
+   "art": "07_study_confrontation"
+  },
+  {
+   "id": 1562,
+   "art": "07_lavriki_offer"
+  },
+  {
+   "id": 1579,
+   "art": "07_feuilleton_marked"
+  },
+  {
+   "id": 1587,
+   "art": "07_varvara_departs"
+  },
+  {
+   "id": 1590,
+   "art": "07_garden_panshin"
+  },
+  {
+   "id": 1597,
+   "art": "07_marya_dmitrievna_tears"
+  },
+  {
+   "id": 1607,
+   "art": "07_marfa_confronts_liza"
+  },
+  {
+   "id": 1622,
+   "art": "07_marfa_cap_off"
+  },
+  {
+   "id": 1640,
+   "art": "07_liza_weeps"
+  },
+  {
+   "id": 1641,
+   "art": "08_drawing_room_arrival"
+  },
+  {
+   "id": 1665,
+   "art": "08_varvara_asks_pardon"
+  },
+  {
+   "id": 1677,
+   "art": "08_mantilla_chat"
+  },
+  {
+   "id": 1700,
+   "art": "08_gedeonovsky_gossip"
+  },
+  {
+   "id": 1704,
+   "art": "08_liza_meets_varvara"
+  },
+  {
+   "id": 1730,
+   "art": "08_varvara_at_piano"
+  },
+  {
+   "id": 1759,
+   "art": "08_dinner_stone_marfa"
+  },
+  {
+   "id": 1767,
+   "art": "08_marfa_kneels_liza"
+  },
+  {
+   "id": 1768,
+   "art": "08_panshin_enters"
+  },
+  {
+   "id": 1786,
+   "art": "08_duet_at_piano"
+  },
+  {
+   "id": 1816,
+   "art": "08_salon_chatter"
+  },
+  {
+   "id": 1823,
+   "art": "08_varvara_eyes"
+  },
+  {
+   "id": 1824,
+   "art": "08_tea_evening_talk"
+  },
+  {
+   "id": 1832,
+   "art": "08_liza_returns_cold"
+  },
+  {
+   "id": 1840,
+   "art": "08_stool_at_feet"
+  },
+  {
+   "id": 1858,
+   "art": "08_panshin_understand_you"
+  },
+  {
+   "id": 1872,
+   "art": "08_carriage_night"
+  },
+  {
+   "id": 1879,
+   "art": "08_lavretsky_vasilyevskoye"
+  },
+  {
+   "id": 1886,
+   "art": "08_anton_worried_portrait"
+  },
+  {
+   "id": 1898,
+   "art": "08_lavretsky_tarantass"
+  },
+  {
+   "id": 1899,
+   "art": "08_lodgings_justine"
+  },
+  {
+   "id": 1904,
+   "art": "08_marfa_room_fuss"
+  },
+  {
+   "id": 1916,
+   "art": "08_marfa_tells_news"
+  },
+  {
+   "id": 1933,
+   "art": "08_liza_lavretsky_parting"
+  },
+  {
+   "id": 1953,
+   "art": "08_liza_hands_face"
+  },
+  {
+   "id": 1992,
+   "art": "08_marfa_found_book"
+  },
+  {
+   "id": 2003,
+   "art": "08_handkerchief"
+  },
+  {
+   "id": 2022,
+   "art": "08_marfa_honest_word"
+  },
+  {
+   "id": 2032,
+   "art": "08_back_steps"
+  },
+  {
+   "id": 2044,
+   "art": "09_marya_study"
+  },
+  {
+   "id": 2065,
+   "art": "09_marya_pleads"
+  },
+  {
+   "id": 2077,
+   "art": "09_marya_weeps"
+  },
+  {
+   "id": 2089,
+   "art": "09_behind_the_screen"
+  },
+  {
+   "id": 2098,
+   "art": "09_lavretsky_cuts_short"
+  },
+  {
+   "id": 2120,
+   "art": "09_the_bargain"
+  },
+  {
+   "id": 2145,
+   "art": "09_wife_on_her_knees"
+  },
+  {
+   "id": 2148,
+   "art": "09_church_sunday"
+  },
+  {
+   "id": 2153,
+   "art": "09_liza_in_church"
+  },
+  {
+   "id": 2154,
+   "art": "09_street_farewell"
+  },
+  {
+   "id": 2182,
+   "art": "09_lemm_meeting"
+  },
+  {
+   "id": 2191,
+   "art": "09_road_to_lavriki"
+  },
+  {
+   "id": 2192,
+   "art": "09_the_explanation"
+  },
+  {
+   "id": 2203,
+   "art": "09_lavriki_music_night"
+  },
+  {
+   "id": 2204,
+   "art": "09_lizas_room"
+  },
+  {
+   "id": 2206,
+   "art": "09_aunt_and_rose"
+  },
+  {
+   "id": 2226,
+   "art": "09_aunt_on_the_bed"
+  },
+  {
+   "id": 2246,
+   "art": "09_liza_resolve"
+  },
+  {
+   "id": 2254,
+   "art": "09_aunt_pleads"
+  },
+  {
+   "id": 2259,
+   "art": "09_petersburg_flat"
+  },
+  {
+   "id": 2261,
+   "art": "09_epilogue_panshin"
+  },
+  {
+   "id": 2262,
+   "art": "09_paris_salon"
+  },
+  {
+   "id": 2263,
+   "art": "09_epilogue_spring_house"
+  },
+  {
+   "id": 2265,
+   "art": "09_epilogue_house_young"
+  },
+  {
+   "id": 2266,
+   "art": "09_game_in_the_house"
+  },
+  {
+   "id": 2267,
+   "art": "09_lavretsky_returns"
+  },
+  {
+   "id": 2270,
+   "art": "09_old_drawing_room"
+  },
+  {
+   "id": 2283,
+   "art": "09_news_of_lemm"
+  },
+  {
+   "id": 2291,
+   "art": "09_gedeon_laughter"
+  },
+  {
+   "id": 2302,
+   "art": "09_news_of_liza"
+  },
+  {
+   "id": 2314,
+   "art": "09_garden_alley_eight_years"
+  },
+  {
+   "id": 2327,
+   "art": "09_garden_game"
+  },
+  {
+   "id": 2328,
+   "art": "09_piano_key"
+  },
+  {
+   "id": 2329,
+   "art": "09_liza_vision"
+  },
+  {
+   "id": 2330,
+   "art": "09_lavretsky_master"
+  },
+  {
+   "id": 2331,
+   "art": "09_bench_farewell"
+  },
+  {
+   "id": 2335,
+   "art": "09_tarantass_leaving"
+  },
+  {
+   "id": 2336,
+   "art": "09_convent_choir"
+  }
+ ],
+ "art_alt": {
+  "01_window_evening": "A spring evening in the provincial town of O——: Marya Dmitrievna, plump, fair and sentimental, and the sharp little Marfa Timofeevna in her white cap and jacket, knitting a woollen scarf, sit at an open drawing-room window under a sky of small rosy clouds",
+  "01_kalitin_house": "The handsome Kalitin house at the edge of town with its big garden running out into the fields, in the golden light of a spring afternoon, the young Marya Dmitrievna with her clever husband Kalitin looking out over it",
+  "01_marya_young": "The young Marya Dmitrievna, pretty, fair and sentimental, in a rose silk dress with curls, sits with a book dreaming by a window while her sharp-eyed husband Kalitin stands behind her chair, a pretty garden beyond",
+  "01_marfa_portrait": "Marfa Timofeevna, small, old and sharp in her white cap and jacket, sits upright knitting by the window, her needles flashing, her clear grey eyes fixed on the street",
+  "01_gedeon_street": "Seen from the window, the long thin figure of Gedeonovsky strides down the street like a stork in the evening light, while Marfa Timofeevna points her needles and Marya Dmitrievna hastily arranges her curls",
+  "01_gedeonovsky_visit": "In the drawing-room Gedeonovsky, tall and neat in two neckcloths, kisses Marya Dmitrievna's hand and announces with a smile the astonishing news of Lavretsky's return, while Marfa Timofeevna looks hard at him over her knitting",
+  "01_marfa_stocking": "Marfa Timofeevna rises with her knitting in her hand and tartly answers Gedeonovsky, then withdraws, while Marya Dmitrievna and Gedeonovsky watch her go",
+  "01_gedeonovsky_whisper": "Marya Dmitrievna draws her chair close to Gedeonovsky and whispers with tearful eyes about Fedya's unhappy wife, while he dabs a corner of his blue checked handkerchief to each eye in turn",
+  "01_orlando_window": "At the open window little Lenochka and Marya Dmitrievna watch with Gedeonovsky bowing behind them as hoofbeats are heard in the street outside",
+  "01_orlando_street": "Panshin, slender and dashing in the saddle, keeps the restive bay horse Orlando under the window while Marya Dmitrievna leans out and Lenochka timidly touches the horse's quivering nostrils",
+  "01_panshin_enters": "Panshin bursts into the drawing-room flourishing his little whip as the tall, black-haired nineteen-year-old Liza appears on the threshold of the other door",
+  "01_panshin_father": "Panshin's father, the gambling cavalry captain with sweet eyes and a nervous twitch, shuffles cards at a club table by candlelight and murmurs a word about his son Volodka to a great man, while the boy stands at his elbow",
+  "01_panshin_society": "Young Panshin, elegant and self-possessed, bows in a Petersburg drawing-room among great men and ladies, his smooth confident smile hiding a cold watchful brown eye",
+  "01_panshin_greets": "Panshin bows affably to all in the Kalitins' drawing-room, shaking hands with Marya Dmitrievna and Gedeonovsky while Liza and Lenochka look on",
+  "01_panshin_gedeon": "Gedeonovsky laughs his thin fawning laugh at Panshin's jest about the cards, bowing and rubbing his hands while the self-assured young Panshin lounges at ease and Marya Dmitrievna smiles",
+  "01_panshin_romance": "Panshin at the piano sings his moonlit romance with eyes lowered and voice dropping, while Marya Dmitrievna, Liza, Gedeonovsky and little Lenochka listen in admiration in the evening drawing-room",
+  "01_lemm_doorway": "Old Lemm, stooped and grim, stands in the dim hall behind the drawing-room door brushing the dust from his boots with a thick handkerchief, unhappy at the sound of the romance",
+  "01_lemm_blushes": "Lemm, crimson to his ears, throws a sidelong look at Liza as Panshin teasingly praises his cantata in bad German in the drawing-room",
+  "01_lemm_wanderer": "The boy Lemm, child of poor musicians in Saxony, plays his fiddle in a village tavern at a peasant wedding among the dancers",
+  "01_lemm_portrait": "The poor old German musician Lemm, small and stooped with an owl's clumsy movements and tiny smouldering eyes, sits alone in his little house at his table, a psalm book open before him",
+  "01_cantata_title": "The title page of Lemm's sacred cantata lies on his table in candlelight, its words ringed with careful rays, the old man's hard hand resting beside it",
+  "01_piano_sonata": "Liza, stern and almost sad, looks straight at Panshin, who sits beside her at the piano with his hands on the keys, in the dusk of the drawing-room",
+  "01_piano_hands": "Close at the piano keys: Panshin's quick white fingers run over them while Liza, grave, looks down at him with her hand on the music",
+  "01_adagio_closed": "Panshin throws up his hands, saying he cannot play today, while Liza rises and closes the piano lid in the darkening room",
+  "01_album_drawing": "Panshin at the window drawing his eternal landscape of ragged trees and jagged mountains in Liza's album, with Liza looking over his shoulder and glancing at his white hands",
+  "01_lemm_leaves": "Lemm in the doorway, sullen and bowing drily, tries to leave while Panshin bars his way with a bright smile and a hand about his waist",
+  "01_courtyard_gate": "Liza follows Lemm across the short green grass of the courtyard towards the gate, begging his forgiveness in the evening light, while the old man stands with bowed head",
+  "01_stranger_gate": "A stranger in a grey overcoat and wide straw hat enters the gate as Lemm bows politely and hurries away past him, and Liza stands waiting on the lawn",
+  "02_porch_meeting": "On a bright afternoon at the porch of the Kalitins’ house, the broad, fair-haired Lavretsky, hat in hand, looks up at the young, grave Liza on the steps as he recalls her as a child, she blushing and surprised",
+  "02_drawing_room_arrival": "In the Kalitins’ provincial drawing-room, plump Marya Dmitrievna rises pale and fluttering to greet her cousin Lavretsky with outstretched hand, while the sleek Panshin and the sly little Gedeonovsky look on from their chairs",
+  "02_awkward_talk": "The company seated in the drawing-room in an awkward conversation, Marya Dmitrievna sitting forward and asking after Lavretsky’s plans, Lavretsky answering stiffly, Panshin smoothly leaning in to rescue the talk and Gedeonovsky watching from his corner",
+  "02_marya_sighs": "Close by the window, Marya Dmitrievna sinks back in her armchair, sighing and shaking her head with a pitying look at Lavretsky, who turns to her with knitted brows and asks sharply whether she is well",
+  "02_lavretsky_portrait": "Lavretsky standing in the window light, a broad, red-cheeked, fair-haired man built like an oak, his large forehead and fixed blue eyes thoughtful and weary, while Panshin in the background expounds on sugar-refining",
+  "02_marfa_embraces": "The old, sharp-eyed Marfa Timofeevna bursts in through the half-open door and clasps the seated Lavretsky in her arms, holding his face between her hands, while Panshin bows stiffly at her side",
+  "02_terrace_tea": "Evening light on the terrace as Marfa Timofeevna leads Lavretsky out by the arm to tea, the samovar waiting on the table, while little Gedeonovsky slips away unnoticed through the drawing-room door",
+  "02_night_two_rooms": "Night in the Kalitin house: below, on the drawing-room threshold, Panshin holds Liza’s hand as she stands with lowered eyes and blushing face; above, by the red glow of an icon lamp, Lavretsky sits with his face in his hands while old Marfa Timofeevna silently strokes his hair",
+  "02_ancestors": "Two dark old family portraits in gilt frames in the Lavretsky hall: the huge, swarthy, beardless Andrei with his drowsy eyes and, beside him, his hawk-nosed gipsy wife; below them the young Pyotr Andreich with his hounds",
+  "02_old_family_house": "A sprawling, warm, untidy old steppe manor crowded with sponging hangers-on, with the stout, loud Pyotr Andreich in the doorway and his meek powdered wife Anna Pavlovna at the card table, hiding her winnings from him",
+  "02_princess_kubensky": "In a faded rococo room, old Princess Kubensky, rouged and perfumed, lies dying on a crooked silk sofa among lapdogs and a parrot with a snuff-box in her hands, while her swindling French husband Monsieur Courtin slips out of the door with a bag of her money",
+  "02_ivan_and_father": "At the long table of the steppe manor the stout Pyotr Andreich shouts and thumps while a drunken hanger-on drinks, and the fastidious young Ivan Petrovich in a dress-coat and frill sits apart with his flute, looking away in disgust",
+  "02_ivan_and_mother": "In Anna Pavlovna’s low-ceilinged rooms the young Ivan Petrovich sits eating preserves beside his powdered, gentle mother, while the hunchbacked Glafira, with her wide stern eyes, glares at them from the doorway",
+  "02_ivan_and_malanya": "In the dusk of a manor passage the young Ivan Petrovich meets the pretty, shy maid Malanya with her gentle eyes, who lowers her face and quiet smile as she carries a tray, a candle between them",
+  "02_father_fury": "In the great hall Pyotr Andreich in a squirrel-fur jacket and bare feet rushes with his fists at Ivan Petrovich, dandyish in a new blue English coat, tasselled boots and tight buckskin breeches, while Anna Pavlovna covers her face with her hands",
+  "02_night_abduction": "On a moonlit night road Ivan Petrovich on horseback seizes the terrified Malanya from a peasant cart, the cart driver reeling back, to carry her off to be married",
+  "02_ivan_bows_pestovs": "In the Pestovs’ plain country room the young Ivan Petrovich weeps and bows down with his forehead to the floor before Dmitry Pestov and his sister Marfa Timofeevna, who look on with compassion, asking them to shelter his wife",
+  "02_ivan_departs": "Ivan Petrovich, a young man in a travelling coat with a Lépine watch at his waist, stands on the deck of an English sailing ship pulling out to sea, his face lit with proud, careless triumph as the Russian shore recedes",
+  "02_london_beauty": "In a London lodging at night Ivan Petrovich, in evening dress, holds Pestov’s letter about his son’s birth half-read in one hand while a bold dark-eyed beauty draws his attention and a card table gleams behind them",
+  "02_pyotr_wrath": "In his study at Pokrovskoye the gruff, grey Pyotr Andreich thumps his crutch and sends his son’s name away while his meek wife Anna Pavlovna crosses herself on the sly behind him",
+  "02_malanya_study": "In the old Lavretsky’s study, the trembling young Malanya Sergeyevna, half dead with fear, bends to kiss the hand of the gruff, grey Pyotr Andreich, while a nurse behind her carries the baby Fedya and Marfa Timofeevna stands by",
+  "02_old_man_and_child": "The rough old Pyotr Andreich bends tenderly over the smiling infant Fedya, who stretches out his pale little hands to him, Malanya Sergeyevna standing by in tears",
+  "02_deathbed_anna": "In a dim bedroom, the wasted Anna Pavlovna on her deathbed blesses little Fedya and embraces the kneeling Malanya Sergeyevna, while her husband Pyotr Andreich stands grimly at the foot of the bed",
+  "02_mezzanine_rooms": "In the two rooms of the mezzanine given to her Malanya Sergeyevna sits timidly among her two maids and a little Cossack page, while Marfa Timofeevna takes leave of her at the door",
+  "02_glafira_rules": "In a gloomy room of the house, the stern, hunchbacked Glafira holds the key to the sugar cupboard and the little boy Fedya at her side, while the pale, frightened Malanya Sergeyevna looks on from the doorway, her hands folded",
+  "02_return_1812": "In the front hall in the year twelve the old Pyotr Andreich and his son Ivan Petrovich embrace after six years, Malanya Sergeyevna and the boy Fedya at one side with Glafira, a militia drum and soldiers glimpsed at the open door",
+  "02_malanya_dying": "In a dim bedroom the fading Malanya Sergeyevna, unable to speak, presses her lips to the hand of the stern Glafira and entrusts her son Fedya to her, while two maids weep at the foot of the bed",
+  "02_funeral_malanya": "On a grey autumn day at the cemetery old Pyotr Andreich bows to the open grave of Malanya Sergeyevna and throws in a handful of earth with tears on his face, a priest, Glafira, her maids and the boy Fedya around the grave",
+  "02_pyotr_last_days": "In a Moscow room, by the window, the old Pyotr Andreich sits dying in his armchair under a rug while Glafira reads out his will and the twelve-year-old Fedya waits in black at the door",
+  "02_anglomaniac_return": "Ivan Petrovich, newly returned from abroad, cropped and starched in a long pea-green frock-coat, sits stiffly at table over his roast beef and port, while his stern sister Glafira Petrovna stands clenching her teeth at the head of the manor’s new English-style household",
+  "02_ivan_reforms": "Ivan Petrovich with his manuscript plans in hand lectures his sister Glafira Petrovna, who stands unmoved with her keys, while at the door an old blind woman, a paralysed old woman and the decrepit major are led out with their bundles",
+  "02_new_household": "The renovated hall of the manor, with new Moscow furniture, a washstand, bells and a coat of arms inscribed In recto virtus, footmen in new liveries, an Alsatian valet leaving with his trunk and Glafira with her keys unshaken at the centre",
+  "03_emblems_book": "On a Sunday after mass in the dim old house at Lavriki, little Fedya, a pale stout boy, sits stiffly on a chair with the great book of emblems open on his knees while his stern aunt Glafira Petrovna in black watches him from a window seat",
+  "03_childhood_room": "Evening in a low, dim room at Lavriki, little Fedya sits in a corner over his book while three old maids, his aunt Glafira Petrovna, a Swedish governess and old Vasilyevna, knit silently under a single tallow candle, their shadows trembling on the wall",
+  "03_spartan_boy": "A twelve-year-old Fedya in Scotch dress, bare-legged with a cock's feather in his cap, drenched with cold water and made to run round a tall pole on a rope in the cold dawn while his stern father Ivan Petrovich watches",
+  "03_ivan_petrovich_fallen": "The winter-grey house at Lavriki after 1825, where the once proud Ivan Petrovich shrinks in a chair as the young Lavretsky looks on and old Glafira Petrovna receives peasants and stewards at the back porch",
+  "03_blind_father": "The sick, whimpering Ivan Petrovich in his armchair, his household gathered wearily around him, while the nineteen-year-old Lavretsky stands by, worn out, in a lamp-lit room",
+  "03_balcony_death": "On a bright May morning Ivan Petrovich dies in his chair on the balcony in the sun, Glafira Petrovna frozen with the cup of broth in her hand, the young Lavretsky leaning on the railing looking out at the green blossoming garden",
+  "03_moscow_lodging": "Moscow, a rented room at night where the young Lavretsky, big and red-cheeked, sits alone at a table piled with books under a lamp, a heavy man shut up in himself, with his pen idle",
+  "03_student_lavretsky": "Moscow in winter, the big red-cheeked Lavretsky in a student's uniform stepping from a broad country sledge and pair before the university, while younger students stare at him",
+  "03_theatre_box": "The Moscow theatre during Mochalov's performance, Lavretsky in the stalls staring up at a dark, pretty girl in a box of the dress circle, Varvara Pavlovna, leaning on the velvet, with her father the general, her wrinkled mother and the shaggy Mikhalevich beside her",
+  "03_theatre_eyes": "A close view of Varvara Pavlovna leaning forward in the box, her cheeks glowing, her eyes slowly turning from the stage to rest on Lavretsky, who stares up at her from below",
+  "03_mikhalevich_praise": "Next day in Mikhalevich's student room the shaggy Mikhalevich, arms flung wide, sings the praises of Varvara Pavlovna while the big Lavretsky blushes and turns away",
+  "03_korobyin_house": "A small low Moscow house in Staraya Konyushennaya with an enormous coat of arms on the roof, the retired General Korobyin with his dyed hair standing before it in his greatcoat",
+  "03_general_ball": "A Moscow drawing-room during the dancing, the heavy General Korobyin with his bald nape, tufts of dyed hair and greasy ribbon standing by the card-table, while his tearful wife Kalliopa Karlovna in tight velvet sits afraid by the wall",
+  "03_varvara_institute": "The young Varvara Pavlovna at seventeen, newly out of the Institute, in a plain dress with her monogram, calm and clever, at the Korobyins' window with a roll of music under her arm",
+  "03_korobyin_drawing_room": "In the Korobyins' shabby drawing-room Varvara Pavlovna, calm and smiling, plays a Chopin mazurka at the piano while the awestruck Lavretsky and the cheerful Mikhalevich listen, the general looking on",
+  "03_wedding": "A Moscow church at the wedding, Lavretsky in a dark frock coat and Varvara Pavlovna in white with a veil standing before the priest under a gold crown, candles around them, the general and Kalliopa Karlovna behind",
+  "03_honeymoon_carriage": "Lavretsky and his new wife in the small convenient carriage on a summer road, Varvara Pavlovna pouring coffee from a pretty travelling-case, Lavretsky gazing at her, drunk with happiness",
+  "03_lavriki_arrival": "Midsummer at Lavriki, Varvara Pavlovna in a light travelling dress on the steps of the dark old house looking coolly at the antiquated servants while Lavretsky helps her down and old Marfa Timofeevna comes to greet them",
+  "03_honeymoon_lavriki": "A summer evening at Lavriki, the gaunt old house, Glafira Petrovna flinging a bunch of keys on the study table before Lavretsky while the graceful Varvara Pavlovna stands calm by the window",
+  "03_petersburg_salon": "A bright Petersburg drawing-room evening with Varvara Pavlovna, the centre of a crowd of young guests, dancing and music",
+  "03_petersburg_study": "The quiet snug study in Petersburg where Lavretsky bends over his dictionary and notebooks at the writing-table, a lamp lit, while the music and laughter of the salon come faintly through the door",
+  "03_paris_street": "A fashionable Paris street in the 1830s, Varvara Pavlovna in a shawl with her parasol and gloves crossing the pavement like a true Parisienne, Lavretsky following a step behind in his frock coat",
+  "03_paris_salon": "Varvara Pavlovna waltzing in her fashionable Paris salon in 1836 amid smiling Frenchmen with white teeth, the unprepossessing M. Jules in the corner scribbling notes",
+  "03_paris_reading": "In the Paris apartment at evening Lavretsky sits at a table with newspapers and a book on irrigation while Varvara Pavlovna in a cloak and hat, ready for the theatre, stands in the doorway",
+  "03_note_closeup": "A close view of Lavretsky's big hands holding the small folded note, his white face above it, the room swimming around him",
+  "03_ernest_note_shock": "In the same Paris room Lavretsky clutches the fatal note staring at the floor while Varvara Pavlovna in hat and shawl hurries in from her walk",
+  "03_wandering_night": "A night road outside Paris, Lavretsky wandering alone with his hands clasped, then at dawn sitting numb at the window of a wretched suburban inn",
+  "03_letter_to_wife": "Lavretsky at a plain table in a bare inn room, writing his cold farewell letter to his wife by a single candle at night",
+  "03_italian_town": "A small sunlit Italian town where Lavretsky, bearded and grave, sits alone with a newspaper in his hand, trying not to read of his wife",
+  "03_return_o": "Lavretsky, calmer and older, in a travelling carriage on the road to the town of O——, the Russian fields before him in the evening light",
+  "04_kalitin_porch_morning": "On the porch steps of the Kalitins’ house on a bright Sunday morning, Liza in bonnet and gloves coming out to go to mass while Lavretsky stands below and asks her to pray for him, little Lenochka and a maid in the doorway behind her",
+  "04_drawing_room_marya": "In the Kalitins’ stuffy drawing-room, vain Marya Dmitrievna in her armchair holding a scent bottle and chattering about Panshin, while big Lavretsky stands turning his hat in his hands and gazing at her coldly",
+  "04_marfa_room_household": "In Marfa Timofeevna’s cosy little room, the old maid at her tea-table surrounded by her household: the bullfinch in its cage, the timid little dog Roska, the cross cat Matros, dark-eyed girl Shurochka peeping from a corner, and soft-faced Nastasya Karpovna in her white cap",
+  "04_marfa_lavretsky_talk": "Close pair in Marfa Timofeevna’s room: the old maid in her armchair leaning toward big Lavretsky on his low stool, the two of them talking frankly about Liza and Panshin while Nastasya Karpovna knits behind",
+  "04_snuffbox_tease": "In Marfa Timofeevna’s room, Marfa laughing and teasing blushing Nastasya Karpovna over the snuffbox with the hussar on its lid, while Lavretsky sits on a low stool smiling and Shurochka snorts with laughter at the door",
+  "04_marfa_farewell": "In the doorway of her room, Marfa Timofeevna pressing a rouble into Lavretsky’s hand and embracing him, giving her blunt farewell and her order to pray at his mother’s and grandmother’s graves",
+  "04_tarantass_steppe": "A tarantass rolling along a soft country road under a pale sky of dark little clouds and dusty haze, Lavretsky half-reclining with arms folded, gazing out at fields, willows and rooks, lost in memories",
+  "04_steppe_thought_liza": "A close view of Lavretsky’s thoughtful face against the hazy steppe sky, and in the clouds beside him the faint image of Liza in her bonnet, as he thinks of a new being just entering life",
+  "04_arrival_vasilyevskoye": "The tarantass turning in at the gates of the old manor-house of Vasilyevskoye, with its closed shutters, crooked porch and yard overgrown with nettles, the driver pulling up the horses at midday",
+  "04_anton_greets": "In the nettle-grown yard before the porch, white-headed old Anton in his nankeen coat, bowing low and kissing the hand of Lavretsky, who has just stepped down from the tarantass",
+  "04_glafira_house_rooms": "Lavretsky walking through Glafira Petrovna’s old rooms in the afternoon, past the sagging little grey sofas, the stern portrait of his great-grandfather with a wreath of immortelles, the narrow bed and the icon, with old Anton and the stooped hen-woman Apraksey following",
+  "04_old_garden_pond": "Lavretsky walking through the overgrown old garden of enormous clipped lime-trees, burdocks and raspberry bushes, down toward the small bright pond fringed with tall reddish reeds, with the poultry-woman Apraksey in her kerchief watching from the path",
+  "04_hen_dinner_anton": "At the table in the old house, Lavretsky eating the tough boiled hen and drinking tea from the big card-pictured cup while old Anton stands behind his chair with his right fist wrapped in a napkin",
+  "04_anton_sleeps_yard": "A quiet May night in the master’s yard, old Anton curled asleep bareheaded on the ground by the granary board with his stick beside him, the dark old house with one dim window behind, where Lavretsky lies in a bed in the dining-room",
+  "04_window_stillness": "Lavretsky sitting motionless at the open window of the old house in a drowsy summer afternoon, listening to the village stillness, with a bumble-bee at the ceiling and swallows skimming silently over the nettles outside",
+  "04_swallows_river_thought": "Close view of Lavretsky at the open window of the old house, chin on his hand, thinking he is at the bottom of the river, while swallows skim over the nettles and clouds float slowly across the tranquil blue sky",
+  "04_anton_tales": "In the evening room at Vasilyevskoye, Lavretsky smoking his pipe at the window with a cup of cold tea while old Anton stands by the door with his hands behind his back, telling tales of the olden days by candle-light",
+  "04_old_papers_almanacs": "A table in the old house with grandfather Pyotr Andreich’s small notebook open, old almanacs, dream-books and the book of Symbols and Emblems, Lavretsky leafing through them, and Glafira Petrovna’s holiday cap and yellow dress hanging nearby",
+  "04_parents_portraits": "Lavretsky at the dressing-table holding the two small pastel portraits found in a black-ribboned packet, his father in youth and his pale mother with a white rose, while old Anton stands behind telling of his great-grandfather",
+  "04_anton_divorce": "Close by the candle in the evening room, Lavretsky seated and telling old Anton that he has been divorced from his wife, while the old man stands before him with bowed head and his hat in his hands, sorrowful",
+  "04_lemm_night_walk": "A warm spring night in the town of O——, Lavretsky and old Lemm leaving the Kalitins’ house together under the stars, Lemm stooped and bewildered, then the two of them driving in a calash through the fresh countryside",
+  "04_lemm_second_evening": "At the Kalitins’ drawing-room in the evening, Panshin mimicking the landowners with lively gestures while Lavretsky laughs and old Lemm sits silent and sullen in his corner, stirring softly like a spider",
+  "04_calash_stars": "A calash rolling through the warm starlit night over a quiet road, little Lemm huddled in his corner with his hat pushed back, whispering to the pure stars, while Lavretsky sits listening beside him",
+  "04_study_nightingale": "Lavretsky alone in his study at dawn, sitting before the open window while a nightingale sings in the pale garden, thinking tenderly of Liza as the stars begin to fade",
+  "04_lemm_bedside": "Old Lemm sitting on the edge of his hard narrow bed in a small bare room at grey dawn, a music-book open on his knees, waiting for a melody that never comes",
+  "04_tea_under_linden": "Lavretsky and Lemm drinking tea at a little table under an ancient lime-tree in the morning garden, Lemm on his feet and pacing in agitation as he declares that Liza cannot love Panshin",
+  "04_dinner_invitation": "At the dining table of the old house, Lavretsky speaking kindly across to Lemm, who bows his head over his plate and answers in a whisper, an almost childlike smile on his old face",
+  "05_kalitin_drawing_room": "In the Kalitins' drawing-room on a bright spring day, with lilac in a vase, Lavretsky stands before Liza, who sits on the sofa with lowered eyes and trembling hands as she asks why he left his wife",
+  "05_forgive_outburst": "Lavretsky, tall and angry, raises his fist and bursts out against forgiving his wife, while Liza stands pale and trembling before him",
+  "05_invitation": "Marya Dmitrievna, languid on the sofa, lets Lavretsky bend and kiss both her hands as he invites them to Vasilyevskoye, while Liza stands by the door flushed with a shy smile",
+  "05_marfa_declines": "Old Marfa Timofeevna sits in her armchair with the cat in her lap and refuses the journey while Marya Dmitrievna stands before her",
+  "05_mikhalevich_arrives": "In the drawing-room at Vasilyevskoye, tall thin shabby Mikhalevich with grey whiskers embraces big Lavretsky, pipe in hand, beside a steaming samovar",
+  "05_poem_reading": "By lamplight in the evening, Mikhalevich stands with a sheet in his hand and reads his poem aloud while Lavretsky sits listening",
+  "05_night_argument": "Late at night by candlelight in a haze of pipe smoke, Mikhalevich flings out his long arms and shouts while Lavretsky sits gloomy at the table and poor old Lemm listens fearfully behind a door",
+  "05_voltairean": "An hour later, with the candles burning low and the clock past two, Mikhalevich thunders and points at Lavretsky, who stands with fists clenched among the smoke",
+  "05_sluggard": "At three in the morning, Lavretsky sprawls on the sofa among books while Mikhalevich towers over him pointing and calling him a well-read sluggard",
+  "05_cockcrow_dawn": "In the grey hour before dawn, the two hoarse friends sit exhausted either side of the guttering candle, Mikhalevich laughing as he stuffs his pipe into his pouch, while a cock crows outside the window",
+  "05_poor_mikhalevich": "At the table Mikhalevich in a worn coat tears at his meat with his hands, Lavretsky watching him with pity, and Lemm peering frightened from the doorway",
+  "05_parting_talk": "On the garden alley in the morning, Mikhalevich raises his arm to prophesy Lavretsky's ruin while Lavretsky listens, the tarantass waiting at the end of the road",
+  "05_mikhalevich_departs": "Mikhalevich in his rusty Spanish cloak stands balanced in the tarantass, flinging out his arm, while Lavretsky watches from the steps of the house",
+  "05_vasilyevskoye_visit": "At Vasilyevskoye, languid Marya Dmitrievna in the old rooms receives tea from old Anton in white gloves, while Lemm in a tobacco-coloured tailcoat shyly watches Liza play his romance at the piano",
+  "05_fishing_pond": "On a summer evening at the pond, Marya Dmitrievna sits in an armchair in the shade while old Anton baits her hook and Lenochka and Shurochka cry out over their catch",
+  "05_liza_raft": "Liza in a white dress with a white ribbon stands on a little raft holding a bending rod, while Lavretsky sits on a leaning willow trunk among red reeds",
+  "05_willow_talk": "Close by the water, Lavretsky on the willow trunk gazes up with a half-sad, half-mocking look at Liza, who stands in white with a faint smile, under the lime-tree's shade",
+  "05_reeds_water": "A quiet close view of the still pond in soft light with two floats drifted right up to the bank among tall red reeds and the corner of Liza's raft, while their soft talk goes on unseen",
+  "05_hat_on_branch": "Liza's straw hat with its crumpled ribbons hangs on a lime branch while Lavretsky on the willow gazes at it tenderly and Liza goes to her mother",
+  "05_night_carriage": "By rising moonlight a carriage rolls along the road with Marya Dmitrievna and the girls asleep and Liza leaning forward at the window, while Lavretsky rides beside it with his hand on the door",
+  "05_night_ride_alone": "Lavretsky riding alone at a walk along a field road on a warm moonless starry night, the bright haze rising over the fields and the quails calling, his head bowed in thought of Liza",
+  "05_night_ride_home": "Lavretsky stands by his horse at the steps of his house under a warm starry night over silent hills, his face lit with a grateful smile",
+  "05_newspaper": "In his bedroom by candlelight, rain streaming at the window, Lavretsky sits half out of bed with a French newspaper in his hands, stunned by the news",
+  "05_lemm_parting": "Before Lemm's little house in the town, Lemm clutches his portmanteau to his chest and turns away stiffly, while Lavretsky sits in the carriage",
+  "05_panshin_charm": "In the Kalitins’ drawing-room, Panshin leaning forward in graceful talk with a smiling, polite face while Lavretsky sits coldly listening",
+  "05_kalitin_soiree": "The crowded, noisy Kalitin rooms in the evening, Marya Dmitrievna with Gedeonovsky and the guests, Belenitsyna moving on her chair with her lorgnette, Liza sitting quietly, and Marfa Timofeevna at the card-table",
+  "05_teapot_note": "By the samovar in the hall, Liza pours tea and looks up at Lavretsky bending over the table as he hands her the pencil-marked newspaper, Panshin appearing at the door behind",
+  "05_cards_parting": "Marfa Timofeevna with her cap-ribbons loose, red-faced, scolds blinking Gedeonovsky over the cards, while Liza sits in a corner and exchanges an uneasy look with Lavretsky",
+  "05_sleepless_night": "Alone in his lodging in the dead of night, Lavretsky sits by a guttering candle, head bowed, looking into his own life",
+  "06_garden_avenue_day": "A sunny garden avenue beside a flower-bed, Liza, pale and calm in a light summer dress, holding out a folded journal to Lavretsky, a big, grave man in a dark coat, while little Lenochka and Shurochka run among the flowers behind them",
+  "06_garden_liza_reproach": "Close on Liza and Lavretsky at a bend of the avenue, she gently reproaching him with grave, troubled eyes, he listening with head bowed, the lilac and a sunlit lawn behind",
+  "06_garden_hands_clasped": "Lavretsky seizes Liza's hand on the garden path in sudden feeling while she looks at him with sad, steady eyes, the green avenue behind them",
+  "06_garden_flowerbed_confession": "By the flower-bed Liza stands with clasped hands and lowered eyes, looking gravely at Lavretsky who has followed her, the two children playing at a distance",
+  "06_garden_plea": "Lavretsky stands close before Liza in the green avenue, speaking with passion, one hand lifted, while she listens pale and still, her eyes on his face",
+  "06_garden_hands_seized": "Lavretsky seizes both of Liza's hands, she pale and half frightened but attentive, while little Lenochka and Shurochka stand beside her skirts staring up in dumb amazement",
+  "06_lavretsky_lodging_mirror": "Lavretsky alone in his plain lodging at the end of the day, pausing before a mirror to glance at his own troubled face, shrugging his shoulders",
+  "06_drawing_room_piquet": "In the Kalitins' lamplit drawing-room Marya Dmitrievna and the sleek Panshin sit at a card table playing piquet, Panshin stern and dignified with his cards, while Lavretsky looks on from beside them",
+  "06_marfa_room_cards": "In Marfa Timofeevna's upstairs room the stout old lady and gentle Nastasya Karpovna play cards by a lamp, the little dog Roska barking, while Lavretsky stands in the doorway and Liza comes in blushing",
+  "06_liza_chair_edge": "Upstairs in Marfa Timofeevna's room Liza sits on the edge of a chair, eyes raised to Lavretsky, ashamed and shy, while Marfa Timofeevna by the lamp comes kindly to her aid",
+  "06_piano_evening": "Liza sits at the pianoforte in the drawing-room, glancing up at Lavretsky who watches her with a strange, shining face, while behind them Marya Dmitrievna smiles on Panshin over the card table",
+  "06_lavretsky_thinks_night": "Lavretsky sits by his window at night, his chin on his hand, thinking of Liza with a heavy, tender, doubtful look",
+  "06_liza_evening_parting": "In the Kalitins' drawing-room in the evening Liza stands before Lavretsky, pensive and troubled, holding out the tips of her fingers in farewell",
+  "06_church_mass_light": "Inside a village church on a Sunday morning, long slanting rays from the windows fall on the praying people, Liza in a light bonnet bowing her head devoutly while Lavretsky stands behind her, moved and humble",
+  "06_church_porch_spring": "On the church porch in bright spring sunshine Liza greets Lavretsky with a cheerful grave smile, her hat ribbons stirring in the breeze, little Lenochka beside her, beggars and women in coloured kerchiefs in the churchyard",
+  "06_post_office_waiting": "Lavretsky in the provincial post-office, anxiously breaking open letters and journals one by one, looking for news that does not come",
+  "06_vespers_dining_room": "In the Kalitins' dining-room a square table with small gilt icons and two wax candles, a bald priest in vestments and a cantor beginning vespers, the ladies kneeling and Liza praying motionless, while Lavretsky stands in a corner",
+  "06_vespers_tea_priest": "After vespers the portly bald priest sits drinking tea in the drawing-room with the ladies, wiping his head, while Liza sits cold and aloof and Lavretsky looks on, perplexed",
+  "06_liza_deep_look": "Lavretsky in the drawing-room turns in the middle of Gedeonovsky's talk and meets Liza's deep, questioning, enigmatic look across the room",
+  "06_summer_evening_debate": "A warm summer evening in the Kalitins' drawing-room with all windows open on the garden, Panshin pacing and declaiming, Lavretsky rising to answer him, Marya Dmitrievna listening admiringly, Liza silent by the window, and the first stars over the lime trees",
+  "06_debate_standoff": "In the Kalitin drawing-room at dusk, Lavretsky rising calmly to answer the animated Panshin, the two men face to face, while Liza sits quietly by the open window and Marya Dmitrievna dozes in her armchair",
+  "06_panshin_vexed": "Panshin, vexed, stands facing Lavretsky in the open-windowed drawing-room and asks what he means to do, while Marya Dmitrievna sits fluttering beside the card table and Liza watches from the window",
+  "06_beside_marfa_cards": "While Panshin tears open a new pack, Liza and Lavretsky sit together beside Marfa Timofeevna at her card table, she patting his cheek slyly, the open window full of the dusk and the nightingale's song",
+  "06_nightingale_quiet_hearts": "Liza and Lavretsky sit side by side near Marfa Timofeevna's card game, not speaking, their faces glowing with secret happiness in the candlelight while a nightingale sings at the open window",
+  "06_night_field_gate": "A warm starlit night, Lavretsky wandering alone through dewy grass in a field along a narrow path to a long fence and a small gate that opens at his touch",
+  "06_garden_bench_midnight": "In the Kalitins' dark garden at midnight Lavretsky sits on a wooden bench in the shadow of a hazel bush, gazing at the dark house where a candle glows in Liza's window and a red icon-lamp in Marfa Timofeevna's",
+  "06_liza_white_doorway": "Liza in a white dress with her loosened plaits on her shoulders stands holding a candle on the threshold of the open balcony door, pale and slender in the night, while Lavretsky steps out of the shadow of the lime avenue",
+  "06_garden_bench_love": "On the garden bench in the starlight Lavretsky kneels before Liza, who covers her face with her hands, weeping, and then rests her head on his shoulder as he touches her pale lips",
+  "06_night_street_lemm_window": "Lavretsky in a dark sleeping street at night looking up at the two lit windows of a small house, where old Lemm in a dressing-gown, open-chested and dishevelled, leans out",
+  "06_lemm_room_moonlight": "In Lemm's poor little room by the light of the rising moon the old German plays the pianoforte proudly, his head raised, while Lavretsky stands pale with rapture and then embraces him as the old man weeps like a child",
+  "07_liza_childhood_house": "In the Kalitins' town house, tiny shrivelled Mademoiselle Moreau dozes over her cards while a serious little Liza sits near the window and Marya Dmitrievna strokes her head for the guests, a dim, prosperous provincial parlour",
+  "07_agafya_young": "A beautiful, bold young peasant woman, Agafya, in silk and velvet with white hands behind muslin sleeves, pours tea from a gleaming samovar in the old squire's house, summer light through the windows",
+  "07_agafya_cattleyard": "On a hot summer day Agafya, humble and neat in a plain peasant dress, bows with a bowl of cold cream before the old lady of the house, who has driven out to the cattle-yard in her carriage, a barn and a cow behind",
+  "07_agafya_devout": "Agafya in a plain dark dress and kerchief stands in prayer before an icon in the faded light of the old house, quietly devout after her disgrace, a candle burning and the lady's old cap lying folded beside her",
+  "07_agafya_and_liza": "Old Agafya in black with a dark kerchief, her waxen face still beautiful, sits upright knitting while little Liza on a small stool looks up at her with grave light eyes, lamplight, an icon in the corner, evening",
+  "07_agafya_teaches_prayer": "At grey dawn in the nursery, Agafya in black with her dark kerchief kneeling beside little Liza before the icon, teaching her to pray",
+  "07_liza_grown": "Nineteen-year-old Liza at the church door at dawn, in a plain dress, her face lit by a quiet joy, in a pale morning light",
+  "07_vasilyevskoye_anton": "Lavretsky and old Anton talk on the porch of the faded manor of Vasilyevskoye at dusk, the old servant bent and sad, the garden darkening",
+  "07_drawing_room_varvara": "In a lamplit drawing-room Varvara Pavlovna in black silk with flounces kneels at the feet of Lavretsky, who stands pale against the wall, trunks piled in the hall behind",
+  "07_varvara_confession": "Varvara Pavlovna sits on the very edge of an armchair, wringing her beautiful hands and weeping, while Lavretsky stands stunned against the wall, the lamp throwing a gold circle between them",
+  "07_lavretsky_at_door": "Lavretsky turns heavily toward the door with his hand on the frame while Varvara Pavlovna, half risen from her chair, stretches out a hand after him in despair",
+  "07_ada_shown": "Varvara Pavlovna holds little curly-haired Ada in her arms before Lavretsky, who turns away in disgust, the child sleepy and smiling in the candlelight",
+  "07_varvara_bedchamber": "Varvara Pavlovna in her bedchamber, the French maid Justine unlacing her corset by the lamp, the mistress cool and composed",
+  "07_night_streets": "Lavretsky walks alone through the empty streets of the sleeping provincial town at night, hat low, his face stricken",
+  "07_lemm_window": "Old Lemm in a nightcap leans out of his window looking down at the exhausted Lavretsky in the grey hour before morning",
+  "07_lemm_room": "In Lemm's poor room Lavretsky sits on a chair laughing bitterly, Lemm stands before him in a motley dressing-gown, a candle between them",
+  "07_lavretsky_writes_note": "By a guttering candle Lavretsky writes his two lines to Liza at the little table while old Lemm lies on his bed behind him, coughing and sipping his decoction",
+  "07_lemm_returns": "In the morning light Lavretsky lies on the narrow sofa while Lemm in his hat holds out a scrap of paper with Liza's pencilled words, the cook's wretched coffee cooling on the table",
+  "07_study_confrontation": "In the study Lavretsky paces and Varvara Pavlovna in a grey Parisian dress sits modestly with folded hands, pretending to be on the point of fainting, morning light",
+  "07_lavriki_offer": "Lavretsky at the study door, buttoned to the chin, makes his offer while Varvara Pavlovna rises with an embroidered handkerchief at her face, bowing humbly",
+  "07_feuilleton_marked": "Varvara Pavlovna, lovely and self-abased in her grey dress, indicates with one hand the pencil-marked journal on the table while Lavretsky, grim, looks down at it",
+  "07_varvara_departs": "Varvara Pavlovna in a straw hat with a black veil steps into a hired carriage to drive to the Kalitins', while little Ada waves with Justine",
+  "07_garden_panshin": "In the Kalitin garden Liza stands pale before Panshin, who stands sideways with his hat pulled low, one hand pressed to his eyes, morning",
+  "07_marya_dmitrievna_tears": "Marya Dmitrievna in tears on her sofa, handkerchief at her face, lamenting to Liza who stands silent beside her",
+  "07_marfa_confronts_liza": "Marfa Timofeevna, pale, her cap askew, confronts Liza in the girl's small bedroom, a glass of water in Liza's trembling hand",
+  "07_marfa_cap_off": "Marfa Timofeevna snatches off her cap in outrage, her arms flung up, while Liza stands very straight and pale before her in the small room",
+  "07_liza_weeps": "Liza sits weeping in the corner of her room, her face wet but resolute, a soft grey light at the window",
+  "08_drawing_room_arrival": "Marya Dmitrievna in her armchair in the Kalitins' drawing-room on a summer afternoon, as the lovely Varvara Pavlovna in pale-lilac gloves sinks almost to her knees and kisses her hand, the old hostess flustered and melting",
+  "08_varvara_asks_pardon": "Close on Varvara Pavlovna seated at Marya Dmitrievna's side with lowered lashes, sighing as she says Fyodor Ivanych has not forgiven her, the old hostess nodding with sympathy",
+  "08_mantilla_chat": "Varvara Pavlovna slipping her fine Paris mantilla from her shoulders for the delighted Marya Dmitrievna, the two women bent together over the silk, soft light from the tall windows",
+  "08_gedeonovsky_gossip": "Fawning old Gedeonovsky bowing and grinning before Varvara Pavlovna, who with bare white hands shows how frills and lace are worn, while Marya Dmitrievna laughs and the little Cossack page waits by the door",
+  "08_liza_meets_varvara": "Liza, pale and rigid at her embroidery frame by the window, forcing a smile as Varvara Pavlovna, sly and silken, takes her cold fingers; Marya Dmitrievna and Gedeonovsky looking on",
+  "08_varvara_at_piano": "Varvara Pavlovna at the grand piano playing a brilliant étude, her gloved-off hands flying, while Marya Dmitrievna clasps her hands and Gedeonovsky cries 'A sylph!' with his eyes raised to heaven",
+  "08_dinner_stone_marfa": "The Kalitins' dinner table by lamplight: Marfa Timofeevna sitting like stone, yellow-pale and tight-lipped, Liza calm and white, Varvara Pavlovna modestly melancholy, Gedeonovsky coughing before his lies",
+  "08_marfa_kneels_liza": "In Marfa Timofeevna's little room at night, the old woman kneeling and kissing the hands of weeping Liza, the lamp flickering before the icon, the cat Matros asleep in the armchair and Nastasya Karpovna wiping her eyes at the door",
+  "08_panshin_enters": "The drawing-room in the evening: Marya Dmitrievna dropping her cards at the card table, Varvara Pavlovna watching with a half-smile, and Panshin in black dress-coat and tall collars, buttoned to the chin, stiff and formal in the doorway",
+  "08_duet_at_piano": "Varvara Pavlovna at the piano gazing straight into Panshin's eyes, her white hands raised to her lips, as he stands beside her singing his romance with melodramatic tremor, Marya Dmitrievna delighted in the lamplight",
+  "08_salon_chatter": "Varvara Pavlovna and Panshin chatting in French, close together on a sofa, her fingertips touching his sleeve, her velvet eyes narrowed, while Marya Dmitrievna beams and Gedeonovsky hides a yawn",
+  "08_varvara_eyes": "A close pair on the sofa, Varvara Pavlovna with softly speaking eyes and a languid smile, half turned toward the attentive Panshin leaning near",
+  "08_tea_evening_talk": "The evening tea at the Kalitins’, Marya Dmitrievna at the tea-table, Panshin talking with warmth, and Varvara Pavlovna at the piano half hiding her face with a book of music",
+  "08_liza_returns_cold": "Liza, pale and resolute at the drawing-room door, meeting Varvara Pavlovna and Panshin, who has put on again his diplomatic face; the lamplit room hushed",
+  "08_stool_at_feet": "Varvara Pavlovna sitting meekly on a small stool at Marya Dmitrievna's feet, hands folded, eyes lowered, while the hostess whispers her plan of reconciliation; across the room Panshin stands awkwardly before Liza",
+  "08_panshin_understand_you": "Panshin leaning toward pale Liza in the lamplit corner of the drawing-room, murmuring that he understands her, while she looks away puzzled and wary",
+  "08_carriage_night": "Varvara Pavlovna in a carriage at night, the lamplight sliding over her laughing face and her little shoe resting on flustered Gedeonovsky's foot; then she bursts into laughter in his face at her door",
+  "08_lavretsky_vasilyevskoye": "Lavretsky, tormented, striding the fields and lanes around Vasilyevskoye in the summer day, or standing in the drawing-room under the contemptuous portrait of his great-grandfather Andrei, while old Anton hovers anxiously at the door",
+  "08_anton_worried_portrait": "Lavretsky standing in the drawing-room before the portrait of his great-grandfather, whose twisted lips seem to speak, while old Anton in the doorway anxiously watches his master",
+  "08_lavretsky_tarantass": "Lavretsky sitting motionless and upright in the tarantass, galloping horses on the dusty road to town, old Apraksey watching sadly from the porch",
+  "08_lodgings_justine": "Lavretsky's rented rooms in town: he kicks aside toys and books in a rage while Justine, the pert Parisian maid in white sleeve-frills and silk apron, tidies with mocking grace",
+  "08_marfa_room_fuss": "Marfa Timofeevna, bare-headed and flustered, hunting for her cap in her small room, while Lavretsky sits heavily on a chair and little Shurochka stands by",
+  "08_marfa_tells_news": "Marfa Timofeevna tying her cap-strings and talking sharply to Lavretsky as she tells him of Varvara Pavlovna's doings, Lavretsky sitting heavy and silent, a window of grey afternoon light behind",
+  "08_liza_lavretsky_parting": "Liza, pale with dulled eyes, at the door of Marfa Timofeevna's room, facing Lavretsky, who stands with sorrow and tenderness; the room lit by the evening sun",
+  "08_liza_hands_face": "Close pair in Marfa Timofeevna's room: Liza leaning on the back of the armchair with her hands over her face, and Lavretsky standing across from her speaking low, evening light on the wall",
+  "08_marfa_found_book": "Marfa Timofeevna coming back through the door holding up the little book she has found and planting herself between Lavretsky and Liza, who sit apart, sharp-eyed and busy",
+  "08_handkerchief": "Lavretsky stepping close to Liza, who draws back her outstretched hand and raises her handkerchief to her lips, as it slips over her knee and he catches it, while the old woman appears in the doorway",
+  "08_marfa_honest_word": "Marfa Timofeevna in her corner demanding the word of honour from Lavretsky, who stands before her taking leave, the old woman kissing him tenderly like a mother",
+  "08_back_steps": "Lavretsky leaving by the back steps toward the gate at dusk, a footman hurrying after him with the message from Marya Dmitrievna, grinning",
+  "09_marya_study": "A shuttered drawing-room study in the town of O——, afternoon, Marya Dmitrievna in a Voltaire armchair sniffing eau de Cologne beside a glass of water, tense and tearful, as Lavretsky stands stiffly before her with his hat in his hand",
+  "09_marya_pleads": "Marya Dmitrievna leaning toward Lavretsky from her armchair, hand pressed to her bosom, praising the repentant wife with sugary tears, while he sits stiffly turning his hat",
+  "09_marya_weeps": "Marya Dmitrievna pleading with tears running down her plump cheeks, one hand on her eau de Cologne, and Lavretsky sitting as on hot coals",
+  "09_behind_the_screen": "Marya Dmitrievna leading out from behind a painted screen the pale, downcast Varvara Pavlovna while Lavretsky recoils in anger, in the same study",
+  "09_lavretsky_cuts_short": "Lavretsky, grim and upright, cutting Marya Dmitrievna short and turning on Varvara Pavlovna, who stands with lowered eyes and clasped hands",
+  "09_the_bargain": "Lavretsky, grim and upright, laying down his terms to the two women, Marya Dmitrievna still dabbing at her dry eyes and Varvara Pavlovna with lowered lids and a hidden glint of triumph",
+  "09_wife_on_her_knees": "Varvara Pavlovna kneeling and hiding her secretly smiling face in the lap of Marya Dmitrievna, who weeps again, in the lamplit study after Lavretsky has gone",
+  "09_church_sunday": "A town church at early mass, candle-lit and almost empty, Lavretsky standing near the door beside a kneeling old woman in a hooded cloak and a grieving bearded peasant, while Liza stands hidden in a corner by the choir",
+  "09_liza_in_church": "Seen over Lavretsky’s shoulder from near the pillar, Liza standing motionless in the front of the candle-lit church, her face hidden, a maid beside her, the priest at the altar beyond",
+  "09_street_farewell": "A bright Sunday-morning street, Liza in a veil walking swiftly with a maid while Lavretsky walks beside her bareheaded, pleading, the two parting for ever",
+  "09_lemm_meeting": "Lavretsky and old Lemm meeting in a quiet street, Lemm with his hat pulled over his nose, both heavy with silence before turning opposite ways",
+  "09_road_to_lavriki": "A country road in summer, a carriage with little Ada pressed to the window beside Justine and Varvara Pavlovna laughing, and Lavretsky following behind in a tarantass, rooks flying over the fields",
+  "09_the_explanation": "Varvara Pavlovna in travelling dress speaking smoothly to Lavretsky, who stands apart by a window with a closed face and bows low to her",
+  "09_lavriki_music_night": "The lofty rooms of the Lavriki house at night with the windows open, Varvara Pavlovna at the piano singing and Panshin leaning over her with a smile, candles burning",
+  "09_lizas_room": "Liza's small white room under the roof, flowers at the windows, a crucifix on the wall, Liza kneeling before it with her head on her clasped hands, tears shining",
+  "09_aunt_and_rose": "Marfa Timofeevna bending over a pot with a young rose-bush in Liza's room while Liza stands beside her looking thoughtfully at her aunt, afternoon light at the window",
+  "09_aunt_on_the_bed": "Marfa Timofeevna with her cap thrown off sitting on Liza's white bed holding her niece close, both in tears, as Liza confesses she will go into a convent",
+  "09_liza_resolve": "Liza standing with burning cheeks before her aunt in the little white room, speaking her decision with quiet fire, the old woman gazing up at her in horror",
+  "09_aunt_pleads": "Marfa Timofeevna weeping and clutching Liza's hands, begging her to live a little first, Liza kissing away her tears but unmoved",
+  "09_petersburg_flat": "A small pretty Petersburg flat in the first cold of autumn, Varvara Pavlovna elegant in a chair and Panshin bowed in devotion at her side",
+  "09_epilogue_panshin": "Panshin grown yellow and a little bent, a cross at his neck, at his desk in a government office with a pile of papers, while stout Mikhalevich looks in at the door among his pupils",
+  "09_paris_salon": "Varvara Pavlovna, older and stouter but still elegant, in her Paris salon with pale thin Ada and the huge moustached Ukrainian Zakurdalo-Skubyrnikov dozing at her side",
+  "09_epilogue_spring_house": "The Kalitins' newly whitewashed house in the town of O—— at sunset in spring, windows open, laughing young people glimpsed within, a canary cage in the window",
+  "09_epilogue_house_young": "The new young inhabitants of the Kalitin house, a lad lounging on a sofa among leaping setters, girls laughing, a guitar and a canary cage, the old house changed and full of noise",
+  "09_game_in_the_house": "The young people of the house racing laughing through the rooms, dogs barking, canaries shrieking in their cages, the hall full of spring light",
+  "09_lavretsky_returns": "Lavretsky in a dusty travelling coat standing at the door of the hall, a man of forty-five, graying and still, Shurochka and the bright young crowd stopping before him",
+  "09_old_drawing_room": "The old drawing-room with the piano and the embroidery frame by the window unchanged, Lavretsky in an armchair among laughing young faces who gather round him",
+  "09_news_of_lemm": "Lavretsky asking about Lemm, the young people around him in the drawing-room falling quiet, a little cloud of sadness on their faces, the old piano behind them",
+  "09_gedeon_laughter": "Lenochka and her friends doubled up with laughter over the pepper in Gedeonovsky's snuff-box, an open snuff-box on the table in the foreground, Lavretsky smiling a little",
+  "09_news_of_liza": "Lavretsky and young Kalitin face to face in sudden silence as he asks about Liza, the young people hushed behind them, a quiet angel passing",
+  "09_garden_alley_eight_years": "The overgrown Kalitin garden in spring, Lavretsky walking slowly with the young people past old lime-trees, lilac and raspberry thickets, the darkened bench before him",
+  "09_garden_game": "A green glade ringed with lime-trees where the young people run to their places for a game of four corners, laughing, while Lavretsky stands aside with a gentle smile",
+  "09_piano_key": "Lavretsky alone in the dim dining-room touching a single key of the old piano, the pale note seeming to hang in the air, afternoon light in the dust",
+  "09_liza_vision": "Lavretsky sitting alone in the drawing-room at dusk, in his mind Liza in a nun's dark habit among smoky waves of incense, faint and far away",
+  "09_lavretsky_master": "Lavretsky grey-haired and calm, a good master of his land, standing among his peasants in a ploughed field with the estate and village behind him at evening",
+  "09_bench_farewell": "Lavretsky, a lonely grey-haired figure, seated on the old black bench in the garden at dusk, the lit house before him and young laughter beyond the lime-trees, his face calm and sad",
+  "09_tarantass_leaving": "Lavretsky climbing into his tarantass at the gate in the blue spring twilight and driving slowly away from the white house, a light burning in the windows",
+  "09_convent_choir": "A remote convent church in candle-smoke and incense, a nun with a thin face and a rosary passing with lowered eyes close by Lavretsky, who stands in the shadows"
+ },
+ "focus": {
+  "01_window_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_kalitin_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_marya_young": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_marfa_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_gedeon_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_gedeonovsky_visit": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_marfa_stocking": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_gedeonovsky_whisper": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_orlando_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_orlando_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_panshin_enters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_panshin_father": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_panshin_society": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_panshin_greets": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_panshin_gedeon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_panshin_romance": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_lemm_doorway": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_lemm_blushes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_lemm_wanderer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_lemm_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_cantata_title": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_piano_sonata": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_piano_hands": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_adagio_closed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_album_drawing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_lemm_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_courtyard_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_stranger_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_porch_meeting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_drawing_room_arrival": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_awkward_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_marya_sighs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_lavretsky_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_marfa_embraces": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_terrace_tea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_night_two_rooms": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_ancestors": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_old_family_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_princess_kubensky": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_ivan_and_father": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_ivan_and_mother": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_ivan_and_malanya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_father_fury": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_night_abduction": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_ivan_bows_pestovs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_ivan_departs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_london_beauty": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_pyotr_wrath": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_malanya_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_old_man_and_child": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_deathbed_anna": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_mezzanine_rooms": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_glafira_rules": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_return_1812": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_malanya_dying": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_funeral_malanya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_pyotr_last_days": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_anglomaniac_return": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_ivan_reforms": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_new_household": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_emblems_book": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_childhood_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_spartan_boy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_ivan_petrovich_fallen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_blind_father": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_balcony_death": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_moscow_lodging": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_student_lavretsky": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_theatre_box": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_theatre_eyes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_mikhalevich_praise": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_korobyin_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_general_ball": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_varvara_institute": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_korobyin_drawing_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_wedding": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_honeymoon_carriage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_lavriki_arrival": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_honeymoon_lavriki": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_petersburg_salon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_petersburg_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_paris_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_paris_salon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_paris_reading": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_note_closeup": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_ernest_note_shock": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_wandering_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_letter_to_wife": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_italian_town": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_return_o": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_kalitin_porch_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_drawing_room_marya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_marfa_room_household": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_marfa_lavretsky_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_snuffbox_tease": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_marfa_farewell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_tarantass_steppe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_steppe_thought_liza": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_arrival_vasilyevskoye": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_anton_greets": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_glafira_house_rooms": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_old_garden_pond": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_hen_dinner_anton": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_anton_sleeps_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_window_stillness": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_swallows_river_thought": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_anton_tales": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_old_papers_almanacs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_parents_portraits": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_anton_divorce": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_lemm_night_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_lemm_second_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_calash_stars": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_study_nightingale": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_lemm_bedside": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_tea_under_linden": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_dinner_invitation": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_kalitin_drawing_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_forgive_outburst": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_invitation": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_marfa_declines": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_mikhalevich_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_poem_reading": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_night_argument": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_voltairean": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_sluggard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_cockcrow_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_poor_mikhalevich": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_parting_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_mikhalevich_departs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_vasilyevskoye_visit": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_fishing_pond": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_liza_raft": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_willow_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_reeds_water": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_hat_on_branch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_night_carriage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_night_ride_alone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_night_ride_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_newspaper": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_lemm_parting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_panshin_charm": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_kalitin_soiree": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_teapot_note": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_cards_parting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_sleepless_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_garden_avenue_day": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_garden_liza_reproach": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_garden_hands_clasped": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_garden_flowerbed_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_garden_plea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_garden_hands_seized": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_lavretsky_lodging_mirror": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_drawing_room_piquet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_marfa_room_cards": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_liza_chair_edge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_piano_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_lavretsky_thinks_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_liza_evening_parting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_church_mass_light": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_church_porch_spring": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_post_office_waiting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_vespers_dining_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_vespers_tea_priest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_liza_deep_look": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_summer_evening_debate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_debate_standoff": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_panshin_vexed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_beside_marfa_cards": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_nightingale_quiet_hearts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_night_field_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_garden_bench_midnight": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_liza_white_doorway": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_garden_bench_love": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_night_street_lemm_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_lemm_room_moonlight": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_liza_childhood_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_agafya_young": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_agafya_cattleyard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_agafya_devout": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_agafya_and_liza": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_agafya_teaches_prayer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_liza_grown": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_vasilyevskoye_anton": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_drawing_room_varvara": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_varvara_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_lavretsky_at_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_ada_shown": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_varvara_bedchamber": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_night_streets": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_lemm_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_lemm_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_lavretsky_writes_note": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_lemm_returns": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_study_confrontation": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_lavriki_offer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_feuilleton_marked": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_varvara_departs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_garden_panshin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_marya_dmitrievna_tears": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_marfa_confronts_liza": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_marfa_cap_off": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_liza_weeps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_drawing_room_arrival": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_varvara_asks_pardon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_mantilla_chat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_gedeonovsky_gossip": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_liza_meets_varvara": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_varvara_at_piano": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_dinner_stone_marfa": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_marfa_kneels_liza": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_panshin_enters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_duet_at_piano": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_salon_chatter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_varvara_eyes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_tea_evening_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_liza_returns_cold": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_stool_at_feet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_panshin_understand_you": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_carriage_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_lavretsky_vasilyevskoye": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_anton_worried_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_lavretsky_tarantass": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_lodgings_justine": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_marfa_room_fuss": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_marfa_tells_news": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_liza_lavretsky_parting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_liza_hands_face": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_marfa_found_book": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_handkerchief": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_marfa_honest_word": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_back_steps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_marya_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_marya_pleads": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_marya_weeps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_behind_the_screen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_lavretsky_cuts_short": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_the_bargain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_wife_on_her_knees": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_church_sunday": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_liza_in_church": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_street_farewell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_lemm_meeting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_road_to_lavriki": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_the_explanation": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_lavriki_music_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_lizas_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_aunt_and_rose": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_aunt_on_the_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_liza_resolve": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_aunt_pleads": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_petersburg_flat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_epilogue_panshin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_paris_salon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_epilogue_spring_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_epilogue_house_young": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_game_in_the_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_lavretsky_returns": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_old_drawing_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_news_of_lemm": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_gedeon_laughter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_news_of_liza": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_garden_alley_eight_years": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_garden_game": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_piano_key": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_liza_vision": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_lavretsky_master": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_bench_farewell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_tarantass_leaving": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_convent_choir": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "01_panshin_father": "flicker",
+  "01_cantata_title": "flicker",
+  "02_night_two_rooms": "flicker",
+  "02_ivan_and_malanya": "flicker",
+  "03_childhood_room": "flicker",
+  "03_blind_father": "flicker",
+  "03_moscow_lodging": "flicker",
+  "03_wedding": "flicker",
+  "03_petersburg_study": "flicker",
+  "03_letter_to_wife": "flicker",
+  "04_anton_tales": "flicker",
+  "04_anton_divorce": "flicker",
+  "05_poem_reading": "flicker",
+  "05_night_argument": "flicker",
+  "05_voltairean": "flicker",
+  "05_cockcrow_dawn": "flicker",
+  "05_newspaper": "rain",
+  "05_sleepless_night": "flicker",
+  "06_drawing_room_piquet": "flicker",
+  "06_marfa_room_cards": "flicker",
+  "06_liza_chair_edge": "flicker",
+  "06_vespers_dining_room": "flicker",
+  "06_nightingale_quiet_hearts": "flicker",
+  "06_garden_bench_midnight": "flicker",
+  "06_liza_white_doorway": "flicker",
+  "07_agafya_devout": "flicker",
+  "07_agafya_and_liza": "flicker",
+  "07_liza_grown": "flicker",
+  "07_drawing_room_varvara": "flicker",
+  "07_varvara_confession": "flicker",
+  "07_ada_shown": "flicker",
+  "07_varvara_bedchamber": "flicker",
+  "07_lemm_room": "flicker",
+  "07_lavretsky_writes_note": "flicker",
+  "08_dinner_stone_marfa": "flicker",
+  "08_marfa_kneels_liza": "flicker",
+  "08_duet_at_piano": "flicker",
+  "08_liza_returns_cold": "flicker",
+  "08_panshin_understand_you": "flicker",
+  "08_carriage_night": "flicker",
+  "08_liza_lavretsky_parting": "flicker",
+  "09_wife_on_her_knees": "flicker",
+  "09_church_sunday": "flicker",
+  "09_liza_in_church": "flicker",
+  "09_lavriki_music_night": "flicker",
+  "09_convent_choir": "flicker"
+ },
+ "glossary": [
+  [
+   "Woldemar",
+   "Panshin’s pet name, the Russian form of the German \"Waldemar\", used by Marya Dmitrievna."
+  ],
+  [
+   "Eh bien, eh bien, mon garcon",
+   "Well, well, my boy."
+  ],
+  [
+   "Prenez garde, prenez garde",
+   "Take care, take care."
+  ],
+  [
+   "Maman",
+   "Mamma (French)."
+  ],
+  [
+   "c’est même très chic",
+   "it is even very chic (very stylish)."
+  ],
+  [
+   "un charmant garçon",
+   "a charming young fellow."
+  ],
+  [
+   "morendo",
+   "Italian musical term: dying away."
+  ],
+  [
+   "adagio",
+   "Italian musical term: a slow movement."
+  ],
+  [
+   "allegro",
+   "Italian musical term: a quick, lively movement."
+  ],
+  [
+   "Anch’io sono pittore",
+   "I too am a painter (Italian; the words attributed to Correggio before a great painting)."
+  ],
+  [
+   "für Sie allein",
+   "for you alone (German)."
+  ],
+  [
+   "verst",
+   "a Russian measure of distance, about two thirds of a mile (1.07 km)."
+  ],
+  [
+   "Kammerjunker",
+   "a court rank: gentleman of the bedchamber, a youthful honorary title at the imperial court."
+  ],
+  [
+   "preference",
+   "a Russian card game, a form of whist."
+  ],
+  [
+   "Oberon",
+   "an opera by Carl Maria von Weber, whose overture was a favourite concert piece."
+  ],
+  [
+   "Beethoven sonata for four hands",
+   "a piano sonata played by two people on one piano."
+  ],
+  [
+   "actual student",
+   "\"deistvitelny student\", a university graduate’s rank, just below candidate."
+  ],
+  [
+   "Pokrovskoye",
+   "Marya Dmitrievna’s ancestral village, fifty versts from O——."
+  ],
+  [
+   "Cossack page",
+   "a young house-serf boy dressed in Cossack costume who announced guests."
+  ],
+  [
+   "state councillor",
+   "a civil rank of the fifth class in the Russian Table of Ranks."
+  ],
+  [
+   "Schlegel’s translation",
+   "August Wilhelm Schlegel’s German translation of Shakespeare, a classic of German literature."
+  ],
+  [
+   "Bach and Handel",
+   "great German composers of the Baroque age, here Lemm’s masters."
+  ],
+  [
+   "cousin",
+   "cousin (Marya Dmitrievna’s affected French for her relative)"
+  ],
+  [
+   "fine fleur",
+   "the finest flower, the cream (of the emigration)"
+  ],
+  [
+   "à la Richelieu",
+   "in the style of the Duke de Richelieu, the fashionable French court manner of the eighteenth century"
+  ],
+  [
+   "la Déclaration des droits de l’homme",
+   "the Declaration of the Rights of Man, the French revolutionary charter of 1789"
+  ],
+  [
+   "bonjour",
+   "good morning, good day"
+  ],
+  [
+   "comment vous portez-vous?",
+   "how do you do?"
+  ],
+  [
+   "à la Titus",
+   "in the Titus style, a short tousled haircut fashionable after the Revolution"
+  ],
+  [
+   "In recto virtus…",
+   "Virtue lies in uprightness (a Latin motto)"
+  ],
+  [
+   "pood",
+   "Russian weight, about thirty-six pounds"
+  ],
+  [
+   "chetvert",
+   "old Russian land measure, about one and a half desyatinas"
+  ],
+  [
+   "Bezhetsk Top",
+   "Bezhetsky Verkh, an old district of land around Bezhetsk in Tver province"
+  ],
+  [
+   "Vasily the Dark",
+   "Basil II, Grand Prince of Moscow, 1425-1462, blinded in the civil wars"
+  ],
+  [
+   "stolnik",
+   "an old Muscovite court rank, originally attendant at the sovereign’s table"
+  ],
+  [
+   "souls",
+   "serfs counted by heads, as a measure of an estate"
+  ],
+  [
+   "Princess Kubenskaya",
+   "an old Russian noble family; here Ivan Petrovich’s rich aunt"
+  ],
+  [
+   "Petitot",
+   "Jean Petitot, Swiss painter on enamel, famous for enamelled snuff-boxes"
+  ],
+  [
+   "Louis XV",
+   "King of France 1715-1774; a Louis XV sofa means a rococo piece of the old regime"
+  ],
+  [
+   "Jean-Jacques Rousseau",
+   "Swiss-French philosopher (1712-1778) whose ideas inspired the Revolution"
+  ],
+  [
+   "Voltaire",
+   "French writer and freethinker (1694-1778)"
+  ],
+  [
+   "Diderot",
+   "Denis Diderot, French philosopher and chief editor of the Encyclopédie"
+  ],
+  [
+   "Raynal",
+   "Abbé Raynal, French author of a famous history of European colonies, an Enlightenment writer"
+  ],
+  [
+   "Helvétius",
+   "Claude Helvétius, French materialist philosopher"
+  ],
+  [
+   "emigration",
+   "the French nobles who fled the Revolution"
+  ],
+  [
+   "abbé",
+   "a French cleric without a parish, often a tutor"
+  ],
+  [
+   "Emperor Alexander",
+   "Alexander I, Tsar of Russia 1801-1825"
+  ],
+  [
+   "odnodvorets",
+   "a petty freeholder, a poor landowner living in a single homestead"
+  ],
+  [
+   "rural dean",
+   "the priest in charge of a group of village parishes"
+  ],
+  [
+   "paper roubles",
+   "banknote roubles (assignats), worth less than silver"
+  ],
+  [
+   "Theodore Stratelates",
+   "Saint Theodore the General, an early Christian martyr"
+  ],
+  [
+   "Phryne, Laïs",
+   "famous courtesans of ancient Greece, used as names for fashionable beauties"
+  ],
+  [
+   "Peace of Tilsit",
+   "the treaty of 1807 between Russia and Napoleon’s France"
+  ],
+  [
+   "year twelve",
+   "1812, Napoleon’s invasion of Russia"
+  ],
+  [
+   "Ochakov days",
+   "the capture of the Turkish fortress of Ochakov in 1788, the old soldiers of that time"
+  ],
+  [
+   "militiamen",
+   "the volunteer levy raised in 1812 against Napoleon"
+  ],
+  [
+   "quit-rent",
+   "money a serf paid his master instead of working for him"
+  ],
+  [
+   "labour-service",
+   "days of unpaid work a serf owed on the master’s land (corvée)"
+  ],
+  [
+   "samovar",
+   "Russian tea-urn"
+  ],
+  [
+   "un homme",
+   "a man"
+  ],
+  [
+   "mon fils",
+   "my son"
+  ],
+  [
+   "vous",
+   "the formal \"you\" in French"
+  ],
+  [
+   "Meine Tochter macht eine schöne Partie",
+   "My daughter is making a fine match (German)"
+  ],
+  [
+   "la belle madame de Lavretzki",
+   "the beautiful Madame de Lavretzki"
+  ],
+  [
+   "Chaussée d’Antin",
+   "a fashionable quarter of Paris"
+  ],
+  [
+   "Rue de Lille",
+   "a fashionable street in Paris, in the Faubourg Saint-Germain"
+  ],
+  [
+   "m-r Jules",
+   "Monsieur Jules"
+  ],
+  [
+   "m-me de L… tzki",
+   "Madame de L…tzki"
+  ],
+  [
+   "m-me de ***",
+   "Madame de ***"
+  ],
+  [
+   "cette grande dame russe si distinguée, qui demeure rue de P…",
+   "that very distinguished great Russian lady, who lives in the rue de P…"
+  ],
+  [
+   "une vraie francaise par l’ésprit",
+   "a true Frenchwoman in spirit"
+  ],
+  [
+   "ton gros bonhomme de mari",
+   "your good fat fellow of a husband"
+  ],
+  [
+   "de votre poete Pouskine",
+   "of your poet Pushkin"
+  ],
+  [
+   "Barbe",
+   "the French form of Varvara"
+  ],
+  [
+   "Sorbonne",
+   "the University of Paris"
+  ],
+  [
+   "College de France",
+   "the Paris institution of public lectures"
+  ],
+  [
+   "Comédie Française",
+   "the national theatre of France, in Paris"
+  ],
+  [
+   "Mochalov",
+   "Pavel Mochalov, celebrated Moscow tragic actor of the 1830s"
+  ],
+  [
+   "Mademoiselle Mars",
+   "famous French comic actress, who left the stage in 1841"
+  ],
+  [
+   "Mademoiselle Rachel",
+   "the great French tragic actress, who first appeared in Paris in 1837-38"
+  ],
+  [
+   "Odry",
+   "a French comic actor, popular on the boulevard stage"
+  ],
+  [
+   "Madame Dorval",
+   "a celebrated French actress of Romantic melodrama"
+  ],
+  [
+   "Liszt",
+   "Franz Liszt, the pianist and composer"
+  ],
+  [
+   "Chopin",
+   "Frédéric Chopin, composer; his mazurkas were then new in fashion"
+  ],
+  [
+   "Depré",
+   "a well-known Moscow wine merchant and restaurateur"
+  ],
+  [
+   "Lafitte",
+   "a famous Bordeaux wine"
+  ],
+  [
+   "Order of St Anne",
+   "an Imperial Russian decoration, worn on a ribbon"
+  ],
+  [
+   "the monogram",
+   "the \"cipher\", a badge of honour given in Russian girls’ institutes to the best pupils"
+  ],
+  [
+   "Alcides",
+   "Hercules, here used for a strong, simple man"
+  ],
+  [
+   "the Fates",
+   "the three goddesses of fate in Greek myth, who spin and cut the thread of life"
+  ],
+  [
+   "Rousseau",
+   "Jean-Jacques Rousseau, whose Émile set out a plan of natural education"
+  ],
+  [
+   "1825",
+   "the year of the Decembrist revolt, after which many liberals were arrested or ruined"
+  ],
+  [
+   "Anglomaniac",
+   "a person with a passion for everything English"
+  ],
+  [
+   "bailiff",
+   "the estate manager, the burmister"
+  ],
+  [
+   "Tsarskoye Selo",
+   "the imperial summer residence near Petersburg"
+  ],
+  [
+   "Baden-Baden",
+   "a fashionable German spa town"
+  ],
+  [
+   "Staraya Konyushennaya",
+   "a street in Moscow"
+  ],
+  [
+   "Maksimovich-Ambodik",
+   "Nester Maksimovich-Ambodik, author of an eighteenth-century emblem book"
+  ],
+  [
+   "mass",
+   "here the Orthodox Sunday liturgy (obednya); “early mass” is the morning service"
+  ],
+  [
+   "mon cher cousin",
+   "my dear cousin"
+  ],
+  [
+   "Ich bin wohl nicht klug",
+   "I am surely not in my right mind"
+  ],
+  [
+   "mam’selle",
+   "a French or German governess (Russian mamzel)"
+  ],
+  [
+   "tarantass",
+   "a heavy springless four-wheeled Russian travelling carriage"
+  ],
+  [
+   "calash",
+   "a light open carriage with a folding hood"
+  ],
+  [
+   "immortelles",
+   "everlasting flowers, dried and kept for wreaths"
+  ],
+  [
+   "kvass",
+   "a sour, mildly fermented Russian drink made of rye bread"
+  ],
+  [
+   "massaca",
+   "a bright crimson-red colour (Russian massak)"
+  ],
+  [
+   "tru-tru-levantine",
+   "a fanciful name for a kind of shiny silk stuff (Russian trju-trju-levantin)"
+  ],
+  [
+   "Robert Peel",
+   "the English statesman (1788-1850), prime minister of Britain"
+  ],
+  [
+   "Ambodik",
+   "Nestor Ambodik, an eighteenth-century Russian physician and author of popular books"
+  ],
+  [
+   "Symbols and Emblems",
+   "an eighteenth-century Russian book of emblems with mottoes, issued in Peter the Great’s time"
+  ],
+  [
+   "Schiller’s Fridolin",
+   "the ballad “Der Gang nach dem Eisenhammer” (The Walk to the Iron-Foundry) by Friedrich Schiller, whose hero is the page Fridolin"
+  ],
+  [
+   "Prozorovsky",
+   "Prince Alexander Prozorovsky, a Russian general who fought in the Turkish wars of Catherine’s time and later became a field marshal"
+  ],
+  [
+   "Moscow Gazette",
+   "the Moscow newspaper (Moskovskie vedomosti)"
+  ],
+  [
+   "requiem",
+   "panikhida, a short memorial service for the dead in the Orthodox Church"
+  ],
+  [
+   "Mount Athos",
+   "the monastic peninsula in Greece, the holy mountain of the Orthodox Church"
+  ],
+  [
+   "Il n’y a plus maintenant de ces gens comme ça comme autrefois",
+   "There are no longer people like that nowadays, as there used to be (Marya Dmitrievna’s boarding-school French about Anton)"
+  ],
+  [
+   "de populariser l’idée du cadastre",
+   "to popularise the idea of the land register (Panshin’s official commission)"
+  ],
+  [
+   "aigri",
+   "embittered, soured"
+  ],
+  [
+   "en somme",
+   "in sum, all things considered"
+  ],
+  [
+   "madame de Lavretzki",
+   "Madame Lavretsky (as spelt in the Parisian paper)"
+  ],
+  [
+   "Obermann",
+   "the melancholy epistolary novel (1804) by Senancour, beloved of sensitive souls of the time"
+  ],
+  [
+   "panna",
+   "a Polish young lady or gentlewoman"
+  ],
+  [
+   "tax-farmer",
+   "a man who bought from the state the right to collect the liquor tax, often very rich"
+  ],
+  [
+   "Voltairean",
+   "a freethinker and sceptic of the eighteenth-century kind"
+  ],
+  [
+   "Demosthenes of Poltava",
+   "a mocking name for an orator, after the Athenian speaker; Poltava is a town in Little Russia (Ukraine)"
+  ],
+  [
+   "Little Russia",
+   "the old name for Ukraine"
+  ],
+  [
+   "qui a un si grand ridicule",
+   "who is so very ridiculous"
+  ],
+  [
+   "Une nature poétique",
+   "A poetic nature"
+  ],
+  [
+   "et puis",
+   "and then"
+  ],
+  [
+   "en grand",
+   "on a grand scale"
+  ],
+  [
+   "les meilleures tetes",
+   "the best heads (the finest minds)"
+  ],
+  [
+   "Le cadastre",
+   "The land-survey register (Lavretsky’s ironic thought; the phrase mocks Panshin’s bureaucratic reforming talk)"
+  ],
+  [
+   "piquet",
+   "a card game for two players, fashionable in polite society"
+  ],
+  [
+   "durachki",
+   "\"little fools\", a simple Russian card game in which the loser is called the fool"
+  ],
+  [
+   "vespers",
+   "the evening service of the Orthodox Church (vsenoshchnaya, the all-night vigil in full)"
+  ],
+  [
+   "Lermontov",
+   "Mikhail Lermontov (1814-1841), Russian poet, author of the poem \"Duma\" (\"Thought\"), a bitter judgment on his own generation"
+  ],
+  [
+   "Duma",
+   "Lermontov’s 1838 poem about the empty and passive generation of his time"
+  ],
+  [
+   "Khomyakov",
+   "Aleksei Khomyakov (1804-1860), Slavophile thinker and poet"
+  ],
+  [
+   "Walter Scott",
+   "Sir Walter Scott, the Scottish novelist, widely read in Russia"
+  ],
+  [
+   "Schubert",
+   "Franz Schubert, Austrian composer"
+  ],
+  [
+   "Tout ca c’est des betises",
+   "All that is nonsense"
+  ],
+  [
+   "puis, j’ai ete si malade",
+   "then, I was so ill"
+  ],
+  [
+   "paraitre devant vous, mon juge",
+   "to appear before you, my judge"
+  ],
+  [
+   "Ada, vois, c’est ton père",
+   "Ada, look, it is your father"
+  ],
+  [
+   "prie le avec moi",
+   "beg him with me"
+  ],
+  [
+   "C’est ca papa",
+   "That is papa"
+  ],
+  [
+   "Oui, mon enfant, n’est-ce pas que tu l’aimes?",
+   "Yes, my child, you love him, do you not?"
+  ],
+  [
+   "Eh bien, madame?",
+   "Well, madam?"
+  ],
+  [
+   "Eh bien, Justine",
+   "Well, Justine"
+  ],
+  [
+   "A la guerre comme á la guerre",
+   "In war, as in war (one must take things as they come)"
+  ],
+  [
+   "Brava!",
+   "Bravo (to a woman), well played!"
+  ],
+  [
+   "Votre mere vous appelle; adieu á jamais",
+   "Your mother is calling you; farewell for ever"
+  ],
+  [
+   "decoction",
+   "a medicinal drink of boiled herbs"
+  ],
+  [
+   "patchouli",
+   "a heavy, sweet Eastern perfume"
+  ],
+  [
+   "matins",
+   "the Orthodox morning service (utrenya), sung before the liturgy"
+  ],
+  [
+   "Old Believers",
+   "Russians who kept the old rites after the 17th-century church reform; many lived in remote hermitages"
+  ],
+  [
+   "C’est étonnant",
+   "It is astonishing"
+  ],
+  [
+   "la patrie avant tout",
+   "one’s country before everything"
+  ],
+  [
+   "madame Baudran",
+   "a fashionable Parisian dressmaker (the mantilla’s maker)"
+  ],
+  [
+   "Jouvin",
+   "Jouvin gloves: a famous Parisian make of fine kid gloves"
+  ],
+  [
+   "à la guimauve",
+   "with marshmallow (a soap or cosmetic prepared with mallow)"
+  ],
+  [
+   "Victoria’s Essence",
+   "a fashionable English perfume"
+  ],
+  [
+   "chous",
+   "choux: puffs or rosettes of ribbon or lace on a dress"
+  ],
+  [
+   "Vous êtes charmante",
+   "You are charming"
+  ],
+  [
+   "ma tante",
+   "my aunt"
+  ],
+  [
+   "Mais elle est délicieuse!",
+   "But she is delightful!"
+  ],
+  [
+   "Herz",
+   "Henri Herz, a fashionable pianist-composer whose brilliant études were popular in the 1840s"
+  ],
+  [
+   "et à Pétersbourg",
+   "and in Petersburg too"
+  ],
+  [
+   "Un jeune homme accompli",
+   "an accomplished young man"
+  ],
+  [
+   "Fra poco",
+   "“Fra poco a me ricovero”: Edgardo’s despairing aria in Donizetti’s opera Lucia di Lammermoor"
+  ],
+  [
+   "Strauss",
+   "Johann Strauss, composer of fashionable waltzes"
+  ],
+  [
+   "opodeldoc",
+   "a liniment for rheumatic pains"
+  ],
+  [
+   "un confrère",
+   "a fellow member of the profession"
+  ],
+  [
+   "Venez!",
+   "Come!"
+  ],
+  [
+   "Charmant",
+   "Charming"
+  ],
+  [
+   "vous avez du style",
+   "you have style"
+  ],
+  [
+   "charmante idée",
+   "a charming idea"
+  ],
+  [
+   "mezzo-soprano",
+   "a female voice between soprano and contralto"
+  ],
+  [
+   "Son geloso",
+   "“Son geloso del zeffiro errante”: a duet from Bellini’s La Sonnambula"
+  ],
+  [
+   "La ci darem",
+   "“La ci darem la mano”: the seduction duet from Mozart’s Don Giovanni"
+  ],
+  [
+   "Mira la bianca luna",
+   "“Look at the white moon”: a duet by Rossini, popular in drawing-rooms"
+  ],
+  [
+   "Thalberg",
+   "Sigismond Thalberg, a celebrated virtuoso pianist and composer of showy piano pieces"
+  ],
+  [
+   "assez de musique comme ca",
+   "enough of music, as it is"
+  ],
+  [
+   "Oui, assez de musique",
+   "Yes, enough of music"
+  ],
+  [
+   "Metternich",
+   "Prince Metternich, the Austrian statesman, a model of diplomacy"
+  ],
+  [
+   "George Sand",
+   "French woman novelist, known for her unconventional views"
+  ],
+  [
+   "Balzac",
+   "Honoré de Balzac, French novelist"
+  ],
+  [
+   "Sue",
+   "Eugène Sue, French author of sensational serial novels"
+  ],
+  [
+   "Scribe",
+   "Eugène Scribe, French dramatist of many popular plays"
+  ],
+  [
+   "Dumas",
+   "Alexandre Dumas, French author of adventure novels"
+  ],
+  [
+   "Féval",
+   "Paul Féval, French author of popular romances"
+  ],
+  [
+   "Paul de Kock",
+   "French novelist of light, rather risqué Parisian tales"
+  ],
+  [
+   "lionne (lioness)",
+   "a fashionable woman of the world, the “lioness” of society"
+  ],
+  [
+   "Elle n’a pas invente la poudre, la bonne dame",
+   "She did not invent gunpowder, the good lady (she is no genius)"
+  ],
+  [
+   "Je crois bien",
+   "I should think so; of course (Panshin’s slangy contraction: “J’crois ben”)"
+  ],
+  [
+   "en artiste consommée",
+   "as a consummate artist"
+  ],
+  [
+   "ma chère",
+   "my dear"
+  ],
+  [
+   "Au revoir",
+   "goodbye, until we meet again"
+  ],
+  [
+   "Oui, monsieur",
+   "Yes, sir"
+  ],
+  [
+   "reticule",
+   "a woman’s small handbag (ridicule)"
+  ],
+  [
+   "tout-á-fait",
+   "completely, utterly"
+  ],
+  [
+   "mon cousin",
+   "my cousin (a polite address to a male relation)"
+  ],
+  [
+   "Alles ist todt, und wir sind todt",
+   "All is dead, and we are dead"
+  ],
+  [
+   "proverbe",
+   "a short society comedy built on a proverb, a fashionable drawing-room genre"
+  ],
+  [
+   "le gros taureau de l’Ukraine",
+   "the big bull of the Ukraine"
+  ],
+  [
+   "Dumas fils",
+   "Alexandre Dumas the younger, author of \"La Dame aux camélias\", the play of the consumptive courtesan"
+  ],
+  [
+   "Madame Doche",
+   "the French actress famous in the role of Marguerite Gautier, the Lady of the Camellias"
+  ],
+  [
+   "Cross of Vladimir",
+   "the Order of St Vladimir, a Russian decoration worn at the neck"
+  ],
+  [
+   "Voltaire armchair",
+   "a deep, high-backed armchair with a reclining back"
+  ],
+  [
+   "mademoiselle",
+   "Miss, a young unmarried Frenchwoman"
+  ],
+  [
+   "four corners",
+   "a children’s running game in which players change places while one stands in the middle"
+  ]
+ ],
+ "thumb_art": "09_lavretsky_returns",
+ "thumb_position": "50% 40%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#1c2236",
+  "#4a3a4a"
+ ],
+ "summary": "A quiet, heavy-hearted landowner comes home to the provincial town, meets a girl of nineteen who is truer and graver than anyone around her, and is given, for a few weeks, the hope of a second life. Turgenev’s most loved novel: a love story, a farewell to the old gentry, and a book about duty.",
+ "site_description": "Spring 1842, a provincial town. Marya Dmitrievna Kalitina and her old aunt Marfa Timofeevna wait for the gossip Gedeonovsky and the news he brings: Fyodor Ivanych Lavretsky, who left his wife in Paris after finding her lover’s note, has come home. The Kalitins’ house is full of music (the old German Lemm, the polished young official Panshin), and in it lives the nineteen-year-old Liza, devout, silent, honest to the bone. Lavretsky, thirty-five and weighed down by his past, settles at his family’s estate Lavriki and slowly learns to hope. Then a Paris newspaper announces that his wife is dead. Turgenev’s fourth novel (1859) is a love story, a portrait of a Russian family over three generations, and a farewell to the world of the old country gentry.",
+ "tags": [
+  "Turgenev",
+  "Ivan Turgenev",
+  "A Nest of Gentlefolk",
+  "A House of Gentlefolk",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Turgenev #ANestOfGentlefolk #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Return of Lavretsky",
+   "from_part": "I",
+   "to_part": "VII",
+   "thumb_art": "01_window_evening",
+   "blurb": "A spring evening in a provincial town: gossip at the Kalitins’ window, music and Panshin’s polish, old Lemm’s story, and a stranger at the door who turns out to be Lavretsky, home after eight years.",
+   "title_ru": "Возвращение Лаврецкого",
+   "blurb_ru": "Весенний вечер в губернском городе: сплетни у окна Калитиных, музыка и лоск Паншина, история старого Лемма и незнакомец у двери, оказавшийся Лаврецким, вернувшимся домой через восемь лет."
+  },
+  {
+   "title": "The House of Lavretsky",
+   "from_part": "VIII",
+   "to_part": "XII",
+   "thumb_art": "02_old_family_house",
+   "blurb": "Three generations of an old gentry family: the iron grandfather, the Anglomaniac father, the serving-girl mother, and the boy Fedya raised like a Spartan, until he leaves for Moscow and the university.",
+   "title_ru": "Род Лаврецких",
+   "blurb_ru": "Три поколения старого дворянского рода: железный дед, отец-англоман, мать из дворовых и мальчик Федя, воспитанный по-спартански, пока он не уезжает в Москву, в университет."
+  },
+  {
+   "title": "Varvara Pavlovna",
+   "from_part": "XIII",
+   "to_part": "XIX",
+   "thumb_art": "03_wedding",
+   "blurb": "The general’s clever daughter captures the awkward student; marriage, Petersburg, Paris, a little note on the floor, and a long journey home to the old house at Vasilyevskoye.",
+   "title_ru": "Варвара Павловна",
+   "blurb_ru": "Умная генеральская дочь завладевает неловким студентом: свадьба, Петербург, Париж, записка на полу и долгий путь домой, в старый дом в Васильевском."
+  },
+  {
+   "title": "Lavriki and Vasilyevskoye",
+   "from_part": "XX",
+   "to_part": "XXVI",
+   "thumb_art": "05_liza_raft",
+   "blurb": "Lavretsky sets his house in order, Lemm comes to stay, Mikhalevich comes and goes in a night of argument, and a day by the pond at Vasilyevskoye brings Lavretsky and Liza close.",
+   "title_ru": "Лаврики и Васильевское",
+   "blurb_ru": "Лаврецкий приводит в порядок дом, к нему приезжает Лемм, Михалевич проводит ночь в спорах, а день у пруда в Васильевском сближает Лаврецкого и Лизу."
+  },
+  {
+   "title": "Doubt and Hope",
+   "from_part": "XXVII",
+   "to_part": "XXXIII",
+   "thumb_art": "06_garden_hands_clasped",
+   "blurb": "A night ride home, news of his wife’s death in a Paris newspaper, a talk in the garden, hard days of waiting, and a warm evening of argument with Panshin and Liza’s silent attention.",
+   "title_ru": "Сомнение и надежда",
+   "blurb_ru": "Ночная дорога домой, известие о смерти жены в парижской газете, разговор в саду, тяжёлые дни ожидания и тёплый вечер, спор с Паншиным и молчаливое внимание Лизы."
+  },
+  {
+   "title": "The Night in the Garden",
+   "from_part": "XXXIV",
+   "to_part": "XXXVIII",
+   "thumb_art": "06_garden_bench_love",
+   "blurb": "A midnight meeting at the garden bench, Lemm’s great composition, Liza’s childhood and her old nurse, Liza’s refusal of Panshin and Marfa Timofeevna’s discovery of the night meeting; then Varvara Pavlovna returns, and Lavretsky’s joy turns to a trying day.",
+   "title_ru": "Ночь в саду",
+   "blurb_ru": "Полуночная встреча на скамье в саду, великое сочинение Лемма, детство Лизы и старая нянька, отказ Лизы Паншину и узнавшая о ночной встрече Марфа Тимофеевна; потом возвращается Варвара Павловна, и радость Лаврецкого сменяется трудным днём."
+  },
+  {
+   "title": "Varvara Pavlovna at the Kalitins’",
+   "from_part": "XXXIX",
+   "to_part": "XLII",
+   "thumb_art": "08_liza_lavretsky_parting",
+   "blurb": "Varvara Pavlovna charms the whole Kalitin household, sings with Panshin, and in Marfa Timofeevna’s room Lavretsky and Liza say what cannot be undone.",
+   "title_ru": "Варвара Павловна у Калитиных",
+   "blurb_ru": "Варвара Павловна очаровывает весь дом Калитиных, поёт с Паншиным, а в комнате Марфы Тимофеевны Лаврецкий и Лиза говорят то, чего уже не вернуть."
+  },
+  {
+   "title": "The Nest Empties",
+   "from_part": "XLIII",
+   "to_part": "XLVI",
+   "thumb_art": "09_bench_farewell",
+   "blurb": "Marya Dmitrievna pleads for the wife; Lavretsky and Liza part after the liturgy; Marfa Timofeevna’s plea and Liza’s answer: the convent; and, eight years later, the old house, the young ones, and a farewell.",
+   "title_ru": "Опустевшее гнездо",
+   "blurb_ru": "Марья Дмитриевна заступается за жену, Лаврецкий и Лиза прощаются после обедни, мольба Марфы Тимофеевны и ответ Лизы: монастырь; а через восемь лет старый дом, молодёжь и прощание."
+  }
+ ],
+ "ru": {
+  "title": "Дворянское гнездо",
+  "author": "Иван Тургенев",
+  "names": {
+   "I": "Весенний вечер у окна",
+   "II": "Новости Гедеоновского",
+   "III": "Всадник",
+   "IV": "Паншин",
+   "V": "Старик Лемм",
+   "VI": "Соната",
+   "VII": "Возвращение Лаврецкого",
+   "VIII": "Род Лаврецких",
+   "IX": "Гнев старика",
+   "X": "Англоман",
+   "XI": "Федя",
+   "XII": "Студент в Москве",
+   "XIII": "Дочь генерала",
+   "XIV": "Визит спартанца",
+   "XV": "Женитьба и Париж",
+   "XVI": "Записка",
+   "XVII": "Наутро",
+   "XVIII": "Дорога в Лаврики",
+   "XIX": "Дом Глафиры",
+   "XX": "Первое утро в Лавриках",
+   "XXI": "Лаврики приводятся в порядок",
+   "XXII": "Лемм говорит о музыке",
+   "XXIII": "Под старой липой",
+   "XXIV": "Лиза и её мать",
+   "XXV": "Михалевич",
+   "XXVI": "День в Васильевском",
+   "XXVII": "Карета в темноте",
+   "XXVIII": "Лемм уезжает",
+   "XXIX": "Марья Дмитриевна смягчается",
+   "XXX": "Лаврецкий один",
+   "XXXI": "Сомнение",
+   "XXXII": "Тяжёлые дни",
+   "XXXIII": "Жаркий вечер",
+   "XXXIV": "Ночной сад",
+   "XXXV": "Воспитание Лизы",
+   "XXXVI": "Возвращение жены",
+   "XXXVII": "Блуждание по городу",
+   "XXXVIII": "Трудный день",
+   "XXXIX": "Визит Варвары Павловны",
+   "XL": "Преферанс и музыка",
+   "XLI": "Полтора дня в Васильевском",
+   "XLII": "Последнее свидание",
+   "XLIII": "Кабинет Марьи Дмитриевны",
+   "XLIV": "Воскресенье",
+   "XLV": "Мольба Марфы Тимофеевны",
+   "XLVI": "Эпилог"
+  },
+  "note": "Роман 1859 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки («Дворянское гнездо», главы I-XLV и «Эпилог»), сверенный слово в слово с az.lib.ru; исправлены только две ошибки распознавания викитечного текста (каждая правка восстанавливает слово, ни одно слово не удалено), а Эпилог пронумерован здесь XLVI, по порядку глав. Английский перевод сделан для этого издания, абзац за абзацем; французские, немецкие и итальянские фразы оставлены как в оригинале и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Весна 1842 года, губернский город О. Марья Дмитриевна Калитина и её старая тётка Марфа Тимофеевна ждут сплетника Гедеоновского: он приносит новость, что Фёдор Иваныч Лаврецкий, оставивший жену в Париже после того, как нашёл записку её любовника, вернулся домой. В доме Калитиных звучит музыка (старый немец Лемм, ловкий молодой чиновник Паншин) и живёт девятнадцатилетняя Лиза, набожная, молчаливая, правдивая до последней черты. Тридцатипятилетний Лаврецкий, придавленный прошлым, поселяется в родовом имении Лаврики и понемногу учится надеяться. Но парижская газета сообщает о смерти его жены. Четвёртый роман Тургенева (1859) — история любви, портрет русской семьи в трёх поколениях и прощание с миром старого дворянства.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Тургенев #Дворянскоегнездо #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Тургенев",
+   "Иван Тургенев",
+   "Дворянское гнездо",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "роман",
+   "слушать книгу"
+  ]
+ }
+}

@@ -1,0 +1,371 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "IV",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "EN 8 ('Before supper, would you care to go to your room?') translates the second half of RU 7 ('Но не пройдете ли вы сперва в вашу комнату, Евгений Васильич?'); it was attached to Bazarov's answer RU 8."
+  },
+  {
+   "chapter": "IV",
+   "replace_groups_from_index": 22,
+   "replace_groups_to_index": 23,
+   "new_groups": [
+    {
+     "ru": [
+      22,
+      23
+     ],
+     "en": [
+      25,
+      26
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      27,
+      28,
+      29
+     ]
+    }
+   ],
+   "why": "EN 26 ('Je pense que notre Arkady s'est degourdi...') is Paul's line RU 23, the continuation of EN 25 ('...added:'); it was attached to the supper paragraph RU 24."
+  },
+  {
+   "chapter": "VI",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 16,
+   "new_groups": [
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      20,
+      21,
+      22,
+      23
+     ],
+     "en": [
+      18,
+      19
+     ]
+    },
+    {
+     "ru": [
+      24,
+      25,
+      26
+     ],
+     "en": [
+      20,
+      21,
+      22
+     ]
+    }
+   ],
+   "why": "Bazarov's 'A good chemist is worth a score of poets' (RU 20) is EN 18, not part of EN 17 (Paul's speech RU 19). EN 19 merges Paul's RU 21 and RU 23 ('Вы верите в одну науку?'), and the English leaves out Bazarov's RU 22 retort, so RU 20-23 pair with EN 18-19; EN 20-22 are RU 24-26."
+  },
+  {
+   "chapter": "VII",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      4,
+      5
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      6,
+      7,
+      8
+     ],
+     "en": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "why": "EN 6 already contains the princess's 'You are indeed flattering!' (first half of RU 5); EN 7 ('With the words went the ghost of a smile...') is the rest of RU 5. The next group then starts at RU 6 / EN 8."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "I",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "omission",
+   "ru": "полуграмотный, грубый, но не злой русский человек",
+   "en": "(father) one of the generals of 1812 ... commander, first of a brigade",
+   "note": "The English leaves out the general's description as half-literate, rough but not unkind."
+  },
+  {
+   "chapter": "I",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "уже совсем седого, пухленького и немного сгорбленного",
+   "en": "grey-headed, dusty, a trifle bent",
+   "note": "'пухленький' (plump) became 'dusty'."
+  },
+  {
+   "chapter": "II",
+   "ru_par": 13,
+   "en_par": 15,
+   "kind": "mistranslation",
+   "ru": "пил воду из железного ковшика, принесенного хозяйкой",
+   "en": "drank some water from a yellow bowl proffered by the landlord",
+   "note": "Iron dipper brought by the landlady became a yellow bowl and a landlord."
+  },
+  {
+   "chapter": "III",
+   "ru_par": 22,
+   "en_par": 22,
+   "kind": "mistranslation / contradiction",
+   "ru": "Да ... Подбивают их, вот что беда; ... Пахали, впрочем, ничего. Перемелется — мука будет.",
+   "en": "Not altogether ... they have become spoilt ... but also leave the land untilled",
+   "note": "Answer 'Yes' became 'Not altogether'; 'they are being egged on' became 'spoilt'; 'ploughing was fine, all will come right' turned into 'leave the land untilled' (opposite). The 'Перемелется — мука будет' proverb is dropped."
+  },
+  {
+   "chapter": "III",
+   "ru_par": 58,
+   "en_par": 56,
+   "kind": "mistranslation",
+   "ru": "придорожные ракиты ... исхудалые, шершавые ... коровы",
+   "en": "laburnum trees ... lean, mud-encrusted cows ... so 'staring' of coat",
+   "note": "'ракиты' are willows, not laburnum."
+  },
+  {
+   "chapter": "III",
+   "ru_par": 59,
+   "en_par": 58,
+   "kind": "mistranslation",
+   "ru": "чибисы то кричали, виясь над низменными лугами",
+   "en": "siskins, circling high over sunken ponds",
+   "note": "'чибисы' are lapwings, not siskins."
+  },
+  {
+   "chapter": "III",
+   "ru_par": 58,
+   "en_par": 57,
+   "kind": "mistranslation",
+   "ru": "нельзя ему так остаться, преобразования необходимы... но как их исполнить",
+   "en": "Can it be left as it is? No! Education is what we need.",
+   "note": "'Reforms' became 'education'."
+  },
+  {
+   "chapter": "IV",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "потопал ногами",
+   "en": "tripped over his own feet",
+   "note": "Stamped his feet, not tripped."
+  },
+  {
+   "chapter": "IV",
+   "ru_par": 11,
+   "en_par": 14,
+   "kind": "mistranslation",
+   "ru": "проговорил: \"Добро пожаловать\"",
+   "en": "murmured: \"I congratulate you.\"",
+   "note": "'Welcome', not 'congratulations'."
+  },
+  {
+   "chapter": "IV",
+   "ru_par": 24,
+   "en_par": 27,
+   "kind": "mistranslation",
+   "ru": "налил себе ... гораздо больше вина, чем самому хотелось, и выпил все вино",
+   "en": "helped himself to more wine than was good for him, and tasted some of every brand",
+   "note": "Arkady drinks it all in the Russian; the English invents 'every brand'. Also the garbled 'Otety' for 'отец' is Hogarth's own."
+  },
+  {
+   "chapter": "IV",
+   "ru_par": 29,
+   "en_par": 34,
+   "kind": "mistranslation",
+   "ru": "Архаическое явление!",
+   "en": "a truly archangelic personage!",
+   "note": "Bazarov says 'an archaic phenomenon'; Hogarth's 'archangelic' reverses the sneer (it is in the Gutenberg text)."
+  },
+  {
+   "chapter": "V",
+   "ru_par": 76,
+   "en_par": 78,
+   "kind": "omission",
+   "ru": "...заговорил о хозяйстве и о новом управляющем, который накануне приходил к нему жаловаться, что работник Фома \"либоширничает\" ... \"Такой уж он Езоп...\"",
+   "en": "hastened to divert the subject to the estate and the new steward.",
+   "note": "The last sentences of the chapter (steward's complaint about the workman Foma, 'such an Aesop') are not translated."
+  },
+  {
+   "chapter": "V",
+   "ru_par": 60,
+   "en_par": 62,
+   "kind": "addition",
+   "ru": "Vous avez changé tout cela, дай вам Бог здоровья и генеральский чин, а мы только любоваться вами будем",
+   "en": "Mais vous avez changé tout cela. God send you health and a general's rank",
+   "note": "'Mais' added; fine. But in the answer RU 62 the English repeats 'God send you health and a general's rank' (EN 64), which is not in the Russian there."
+  },
+  {
+   "chapter": "V",
+   "ru_par": 58,
+   "en_par": 60,
+   "kind": "mistranslation",
+   "ru": "И что ж, это хорошо?",
+   "en": "And to what can that lead?",
+   "note": "Paul asks 'Is that a good thing?'; the English changes the question."
+  },
+  {
+   "chapter": "VI",
+   "ru_par": 22,
+   "en_par": 19,
+   "kind": "omission",
+   "ru": "— Искусство наживать деньги, или нет более геморроя! — воскликнул Базаров с презрительною усмешкой.",
+   "en": "(nothing)",
+   "note": "Bazarov's retort about art is omitted; Paul's question 'Вы, стало быть, искусства не признаете?' is merged with his next speech (RU 23) into EN 19."
+  },
+  {
+   "chapter": "VI",
+   "ru_par": 36,
+   "en_par": 30,
+   "kind": "mistranslation",
+   "ru": "Что, он всегда у вас такой?",
+   "en": "Does Paul Petrovitch always reside here?",
+   "note": "'Is he always like that?' became 'Does he always live here?', with an invented answer 'Yes, he does.' in EN 31."
+  },
+  {
+   "chapter": "VII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "мужчины называли его фатом и втайне завидовали ему",
+   "en": "men called him 'Fate,' and secretly detested him",
+   "note": "'фат' is a fop (dandy); 'завидовали' is 'envied', not 'detested'."
+  },
+  {
+   "chapter": "VII",
+   "ru_par": 9,
+   "en_par": 11,
+   "kind": "omission",
+   "ru": "(он назвал свою деревню этим именем в честь жены)",
+   "en": "(nothing)",
+   "note": "The remark that Marino was named after Nikolai's wife (Maria) is left out."
+  },
+  {
+   "chapter": "VII",
+   "ru_par": 11,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "мастерски играл в вист и всегда проигрывал",
+   "en": "a first-rate and universally successful whist-player",
+   "note": "Russian: he played whist masterly and always lost."
+  },
+  {
+   "chapter": "VII",
+   "ru_par": 17,
+   "en_par": 19,
+   "kind": "mistranslation",
+   "ru": "раз в месяц избавит мужика от экзекуции",
+   "en": "once a month, he saves a peasant from distress for debt",
+   "note": "'экзекуция' is corporal punishment/flogging."
+  },
+  {
+   "chapter": "VIII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "Помилуйте-с, известное дело-с",
+   "en": "Very well, if so it please you",
+   "note": "The steward says 'Why, of course, certainly'; a servile phrase, but different meaning."
+  },
+  {
+   "chapter": "VIII",
+   "ru_par": 44,
+   "en_par": 48,
+   "kind": "mistranslation",
+   "ru": "Я думаю, не лучше ли будет на первое время.",
+   "en": "Because they suit me better than these.",
+   "note": "Fenichka says it may be better for the time being, not that the wing suits her better."
+  },
+  {
+   "chapter": "VIII",
+   "ru_par": 47,
+   "en_par": 52,
+   "kind": "mistranslation",
+   "ru": "Он разговорился с ней за чаем; ... Фенечке, которой тогда минул уже семнадцатый год",
+   "en": "When breakfast was over, he had had a long conversation ... a girl of sixteen",
+   "note": "'over tea' became 'after breakfast'; 'had turned 17' became 'sixteen'."
+  },
+  {
+   "chapter": "VIII",
+   "ru_par": 56,
+   "en_par": 61,
+   "kind": "mistranslation / omission",
+   "ru": "обоями дикого цвета ... обитой темно-зеленым трипом ... с камином ... почти с отчаяньем глядя в потолок. Захотел ли он скрыть от самых стен, что у него происходило на лице",
+   "en": "paper of red wild roses ... hazelwood ... stove ... Did presently the thoughts ... need to be concealed even from the walls",
+   "note": "'wild' colour (grey-green/dull) turned into red roses, 'walnut' into hazelwood, fireplace into stove; 'almost with despair' dropped; the 'whether he wanted to hide his face from the walls' sentence is turned into an odd question."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "VI",
+   "old": "вероятно, но имеете столь",
+   "new": "вероятно, не имеете столь",
+   "why": "'но имеете' is a typo for 'не имеете' (RU par 12); the English 'perhaps less flattering' confirms it."
+  }
+ ],
+ "en_fixes": [],
+ "title_notes": [
+  "I 'Waiting at the Posting-House' / 'Ожидание на постоялом дворе': fits (waiting, Nikolai's backstory, arrival).",
+  "II 'Arkady Brings a Friend' / 'Аркадий привозит друга': fits (greeting, Bazarov introduced, departure).",
+  "III 'The Road to Marino' / 'Дорога в Марьино': fits (drive in the koliaska to the estate).",
+  "IV 'Uncle Pavel' / 'Дядя Павел Петрович': fits well enough (arrival at Marino, supper, Pavel's entrance, night talk about him). Could read 'Pavel Petrovich'; not wrong.",
+  "V 'The Morning After' / 'Утро в Марьине': fits (frogs, Fenichka, the word nihilist). Acceptable.",
+  "VI 'What Is a Nihilist?' / 'Что такое нигилист': does NOT fit well. The word is explained in chapter V; chapter VI is the first clash at breakfast between Bazarov and Pavel Petrovich (Germans, authorities, art, science) plus Nikolai's offer and Arkady's promise to tell Pavel's story. Suggest 'First Clash with Pavel Petrovich' / 'Первая стычка с Павлом Петровичем' (or 'The Argument over Tea' if the name is not wanted; avoid the later X 'Quarrel over Tea').",
+  "VII 'The Story of Pavel Petrovich' / 'История Павла Петровича': fits exactly.",
+  "VIII 'Fenichka's Room' / 'У Фенечки': fits (Pavel visits the room, baby Mitia, how Nikolai met Fenichka)."
+ ],
+ "glossary_notes": [
+  "Episode 2 blurb (VI-IX) mentions 'Bazarov's frogs', but the frogs are in chapter V (episode 1, I-V). Not in a glossary entry, but the blurb is wrong for the range. Episode 2 title 'Pavel Petrovich's Secret' is fine.",
+  "Glossary 'Nihilist': 'Bazarov's word for a man who...' is slightly off in chapters I-VIII: the definition is given by Arkady in V (Bazarov does not use or define the word in these chapters). Better: 'the word Arkady uses for Bazarov'.",
+  "Glossary 'Tarantass': 'heavy four-wheeled carriage without springs' is acceptable (long wooden poles instead of springs). Entries for Souls (200), verst, desiatin, Marino/Novaia Sloboda/Bobylii Khutor, posting-house, Thenichka/Thedot all agree with the text; 'Thedot' does not occur in chapters I-VIII (first in XIX).",
+  "Glossary entry on Pavel's 'English habits' (silver peasant-shoe ash-tray) refers to chapter X, not to I-VIII; in my chapters his English suit, eau-de-Cologne, Galignani and English books are all confirmed."
+ ],
+ "coverage": "Read in full, paragraph by paragraph, both languages for chapters I, II, III, IV, V, VI, VII, VIII, i.e. every alignment group (all 10, 21, 63, 35, 71, 32, 17, 50) and every English paragraph; checked each group against the Russian. Group count per chapter confirmed 1:1 except the ones listed. Omissions/mistranslations listed are those I noticed while reading; I did not do a sentence-by-sentence diff of every long narrative paragraph (e.g. I par 5, VII par 1-2, VIII par 21/41), where Hogarth's free phrasing is heavy but I saw no large omissions beyond those noted. Russian scan: read all of it and also ran scripts (doubled words, stray characters/digits/Latin-Cyrillic mixes, rare-trigram words); found one real typo (VI 'но имеете'). 'Гетте' (VI par 14) looks like an old spelling of 'Гете' and was left. English: dictionary and pattern scan found no scan errors (odd forms like 'Otety', 'Arkesha', 'archangelic' are Hogarth's own, confirmed in raw/pg47935.txt). Titles checked against content; glossary checked against my chapters only. Did not use the network or edit any existing file."
+}

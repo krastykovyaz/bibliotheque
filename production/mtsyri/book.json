@@ -1,0 +1,673 @@
+{
+  "slug": "mtsyri",
+  "prefix": "Mtsyri",
+  "lang": "en",
+  "title": "Mtsyri",
+  "author": "Mikhail Lermontov",
+  "author_ru": "Михаил Лермонтов",
+  "year": 1840,
+  "title_original": "Мцыри",
+  "publication_note": "a poem in verse, written in 1839 and first published in 1840",
+  "source_note": "Russian text from ilibrary.ru (Alexei Komarov’s Internet Library), collated with ru.wikisource.org.",
+  "translated_from": "the Russian original",
+  "note": "Mtsyri: in Georgian the word means “a monk who does not serve”, something like a novice. (Lermontov’s own note.)",
+  "text_note": "A new English translation from the Russian original, line for line, mostly unrhymed, in iambic measure. The names of the parts were made for this edition.",
+  "parts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26"
+  ],
+  "names": {
+    "1": "The Ruined Monastery",
+    "2": "The Captive Child",
+    "3": "The Confession",
+    "4": "The Orphan",
+    "5": "The Thirst for Life",
+    "6": "The Mountains",
+    "7": "My Father’s House",
+    "8": "The Storm",
+    "9": "The Flight",
+    "10": "Above the Abyss",
+    "11": "The Garden of God",
+    "12": "The Song by the Stream",
+    "13": "The Georgian Girl",
+    "14": "The Moonlit Night",
+    "15": "The Forest",
+    "16": "The Leopard",
+    "17": "The Combat",
+    "18": "The Victory",
+    "19": "The Marks of the Claws",
+    "20": "The Bell",
+    "21": "The Prison Flower",
+    "22": "The Noon Heat",
+    "23": "The Golden Fish",
+    "24": "Found",
+    "25": "Farewell",
+    "26": "The Last Wish"
+  },
+  "art": {
+    "1": "1_confluence"
+  },
+  "figures": [
+    {
+      "part": "2",
+      "after": 1,
+      "art": "2_captive",
+      "caption": "“He brought with him a captive child.”",
+      "caption_ru": "«Ребенка пленного он вез»."
+    },
+    {
+      "part": "3",
+      "after": 1,
+      "art": "3_confession",
+      "caption": "“You came to listen here to me.”",
+      "caption_ru": "«Ты слушать исповедь мою сюда пришел»."
+    },
+    {
+      "part": "6",
+      "after": 1,
+      "art": "5_mountains",
+      "caption": "“The hoary, the unshaken Caucasus.”",
+      "caption_ru": "«Седой незыблемый Кавказ»."
+    },
+    {
+      "part": "8",
+      "after": 1,
+      "art": "7_storm",
+      "caption": "“I would have gladly clasped the tempest!”",
+      "caption_ru": "«Обняться с бурей был бы рад!»"
+    },
+    {
+      "part": "11",
+      "after": 1,
+      "art": "8_garden",
+      "caption": "“Around me bloomed the garden of God.”",
+      "caption_ru": "«Кругом меня цвел божий сад»."
+    },
+    {
+      "part": "13",
+      "after": 1,
+      "art": "9_stream",
+      "caption": "“Her pitcher held above her head.”",
+      "caption_ru": "«Держа кувшин над головой»."
+    },
+    {
+      "part": "16",
+      "after": 1,
+      "art": "12_leopard",
+      "caption": "“The mighty leopard.”",
+      "caption_ru": "«Могучий барс»."
+    },
+    {
+      "part": "17",
+      "after": 1,
+      "art": "13_fight",
+      "caption": "“The fight boiled up.”",
+      "caption_ru": "«Бой закипел»."
+    },
+    {
+      "part": "20",
+      "after": 1,
+      "art": "15_bell",
+      "caption": "“All suddenly a far bell’s stroke.”",
+      "caption_ru": "«Вдруг дальний колокола звон»."
+    },
+    {
+      "part": "23",
+      "after": 1,
+      "art": "18_fish",
+      "caption": "“And flocks of little speckled fish.”",
+      "caption_ru": "«И рыбок пестрые стада»."
+    },
+    {
+      "part": "26",
+      "after": 1,
+      "art": "20_acacias",
+      "caption": "“Two bushes of the white acacia.”",
+      "caption_ru": "«Акаций белых два куста»."
+    }
+  ],
+  "scenes": [
+    {
+      "id": 3,
+      "art": "1_confluence"
+    },
+    {
+      "id": 5,
+      "art": "2_captive"
+    },
+    {
+      "id": 6,
+      "art": "3_confession"
+    },
+    {
+      "id": 9,
+      "art": "4_tower"
+    },
+    {
+      "id": 10,
+      "art": "5_mountains"
+    },
+    {
+      "id": 11,
+      "art": "6_aul"
+    },
+    {
+      "id": 12,
+      "art": "7_storm"
+    },
+    {
+      "id": 14,
+      "art": "8_garden"
+    },
+    {
+      "id": 16,
+      "art": "9_stream"
+    },
+    {
+      "id": 18,
+      "art": "10_sakli"
+    },
+    {
+      "id": 19,
+      "art": "11_forest"
+    },
+    {
+      "id": 21,
+      "art": "12_leopard"
+    },
+    {
+      "id": 22,
+      "art": "13_fight"
+    },
+    {
+      "id": 24,
+      "art": "14_victory"
+    },
+    {
+      "id": 26,
+      "art": "15_bell"
+    },
+    {
+      "id": 27,
+      "art": "16_flower"
+    },
+    {
+      "id": 28,
+      "art": "17_noon"
+    },
+    {
+      "id": 30,
+      "art": "18_fish"
+    },
+    {
+      "id": 37,
+      "art": "19_farewell"
+    },
+    {
+      "id": 39,
+      "art": "20_acacias"
+    }
+  ],
+  "art_alt": {
+    "1_confluence": "Where two mountain rivers meet stands a ruined Georgian monastery on a hill; an old grey keeper sweeps a gravestone",
+    "2_captive": "A Russian general in a green greatcoat rides down a mountain road with a small captive boy before him; a monk waits by the monastery gate",
+    "3_confession": "In a stone cell by candlelight the sick youth raises himself on his bed and speaks to an old monk who sits beside him",
+    "4_tower": "A boy looks out from a high stone window at the sunny fields and mountains; a young pigeon huddles in a crevice of the wall",
+    "5_mountains": "At dawn the snowy Caucasus shines beyond rose-coloured ridges; small white clouds travel east like a caravan, and dark crags stretch toward each other across a gorge",
+    "6_aul": "The remembered home: a mountain village in the evening, a father in chain mail with a long dagger before his house, three young sisters, and horses coming home along a shallow stream",
+    "7_storm": "In a black night of thunderstorm the youth runs from the monastery with arms flung wide, as a branching lightning lights the mountains and rain slants down",
+    "8_garden": "A clear blue morning: the youth sits in a wild garden hung with grapes and flowers, with small birds, above a deep gorge with a rushing torrent",
+    "9_stream": "A young Georgian woman with a white veil thrown back carries a pitcher on her head down a narrow path to the mountain stream; the youth watches hidden among the bushes",
+    "10_sakli": "By moonlight a small light glows in one of two mountain huts under the cliff; the youth stands far off, looking, with the snowy chain silver behind",
+    "11_forest": "Lost in a dense dark forest, the youth stands small among huge trunks and thorns while the darkness seems to watch from every bush",
+    "12_leopard": "On a moonlit sandy clearing ringed by forest a leopard rolls playfully on its back; its coat shines silver, and the youth watches from the trees holding a forked branch",
+    "13_fight": "The combat in the moonlight: the youth stands firm with his forked branch raised as the leopard leaps toward him across the clearing",
+    "14_victory": "As the sky grows pale the leopard lies still as if asleep, and the youth stands beside it with bowed head, the branch lowered",
+    "15_bell": "At sunrise the youth sits on a hillside with his face in his hand, as the bell of the same monastery he fled rings out below",
+    "16_flower": "A pale flower in a pot, grown in a dungeon, droops in a bright garden of red roses under a burning sun",
+    "17_noon": "A white-hot noon: rocks shimmer, dry grass stands still, and a yellow snake slides across the sand near the youth, who lies exhausted",
+    "18_fish": "A dream at the bottom of a cool river: the youth lies on the sand while a golden fish with green eyes circles above him and sings among small speckled fish",
+    "19_farewell": "By a candle burning low the dying youth gives his hand to the old monk; through the narrow window the far mountains grow pale",
+    "20_acacias": "In the monastery garden two white acacias bloom over thick grass in the golden light, and far beyond them rises the snowy Caucasus"
+  },
+  "focus": {
+    "1_confluence": [
+      [
+        0.55,
+        0.35
+      ],
+      [
+        0.2,
+        0.75
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "2_captive": [
+      [
+        0.36,
+        0.55
+      ],
+      [
+        0.8,
+        0.65
+      ],
+      [
+        0.6,
+        0.25
+      ]
+    ],
+    "3_confession": [
+      [
+        0.32,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.52,
+        0.25
+      ]
+    ],
+    "4_tower": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.28,
+        0.65
+      ],
+      [
+        0.78,
+        0.55
+      ]
+    ],
+    "5_mountains": [
+      [
+        0.5,
+        0.3
+      ],
+      [
+        0.2,
+        0.7
+      ],
+      [
+        0.8,
+        0.7
+      ]
+    ],
+    "6_aul": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.82,
+        0.68
+      ]
+    ],
+    "7_storm": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.66,
+        0.25
+      ],
+      [
+        0.82,
+        0.6
+      ]
+    ],
+    "8_garden": [
+      [
+        0.28,
+        0.65
+      ],
+      [
+        0.55,
+        0.2
+      ],
+      [
+        0.8,
+        0.7
+      ]
+    ],
+    "9_stream": [
+      [
+        0.62,
+        0.45
+      ],
+      [
+        0.18,
+        0.65
+      ],
+      [
+        0.68,
+        0.8
+      ]
+    ],
+    "10_sakli": [
+      [
+        0.74,
+        0.62
+      ],
+      [
+        0.28,
+        0.65
+      ],
+      [
+        0.45,
+        0.2
+      ]
+    ],
+    "11_forest": [
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.18,
+        0.35
+      ],
+      [
+        0.82,
+        0.4
+      ]
+    ],
+    "12_leopard": [
+      [
+        0.55,
+        0.7
+      ],
+      [
+        0.12,
+        0.6
+      ],
+      [
+        0.72,
+        0.18
+      ]
+    ],
+    "13_fight": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.68,
+        0.5
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "14_victory": [
+      [
+        0.62,
+        0.7
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.2
+      ]
+    ],
+    "15_bell": [
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.28,
+        0.65
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "16_flower": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.18,
+        0.7
+      ],
+      [
+        0.8,
+        0.2
+      ]
+    ],
+    "17_noon": [
+      [
+        0.66,
+        0.78
+      ],
+      [
+        0.28,
+        0.6
+      ],
+      [
+        0.5,
+        0.15
+      ]
+    ],
+    "18_fish": [
+      [
+        0.56,
+        0.4
+      ],
+      [
+        0.35,
+        0.75
+      ],
+      [
+        0.82,
+        0.25
+      ]
+    ],
+    "19_farewell": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.66,
+        0.55
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "20_acacias": [
+      [
+        0.5,
+        0.3
+      ],
+      [
+        0.22,
+        0.6
+      ],
+      [
+        0.5,
+        0.78
+      ]
+    ]
+  },
+  "fx": {
+    "1_confluence": "leaves",
+    "3_confession": "flicker",
+    "7_storm": "rain",
+    "10_sakli": "flicker",
+    "19_farewell": "flicker",
+    "20_acacias": "leaves"
+  },
+  "glossary": [
+    [
+      "Mtsyri",
+      "Georgian for a monk who does not yet serve; a novice."
+    ],
+    [
+      "Aragva and Kura",
+      "two rivers of Georgia that meet at Mtskheta, the old capital."
+    ],
+    [
+      "Georgia",
+      "in 1801 the Georgian kingdom was joined to the Russian Empire; the last lines of section 1 speak of this."
+    ],
+    [
+      "Tiflis",
+      "the old name of Tbilisi."
+    ],
+    [
+      "chamois",
+      "a small, shy goat-antelope of the mountains."
+    ],
+    [
+      "Caucasus",
+      "the great mountain range between the Black and Caspian seas."
+    ],
+    [
+      "mountain village",
+      "in the original an aul, a village of the Caucasian highlanders."
+    ],
+    [
+      "mountain huts",
+      "saklyas, the flat-roofed stone houses of the Caucasus."
+    ],
+    [
+      "veil",
+      "the chadra, a long covering worn by women."
+    ],
+    [
+      "leopard",
+      "the bars of the original, the leopard of the Caucasus."
+    ],
+    [
+      "Evil Spirit",
+      "the fallen angel, cast down from heaven."
+    ],
+    [
+      "corncrake",
+      "a field bird with a harsh, repeated call."
+    ]
+  ],
+  "thumb_art": "13_fight",
+  "thumb_position": "50% 50%",
+  "thumb_sub": "A POEM OF THE CAUCASUS<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#141c40",
+    "#223628"
+  ],
+  "summary": "A boy of the mountains, carried off as a captive and raised in a Georgian monastery, runs away on a night of storm. For three days he is free. Dying, he tells an old monk what he saw: the garden of God, a girl at the stream, the fight with a leopard. Lermontov’s poem of 1840.",
+  "site_description": "A captive child from the mountains grows up in a Georgian monastery. On the eve of taking his vows he vanishes into a night of thunderstorm, and three days later he is found in the steppe, close to death. His confession is the poem: three days of freedom, the longing for a home he barely remembers, a girl with a pitcher at the stream, a fight with a leopard, and the bell that tells him he has come back to his prison. Lermontov’s poem of 1840 in a new English translation that follows the Russian line for line.",
+  "tags": [
+    "Lermontov",
+    "Mikhail Lermontov",
+    "Mtsyri",
+    "The Novice",
+    "narrative poem",
+    "Caucasus",
+    "Romantic poetry",
+    "audiobook",
+    "full cast audiobook",
+    "classic literature",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Lermontov #Mtsyri #audiobook #poetry #russianliterature",
+  "playlist": "PLVuswr3XMg9E",
+  "ru": {
+    "title": "Мцыри",
+    "author": "Михаил Лермонтов",
+    "names": {
+      "1": "Забытый монастырь",
+      "2": "Пленный мальчик",
+      "3": "Исповедь",
+      "4": "Сирота",
+      "5": "Жажда жизни",
+      "6": "Горы",
+      "7": "Отцовский дом",
+      "8": "Гроза",
+      "9": "Побег",
+      "10": "Над бездной",
+      "11": "Божий сад",
+      "12": "Песня у потока",
+      "13": "Грузинка",
+      "14": "Лунная ночь",
+      "15": "Лес",
+      "16": "Барс",
+      "17": "Схватка",
+      "18": "Победа",
+      "19": "Следы когтей",
+      "20": "Колокол",
+      "21": "Темничный цветок",
+      "22": "Полдневный зной",
+      "23": "Золотая рыбка",
+      "24": "Найден",
+      "25": "Прощание",
+      "26": "Последняя просьба"
+    },
+    "note": "Мцыри — на грузинском языке значит «неслужащий монах», нечто вроде «послушника». (Прим. М. Ю. Лермонтова.)",
+    "source_note": "Текст поэмы по ilibrary.ru (Интернет-библиотека Алексея Комарова), сверен с ru.wikisource.org.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст поэмы находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания.",
+    "description": "Мальчика-горца, взятого в плен, вырастили в грузинском монастыре. Перед самым постригом он бежит в грозовую ночь, а через три дня его находят в степи без чувств. Умирая, он рассказывает старому монаху, что видел на воле: божий сад, грузинку у потока, бой с барсом — и как колокол вернул его в тюрьму. Поэма Лермонтова о свободе и тоске по родине.",
+    "thumb_sub": "ПОЭМА О СВОБОДЕ<br>АУДИОКНИГА",
+    "hashtags": "#Лермонтов #Мцыри #аудиокнига #поэзия #русскаяклассика",
+    "tags": [
+      "Лермонтов",
+      "Михаил Лермонтов",
+      "Мцыри",
+      "поэма",
+      "Кавказ",
+      "аудиокнига",
+      "русская классика",
+      "школьная программа"
+    ]
+  }
+}

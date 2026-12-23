@@ -1,0 +1,35 @@
+{
+"alignment_fixes":[
+{"chapter":"3.2.VII","replace_groups_from_index":14,"replace_groups_to_index":16,"new_groups":[{"ru":[14],"en":[14]},{"ru":[15],"en":[15]},{"ru":[16],"en":[16,17]},{"ru":[17],"en":[18]},{"ru":[18],"en":[19]}],"why":"Machine group G15 has empty EN and G14/G16 are shifted: Lavrushka's 'We know that you have Bonaparte' (RU16) is EN16 and the rest of RU16 (translator passes it on, Thiers, Napoleon to Berthier) is EN17; 'The fact was accordingly conveyed' = RU17 = EN18; RU18 = EN19."}
+],
+"differences":[
+{"chapter":"3.2.X","ru_par":22,"en_par":21,"kind":"omission","ru":"требуя к себе то Алпатыча, то Михаила Ивановича, то Тихона, то Дрона","en":"sending now for Michael Ivánovich and now for Tíkhon or Dron","note":"Alpatych is not named among those she sends for (he is then said to be away)."}
+],
+"ru_fixes":[
+{"chapter":"3.2.VIII","old":"Он пожал ее руку","new":"Он пожал ее руку.","why":"missing final full stop"},
+{"chapter":"3.2.IX","old":"А?..Что ж вы думаете","new":"А?.. Что ж вы думаете","why":"missing space after ellipsis"},
+{"chapter":"3.2.X","old":"об отъезде? — спросила она","new":"об отъезде? — спросила она.","why":"missing final full stop"},
+{"chapter":"3.2.X","old":"всё равно теперь.— сказала она","new":"всё равно теперь, — сказала она","why":"full stop before dash of speech tag; should be comma and spaced dash"},
+{"chapter":"3.2.X","old":"от чего от просил уволить себя","new":"от чего он просил уволить себя","why":"typo 'от' for 'он' (in both WS and AZ)"}
+],
+"en_fixes":[],
+"ru_source_decisions":[
+{"chapter":"3.2.VIII","ru_par":2,"decision":"ws","note":"'в самой тайне души своей' is right (Maude: 'in the depth of his soul'); AZ 'души всей' is a corruption."},
+{"chapter":"3.2.IX","ru_par":8,"decision":"ws","note":"'Алпатыч, приехавший' agrees with the subject; AZ 'приехавшим' is wrong."},
+{"chapter":"3.2.IX","ru_par":18,"decision":"ws","note":"'итти' vs 'идти' is only old versus modern spelling; WS keeps the original."},
+{"chapter":"3.2.X","ru_par":44,"decision":"ws","note":"AZ has a stray 'ж' ('сомневалась в его преданности, ж что'); WS correct. (Both share the typo 'от просил', fixed in ru_fixes.)"}
+],
+"captions":{
+"3.2.VII":{"en":"Napoleon and the Cossack Lavrúshka","ru":"Наполеон и казак Лаврушка"},
+"3.2.VIII":{"en":"Old Prince Bolkónski's last illness and death","ru":"Болезнь и смерть старого князя"},
+"3.2.IX":{"en":"The Boguchárovo peasants and Elder Dron","ru":"Богучаровские мужики и староста Дрон"},
+"3.2.X":{"en":"Princess Mary decides to leave Boguchárovo","ru":"Княжна Марья решает уехать из Богучарова"}
+},
+"uncertain":[
+{"chapter":"3.2.VII","note":"RU[2] reads 'Lelorme d’Ideville. догнал Наполеона' (full stop then lowercase), probably a lost Tolstoy footnote marker; left as is. Maude spells the name 'Lelorgne'."},
+{"chapter":"3.2.VIII","note":"RU[28] 'Душа, душа болит' is rendered by Maude 'My mind, my mind aches?'; free but left unreported."},
+{"chapter":"3.2.X","note":"RU[43] 'вели от меня ключи, принять' has a comma probably not in the original; left as is."}
+],
+"source_notes":"Chapters 3.2.VII-X: Maude is close throughout; only a few long paragraph-boundary offsets (VIII G9 and VII G14-G16), all inside the same groups apart from the VII fix. Typos in both Russian sources: 'от просил' (X).",
+"coverage":"All groups of 3.2.VII, VIII, IX and X read in both languages in full."
+}

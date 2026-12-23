@@ -1,0 +1,25 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"4.3.VII","ru_par":5,"en_par":5,"kind":"other","ru":"Василий Федорович","en":"Vasíli Dmítrich","note":"Patronymic differs: the Russian text prints Fedorovich here (Tolstoy's own inconsistency); Maude normalises to Dmítrich. Not a fault to fix."},
+{"chapter":"4.3.V","ru_par":2,"en_par":2,"kind":"mistranslation","ru":"яровое поле","en":"a field of spring rye","note":"Minor: 'яровое' is spring-sown grain in general, not specifically rye. Cosmetic, left as is."}
+],
+"ru_fixes": [],
+"en_fixes": [
+{"chapter":"4.3.VII","old":"“Entrez, entrez.” [(2) “Come in, come in.”](2)","new":"“Entrez, entrez.” [“Come in, come in.”]","why":"stray footnote marker (2) left in the English"},
+{"chapter":"4.3.X","old":"it was of Ukranian breed","new":"it was of Ukrainian breed","why":"typo"}
+],
+"ru_source_decisions": [],
+"captions": {
+"4.3.IV":{"en":"Denísov's band meets Pétya Rostóv","ru":"Отряд Денисова и встреча с Петей Ростовым"},
+"4.3.V":{"en":"Scouting the French at Shámshevo","ru":"Разведка французов у Шамшева"},
+"4.3.VI":{"en":"Tíkhon returns without a prisoner","ru":"Тихон возвращается без пленного"},
+"4.3.VII":{"en":"Pétya at the watchhouse with the drummer boy","ru":"Петя в караулке с мальчиком-барабанщиком"},
+"4.3.VIII":{"en":"Dólokhov arrives and argues over prisoners","ru":"Приезд Долохова и спор о пленных"},
+"4.3.IX":{"en":"Pétya and Dólokhov in the French camp","ru":"Петя и Долохов во французском лагере"},
+"4.3.X":{"en":"Pétya's dream before the attack","ru":"Петя перед нападением: сон и музыка"}
+},
+"uncertain": [],
+"source_notes": ["No RUSSIAN SOURCE DISAGREEMENTS sections in any of these seven chapters. Machine pairing looked correct throughout; EN chapters contain Maude's 'w' for 'r' in Denísov's speech, which is original."],
+"coverage": "All seven chapters (4.3.IV-X) read completely, every group in both languages; no omissions found, translation is faithful."
+}

@@ -1,0 +1,599 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "XXVII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      21
+     ]
+    }
+   ],
+   "why": "Machine groups are shifted. EN 4 ('When Evgenii last visited us... more discreet') translates the speech inside RU 3, not RU 2 (RU 2 = EN 2 'Before we will disturb you...'). RU 3 (the long paragraph 'Он сдержал свое обещание ... Вот тебе и прогресс') = EN 3..15. EN 16-19 (Occasionally Bazarov would repair to the village ... 'new chapel') = RU 4, and EN 20 (Tell me something about the world ... three fishes?) is the end of RU 4 ('Ты мне растолкуй, что такое есть ваш мир?'); RU 5 is only EN 21 (the peasant's answer)."
+  },
+  {
+   "chapter": "XXVII",
+   "replace_groups_from_index": 135,
+   "replace_groups_to_index": 136,
+   "new_groups": [
+    {
+     "ru": [
+      157
+     ],
+     "en": [
+      182,
+      183,
+      184,
+      185
+     ]
+    },
+    {
+     "ru": [
+      158
+     ],
+     "en": [
+      186,
+      187
+     ]
+    }
+   ],
+   "why": "EN 186 is the '* * * * *' separator that belongs before the closing paragraph (RU 158), not at the end of RU 157. Minor."
+  },
+  {
+   "chapter": "XXVI",
+   "replace_groups_from_index": 21,
+   "replace_groups_to_index": 21,
+   "new_groups": [
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      22,
+      23,
+      24
+     ],
+     "en": [
+      22
+     ]
+    }
+   ],
+   "why": "Optional tidy split: EN 21 is Bazarov's 'I am far from good' (RU 21); EN 22 holds Anna's cut-off line, 'You are free', and the footsteps dying away (RU 22-24). The merged group was already correct as a block."
+  },
+  {
+   "chapter": "XXVI",
+   "replace_groups_from_index": 55,
+   "replace_groups_to_index": 55,
+   "new_groups": [
+    {
+     "ru": [
+      61
+     ],
+     "en": [
+      64,
+      65
+     ]
+    },
+    {
+     "ru": [
+      62,
+      63
+     ],
+     "en": [
+      66
+     ]
+    }
+   ],
+   "why": "Optional tidy split: EN 64 + EN 65 (her reflection 'Bazarov was right') = RU 61; EN 66 ('Children, is love...' and the aftermath) = RU 62-63. The merged group was already correct as a block."
+  },
+  {
+   "chapter": "XXVIII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      2,
+      3
+     ]
+    }
+   ],
+   "why": "RU 0 (six months passed ... Anna Sergeevna left for Moscow) = EN 0-1; RU 1 (at three o'clock all sat down ... Nikolai rose to address Pavel) = EN 2-3. The merged group was already correct as a block; the split is cleaner."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "XXVI",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "fact",
+   "ru": "тотчас после чаю",
+   "en": "after breakfast",
+   "note": "Anna called Katia in right after tea, not after breakfast."
+  },
+  {
+   "chapter": "XXVI",
+   "ru_par": 44,
+   "en_par": 42,
+   "kind": "tense/meaning",
+   "ru": "Этот меня любил!",
+   "en": "The man still loves me",
+   "note": "Past tense in Russian ('this man loved me'); English makes it present."
+  },
+  {
+   "chapter": "XXVI",
+   "ru_par": 51,
+   "en_par": 51,
+   "kind": "speaker/meaning",
+   "ru": "Эх, друг любезный! ... как ты выражаешься!",
+   "en": "Merely my way of expressing myself.",
+   "note": "Bazarov mocks Arkady's phrasing ('how you put it!'); Hogarth turns it into Bazarov excusing his own way of speaking."
+  },
+  {
+   "chapter": "XXVI",
+   "ru_par": 51,
+   "en_par": 51,
+   "kind": "mistranslation",
+   "ru": "Иная барышня только от того и слывет умною, что умно вздыхает",
+   "en": "maidens earn cheap reputations by merely smiling at right moments",
+   "note": "'умно вздыхает' = sighs cleverly; English has 'smiling'."
+  },
+  {
+   "chapter": "XXVI",
+   "ru_par": 51,
+   "en_par": 53,
+   "kind": "loose/omission",
+   "ru": "ты невольно любуешься собою, тебе приятно самого себя бранить; а нам это скучно — нам других подавай! нам других ломать надо!",
+   "en": "you derive a certain gratification from indulging in self-criticism ... Tools of an altogether different kind are what we need",
+   "note": "'We need others, we must break others' is replaced by an invented 'tools' sentence; 'вы не деретесь ... а мы драться хотим' becomes 'battle and bloodshed' (bloodshed and 'blooded' are additions); 'нет ни дерзости, ни злости' becomes 'lack coolness and venom'."
+  },
+  {
+   "chapter": "XXVI",
+   "ru_par": 66,
+   "en_par": 66,
+   "kind": "mistranslation",
+   "ru": "любовь чувство напускное?",
+   "en": "is love an empirical sentiment?",
+   "note": "'напускной' = put-on, affected, not 'empirical'."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 3,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "надела бы я ему ладанку на шею, да ведь он не позволит",
+   "en": "Yet I may not even put my arms around his neck!",
+   "note": "Arina means she would hang an amulet (ладанка) round his neck but he would not allow it; English invents an embrace."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 3,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "перебирает шнурками ридикюля",
+   "en": "pluck nervously at the strings of her cap",
+   "note": "Reticule (handbag), not cap."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 3,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "щей или борщу",
+   "en": "cabbage soup or beef with horse-radish",
+   "note": "Borshch is rendered as beef with horse-radish."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 3,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "осведомился однажды об отце Алексее",
+   "en": "on one occasion he even paid Father Alexis a visit!",
+   "note": "He only inquired about Father Alexis."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 3,
+   "en_par": "4-15",
+   "kind": "alignment/ordering",
+   "ru": "Мы, матушка моя ... в первый приезд Енюшки",
+   "en": "EN 4 (placed with RU 2)",
+   "note": "Vasili's remark to his wife is in RU 3, not RU 2 (see alignment fix)."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 4,
+   "en_par": 19,
+   "kind": "loose",
+   "ru": "А мы могим... тоже, потому, значит... какой положен у нас, примерно, придел",
+   "en": "We might do all that if first we had a new chapel here.",
+   "note": "Free but defensible (придел = side-chapel); the peasant's muddled answer is made explicit."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 21,
+   "en_par": 41,
+   "kind": "mistranslation",
+   "ru": "Они почему-то вскрывать его собирались",
+   "en": "though they tried to conceal the body, I succeeded in discovering it",
+   "note": "'вскрывать' = to open up / dissect (autopsy). English reverses the sense (conceal/discover)."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 23,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "я попросил уездного врача; ну, и порезался",
+   "en": "on repairing to the district physician, found that he did not possess what I wanted",
+   "note": "The RU says Bazarov asked the district doctor (to do the autopsy) and cut himself; the hell-stone is not mentioned. English invents the missing remedy (the later 'did the district doctor have no hell-stone?' then follows, but here it is an addition)."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 50,
+   "en_par": 69,
+   "kind": "minor",
+   "ru": "липового чаю",
+   "en": "lime-juice tea",
+   "note": "Linden-blossom tea (липовый цвет, RU 53), not lime juice."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 54,
+   "en_par": 74,
+   "kind": "minor",
+   "ru": "'Да что с ним?'",
+   "en": "What is the matter with our Eniusha?",
+   "note": "Added 'our Eniusha'; trivial."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 73,
+   "en_par": 95,
+   "kind": "omission",
+   "ru": "к Одинцовой, Анне Сергеевне",
+   "en": "Madame Odintsov, the lady landowner of this neighbourhood",
+   "note": "Her first name and patronymic is dropped."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 84,
+   "en_par": 106,
+   "kind": "mistranslation",
+   "ru": "из восьми вычесть десять, сколько выйдет?",
+   "en": "Eight and ten--what do they make?",
+   "note": "Bazarov tests himself by subtracting (8 minus 10), not adding."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 84,
+   "en_par": 108,
+   "kind": "omission",
+   "ru": "сама Анфисушка ничего не умела сказать ей",
+   "en": "With her, in silence, sat Anfisushka",
+   "note": "Anfisushka could not find a word to say to her; English only says she sat in silence. Also 'низенькая скамеечка' becomes 'a chair'."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 103,
+   "en_par": 128,
+   "kind": "omission",
+   "ru": "ведь и беспамятных причащают",
+   "en": "I will allow the Last Sacrament to be administered",
+   "note": "Loses 'even the unconscious are given communion'."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 129,
+   "en_par": 156,
+   "kind": "omission",
+   "ru": "А, а! так этто фот как этто... Пошалуй...",
+   "en": "(nothing)",
+   "note": "The German doctor's broken-Russian answer is left out; EN 156 contains only the old man's 'Ich habe----' and the suggestion to speak Russian."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 140,
+   "en_par": 166,
+   "kind": "free",
+   "ru": "и фюить!",
+   "en": "then they will write Fuit.",
+   "note": "'фюить' is a whistle (everything is over); Hogarth substitutes a Latin word."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 144,
+   "en_par": 170,
+   "kind": "mistranslation",
+   "ru": "вилять хвостом не стану",
+   "en": "I am not going to put my tail between my legs",
+   "note": "'Wag the tail' (fawn, cringe), not 'tail between legs'."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 151,
+   "en_par": 176,
+   "kind": "mistranslation (serious)",
+   "ru": "ведь я вас не поцеловал тогда",
+   "en": "I kissed you that time, did I not",
+   "note": "Negation lost: Bazarov says he did NOT kiss her then."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 157,
+   "en_par": 182,
+   "kind": "mistranslation",
+   "ru": "один глаз его раскрылся ... что-то похожее на содрогание ужаса",
+   "en": "one of the dying man's eyelids raised itself ... an expression of distaste",
+   "note": "'содрогание ужаса' = a shudder of horror, not distaste."
+  },
+  {
+   "chapter": "XXVII",
+   "ru_par": 157,
+   "en_par": 184,
+   "kind": "mistranslation",
+   "ru": "Я говорил, что я возропщу ... и возропщу, возропщу!",
+   "en": "I declare that I protest! ... I declare that I protest, that I protest",
+   "note": "The 'I said I would murmur against God' is lost; 'возроптать' is to rebel against God."
+  },
+  {
+   "chapter": "XXVIII",
+   "ru_par": 4,
+   "en_par": 6,
+   "kind": "mistranslation/speaker",
+   "ru": "А я хорошо приготовился!",
+   "en": "Neither am I.",
+   "note": "RU says 'And I am well prepared!' (ironic, Nikolai's own failed speech just before); English says the opposite. Check which brother speaks; the English also changes the flow ('позволь тебя обнять')."
+  },
+  {
+   "chapter": "XXVIII",
+   "ru_par": 6,
+   "en_par": 8,
+   "kind": "addition",
+   "ru": "— В память Базарова, — шепнула Катя",
+   "en": "Yes, and I drink to the memory of Bazarov",
+   "note": "Added 'Yes,'; trivial."
+  },
+  {
+   "chapter": "XXVIII",
+   "ru_par": 8,
+   "en_par": "11-15",
+   "kind": "omission",
+   "ru": "Аркадий сделался рьяным хозяином, и 'ферма' уже приносит ...; Николай Петрович попал в мировые посредники",
+   "en": "Nikolai Petrovitch, too, is constant in his endeavours to make peace on the property",
+   "note": "'мировой посредник' (peace mediator in land settlements) is rendered loosely; 'ферма' dropped. Minor."
+  },
+  {
+   "chapter": "XXVIII",
+   "ru_par": 10,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "Отец им помыкает по-прежнему",
+   "en": "his father continues to send him remittances",
+   "note": "'помыкает' = bosses him about, not sends money. Also 'Говорят, его кто-то недавно побил' becomes 'a second thrashing'."
+  },
+  {
+   "chapter": "XXVIII",
+   "ru_par": 10,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "да с великим Елисевичем",
+   "en": "(not translated)",
+   "note": "The 'great Eliseevich' (Kukshina's circle) is omitted; EN says her circle is chiefly composed of the chemists. Also RU 10 says Kukshina studies architecture, EN keeps that."
+  },
+  {
+   "chapter": "XXVIII",
+   "ru_par": 11,
+   "en_par": 18,
+   "kind": "fact",
+   "ru": "из недалекой деревушки",
+   "en": "from the neighbouring manor-house",
+   "note": "The old couple come from a nearby village, not a manor-house; EN 18 also adds 'Vasilitch' in 'Evgenii Vasilitch Bazarov' ('Евгений Базаров' in RU)."
+  },
+  {
+   "chapter": "XXVIII",
+   "ru_par": 11,
+   "en_par": 19,
+   "kind": "omission",
+   "ru": "не об одном вечном спокойствии говорят нам они, о том великом спокойствии 'равнодушной' природы; они говорят также о вечном примирении",
+   "en": "speak to us of naught but the eternal, mighty calm of 'unheeding' nature, as an image of the Eternal Reconciliation",
+   "note": "Turgenev says they speak NOT ONLY of eternal calm BUT ALSO of reconciliation; Hogarth's 'naught but' changes the sense and drops 'also'. Serious for the last paragraph."
+  },
+  {
+   "chapter": "XXVIII",
+   "ru_par": 8,
+   "en_par": 13,
+   "kind": "minor",
+   "ru": "Княжна Х... я умерла забытая в самый день смерти",
+   "en": "As for the Princess, she is dead, and her memory perished with her",
+   "note": "'forgotten on the very day of her death' paraphrased."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "XXVIII",
+   "old": "très distingue.",
+   "new": "très distingué.",
+   "why": "missing accent (one of the French accents not restored)"
+  },
+  {
+   "chapter": "XXVI",
+   "old": "Словно обаяние употребительнее",
+   "new": "Слово \"обаяние\" употребительнее",
+   "why": "Probably a scan or edition error: sense and the English ('The term fascination comes handier') require 'Слово «обаяние»'. Medium confidence; apply only if the text is meant to follow the usual edition."
+  },
+  {
+   "chapter": "XXVIII",
+   "old": "Княжна Х... я умерла",
+   "new": "Княжна Х...я умерла",
+   "why": "Low confidence: the usual edition prints 'Х...я' (a feminine ending of an abbreviated name); here a space splits it. Optional."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "XXVI",
+   "old": "lived our fives and",
+   "new": "lived our lives and",
+   "why": "OCR (in Gutenberg original too)"
+  },
+  {
+   "chapter": "XXVI",
+   "old": "accepted aims",
+   "new": "accepted alms",
+   "why": "OCR"
+  },
+  {
+   "chapter": "XXVI",
+   "old": "act of smiting, turned",
+   "new": "act of smiling, turned",
+   "why": "OCR"
+  },
+  {
+   "chapter": "XXVI",
+   "old": "Tools' of an altogether",
+   "new": "Tools of an altogether",
+   "why": "stray apostrophe (in Gutenberg original too)"
+  },
+  {
+   "chapter": "XXVI",
+   "old": "But what do mean by that word",
+   "new": "But what do you mean by that word",
+   "why": "missing word"
+  },
+  {
+   "chapter": "XXVI",
+   "old": "a lack of gravity \"--he was speaking",
+   "new": "a lack of gravity\"--he was speaking",
+   "why": "stray space before closing quote"
+  },
+  {
+   "chapter": "XXVI",
+   "old": "I so least of the two",
+   "new": "I least of the two",
+   "why": "Low confidence: 'so' looks like a scan or typo; RU is 'особенно я' (especially I). Check against the printed edition before applying."
+  },
+  {
+   "chapter": "XXVII",
+   "old": "but I The age of truth is coming in",
+   "new": "but 'The age of truth is coming in",
+   "why": "stray 'I' for an opening quote mark"
+  },
+  {
+   "chapter": "XXVII",
+   "old": "\"Nay,\" he said. You need not be afraid. \"But will you not sit down?",
+   "new": "\"Nay,\" he said, \"you need not be afraid. But will you not sit down?",
+   "why": "broken quotation marks (present in Gutenberg original)"
+  },
+  {
+   "chapter": "XXVII",
+   "old": "It Ah, how perfect you are!",
+   "new": "It--Ah, how perfect you are!",
+   "why": "missing dash or ellipsis (present in Gutenberg original)"
+  },
+  {
+   "chapter": "XXVIII",
+   "old": "Nikaiai Petrovitch",
+   "new": "Nikolai Petrovitch",
+   "why": "OCR"
+  },
+  {
+   "chapter": "XXVIII",
+   "old": "how much we But, to tell",
+   "new": "how much we---- But, to tell",
+   "why": "missing dash (present in Gutenberg original); optional"
+  },
+  {
+   "chapter": "XXVIII",
+   "old": "End of Project Gutenberg's Fathers and Sons, by Ivan Sergeevich Turgenev",
+   "new": "",
+   "why": "Gutenberg footer sits in the last EN paragraph (index 20); delete the paragraph (it is also the third member of group RU [11,12] / EN [18,19,20])."
+  }
+ ],
+ "title_notes": [
+  "XXVI 'The Last Meeting with Odintsova' / 'Последняя встреча с Одинцовой': does not fit well. The chapter is mostly Arkady's proposal to Katia in the portico, the overheard talk of Odintsova and Bazarov, Bazarov's farewell to Odintsova, and his parting from Arkady; and it is NOT their last meeting (she comes to his deathbed in XXVII). Suggest 'The Portico' / 'Портик', or 'Two Declarations and a Farewell' / 'Два объяснения и прощание'. 'Arkady and Katia' would clash with XXV's title, so avoid it.",
+  "XXVII 'The Illness' / 'Болезнь Базарова': fits (illness, Odintsova's visit, death). 'Bazarov's Illness and Death' / 'Болезнь и смерть Базарова' would be more exact, but keeps the original title if the death should not be spoiled.",
+  "XXVIII 'Epilogue' / 'Эпилог': fits."
+ ],
+ "glossary_notes": [
+  "No claim in the glossary about chapters XXVI-XXVIII is wrong. The 'silver ash-tray in the shape of a peasant shoe' (XXVIII) is correct (RU 'лапоть', bast shoe; Hogarth: clog). Glossary lacks entries that XXVIII would use: 'Mancipation' (joke on 'emancipation', EN 13); 'Koliazin' is not explained; and the 'hell-stone' (lapis infernalis, silver nitrate) in XXVII. Optional additions only."
+ ],
+ "coverage": "Read in full, in both languages, every group of XXVI (56 groups), XXVII (137 groups) and XXVIII (10 groups), i.e. all paragraphs, not a sample. Differences were found by reading the Russian against the English paragraph by paragraph; the huge paragraph XXVIII RU 8-10 and the epilogue were compared in whole but with less line-by-line care than the dialogue. Russian scan errors: I read the whole Russian text of the three chapters and also ran scripts for doubled words, mixed Latin/Cyrillic words, digits and odd characters (found only the missing accent in 'très distingue'); I listed all words occurring once in the whole book and skimmed them, but there is no Russian dictionary, so subtle one-letter typos that give real words could escape me. English scan errors: dictionary check against /usr/share/dict plus whole-book vocabulary, a quote-balance check, and a check against raw/pg47935.txt (most of the English errors are in the Gutenberg original too, so they are source typos, not our scan). Titles/glossary: read book.json names, ru.names and glossary. No files other than this report were written."
+}

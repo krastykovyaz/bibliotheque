@@ -1,0 +1,241 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "5.2.II",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      6
+     ]
+    }
+   ],
+   "why": "EN[3] already ends with the Russian RU[4] sentence; EN[4..6] correspond to RU[5..7] one to one."
+  },
+  {
+   "chapter": "5.2.IV",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 14,
+   "new_groups": [
+    {
+     "ru": [
+      14,
+      15,
+      16
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      15
+     ]
+    }
+   ],
+   "why": "EN[14] holds the three alternatives RU[14-16]; EN[15] is RU[17]."
+  },
+  {
+   "chapter": "5.2.VII",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 1,
+   "new_groups": [
+    {
+     "ru": [
+      1,
+      2
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "EN[1] starts with RU[1] but also contains the first half of RU[2]; EN[2] is the rest of RU[2]; EN[3] covers RU[3] and RU[4]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "5.2.II",
+   "ru_par": 7,
+   "en_par": 6,
+   "kind": "addition",
+   "ru": "",
+   "en": "That Chateaubriand, Madame de Staël, and others spoke certain words to one another only affected their mutual relations but does not account for the submission of millions.",
+   "note": "Maude has an extra sentence not in the Russian text of the 1937 edition (probably from another Russian edition)."
+  },
+  {
+   "chapter": "5.2.IV",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "other",
+   "ru": "В 1808-м году воля Рейнского Союза",
+   "en": "the Confederation of the Rhine transferred to Napoleon in 1806",
+   "note": "Year differs (RU 1808, EN 1806); Maude corrects Tolstoy's date."
+  },
+  {
+   "chapter": "5.2.V",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "addition",
+   "ru": "",
+   "en": "for it never occurred",
+   "note": "Short clause added by Maude."
+  },
+  {
+   "chapter": "5.2.VII",
+   "ru_par": 6,
+   "en_par": 5,
+   "kind": "addition",
+   "ru": "для очищения пути по рельсам",
+   "en": "to clear the snow from the rails",
+   "note": "Maude adds 'snow'."
+  },
+  {
+   "chapter": "5.2.VII",
+   "ru_par": 22,
+   "en_par": 22,
+   "kind": "other",
+   "ru": "такова природа этих явлений, что это их закон ... такова природа людей, что это закон",
+   "en": "it is so because it is inconceivable otherwise, because it must be so ... because it is unthinkable otherwise",
+   "note": "Maude paraphrases 'such is the nature of these phenomena/of people' as 'inconceivable otherwise'; meaning shifted but arguably intentional."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "5.2.II",
+   "old": "жесточайшіе убийства",
+   "new": "жесточайшие убийства",
+   "why": "stray Ukrainian/old letter і in a word otherwise in modern spelling"
+  },
+  {
+   "chapter": "5.2.V",
+   "old": "стоящие во главе животныя",
+   "new": "стоящие во главе животные",
+   "why": "old ending -ыя inconsistent with all other occurrences of животные in the passage"
+  },
+  {
+   "chapter": "5.2.IV",
+   "old": "ни Людовики ХІ-е",
+   "new": "ни Людовики XI-е",
+   "why": "Roman numeral typed with Cyrillic Х and Ukrainian І"
+  },
+  {
+   "chapter": "5.2.IV",
+   "old": "Людовики ХІV-е и Иоанны ІV-е",
+   "new": "Людовики XIV-е и Иоанны IV-е",
+   "why": "Roman numerals typed with Cyrillic Х and Ukrainian І"
+  },
+  {
+   "chapter": "5.2.IV",
+   "old": "Людовики XVІ-е и Карлы І-е",
+   "new": "Людовики XVI-е и Карлы I-е",
+   "why": "Roman numerals with Ukrainian І"
+  },
+  {
+   "chapter": "5.2.IV",
+   "old": "деятельность Людовика ХІV-го",
+   "new": "деятельность Людовика XIV-го",
+   "why": "Roman numeral with Cyrillic Х and Ukrainian І"
+  },
+  {
+   "chapter": "5.2.IV",
+   "old": "на Людовике XVІ-м",
+   "new": "на Людовике XVI-м",
+   "why": "Roman numeral with Ukrainian І"
+  },
+  {
+   "chapter": "5.2.IV",
+   "old": "Иоанна ІV-го и",
+   "new": "Иоанна IV-го и",
+   "why": "Roman numeral with Ukrainian І"
+  },
+  {
+   "chapter": "5.2.IV",
+   "old": "Так что. большая часть",
+   "new": "Так что большая часть",
+   "why": "stray full stop in place of nothing (no comma in Maude; sentence continues)"
+  },
+  {
+   "chapter": "5.2.IV",
+   "old": "с двумя долямилистиками",
+   "new": "с двумя долями-листиками",
+   "why": "two words run together (missing hyphen)"
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "5.2.II": {
+   "en": "Historians and the force behind nations",
+   "ru": "Историки и сила, движущая народами"
+  },
+  "5.2.III": {
+   "en": "The locomotive and the paper money of history",
+   "ru": "Паровоз и ассигнации истории"
+  },
+  "5.2.IV": {
+   "en": "Power and the jurists' transferred will",
+   "ru": "Власть и перенесение воль масс"
+  },
+  "5.2.V": {
+   "en": "The transferred-will theory examined",
+   "ru": "Теория перенесения воль масс"
+  },
+  "5.2.VI": {
+   "en": "Commands, events, and the army cone",
+   "ru": "Приказания, события и конус войска"
+  },
+  "5.2.VII": {
+   "en": "The ship's wake: what power is",
+   "ru": "Струя корабля: что такое власть"
+  }
+ },
+ "uncertain": [
+  "5.2.V RU[6] ends with a stray closing guillemet after '(...задние)»' -- left as printed.",
+  "5.2.II G4 and 5.2.VII G1/G3 paragraph splits differ between Russian and Maude; fixed by alignment_fixes."
+ ],
+ "source_notes": "Chapters 5.2.II-VII are pure historiographical argument; Roman numerals in 5.2.IV are typed with Cyrillic Х/Ukrainian І throughout the source. No RUSSIAN SOURCE DISAGREEMENTS sections in these files.",
+ "coverage": "All six chapters (5.2.II-VII) read completely, every group in both languages; scan for mixed-script words and doubled words done by script."
+}

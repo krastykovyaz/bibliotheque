@@ -1,0 +1,248 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.II",
+   "replace_groups_from_index": 52,
+   "replace_groups_to_index": 53,
+   "new_groups": [
+    {
+     "ru": [
+      56,
+      57
+     ],
+     "en": [
+      56
+     ]
+    },
+    {
+     "ru": [
+      58
+     ],
+     "en": [
+      57
+     ]
+    },
+    {
+     "ru": [
+      59
+     ],
+     "en": [
+      58,
+      59,
+      60
+     ]
+    }
+   ],
+   "why": "Garnett ends her paragraph with RU[57] ('Dounia, I must tell you, made her decision at once...'), so EN[56] covers RU[56]+RU[57]; the letter intro is EN[57] and the letter with its closing lines EN[58-60]."
+  },
+  {
+   "chapter": "3.III",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 16,
+   "new_groups": [
+    {
+     "ru": [
+      17,
+      18
+     ],
+     "en": [
+      17,
+      18
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      19
+     ]
+    }
+   ],
+   "why": "RU[18] (Razumihin: 'Вот за это-то я его и люблю') is the tail of EN[18]; Garnett joined it to the narration paragraph."
+  },
+  {
+   "chapter": "3.IV",
+   "replace_groups_from_index": 79,
+   "replace_groups_to_index": 81,
+   "new_groups": [
+    {
+     "ru": [
+      85
+     ],
+     "en": [
+      81
+     ]
+    },
+    {
+     "ru": [
+      86
+     ],
+     "en": [
+      82
+     ]
+    },
+    {
+     "ru": [
+      87
+     ],
+     "en": [
+      83
+     ]
+    },
+    {
+     "ru": [
+      88
+     ],
+     "en": [
+      84
+     ]
+    },
+    {
+     "ru": [
+      89
+     ],
+     "en": [
+      85
+     ]
+    }
+   ],
+   "why": "Machine groups were shifted: EN[83] is RU[87], EN[84] is the description RU[88], EN[85] is RU[89] (which was left with no EN)."
+  },
+  {
+   "chapter": "3.V",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5
+     ],
+     "en": [
+      4
+     ]
+    }
+   ],
+   "why": "RU[4] ('Это еще надо сообразить!') opens EN[4] ('I've got to think of that, he thought. Excuse me, please...'), joined with RU[5]; EN[3] ends with the Zametov paragraph RU[3]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.III",
+   "ru_par": 33,
+   "en_par": 33,
+   "kind": "omission",
+   "ru": "да и то в довольно слабых экземплярах...",
+   "en": "(none)",
+   "note": "Zossimov: harmonious man found one in tens or hundreds of thousands, 'and even then in rather weak specimens'; clause dropped."
+  },
+  {
+   "chapter": "3.III",
+   "ru_par": 110,
+   "en_par": 108,
+   "kind": "softening",
+   "ru": "Я еще никого не зарезала!..",
+   "en": "I am not committing a murder.",
+   "note": "Dounia: 'I have not yet cut anyone's throat' (a knife/throat image, which makes Raskolnikov's pallor pointed) flattened to a general statement."
+  },
+  {
+   "chapter": "3.III",
+   "ru_par": 38,
+   "en_par": 39,
+   "kind": "mistranslation",
+   "ru": "Ба! да и ты... с намерениями!..",
+   "en": "Bah! you, too, have ideals,",
+   "note": "'с намерениями' = with designs/intentions (a sneer at her calculated plan), not 'ideals'."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 25,
+   "en_par": 24,
+   "kind": "mistranslation",
+   "ru": "Последовал вопрос о чае",
+   "en": "Then followed an inquiry about breakfast",
+   "note": "RU says tea, EN says breakfast (and later 'to have it with him'); minor."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 59,
+   "en_par": 58,
+   "kind": "mistranslation",
+   "ru": "помеченную вчерашним числом",
+   "en": "which was dated the previous evening",
+   "note": "RU: dated yesterday; 'evening' is Garnett's addition. Minor."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 69,
+   "en_par": 70,
+   "kind": "omission",
+   "ru": "лучше верьте в него. Я верю.",
+   "en": "better have faith in him.",
+   "note": "Dounia's 'I do (have faith)' dropped; minor."
+  },
+  {
+   "chapter": "3.IV",
+   "ru_par": 102,
+   "en_par": 97,
+   "kind": "mistranslation",
+   "ru": "за меня на распятие пойдет",
+   "en": "this man will go to the stake for me",
+   "note": "'на распятие' = to the crucifixion; EN 'stake' loses the religious image (mild softening)."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "Фу, черт!",
+   "en": "Fool! You fiend,",
+   "note": "'Фу' (Foo!) rendered as 'Fool'; slightly changes the exclamation."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 153,
+   "en_par": 152,
+   "kind": "softening",
+   "ru": "нашу Алену Ивановну на прошлой неделе топором укокошил",
+   "en": "who did for Alyona Ivanovna last week",
+   "note": "Zametov's 'axed/whacked Alyona Ivanovna with an axe' reduced to 'did for'; the axe is lost at the most pointed moment."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 160,
+   "en_par": 159,
+   "kind": "mistranslation",
+   "ru": "солдаты диван какой-то выносили",
+   "en": "Some porters were carrying out a sofa",
+   "note": "RU: soldiers; EN: porters. Wrong fact (Raskolnikov's detail)."
+  },
+  {
+   "chapter": "3.IV",
+   "ru_par": 87,
+   "en_par": 83,
+   "kind": "mistranslation",
+   "ru": "оставаясь в пяти шагах расстояния",
+   "en": "kept two or three yards behind her",
+   "note": "RU: five paces; EN: two or three yards. Minor, unsure of intent."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "uncertain": [
+  "3.III RU[20] 'белой горячке' rendered 'high fever' (also EN[20]); not listed as a difference (delirium/brain fever is acceptable).",
+  "3.IV RU[89] 'шагах в шести' vs EN 'two or three yards apart': left unlisted as free phrasing.",
+  "3.V RU[80] Ivan the Great: 35 sazhen = about 245 ft, EN '250 feet' acceptable; EN calls it 'Church', RU is the bell-tower; not listed.",
+  "3.II RU[41-43]: Garnett cut the 'Do you suppose' dash in EN[42]; the break is Garnett's own typography, not an error."
+ ],
+ "coverage": "Read in full, group by group, both languages, via showal.py output: 3.II (78 groups, RU 84 / EN 85 paragraphs), 3.III (131 groups, RU 140 / EN 137), 3.IV (119 groups, RU 129 / EN 123), 3.V (161 groups, RU 165 / EN 165). Compared the Russian paragraph against the English line by line for omissions, softening and wrong facts. No Russian scan errors or English typos found that were certain enough to list."
+}

@@ -1,0 +1,1044 @@
+{
+  "slug": "the-little-tragedies",
+  "prefix": "The_Little_Tragedies",
+  "lang": "en",
+  "title": "The Little Tragedies",
+  "author": "Alexander Pushkin",
+  "author_ru": "Александр Пушкин",
+  "year": 1830,
+  "title_original": "Маленькие трагедии",
+  "publication_note": "four short plays in verse written at Boldino in the autumn of 1830",
+  "source_note": "Russian text from ilibrary.ru, checked against A. S. Pushkin, Collected Works in 10 volumes (Moscow, 1959-1962), vol. 4 (rvb.ru).",
+  "translated_from": "the Russian original",
+  "text_note": "A new English translation from the Russian original, line for line, mostly in blank verse; the songs are unrhymed. The subtitles of the first and last plays are Pushkin’s own.",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV"
+  ],
+  "names": {
+    "I": "The Covetous Knight",
+    "II": "Mozart and Salieri",
+    "III": "The Stone Guest",
+    "IV": "A Feast in Time of Plague"
+  },
+  "art": {
+    "I": "01_helmet",
+    "II": "15_piano",
+    "III": "26_monument",
+    "IV": "36_hymn"
+  },
+  "figures": [
+    {
+      "part": "I",
+      "after": 5,
+      "art": "02_tourney",
+      "caption": "“And flung the Count some twenty paces off.”",
+      "caption_ru": "«И бросил графа на двадцать шагов»."
+    },
+    {
+      "part": "I",
+      "after": 30,
+      "art": "03_moneylender",
+      "caption": "“Or is the word of a knight too little for you?”",
+      "caption_ru": "«Иль рыцарского слова тебе… мало?»"
+    },
+    {
+      "part": "I",
+      "after": 62,
+      "art": "08_candles",
+      "caption": "“I am a king!”",
+      "caption_ru": "«Я царствую!..»"
+    },
+    {
+      "part": "I",
+      "after": 97,
+      "art": "10_glove",
+      "caption": "“A son took up the challenge of his old father!”",
+      "caption_ru": "«Сын принял вызов старого отца!»"
+    },
+    {
+      "part": "II",
+      "after": 2,
+      "art": "12_salieri",
+      "caption": "“O Mozart, Mozart!”",
+      "caption_ru": "«О Моцарт, Моцарт!»"
+    },
+    {
+      "part": "II",
+      "after": 11,
+      "art": "14_fiddler",
+      "caption": "“Give us something out of Mozart!”",
+      "caption_ru": "«Из Моцарта нам что-нибудь!»"
+    },
+    {
+      "part": "II",
+      "after": 25,
+      "art": "16_isora",
+      "caption": "“Pass over this day into the cup of friendship.”",
+      "caption_ru": "«Переходи сегодня в чашу дружбы»."
+    },
+    {
+      "part": "II",
+      "after": 48,
+      "art": "20_requiem",
+      "caption": "“My Requiem.”",
+      "caption_ru": "«Мой Requiem»."
+    },
+    {
+      "part": "III",
+      "after": 12,
+      "art": "21_gates",
+      "caption": "“We’ve reached the gates of Madrid!”",
+      "caption_ru": "«Достигли мы ворот Мадрита!»"
+    },
+    {
+      "part": "III",
+      "after": 72,
+      "art": "23_supper",
+      "caption": "“Hand me the guitar.”",
+      "caption_ru": "«Подайте мне гитару»."
+    },
+    {
+      "part": "III",
+      "after": 117,
+      "art": "25_duel",
+      "caption": "“Oh! Oh! Juan!”",
+      "caption_ru": "«Ай! Ай! Гуан!..»"
+    },
+    {
+      "part": "III",
+      "after": 161,
+      "art": "27_kneeling",
+      "caption": "“Here at your feet I beg you to forgive me.”",
+      "caption_ru": "«У ваших ног прощенья умоляю»."
+    },
+    {
+      "part": "III",
+      "after": 212,
+      "art": "28_nod",
+      "caption": "“The statue nods again.”",
+      "caption_ru": "«Статуя кивает опять»."
+    },
+    {
+      "part": "III",
+      "after": 279,
+      "art": "31_statue",
+      "caption": "“I have come at your call.”",
+      "caption_ru": "«Я на зов явился»."
+    },
+    {
+      "part": "IV",
+      "after": 3,
+      "art": "32_feast",
+      "caption": "“Let us then drink in silence to his honour.”",
+      "caption_ru": "«Пускай в молчанье мы выпьем в честь его»."
+    },
+    {
+      "part": "IV",
+      "after": 11,
+      "art": "34_village",
+      "caption": "“Now the church is all deserted.”",
+      "caption_ru": "«Ныне церковь опустела»."
+    },
+    {
+      "part": "IV",
+      "after": 16,
+      "art": "35_cart",
+      "caption": "“Listen: I hear the sound of wheels!”",
+      "caption_ru": "«Послушайте: я слышу стук колес!»"
+    },
+    {
+      "part": "IV",
+      "after": 29,
+      "art": "37_priest",
+      "caption": "“A godless feast, and godless madmen you!”",
+      "caption_ru": "«Безбожный пир, безбожные безумцы!»"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "art": "01_helmet"
+    },
+    {
+      "id": 12,
+      "art": "02_tourney"
+    },
+    {
+      "id": 31,
+      "art": "03_moneylender"
+    },
+    {
+      "id": 50,
+      "art": "04_poison_offer"
+    },
+    {
+      "id": 66,
+      "art": "05_no_wine"
+    },
+    {
+      "id": 72,
+      "art": "06_cellar"
+    },
+    {
+      "id": 75,
+      "art": "07_widow"
+    },
+    {
+      "id": 81,
+      "art": "08_candles"
+    },
+    {
+      "id": 85,
+      "art": "09_duke"
+    },
+    {
+      "id": 112,
+      "art": "10_glove"
+    },
+    {
+      "id": 141,
+      "art": "11_keys"
+    },
+    {
+      "id": 145,
+      "art": "12_salieri"
+    },
+    {
+      "id": 149,
+      "art": "13_burning"
+    },
+    {
+      "id": 150,
+      "art": "14_fiddler"
+    },
+    {
+      "id": 165,
+      "art": "15_piano"
+    },
+    {
+      "id": 177,
+      "art": "16_isora"
+    },
+    {
+      "id": 178,
+      "art": "17_inn"
+    },
+    {
+      "id": 189,
+      "art": "18_black_man"
+    },
+    {
+      "id": 199,
+      "art": "19_glass"
+    },
+    {
+      "id": 208,
+      "art": "20_requiem"
+    },
+    {
+      "id": 215,
+      "art": "21_gates"
+    },
+    {
+      "id": 228,
+      "art": "22_monk"
+    },
+    {
+      "id": 271,
+      "art": "21_gates"
+    },
+    {
+      "id": 276,
+      "art": "23_supper"
+    },
+    {
+      "id": 307,
+      "art": "24_balcony"
+    },
+    {
+      "id": 328,
+      "art": "25_duel"
+    },
+    {
+      "id": 363,
+      "art": "26_monument"
+    },
+    {
+      "id": 376,
+      "art": "27_kneeling"
+    },
+    {
+      "id": 406,
+      "art": "28_nod"
+    },
+    {
+      "id": 448,
+      "art": "29_anna_room"
+    },
+    {
+      "id": 477,
+      "art": "30_confession"
+    },
+    {
+      "id": 518,
+      "art": "31_statue"
+    },
+    {
+      "id": 530,
+      "art": "32_feast"
+    },
+    {
+      "id": 538,
+      "art": "33_mary"
+    },
+    {
+      "id": 545,
+      "art": "34_village"
+    },
+    {
+      "id": 547,
+      "art": "35_cart"
+    },
+    {
+      "id": 556,
+      "art": "36_hymn"
+    },
+    {
+      "id": 563,
+      "art": "37_priest"
+    },
+    {
+      "id": 572,
+      "art": "38_thought"
+    }
+  ],
+  "art_alt": {
+    "01_helmet": "In a stone tower room the young knight Albert frowns over his helmet, pierced by a lance, while his servant Ivan stands by",
+    "02_tourney": "At a tournament Albert, bareheaded, flings Count Delorge from his horse with his lance while ladies rise in the stands",
+    "03_moneylender": "The old moneylender Solomon stands in the tower with his purse held close while Albert, hands spread, argues for a loan",
+    "04_poison_offer": "In the dim tower the moneylender lowers his voice and speaks of a small phial, and Albert stares at it",
+    "05_no_wine": "Albert sits alone and weary at a bare table with an empty cup while Ivan shows him that the last bottle is gone",
+    "06_cellar": "The old Baron comes down the stone stair into his vault with a candle and a small bag of gold, toward six great chests",
+    "07_widow": "A memory in the rain: a widow kneels with her three children beneath the Baron's lit window, holding up a gold coin",
+    "08_candles": "The Baron stands with raised arms among open chests, a candle before each one and heaps of gold shining around him",
+    "09_duke": "In the palace the young Duke receives Albert, who bows his head and complains of his poverty",
+    "10_glove": "The old Baron has thrown down his glove before the astonished Duke, and his son Albert stoops quickly to pick it up",
+    "11_keys": "The Baron has sunk into a chair, calling for his keys, which have fallen to the floor, while the Duke and servants stand shaken",
+    "12_salieri": "Salieri sits alone by candlelight among his scores and remembers the organ that made him weep as a child",
+    "13_burning": "Salieri watches coldly as the pages of his own music burn in the stove and rise in a light smoke",
+    "14_fiddler": "Mozart laughs heartily as a blind old fiddler saws away at one of his tunes, while Salieri looks on in disgust",
+    "15_piano": "Mozart sits at the fortepiano and plays while Salieri listens, one hand pressed to his heart",
+    "16_isora": "Alone at night Salieri holds up the poison he has carried for eighteen years, Isora's last gift",
+    "17_inn": "At a table in a private room of the inn Mozart sits silent and clouded over his dinner and Salieri asks what troubles him",
+    "18_black_man": "Mozart's story: a stranger dressed all in black stands in the doorway and orders a Requiem while Mozart plays on the floor with his little boy",
+    "19_glass": "While Mozart turns away, Salieri's hand lets the poison fall into his friend's glass",
+    "20_requiem": "Mozart plays his Requiem and Salieri weeps, while the music rises like a shadow over them both",
+    "21_gates": "At nightfall Don Juan, muffled in his cloak, and his servant Leporello stand at the gates of Madrid",
+    "22_monk": "Outside St Anthony's monastery Doña Anna, veiled in black, follows a monk toward her husband's tomb while Don Juan watches",
+    "23_supper": "At Laura's supper she sings to the guitar by candlelight while her guests listen and Don Carlos sits apart, frowning",
+    "24_balcony": "Laura opens the balcony to the warm night over Madrid, scented with lemon and laurel, and calls Don Carlos to her side",
+    "25_duel": "Don Juan and Don Carlos cross swords in Laura's room while she throws up her hands",
+    "26_monument": "In the moonlit cemetery Don Juan, disguised as a hermit, looks up at the huge stone statue of the Commander",
+    "27_kneeling": "Beside the monument Don Juan casts off the hermit's part and kneels before Doña Anna, who draws back in alarm",
+    "28_nod": "At Don Juan's mocking invitation the stone statue bows its head, and Leporello recoils in terror",
+    "29_anna_room": "By candlelight Doña Anna receives the man she knows as Don Diego in her quiet room, under a portrait of her husband",
+    "30_confession": "Don Juan names himself and bares his breast to her dagger, and Doña Anna shrinks back, unable to believe it",
+    "31_statue": "The statue of the Commander fills the doorway and holds out its stone hand to Don Juan as Doña Anna lies fainted",
+    "32_feast": "In the street of a plague town young men and women feast at a long table, and one chair stands empty for their dead friend",
+    "33_mary": "Fair-haired Mary stands and sings a plaintive Scottish song, and the company at the table grows still",
+    "34_village": "Mary's song: a silent Scottish village with an empty church and school, ripe corn left unreaped and a crowded churchyard",
+    "35_cart": "A black cart bearing shrouded forms rolls past the feast, driven by a dark figure, and Louisa faints into Mary's arms",
+    "36_hymn": "Walsingham rises with his cup and sings a hymn to the Plague while a dark storm gathers over the town",
+    "37_priest": "An old priest in black comes upon the feast, raises his cross and calls Walsingham away",
+    "38_thought": "The feast goes on behind him, but Walsingham sits apart, sunk in thought, while the shade of Matilda shines above"
+  },
+  "focus": {
+    "01_helmet": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.72,
+        0.6
+      ],
+      [
+        0.18,
+        0.3
+      ]
+    ],
+    "02_tourney": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.7,
+        0.7
+      ],
+      [
+        0.5,
+        0.22
+      ]
+    ],
+    "03_moneylender": [
+      [
+        0.32,
+        0.55
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.75
+      ]
+    ],
+    "04_poison_offer": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.72,
+        0.45
+      ]
+    ],
+    "05_no_wine": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.72,
+        0.55
+      ],
+      [
+        0.18,
+        0.3
+      ]
+    ],
+    "06_cellar": [
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.62,
+        0.7
+      ],
+      [
+        0.88,
+        0.7
+      ]
+    ],
+    "07_widow": [
+      [
+        0.4,
+        0.7
+      ],
+      [
+        0.74,
+        0.3
+      ],
+      [
+        0.2,
+        0.2
+      ]
+    ],
+    "08_candles": [
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.22,
+        0.75
+      ],
+      [
+        0.78,
+        0.75
+      ]
+    ],
+    "09_duke": [
+      [
+        0.36,
+        0.55
+      ],
+      [
+        0.66,
+        0.5
+      ],
+      [
+        0.15,
+        0.25
+      ]
+    ],
+    "10_glove": [
+      [
+        0.26,
+        0.5
+      ],
+      [
+        0.55,
+        0.78
+      ],
+      [
+        0.76,
+        0.5
+      ]
+    ],
+    "11_keys": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.6,
+        0.82
+      ],
+      [
+        0.22,
+        0.5
+      ]
+    ],
+    "12_salieri": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.2,
+        0.3
+      ],
+      [
+        0.75,
+        0.3
+      ]
+    ],
+    "13_burning": [
+      [
+        0.62,
+        0.65
+      ],
+      [
+        0.34,
+        0.5
+      ],
+      [
+        0.64,
+        0.25
+      ]
+    ],
+    "14_fiddler": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.76,
+        0.5
+      ],
+      [
+        0.2,
+        0.5
+      ]
+    ],
+    "15_piano": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.4,
+        0.2
+      ]
+    ],
+    "16_isora": [
+      [
+        0.52,
+        0.4
+      ],
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.82,
+        0.28
+      ]
+    ],
+    "17_inn": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "18_black_man": [
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "19_glass": [
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.28,
+        0.4
+      ],
+      [
+        0.74,
+        0.4
+      ]
+    ],
+    "20_requiem": [
+      [
+        0.36,
+        0.6
+      ],
+      [
+        0.74,
+        0.55
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "21_gates": [
+      [
+        0.34,
+        0.6
+      ],
+      [
+        0.66,
+        0.65
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "22_monk": [
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.22,
+        0.6
+      ],
+      [
+        0.8,
+        0.25
+      ]
+    ],
+    "23_supper": [
+      [
+        0.36,
+        0.5
+      ],
+      [
+        0.64,
+        0.55
+      ],
+      [
+        0.86,
+        0.55
+      ]
+    ],
+    "24_balcony": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.8,
+        0.18
+      ]
+    ],
+    "25_duel": [
+      [
+        0.42,
+        0.5
+      ],
+      [
+        0.64,
+        0.5
+      ],
+      [
+        0.15,
+        0.55
+      ]
+    ],
+    "26_monument": [
+      [
+        0.64,
+        0.35
+      ],
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.82,
+        0.2
+      ]
+    ],
+    "27_kneeling": [
+      [
+        0.34,
+        0.65
+      ],
+      [
+        0.55,
+        0.55
+      ],
+      [
+        0.82,
+        0.3
+      ]
+    ],
+    "28_nod": [
+      [
+        0.66,
+        0.2
+      ],
+      [
+        0.18,
+        0.62
+      ],
+      [
+        0.4,
+        0.62
+      ]
+    ],
+    "29_anna_room": [
+      [
+        0.34,
+        0.6
+      ],
+      [
+        0.68,
+        0.6
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "30_confession": [
+      [
+        0.34,
+        0.55
+      ],
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.5,
+        0.35
+      ]
+    ],
+    "31_statue": [
+      [
+        0.48,
+        0.4
+      ],
+      [
+        0.68,
+        0.3
+      ],
+      [
+        0.16,
+        0.85
+      ]
+    ],
+    "32_feast": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.52,
+        0.55
+      ],
+      [
+        0.76,
+        0.6
+      ]
+    ],
+    "33_mary": [
+      [
+        0.34,
+        0.45
+      ],
+      [
+        0.66,
+        0.65
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "34_village": [
+      [
+        0.3,
+        0.4
+      ],
+      [
+        0.74,
+        0.7
+      ],
+      [
+        0.55,
+        0.55
+      ]
+    ],
+    "35_cart": [
+      [
+        0.66,
+        0.55
+      ],
+      [
+        0.22,
+        0.65
+      ],
+      [
+        0.4,
+        0.3
+      ]
+    ],
+    "36_hymn": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.5,
+        0.15
+      ],
+      [
+        0.2,
+        0.65
+      ]
+    ],
+    "37_priest": [
+      [
+        0.28,
+        0.5
+      ],
+      [
+        0.66,
+        0.55
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "38_thought": [
+      [
+        0.34,
+        0.65
+      ],
+      [
+        0.52,
+        0.22
+      ],
+      [
+        0.78,
+        0.65
+      ]
+    ]
+  },
+  "fx": {
+    "04_poison_offer": "flicker",
+    "06_cellar": "flicker",
+    "08_candles": "flicker",
+    "12_salieri": "flicker",
+    "13_burning": "flicker",
+    "15_piano": "flicker",
+    "16_isora": "flicker",
+    "17_inn": "flicker",
+    "19_glass": "flicker",
+    "20_requiem": "flicker",
+    "23_supper": "flicker",
+    "25_duel": "flicker",
+    "29_anna_room": "flicker",
+    "30_confession": "flicker",
+    "31_statue": "flicker",
+    "32_feast": "flicker",
+    "33_mary": "flicker",
+    "36_hymn": "flicker",
+    "38_thought": "flicker"
+  },
+  "episodes": [
+    {
+      "title": "The Covetous Knight. Mozart and Salieri",
+      "title_ru": "Скупой рыцарь. Моцарт и Сальери",
+      "from_part": "I",
+      "to_part": "II",
+      "thumb_art": "08_candles",
+      "blurb": "A young knight cannot pay for a new helmet while his father pours gold into chests in a locked vault. And in Vienna the composer Salieri, who has served music all his life, sits down to dinner with Mozart.",
+      "blurb_ru": "Молодому рыцарю не на что купить новый шлем, а его отец ссыпает золото в сундуки в тайном подвале. А в Вене композитор Сальери, всю жизнь служивший музыке, садится обедать с Моцартом."
+    },
+    {
+      "title": "The Stone Guest. A Feast in Time of Plague",
+      "title_ru": "Каменный гость. Пир во время чумы",
+      "from_part": "III",
+      "to_part": "IV",
+      "thumb_art": "31_statue",
+      "blurb": "Don Juan comes back to Madrid without the King’s leave and falls in love with the widow of the man he killed. Then, in a city struck by plague, a company of revellers lays a table in the open street.",
+      "blurb_ru": "Дон Гуан самовольно возвращается в Мадрид и влюбляется во вдову убитого им командора. А в зачумлённом городе компания пирует за столом прямо на улице."
+    }
+  ],
+  "glossary": [
+    [
+      "Chenstone",
+      "Pushkin ascribes the first play to a tragicomedy by William Shenstone, who wrote no such work."
+    ],
+    [
+      "Wilson",
+      "John Wilson, whose drama The City of the Plague (1816) gave Pushkin the scene of the last play."
+    ],
+    [
+      "Jew",
+      "in The Covetous Knight the Russian mostly uses an insulting word for a Jew, both in the speeches and as the name over the moneylender’s lines."
+    ],
+    [
+      "ducat, doubloon",
+      "gold coins."
+    ],
+    [
+      "Gluck, Piccinni",
+      "rival opera composers in Paris in the 1770s; Gluck wrote Iphigenia."
+    ],
+    [
+      "voi che sapete",
+      "Cherubino’s song in Mozart’s Marriage of Figaro."
+    ],
+    [
+      "Beaumarchais",
+      "French playwright; Salieri’s opera Tarare is set to his words."
+    ],
+    [
+      "Isora",
+      "a woman of Salieri’s past, known only from this play."
+    ],
+    [
+      "Buonarroti",
+      "Michelangelo, of whom a legend said that he killed a model."
+    ],
+    [
+      "Requiem",
+      "the Mass for the dead; Mozart left his unfinished in 1791."
+    ],
+    [
+      "epigraph",
+      "from Da Ponte’s libretto for Don Giovanni: “O most kind statue of the great Commander!.. Ah, master!”"
+    ],
+    [
+      "Escorial",
+      "the palace and monastery of the Spanish kings near Madrid."
+    ],
+    [
+      "Master of the Feast",
+      "the one chosen to preside over the table and give the toasts."
+    ]
+  ],
+  "thumb_art": "31_statue",
+  "thumb_position": "50% 50%",
+  "thumb_sub": "FOUR PLAYS IN VERSE<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#171a35",
+    "#2a1a2c"
+  ],
+  "summary": "A miser in his vault, a composer who has carried poison for eighteen years, Don Juan before a widow and a statue, a feast in a city of the plague: Pushkin’s four short verse plays of 1830, complete, with a full cast.",
+  "site_description": "In the autumn of 1830, shut in at his country estate of Boldino by a cholera quarantine, Pushkin wrote four very short plays in verse. A young knight and his miserly father; Mozart and the envious Salieri; Don Juan and the stone statue of the man he killed; revellers feasting in a city of the plague. Each turns on a single passion pressed to its end. The complete cycle in a new English translation that follows the Russian line for line.",
+  "tags": [
+    "Pushkin",
+    "Alexander Pushkin",
+    "The Little Tragedies",
+    "Mozart and Salieri",
+    "The Stone Guest",
+    "The Miserly Knight",
+    "A Feast in Time of Plague",
+    "Don Juan",
+    "verse drama",
+    "audiobook",
+    "full cast audiobook",
+    "classic literature",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Pushkin #audiobook #MozartAndSalieri #russianliterature #publicdomain",
+  "ru": {
+    "title": "Маленькие трагедии",
+    "author": "Александр Пушкин",
+    "names": {
+      "I": "Скупой рыцарь",
+      "II": "Моцарт и Сальери",
+      "III": "Каменный гость",
+      "IV": "Пир во время чумы"
+    },
+    "note": "«Скупой рыцарь», «Моцарт и Сальери», «Каменный гость», «Пир во время чумы». Издание для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ilibrary.ru, сверен с изданием: А. С. Пушкин, Собрание сочинений в 10 томах (М.: ГИХЛ, 1959—1962), т. 4 (Русская виртуальная библиотека, rvb.ru).",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания.",
+    "description": "Осенью 1830 года, запертый холерным карантином в Болдине, Пушкин написал четыре коротких пьесы в стихах. Скупой отец и сын-рыцарь; Моцарт и завистник Сальери; Дон Гуан и каменная статуя убитого им командора; пир в зачумлённом городе. В каждой одна страсть доходит до предела. Полный цикл, читают разные голоса.",
+    "thumb_sub": "ЧЕТЫРЕ ПЬЕСЫ В СТИХАХ<br>АУДИОКНИГА",
+    "hashtags": "#Пушкин #аудиокнига #МаленькиеТрагедии #МоцартиСальери #русскаяклассика",
+    "tags": [
+      "Пушкин",
+      "Александр Пушкин",
+      "Маленькие трагедии",
+      "Моцарт и Сальери",
+      "Скупой рыцарь",
+      "Каменный гость",
+      "Пир во время чумы",
+      "аудиокнига",
+      "русская классика",
+      "школьная программа"
+    ]
+  }
+}

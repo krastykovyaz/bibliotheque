@@ -1,0 +1,12 @@
+{"splits": [], "realign": [],
+"differences": [
+{"chapter":"3.IX","ru_index":6,"kind":"mistranslated","ru":"бедный нотариус","en":"the poor secretary","note":"the notary is called a secretary here"},
+{"chapter":"3.IX","ru_index":13,"kind":"mistranslated","ru":"губами в самые губы","en":"with her lips at his very ears","note":"lips to lips became ears"},
+{"chapter":"3.IX","ru_index":26,"kind":"other","ru":"з-е-н-и-т. Без твердого знака","en":"m-o-r-t-g-a-g-. Without the e","note":"safe word replaced with an English one; the Russian hint about the old hard sign (ъ) is changed"}
+],
+"ru_fixes": [],
+"en_fixes": [
+{"chapter":"3.IX","sentence":26,"old":"suras","new":"sums"},
+{"chapter":"3.IX","sentence":172,"old":"Tom to pieces","new":"Torn to pieces"}
+],
+"summary": "Chunk 07 is the whole of chapter 3.IX (61 paragraphs). The automatic alignment is correct throughout, so no realignment is needed. Guerney is complete and close here, with no omitted sentences. I found only minor slips: notary called a secretary, lips rendered as ears, and the safe-word spelling hint replaced by an English word, plus two obvious English typos (suras, Tom)."}

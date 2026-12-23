@@ -1,0 +1,148 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.2.XXIX",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      21,
+      22
+     ]
+    },
+    {
+     "ru": [
+      22,
+      23
+     ],
+     "en": [
+      23,
+      24
+     ]
+    }
+   ],
+   "why": "EN[21] 'Rapp made no reply' = RU[20] and EN[22] 'Tomorrow we shall have to deal with Kutuzov' = RU[21]; machine put them in the previous group, so RU[20-21] had no matching English."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.2.XXVIII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "большой насморк 26-го числа",
+   "en": "a bad cold on the twenty-fourth of August",
+   "note": "Russian says the 26th (the day of the battle, as in RU[7]); Maude's text has the 24th."
+  },
+  {
+   "chapter": "3.2.XXXI",
+   "ru_par": 2,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "в тех рядах лежащего сена, которые он заметил вчера",
+   "en": "rows of new-mown hay which he had taken no notice of amid the smoke of the campfires the day before",
+   "note": "Russian: Pierre had noticed the rows of hay yesterday; English says he had taken no notice of them, and adds the campfire smoke."
+  },
+  {
+   "chapter": "3.2.XXXIII",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "слева полки вице-короля, на Бородино",
+   "en": "Murat's troops advanced on Borodinó",
+   "note": "Russian has the Viceroy's (Eugene's) regiments; English says Murat (also in EN[9] 'from Murat' for 'от вице-короля')."
+  },
+  {
+   "chapter": "3.2.XXXIII",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "other",
+   "ru": "двинулись ... справа две дивизии Дессе и Компана",
+   "en": "Campan's and Dessaix's",
+   "note": "Order of names swapped; trivial."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.2.XXIX",
+   "old": "laissez-у la vie",
+   "new": "laissez-y la vie",
+   "why": "Cyrillic 'у' inside French word; should be Latin 'y'."
+  },
+  {
+   "chapter": "3.2.XXXI",
+   "old": "«Куда я?» вдруг он вспомнил он,",
+   "new": "«Куда я?» вдруг вспомнил он,",
+   "why": "Doubled 'он' (word order garbled)."
+  },
+  {
+   "chapter": "3.2.XXXIII",
+   "old": "что Комлан ранен",
+   "new": "что Компан ранен",
+   "why": "OCR slip: the general is Компан, as in RU[2] and Maude (Campan)."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.2.XXXI",
+   "old": "Pierre standing beside the commanding",
+   "new": "Pierre was standing beside the commanding",
+   "why": "Missing verb."
+  },
+  {
+   "chapter": "3.2.XXXI",
+   "old": "earth work by which",
+   "new": "earthwork by which",
+   "why": "Word wrongly split (earthwork elsewhere in chapter)."
+  }
+ ],
+ "ru_source_decisions": [],
+ "captions": {
+  "3.2.XXVIII": {
+   "en": "Napoleon's will and the battle's cause",
+   "ru": "Воля Наполеона и причины сражения"
+  },
+  "3.2.XXIX": {
+   "en": "Napoleon's night before Borodinó",
+   "ru": "Ночь Наполеона перед Бородином"
+  },
+  "3.2.XXX": {
+   "en": "Pierre sees the battle begin",
+   "ru": "Пьер видит начало сражения"
+  },
+  "3.2.XXXI": {
+   "en": "Pierre at Raévski's battery",
+   "ru": "Пьер на батарее Раевского"
+  },
+  "3.2.XXXII": {
+   "en": "Pierre flees the redoubt",
+   "ru": "Пьер на курганной батарее"
+  },
+  "3.2.XXXIII": {
+   "en": "Napoleon cannot direct the battle",
+   "ru": "Наполеон не управляет сражением"
+  }
+ },
+ "uncertain": [
+  "3.2.XXXII caption: chapter has Pierre's escape from the explosion, return to the redoubt, the hand-to-hand with the French officer and the retaken battery.",
+  "3.2.XXIX RU[19] ends with 'Voilà tout' while EN[20] folds it into 'That's all' - fine. EN[19] 'Napoleon suddenly gave a new one' fine.",
+  "3.2.XXXI RU[74] 'вдруг он вспомнил он' fix is a guess at original 'вдруг вспомнил он'; could instead be 'подумал он' (no second source file given)."
+ ],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS in these six chapters. Chapter XXVIII's English begins mid-argument exactly aligned; no off-by-few-paragraph alignment issues except XXIX G16/G17.",
+ "coverage": "All six chapters read fully, every group, both languages; mixed-script and doubled-word checks run by script on all files."
+}

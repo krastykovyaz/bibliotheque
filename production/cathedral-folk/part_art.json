@@ -1,0 +1,672 @@
+{
+ "part_art": {
+  "I.1": "101_tuberozov_portrait",
+  "I.2": "106_blue_house",
+  "I.3": "118_cain_window",
+  "I.4": "121_bridge_night",
+  "I.5": "207_pizonsky_sowing",
+  "I.6": "415_cliff_statue",
+  "I.7": "420_five_on_rock",
+  "I.8": "503_road_to_cathedral",
+  "I.9": "506_churchyard_hens",
+  "I.10": "509_hens_shoo_mother",
+  "I.11": "514_night_capor_run",
+  "I.12": "516_mother_grave",
+  "I.13": "518_cherry_bush",
+  "I.14": "519_prosvirnya_complains",
+  "I.15": "522_plates_smash",
+  "I.16": "602_trough_parade",
+  "I.17": "604_boulder",
+  "II.1": "606_akhilla_drags_danilka",
+  "II.2": "612_dwarfs_enter",
+  "II.3": "614_marfa_knitting",
+  "II.4": "701_dwarf_tells",
+  "II.5": "708_finger_count",
+  "II.6": "714_parlor_despair",
+  "II.7": "717_guests_arrive",
+  "II.8": "718_vase_falls",
+  "II.9": "803_hanging_portraits",
+  "II.10": "806_grey_wolf",
+  "II.11": "809_bizyukina_rooms_dressed",
+  "II.12": "812_danilka_petition",
+  "II.13": "815_dusk_to_police_chief",
+  "III.1": "816_tuberozov_tuganov",
+  "III.2": "817_rout_blessing",
+  "III.3": "818_pure_russian_blood",
+  "III.4": "901_hall_argument",
+  "III.5": "903_supper_toast",
+  "III.6": "905_lampopo_arbor",
+  "III.7": "909_bedroom_talk",
+  "III.8": "912_gypsy_pipes",
+  "III.9": "914_deacon_bruise",
+  "III.10": "916_desk_letters",
+  "III.11": "917_post_parlour",
+  "III.12": "918_post_shame",
+  "III.13": "919_secret_letter",
+  "III.14": "1001_locked_room_laugh",
+  "III.15": "1002_dictated_confession",
+  "III.16": "1004_tarantass_morning",
+  "III.17": "1008_knight_legend",
+  "III.18": "1010_lightning_spring",
+  "III.19": "1012_after_the_storm",
+  "III.20": "1013_yard_return",
+  "III.21": "1014_night_notes",
+  "III.22": "1015_sermon",
+  "III.23": "1016_parting",
+  "IV.1": "1019_night_rider",
+  "IV.2": "1021_old_hare",
+  "IV.3": "1022_estate_mordokonaki",
+  "IV.4": "1101_morning_snack",
+  "IV.5": "1103_pantry_exiles",
+  "IV.6": "1104_ferry_hut",
+  "IV.7": "1106_poverdovnya_verses",
+  "IV.8": "1111_chair_whisker",
+  "IV.9": "1113_kitchen_knife",
+  "IV.10": "1114_dark_office",
+  "IV.11": "1117_note_in_bed",
+  "IV.12": "1118_dying",
+  "V.1": "1121_funeral",
+  "V.2": "1201_cemetery_ninth_day",
+  "V.3": "1206_town_from_hill",
+  "V.4": "1213_prostrations_snow",
+  "V.5": "1215_sickbed",
+  "V.6": "1218_house_of_the_dead",
+  "V.7": "1219_reading_gospel",
+  "V.8": "1222_cemetery_gate",
+  "V.9": "1302_plank_bed",
+  "V.10": "1305_altar_curtain",
+  "V.11": "1308_eaten_bills",
+  "V.12": "1310_cherub_crowd",
+  "V.13": "1313_thaw_river",
+  "V.14": "1315_cemetery_gate",
+  "V.15": "1317_spirit_wagons",
+  "V.16": "1318_devil_in_office",
+  "V.17": "1320_unmasking",
+  "V.18": "1321_danilka_questioned",
+  "V.19": "1324_confession",
+  "V.20": "1326_easter_graves"
+ },
+ "figures": [
+  {
+   "part": "I.1",
+   "after": 2,
+   "art": "101_tuberozov_portrait",
+   "caption": "Archpriest Savely Tuberozov",
+   "caption_ru": "Протопоп Савелий Туберозов"
+  },
+  {
+   "part": "I.1",
+   "after": 12,
+   "art": "104_choir_wounded",
+   "caption": "Akhilla sings his 'wounded' in the bishop's choir",
+   "caption_ru": "Ахилла поет «уязвлен» в архиерейском хоре"
+  },
+  {
+   "part": "I.2",
+   "after": 4,
+   "art": "107_hen_house",
+   "caption": "The house of Father Zakhary",
+   "caption_ru": "Дом отца Захарии"
+  },
+  {
+   "part": "I.2",
+   "after": 9,
+   "art": "109_esperansa_roof",
+   "caption": "Esperansa on the roof",
+   "caption_ru": "Эсперанса на крыше"
+  },
+  {
+   "part": "I.2",
+   "after": 56,
+   "art": "113_tea_guests",
+   "caption": "Tea at the archpriest's",
+   "caption_ru": "Чай у протопопа"
+  },
+  {
+   "part": "I.2",
+   "after": 83,
+   "art": "116_stick_locked",
+   "caption": "The deacon's stick is locked in the wardrobe",
+   "caption_ru": "Дьяконова палка заперта в шкаф"
+  },
+  {
+   "part": "I.3",
+   "after": 6,
+   "art": "118_cain_window",
+   "caption": "'Go to sleep, you raving Cain!'",
+   "caption_ru": "«Спи, неистовый Каин!»"
+  },
+  {
+   "part": "I.4",
+   "after": 14,
+   "art": "123_window_peace",
+   "caption": "Peace at the window",
+   "caption_ru": "Мир у окна"
+  },
+  {
+   "part": "I.4",
+   "after": 37,
+   "art": "125_blessing",
+   "caption": "The old couple bless each other",
+   "caption_ru": "Супруги благословляют друг друга"
+  },
+  {
+   "part": "I.5",
+   "after": 5,
+   "art": "203_bishop_audience",
+   "caption": "Father Savely before the bishop",
+   "caption_ru": "Отец Савелий у владыки"
+  },
+  {
+   "part": "I.5",
+   "after": 29,
+   "art": "207_pizonsky_sowing",
+   "caption": "Old Pizonsky sows for the hungry and the orphaned",
+   "caption_ru": "Старый Пизонский сеет за голодного и сиротного"
+  },
+  {
+   "part": "I.5",
+   "after": 33,
+   "art": "210_orphan_question",
+   "caption": "Natalya Nikolaevna: perhaps there is some little orphan",
+   "caption_ru": "Наталья Николаевна: не найдётся ли где сиротка"
+  },
+  {
+   "part": "I.5",
+   "after": 43,
+   "art": "213_dispute_solomon",
+   "caption": "Who is the cleverest of all?",
+   "caption_ru": "Кто всех умнее?"
+  },
+  {
+   "part": "I.5",
+   "after": 63,
+   "art": "218_marfa_audience",
+   "caption": "Marfa Andrevna Plodomasova kisses the priest's hand",
+   "caption_ru": "Марфа Андревна Плодомасова целует руку священнику"
+  },
+  {
+   "part": "I.5",
+   "after": 136,
+   "art": "302_ice_hole",
+   "caption": "Epiphany: Marfa Andrevna plunges into the ice-hole",
+   "caption_ru": "Крещение: Марфа Андревна окунается в прорубь"
+  },
+  {
+   "part": "I.5",
+   "after": 163,
+   "art": "306_governor_quarrel",
+   "caption": "The archpriest answers the governor",
+   "caption_ru": "Протопоп отвечает губернатору"
+  },
+  {
+   "part": "I.5",
+   "after": 196,
+   "art": "312_doctor_on_cupboard",
+   "caption": "The doctor on the cupboard, Akhilla in the armchair",
+   "caption_ru": "Лекарь на шкафу, Ахилла в кресле"
+  },
+  {
+   "part": "I.5",
+   "after": 208,
+   "art": "315_circus_wrestling",
+   "caption": "Akhilla wrestles the circus strongman",
+   "caption_ru": "Ахилла борется с силачом"
+  },
+  {
+   "part": "I.5",
+   "after": 210,
+   "art": "402_varnava_arrives",
+   "caption": "Varnava Preepotensky comes home from the seminary",
+   "caption_ru": "Варнава Препотенский приезжает из семинарии"
+  },
+  {
+   "part": "I.5",
+   "after": 218,
+   "art": "404_zakhary_tears",
+   "caption": "Father Zakhary in tears before the sick archpriest",
+   "caption_ru": "Отец Захария в слезах перед больным протопопом"
+  },
+  {
+   "part": "I.5",
+   "after": 236,
+   "art": "409_governor_ball",
+   "caption": "Tuganov praises the new governor at the nobles' ball",
+   "caption_ru": "Туганов хвалит нового губернатора на дворянском балу"
+  },
+  {
+   "part": "I.6",
+   "after": 2,
+   "art": "415_cliff_statue",
+   "caption": "The ‘statue’ on the cliff at dawn",
+   "caption_ru": "«Статуя» на обрыве на рассвете"
+  },
+  {
+   "part": "I.7",
+   "after": 15,
+   "art": "420_five_on_rock",
+   "caption": "The bathers on the rock in the river",
+   "caption_ru": "Купальщики на камне посреди реки"
+  },
+  {
+   "part": "I.7",
+   "after": 68,
+   "art": "423_dunking",
+   "caption": "Deacon Akhilla begins his campaign against free-thinking",
+   "caption_ru": "Дьякон Ахилла начинает искоренение вольномыслия"
+  },
+  {
+   "part": "I.8",
+   "after": 11,
+   "art": "501_tilbury_window",
+   "caption": "Serbolova's tilbury stops under the archpriest's window.",
+   "caption_ru": "Тюльбюри Серболовой у окна протопопа."
+  },
+  {
+   "part": "I.9",
+   "after": 10,
+   "art": "507_fence_garden_bones",
+   "caption": "Daryanov looks over the fence at Varnava and his bones.",
+   "caption_ru": "Дарьянов смотрит через забор на Варнаву и его кости."
+  },
+  {
+   "part": "I.10",
+   "after": 20,
+   "art": "509_hens_shoo_mother",
+   "caption": "\"Shoo, shoo!\" the old mother claps her hands at her son.",
+   "caption_ru": "«Кш-ш-шь!» — хлопает мать в ладони перед носом сына."
+  },
+  {
+   "part": "I.11",
+   "after": 28,
+   "art": "514_night_capor_run",
+   "caption": "Varnava runs home through the night with the bones in a bonnet.",
+   "caption_ru": "Варнава бежит ночью с костями в капоре."
+  },
+  {
+   "part": "I.13",
+   "after": 4,
+   "art": "518_cherry_bush",
+   "caption": "Serbolova laughs behind the cherry bushes.",
+   "caption_ru": "Серболова смеётся за вишнёвыми кустами."
+  },
+  {
+   "part": "I.14",
+   "after": 12,
+   "art": "520_holy_water_kitchen",
+   "caption": "The old mother and her charmed water.",
+   "caption_ru": "Просвирня и наговорная вода."
+  },
+  {
+   "part": "I.15",
+   "after": 18,
+   "art": "522_plates_smash",
+   "caption": "The two treasured plates break on the floor.",
+   "caption_ru": "Две заветные тарелки разбились вдребезги."
+  },
+  {
+   "part": "I.16",
+   "after": 13,
+   "art": "602_trough_parade",
+   "caption": "The teacher marches past the porch with the trough of bones on his head.",
+   "caption_ru": "Учитель шествует мимо крыльца с ночвами, полными костей."
+  },
+  {
+   "part": "I.17",
+   "after": 11,
+   "art": "604_boulder",
+   "caption": "\"Drop it!\" Tuberozov stops the deacon's stone.",
+   "caption_ru": "«Брось!» Туберозов останавливает дьякона с камнем."
+  },
+  {
+   "part": "II.1",
+   "after": 14,
+   "art": "606_akhilla_drags_danilka",
+   "caption": "Akhilla hauls the sceptic Danilka to the archpriest.",
+   "caption_ru": "Ахилла тащит вольнодумца Данилку к протопопу."
+  },
+  {
+   "part": "II.1",
+   "after": 58,
+   "art": "608_pipes_and_canary",
+   "caption": "\"I do not smoke with the shop clerks!\"",
+   "caption_ru": "«А не с приказчиками же-с я ее у лавок курю!»"
+  },
+  {
+   "part": "II.2",
+   "after": 12,
+   "art": "612_dwarfs_enter",
+   "caption": "The dwarfs of the Plodomasov house arrive for the name-day.",
+   "caption_ru": "Плодомасовские карлики приехали на именины."
+  },
+  {
+   "part": "II.3",
+   "after": 12,
+   "art": "614_marfa_knitting",
+   "caption": "Little Nikolai knits at the feet of Marfa Andrevna.",
+   "caption_ru": "Карлик Николай вяжет у ног Марфы Андревны."
+  },
+  {
+   "part": "II.3",
+   "after": 44,
+   "art": "618_reading_letters",
+   "caption": "Marfa Andrevna reads her son's letter aloud.",
+   "caption_ru": "Марфа Андревна читает вслух письмо сына."
+  },
+  {
+   "part": "II.4",
+   "after": 8,
+   "art": "702_orangery_rock",
+   "caption": "The dwarf on the artificial rock under the Chinese palm, as the Emperor walks toward him",
+   "caption_ru": "Карлик на искусственной скале под пальмой; к нему идёт государь"
+  },
+  {
+   "part": "II.4",
+   "after": 35,
+   "art": "705_bear_costumes",
+   "caption": "The two dwarfs wrestle in bear suits while their mistresses drink coffee",
+   "caption_ru": "Карлики в медвежьих платьицах борются на ковре, пока госпожи пьют кофе"
+  },
+  {
+   "part": "II.5",
+   "after": 52,
+   "art": "709_dwarf_on_palm",
+   "caption": "Akhilla lifts Nikolai Afanasyevich on his palm",
+   "caption_ru": "Ахилла сажает Николая Афанасьевича на ладонь"
+  },
+  {
+   "part": "II.6",
+   "after": 53,
+   "art": "716_song_school",
+   "caption": "Bizyukina teaches the street boys a song",
+   "caption_ru": "Бизюкина учит уличных мальчишек песне"
+  },
+  {
+   "part": "II.8",
+   "after": 29,
+   "art": "720_lecture",
+   "caption": "Termosesov explains to the stunned hostess what is to be done",
+   "caption_ru": "Термосесов объясняет оторопевшей хозяйке, что к чему"
+  },
+  {
+   "part": "II.9",
+   "after": 30,
+   "art": "803_hanging_portraits",
+   "caption": "Termosesov hangs the ministers' portraits on Bizyukina's wall",
+   "caption_ru": "Термосесов развешивает портреты министров на стене у Бизюкиной"
+  },
+  {
+   "part": "II.10",
+   "after": 36,
+   "art": "806_grey_wolf",
+   "caption": "The Grey Wolf whispers to his Ivan Tsarevich",
+   "caption_ru": "Серый Волк нашёптывает своему Иван-царевичу"
+  },
+  {
+   "part": "II.12",
+   "after": 56,
+   "art": "812_danilka_petition",
+   "caption": "Danilka is made to sign the petition",
+   "caption_ru": "Данилку заставляют подписать жалобу"
+  },
+  {
+   "part": "III.2",
+   "after": 8,
+   "art": "817_rout_blessing",
+   "caption": "Termosesov asks the archpriest's blessing at the police chief's party",
+   "caption_ru": "Термосесов просит благословения у протопопа на вечере у исправника"
+  },
+  {
+   "part": "III.3",
+   "after": 49,
+   "art": "820_faith_a_luxury",
+   "caption": "Tuberozov and the teacher quarrel about faith",
+   "caption_ru": "Спор Туберозова с учителем о вере"
+  },
+  {
+   "part": "III.4",
+   "after": 20,
+   "art": "901_hall_argument",
+   "caption": "The teacher corners old Tuganov in the hall, and everyone talks at once.",
+   "caption_ru": "Учитель налетает на Туганова, и все говорят разом."
+  },
+  {
+   "part": "III.6",
+   "after": 18,
+   "art": "905_lampopo_arbor",
+   "caption": "Termosesov brews his lampopo in the garden arbor.",
+   "caption_ru": "Термосесов стряпает лампопо в беседке."
+  },
+  {
+   "part": "III.8",
+   "after": 13,
+   "art": "912_gypsy_pipes",
+   "caption": "The archpriest gives the gypsy woman what he does not need: his pipes.",
+   "caption_ru": "Протопоп отдает цыганке то, что ему не надо: свои трубки."
+  },
+  {
+   "part": "III.9",
+   "after": 16,
+   "art": "914_deacon_bruise",
+   "caption": "Tuberozov lifts the deacon's hair to look for the bruise.",
+   "caption_ru": "Туберозов приподнимает волосы дьякона, ища ушиб."
+  },
+  {
+   "part": "III.13",
+   "after": 13,
+   "art": "919_secret_letter",
+   "caption": "In the post room the postmistress hands over the letter.",
+   "caption_ru": "В почтовой конторе почтмейстерша показывает письмо."
+  },
+  {
+   "part": "III.15",
+   "after": 5,
+   "art": "1002_dictated_confession",
+   "caption": "“Scoundrel Termosesov”: the dictated note",
+   "caption_ru": "«Подлец Термосесов»: продиктованная записка"
+  },
+  {
+   "part": "III.17",
+   "after": 12,
+   "art": "1008_knight_legend",
+   "caption": "The legend of the Thundering Spring",
+   "caption_ru": "Предание о Гремучем ключе"
+  },
+  {
+   "part": "III.18",
+   "after": 4,
+   "art": "1010_lightning_spring",
+   "caption": "The lightning over the spring",
+   "caption_ru": "Молния над родником"
+  },
+  {
+   "part": "III.23",
+   "after": 8,
+   "art": "1016_parting",
+   "caption": "Tuberozov bows to the people",
+   "caption_ru": "Туберозов кланяется народу"
+  },
+  {
+   "part": "IV.1",
+   "after": 39,
+   "art": "1019_night_rider",
+   "caption": "The deacon rides by night",
+   "caption_ru": "Дьякон скачет ночью"
+  },
+  {
+   "part": "IV.4",
+   "after": 14,
+   "art": "1101_morning_snack",
+   "caption": "The name-day morning: Akhilla's prosphora and Zakhary's tea.",
+   "caption_ru": "Именинное утро: просфора Ахиллы и чай отца Захарии."
+  },
+  {
+   "part": "IV.5",
+   "after": 8,
+   "art": "1103_pantry_exiles",
+   "caption": "The exiles in the pantry philosophise by one candle.",
+   "caption_ru": "Изгнанники в кладовой философствуют при одной свече."
+  },
+  {
+   "part": "IV.7",
+   "after": 14,
+   "art": "1106_poverdovnya_verses",
+   "caption": "Captain Poverdovnya reads his verses to the guest from Petersburg.",
+   "caption_ru": "Капитан Повердовня читает стихи петербургской гостье."
+  },
+  {
+   "part": "IV.7",
+   "after": 44,
+   "art": "1108_many_years",
+   "caption": "Akhilla's Many Years makes the whole house tremble.",
+   "caption_ru": "Ахиллино «Многая лета» сотрясает весь дом."
+  },
+  {
+   "part": "IV.8",
+   "after": 16,
+   "art": "1111_chair_whisker",
+   "caption": "The trial of courage: Varnava before the captain's whisker.",
+   "caption_ru": "Испытание храбрости: Варнава перед усом капитана."
+  },
+  {
+   "part": "IV.10",
+   "after": 20,
+   "art": "1115_boots_dawn",
+   "caption": "Varnava puts on his boots in the dawn street.",
+   "caption_ru": "Варнава обувается на рассветной улице."
+  },
+  {
+   "part": "IV.12",
+   "after": 6,
+   "art": "1118_dying",
+   "caption": "Natalya Nikolaevna in the exile's yellow little room.",
+   "caption_ru": "Наталья Николаевна в жёлтенькой комнатке ссыльного."
+  },
+  {
+   "part": "IV.12",
+   "after": 10,
+   "art": "1119_altar_dream",
+   "caption": "Natalya's dream: the altar of the huge pillars.",
+   "caption_ru": "Сон Натальи Николаевны: алтарь с огромными столпами."
+  },
+  {
+   "part": "V.1",
+   "after": 4,
+   "art": "1121_funeral",
+   "caption": "Natalya Nikolaevna's funeral in the slush.",
+   "caption_ru": "Похороны Натальи Николаевны по слякоти."
+  },
+  {
+   "part": "V.2",
+   "after": 44,
+   "art": "1203_demanded_petition",
+   "caption": "Tuberozov writes the \"Demanded Most Humble Petition\"",
+   "caption_ru": "Туберозов пишет «Требуемую покорнейшую просьбу»"
+  },
+  {
+   "part": "V.3",
+   "after": 32,
+   "art": "1207_gate_embrace",
+   "caption": "At the gate: Akhilla and Tuberozov embrace in the britzka",
+   "caption_ru": "У ворот: Ахилла и Туберозов обнялись в бричке"
+  },
+  {
+   "part": "V.4",
+   "after": 82,
+   "art": "1213_prostrations_snow",
+   "caption": "Night prostrations in the snow of the kitchen garden",
+   "caption_ru": "Ночные поклоны на снегу огорода"
+  },
+  {
+   "part": "V.5",
+   "after": 34,
+   "art": "1217_death",
+   "caption": "The death of Archpriest Tuberozov",
+   "caption_ru": "Кончина протопопа Туберозова"
+  },
+  {
+   "part": "V.8",
+   "after": 8,
+   "art": "1223_graveside_speech",
+   "caption": "Akhilla's word at the grave",
+   "caption_ru": "Слово Ахиллы над могилой"
+  },
+  {
+   "part": "V.9",
+   "after": 17,
+   "art": "1302_plank_bed",
+   "caption": "Akhilla lies in the dark closet: wounded by the death of the archpriest",
+   "caption_ru": "Ахилла лежит в тёмном чуланчике: уязвлён кончиной протопопа"
+  },
+  {
+   "part": "V.10",
+   "after": 2,
+   "art": "1305_altar_curtain",
+   "caption": "Ears to the altar curtain: Akhilla and Zakhary listen to the new archpriest",
+   "caption_ru": "Ухо к завесе: Ахилла и Захария слушают нового протопопа"
+  },
+  {
+   "part": "V.11",
+   "after": 18,
+   "art": "1308_eaten_bills",
+   "caption": "I ate them! Akhilla and the flatbread with the banknote",
+   "caption_ru": "Я их съел! Ахилла и лепёшка с ассигнацией"
+  },
+  {
+   "part": "V.12",
+   "after": 9,
+   "art": "1310_cherub_crowd",
+   "caption": "The pyramid for Savely comes to town on nine sledges",
+   "caption_ru": "Пирамида для Савелия приехала в город на девяти санях"
+  },
+  {
+   "part": "V.12",
+   "after": 44,
+   "art": "1312_dwarf_funeral",
+   "caption": "The last burial of the dwarf Nikolai Afanasyevich",
+   "caption_ru": "Похороны карлика Николая Афанасьевича"
+  },
+  {
+   "part": "V.14",
+   "after": 4,
+   "art": "1315_cemetery_gate",
+   "caption": "Night at the cemetery trench",
+   "caption_ru": "Ночью у кладбищенского рва"
+  },
+  {
+   "part": "V.15",
+   "after": 6,
+   "art": "1317_spirit_wagons",
+   "caption": "The carters pull the deacon and the 'devil' out of the ditch",
+   "caption_ru": "Обозчики вытаскивают дьякона и «черта» изо рва"
+  },
+  {
+   "part": "V.16",
+   "after": 2,
+   "art": "1318_devil_in_office",
+   "caption": "The gentry of Starogorod over the shivering devil",
+   "caption_ru": "Старогородская аристократия над дрожащим чертом"
+  },
+  {
+   "part": "V.17",
+   "after": 4,
+   "art": "1320_unmasking",
+   "caption": "Strip, and show who you are",
+   "caption_ru": "Раздевайся и покажи, кто ты такой"
+  },
+  {
+   "part": "V.19",
+   "after": 23,
+   "art": "1324_confession",
+   "caption": "Forgive me, for Christ's sake",
+   "caption_ru": "Простите меня, Христа ради"
+  },
+  {
+   "part": "V.20",
+   "after": 3,
+   "art": "1326_easter_graves",
+   "caption": "Easter morning at the old cemetery",
+   "caption_ru": "Светлое утро на старом кладбище"
+  }
+ ]
+}

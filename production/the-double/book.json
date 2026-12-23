@@ -1,0 +1,1934 @@
+{
+ "slug": "the-double",
+ "prefix": "The_Double",
+ "lang": "en",
+ "title": "The Double",
+ "subtitle": "The Adventures of Mr. Golyadkin",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1846,
+ "title_original": "Двойник. Приключения господина Голядкина",
+ "publication_note": "first published in «Отечественные записки», 1846; revised by the author in 1866, the text used here",
+ "source_note": "Russian text from rvb.ru (F. M. Dostoevsky, Complete Works in 15 volumes, Nauka, Leningrad, 1988, vol. 1: the text of the 1866 revision), compared word for word with ru.wikisource.org; a few plain scan errors were corrected. The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII"
+ ],
+ "names": {
+  "I": "The Morning of a Titular Counsellor",
+  "II": "At the Doctor’s",
+  "III": "Shops and a Closed Door",
+  "IV": "The Ball",
+  "V": "Midnight on the Fontanka",
+  "VI": "The New Clerk",
+  "VII": "A Friend for the Evening",
+  "VIII": "The Double in the Department",
+  "IX": "Letters and Wanderings",
+  "X": "Humiliation",
+  "XI": "The Chase",
+  "XII": "To His Excellency",
+  "XIII": "The Last Ride"
+ },
+ "art": {
+  "I": "01_bedroom_morning",
+  "II": "06_doctor_study",
+  "III": "09_restaurant",
+  "IV": "14_birthday_dinner",
+  "V": "22_double_on_bed",
+  "VI": "23_department_morning",
+  "VII": "30_room_guest_arrives",
+  "VIII": "37_office_vestibule",
+  "IX": "46_room_pacing_evening",
+  "X": "56_bedroom_noon_dream",
+  "XI": "67_street_cab_chase",
+  "XII": "74_petrushka_farewell",
+  "XIII": "82_olsufy_yard_woodpile"
+ },
+ "figures": [
+  {
+   "part": "II",
+   "after": 23,
+   "art": "06c_doctor_tears",
+   "caption": "The doctor’s study",
+   "caption_ru": "Кабинет доктора"
+  },
+  {
+   "part": "III",
+   "after": 1,
+   "art": "08_gostiny_dvor",
+   "caption": "In the arcades",
+   "caption_ru": "В Гостином дворе"
+  },
+  {
+   "part": "III",
+   "after": 22,
+   "art": "11_olsufy_entrance",
+   "caption": "The closed door",
+   "caption_ru": "Закрытая дверь"
+  },
+  {
+   "part": "IV",
+   "after": 1,
+   "art": "16_back_stairs_wait",
+   "caption": "On the back stairs",
+   "caption_ru": "На чёрной лестнице"
+  },
+  {
+   "part": "IV",
+   "after": 18,
+   "art": "17c_ball_polka",
+   "caption": "The polka",
+   "caption_ru": "Полька"
+  },
+  {
+   "part": "V",
+   "after": 1,
+   "art": "18_fontanka_night",
+   "caption": "The Fontanka at midnight",
+   "caption_ru": "Фонтанка в полночь"
+  },
+  {
+   "part": "V",
+   "after": 1,
+   "art": "21_dark_staircase",
+   "caption": "The dark staircase",
+   "caption_ru": "Тёмная лестница"
+  },
+  {
+   "part": "VI",
+   "after": 4,
+   "art": "24_double_at_desk",
+   "caption": "Across the desk",
+   "caption_ru": "За одним столом"
+  },
+  {
+   "part": "VI",
+   "after": 54,
+   "art": "29_double_beside_him_street",
+   "caption": "Side by side",
+   "caption_ru": "Рядом"
+  },
+  {
+   "part": "VII",
+   "after": 15,
+   "art": "31_dinner_story",
+   "caption": "The guest at table",
+   "caption_ru": "Гость за столом"
+  },
+  {
+   "part": "VII",
+   "after": 19,
+   "art": "36_guest_asleep_candle",
+   "caption": "The guest asleep",
+   "caption_ru": "Гость спит"
+  },
+  {
+   "part": "VIII",
+   "after": 49,
+   "art": "41_cheek_pinch",
+   "caption": "The pinch",
+   "caption_ru": "Щелчок"
+  },
+  {
+   "part": "VIII",
+   "after": 65,
+   "art": "44_lamppost_street",
+   "caption": "At the lamp-post",
+   "caption_ru": "У фонаря"
+  },
+  {
+   "part": "IX",
+   "after": 11,
+   "art": "50_writing_letter",
+   "caption": "The letter",
+   "caption_ru": "Письмо"
+  },
+  {
+   "part": "IX",
+   "after": 41,
+   "art": "51_berendeyev_yard_dusk",
+   "caption": "The yard at dusk",
+   "caption_ru": "Двор в сумерках"
+  },
+  {
+   "part": "IX",
+   "after": 43,
+   "art": "54_petrushka_drunk_night",
+   "caption": "Petrushka at night",
+   "caption_ru": "Петрушка ночью"
+  },
+  {
+   "part": "X",
+   "after": 1,
+   "art": "57_dream_salon",
+   "caption": "A dream of the drawing-room",
+   "caption_ru": "Сон о гостиной"
+  },
+  {
+   "part": "X",
+   "after": 1,
+   "art": "58_dream_street_doubles",
+   "caption": "A street of Golyadkins",
+   "caption_ru": "Улица Голядкиных"
+  },
+  {
+   "part": "X",
+   "after": 84,
+   "art": "61_section_room_dusk",
+   "caption": "The handshake",
+   "caption_ru": "Рукопожатие"
+  },
+  {
+   "part": "XI",
+   "after": 9,
+   "art": "68_coffee_house_back_room",
+   "caption": "The coffee-house",
+   "caption_ru": "В кофейной"
+  },
+  {
+   "part": "XII",
+   "after": 39,
+   "art": "75_liteyny_thaw",
+   "caption": "The thaw on Liteyny",
+   "caption_ru": "Оттепель на Литейной"
+  },
+  {
+   "part": "XII",
+   "after": 71,
+   "art": "78_excellency_study",
+   "caption": "His Excellency’s study",
+   "caption_ru": "Кабинет его превосходительства"
+  },
+  {
+   "part": "XIII",
+   "after": 27,
+   "art": "87_yard_windows_signal",
+   "caption": "The lit windows",
+   "caption_ru": "Освещённые окна"
+  },
+  {
+   "part": "XIII",
+   "after": 33,
+   "art": "88_ballroom_olsufy_armchair",
+   "caption": "Before Olsufy Ivanovich",
+   "caption_ru": "Перед Олсуфием Ивановичем"
+  },
+  {
+   "part": "XIII",
+   "after": 38,
+   "art": "92b_carriage_night_forest",
+   "caption": "The last ride",
+   "caption_ru": "Последняя поездка"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_bedroom_morning"
+  },
+  {
+   "id": 2,
+   "art": "02_petrushka_livery"
+  },
+  {
+   "id": 15,
+   "art": "03_coach_nevsky"
+  },
+  {
+   "id": 16,
+   "art": "03b_drozhky_andrey"
+  },
+  {
+   "id": 17,
+   "art": "05_rutenspitz_door"
+  },
+  {
+   "id": 20,
+   "art": "06_doctor_study"
+  },
+  {
+   "id": 38,
+   "art": "06b_doctor_speech"
+  },
+  {
+   "id": 43,
+   "art": "06c_doctor_tears"
+  },
+  {
+   "id": 60,
+   "art": "06_doctor_study"
+  },
+  {
+   "id": 109,
+   "art": "08_gostiny_dvor"
+  },
+  {
+   "id": 110,
+   "art": "09_restaurant"
+  },
+  {
+   "id": 111,
+   "art": "10_clerks_restaurant"
+  },
+  {
+   "id": 131,
+   "art": "11_olsufy_entrance"
+  },
+  {
+   "id": 148,
+   "art": "12_stairs_andrey"
+  },
+  {
+   "id": 164,
+   "art": "13_tavern_room"
+  },
+  {
+   "id": 166,
+   "art": "14_birthday_dinner"
+  },
+  {
+   "id": 167,
+   "art": "15_ballroom_dancing"
+  },
+  {
+   "id": 168,
+   "art": "16_back_stairs_wait"
+  },
+  {
+   "id": 169,
+   "art": "17_ball_entrance"
+  },
+  {
+   "id": 174,
+   "art": "17_ball_entrance"
+  },
+  {
+   "id": 185,
+   "art": "17c_ball_polka"
+  },
+  {
+   "id": 186,
+   "art": "18_fontanka_night"
+  },
+  {
+   "id": 188,
+   "art": "19_stranger_passes"
+  },
+  {
+   "id": 189,
+   "art": "20_second_stranger_lamp"
+  },
+  {
+   "id": 190,
+   "art": "21_dark_staircase"
+  },
+  {
+   "id": 191,
+   "art": "22_double_on_bed"
+  },
+  {
+   "id": 192,
+   "art": "01_bedroom_morning"
+  },
+  {
+   "id": 195,
+   "art": "23_department_morning"
+  },
+  {
+   "id": 197,
+   "art": "24_double_at_desk"
+  },
+  {
+   "id": 199,
+   "art": "25_setochkin_talk"
+  },
+  {
+   "id": 222,
+   "art": "25_setochkin_talk"
+  },
+  {
+   "id": 243,
+   "art": "23_department_morning"
+  },
+  {
+   "id": 245,
+   "art": "28_nevsky_walk_evening"
+  },
+  {
+   "id": 247,
+   "art": "29_double_beside_him_street"
+  },
+  {
+   "id": 252,
+   "art": "30_room_guest_arrives"
+  },
+  {
+   "id": 268,
+   "art": "31_dinner_story"
+  },
+  {
+   "id": 270,
+   "art": "31_dinner_story"
+  },
+  {
+   "id": 271,
+   "art": "31_dinner_story"
+  },
+  {
+   "id": 272,
+   "art": "33_punch_poem"
+  },
+  {
+   "id": 273,
+   "art": "33_punch_poem"
+  },
+  {
+   "id": 275,
+   "art": "36_guest_asleep_candle"
+  },
+  {
+   "id": 281,
+   "art": "36_guest_asleep_candle"
+  },
+  {
+   "id": 283,
+   "art": "01_bedroom_morning"
+  },
+  {
+   "id": 286,
+   "art": "37_office_vestibule"
+  },
+  {
+   "id": 296,
+   "art": "25_setochkin_talk"
+  },
+  {
+   "id": 315,
+   "art": "39_paper_snatched"
+  },
+  {
+   "id": 329,
+   "art": "40_corridor_cabinet_door"
+  },
+  {
+   "id": 333,
+   "art": "41_cheek_pinch"
+  },
+  {
+   "id": 342,
+   "art": "42_hero_resolves"
+  },
+  {
+   "id": 345,
+   "art": "43_cloakroom_stairs"
+  },
+  {
+   "id": 351,
+   "art": "44_lamppost_street"
+  },
+  {
+   "id": 352,
+   "art": "03_coach_nevsky"
+  },
+  {
+   "id": 354,
+   "art": "46_room_pacing_evening"
+  },
+  {
+   "id": 355,
+   "art": "47_andrey_door_evening"
+  },
+  {
+   "id": 356,
+   "art": "28_nevsky_walk_evening"
+  },
+  {
+   "id": 358,
+   "art": "09_restaurant"
+  },
+  {
+   "id": 366,
+   "art": "50_writing_letter"
+  },
+  {
+   "id": 377,
+   "art": "46_room_pacing_evening"
+  },
+  {
+   "id": 397,
+   "art": "51_berendeyev_yard_dusk"
+  },
+  {
+   "id": 398,
+   "art": "52_walking_snow_to_department"
+  },
+  {
+   "id": 399,
+   "art": "53_room_night_candle"
+  },
+  {
+   "id": 400,
+   "art": "54_petrushka_drunk_night"
+  },
+  {
+   "id": 419,
+   "art": "54_petrushka_drunk_night"
+  },
+  {
+   "id": 437,
+   "art": "53_room_night_candle"
+  },
+  {
+   "id": 444,
+   "art": "50_writing_letter"
+  },
+  {
+   "id": 451,
+   "art": "56_bedroom_noon_dream"
+  },
+  {
+   "id": 452,
+   "art": "57_dream_salon"
+  },
+  {
+   "id": 454,
+   "art": "58_dream_street_doubles"
+  },
+  {
+   "id": 461,
+   "art": "59_department_entry_stove"
+  },
+  {
+   "id": 518,
+   "art": "59_department_entry_stove"
+  },
+  {
+   "id": 520,
+   "art": "59_department_entry_stove"
+  },
+  {
+   "id": 537,
+   "art": "43_cloakroom_stairs"
+  },
+  {
+   "id": 538,
+   "art": "61_section_room_dusk"
+  },
+  {
+   "id": 541,
+   "art": "61_section_room_dusk"
+  },
+  {
+   "id": 543,
+   "art": "62_anteroom_andrey"
+  },
+  {
+   "id": 551,
+   "art": "40_corridor_cabinet_door"
+  },
+  {
+   "id": 554,
+   "art": "40_corridor_cabinet_door"
+  },
+  {
+   "id": 575,
+   "art": "40_corridor_cabinet_door"
+  },
+  {
+   "id": 581,
+   "art": "43_cloakroom_stairs"
+  },
+  {
+   "id": 584,
+   "art": "67_street_cab_chase"
+  },
+  {
+   "id": 593,
+   "art": "68_coffee_house_back_room"
+  },
+  {
+   "id": 599,
+   "art": "68_coffee_house_back_room"
+  },
+  {
+   "id": 606,
+   "art": "68_coffee_house_back_room"
+  },
+  {
+   "id": 620,
+   "art": "68_coffee_house_back_room"
+  },
+  {
+   "id": 622,
+   "art": "67_street_cab_chase"
+  },
+  {
+   "id": 624,
+   "art": "51_berendeyev_yard_dusk"
+  },
+  {
+   "id": 625,
+   "art": "13_tavern_room"
+  },
+  {
+   "id": 629,
+   "art": "13_tavern_room"
+  },
+  {
+   "id": 632,
+   "art": "74_petrushka_farewell"
+  },
+  {
+   "id": 633,
+   "art": "74_petrushka_farewell"
+  },
+  {
+   "id": 667,
+   "art": "74_petrushka_farewell"
+  },
+  {
+   "id": 672,
+   "art": "75_liteyny_thaw"
+  },
+  {
+   "id": 674,
+   "art": "76_hired_carriage"
+  },
+  {
+   "id": 690,
+   "art": "77_excellency_antechamber"
+  },
+  {
+   "id": 704,
+   "art": "78_excellency_study"
+  },
+  {
+   "id": 729,
+   "art": "79_excellency_staircase"
+  },
+  {
+   "id": 736,
+   "art": "82_olsufy_yard_woodpile"
+  },
+  {
+   "id": 738,
+   "art": "82_olsufy_yard_woodpile"
+  },
+  {
+   "id": 739,
+   "art": "82_olsufy_yard_woodpile"
+  },
+  {
+   "id": 740,
+   "art": "82_olsufy_yard_woodpile"
+  },
+  {
+   "id": 766,
+   "art": "86_coachman_paid_runs"
+  },
+  {
+   "id": 767,
+   "art": "87_yard_windows_signal"
+  },
+  {
+   "id": 773,
+   "art": "88_ballroom_olsufy_armchair"
+  },
+  {
+   "id": 775,
+   "art": "88_ballroom_olsufy_armchair"
+  },
+  {
+   "id": 776,
+   "art": "90_ballroom_reconciliation_kiss"
+  },
+  {
+   "id": 778,
+   "art": "91_olsufy_steps_carriage"
+  },
+  {
+   "id": 781,
+   "art": "92_carriage_departure"
+  },
+  {
+   "id": 782,
+   "art": "92b_carriage_night_forest"
+  }
+ ],
+ "art_alt": {
+  "01_bedroom_morning": "Mr. Golyadkin in his nightshirt in a shabby morning bedroom, counting his banknotes beside a samovar.",
+  "02_petrushka_livery": "Petrushka in a hired green livery with a footman’s sword stands before Mr. Golyadkin in his room.",
+  "03_coach_nevsky": "A blue hired carriage on a wet Nevsky Prospect with Mr. Golyadkin shrinking at the window, Petrushka behind and a horse beside it.",
+  "03b_drozhky_andrey": "A smart drozhky with Andrey Filippovich overtakes the carriage in which Mr. Golyadkin hides.",
+  "05_rutenspitz_door": "Mr. Golyadkin in a round hat before the brass-plated door of Doctor Rutenspitz, about to ring.",
+  "06_doctor_study": "In the doctor’s consulting room Krestyan Ivanovich sits at his desk while Mr. Golyadkin stands uneasily before him.",
+  "06b_doctor_speech": "Mr. Golyadkin delivers his speech about enemies and open dealing before the stern doctor, by candlelight.",
+  "06c_doctor_tears": "Mr. Golyadkin, in tears, clutches the doctor’s lapel while the doctor tries to calm him.",
+  "08_gostiny_dvor": "Mr. Golyadkin bargaining at a shop in the arcades of Gostiny Dvor with a shopman while Petrushka waits.",
+  "09_restaurant": "Mr. Golyadkin alone at a small table in a restaurant over a cup of chocolate and a newspaper.",
+  "10_clerks_restaurant": "Two young clerks slap Mr. Golyadkin on the shoulder in the restaurant, and he tries to look at ease.",
+  "11_olsufy_entrance": "At the door of Olsufy Ivanovich’s apartment a servant refuses to admit Mr. Golyadkin.",
+  "12_stairs_andrey": "On the staircase Mr. Golyadkin climbs after Andrey Filippovich, who retreats with Vladimir Semyonovich and Gerasimych.",
+  "13_tavern_room": "Mr. Golyadkin alone at a table in a private room of an inn, a lit candle before him.",
+  "14_birthday_dinner": "The birthday dinner of Klara Olsufyevna: guests at a long table, Andrey Filippovich raising his glass.",
+  "15_ballroom_dancing": "Couples dance in a brilliantly lit hall under chandeliers.",
+  "16_back_stairs_wait": "Mr. Golyadkin hides on the back stairs behind a cupboard and old screens, waiting for the pantry to empty.",
+  "17_ball_entrance": "Mr. Golyadkin pushes uninvited through the guests at the ball toward Klara Olsufyevna.",
+  "17c_ball_polka": "Mr. Golyadkin awkwardly tries to dance with Klara Olsufyevna while the guests stare.",
+  "18_fontanka_night": "A black stormy night on the Fontanka embankment; Mr. Golyadkin alone under lamps in snow and rain.",
+  "19_stranger_passes": "On the embankment in the storm Mr. Golyadkin turns to look back at a passing stranger in an identical overcoat.",
+  "20_second_stranger_lamp": "Under a street lamp the stranger stops and turns to Mr. Golyadkin, who stands transfixed.",
+  "21_dark_staircase": "Mr. Golyadkin runs up a dark staircase after the stranger who is already at the top.",
+  "22_double_on_bed": "The double sits in hat and overcoat on Mr. Golyadkin’s own bed, nodding to him; Mr. Golyadkin stands frozen at the door.",
+  "23_department_morning": "A government department room in Petersburg on a grey winter morning: clerks in uniform coats scratching with quill pens at rows of desks piled with papers, Mr. Golyadkin senior sitting nervously beside the chief clerk Anton Antonovich, Andr.",
+  "24_double_at_desk": "The same office, a close view: Mr. Golyadkin senior sits frozen, mouth open and pen in hand, across the table from his exact mirror twin (same face, bald patch, uniform), who sits meekly and politely with a bright, sleek, ingratiating look.",
+  "25_setochkin_talk": "In the department, Anton Antonovich Setochkin, a kindly grey-haired chief clerk, leans toward the agitated, tearful Mr. Golyadkin senior and chats cheerfully, with the twin's empty seat across the table and clerks bent over their papers in .",
+  "28_nevsky_walk_evening": "Nevsky Prospect at four in the afternoon in late autumn, first light frost and a dusting of snow, sledges and passersby, Mr. Golyadkin senior in his overcoat and hat strolling alone with a pleased face, muttering to himself.",
+  "29_double_beside_him_street": "A Petersburg street at dusk: Mr. Golyadkin senior, muffled to the eyes in his overcoat with his hat pulled low, walks stiffly with horror on his face, while his exact mirror twin (same overcoat, same hat, same face) trots beside him with a .",
+  "30_room_guest_arrives": "The cramped fourth-floor lodging of Mr. Golyadkin senior in the evening: he shows in his twin, who perches humbly on the edge of a chair with his hat placed on the floor, while sullen Petrushka stands in the doorway looking away.",
+  "31_dinner_story": "The same room: Mr. Golyadkin senior and his twin (identical overcoats off, identical faces, the twin bright, sleek and tearful) sit across a small table with modest dinner dishes and pipes, the twin wiping his eyes with a blue checked handk.",
+  "33_punch_poem": "The lodging late evening: a bowl of rum punch and glasses on the table, the twin writes verses on a small sheet of paper and shows them to the flushed, delighted Mr. Golyadkin senior.",
+  "36_guest_asleep_candle": "The lodging late at night: the twin asleep on a bed made of chairs, snoring, while Mr. Golyadkin senior, swaying and tipsy, in nightshirt, stands over him holding a candle and gazing with unease.",
+  "37_office_vestibule": "The department entrance hall on a grey autumn morning: Mr. Golyadkin senior, anxious, has just hung up his overcoat and galoshes and stops in the doorway as Mr. Golyadkin junior, brisk and sleek with an official busy air, brushes past him w.",
+  "39_paper_snatched": "The same office near the door to the next room: Andrey Filippovich in the doorway calling, while Mr. Golyadkin junior eagerly takes hold of a copybook of papers from Mr. Golyadkin senior, a small penknife in hand.",
+  "40_corridor_cabinet_door": "The corridor and anteroom before the director’s cabinet: Andrey Filippovich walks away smiling, Mr. Golyadkin junior mincing at his side whispering into his ear, while Mr. Golyadkin senior stands pale and stunned at the side, then sits alon.",
+  "41_cheek_pinch": "In the office doorway a ring of young clerks watches with curiosity as Mr. Golyadkin junior, smiling insolently, pinches the cheek of Mr. Golyadkin senior, who is red and trembling with fury.",
+  "42_hero_resolves": "Mr. Golyadkin senior at his desk in the office afternoon, furiously writing, pen stabbed into the inkwell, jaw set in grim resolve.",
+  "43_cloakroom_stairs": "Four o’clock, the office cloakroom and staircase: clerks crowd the porters who hand out overcoats.",
+  "44_lamppost_street": "Dusk on a St. Petersburg street outside the department: a drozhky speeds away in the distance carrying Mr. Golyadkin junior, while Mr. Golyadkin senior, broken and open-mouthed, leans on a cast-iron lamp-post on the pavement.",
+  "46_room_pacing_evening": "Mr. Golyadkin senior’s small shabby room in the evening: he paces back and forth in his overcoat, smoking furiously, clouds of smoke, Petrushka laying the table.",
+  "47_andrey_door_evening": "Evening on a landing before the front door of Andrey Filippovich’s apartment: Mr. Golyadkin senior grasps the bell-cord, regretting it already, while a servant opens the door.",
+  "50_writing_letter": "Evening in Mr. Golyadkin senior’s room: still in overcoat and hat he sits on the sofa at a table writing a letter with trembling hand, a single candle, inkwell, sheet of note paper.",
+  "51_berendeyev_yard_dusk": "Dusk in the courtyard of the large house by the Izmailovsky Bridge: Mr. Golyadkin senior stands looking up at the lit windows hung with red curtains, the rest dark.",
+  "52_walking_snow_to_department": "Night, wet snow falling in thick flakes: Mr. Golyadkin senior, soaked and muddy, trudges toward the dark mass of the huge government building ahead, then stops short.",
+  "53_room_night_candle": "Night in his little room: Mr. Golyadkin senior, undressed, worn out, lies asleep on the sofa while the candle burns down dimly and light trembles on the walls.",
+  "54_petrushka_drunk_night": "Two or three o’clock in the morning in the room: Mr. Golyadkin senior in shirt and trousers, candle in hand, shaking Petrushka who is dead drunk, swaying, grinning stupidly and belligerent, half dragged out from behind the partition.",
+  "56_bedroom_noon_dream": "Mr. Golyadkin senior tossing in his narrow bed in a dim, cheap Petersburg bedroom behind a partition, a wall-clock on the wall, in feverish half-sleep.",
+  "57_dream_salon": "A dream-vision of a glittering drawing-room full of elegant guests in 1840s dress.",
+  "58_dream_street_doubles": "A nightmare street of St Petersburg: a long chain of identical figures of Mr. Golyadkin in the same overcoat and hat trailing one behind another along the granite pavement, a policeman and a sentry-box beside them, surreal and eerie, never .",
+  "59_department_entry_stove": "The cold entry-hall of a government department at half past two on a winter afternoon.",
+  "61_section_room_dusk": "The clerks’ room of the section in the department at dusk, desks and candles, young clerks idling and playing heads-and-tails by the window, a ring of them closing round Mr. Golyadkin senior, who stands pale with his hat in his hand.",
+  "62_anteroom_andrey": "A government anteroom with doors to the director’s study.",
+  "67_street_cab_chase": "A dusk Petersburg street outside the department in falling snow.",
+  "68_coffee_house_back_room": "A small, nearly empty coffee-house back room in the evening: a stove with a puffy cropped boy feeding splinters into it, two cups of chocolate on a table, Mr. Golyadkin junior leaning in with a sly wink, Mr. Golyadkin senior stiff and blush.",
+  "74_petrushka_farewell": "Morning, around half past seven, in Mr. Golyadkin senior's shabby fourth-floor room: the hero, unwashed and agitated, in dressing gown over rumpled clothes, gives final instructions to Petrushka, who stands swaying and insolently casual in .",
+  "75_liteyny_thaw": "Dark, wet thaw in Liteyny Street, snow and rain falling, Mr. Golyadkin senior in soaked overcoat and round hat hobbling at random, gesticulating and muttering to himself, gas lamps blurred in sleet, a dark carriage showing black at the stre.",
+  "76_hired_carriage": "A street corner in the sleet: a bearded hired coachman on the box of a shabby old carriage with two lean nags, Mr. Golyadkin senior bargaining anxiously beside it and then climbing in, wet cobbles, lamp glow.",
+  "77_excellency_antechamber": "Evening, the lit hall and first room of his Excellency's apartment on the second floor: two liveried footmen, one sprawled on a chest, one lanky, barring the way to the pleading, mud-spattered Mr. Golyadkin senior.",
+  "78_excellency_study": "His Excellency's study in the evening: the general in a black dress-coat with a star, Andrey Filippovich, a tall stout stranger with thick eyebrows and side-whiskers smoking a cigar, and Mr. Golyadkin junior hovering behind them with papers.",
+  "79_excellency_staircase": "The brightly lit stairs outside his Excellency's apartment: Mr. Golyadkin junior flinging an overcoat over the head of Mr. Golyadkin senior while two footmen laugh, the twin leaning from the top of the stairs looking him straight in the eye.",
+  "82_olsufy_yard_woodpile": "Night in the courtyard of Olsufy Ivanovich's house after the thaw snow has thinned, a few stars out.",
+  "86_coachman_paid_runs": "Mr. Golyadkin senior paying the coachman six silver rubles by the gate, then running breathlessly down a dark wet street towards the Semyonovsky Bridge, glancing back.",
+  "87_yard_windows_signal": "The yard at night: every window of Olsufy Ivanovich's house crowded with faces, hands beckoning, casement windows opening.",
+  "88_ballroom_olsufy_armchair": "The crowded ballroom: Mr. Golyadkin senior, pale and dishevelled, being led by the arms by Mr. Golyadkin junior and Andrey Filippovich towards the armchair of white-haired Olsufy Ivanovich, with Klara Olsufyevna in black hair with small whi.",
+  "90_ballroom_reconciliation_kiss": "The hushed ballroom, guests seated in rows in a solemn circle around Olsufy Ivanovich: Mr. Golyadkin senior and Mr. Golyadkin junior, exact mirror twins, led forward by the wigged counsellor and Andrey Filippovich to embrace and kiss.",
+  "91_olsufy_steps_carriage": "The grand brightly lit staircase and porch of Olsufy Ivanovich's house at night: Krestyan Ivanovich leading the frightened Mr. Golyadkin senior down, Mr. Golyadkin junior capering ahead with a candle, crowds lining the stairs, old Olsufy Iv.",
+  "92_carriage_departure": "The carriage with four horses driving off from the lit house into the dark, the hero visible at the window pale and trembling, the crowd shouting after it.",
+  "92b_carriage_night_forest": "Inside a speeding carriage on a lonely night road between black forests: Mr. Golyadkin senior shrinking in terror, opposite him Krestyan Ivanovich whose two eyes glow like fiery coals with infernal joy."
+ },
+ "focus": {
+  "01_bedroom_morning": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_petrushka_livery": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_coach_nevsky": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03b_drozhky_andrey": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_rutenspitz_door": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_doctor_study": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06b_doctor_speech": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06c_doctor_tears": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_gostiny_dvor": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_restaurant": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_clerks_restaurant": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_olsufy_entrance": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_stairs_andrey": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_tavern_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_birthday_dinner": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_ballroom_dancing": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_back_stairs_wait": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_ball_entrance": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17c_ball_polka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_fontanka_night": [
+   [
+    0.35,
+    0.62
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.5,
+    0.58
+   ]
+  ],
+  "19_stranger_passes": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_second_stranger_lamp": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21_dark_staircase": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_double_on_bed": [
+   [
+    0.63,
+    0.6
+   ],
+   [
+    0.33,
+    0.6
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "23_department_morning": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_double_at_desk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_setochkin_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_nevsky_walk_evening": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_double_beside_him_street": [
+   [
+    0.42,
+    0.6
+   ],
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "30_room_guest_arrives": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_dinner_story": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_punch_poem": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36_guest_asleep_candle": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_office_vestibule": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_paper_snatched": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40_corridor_cabinet_door": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_cheek_pinch": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "42_hero_resolves": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_cloakroom_stairs": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_lamppost_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "46_room_pacing_evening": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_andrey_door_evening": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "50_writing_letter": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "51_berendeyev_yard_dusk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "52_walking_snow_to_department": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "53_room_night_candle": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "54_petrushka_drunk_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "56_bedroom_noon_dream": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "57_dream_salon": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "58_dream_street_doubles": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "59_department_entry_stove": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "61_section_room_dusk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "62_anteroom_andrey": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "67_street_cab_chase": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "68_coffee_house_back_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "74_petrushka_farewell": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "75_liteyny_thaw": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "76_hired_carriage": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "77_excellency_antechamber": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "78_excellency_study": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "79_excellency_staircase": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "82_olsufy_yard_woodpile": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "86_coachman_paid_runs": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "87_yard_windows_signal": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "88_ballroom_olsufy_armchair": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "90_ballroom_reconciliation_kiss": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.6
+   ],
+   [
+    0.65,
+    0.6
+   ]
+  ],
+  "91_olsufy_steps_carriage": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "92_carriage_departure": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "92b_carriage_night_forest": [
+   [
+    0.68,
+    0.55
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.5,
+    0.4
+   ]
+  ]
+ },
+ "fx": {
+  "18_fontanka_night": "snow",
+  "19_stranger_passes": "snow",
+  "20_second_stranger_lamp": "snow",
+  "52_walking_snow_to_department": "snow",
+  "58_dream_street_doubles": "snow",
+  "67_street_cab_chase": "snow",
+  "28_nevsky_walk_evening": "snow",
+  "03_coach_nevsky": "rain",
+  "03b_drozhky_andrey": "rain",
+  "75_liteyny_thaw": "rain",
+  "76_hired_carriage": "rain",
+  "92_carriage_departure": "rain",
+  "86_coachman_paid_runs": "rain",
+  "82_olsufy_yard_woodpile": "rain",
+  "51_berendeyev_yard_dusk": "snow",
+  "22_double_on_bed": "flicker",
+  "31_dinner_story": "flicker",
+  "33_punch_poem": "flicker",
+  "36_guest_asleep_candle": "flicker",
+  "46_room_pacing_evening": "flicker",
+  "50_writing_letter": "flicker",
+  "53_room_night_candle": "flicker",
+  "54_petrushka_drunk_night": "flicker",
+  "13_tavern_room": "flicker",
+  "06b_doctor_speech": "flicker",
+  "56_bedroom_noon_dream": "flicker",
+  "16_back_stairs_wait": "flicker",
+  "92b_carriage_night_forest": "flicker"
+ },
+ "glossary": [
+  [
+   "titular counsellor",
+   "a civil-service rank of the ninth class in the Table of Ranks, the rank of Mr. Golyadkin: a minor official, addressed as “your honour”."
+  ],
+  [
+   "Table of Ranks",
+   "Peter the Great’s ladder of fourteen civil and military ranks; every official’s place, manners and prospects in the story depend on it."
+  ],
+  [
+   "assessor, collegiate counsellor, state counsellor",
+   "higher civil ranks (eighth, sixth and fifth class) held by Vladimir Semyonovich, Andrey Filippovich and Olsufy Ivanovich."
+  ],
+  [
+   "his Excellency",
+   "the form of address for a general-rank civil servant, the head of the department, who stands far above everyone in the tale."
+  ],
+  [
+   "department; section; chief clerk",
+   "a government office; the “section” is its sub-office led by a head, and a chief clerk (stolonachalnik) runs a table of copyists under him."
+  ],
+  [
+   "registry clerk",
+   "a junior official of the lowest ranks who copies, files and fetches papers."
+  ],
+  [
+   "arshin",
+   "an old Russian measure of length, about 71 centimetres."
+  ],
+  [
+   "banknotes (assignats)",
+   "paper money; “rubles in banknotes” were worth less than silver rubles, so prices were quoted in either."
+  ],
+  [
+   "drozhky",
+   "a light open cab on springs, drawn by one horse; a hired one was the usual way to cross town."
+  ],
+  [
+   "Gostiny Dvor",
+   "the great arcaded market of shops on Nevsky Prospect."
+  ],
+  [
+   "Shestilavochnaya Street",
+   "“Six-Shop Street”, a real modest street of St. Petersburg where Mr. Golyadkin has his rooms."
+  ],
+  [
+   "Fontanka; Izmailovsky Bridge",
+   "a canal of St. Petersburg and one of its bridges, near the house of Olsufy Ivanovich."
+  ],
+  [
+   "sans façon",
+   "French for “without ceremony”, the fashionable phrase for an informal family dinner."
+  ],
+  [
+   "the Jesuits",
+   "in Mr. Golyadkin’s muddled mind, the proverbial masters of clever tricks, who hold that every means is allowed to reach the end."
+  ]
+ ],
+ "thumb_art": "20_second_stranger_lamp",
+ "thumb_position": "40% 50%",
+ "thumb_sub": "A NOVELLA<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#10162a",
+  "#2a3050"
+ ],
+ "summary": "A small clerk in St. Petersburg is humiliated in society and on the same night meets a stranger in the storm: a man who looks exactly like him, who takes his place in the office, in company and in the favour of his superiors.",
+ "site_description": "Mr. Yakov Petrovich Golyadkin, a titular counsellor of Petersburg, wakes up one autumn morning determined to do something decisive: he hires a carriage and a footman’s livery, goes shopping for things he cannot afford, and arrives, uninvited, at the birthday ball of the daughter of his old benefactor. He is thrown out into a black November night. On the embankment of the Fontanka, in snow and sleet, he meets a man who walks like him, dresses like him, and at last turns out to be his exact likeness: Mr. Golyadkin junior. The new clerk takes his desk, his friends, his reputation and his chances, always with a smile and always in the friendliest way. Dostoevsky’s second book, called by him a “Petersburg poem”, is a comic, terrible and very modern study of a divided mind, written in a hypnotic, repeating, ceremonial voice. Fully translated into English for this edition; the Russian text is the author’s 1866 revision.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "The Double",
+  "Golyadkin",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novella",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Dostoevsky #TheDouble #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "Morning Visits",
+   "from_part": "I",
+   "to_part": "II",
+   "thumb_art": "06c_doctor_tears",
+   "blurb": "Mr. Golyadkin wakes, counts his money, hires a carriage and a footman and drives off to the doctor with a mysterious confession.",
+   "title_ru": "Утренние визиты",
+   "blurb_ru": "Господин Голядкин просыпается, пересчитывает деньги, нанимает карету и лакея и едет к доктору с загадочным признанием."
+  },
+  {
+   "title": "The Dinner and the Ball",
+   "from_part": "III",
+   "to_part": "IV",
+   "thumb_art": "17c_ball_polka",
+   "blurb": "A day of shopping, a closed door, two hours on the back stairs, and the disaster of the birthday ball.",
+   "title_ru": "Обед и бал",
+   "blurb_ru": "День покупок, закрытая дверь, два часа на чёрной лестнице и катастрофа на именинном балу."
+  },
+  {
+   "title": "Midnight on the Fontanka",
+   "from_part": "V",
+   "to_part": "VI",
+   "thumb_art": "22_double_on_bed",
+   "blurb": "The blizzard, the stranger, the room: and in the morning, the new clerk at the next desk.",
+   "title_ru": "Полночь на Фонтанке",
+   "blurb_ru": "Метель, незнакомец, комната, а утром новый чиновник за соседним столом."
+  },
+  {
+   "title": "A Friend for the Evening",
+   "from_part": "VII",
+   "to_part": "VIII",
+   "thumb_art": "33_punch_poem",
+   "blurb": "An evening of tears, punch and friendship, and the morning after in the department, where the new friend turns out otherwise.",
+   "title_ru": "Друг на вечер",
+   "blurb_ru": "Вечер слёз, пунша и дружбы, а утром в департаменте новый друг оказывается другим."
+  },
+  {
+   "title": "Letters and Wanderings",
+   "from_part": "IX",
+   "to_part": "IX",
+   "thumb_art": "50_writing_letter",
+   "blurb": "Notes, letters and a restless night: Mr. Golyadkin tries to set matters right on paper.",
+   "title_ru": "Письма и скитания",
+   "blurb_ru": "Записки, письма и тревожная ночь: господин Голядкин пытается поправить дело на бумаге."
+  },
+  {
+   "title": "Humiliation",
+   "from_part": "X",
+   "to_part": "X",
+   "thumb_art": "61_section_room_dusk",
+   "blurb": "A feverish dream, a day in the department, and the handshake that is snatched away.",
+   "title_ru": "Унижение",
+   "blurb_ru": "Горячечный сон, день в департаменте и отдёрнутая рука."
+  },
+  {
+   "title": "The Chase and His Excellency",
+   "from_part": "XI",
+   "to_part": "XII",
+   "thumb_art": "78_excellency_study",
+   "blurb": "A pursuit through the snow, a talk in a coffee-house, and an evening visit to the great man himself.",
+   "title_ru": "Погоня и его превосходительство",
+   "blurb_ru": "Погоня по снегу, разговор в кофейной и вечерний визит к самому его превосходительству."
+  },
+  {
+   "title": "The Last Ride",
+   "from_part": "XIII",
+   "to_part": "XIII",
+   "thumb_art": "92b_carriage_night_forest",
+   "blurb": "A night in the yard of Olsufy Ivanovich, the ball without him, and the carriage that comes for him.",
+   "title_ru": "Последняя поездка",
+   "blurb_ru": "Ночь во дворе Олсуфия Ивановича, бал без него и карета, которая за ним приезжает."
+  }
+ ],
+ "ru": {
+  "title": "Двойник",
+  "subtitle": "Приключения господина Голядкина",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "I": "Утро титулярного советника",
+   "II": "У доктора",
+   "III": "Покупки и закрытая дверь",
+   "IV": "Бал",
+   "V": "Полночь на Фонтанке",
+   "VI": "Новый чиновник",
+   "VII": "Друг на вечер",
+   "VIII": "Двойник в департаменте",
+   "IX": "Письма и скитания",
+   "X": "Унижение",
+   "XI": "Погоня",
+   "XII": "К его превосходительству",
+   "XIII": "Последняя поездка"
+  },
+  "note": "Петербургская поэма 1846 года; текст в редакции 1866 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст по изданию Ф. М. Достоевского, Собрание сочинений в 15 томах (Л.: Наука, 1988, т. 1; редакция 1866 года) с сайта rvb.ru, сверенный с русской Викитекой; исправлено несколько явных ошибок распознавания. Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Титулярный советник Яков Петрович Голядкин просыпается осенним утром с твёрдым намерением действовать: нанимает карету и ливрею для лакея, ходит по лавкам, покупая то, что ему не по средствам, и без приглашения является на именинный бал к дочери своего старого благодетеля. Его выставляют за дверь в чёрную ноябрьскую ночь. На набережной Фонтанки, в снегу и слякоти, он встречает человека, который ходит, как он, одет, как он, и, наконец, оказывается его точным подобием: господином Голядкиным-младшим. Новый чиновник занимает его стол, его друзей, его репутацию и его шансы, всегда с улыбкой и самым дружеским образом. «Петербургская поэма» Достоевского: смешное, страшное и очень современное исследование расколотого сознания, написанное завораживающим, повторяющимся, церемонным слогом. Текст в редакции автора 1866 года.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Достоевский #Двойник #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Двойник",
+   "Голядкин",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

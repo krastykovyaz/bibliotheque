@@ -1,0 +1,182 @@
+[
+ {
+  "part": "21",
+  "paragraph": 1,
+  "name": "501_ticket_room",
+  "func": "ticket_room",
+  "people": false,
+  "desc": "Use glass_room() as the base (D-503's glass room) but make it a day shut away: draw over the glass walls tall pale blue-grey roller blinds lowered almost to the floor (flat vertical slats, thin dark seams, a few bright slits of daylight between them) so the room is dim, cool and enclosed. On the glass table (glass_table at about 780,700 scale 1.4 as in glass_room) lies a single pink_ticket(780,560,.9,rot=-8,num=\"I-330\") as the only warm spot, with a soft pink glow() around it; a folding_chair stands pushed back. A stack of manuscript pages and a pen on the table edge. Mood: quiet, tense waiting, nobody present. NO people.",
+  "minutes": 3.2
+ },
+ {
+  "part": "21",
+  "paragraph": 3,
+  "name": "502_old_woman_birds",
+  "func": "old_woman_birds",
+  "people": true,
+  "desc": "The old gatekeeper shades her eyes beneath the Green Wall; black birds attack the Wall's top; D-503 watches her.",
+  "minutes": 2.5
+ },
+ {
+  "part": "21",
+  "paragraph": 8,
+  "name": "503_stone_wasteland",
+  "func": "stone_wasteland",
+  "people": false,
+  "desc": "Wasteland behind the Ancient House fence: a monument of the Great Two Hundred Years' War, late afternoon, windy grey-yellow light, a heavy pale violet-grey sky with fast clouds (clouds_of) and a few black birds (birds). Build it on ancient_house_scene-like ground (use sky(\"dusk\") plus hill and tufts from artlib/we_common, do not use people). In the middle: bare yellowed stone ribs of a collapsed building, broken wall jaws of yellow brick with red brick patches, and an ancient stove with a tall vertical brick chimney, together looking like a stone ship stranded in yellow-red rubble (use rubble(x,y,w,seed) at the foot, with weeds). On the left a wicket in an old wooden fence; at the far right the Green Wall top with dark forest above it. Dry grass bent by wind (wind()). Mood: empty, quiet, uncanny. NO people.",
+  "minutes": 3.6
+ },
+ {
+  "part": "21",
+  "paragraph": 26,
+  "name": "504_u_gills_evening",
+  "func": "u_gills_evening",
+  "people": true,
+  "desc": "Evening in D-503's glass room, wind outside; the house-controller U sits by him telling of the caricature, smoothing her unif.",
+  "minutes": 3.0
+ },
+ {
+  "part": "21",
+  "paragraph": 37,
+  "name": "505_wind_twilight_u",
+  "func": "wind_twilight_u",
+  "people": true,
+  "desc": "D-503 starts up; storm twilight over the roofs beyond the glass; U grips his shoulders.",
+  "minutes": 2.6
+ },
+ {
+  "part": "22",
+  "paragraph": 1,
+  "name": "506_column_tower",
+  "func": "column_tower",
+  "people": true,
+  "desc": "The column of numbers marching in fours on the avenue; the accumulator tower with its huge clock face above.",
+  "minutes": 1.9
+ },
+ {
+  "part": "22",
+  "paragraph": 5,
+  "name": "507_woman_runs",
+  "func": "woman_runs",
+  "people": true,
+  "desc": "A slim woman tears out of the ranks into the quadrangle; the guards run to cut her off; D-503 bursts after her.",
+  "minutes": 3.0
+ },
+ {
+  "part": "22",
+  "paragraph": 13,
+  "name": "508_s_testifies",
+  "func": "s_testifies",
+  "people": true,
+  "desc": "S-4711 glides in on the mirror pavement and speaks for D-503, who stands held by two guards.",
+  "minutes": 3.1
+ },
+ {
+  "part": "23",
+  "paragraph": 1,
+  "name": "509_moon_ticket",
+  "func": "moon_ticket",
+  "people": true,
+  "desc": "At the duty desk U takes the pink ticket; the blue moon hangs beyond the glass above her head; D-503 points at it, radiant.",
+  "minutes": 1.8
+ },
+ {
+  "part": "23",
+  "paragraph": 8,
+  "name": "510_armchair_crystal",
+  "func": "armchair_crystal",
+  "people": true,
+  "desc": "I-330 in the armchair, D-503 on the floor with his arms round her knees, his head in her lap; dissolving in her.",
+  "minutes": 2.8
+ },
+ {
+  "part": "23",
+  "paragraph": 23,
+  "name": "511_cross_brows",
+  "func": "cross_brows",
+  "people": true,
+  "desc": "I-330 propped on an elbow with her cross-shaped brows, eyes far away; wind beating the glass; D-503 anxious beside her.",
+  "minutes": 1.8
+ },
+ {
+  "part": "23",
+  "paragraph": 30,
+  "name": "512_stockings_page",
+  "func": "stockings_page",
+  "people": false,
+  "desc": "Close-up still life from above-and-slightly-aside of the glass table in D-503's room (use glass_table or draw a clear glass tabletop in perspective, pale blue-grey, no people): an open manuscript, white pages scattered in disorder, the top page showing rows of lines (use plain grey lines, NO readable text), and thrown across it a pair of long thin black women's stockings, one dangling over the table edge. Next to them: a fountain pen, a folded pink ticket stub, and a round gold watch-badge. A faint trace of yellow flower dust on the glass. Soft cool light from the glass wall at the left and a pale warm lamp at the right; behind, the dim edge of the bed and the Table of Hours glinting gold. Mood: intimate, disordered, after she left. NO people.",
+  "minutes": 2.3
+ },
+ {
+  "part": "24",
+  "paragraph": 1,
+  "name": "513_desk_sunset_unif",
+  "func": "desk_sunset_unif",
+  "people": false,
+  "desc": "D-503's glass room at feverish sunset, seen from the doorway side (use glass_room(view=True) as the base, then lay a strong pink-orange-violet sunset over the glass walls: big pink glow() at the right horizon, tinted translucent rects, long pink light streaks on the floor). On the glass table: a heap of manuscript pages, a drinking glass of water with the pink light in it, a pen. A glass chair turned so it faces away from the window. Over the back of the folding chair hangs a brand-new blue-grey unif (UNIF colour, folded, with its gold badge) just from the workshop, next to a pair of new shoes on the floor. The Table of Hours glows gold on the wall. Mood: anxious, windy, feverish; the eve of the Day of Unanimity. NO people.",
+  "minutes": 3.6
+ },
+ {
+  "part": "24",
+  "paragraph": 14,
+  "name": "514_night_election",
+  "func": "night_election",
+  "people": false,
+  "desc": "The ancients' secret election, imagined: a dark old city square at night, in the style of the Ancient House quarter: tall dark brick walls with black windows around a cobbled square (rubble() and pavement-like cobbles, wet shine), a single crooked old lamp post, deep blue-black and violet sky with a thin moon and a few stars (stars()). Crimson-orange torches (fire()) planted in iron holders along the walls, their flames bent by the wind, throwing red light on the brick and long rippling shadows across the cobbles; smoke() drifting. In the centre a plain wooden ballot box on a stone block with a lit torch beside it. Along the walls only long cloaked SHADOWS (dark silhouettes cast on the brick, no actual persons or faces) creeping. Mood: sinister, theatrical, a dream of the past. NO people.",
+  "minutes": 3.0
+ },
+ {
+  "part": "24",
+  "paragraph": 16,
+  "name": "515_telephone",
+  "func": "telephone",
+  "people": true,
+  "desc": "D-503 clutches the telephone receiver in his room at dusk, begging I-330 to be with him tomorrow.",
+  "minutes": 1.7
+ },
+ {
+  "part": "25",
+  "paragraph": 1,
+  "name": "516_anthem_square",
+  "func": "anthem_square",
+  "people": true,
+  "desc": "Day of Unanimity in Cube Square: the tribunes rise to sing the anthem; a tiny white aero of the Benefactor descends in the blue sky.",
+  "minutes": 2.9
+ },
+ {
+  "part": "25",
+  "paragraph": 8,
+  "name": "517_s_stops_row",
+  "func": "s_stops_row",
+  "people": true,
+  "desc": "On the tribune: S-4711 stops and bends beside I-330 and the grinning R-13; D-503 clenched in his row.",
+  "minutes": 2.0
+ },
+ {
+  "part": "25",
+  "paragraph": 13,
+  "name": "518_hands_against",
+  "func": "hands_against",
+  "people": true,
+  "desc": "The vote: the rows seen from behind with raised hands, thousands against; the Benefactor's white figure on the platform far away; D-503's pale face.",
+  "minutes": 2.7
+ },
+ {
+  "part": "25",
+  "paragraph": 23,
+  "name": "519_r13_i_rescue",
+  "func": "r13_i_rescue",
+  "people": true,
+  "desc": "In the tumult R-13 holds I-330; D-503 pushes through the crowd, his hands out, shouting.",
+  "minutes": 2.1
+ },
+ {
+  "part": "25",
+  "paragraph": 33,
+  "name": "520_bench_evening",
+  "func": "bench_evening",
+  "people": true,
+  "desc": "Evening on the highest tribune: I-330 on a glass bench glowing in the sun, a thin red scratch on her shoulder, her eyes on D-503; the city beneath.",
+  "minutes": 3.0
+ }
+]

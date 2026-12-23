@@ -1,0 +1,36 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "2.XXXII",
+   "old": "Кити чувствовала, когда изнутри",
+   "new": "Кити чувствовала, когда-то изнутри",
+   "why": "lib.ru reads \"когда-то\" (the flame once lit her from within); Wikisource lost \"-то\", leaving ungrammatical \"когда изнутри освещал\"."
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "265 entries in part 2 (165 replace, 55 delete, 45 insert). About 1 (a), about 38 (b), about 226 (c). Nearly every Wikisource reading is legitimate; the only plain Wikisource error found is the lost \"-то\" in 2.XXXII; slightly uncertain because lib.ru also lacks \"изнутри\" there, so only \"-то\" was restored. Most delete/insert pairs are word-order or small wording differences of the same sentence. Lib.ru OCR damage seen e.g. 2.I всь, 2.V жа лобу, 2.IX питью, 2.XIV омскую, 2.XVII зубпротив, 2.XXI latin homoglyphs (аll, рluck, my lоgd), 2.XXIV отправ ления, 2.XXV бесп репятственной, 2.XXVII вспомнигь, 2.XXX такбольна, 2.XXXII эвала, 2.XXXIV сбросила Кити. Nothing undecidable.",
+ "variants": {
+  "kinds_count": {
+   "a": 1,
+   "b": 38,
+   "c": 226
+  },
+  "examples": [
+   "предстоящею/предстоящей, чтоб/чтобы, чрез/перед",
+   "2.VII просидев/просидел",
+   "2.VI жена посланника/хозяйка",
+   "2.VII кити совсем/очень больна",
+   "2.XXVIII волос/перьев, тюля/цветов",
+   "2.XXIV потными/плотными, вившихся/бившихся",
+   "2.XXXI порядок слов \"наблюдая неизвестного своего друга\"",
+   "2.XXII наступил/наступит"
+  ],
+  "passages": [
+   "2.XX: Wikisource has \"Так что ж пить, говорил он, держа рюмку и морщась\" before \"выпей, выпей водки\", missing in lib.ru.",
+   "2.XXXIV: lib.ru lacks \"а ты разве ее знал, папа? спросила Кити со страхом, замечая\" (garbled: \"узнать меня. зажегшийся огонь насмешки\").",
+   "2.XXXIV: lib.ru lacks \"дурные языки так говорят, мой дружок, а твоей Вареньке таки достается, прибавил он. Ох, эти больные барыни! О нет, папа\"."
+  ]
+ }
+}

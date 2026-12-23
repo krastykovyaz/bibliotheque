@@ -1,0 +1,36 @@
+{
+"alignment_fixes":[{"chapter":"2.2.VI","replace_groups_from_index":5,"replace_groups_to_index":6,"new_groups":[{"ru":[9,10,11],"en":[11,12,13]},{"ru":[12,13],"en":[14,15]}],"why":"RU[12] (the man of profound intellect: 'C'est le doute qui est flatteur!') is translated by EN[14] 'The doubt is flattering', which the machine attached to RU[13]."}],
+"differences":[
+{"chapter":"2.2.IV","ru_par":2,"en_par":2,"kind":"mistranslation","ru":"Кругом стола было семь больших, в роде церковных, подсвечников","en":"Round it stood seven large candlesticks","note":"Russian: the seven candlesticks stand round the table; English 'it' refers to the altar. Minor."}
+],
+"ru_fixes":[
+{"chapter":"2.2.III","old":"невиданные им одеянии","new":"невиданные им одеяния","why":"wrong case ending, typo"},
+{"chapter":"2.2.III","old":"связывая о этими словами","new":"связывая с этими словами","why":"typo: 'о' for 'с'"},
+{"chapter":"2.2.IV","old":"вонзились и него","new":"вонзились в него","why":"typo: 'и' for 'в'"},
+{"chapter":"2.2.IV","old":"между до«бродетелью","new":"между добродетелью","why":"stray line-quote mark inside a word"},
+{"chapter":"2.2.IV","old":"какое-нибудь разли«чие","new":"какое-нибудь различие","why":"stray line-quote mark inside a word"},
+{"chapter":"2.2.IV","old":"подними упа«дающего","new":"подними упадающего","why":"stray line-quote mark inside a word"},
+{"chapter":"2.2.VI","old":"1а crême de la véritable bonne","new":"la crême de la véritable bonne","why":"digit 1 instead of letter l"}
+],
+"en_fixes":[
+{"chapter":"2.2.VI","old":"so dearly and distinctly","new":"so clearly and distinctly","why":"typo (Russian: очевидно и твердо)"}
+],
+"ru_source_decisions":[
+{"chapter":"2.2.VI","ru_par":17,"decision":"ws","note":"Only difference: AZ has a Latin 'c' in 'вcex' (Более вcех); WS is correct."}
+],
+"captions":{
+"2.2.III":{"en":"Pierre's initiation into the Freemasons","ru":"Посвящение Пьера в масоны"},
+"2.2.IV":{"en":"The Lodge ceremony and oath","ru":"Обряд приема в ложу"},
+"2.2.V":{"en":"Prince Vasíli presses Pierre to reconcile","ru":"Князь Василий требует примирения с Элен"},
+"2.2.VI":{"en":"Anna Pávlovna's soirée; Borís and Hélène","ru":"Вечер у Анны Павловны; Борис и Элен"},
+"2.2.VII":{"en":"Hippolyte's joke; Borís invited by Hélène","ru":"Шутка Ипполита; Борис у Элен"},
+"2.2.VIII":{"en":"Bald Hills: the sick child, Bennigsen's victory","ru":"Лысые Горы: болезнь ребенка, победа Бенигсена"}
+},
+"uncertain":[
+{"chapter":"2.2.VI","note":"EN[11] has 'M. Kronq' for 'M-r Kroug'; probably a scan/original error for 'Kroug' or 'Krug', not changed."},
+{"chapter":"2.2.IV","note":"Other stray line-start quote marks in RU[10]/RU[11] (e.g. '«кто бы он ни был', '«Будь ласков') are print artifacts of the 1937 edition, left alone."},
+{"chapter":"2.2.III","note":"RU[16] 'высокий, белый жабо' gender of 'жабо' left as in source."}
+],
+"source_notes":"Chapters 2.2.III-VIII align well apart from the one group split in VI. Russian line-start quote marks inside words in 2.2.IV RU[10] are edition artifacts; only broken words were fixed.",
+"coverage":"Read every group of all six chapters (III-VIII) in both languages in full; no skimming."
+}

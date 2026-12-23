@@ -1,0 +1,370 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.X",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ],
+   "why": "Machine group G3 has empty RU and EN[3] (the translation of RU[3], 'Как бы там ни было... в своей коляске') and G4 attaches RU[3,4] to EN[4,5,6]. Real correspondence: RU[3]=EN[3]; RU[4]='Но, признаюсь...' = EN[4]; RU[5] ('Но я убежден, что бедный Андрей Антонович...' through '...в городе неспокойно') = EN[5..14], because EN[5] 'But I am convinced that poor Andrey Antonovitch' and EN[6] ('Pacing up and down...') are the first sentences of RU[5]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.VIII",
+   "ru_par": 30,
+   "en_par": 29,
+   "kind": "mistranslation",
+   "ru": "Черные с желтым отливом глаза",
+   "en": "His black eyes, with yellow whites",
+   "note": "'с желтым отливом' is a yellowish tinge of the eyes, not yellow whites. Minor."
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_par": 62,
+   "en_par": 60,
+   "kind": "addition",
+   "ru": "или кусаются",
+   "en": "or bite colonels",
+   "note": "'colonels' is Garnett's addition (allusion to earlier biting episodes); Russian only says 'or bite'."
+  },
+  {
+   "chapter": "2.IX",
+   "ru_par": 35,
+   "en_par": 35,
+   "kind": "mistranslation",
+   "ru": "разве вы не знаете!",
+   "en": "don't you know me?",
+   "note": "Russian: 'don't you know (what they do to people)!'; 'me' is not there. Minor."
+  },
+  {
+   "chapter": "2.X",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "правда — в семьдесят человек",
+   "en": "even though there were several of them",
+   "note": "Seventy people turned into 'several'; the figure (70) is dropped."
+  },
+  {
+   "chapter": "2.X",
+   "ru_par": 82,
+   "en_par": 94,
+   "kind": "mistranslation",
+   "ru": "одно из самых последних изящнейших беллетристических вдохновений Семена Егоровича",
+   "en": "Semyon Yakovlevitch's exquisite literary inspirations",
+   "note": "Karmazinov's patronymic is Егорович (Yegorovitch), EN gives Yakovlevitch (not in the Russian; Garnett or edition error)."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 5,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "а потом на бал, с девяти часов во всю ночь",
+   "en": "afterwards a ball from ten o'clock onwards",
+   "note": "Russian says nine o'clock, English ten."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 6,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "хотя бы в числе десяти экземпляров",
+   "en": "even if there were a dozen specimens",
+   "note": "Ten became a dozen. Minor."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 7,
+   "en_par": 14,
+   "kind": "other",
+   "ru": "с видом деревянной куклы",
+   "en": "the face of a Dutch doll",
+   "note": "'wooden doll' became 'Dutch doll' (a Dutch doll is a wooden doll, so near enough); minor."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 75,
+   "en_par": 89,
+   "kind": "omission",
+   "ru": "Кармазинов криво улыбнулся и привстал с места.",
+   "en": "(nothing)",
+   "note": "Sentence 'Karmazinov smiled wryly and half rose from his seat' is missing at the end of the paragraph."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 111,
+   "en_par": 125,
+   "kind": "mistranslation",
+   "ru": "Каламбуры сороковых годов!",
+   "en": "\"Epigram of 1840\"",
+   "note": "'Puns of the forties' (the 1840s as a period), not a single year 1840 and not 'epigram'."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 142,
+   "en_par": 154,
+   "kind": "mistranslation",
+   "ru": "студентка (родственница Виргинского)",
+   "en": "the girl student (Virginsky's sister)",
+   "note": "'родственница' is a female relative; 'sister' is more specific than the Russian."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.VIII",
+   "old": "Ну и путь идет",
+   "new": "Ну и пусть идет",
+   "why": "опечатка"
+  },
+  {
+   "chapter": "2.VIII",
+   "old": "быстро к почти как",
+   "new": "быстро и почти как",
+   "why": "союз и"
+  },
+  {
+   "chapter": "2.VIII",
+   "old": "в последний паз",
+   "new": "в последний раз",
+   "why": "опечатка"
+  },
+  {
+   "chapter": "2.VIII",
+   "old": "пожертовать жизнью",
+   "new": "пожертвовать жизнью",
+   "why": "опечатка"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "Vous le con naissez",
+   "new": "Vous le connaissez",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "Il sé tenait",
+   "new": "Il se tenait",
+   "why": "опечатка"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "comme èa, когда",
+   "new": "comme ça, когда",
+   "why": "è вместо ç"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "enfin, tout èa",
+   "new": "enfin, tout ça",
+   "why": "è вместо ç"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "et puis èa m'embête",
+   "new": "et puis ça m'embête",
+   "why": "è вместо ç"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "soupèonnera toute sa vie... меня",
+   "new": "soupçonnera toute sa vie... меня",
+   "why": "è вместо ç"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "soupèonnera toute sa vie... и как",
+   "new": "soupçonnera toute sa vie... и как",
+   "why": "è вместо ç"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "J étais surexcité",
+   "new": "J'étais surexcité",
+   "why": "пропущен апостроф"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "surexsité",
+   "new": "surexcité",
+   "why": "опечатка"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "экземляр",
+   "new": "экземпляр",
+   "why": "опечатка"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "calme.\" Из книг",
+   "new": "calme. Из книг",
+   "why": "лишняя кавычка"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "Сеlа date",
+   "new": "Cela date",
+   "why": "смешение кириллицы и латиницы (С, е кириллические)"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "coзнаю",
+   "new": "сознаю",
+   "why": "латинские c, o вместо кириллических"
+  },
+  {
+   "chapter": "2.X",
+   "old": "не по вернув к нему",
+   "new": "не повернув к нему",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "2.X",
+   "old": "в презрительное молчании",
+   "new": "в презрительном молчании",
+   "why": "окончание"
+  },
+  {
+   "chapter": "2.X",
+   "old": "не лиши те нас",
+   "new": "не лишите нас",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "2.X",
+   "old": "от не приятностей",
+   "new": "от неприятностей",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "3.I",
+   "old": "не сколько язвительною",
+   "new": "несколько язвительною",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "3.I",
+   "old": "на зад, накануне",
+   "new": "назад, накануне",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "3.I",
+   "old": "розгача ми",
+   "new": "розгачами",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "3.I",
+   "old": "торжествен но",
+   "new": "торжественно",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "3.I",
+   "old": "Про изошло",
+   "new": "Произошло",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "3.I",
+   "old": "не ужели можно",
+   "new": "неужели можно",
+   "why": "разорванное слово"
+  },
+  {
+   "chapter": "3.I",
+   "old": "русалка,и вдруг",
+   "new": "русалка, и вдруг",
+   "why": "пропущен пробел"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.IX",
+   "old": "un tas de chases",
+   "new": "un tas de choses",
+   "why": "опечатка"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "Il etait seul",
+   "new": "Il était seul",
+   "why": "пропущен акцент"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "très sevère",
+   "new": "très sévère",
+   "why": "пропущен акцент"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "a le battre comme",
+   "new": "à le battre comme",
+   "why": "пропущен акцент"
+  },
+  {
+   "chapter": "3.I",
+   "old": "en parenthese",
+   "new": "en parenthèse",
+   "why": "пропущен акцент"
+  }
+ ],
+ "uncertain": [
+  "2.VIII RU[26]: 'Сейчас вы отлично выгнали Шатова вы слишком знали' lacks punctuation (probably a semicolon/dash before 'вы'); not changed.",
+  "2.VIII RU[57]: 'Я ни кого, кроме вас, не знаю' - 'ни кого' for 'никого' looks like a text-site split; not changed.",
+  "2.VIII EN[60]: 'Littre's dictum' - Russian has 'Littré'; accent probably lost in the scan, not changed.",
+  "2.IX EN[81]: 'de tout ce que il y a' (Russian 'de tout ce qu'il y a'); possibly Garnett's own slip, not changed.",
+  "2.IX RU[6]/RU[7]: a few apparent French slips in the original text ('Il était seul' etc.) were left; only obvious scan errors fixed.",
+  "2.X EN[13]: 'jumped wildly out of bed remembered everything at once' - a comma is missing before 'remembered' (not changed, punctuation).",
+  "3.I RU[57]: 'изчезает' (modern 'исчезает'); the pre-1918 spelling may have 'исчезает', but Dostoevsky's own text also has 'изчезать' forms, left as is.",
+  "3.I EN[70]: Russian 'почти два печатных листа' (about 32 pages) vs 'some thirty pages' - accepted as free phrasing.",
+  "2.X RU[65]: 'собственным своим вицам' looks odd but is Dostoevsky's own 'вицам' (Witze); kept. 2.X EN[64] 'Why is it, why is it that idea has such a fascination.' lacks a question mark (2.VIII EN[64]); punctuation only, not changed."
+ ],
+ "source_notes": [
+  "RU texts contain many words broken by a stray space (OCR/line-wrap): 2.IX 'con naissez', 2.X 'не по вернув', 'лиши те', 'не приятностей', 3.I 'на зад', 'розгача ми', 'торжествен но', 'Про изошло', 'не ужели', 'не сколько'. All fixed in ru_fixes. 3.I probably has more of this kind in places I did not catch.",
+  "RU 2.IX has a systematic wrong character: 'è' used instead of 'ç' in French words (comme èa, tout èa, èa m'embête, soupèonnera); and in 'Сеlа date' / 'coзнаю' Latin and Cyrillic letters are mixed. Fixed.",
+  "RU 2.VIII RU[38]/RU[39] is one sentence split into two paragraphs ('как всегда или как' / 'сейчас там в комнате'); the machine group G37 already merges them, so no change.",
+  "EN 2.VIII EN[74] has a footnote marker '*' (Sabaoth*) and the translator's footnote is split into two paragraphs EN[75] ('* The reference is to the legend current in the sect of') and EN[76] ('Flagellants.—Translator's note.'); they sit inside group G73 but should not be voiced/printed as story text. I left the marker alone (not an obvious typo).",
+  "EN 2.X first part: the machine pairing was shifted by one paragraph (see alignment fix); 2.VIII, 2.IX and 3.I pairings are correct (multi-paragraph groups checked, verse lines in 3.I align one to one, RU[7] of 3.I includes EN[13-20]).",
+  "EN 2.IX French lines were typed with some lost accents (chases, etait, sevère, 'a le battre'); EN 3.I 'en parenthese'. Fixed the sure ones.",
+  "RU has one 'Пётр' with ё in 2.X RU[5] (all others 'Петр'); left alone per rules.",
+  "Garnett generally follows the Russian closely in these chapters; no softening of violence found. Chapters contain many French phrases that match."
+ ],
+ "coverage": "I read all four chapters (2.VIII, 2.IX, 2.X, 3.I) in full, every group in both languages, with the Russian read paragraph by paragraph against the English; long paragraphs (2.X RU[5], 3.I RU[5], RU[7], RU[57]) were compared sentence by sentence but at a faster pace, so very small omissions inside them could have escaped me."
+}

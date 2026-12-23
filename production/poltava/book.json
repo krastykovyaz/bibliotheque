@@ -1,0 +1,384 @@
+{
+  "slug": "poltava",
+  "prefix": "Poltava",
+  "lang": "en",
+  "title": "Poltava",
+  "author": "Alexander Pushkin",
+  "author_ru": "Александр Пушкин",
+  "year": 1829,
+  "title_original": "Полтава",
+  "publication_note": "a narrative poem written in 1828 and published in 1829",
+  "source_note": "English translation made with AI (Claude) for this edition from the Russian original, line for line. Russian text from ru.wikisource.org, after A. S. Pushkin, Complete Works, 1937–1959, vol. 5.",
+  "translated_from": "the Russian original",
+  "text_note": "A new English translation made with AI (Claude) from the Russian original, line for line, mostly unrhymed, in iambic measure. It has not been revised by a human translator. Pushkin’s own notes are included.",
+  "parts": [
+    "*",
+    "I",
+    "II",
+    "III",
+    "†"
+  ],
+  "names": {
+    "*": "Dedication",
+    "I": "Canto the First",
+    "II": "Canto the Second",
+    "III": "Canto the Third",
+    "†": "Pushkin’s Notes"
+  },
+  "art": {
+    "I": "1_kochubey",
+    "II": "5_night",
+    "III": "8_battle"
+  },
+  "figures": [
+    {
+      "part": "I",
+      "after": 3,
+      "art": "2_maria",
+      "caption": "“As white as sea foam is her breast.”",
+      "caption_ru": "«Как пена, грудь ее бела»."
+    },
+    {
+      "part": "I",
+      "after": 9,
+      "art": "3_flight",
+      "caption": "“That night had heard the clatter of horses.”",
+      "caption_ru": "«Той ночью слышал конской топот»."
+    },
+    {
+      "part": "I",
+      "after": 25,
+      "art": "4_messenger",
+      "caption": "“The Cossack holds his course due north.”",
+      "caption_ru": "«Казак на север держит путь»."
+    },
+    {
+      "part": "II",
+      "after": 28,
+      "art": "6_prison",
+      "caption": "“He is ready to lie in a bloody coffin.”",
+      "caption_ru": "«Готов он лечь во гроб кровавый»."
+    },
+    {
+      "part": "II",
+      "after": 52,
+      "art": "7_morning",
+      "caption": "“Two women came running across it.”",
+      "caption_ru": "«Перебежали две жены»."
+    },
+    {
+      "part": "III",
+      "after": 13,
+      "art": "9_peter",
+      "caption": "“The regiments had caught sight of Peter.”",
+      "caption_ru": "«Полки увидели Петра»."
+    },
+    {
+      "part": "III",
+      "after": 22,
+      "art": "10_flight",
+      "caption": "“The king and hetman speed together.”",
+      "caption_ru": "«Король и гетман мчатся оба»."
+    },
+    {
+      "part": "III",
+      "after": 25,
+      "art": "11_maria",
+      "caption": "“All in rags, and gaunt, and pale.”",
+      "caption_ru": "«Вся в рубище, худа, бледна»."
+    },
+    {
+      "part": "III",
+      "after": 31,
+      "art": "12_oaks",
+      "caption": "“A blind Ukrainian minstrel.”",
+      "caption_ru": "«Слепой украинский певец»."
+    }
+  ],
+  "art_alt": {
+    "1_kochubey": "Kochubey’s farm near Poltava: white thatched houses, orchards, wide meadows and horses grazing free",
+    "2_maria": "Young Maria stands by a tall poplar at sunset, the lit windows of her father’s house behind her",
+    "3_flight": "A moonlit night by the river: two riders gallop away from the sleeping house while a fisherman looks up from his boat",
+    "4_messenger": "A Cossack rides through the night steppe under the stars, carrying Kochubey’s letter sewn into his cap",
+    "5_night": "The quiet Ukrainian night: the moon over Belaya Tserkov, silver poplars, the hetman’s garden and the old castle with one lit window",
+    "6_prison": "Kochubey, in irons, sits in the tower cell by a small candle, looking up at the barred night sky",
+    "7_morning": "After the execution the field empties: mother and daughter hurry too late along the dusty road, while a priest in black prays",
+    "8_battle": "Poltava: the Russian ranks in green and the Swedish ranks in blue meet across the plain amid cannon smoke and banners",
+    "9_peter": "Peter, on horseback, rides before his regiments, his eyes shining, as their cheer rolls over the plain",
+    "10_flight": "In the twilight steppe the wounded king and the old hetman ride side by side toward the south",
+    "11_maria": "By the dark Dnieper at night Maria appears, pale and in rags, before the sleeping camp of the fugitives",
+    "12_oaks": "A century later: the old row of oaks at Dikanka, the white church and a blind minstrel singing to the village girls"
+  },
+  "focus": {
+    "1_kochubey": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.72,
+        0.7
+      ],
+      [
+        0.55,
+        0.3
+      ]
+    ],
+    "2_maria": [
+      [
+        0.42,
+        0.55
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.2,
+        0.35
+      ]
+    ],
+    "3_flight": [
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.2,
+        0.75
+      ],
+      [
+        0.8,
+        0.2
+      ]
+    ],
+    "4_messenger": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.75,
+        0.2
+      ],
+      [
+        0.2,
+        0.7
+      ]
+    ],
+    "5_night": [
+      [
+        0.68,
+        0.45
+      ],
+      [
+        0.25,
+        0.25
+      ],
+      [
+        0.3,
+        0.75
+      ]
+    ],
+    "6_prison": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.72,
+        0.3
+      ],
+      [
+        0.55,
+        0.8
+      ]
+    ],
+    "7_morning": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "8_battle": [
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "9_peter": [
+      [
+        0.47,
+        0.35
+      ],
+      [
+        0.2,
+        0.7
+      ],
+      [
+        0.8,
+        0.7
+      ]
+    ],
+    "10_flight": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.68,
+        0.6
+      ],
+      [
+        0.8,
+        0.25
+      ]
+    ],
+    "11_maria": [
+      [
+        0.42,
+        0.5
+      ],
+      [
+        0.75,
+        0.72
+      ],
+      [
+        0.8,
+        0.2
+      ]
+    ],
+    "12_oaks": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.75,
+        0.45
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ]
+  },
+  "fx": {
+    "1_kochubey": "leaves",
+    "2_maria": "leaves",
+    "6_prison": "flicker",
+    "12_oaks": "leaves"
+  },
+  "glossary": [
+    [
+      "hetman",
+      "the elected head of the Cossack state of Ukraine."
+    ],
+    [
+      "Mazepa",
+      "Ivan Mazepa, hetman from 1687; in 1708 he went over from Peter I to Charles XII."
+    ],
+    [
+      "Charles XII",
+      "king of Sweden from 1697 to 1718."
+    ],
+    [
+      "Little Russia",
+      "the old Russian name for Ukraine; the translation keeps it where Pushkin uses it."
+    ],
+    [
+      "Rus",
+      "the old name of the Russian lands."
+    ],
+    [
+      "Bogdan",
+      "Bogdan Khmelnytsky, the hetman of the rising of 1648."
+    ],
+    [
+      "serdyuks",
+      "the hetman’s own hired foot and horse guard."
+    ],
+    [
+      "kat",
+      "a hangman."
+    ],
+    [
+      "Bakhchisaray",
+      "the capital of the Crimean khans."
+    ],
+    [
+      "Ochakov",
+      "a Turkish fortress at the mouth of the Dnieper."
+    ],
+    [
+      "Bendery",
+      "a town on the Dniester, then Turkish, where Charles took refuge."
+    ],
+    [
+      "White Tsar",
+      "an old title of the tsar of Moscow."
+    ]
+  ],
+  "thumb_art": "9_peter",
+  "cover_bg": [
+    "#1c2650",
+    "#5a4428"
+  ],
+  "summary": "Ukraine, 1708 and 1709. The old hetman Mazepa wins the heart of his goddaughter Maria, is denounced by her father, and turns against Peter the Great. Pushkin’s poem of love, treason and the battle of Poltava.",
+  "site_description": "Maria, daughter of the rich judge Kochubey, leaves home for the old hetman Mazepa. Her father, to avenge her, warns Tsar Peter that the hetman is plotting treason, and is not believed. Pushkin’s poem of 1829 sets this private tragedy inside a great one: the war with Sweden and the battle of Poltava. With Pushkin’s notes, in a new English translation made with AI (Claude) that follows the Russian line for line.",
+  "tags": [
+    "Pushkin",
+    "Alexander Pushkin",
+    "Poltava",
+    "Mazepa",
+    "Peter the Great",
+    "narrative poem",
+    "classic literature",
+    "Russian literature",
+    "public domain"
+  ],
+  "hashtags": "#Pushkin #Poltava #poetry #russianliterature",
+  "ru": {
+    "title": "Полтава",
+    "author": "Александр Пушкин",
+    "names": {
+      "*": "Посвящение",
+      "I": "Песнь первая",
+      "II": "Песнь вторая",
+      "III": "Песнь третия",
+      "†": "Примечания"
+    },
+    "note": "Поэма с примечаниями автора, в издании для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст поэмы и примечаний Пушкина с ru.wikisource.org, по изданию: А. С. Пушкин, Полное собрание сочинений, 1937—1959, т. 5 (по ФЭБ «Пушкин»).",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст поэмы находится в общественном достоянии. Иллюстрации сделаны для этого издания.",
+    "description": "Мария, дочь богатого судьи Кочубея, уходит из дома к старому гетману Мазепе. Отец, желая отомстить, доносит царю Петру об измене гетмана, но ему не верят. В поэме Пушкина 1829 года частная трагедия вплетена в историческую: война со шведами и Полтавская битва. С примечаниями автора.",
+    "tags": [
+      "Пушкин",
+      "Александр Пушкин",
+      "Полтава",
+      "Мазепа",
+      "Петр Первый",
+      "поэма",
+      "русская классика",
+      "школьная программа"
+    ]
+  }
+}

@@ -1,0 +1,860 @@
+{
+ "slug": "demons",
+ "prefix": "Demons",
+ "lang": "en",
+ "title": "Demons",
+ "subtitle": "The Possessed",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1872,
+ "title_original": "Бесы",
+ "publication_note": "first published in «The Russian Messenger» (Русский вестник), 1871–1872; as a book, 1873",
+ "source_note": "Russian text from az.lib.ru (the novel in three parts, as printed in Dostoevsky’s Collected Works in fifteen volumes, vol. 7), with the editors’ footnote marks removed and obvious scan errors corrected (about 200 small fixes, all listed in the edition’s notes). English text: «The Possessed» (The Devils), translated by Constance Garnett (William Heinemann, London, 1913; Project Gutenberg ebook #8117, whose title page is dated 1916), with obvious scan errors corrected; public domain. Chapter titles are Dostoevsky’s own, in Garnett’s English (the first title is shortened). The chapter «At Tikhon’s» (the suppressed chapter) is not in this translation and is not included.",
+ "translated_from": "the Russian original (existing English translation by Constance Garnett, 1913; Project Gutenberg #8117)",
+ "translation_credit": {
+  "translator": "Constance Garnett",
+  "year": 1913,
+  "work": "The Possessed (The Devils)",
+  "publisher": "William Heinemann, London (1913); the Project Gutenberg text carries the date 1916 on its title page",
+  "source": "Project Gutenberg ebook #8117 (title on Gutenberg: “The possessed, or, The devils”)",
+  "gutenberg_id": 8117,
+  "url": "https://www.gutenberg.org/ebooks/8117",
+  "gutenberg_title": "The Possessed",
+  "shelf_title": "Demons",
+  "title_note": "the Gutenberg title is “The Possessed”; the shelf title follows the modern name “Demons” (also “The Devils”)",
+  "status": "public domain (Garnett died in 1946; the translation was published in 1913, before 1929; Project Gutenberg gives it as public domain in the USA)",
+  "edits": "typography only: line breaks joined, italics marks dropped, chapter-opening capitals set in ordinary case, verse printed one line to a paragraph, section numbers kept as ‘§ I’; the epigraphs are kept; about 30 obvious scan errors corrected; the translator’s spelling and transliteration are kept"
+ },
+ "text_note": "The English text is Constance Garnett’s translation (1913, public domain; Project Gutenberg #8117, titled “The Possessed”). Obvious scan errors were corrected. Garnett leaves out some sentences and one long speech of the original; the chapter “At Tikhon’s” is not in this translation and is not included.",
+ "parts": [
+  "1.I",
+  "1.II",
+  "1.III",
+  "1.IV",
+  "1.V",
+  "2.I",
+  "2.II",
+  "2.III",
+  "2.IV",
+  "2.V",
+  "2.VI",
+  "2.VII",
+  "2.VIII",
+  "2.IX",
+  "2.X",
+  "3.I",
+  "3.II",
+  "3.III",
+  "3.IV",
+  "3.V",
+  "3.VI",
+  "3.VII",
+  "3.VIII"
+ ],
+ "names": {
+  "1.I": "Introductory: Stepan Trofimovitch Verhovensky",
+  "1.II": "Prince Harry. Matchmaking",
+  "1.III": "The Sins of Others",
+  "1.IV": "The Cripple",
+  "1.V": "The Subtle Serpent",
+  "2.I": "Night",
+  "2.II": "Night (Continued)",
+  "2.III": "The Duel",
+  "2.IV": "All in Expectation",
+  "2.V": "On the Eve of the Fête",
+  "2.VI": "Pyotr Stepanovitch Is Busy",
+  "2.VII": "A Meeting",
+  "2.VIII": "Ivan the Tsarevitch",
+  "2.IX": "A Raid at Stepan Trofimovitch’s",
+  "2.X": "Filibusters. A Fatal Morning",
+  "3.I": "The Fête: First Part",
+  "3.II": "The End of the Fête",
+  "3.III": "A Romance Ended",
+  "3.IV": "The Last Resolution",
+  "3.V": "A Wanderer",
+  "3.VI": "A Busy Night",
+  "3.VII": "Stepan Trofimovitch’s Last Wandering",
+  "3.VIII": "Conclusion"
+ },
+ "art": {
+  "1.I": "d01_01",
+  "2.I": "d03_night_town",
+  "3.I": "d06_fete_hall"
+ },
+ "art_alt": {
+  "d01_01": "A quiet provincial town with a church by a river, and on the rise beyond it the Skvoreshniki house with its lime avenue; two figures walk the road.",
+  "d01_02": "A May evening in the park at Skvoreshniki: wild cherry trees in blossom, and two old friends walking side by side.",
+  "d01_03": "A closed carriage with two horses and a driver on a grey thawing road among birches, leaving Petersburg.",
+  "d01_04": "The Thursday circle in a lamp-lit drawing-room around the samovar: the professor, the lady of the house and the town's free-thinkers.",
+  "d01_05": "A night study full of books: the tutor sits by the lamp and a boy stands beside him, listening.",
+  "d01_06": "In the governor's study a tall pale young man stands very close to the stout old governor, who looks alarmed; two officers stand back.",
+  "d01_07": "In her drawing-room a stately lady sits sternly while the plump old tutor, in a red cravat, talks to her airily.",
+  "d01_08": "On a rainy morning a stern lady in black stands over a quiet young woman who sits with her embroidery.",
+  "d01_09": "A lady in black with an umbrella strides along the wet wooden planks of a small town street in the rain.",
+  "d02_kirillov_call": "Stepan Trofimovitch stands by his sofa as the engineer Kirillov sits stiffly on it and Liputin grins, in a book-lined room.",
+  "d02_liputin_tale": "In a rich drawing-room Varvara Petrovna sits in a tall armchair in black while little Liputin bows before her.",
+  "d02_liza_horse": "On a sunny street Liza in a green habit rides up on a horse, and Stepan Trofimovitch bows to her with the narrator behind him.",
+  "d02_kirillov_tea": "At night in a bare room with an icon lamp, Kirillov and the narrator sit at a deal table with a big teapot and a candle.",
+  "d02_gate_lantern": "At night in a dark yard a huge drunken captain Lebyadkin looms at the gate while Kirillov holds up a lantern and Liputin watches.",
+  "d02_drozdov_room": "In the Drozdov drawing-room Liza sits at the piano, her old mother weeps in an armchair, Mavriky stands near and Shatov waits at the door.",
+  "d02_shatov_attic": "In a low attic lit by one candle, Shatov sits in a corner with his hands on his knees while the narrator sits opposite.",
+  "d02_lebyadkin_lodging": "In a squalid smoke-stained room Marya Timofyevna sits alone at a deal table with a candle, cards and a little mirror, while two men look in at the door.",
+  "d02_cathedral": "In the crowded cathedral, Varvara Petrovna in black stands before a velvet cushion among the ladies while the priest preaches before the gilded icons.",
+  "d03_coffee_drawing_room": "In the Stavrogin drawing room Varvara Petrovna sits rigid in an armchair while the lame Marya Timofyevna sits at a round table with her coffee; the others look on in silence.",
+  "d03_captain_arrives": "Captain Lebyadkin, heavy and red-faced, sits stiffly on a chair by the door with a roll of notes in his hand before the stern Varvara Petrovna and the company.",
+  "d03_pyotr_runs_in": "A small quick young man runs into the long drawing room from the open doorway with his arms flung out, while the astonished company watches.",
+  "d03_stavrogin_and_marya": "Stavrogin, tall and calm, walks to the lame Marya Timofyevna, who stands with clasped hands, while his mother, Liza and the others watch in silence.",
+  "d03_shatov_crosses_room": "Shatov walks slowly across the hushed drawing room toward the motionless Stavrogin; everyone stands frozen.",
+  "d03_night_town": "A night street in the provincial town: lit windows, a lantern, two women whispering at a gate and a small quick man hurrying past in the mud.",
+  "d03_stepan_on_sofa": "In his lamplit room full of books Stepan Trofimovitch sits crushed on the sofa while the narrator listens at the tea table.",
+  "d03_study_two_men": "In the dim study Stavrogin sits on a sofa, silent and distant, while Pyotr Stepanovitch chatters in an armchair beside the lamp and a hidden letter.",
+  "d03_night_garden": "Under a moon Stavrogin and his servant with a lantern cross the dark garden toward a little door in the stone wall.",
+  "d03_kirillov_room": "In a bare lamplit room Kirillov gets up from the floor with a rubber ball in his hand while Stavrogin, muddy from the road, stands in the doorway beside the samovar and tea.",
+  "d03_shatov_attic": "By a single candle in Shatov's bare lodging Shatov and Stavrogin sit facing each other across the table, books and papers around them.",
+  "d04_fedka_umbrella": "At night on a muddy river bank, a tramp in a ragged sheepskin creeps under the umbrella of a tall pale gentleman in a black coat.",
+  "d04_lebyadkin_room": "In a tiny bare room lit by two candles, a heavy captain and a pale visitor sit at a table; a covered feast stands in the corner.",
+  "d04_marya_room": "A fair thin woman sits on a sofa beside a lamp, a pack of cards and an open book, facing a tall dark man in an armchair.",
+  "d04_duel_wood": "A wet autumn wood with patches of snow and mud; far off in a clearing a few tiny men stand apart, with horses and a trap at the edge.",
+  "d04_stepan_pyotr": "In a book-lined room, a grey-haired old man lies back on a sofa while his restless young son sits beside him; an open novel lies on the table.",
+  "d04_lembke_study": "In the governor's green study, a round fair man in uniform stands by a desk heaped with papers while his lively wife in lilac speaks to him.",
+  "d04_gospel_woman": "In the market square under a church, a poor woman with a bag of gospels is surrounded by a jeering crowd, sheets of paper scattered, a policeman hurrying up.",
+  "d04_semyon": "A bloated saint in a Voltaire armchair sits behind a wooden lattice in a plain room, while fashionable ladies and a kneeling landowner wait to speak to him.",
+  "d04_varvara_stepan": "In a tall empty drawing room at Skvoreshniki with sheeted furniture, a stately woman in black sits on a sofa and an old man in a velvet jacket stands before her.",
+  "d05_shpigulin": "The closed Shpigulin factory under a pale sky, workmen and women waiting at the gate, a packet of leaflets lying on the ground.",
+  "d05_lembke_study": "In the governor's study Von Lembke stands at his desk of papers while Pyotr Stepanovitch talks, and the clerk Blum waits at the door.",
+  "d05_karmazinov": "The great writer Karmazinov at his table with a cutlet and red wine, and Pyotr Stepanovitch seated across from him.",
+  "d05_kirillov": "Kirillov, in his bare room with a samovar and a rubber ball, stands in exercise pose while Pyotr Stepanovitch sits waiting.",
+  "d05_dusk_walk": "At dusk Stavrogin and Pyotr Stepanovitch walk along a muddy street of wooden houses and fences, a lantern glowing ahead.",
+  "d05_virginsky_house": "The Virginskys' one-storey wooden house at night with lit windows, a fence and a lantern, guests arriving along the street.",
+  "d05_meeting": "Around a long table with tea and a lamp sit the provincial conspirators, Pyotr Stepanovitch lounging at the head and Shatov apart in the corner.",
+  "d05_shigalov": "Shigalov, tall with long ears, rises beside the lamp with his thick notebook while the company watches.",
+  "d05_fedka": "On a moonlit night street beside a lantern Fedka the convict in a sheepskin steps out toward Stavrogin and Pyotr Stepanovitch.",
+  "d06_stepan_samovar": "In his room Stepan Trofimovitch lies on the sofa with a wet towel on his head while the narrator watches and the maid lights the icon lamp; the samovar steams.",
+  "d06_workmen_square": "A silent crowd of factory workmen in grey coats stands in the open square before the governor's house under an overcast sky.",
+  "d06_lembke_waiting": "In the governor's waiting-room Stepan Trofimovitch bows majestically before the flustered Von Lembke, with a policeman and the narrator looking on.",
+  "d06_drawing_room": "In Yulia Mihailovna's drawing-room the great writer Karmazinov, Varvara Petrovna, Stepan Trofimovitch and the governor's circle talk while Stavrogin enters.",
+  "d06_fete_hall": "The great hall of the fete at midday: tall windows, chandeliers, a platform with a lectern, and rows of townspeople waiting for the reading.",
+  "d06_karmazinov_read": "The famous writer Karmazinov reads his farewell piece from the lectern to a restless, murmuring audience.",
+  "d06_stepan_platform": "Stepan Trofimovitch stands alone on the platform with a raised hand, pleading before the roaring hall, with Yulia Mihailovna anxious in the front row.",
+  "d07_stepan_letter": "Behind a closed door with a thread of lamplight beneath it, old Stepan Trofimovitch sits writing a long letter at his table among his books.",
+  "d07_yulia_pyotr": "In her pink drawing-room the governor's wife wrings her hands while Pyotr Stepanovitch stands before her, talking her round.",
+  "d07_ball_hall": "In the White Hall under blazing chandeliers a few thin quadrilles are danced while the governor and his wife sit uneasily at the side.",
+  "d07_river_fire": "Night over the river: the wooden houses of the far bank burn under a red sky while small dark figures watch from the bridge.",
+  "d07_liza_window": "In the great room at Skvoreshniki before dawn Liza stands at the window facing a red glow on the horizon, Stavrogin silent behind her.",
+  "d07_road_dawn": "In the drizzle of early morning Liza and Mavriky Nikolaevitch hurry hand in hand along a muddy road towards the town and its smoke.",
+  "d07_quintet": "By lamplight around a round table at Erkel's the five conspirators sit and wait while Pyotr Stepanovitch comes in.",
+  "d07_kirillov_room": "In Kirillov's bare room the engineer sits on his leather sofa with tea and his rubber ball, while Pyotr Stepanovitch and Liputin stand before him.",
+  "d08_gate_rain": "On a rainy night a woman stands at a wooden gate with a cab driving away; a bearded man in a shabby coat takes her small canvas bag under a lantern.",
+  "d08_sleeping_marie": "In a bare attic by one candle a tired woman sleeps in a narrow bed under a man's coat, while he sits dozing in the corner beneath a small icon lamp.",
+  "d08_midwife_window": "On a dark rainy street a man in a shabby coat bangs at the shutters of a wooden house; a single window above is lit and a figure leans out.",
+  "d08_newborn": "In the pale light of morning a mother lies on a narrow bed with her newborn in her arm, the father kneels beside her and the midwife leaves.",
+  "d08_park_lanterns": "A night park of tall dark pines under a pale moon; a few small men with a raised lantern wait near a stone grotto, others at a distance.",
+  "d08_pond_night": "A still dark pond at the far end of a park under a faint moon, ripples fading on the water and four tiny lanterns on the distant bank.",
+  "d08_kirillov_room": "At night in a bare room a slim dark-bearded man stands upright under a burning icon lamp while a small visitor in a grey coat sits tensely on the sofa.",
+  "d09_high_road": "A plump old man with an umbrella and a bundle stands alone on a wide high road between birches; far away a train's smoke drifts over the fields.",
+  "d09_peasant_cart": "A peasant cart on the road with a bearded driver, a woman and the old gentleman on a sack, a cow tied behind.",
+  "d09_gospel_woman": "In a peasant cottage the old gentleman sits at a table with a samovar and pancakes while a modest woman offers him her little books.",
+  "d09_varvara_arrives": "At dusk a closed carriage and four horses stand before the lit village cottage; a stately lady in black steps down with her ward.",
+  "d09_open_doors": "In the Skvoreshniki house every door stands open and nobody is in sight; a stair climbs to a dark door under the roof."
+ },
+ "figures": [
+  {
+   "part": "1.I",
+   "after": 23,
+   "after_ru": 21,
+   "art": "d01_02",
+   "caption": "May evening under the cherry",
+   "caption_ru": "Майский вечер, вишни в цвету"
+  },
+  {
+   "part": "1.I",
+   "after": 39,
+   "after_ru": 31,
+   "art": "d01_03",
+   "caption": "The road away from Petersburg",
+   "caption_ru": "Дорога из Петербурга"
+  },
+  {
+   "part": "1.I",
+   "after": 56,
+   "after_ru": 42,
+   "art": "d01_04",
+   "caption": "The Thursday circle",
+   "caption_ru": "Кружок по четвергам"
+  },
+  {
+   "part": "1.II",
+   "after": 1,
+   "after_ru": 1,
+   "art": "d01_05",
+   "caption": "The tutor and the boy",
+   "caption_ru": "Наставник и мальчик"
+  },
+  {
+   "part": "1.II",
+   "after": 21,
+   "after_ru": 22,
+   "art": "d01_06",
+   "caption": "In the governor's study",
+   "caption_ru": "В кабинете губернатора"
+  },
+  {
+   "part": "1.II",
+   "after": 54,
+   "after_ru": 54,
+   "art": "d01_07",
+   "caption": "A talk in the drawing-room",
+   "caption_ru": "Разговор в гостиной"
+  },
+  {
+   "part": "1.II",
+   "after": 134,
+   "after_ru": 135,
+   "art": "d01_08",
+   "caption": "Varvara Petrovna and Dasha",
+   "caption_ru": "Варвара Петровна и Даша"
+  },
+  {
+   "part": "1.II",
+   "after": 162,
+   "after_ru": 163,
+   "art": "d01_09",
+   "caption": "Through the wet streets",
+   "caption_ru": "По мокрым улицам"
+  },
+  {
+   "part": "1.III",
+   "after": 47,
+   "after_ru": 50,
+   "art": "d02_kirillov_call",
+   "caption": "Kirillov calls on Stepan Trofimovitch",
+   "caption_ru": "Кириллов в гостях у Степана Трофимовича"
+  },
+  {
+   "part": "1.III",
+   "after": 124,
+   "after_ru": 130,
+   "art": "d02_liputin_tale",
+   "caption": "Liputin tells of the summons",
+   "caption_ru": "Липутин рассказывает о вызове"
+  },
+  {
+   "part": "1.III",
+   "after": 167,
+   "after_ru": 173,
+   "art": "d02_liza_horse",
+   "caption": "Liza rides up",
+   "caption_ru": "Лиза подъезжает верхом"
+  },
+  {
+   "part": "1.III",
+   "after": 221,
+   "after_ru": 225,
+   "art": "d02_kirillov_tea",
+   "caption": "Tea at night with Kirillov",
+   "caption_ru": "Ночной чай у Кириллова"
+  },
+  {
+   "part": "1.III",
+   "after": 298,
+   "after_ru": 301,
+   "art": "d02_gate_lantern",
+   "caption": "The captain at the gate",
+   "caption_ru": "Капитан у ворот"
+  },
+  {
+   "part": "1.IV",
+   "after": 1,
+   "after_ru": 1,
+   "art": "d02_drozdov_room",
+   "caption": "The Drozdov drawing-room",
+   "caption_ru": "В гостиной Дроздовых"
+  },
+  {
+   "part": "1.IV",
+   "after": 141,
+   "after_ru": 132,
+   "art": "d02_shatov_attic",
+   "caption": "Shatov in his attic",
+   "caption_ru": "Шатов в своей мансарде"
+  },
+  {
+   "part": "1.IV",
+   "after": 195,
+   "after_ru": 184,
+   "art": "d02_lebyadkin_lodging",
+   "caption": "Marya Timofyevna alone",
+   "caption_ru": "Марья Тимофеевна одна"
+  },
+  {
+   "part": "1.IV",
+   "after": 300,
+   "after_ru": 282,
+   "art": "d02_cathedral",
+   "caption": "At the cathedral service",
+   "caption_ru": "На службе в соборе"
+  },
+  {
+   "part": "1.V",
+   "after": 1,
+   "after_ru": 1,
+   "art": "d03_coffee_drawing_room",
+   "caption": "Coffee for the lame woman",
+   "caption_ru": "Кофе для хромой"
+  },
+  {
+   "part": "1.V",
+   "after": 117,
+   "after_ru": 115,
+   "art": "d03_captain_arrives",
+   "caption": "Captain Lebyadkin is admitted",
+   "caption_ru": "Входит капитан Лебядкин"
+  },
+  {
+   "part": "1.V",
+   "after": 203,
+   "after_ru": 201,
+   "art": "d03_pyotr_runs_in",
+   "caption": "A stranger runs in",
+   "caption_ru": "Вбегает незнакомец"
+  },
+  {
+   "part": "1.V",
+   "after": 229,
+   "after_ru": 225,
+   "art": "d03_stavrogin_and_marya",
+   "caption": "Stavrogin goes to Marya",
+   "caption_ru": "Ставрогин идёт к Марье"
+  },
+  {
+   "part": "1.V",
+   "after": 386,
+   "after_ru": 375,
+   "art": "d03_shatov_crosses_room",
+   "caption": "Shatov crosses the room",
+   "caption_ru": "Шатов идёт через комнату"
+  },
+  {
+   "part": "2.I",
+   "after": 10,
+   "after_ru": 8,
+   "art": "d03_stepan_on_sofa",
+   "caption": "Stepan Trofimovitch in despair",
+   "caption_ru": "Степан Трофимович в тоске"
+  },
+  {
+   "part": "2.I",
+   "after": 38,
+   "after_ru": 34,
+   "art": "d03_study_two_men",
+   "caption": "Pyotr Stepanovitch in the study",
+   "caption_ru": "Пётр Степанович в кабинете"
+  },
+  {
+   "part": "2.I",
+   "after": 153,
+   "after_ru": 145,
+   "art": "d03_night_garden",
+   "caption": "Through the night garden",
+   "caption_ru": "Ночью через сад"
+  },
+  {
+   "part": "2.I",
+   "after": 167,
+   "after_ru": 158,
+   "art": "d03_kirillov_room",
+   "caption": "Kirillov offers tea",
+   "caption_ru": "Кириллов предлагает чай"
+  },
+  {
+   "part": "2.I",
+   "after": 274,
+   "after_ru": 264,
+   "art": "d03_shatov_attic",
+   "caption": "Night talk at Shatov's",
+   "caption_ru": "Ночной разговор у Шатова"
+  },
+  {
+   "part": "2.II",
+   "after": 4,
+   "after_ru": 2,
+   "art": "d04_fedka_umbrella",
+   "caption": "The tramp under the umbrella",
+   "caption_ru": "Бродяга под зонтом"
+  },
+  {
+   "part": "2.II",
+   "after": 43,
+   "after_ru": 43,
+   "art": "d04_lebyadkin_room",
+   "caption": "The captain's bare little room",
+   "caption_ru": "Голая комнатка капитана"
+  },
+  {
+   "part": "2.II",
+   "after": 152,
+   "after_ru": 147,
+   "art": "d04_marya_room",
+   "caption": "Marya Timofyevna's room",
+   "caption_ru": "Комната Марьи Тимофеевны"
+  },
+  {
+   "part": "2.III",
+   "after": 1,
+   "after_ru": 1,
+   "art": "d04_duel_wood",
+   "caption": "The wood on the day of the duel",
+   "caption_ru": "Лес в день дуэли"
+  },
+  {
+   "part": "2.IV",
+   "after": 42,
+   "after_ru": 41,
+   "art": "d04_stepan_pyotr",
+   "caption": "Father and son, with the novel",
+   "caption_ru": "Отец и сын, роман на столе"
+  },
+  {
+   "part": "2.IV",
+   "after": 80,
+   "after_ru": 78,
+   "art": "d04_lembke_study",
+   "caption": "The governor and his wife",
+   "caption_ru": "Губернатор и его жена"
+  },
+  {
+   "part": "2.V",
+   "after": 8,
+   "after_ru": 6,
+   "art": "d04_gospel_woman",
+   "caption": "The gospel woman in the market",
+   "caption_ru": "Книгоноша на базаре"
+  },
+  {
+   "part": "2.V",
+   "after": 24,
+   "after_ru": 18,
+   "art": "d04_semyon",
+   "caption": "At the holy fool's lattice",
+   "caption_ru": "У решётки юродивого"
+  },
+  {
+   "part": "2.V",
+   "after": 83,
+   "after_ru": 75,
+   "art": "d04_varvara_stepan",
+   "caption": "The explanation at Skvoreshniki",
+   "caption_ru": "Объяснение в Скворешниках"
+  },
+  {
+   "part": "2.VI",
+   "after": 8,
+   "after_ru": 7,
+   "art": "d05_shpigulin",
+   "caption": "The Shpigulin factory",
+   "caption_ru": "Шпигулинская фабрика"
+  },
+  {
+   "part": "2.VI",
+   "after": 43,
+   "after_ru": 42,
+   "art": "d05_lembke_study",
+   "caption": "In the governor's study",
+   "caption_ru": "В кабинете губернатора"
+  },
+  {
+   "part": "2.VI",
+   "after": 200,
+   "after_ru": 199,
+   "art": "d05_karmazinov",
+   "caption": "Karmazinov at lunch",
+   "caption_ru": "Карамзинов за завтраком"
+  },
+  {
+   "part": "2.VI",
+   "after": 268,
+   "after_ru": 267,
+   "art": "d05_kirillov",
+   "caption": "Kirillov's bare room",
+   "caption_ru": "Голая комната Кириллова"
+  },
+  {
+   "part": "2.VI",
+   "after": 424,
+   "after_ru": 426,
+   "art": "d05_dusk_walk",
+   "caption": "Walking to the meeting",
+   "caption_ru": "Идут на собрание"
+  },
+  {
+   "part": "2.VII",
+   "after": 1,
+   "after_ru": 1,
+   "art": "d05_virginsky_house",
+   "caption": "Virginsky's house at night",
+   "caption_ru": "Дом Виргинского ночью"
+  },
+  {
+   "part": "2.VII",
+   "after": 9,
+   "after_ru": 5,
+   "art": "d05_meeting",
+   "caption": "The meeting at Virginsky's",
+   "caption_ru": "Собрание у Виргинского"
+  },
+  {
+   "part": "2.VII",
+   "after": 105,
+   "after_ru": 107,
+   "art": "d05_shigalov",
+   "caption": "Shigalov rises to speak",
+   "caption_ru": "Шигалёв берёт слово"
+  },
+  {
+   "part": "2.VIII",
+   "after": 29,
+   "after_ru": 30,
+   "art": "d05_fedka",
+   "caption": "Fedka out of the dark",
+   "caption_ru": "Федька из темноты"
+  },
+  {
+   "part": "2.IX",
+   "after": 13,
+   "after_ru": 14,
+   "art": "d06_stepan_samovar",
+   "caption": "The icon lamp is lit",
+   "caption_ru": "Лампада зажжена"
+  },
+  {
+   "part": "2.X",
+   "after": 2,
+   "after_ru": 2,
+   "art": "d06_workmen_square",
+   "caption": "The workmen at the governor's house",
+   "caption_ru": "Рабочие у дома губернатора"
+  },
+  {
+   "part": "2.X",
+   "after": 36,
+   "after_ru": 26,
+   "art": "d06_lembke_waiting",
+   "caption": "Stepan Trofimovitch demands his rights",
+   "caption_ru": "Степан Трофимович требует своих прав"
+  },
+  {
+   "part": "2.X",
+   "after": 75,
+   "after_ru": 63,
+   "art": "d06_drawing_room",
+   "caption": "Karmazinov in the governor's drawing-room",
+   "caption_ru": "Кармазинов в гостиной губернаторши"
+  },
+  {
+   "part": "3.I",
+   "after": 66,
+   "after_ru": 53,
+   "art": "d06_karmazinov_read",
+   "caption": "Karmazinov reads his farewell",
+   "caption_ru": "Кармазинов читает «Merci»"
+  },
+  {
+   "part": "3.I",
+   "after": 115,
+   "after_ru": 101,
+   "art": "d06_stepan_platform",
+   "caption": "Stepan Trofimovitch speaks to the hall",
+   "caption_ru": "Степан Трофимович говорит залу"
+  },
+  {
+   "part": "3.II",
+   "after": 1,
+   "after_ru": 1,
+   "art": "d07_stepan_letter",
+   "caption": "The letter behind the door",
+   "caption_ru": "Письмо за закрытой дверью"
+  },
+  {
+   "part": "3.II",
+   "after": 13,
+   "after_ru": 13,
+   "art": "d07_yulia_pyotr",
+   "caption": "Yulia Mihailovna and Pyotr",
+   "caption_ru": "Юлия Михайловна и Пётр"
+  },
+  {
+   "part": "3.II",
+   "after": 76,
+   "after_ru": 75,
+   "art": "d07_ball_hall",
+   "caption": "The ball in the White Hall",
+   "caption_ru": "Бал в Белой зале"
+  },
+  {
+   "part": "3.II",
+   "after": 140,
+   "after_ru": 138,
+   "art": "d07_river_fire",
+   "caption": "Fire across the river",
+   "caption_ru": "Пожар за рекой"
+  },
+  {
+   "part": "3.III",
+   "after": 1,
+   "after_ru": 1,
+   "art": "d07_liza_window",
+   "caption": "Dawn at Skvoreshniki",
+   "caption_ru": "Рассвет в Скворешниках"
+  },
+  {
+   "part": "3.III",
+   "after": 177,
+   "after_ru": 178,
+   "art": "d07_road_dawn",
+   "caption": "The road to the town",
+   "caption_ru": "Дорога к городу"
+  },
+  {
+   "part": "3.IV",
+   "after": 5,
+   "after_ru": 4,
+   "art": "d07_quintet",
+   "caption": "The five at the round table",
+   "caption_ru": "Пятёрка за круглым столом"
+  },
+  {
+   "part": "3.IV",
+   "after": 127,
+   "after_ru": 129,
+   "art": "d07_kirillov_room",
+   "caption": "Kirillov's tea and ball",
+   "caption_ru": "Чай и мяч Кириллова"
+  },
+  {
+   "part": "3.V",
+   "after": 8,
+   "after_ru": 8,
+   "art": "d08_gate_rain",
+   "caption": "Marie arrives in the rain",
+   "caption_ru": "Мари приехала под дождём"
+  },
+  {
+   "part": "3.V",
+   "after": 105,
+   "after_ru": 107,
+   "art": "d08_sleeping_marie",
+   "caption": "The long night in the attic",
+   "caption_ru": "Долгая ночь на чердаке"
+  },
+  {
+   "part": "3.V",
+   "after": 190,
+   "after_ru": 194,
+   "art": "d08_midwife_window",
+   "caption": "Knocking at the midwife's",
+   "caption_ru": "У дома акушерки"
+  },
+  {
+   "part": "3.V",
+   "after": 282,
+   "after_ru": 289,
+   "art": "d08_newborn",
+   "caption": "A new life in the attic",
+   "caption_ru": "Новая жизнь на чердаке"
+  },
+  {
+   "part": "3.VI",
+   "after": 3,
+   "after_ru": 4,
+   "art": "d08_park_lanterns",
+   "caption": "The park at night",
+   "caption_ru": "Ночной парк"
+  },
+  {
+   "part": "3.VI",
+   "after": 48,
+   "after_ru": 52,
+   "art": "d08_pond_night",
+   "caption": "The far pond",
+   "caption_ru": "Дальний пруд"
+  },
+  {
+   "part": "3.VI",
+   "after": 180,
+   "after_ru": 185,
+   "art": "d08_kirillov_room",
+   "caption": "Kirillov's last night",
+   "caption_ru": "Последняя ночь Кириллова"
+  },
+  {
+   "part": "3.VII",
+   "after": 2,
+   "after_ru": 2,
+   "art": "d09_high_road",
+   "caption": "On the high road",
+   "caption_ru": "На большой дороге"
+  },
+  {
+   "part": "3.VII",
+   "after": 8,
+   "after_ru": 6,
+   "art": "d09_peasant_cart",
+   "caption": "A lift in the peasants' cart",
+   "caption_ru": "В крестьянской телеге"
+  },
+  {
+   "part": "3.VII",
+   "after": 80,
+   "after_ru": 77,
+   "art": "d09_gospel_woman",
+   "caption": "The gospel-woman at Hatovo",
+   "caption_ru": "Евангелистка в Хатово"
+  },
+  {
+   "part": "3.VII",
+   "after": 213,
+   "after_ru": 209,
+   "art": "d09_varvara_arrives",
+   "caption": "Varvara Petrovna arrives",
+   "caption_ru": "Приезд Варвары Петровны"
+  },
+  {
+   "part": "3.VIII",
+   "after": 40,
+   "after_ru": 41,
+   "art": "d09_open_doors",
+   "caption": "Open doors, an empty house",
+   "caption_ru": "Открытые двери, пустой дом"
+  }
+ ],
+ "toc_num_mm": 19,
+ "glossary": [
+  [
+   "Names, patronymics",
+   "A Russian is addressed by first name and patronymic: Stepan Trofimovitch is Stepan, son of Trofim; Varvara Petrovna is Varvara, daughter of Peter. Garnett’s spellings are kept: “Verhovensky” (Verkhovensky), “Pyotr” (Pyotr), “Nikolay Vsyevolodovitch” (Nikolai Vsevolodovich)."
+  ],
+  [
+   "The Possessed, Demons, The Devils",
+   "Dostoevsky’s title is «Бесы» (Besy), “devils” or “demons”. The Gutenberg title of this translation is “The Possessed”; the shelf title follows the modern name, “Demons”. The epigraphs are Pushkin’s poem “Demons” (1830) and the Gospel of Luke (the Gadarene swine)."
+  ],
+  [
+   "Governor, marshal of the nobility, tchinovnik",
+   "Russia was divided into provinces (gubernias), each under a governor sent from St Petersburg. The nobles of a province elected a marshal. A tchinovnik is a civil servant, ranked on the Table of Ranks."
+  ],
+  [
+   "Verst, rouble, copeck, arshin",
+   "A verst is about two thirds of a mile (1.07 km); a rouble is a hundred copecks; an arshin is about 28 inches (71 cm)."
+  ],
+  [
+   "Droshky, tarantass, troika",
+   "Horse-drawn vehicles: a droshky is a light open carriage, a tarantass a heavy travelling carriage on long poles, a troika a team of three horses."
+  ],
+  [
+   "The men of the forties and the sixties",
+   "Stepan Trofimovitch is a liberal idealist of the 1840s (a Westerner, an admirer of Granovsky, Belinsky and George Sand); his son Pyotr and the young men of the circle are nihilists and revolutionaries of the 1860s. The novel is built on this quarrel of “fathers and children”."
+  ],
+  [
+   "The emancipation of the serfs (1861)",
+   "Alexander II freed the serfs in 1861. The great reforms (courts, local government, military service) followed; the novel’s provincial society lives in their aftermath."
+  ],
+  [
+   "Nechayev and “the five”",
+   "Dostoevsky wrote the book after the Nechayev affair (1869): the revolutionary Sergei Nechayev and his small “group of five” murdered a student, Ivanov, who wanted to leave them. Pyotr Verhovensky’s plot and the murder of Shatov follow this case."
+  ],
+  [
+   "Karmazinov",
+   "The famous writer Karmazinov, who reads his farewell piece “Merci” at the fête, is Dostoevsky’s parody of Turgenev."
+  ],
+  [
+   "Fête, “literary quadrille”",
+   "The fête is a charity ball and literary matinée given by the governor’s wife for the benefit of governesses. The “literary quadrille” is a planned allegory of the Russian press."
+  ],
+  [
+   "Holy fool (yurodivy)",
+   "A holy fool, such as Semyon Yakovlevitch or the lame Marya Timofyevna, was a person thought to speak in madness the truths that ordinary men hide; Russian peasants revered them."
+  ],
+  [
+   "Skvoreshniki, Spasov, Bogoyavlensky",
+   "Skvoreshniki (“Starlings’ Place”) is the Stavrogin country house; Spasov is a town and a monastery in the district; Bogoyavlensky Street (Epiphany Street) is in the town’s poorer quarter."
+  ],
+  [
+   "Fourier, Louis Blanc, the International",
+   "Names of French socialists and of the International Workingmen’s Association, 1864, which the young men of the circle quote."
+  ],
+  [
+   "Garnett’s text",
+   "The English is Constance Garnett’s translation, from Project Gutenberg #8117. It leaves out a few sentences and one long speech of the Russian text; the differences found by the second readers are listed in the edition’s review notes. The chapter “At Tikhon’s” (“Stavrogin’s Confession”), which Dostoevsky’s editor cut from the 1871 serial, is not in this translation and is not included."
+  ]
+ ],
+ "thumb_art": "d01_01",
+ "thumb_position": "50% 50%",
+ "thumb_sub": "A NOVEL",
+ "cover_bg": [
+  "#0c0e18",
+  "#8a90a8"
+ ],
+ "summary": "A provincial Russian town in the 1860s: the old liberal Stepan Trofimovitch, his charming and monstrous pupil Stavrogin, and Stepan’s son Pyotr, who comes home to organise a revolutionary plot. Dostoevsky’s great novel of ideas, scandal, a fete that ends in fire, and a murder that holds the conspirators together.",
+ "site_description": "Stepan Trofimovitch Verhovensky, an old liberal professor, lives as the pensioned friend of the rich widow Varvara Petrovna Stavrogin in a provincial Russian town. Her son Nikolay Stavrogin, the beautiful, bored, dangerous man whom everyone loves and fears, comes home after years abroad, and with him come the ideas he has planted in others: Shatov’s Russian faith, Kirillov’s logical suicide, and the revolutionary scheme of Stepan’s own son Pyotr, who gathers a small circle of local malcontents and binds them with a crime. The governor’s wife gives a great fete; the town burns; a murder in a park and a death on the high road close the book. Dostoevsky’s 1871–1872 novel (three parts, 23 chapters, about 253,000 words in this English version) was prompted by the Nechayev murder case. English text by Constance Garnett (1913, public domain; Gutenberg title “The Possessed”), set against the Russian original, which you can read in the Russian edition.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "Demons",
+  "The Possessed",
+  "The Devils",
+  "Besy",
+  "Stavrogin",
+  "Russian literature",
+  "classic literature",
+  "19th century novel",
+  "public domain",
+  "Constance Garnett"
+ ],
+ "hashtags": "#Dostoevsky #Demons #ThePossessed #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "Бесы",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "1.I": "Вместо введения: Степан Трофимович Верховенский",
+   "1.II": "Принц Гарри, сватовство",
+   "1.III": "Чужие грехи",
+   "1.IV": "Хромоножка",
+   "1.V": "Премудрый змий",
+   "2.I": "Ночь",
+   "2.II": "Ночь (Продолжение)",
+   "2.III": "Поединок",
+   "2.IV": "Все в ожидании",
+   "2.V": "Пред праздником",
+   "2.VI": "Петр Степанович в хлопотах",
+   "2.VII": "У наших",
+   "2.VIII": "Иван-Царевич",
+   "2.IX": "Степана Трофимовича описали",
+   "2.X": "Флибустьеры. Роковое утро",
+   "3.I": "Праздник. Отдел первый",
+   "3.II": "Окончание праздника",
+   "3.III": "Законченный роман",
+   "3.IV": "Последнее решение",
+   "3.V": "Путешественница",
+   "3.VI": "Многотрудная ночь",
+   "3.VII": "Последнее странствование Степана Трофимовича",
+   "3.VIII": "Заключение"
+  },
+  "note": "Роман в трёх частях, 1871–1872. Полный текст, двадцать три главы; в этом издании нет главы «У Тихона». Издание для чтения с иллюстрациями.",
+  "source_note": "Текст с az.lib.ru (Ф. М. Достоевский, «Бесы», Собрание сочинений в пятнадцати томах, т. 7): сняты сноски-звёздочки и номера редакторских примечаний, исправлены явные ошибки распознавания (около двухсот мелких исправлений, список приложен к изданию). Названия глав принадлежат Достоевскому (первое сокращено). Глава «У Тихона» (исключённая из журнального текста) в это издание не входит. Английский перевод издания: Констанс Гарнет, 1913, Project Gutenberg №8117.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст романа находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Старый либерал Степан Трофимович Верховенский живёт в губернском городе на хлебах богатой вдовы Варвары Петровны Ставрогиной. Её сын Николай Ставрогин, красивый, скучающий и опасный человек, которого все любят и боятся, возвращается из-за границы, а с ним возвращаются идеи, которые он посеял в других: русская вера Шатова, логическое самоубийство Кириллова и революционный замысел сына Степана Трофимовича, Петра, который собирает кружок местных недовольных и связывает его кровью. Губернаторша даёт большой праздник, город горит, убийство в парке и смерть на большой дороге завершают книгу. Роман Достоевского (1871–1872) вызван нечаевским делом.",
+  "thumb_sub": "РОМАН",
+  "hashtags": "#Достоевский #Бесы #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Бесы",
+   "Ставрогин",
+   "роман",
+   "русская классика",
+   "читать онлайн",
+   "общественное достояние"
+  ]
+ }
+}

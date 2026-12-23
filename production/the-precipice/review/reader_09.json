@@ -1,0 +1,168 @@
+{
+ "realign": [
+  {
+   "egid": 1517,
+   "ru_from": 6064,
+   "ru_to": 6065,
+   "why": "'Marfinka wiped away a tear' renders R6065 (Марфенька утирала слезы), shown as omitted"
+  },
+  {
+   "egid": 1658,
+   "ru_from": 6675,
+   "ru_to": 6815,
+   "why": "first English sentences (unintermittent rain, sky in thick fog, banks of mist) render R6675 (Шел мелкий непрерывный дождь... лежал туман), not R6811+; English then jumps to R6811 (range bridges the long omitted stretch)"
+  }
+ ],
+ "diff_fixes": [
+  {
+   "id": 344,
+   "action": "delete",
+   "why": "not a difference: faithful condensation, nothing to report"
+  },
+  {
+   "id": 348,
+   "action": "edit",
+   "kind": "omitted",
+   "note": "Marfa Egorovna's anecdote of the drive (Nikolai drove the horses from the box, she trembled all the way; 'pig... dropped a bullet') is cut; the quoted 'Милые бранятся' belongs to R6339 under E1601, not E1600"
+  },
+  {
+   "id": 335,
+   "action": "edit",
+   "kind": "omitted",
+   "note": "38 paragraphs (R6199-R6236) omitted between E1566 and E1567: her tears, 'you are dishonest', 'the nightingale revealed our secret', 'she loves me like a son'"
+  },
+  {
+   "id": 369,
+   "action": "edit",
+   "kind": "condensed",
+   "note": "walk and darkness description shortened; the English 'rain unintermittent, fog, banks of mist' is not an addition but renders R6675 (previous day's weather)"
+  },
+  {
+   "id": 373,
+   "action": "edit",
+   "kind": "omitted",
+   "note": "English renders 'Тебя!' (I'd send you) correctly; only Savili's final furious knocking (R6838 end) is omitted, nothing is added"
+  }
+ ],
+ "differences_add": [
+  {
+   "egid": 1574,
+   "ru": [
+    6251,
+    6251
+   ],
+   "kind": "mistranslated",
+   "ru_text": "сегодня в ночь я буду в Колчине, а к обеду завтра здесь — и с согласием",
+   "en_text": "my Mother will send you her consent to-morrow",
+   "note": "Russian: he will be back himself at tomorrow's dinner with the consent; English has the mother sending it, and drops the reproach 'заставить меня плакать'"
+  },
+  {
+   "egid": 1558,
+   "ru": [
+    6179,
+    6180
+   ],
+   "kind": "mistranslated",
+   "ru_text": "На коленях прошу",
+   "en_text": "On my knees I swear",
+   "note": "'I beg' becomes 'I swear'"
+  },
+  {
+   "egid": 1535,
+   "ru": [
+    6104,
+    6105
+   ],
+   "kind": "mistranslated",
+   "ru_text": "доедали цыпленка... заливных стерлядей",
+   "en_text": "the fish and the sweets were gone",
+   "note": "Russian: they finished the chicken and jellied sturgeon; English says fish and sweets"
+  },
+  {
+   "egid": 1510,
+   "ru": [
+    6030,
+    6030
+   ],
+   "kind": "mistranslated",
+   "ru_text": "вытащила из сундука, из-под хлама",
+   "en_text": "from the shelf, where it lay hidden under a pile of rubbish",
+   "note": "trunk becomes shelf"
+  },
+  {
+   "egid": 1612,
+   "ru": [
+    6359,
+    6359
+   ],
+   "kind": "omitted",
+   "ru_text": "нравоучительную книгу в подмогу взяла... они в ту же минуту почти все это проделали в саду",
+   "en_text": "(none)",
+   "note": "Tatiana's joke that the moral book was read for a week and the couple did in the garden just what it describes is cut"
+  },
+  {
+   "egid": 1655,
+   "ru": [
+    6500,
+    6500
+   ],
+   "kind": "added",
+   "ru_text": "На двор приводили лошадей",
+   "en_text": "tables were covered with linen. The marriage bed, with its lace pillow-cases... dressmakers and seamstresses",
+   "note": "English adds a detailed description of trousseau preparations (tables with linen, marriage bed, dressmakers) not in the Russian; Russian has horses brought to the yard"
+  },
+  {
+   "egid": 1596,
+   "ru": [
+    6331,
+    6331
+   ],
+   "kind": "mistranslated",
+   "ru_text": "Яков, Егорка, Петрушка",
+   "en_text": "Yakob, Egorovna, Petrushka",
+   "note": "servant Egorka rendered as 'Egorovna' (looks like the patronymic of Marfa Egorovna)"
+  },
+  {
+   "egid": 1663,
+   "ru": [
+    6822,
+    6822
+   ],
+   "kind": "mistranslated",
+   "ru_text": "громко закричал голос... начал колотить в доску",
+   "en_text": "Raisky was seized from behind",
+   "note": "Russian: the night watchman (Savelii) shouts and bangs a board while approaching; English invents Raisky being seized from behind"
+  },
+  {
+   "egid": 1690,
+   "ru": [
+    6864,
+    6865
+   ],
+   "kind": "omitted",
+   "ru_text": "Да вас... У него захватило было дух",
+   "en_text": "(none)",
+   "note": "Vera's answer to 'whom do you love': 'You' is dropped; English only has her look, so the later 'HE?' and Raisky's doubt (R6881) lose their point"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "gid": 6056,
+   "old": "он вскакивала подбегал",
+   "new": "он вскакивал, подбегал"
+  }
+ ],
+ "en_fixes": [
+  {
+   "egid": 1596,
+   "old": "Egorovna, Petrushka",
+   "new": "Egorka, Petrushka"
+  },
+  {
+   "egid": 1564,
+   "old": "too near to one another that",
+   "new": "so near to one another that"
+  }
+ ],
+ "summary": "Chunk 09 (E1505-E1719) aligns reliably: only 2 realignments (E1517 missed R6065; E1658's weather opening comes from R6675, so its range now bridges the 135-paragraph omitted stretch R6676-R6810) and 5 DIFF edits/deletes. The Russian R6534-R6810 (Raisky-Vera talk, Mark and Charles, the dreams) is truly absent from the English. Added 9 differences (names/who-says-what/added trousseau passage), 1 Russian typo, 2 English fixes."
+}

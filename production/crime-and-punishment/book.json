@@ -1,0 +1,757 @@
+{
+ "slug": "crime-and-punishment",
+ "prefix": "Crime_and_Punishment",
+ "lang": "en",
+ "title": "Crime and Punishment",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1866,
+ "title_original": "Преступление и наказание",
+ "toc_num_mm": 16,
+ "publication_note": "first published in the monthly «The Russian Messenger» (Русский вестник), January to December 1866 (first book edition 1867, in six parts and an epilogue)",
+ "source_note": "Russian text from az.lib.ru (the novel in six parts with an epilogue, as printed in the Collected Works with G. M. Fridlender’s notes; the page does not name the edition), with the editors’ translations of foreign phrases and page numbers removed and a few obvious scan errors corrected (listed in source_fixes.json). English text: «Crime and Punishment», translated by Constance Garnett (1914), from Project Gutenberg, ebook #2554; public domain.",
+ "translated_from": "the Russian original (existing English translation by Constance Garnett, 1914; Project Gutenberg #2554)",
+ "translation_credit": {
+  "translator": "Constance Garnett",
+  "year": 1914,
+  "work": "Crime and Punishment",
+  "publisher": "William Heinemann, London (first edition of this translation, 1914)",
+  "source": "Project Gutenberg ebook #2554",
+  "gutenberg_id": 2554,
+  "url": "https://www.gutenberg.org/ebooks/2554",
+  "status": "public domain: the translator Constance Garnett (1861-1946) died in 1946, and Project Gutenberg gives the book as public domain in the USA; the year 1914 is the translation’s first publication date, which the Gutenberg file itself does not state",
+  "edits": "typography only: line breaks joined, italics marks dropped, double hyphens made into em dashes, the translator’s preface and three footnotes left out of the text, and two of the five ‘*****’ breaks of the Gutenberg file kept where the Russian also has a break; Garnett’s spellings of names are kept; her English is not corrected"
+ },
+ "text_note": "The English text is Constance Garnett’s translation (1914, public domain), kept as she wrote it. It is a complete reading of the novel, but Garnett softens or drops some words and short passages; the places found by the second readers are listed in the project’s differences list (140 entries). The Russian edition is Dostoevsky’s own text.",
+ "parts": [
+  "1.I",
+  "1.II",
+  "1.III",
+  "1.IV",
+  "1.V",
+  "1.VI",
+  "1.VII",
+  "2.I",
+  "2.II",
+  "2.III",
+  "2.IV",
+  "2.V",
+  "2.VI",
+  "2.VII",
+  "3.I",
+  "3.II",
+  "3.III",
+  "3.IV",
+  "3.V",
+  "3.VI",
+  "4.I",
+  "4.II",
+  "4.III",
+  "4.IV",
+  "4.V",
+  "4.VI",
+  "5.I",
+  "5.II",
+  "5.III",
+  "5.IV",
+  "5.V",
+  "6.I",
+  "6.II",
+  "6.III",
+  "6.IV",
+  "6.V",
+  "6.VI",
+  "6.VII",
+  "6.VIII",
+  "E.I",
+  "E.II"
+ ],
+ "names": {
+  "1.I": "Part One",
+  "1.II": "Part One",
+  "1.III": "Part One",
+  "1.IV": "Part One",
+  "1.V": "Part One",
+  "1.VI": "Part One",
+  "1.VII": "Part One",
+  "2.I": "Part Two",
+  "2.II": "Part Two",
+  "2.III": "Part Two",
+  "2.IV": "Part Two",
+  "2.V": "Part Two",
+  "2.VI": "Part Two",
+  "2.VII": "Part Two",
+  "3.I": "Part Three",
+  "3.II": "Part Three",
+  "3.III": "Part Three",
+  "3.IV": "Part Three",
+  "3.V": "Part Three",
+  "3.VI": "Part Three",
+  "4.I": "Part Four",
+  "4.II": "Part Four",
+  "4.III": "Part Four",
+  "4.IV": "Part Four",
+  "4.V": "Part Four",
+  "4.VI": "Part Four",
+  "5.I": "Part Five",
+  "5.II": "Part Five",
+  "5.III": "Part Five",
+  "5.IV": "Part Five",
+  "5.V": "Part Five",
+  "6.I": "Part Six",
+  "6.II": "Part Six",
+  "6.III": "Part Six",
+  "6.IV": "Part Six",
+  "6.V": "Part Six",
+  "6.VI": "Part Six",
+  "6.VII": "Part Six",
+  "6.VIII": "Part Six",
+  "E.I": "Epilogue",
+  "E.II": "Epilogue"
+ },
+ "art": {
+  "1.I": "p1_street_heat",
+  "2.I": "p2_morning_knock",
+  "3.I": "p3_garret_arrival",
+  "4.I": "p4_svidrigailov_visit",
+  "5.I": "p5_luzhin_bonds",
+  "6.I": "p6_fog_garret",
+  "E.I": "pe_road_to_siberia"
+ },
+ "figures": [
+  {
+   "part": "1.I",
+   "after": 17,
+   "after_ru": 17,
+   "art": "p1_pawnbroker_flat",
+   "caption": "The old woman's yellow room",
+   "caption_ru": "Жёлтая комнатка старухи"
+  },
+  {
+   "part": "1.II",
+   "after": 4,
+   "after_ru": 4,
+   "art": "p1_tavern",
+   "caption": "The tavern: a chance meeting",
+   "caption_ru": "В распивочной"
+  },
+  {
+   "part": "1.II",
+   "after": 45,
+   "after_ru": 47,
+   "art": "p1_marmeladov_room",
+   "caption": "The Marmeladovs' room",
+   "caption_ru": "Комната Мармеладовых"
+  },
+  {
+   "part": "1.III",
+   "after": 38,
+   "after_ru": 38,
+   "art": "p1_garret_letter",
+   "caption": "The letter from his mother",
+   "caption_ru": "Письмо от матери"
+  },
+  {
+   "part": "1.IV",
+   "after": 12,
+   "after_ru": 12,
+   "art": "p1_boulevard",
+   "caption": "The girl on the boulevard",
+   "caption_ru": "Девочка на бульваре"
+  },
+  {
+   "part": "1.V",
+   "after": 10,
+   "after_ru": 11,
+   "art": "p1_mare_dream",
+   "caption": "The dream of the mare",
+   "caption_ru": "Сон о лошадке"
+  },
+  {
+   "part": "1.V",
+   "after": 65,
+   "after_ru": 66,
+   "art": "p1_haymarket",
+   "caption": "The Haymarket at nine",
+   "caption_ru": "Сенная в девять вечера"
+  },
+  {
+   "part": "1.VI",
+   "after": 57,
+   "after_ru": 57,
+   "art": "p1_gateway",
+   "caption": "The gateway and the hay cart",
+   "caption_ru": "Ворота и воз сена"
+  },
+  {
+   "part": "1.VII",
+   "after": 21,
+   "after_ru": 20,
+   "art": "p1_murder",
+   "caption": "The blow",
+   "caption_ru": "Удар"
+  },
+  {
+   "part": "1.VII",
+   "after": 27,
+   "after_ru": 26,
+   "art": "p1_lizaveta",
+   "caption": "Lizaveta in the doorway",
+   "caption_ru": "Лизавета в дверях"
+  },
+  {
+   "part": "2.I",
+   "after": 83,
+   "after_ru": 52,
+   "art": "p2_police_office",
+   "caption": "Summoned to the office",
+   "caption_ru": "Вызов в контору"
+  },
+  {
+   "part": "2.II",
+   "after": 48,
+   "after_ru": 49,
+   "art": "p2_neva_dome",
+   "caption": "The Neva and the dome",
+   "caption_ru": "Нева и купол"
+  },
+  {
+   "part": "2.III",
+   "after": 54,
+   "after_ru": 52,
+   "art": "p2_razumihin_dinner",
+   "caption": "Razumihin's dinner",
+   "caption_ru": "Обед Разумихина"
+  },
+  {
+   "part": "2.IV",
+   "after": 3,
+   "after_ru": 3,
+   "art": "p2_bedside",
+   "caption": "Face to the wall",
+   "caption_ru": "Лицом к стене"
+  },
+  {
+   "part": "2.V",
+   "after": 3,
+   "after_ru": 3,
+   "art": "p2_luzhin_visit",
+   "caption": "Luzhin at the door",
+   "caption_ru": "Лужин в дверях"
+  },
+  {
+   "part": "2.VI",
+   "after": 45,
+   "after_ru": 48,
+   "art": "p2_crystal_palace",
+   "caption": "The Crystal Palace tavern",
+   "caption_ru": "Трактир «Хрустальный дворец»"
+  },
+  {
+   "part": "2.VI",
+   "after": 147,
+   "after_ru": 150,
+   "art": "p2_bridge_crowd",
+   "caption": "On the bridge",
+   "caption_ru": "На мосту"
+  },
+  {
+   "part": "2.VI",
+   "after": 162,
+   "after_ru": 170,
+   "art": "p2_flat_doorway",
+   "caption": "The open door",
+   "caption_ru": "Открытая дверь"
+  },
+  {
+   "part": "2.VII",
+   "after": 1,
+   "after_ru": 1,
+   "art": "p2_marmeladov_carriage",
+   "caption": "Marmeladov under the carriage",
+   "caption_ru": "Мармеладов под каретой"
+  },
+  {
+   "part": "2.VII",
+   "after": 65,
+   "after_ru": 62,
+   "art": "p2_marmeladov_room",
+   "caption": "Sonia in the doorway",
+   "caption_ru": "Соня в дверях"
+  },
+  {
+   "part": "3.I",
+   "after": 68,
+   "after_ru": 72,
+   "art": "p3_night_street",
+   "caption": "Night, after the visit",
+   "caption_ru": "Ночью, после визита"
+  },
+  {
+   "part": "3.II",
+   "after": 1,
+   "after_ru": 1,
+   "art": "p3_razumihin_morning",
+   "caption": "Razumihin wakes ashamed",
+   "caption_ru": "Разумихин проснулся пристыженный"
+  },
+  {
+   "part": "3.III",
+   "after": 1,
+   "after_ru": 1,
+   "art": "p3_garret_crowd",
+   "caption": "A crowded little room",
+   "caption_ru": "Тесная каморка"
+  },
+  {
+   "part": "3.III",
+   "after": 112,
+   "after_ru": 114,
+   "art": "p3_letter",
+   "caption": "Luzhin's letter",
+   "caption_ru": "Письмо Лужина"
+  },
+  {
+   "part": "3.IV",
+   "after": 1,
+   "after_ru": 1,
+   "art": "p3_sonia_doorway",
+   "caption": "Sonia at the door",
+   "caption_ru": "Соня на пороге"
+  },
+  {
+   "part": "3.IV",
+   "after": 84,
+   "after_ru": 88,
+   "art": "p3_canal_following",
+   "caption": "Someone follows Sonia",
+   "caption_ru": "За Соней кто-то идёт"
+  },
+  {
+   "part": "3.V",
+   "after": 1,
+   "after_ru": 1,
+   "art": "p3_porfiry_office",
+   "caption": "At Porfiry Petrovitch's",
+   "caption_ru": "У Порфирия Петровича"
+  },
+  {
+   "part": "3.VI",
+   "after": 31,
+   "after_ru": 31,
+   "art": "p3_gateway",
+   "caption": "The man at the gate",
+   "caption_ru": "Человек у ворот"
+  },
+  {
+   "part": "4.II",
+   "after": 21,
+   "after_ru": 21,
+   "art": "p4_luzhin_arrives",
+   "caption": "Luzhin at the door",
+   "caption_ru": "Лужин у двери"
+  },
+  {
+   "part": "4.III",
+   "after": 6,
+   "after_ru": 6,
+   "art": "p4_family_razumihin",
+   "caption": "Evening with the family",
+   "caption_ru": "Вечер с семьёй"
+  },
+  {
+   "part": "4.IV",
+   "after": 1,
+   "after_ru": 1,
+   "art": "p4_sonia_canal_house",
+   "caption": "The house on the canal",
+   "caption_ru": "Дом на канале"
+  },
+  {
+   "part": "4.IV",
+   "after": 8,
+   "after_ru": 8,
+   "art": "p4_sonias_room",
+   "caption": "Sonia's room",
+   "caption_ru": "Комната Сони"
+  },
+  {
+   "part": "4.IV",
+   "after": 155,
+   "after_ru": 146,
+   "art": "p4_lazarus_reading",
+   "caption": "The raising of Lazarus",
+   "caption_ru": "О воскрешении Лазаря"
+  },
+  {
+   "part": "4.V",
+   "after": 2,
+   "after_ru": 2,
+   "art": "p4_porfiry_study",
+   "caption": "Porfiry's study",
+   "caption_ru": "Кабинет Порфирия"
+  },
+  {
+   "part": "4.VI",
+   "after": 16,
+   "after_ru": 15,
+   "art": "p4_nikolay_confesses",
+   "caption": "Nikolay confesses",
+   "caption_ru": "Николай признаётся"
+  },
+  {
+   "part": "5.I",
+   "after": 53,
+   "after_ru": 54,
+   "art": "p5_sonia_ten_roubles",
+   "caption": "Sonia at Luzhin's table",
+   "caption_ru": "Соня у стола Лужина"
+  },
+  {
+   "part": "5.II",
+   "after": 1,
+   "after_ru": 1,
+   "art": "p5_funeral_dinner",
+   "caption": "The funeral dinner",
+   "caption_ru": "Поминки"
+  },
+  {
+   "part": "5.III",
+   "after": 2,
+   "after_ru": 2,
+   "art": "p5_luzhin_accuses",
+   "caption": "Luzhin accuses Sonia",
+   "caption_ru": "Лужин обвиняет Соню"
+  },
+  {
+   "part": "5.III",
+   "after": 79,
+   "after_ru": 74,
+   "art": "p5_dusk_street",
+   "caption": "To Sonia's lodgings",
+   "caption_ru": "К Соне"
+  },
+  {
+   "part": "5.IV",
+   "after": 57,
+   "after_ru": 56,
+   "art": "p5_sonia_candle",
+   "caption": "Sonia, the candle and the Gospel",
+   "caption_ru": "Соня, свеча и Евангелие"
+  },
+  {
+   "part": "5.V",
+   "after": 49,
+   "after_ru": 48,
+   "art": "p5_street_singing",
+   "caption": "In the street, a crowd",
+   "caption_ru": "На улице, толпа"
+  },
+  {
+   "part": "5.V",
+   "after": 96,
+   "after_ru": 97,
+   "art": "p5_katerina_death",
+   "caption": "The death of Katerina Ivanovna",
+   "caption_ru": "Смерть Катерины Ивановны"
+  },
+  {
+   "part": "6.I",
+   "after": 6,
+   "after_ru": 4,
+   "art": "p6_requiem",
+   "caption": "The requiem for Katerina Ivanovna",
+   "caption_ru": "Панихида по Катерине Ивановне"
+  },
+  {
+   "part": "6.II",
+   "after": 5,
+   "after_ru": 5,
+   "art": "p6_porfiry_smoke",
+   "caption": "Porfiry comes to explain",
+   "caption_ru": "Порфирий пришёл объясниться"
+  },
+  {
+   "part": "6.III",
+   "after": 15,
+   "after_ru": 15,
+   "art": "p6_tavern_back_room",
+   "caption": "Svidrigailov's tavern",
+   "caption_ru": "Трактир Свидригайлова"
+  },
+  {
+   "part": "6.V",
+   "after": 28,
+   "after_ru": 26,
+   "art": "p6_bridge_dounia",
+   "caption": "Dounia on the bridge",
+   "caption_ru": "Дуня на мосту"
+  },
+  {
+   "part": "6.V",
+   "after": 83,
+   "after_ru": 82,
+   "art": "p6_locked_door",
+   "caption": "The locked door",
+   "caption_ru": "Запертая дверь"
+  },
+  {
+   "part": "6.VI",
+   "after": 19,
+   "after_ru": 16,
+   "art": "p6_rain_bridge",
+   "caption": "Midnight in the rain",
+   "caption_ru": "Полночь под дождём"
+  },
+  {
+   "part": "6.VI",
+   "after": 29,
+   "after_ru": 26,
+   "art": "p6_hotel_room",
+   "caption": "The hotel room",
+   "caption_ru": "Номер в гостинице"
+  },
+  {
+   "part": "6.VI",
+   "after": 56,
+   "after_ru": 46,
+   "art": "p6_svidrigailov_pistol",
+   "caption": "The last moment",
+   "caption_ru": "Последняя минута"
+  },
+  {
+   "part": "6.VII",
+   "after": 29,
+   "after_ru": 27,
+   "art": "p6_blessing",
+   "caption": "A mother's blessing",
+   "caption_ru": "Материнское благословение"
+  },
+  {
+   "part": "6.VIII",
+   "after": 27,
+   "after_ru": 26,
+   "art": "p6_haymarket_kneel",
+   "caption": "Kneeling in the Haymarket",
+   "caption_ru": "На коленях на Сенной"
+  },
+  {
+   "part": "E.II",
+   "after": 21,
+   "after_ru": 22,
+   "art": "pe_river_bank",
+   "caption": "The river bank, the kiln",
+   "caption_ru": "Берег реки, обжиговая печь"
+  },
+  {
+   "part": "E.II",
+   "after": 22,
+   "after_ru": 25,
+   "art": "pe_steppe",
+   "caption": "Sonia and Rodion on the steppe",
+   "caption_ru": "Соня и Родион в степи"
+  }
+ ],
+ "art_alt": {
+  "p1_street_heat": "A young man in a worn coat and round hat walks along a hot dusty Petersburg street past a scaffolded five-storey house at evening.",
+  "p1_pawnbroker_flat": "Seen from the doorway: a small room with yellow wallpaper, geraniums and muslin curtains; the old pawnbroker faces the student holding a watch.",
+  "p1_tavern": "In a low smoky tavern a drunken old clerk leans over a table talking to a thin young student; pots and a bottle between them.",
+  "p1_marmeladov_room": "A poor bare room lit by a candle-end: a thin wife wrings her hands, three small children huddle, the drunken husband stands near the door.",
+  "p1_garret_letter": "In a cupboard-like garret under a sloping ceiling with torn yellow wallpaper, a young man sits on an old sofa reading a letter by grey morning light.",
+  "p1_boulevard": "On a sunny boulevard a drunk young girl slumps on a bench; a policeman and a student stand by, and a well-dressed man watches from behind a tree.",
+  "p1_mare_dream": "A dream of childhood: on a village road by a tavern a crowd watches a big peasant raise a shaft over a fallen mare in an overloaded cart; a small boy runs toward her.",
+  "p1_haymarket": "The Haymarket at dusk with lamplit stalls and a church dome; a huckster and his wife talk to tall Lizaveta while a thin student passes by.",
+  "p1_gateway": "At sunset a thin young man in a round hat reaches a dark arched gateway as a cart heaped with hay passes through into the street's glow.",
+  "p1_murder": "In the dim yellow room by the red icon lamp the tall student raises an axe in both hands over the small old woman, who stands bowed with her back to us.",
+  "p1_lizaveta": "Tall gaunt Lizaveta stands in the lit open doorway with a big bundle in her arms, staring; the student stands frozen in the room with the axe hanging.",
+  "p2_morning_knock": "A tiny yellow-papered garret: Raskolnikov sits dazed on his sofa while light shows under the closed door where the porter knocks.",
+  "p2_police_office": "In the police office the assistant superintendent shouts at the landlady in mourning, while Raskolnikov stands waiting in the middle of the room.",
+  "p2_neva_dome": "Raskolnikov leans on the granite parapet of the Neva embankment at dusk, looking toward the gold dome across the water as a carriage crosses the bridge.",
+  "p2_razumihin_dinner": "Razumihin eats beef and drinks beer at a table in the garret while Nastasya serves and the sick Raskolnikov watches from the sofa.",
+  "p2_bedside": "Zosimov sits by the sofa and Razumihin talks hotly while Raskolnikov lies with his face turned to the wall.",
+  "p2_luzhin_visit": "Luzhin, hat in hand, stands stiffly in the open doorway of the garret as Zosimov, Razumihin and the sick Raskolnikov look at him.",
+  "p2_crystal_palace": "In the Crystal Palace tavern Raskolnikov and Zametov sit over old newspapers and tea, with a waiter in white standing nearby.",
+  "p2_bridge_crowd": "At dusk Raskolnikov stands on the wooden bridge while a crowd gathers on the embankment below, their backs to us, around something in the water.",
+  "p2_flat_doorway": "Raskolnikov stands on the stair landing before the open door of the old pawnbroker's flat, where workmen in white are papering the walls.",
+  "p2_marmeladov_carriage": "At dusk a gentleman's carriage with two bay horses stands reined in while the coachman and a police officer with a lantern bend over Marmeladov lying in the road and Raskolnikov runs up.",
+  "p2_marmeladov_room": "In the candle-lit Marmeladov room the priest and Katerina Ivanovna stand by the sofa, the children huddle, and Sonia in her green shawl waits in the doorway.",
+  "p3_garret_arrival": "In the yellow-papered garret Raskolnikov sits on the sofa, holding his mother's hand, while Dounia and Razumihin stand close by.",
+  "p3_night_street": "At night under street lamps the big, excited Razumihin and the fair young doctor Zossimov walk away from the house, arguing.",
+  "p3_razumihin_morning": "In the morning light Razumihin stands in shirt sleeves in his small room by the wash-stand, ashamed of the day before.",
+  "p3_garret_crowd": "The crowded garret by day: Raskolnikov washed and combed on the sofa, Zossimov, the mother and Dounia seated, Razumihin and Nastasya at the door.",
+  "p3_letter": "By candlelight a sheet of Luzhin's letter lies on the table, a ring-sealed envelope beside it, two women's hands reaching for it.",
+  "p3_sonia_doorway": "Timid Sonia in her green shawl stands in the open doorway of the garret while Raskolnikov rises and his mother and sister sit on the sofa.",
+  "p3_canal_following": "On a bright canal embankment Sonia walks lost in thought, and a well-dressed gentleman with a cane follows a few steps behind her.",
+  "p3_porfiry_office": "In Porfiry's pale green study Porfiry stands in the middle, Raskolnikov laughs, and the crimson Razumihin has knocked a tea-glass to the floor.",
+  "p3_gateway": "Raskolnikov stands under the dark archway while the porter points him out to a stooped man in a long coat, who walks silently away into the street.",
+  "p4_svidrigailov_visit": "In the yellow garret Raskolnikov sits on the sofa and the well-dressed Svidrigailov sits opposite by a small table with a candle.",
+  "p4_luzhin_arrives": "Luzhin, hat in hand, stands in the doorway of the family's rooms, facing Pulcheria, Dounia and Raskolnikov at the samovar.",
+  "p4_family_razumihin": "By lamplight the mother, Dounia and Razumihin talk warmly over tea while Raskolnikov stands apart near the window.",
+  "p4_sonia_canal_house": "At night a lone man in a worn coat walks along the canal embankment towards the old green house with one lit window.",
+  "p4_sonias_room": "In Sonia's low, large room a candle burns on the table; Sonia stands in her shawl, Raskolnikov sits, and a closed door leads next door.",
+  "p4_lazarus_reading": "By a single candle Sonia reads the Gospel aloud from an open book while Raskolnikov listens with his elbows on the table.",
+  "p4_porfiry_study": "In Porfiry's study, a large desk and cabinet behind him, the magistrate stands facing Raskolnikov, who sits tensely on the sofa.",
+  "p4_nikolay_confesses": "A young workman in a red shirt stands with bowed head before Porfiry, while Raskolnikov watches from the sofa and an officer waits at the door.",
+  "p5_luzhin_bonds": "Pyotr Petrovitch Luzhin sits at a table in Lebeziatnikov's morning room, counting banknotes on an abacus while Lebeziatnikov stands by the window.",
+  "p5_sonia_ten_roubles": "Sonia in her green shawl stands timidly in the doorway as Luzhin sits behind a table of banknotes, a ten-rouble note pushed forward.",
+  "p5_funeral_dinner": "The memorial dinner in the Marmeladovs' room: a long table with plates, bottles and two samovars, poor guests seated, Katerina Ivanovna on her feet at one end.",
+  "p5_luzhin_accuses": "At the funeral dinner Luzhin points an accusing arm at Sonia while Katerina Ivanovna, Amalia Ivanovna and the guests crowd round and Raskolnikov watches from a chair.",
+  "p5_dusk_street": "A dusky Petersburg street with lit windows and lamps; tiny Raskolnikov walks away toward Sonia's lodgings.",
+  "p5_sonia_candle": "In Sonia's dim room, a candle and an open Gospel stand between Sonia and Raskolnikov, who hides his face as he struggles to tell her.",
+  "p5_street_singing": "Far off along a canal street Katerina Ivanovna sings with her children while a crowd of passers-by, seen from behind, gathers around her.",
+  "p5_katerina_death": "In Sonia's room Katerina Ivanovna, half-sitting on the bed with her head fallen back, dies in Sonia's arms by candlelight while Polenka, Kolya and Lida stand frightened beside the bed.",
+  "p6_fog_garret": "Raskolnikov sits hunched on the sofa of his yellow-papered garret while a grey fog presses at the window.",
+  "p6_requiem": "In Sonia's sunlit room a priest from behind and rising incense at the requiem; Sonia stands by, Raskolnikov waits at the door.",
+  "p6_porfiry_smoke": "Porfiry sits across from Raskolnikov in the dusk-lit garret, cigarette smoke curling between them.",
+  "p6_tavern_back_room": "In a dim tavern back room Svidrigailov and Raskolnikov face each other across a table of glasses and a bottle.",
+  "p6_bridge_dounia": "At dusk on a wooden canal bridge Raskolnikov walks away as Dounia meets Svidrigailov, all three small.",
+  "p6_locked_door": "In Svidrigailov's rooms Dounia stands before a locked door while he waits by the dusk window.",
+  "p6_rain_bridge": "A lone man in a light coat crosses a bridge at midnight in heavy rain under two gas lamps.",
+  "p6_hotel_room": "A narrow shabby hotel room at night: a rumpled bed, a candle on a bare table, rain on the small window, nobody there.",
+  "p6_svidrigailov_pistol": "In foggy dawn before the yellow fire-tower, Svidrigailov raises a revolver to his temple while the watchman in a brass helmet stares.",
+  "p6_blessing": "Before the icon corner a grey-haired mother makes the sign of the cross over her bowed son.",
+  "p6_haymarket_kneel": "At sunset in the Haymarket a small kneeling figure bows to the earth, ringed by the backs of the crowd.",
+  "pe_road_to_siberia": "A long road across a pale autumn plain toward Siberia: a cart and a few convicts with a guard, birches, a striped verst post, a far church.",
+  "pe_river_bank": "A broad Siberian river on a bright spring morning; convicts work by a shed with a kiln and heaps of white alabaster, Raskolnikov among them.",
+  "pe_steppe": "Sonia and Raskolnikov sit facing each other on a log by the river, reaching toward each other's hands, the golden steppe stretching to a low sun."
+ },
+ "glossary": [
+  [
+   "Russian names",
+   "Each person has a first name, a patronymic from the father’s name and a surname: Rodion Romanovitch Raskolnikov is Rodion, son of Roman. Friends use pet forms: Rodya, Rodka (Raskolnikov), Dounia (Avdotya), Sonia (Sofya), Nastasya. Garnett’s spellings are kept: Razumihin, Svidrigaïlov, Porfiry Petrovitch."
+  ],
+  [
+   "Rouble, copeck",
+   "A rouble is a hundred copecks. Sums in the book are small: a pawnbroker’s loan is a few roubles, and a poor clerk’s whole month is some tens of roubles."
+  ],
+  [
+   "Verst, pood, arshin",
+   "Russian measures: a verst is about two thirds of a mile (1.07 km), a pood about 36 lb (16 kg), an arshin 28 inches (71 cm)."
+  ],
+  [
+   "The Haymarket (Sennaya)",
+   "The great market square of the poorest quarter of St Petersburg, where much of the novel is set: taverns, stalls, brothels, and the streets round it."
+  ],
+  [
+   "Ranks (tchinovnik)",
+   "Civil servants held numbered ranks: titular councillor (Marmeladov), collegiate assessor, court councillor (Luzhin) and so on. The rank decided how one was addressed and how much one counted."
+  ],
+  [
+   "Yellow ticket",
+   "The police ‘yellow ticket’ replaced a passport for women registered as prostitutes. Sonia lives by it."
+  ],
+  [
+   "Samovar, kvass",
+   "The samovar is the urn for tea; kvass is a weak fermented drink made from bread."
+  ],
+  [
+   "Lazarus",
+   "Sonia reads Raskolnikov the Gospel of John, chapter 11: Christ raises Lazarus from the dead after four days."
+  ],
+  [
+   "Nihilist, Fourierist",
+   "Words of the 1860s. A ‘nihilist’ believes in no authority; Lebeziatnikov’s ‘progress’ and communes follow the French socialist Fourier."
+  ],
+  [
+   "Napoleon",
+   "Raskolnikov’s theory divides men into ‘ordinary’ and ‘extraordinary’ ones, to whom the law does not apply, as it did not apply to Napoleon."
+  ],
+  [
+   "The Neva, Nikolaevsky bridge",
+   "The great river of St Petersburg, crossed in the city by the Nikolaevsky (Annunciation) bridge; Raskolnikov’s walks take him to its banks and islands."
+  ],
+  [
+   "Translator’s notes",
+   "Garnett’s three footnotes are left out of the text: the ‘great hour struck’ in Luzhin’s speech (2.V) means the emancipation of the serfs in 1861; the ‘Wanderers’ (6.II) are a religious sect; and a note in 6.VIII remarks that Dostoevsky seems to forget that it is already after sunset. Her preface is not part of the novel."
+  ]
+ ],
+ "thumb_art": "p1_street_heat",
+ "thumb_position": "50% 55%",
+ "thumb_sub": "A NOVEL<br>AUDIOBOOK",
+ "cover_bg": [
+  "#1a1a22",
+  "#6a5a3a"
+ ],
+ "summary": "St Petersburg, a hot July: Rodion Raskolnikov, a penniless former student, believes that a few extraordinary men may step over the law, and acts on it. Dostoevsky’s great novel of 1866 follows him through fever, his love for Sonia, the cat-and-mouse talks with the examining magistrate Porfiry, and to confession and Siberia.",
+ "site_description": "“On an exceptionally hot evening early in July a young man came out of the garret in which he lodged…” Rodion Raskolnikov, a student too poor to study, has made up his mind to kill a vicious old pawnbroker and use her money to do good. After the deed, which Dostoevsky tells without a word of triumph, he is ill, haunted and drawn to the very people he must avoid: his devoted friend Razumihin, his mother and sister who have come to the capital for a marriage that is a sale, the drunken clerk Marmeladov and his daughter Sonia, who sells herself so that the children may eat, the magistrate Porfiry Petrovitch, who plays with him as a cat with a mouse, and the sinister Svidrigaïlov. Crime and Punishment (1866; six parts and an epilogue, 41 chapters, about 200,000 words in this English version) is Dostoevsky’s first of the great novels, a detective story turned inside out and a study of conscience and of a theory that cannot survive a living soul. English text by Constance Garnett (1914, public domain), set against the Russian original, which you can read in the Russian edition.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "Crime and Punishment",
+  "Raskolnikov",
+  "Sonia",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "19th century novel",
+  "public domain",
+  "Constance Garnett",
+  "English translation"
+ ],
+ "hashtags": "#Dostoevsky #CrimeAndPunishment #classicliterature #russianliterature #publicdomain #novel",
+ "ru": {
+  "title": "Преступление и наказание",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "1.I": "Часть первая",
+   "1.II": "Часть первая",
+   "1.III": "Часть первая",
+   "1.IV": "Часть первая",
+   "1.V": "Часть первая",
+   "1.VI": "Часть первая",
+   "1.VII": "Часть первая",
+   "2.I": "Часть вторая",
+   "2.II": "Часть вторая",
+   "2.III": "Часть вторая",
+   "2.IV": "Часть вторая",
+   "2.V": "Часть вторая",
+   "2.VI": "Часть вторая",
+   "2.VII": "Часть вторая",
+   "3.I": "Часть третья",
+   "3.II": "Часть третья",
+   "3.III": "Часть третья",
+   "3.IV": "Часть третья",
+   "3.V": "Часть третья",
+   "3.VI": "Часть третья",
+   "4.I": "Часть четвёртая",
+   "4.II": "Часть четвёртая",
+   "4.III": "Часть четвёртая",
+   "4.IV": "Часть четвёртая",
+   "4.V": "Часть четвёртая",
+   "4.VI": "Часть четвёртая",
+   "5.I": "Часть пятая",
+   "5.II": "Часть пятая",
+   "5.III": "Часть пятая",
+   "5.IV": "Часть пятая",
+   "5.V": "Часть пятая",
+   "6.I": "Часть шестая",
+   "6.II": "Часть шестая",
+   "6.III": "Часть шестая",
+   "6.IV": "Часть шестая",
+   "6.V": "Часть шестая",
+   "6.VI": "Часть шестая",
+   "6.VII": "Часть шестая",
+   "6.VIII": "Часть шестая",
+   "E.I": "Эпилог",
+   "E.II": "Эпилог"
+  },
+  "note": "Роман 1866 года, полный текст: шесть частей и эпилог. Издание для чтения с иллюстрациями; Достоевский нумерует главы и не называет их, поэтому в содержании стоят номера частей и глав.",
+  "source_note": "Текст с az.lib.ru (роман в шести частях с эпилогом, с примечаниями Г. М. Фридлендера; издание на странице не указано). Убраны редакторские переводы иностранных фраз, номера страниц и сноски; исправлено несколько явных опечаток распознавания (список в source_fixes.json).",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст романа находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "«В начале июля, в чрезвычайно жаркое время, под вечер, один молодой человек вышел из своей каморки…» Бедный бывший студент Родион Раскольников решает убить гадкую старуху-процентщицу и деньгами её сделать добро людям. После преступления он болен, преследуем и тянется к тем самым людям, которых должен избегать: к верному другу Разумихину, к матери и сестре, приехавшим ради брака-продажи, к пьяному чиновнику Мармеладову и его дочери Соне, к следователю Порфирию Петровичу, играющему с ним, как кошка с мышью, и к зловещему Свидригайлову. Роман Достоевского (1866) — детектив наизнанку и исследование совести и теории, которая не выдерживает встречи с живой душой.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА",
+  "hashtags": "#Достоевский #Преступлениеинаказание #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Преступление и наказание",
+   "Раскольников",
+   "Соня Мармеладова",
+   "роман",
+   "русская классика",
+   "слушать книгу"
+  ]
+ }
+}

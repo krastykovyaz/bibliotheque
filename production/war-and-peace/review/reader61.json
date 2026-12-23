@@ -1,0 +1,221 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "4.2.IX",
+   "replace_groups_from_index": 9,
+   "replace_groups_to_index": 10,
+   "new_groups": [
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      15,
+      16
+     ]
+    }
+   ],
+   "why": "RU[10] (reviews, rewards, theaters) is EN[14]; machine attached EN[14] to RU[11] and put RU[10] with the proclamation."
+  },
+  {
+   "chapter": "4.2.X",
+   "replace_groups_from_index": 11,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      15,
+      16,
+      17
+     ],
+     "en": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "ru": [
+      18,
+      19
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      19
+     ]
+    }
+   ],
+   "why": "EN[17] 'That army, like a herd of cattle...' translates RU[18]+RU[19], not RU[17]; machine put it in the previous group."
+  },
+  {
+   "chapter": "4.2.XI",
+   "replace_groups_from_index": 20,
+   "replace_groups_to_index": 20,
+   "new_groups": [
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      27,
+      28
+     ]
+    },
+    {
+     "ru": [
+      26
+     ],
+     "en": [
+      29
+     ]
+    }
+   ],
+   "why": "RU[26] (Platoche, gardez pour vous) is EN[29]; RU[25] ends with the Frenchman's look, EN[28]."
+  },
+  {
+   "chapter": "4.2.XIII",
+   "replace_groups_from_index": 13,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      22
+     ]
+    }
+   ],
+   "why": "Machine groups are shifted by one in the captain dialogue: 'But he is dying' = RU[14], 'Be so good...' = RU[15], drums = RU[16], officers separated = RU[17], other officers = RU[18]."
+  }
+ ],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "4.2.IX",
+   "old": "для продовольствия армии, было развешено везде следующее.",
+   "new": "для продовольствия армии, было развешено везде следующее. ПРОВОЗГЛАШЕНИЕ.",
+   "why": "AZ has the heading ПРОВОЗГЛАШЕНИЕ, matching Maude's PROCLAMATION (EN[11]); WS dropped it."
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [
+  {
+   "chapter": "4.2.IX",
+   "ru_par": 8,
+   "decision": "az",
+   "note": "AZ keeps the heading ПРОВОЗГЛАШЕНИЕ, which Maude renders as PROCLAMATION; WS lacks it."
+  },
+  {
+   "chapter": "4.2.XI",
+   "ru_par": 7,
+   "decision": "ws",
+   "note": "WS keeps Tolstoy's bracketed translation of the French phrase; AZ drops it. Maude translates the phrase; WS is right."
+  }
+ ],
+ "captions": {
+  "4.2.VIII": {
+   "en": "Napoleon's blunders in Moscow",
+   "ru": "Ошибки Наполеона в Москве"
+  },
+  "4.2.IX": {
+   "en": "Napoleon's orders and proclamations in Moscow",
+   "ru": "Распоряжения и воззвания Наполеона в Москве"
+  },
+  "4.2.X": {
+   "en": "Napoleon's orders prove futile",
+   "ru": "Бесплодность распоряжений Наполеона"
+  },
+  "4.2.XI": {
+   "en": "Autumn morning; Karatáev sews a shirt",
+   "ru": "Осеннее утро; Каратаев шьёт рубаху"
+  },
+  "4.2.XII": {
+   "en": "Pierre's inner peace in captivity",
+   "ru": "Душевный покой Пьера в плену"
+  },
+  "4.2.XIII": {
+   "en": "The French leave Moscow with prisoners",
+   "ru": "Французы выступают из Москвы с пленными"
+  }
+ },
+ "uncertain": [
+  "4.2.X RU[23]: 'как диким фигура вырезанная на носу корабля представлялась силою' reads oddly (later editions: 'как дикому представляется фигура...'); left unchanged as possibly the printed text.",
+  "4.2.X RU[13] 'réfocité', RU[6] 'l'égise': Tolstoy's printed French, left as is."
+ ],
+ "source_notes": "No systematic problems. Machine alignment drifts by one paragraph where Maude splits Tolstoy's short lines (IX end, X end, XIII captain dialogue). Maude has no omissions or mistranslations in these chapters.",
+ "coverage": "All six chapters (4.2.VIII to XIII) read fully, every group in both languages."
+}

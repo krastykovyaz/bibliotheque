@@ -1,0 +1,35 @@
+{
+"alignment_fixes": [
+ {"chapter":"1.1.XIII","replace_groups_from_index":0,"replace_groups_to_index":0,"new_groups":[{"ru":[0,1],"en":[0]},{"ru":[2],"en":[1]}],"why":"RU[0]/RU[1] is one paragraph broken mid-sentence ('Она притянула / вниз шерстинку'); the Bonjour line RU[2] pairs with EN[1] ('How do you do, cousin?'), not with the narrative paragraph."}
+],
+"differences": [],
+"ru_fixes": [
+ {"chapter":"1.1.XIII","old":"Анны Михайлоны Друбецкой","new":"Анны Михайловны Друбецкой","why":"typo in patronymic"},
+ {"chapter":"1.1.XIII","old":"Странно, —прибавил он","new":"Странно, — прибавил он","why":"missing space after dash"},
+ {"chapter":"1.1.XV","old":"притворно -тихим","new":"притворно-тихим","why":"stray space before hyphen"},
+ {"chapter":"1.1.XV","old":"из за ананасов","new":"из-за ананасов","why":"missing hyphen in из-за"},
+ {"chapter":"1.1.XII","old":"доктора? спросила княгиня","new":"доктора? — спросила княгиня","why":"missing dash before author's words"}
+],
+"en_fixes": [
+ {"chapter":"1.1.XI","old":"with So and-So","new":"with So-and-So","why":"hyphen misplaced"}
+],
+"ru_source_decisions": [
+ {"chapter":"1.1.XII","ru_par":33,"decision":"ws","note":"AZ has two unrelated footnotes (about Baron Funke and fireworks) wrongly inserted after 'C'est son filleuil'; WS matches Maude and the sense."},
+ {"chapter":"1.1.XII","ru_par":38,"decision":"ws","note":"AZ has a Cyrillic 'у' in 'il у va'; WS has the correct Latin 'y'."},
+ {"chapter":"1.1.XV","ru_par":8,"decision":"ws","note":"AZ has a Cyrillic 'у' in 'La balance у est'; WS correct."}
+],
+"captions": {
+ "1.1.XI": {"en":"Anna Mikháylovna asks the countess for help","ru":"Анна Михайловна и графиня Ростова"},
+ "1.1.XII": {"en":"Anna Mikháylovna and Borís at Bezúkhov's house","ru":"У графа Безухова: Анна Михайловна и Борис"},
+ "1.1.XIII": {"en":"Pierre meets Borís","ru":"Пьер и Борис"},
+ "1.1.XIV": {"en":"The countess borrows money for Borís","ru":"Графиня достает деньги для Бориса"},
+ "1.1.XV": {"en":"Márya Dmítrievna and the name-day dinner","ru":"Марья Дмитриевна и именинный обед"}
+},
+"uncertain": [
+ {"chapter":"1.1.XI","ru_par":32,"note":"Footnote 'à la lettre [иногда]' looks wrong (Maude: 'literally'; expected 'буквально'); both Russian sources seem to agree, so left alone."},
+ {"chapter":"1.1.XII","ru_par":33,"note":"'благодеянии' (for благодеяния) and 'filleuil' (for filleul) look like errors but appear in both sources; probably original misprints, left alone."},
+ {"chapter":"1.1.XV","ru_par":25,"note":"'обратилась к графу; целовавшему ее руку' has a semicolon where a comma is expected; left alone."}
+],
+"source_notes": "No systematic problems in these chapters. AZ introduces Cyrillic lookalike letters in French phrases (у for y) and one stray double footnote in 1.1.XII; WS is the better text in all three disagreements.",
+"coverage": "All five chapters (1.1.XI to 1.1.XV) read fully, every group in both languages; no differences of sentence length or real mistranslation found."
+}

@@ -1,0 +1,28 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"5.2.VIII","ru_par":21,"en_par":20,"kind":"mistranslation","ru":"как возможность совершить два разные поступка в одних и тех же условиях","en":"the possibility of performing two actions at one and the same instant of time","note":"Maude changes 'two different acts under the same conditions' into 'two actions at the same instant'; meaning shifted slightly."},
+{"chapter":"5.2.IX","ru_par":9,"en_par":9,"kind":"omission","ru":"всем равным и неразрывно связанным между собою бесконечно-малым элементам свободы","en":"all the inseparably interconnected infinitesimal elements of free will","note":"Word 'равным' (equal) is not rendered. Minor."},
+{"chapter":"5.2.X","ru_par":31,"en_par":31,"kind":"mistranslation","ru":"точно так же проявление силы свободы людей ... составляет предмет истории","en":"even the manifestation of the force of free will in human beings ... forms the subject of history","note":"Maude's 'even' replaces 'just so'; slight shift."},
+{"chapter":"5.2.XII","ru_par":12,"en_par":12,"kind":"addition","ru":"отказаться от сознания неподвижности в пространстве ... отказаться от сознаваемой свободы","en":"renounce the consciousness of an unreal immobility ... a freedom that does not exist","note":"English adds 'unreal' and 'that does not exist'; the Russian only says the conscious immobility/freedom must be given up."},
+{"chapter":"5.2.XII","ru_par":1,"en_par":1,"kind":"addition","ru":"С тех пор как сказано и доказано","en":"From the time the first person said and proved","note":"'the first person' has no equivalent in the Russian. Minor."}
+],
+"ru_fixes": [
+{"chapter":"5.2.X","old":"уже не тог воздух","new":"уже не тот воздух","why":"Typo: 'тог' for 'тот' (same in WS and AZ)."},
+{"chapter":"5.2.XI","old":"законов Келлера и Ньютона","new":"законов Кеплера и Ньютона","why":"Misprint: Келлер for Кеплер (Maude: Kepler); same in WS and AZ."}
+],
+"en_fixes": [],
+"ru_source_decisions": [],
+"captions": {
+"5.2.VIII":{"en":"Free will against the law of necessity","ru":"Свобода воли и закон необходимости"},
+"5.2.IX":{"en":"Freedom and necessity in history","ru":"Свобода и необходимость в истории"},
+"5.2.X":{"en":"Freedom and necessity: space, time, cause","ru":"Свобода и необходимость: пространство, время, причина"},
+"5.2.XI":{"en":"History seeks laws, not causes","ru":"История ищет законы, а не причины"},
+"5.2.XII":{"en":"Copernicus and the new history","ru":"Коперник и новый взгляд на историю"}
+},
+"uncertain": [
+{"chapter":"5.2.IX","ru_par":25,"note":"Russian says 'тем более свободными и менее подлежащими необходимости, чем более известны нам ... законы', which contradicts the sense and Maude ('more subject to inevitability and the less free'). Expected 'тем менее свободными и более подлежащими'. Same wording in WS and AZ, so left unchanged; the editor may decide."}
+],
+"source_notes": "No RUSSIAN SOURCE DISAGREEMENTS in these five chapters. Pairing is one-to-one and correct everywhere. The two Russian typos (тог, Келлера) are identical in WS and AZ.",
+"coverage": "All five chapters (5.2.VIII to 5.2.XII), every group, both languages, read in full."
+}

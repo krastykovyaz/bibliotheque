@@ -1,0 +1,771 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.XX",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 1,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      5
+     ]
+    }
+   ],
+   "why": "EN1 ends with the old man entering the cupboard (first sentence of R1) and EN2-4 translate the rest of R1; R2-R3 pair with EN5."
+  },
+  {
+   "chapter": "2.XXII",
+   "replace_groups_from_index": 20,
+   "replace_groups_to_index": 21,
+   "new_groups": [
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      24,
+      25,
+      26,
+      27,
+      28
+     ],
+     "en": [
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ],
+   "why": "R24 (Selenin knew nothing of the romance) is rendered inside EN24, after the start of R28; so R24-R28 form one block against EN21-25."
+  },
+  {
+   "chapter": "2.XXIII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1,
+      2
+     ],
+     "en": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "why": "R3 (marriage, incl. wife not wanting more children) is EN3-EN5; EN6 is R4. Machine left R3 without English and mis-assigned EN4-6. EN6 = R4 (EN6 is the paragraph about the child and the strained marriage); R5 (religion) = EN7-10."
+  },
+  {
+   "chapter": "2.XXIV",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 14,
+   "new_groups": [
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      15,
+      16
+     ]
+    },
+    {
+     "ru": [
+      17,
+      18,
+      19
+     ],
+     "en": [
+      17
+     ]
+    }
+   ],
+   "why": "EN15-16 are R16 only; EN17 holds R17-R19."
+  },
+  {
+   "chapter": "2.XXIV",
+   "replace_groups_from_index": 31,
+   "replace_groups_to_index": 31,
+   "new_groups": [
+    {
+     "ru": [
+      37,
+      38
+     ],
+     "en": [
+      34
+     ]
+    },
+    {
+     "ru": [
+      39,
+      40
+     ],
+     "en": [
+      35
+     ]
+    }
+   ],
+   "why": "EN34 = R37+R38; EN35 = R39+R40."
+  },
+  {
+   "chapter": "2.XXIV",
+   "replace_groups_from_index": 40,
+   "replace_groups_to_index": 40,
+   "new_groups": [
+    {
+     "ru": [
+      49,
+      50,
+      51
+     ],
+     "en": [
+      44
+     ]
+    },
+    {
+     "ru": [
+      52
+     ],
+     "en": [
+      45,
+      46
+     ]
+    }
+   ],
+   "why": "EN44 = R49-R51; EN45-46 = R52."
+  },
+  {
+   "chapter": "2.XXIV",
+   "replace_groups_from_index": 42,
+   "replace_groups_to_index": 42,
+   "new_groups": [
+    {
+     "ru": [
+      54,
+      55
+     ],
+     "en": [
+      48
+     ]
+    },
+    {
+     "ru": [
+      56,
+      57
+     ],
+     "en": [
+      49
+     ]
+    }
+   ],
+   "why": "EN48 = R54-R55; EN49 = R56 (R57 is the separator)."
+  },
+  {
+   "chapter": "2.XXV",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      8,
+      9
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      10,
+      11
+     ]
+    }
+   ],
+   "why": "EN8-9 = R9; EN10-11 = R10."
+  },
+  {
+   "chapter": "2.XXVII",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      7,
+      8
+     ],
+     "en": [
+      7,
+      8
+     ]
+    }
+   ],
+   "why": "The last sentence of R7 ('А теперь прощай...') is at the start of EN8."
+  },
+  {
+   "chapter": "2.XXVII",
+   "replace_groups_from_index": 12,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      12,
+      13
+     ],
+     "en": [
+      13,
+      14
+     ]
+    },
+    {
+     "ru": [
+      14,
+      15
+     ],
+     "en": [
+      15
+     ]
+    }
+   ],
+   "why": "EN13-14 = R12-R13; EN15 = R14-R15."
+  },
+  {
+   "chapter": "2.XXVII",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 16,
+   "new_groups": [
+    {
+     "ru": [
+      17,
+      18
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20
+     ],
+     "en": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      22
+     ]
+    }
+   ],
+   "why": "EN17 = R17-R18; R20 is spread over EN18-EN20 (the last sentence 'I shall give orders' is EN20, wrongly attached to R21 by the machine); EN21 = R21."
+  },
+  {
+   "chapter": "2.XXVIII",
+   "replace_groups_from_index": 15,
+   "replace_groups_to_index": 15,
+   "new_groups": [
+    {
+     "ru": [
+      17,
+      18
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20
+     ],
+     "en": [
+      20,
+      21,
+      22
+     ]
+    }
+   ],
+   "why": "EN19 = R17-R18; EN20-22 = R19-R20."
+  },
+  {
+   "chapter": "2.XXVIII",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 16,
+   "new_groups": [
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "ru": [
+      22,
+      23
+     ],
+     "en": [
+      26
+     ]
+    }
+   ],
+   "why": "EN23-25 = R21; EN26 = R22-R23."
+  },
+  {
+   "chapter": "2.XXIX",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      9,
+      10
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "EN7-8 = R8; EN9 = R9-R10."
+  },
+  {
+   "chapter": "2.XXIX",
+   "replace_groups_from_index": 33,
+   "replace_groups_to_index": 33,
+   "new_groups": [
+    {
+     "ru": [
+      43
+     ],
+     "en": [
+      37,
+      38
+     ]
+    },
+    {
+     "ru": [
+      44,
+      45,
+      46
+     ],
+     "en": [
+      39
+     ]
+    }
+   ],
+   "why": "EN37-38 = R43; EN39 = R44-R46."
+  },
+  {
+   "chapter": "2.XXX",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 9,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6,
+      7
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      14,
+      15
+     ],
+     "en": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      17,
+      18
+     ],
+     "en": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ],
+   "why": "Machine alignment is shifted by one all through the chapter (R14 left without English, R10 paired with the third class, etc.). EN0 includes R3's first sentence; EN2 includes R5-R7; EN3 = R8+R9; EN4=R10; EN5=R11; EN6=R12; EN7=R13; EN8-10 + first half of EN11 = R14, rest of EN11 = R15; EN12=R16; EN13-19 = R17-R18 (EN17 begins with the end of R17)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.XX",
+   "ru_par": 6,
+   "en_par": 8,
+   "kind": "addition",
+   "ru": "зерцало, икона, портрет государя",
+   "en": "the mirror of justice, the icon, the emblem of hypocrisy, and the Emperor's portrait, the emblem of servility",
+   "note": "Maude adds editorial glosses ('emblem of hypocrisy', 'emblem of servility') that are not in the Russian."
+  },
+  {
+   "chapter": "2.XX",
+   "ru_par": 7,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "Вместе с сенаторами вышел обер-секретарь и товарищ обер-прокурора",
+   "en": "With the advocates entered the chief secretary and public prosecutor",
+   "note": "Entered with the senators, not the advocates."
+  },
+  {
+   "chapter": "2.XX",
+   "ru_par": 14,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "Началось дело по жалобе на приговор судебной палаты, оставившей без изменения решение окружного суда.",
+   "en": "The Court of Justice was accused of having left a decision of the Court of Law unaltered.",
+   "note": "The complaint was against the Chamber's verdict; English wrongly makes the Chamber the accused."
+  },
+  {
+   "chapter": "2.XXI",
+   "ru_par": 8,
+   "en_par": 9,
+   "kind": "softened",
+   "ru": "возможен был брак между мужчинами",
+   "en": "who openly proposes that it should not be considered a crime",
+   "note": "The clause that marriage between men should be possible is dropped."
+  },
+  {
+   "chapter": "2.XXI",
+   "ru_par": 8,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "в нашей литературе укажу на проект одного немецкого писателя",
+   "en": "I can show you a Russian book containing the project of a German writer",
+   "note": "Minor: 'в нашей литературе' becomes 'a Russian book'."
+  },
+  {
+   "chapter": "2.XXI",
+   "ru_par": 10,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "полное заглавие сочинения и даже год и место издания",
+   "en": "giving the full title of the book, and even its date and the name of its editor",
+   "note": "'place of publication' became 'name of its editor'."
+  },
+  {
+   "chapter": "2.XXI",
+   "ru_par": 12,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "Архиерей его с крестом встретит. Надо бы архиерея такого же.",
+   "en": "The archdeacon will meet him with a crucifix. They ought to appoint an archdeacon of the same sort",
+   "note": "архиерей is a bishop, not an archdeacon."
+  },
+  {
+   "chapter": "2.XXII",
+   "ru_par": 9,
+   "en_par": 8,
+   "kind": "omission",
+   "ru": "— Товарищ, — поправил Селенин.",
+   "en": "",
+   "note": "Selenin's correction that he is only the assistant (товарищ) prosecutor is missing, so the preceding 'Public Prosecutor-in-Chief' stands uncorrected."
+  },
+  {
+   "chapter": "2.XXIII",
+   "ru_par": 5,
+   "en_par": 10,
+   "kind": "omission",
+   "ru": "Он не мог не знать, что он был прав, не признавая истинности церковного учения.",
+   "en": "",
+   "note": "Closing sentence of the paragraph (he could not but know he was right in not accepting church teaching) is not translated."
+  },
+  {
+   "chapter": "2.XXIV",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "Это было крайне нужно для Веры Ефремовны",
+   "en": "This was very necessary because of Vera Doukhova.",
+   "note": "Russian gives only first name and patronymic; the surname Doukhova is supplied by the translator (also in later chapters)."
+  },
+  {
+   "chapter": "2.XXV",
+   "ru_par": 17,
+   "en_par": 19,
+   "kind": "mistranslation",
+   "ru": "белокурый гимназист лет шестнадцати",
+   "en": "A fair-haired schoolboy of about 10",
+   "note": "Age is sixteen in the Russian (probably a scan/typing error in the English, see en_fixes)."
+  },
+  {
+   "chapter": "2.XXVII",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "addition",
+   "ru": "поддерживать и защищать то человеческое учреждение, во главе которого стоял Топоров с своими чиновниками",
+   "en": "a human institution—the Holy Synod, managed by Toporoff and his officials",
+   "note": "'the Holy Synod' is named by the translator; the Russian does not name it."
+  },
+  {
+   "chapter": "2.XXVII",
+   "ru_par": 17,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "архиерей с губернатором",
+   "en": "the Archdeacon and the Governor",
+   "note": "архиерей is bishop (the same error recurs: 'zeal of the Archdeacon')."
+  },
+  {
+   "chapter": "2.XXVII",
+   "ru_par": 23,
+   "en_par": 23,
+   "kind": "mistranslation",
+   "ru": "Нехлюдов, не садясь, смотрел сверху",
+   "en": "As Nekhludoff sat down he looked at",
+   "note": "Russian: he did not sit, he looked down from where he stood. Also the closing 'Зачем?..' is not rendered."
+  },
+  {
+   "chapter": "2.XXVII",
+   "ru_par": 30,
+   "en_par": 29,
+   "kind": "omission",
+   "ru": "Нехлюдов пожал ее и молча поспешно вышел, раскаиваясь в том, что он пожал эту руку.",
+   "en": "which Nekhludoff pressed.",
+   "note": "The point of the episode, that he silently and hastily left regretting having shaken the hand, is cut."
+  },
+  {
+   "chapter": "2.XXX",
+   "ru_par": 10,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "Этот разряд составлял, по наблюдению Нехлюдова, едва ли не более половины всех преступников.",
+   "en": "",
+   "note": "The sentence that the second class makes up almost more than half of all criminals is missing."
+  },
+  {
+   "chapter": "2.XXX",
+   "ru_par": 11,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "ворующие горцы",
+   "en": "the thieving miners",
+   "note": "горцы are highlanders/mountain peoples (Caucasians), not miners."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.XXIV",
+   "old": "они проехали сегодня утрам",
+   "new": "они проехали сегодня утром",
+   "why": "Typo (утрам); lib.ru has утром and the sense requires it."
+  },
+  {
+   "chapter": "2.XXV",
+   "old": "— Это так, — сказал тетка, —",
+   "new": "— Это так, — сказала тетка, —",
+   "why": "Gender agreement: 'сказал тетка' (English 'said the aunt'; lib.ru has сказала)."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.XX",
+   "old": "come to his cars,",
+   "new": "come to his ears,",
+   "why": "Scan error: cars for ears."
+  },
+  {
+   "chapter": "2.XXIV",
+   "old": "so little as Yet.",
+   "new": "so little as yet.",
+   "why": "Stray capital."
+  },
+  {
+   "chapter": "2.XXV",
+   "old": "perfectly happy.”’",
+   "new": "perfectly happy.”",
+   "why": "Stray single quote."
+  },
+  {
+   "chapter": "2.XXV",
+   "old": "Not at all—-Leave me",
+   "new": "Not at all—Leave me",
+   "why": "Doubled dash (conversion artefact)."
+  },
+  {
+   "chapter": "2.XXV",
+   "old": "A fair-haired schoolboy of about 10",
+   "new": "A fair-haired schoolboy of about 16",
+   "why": "Russian says sixteen; '10' is a typing error."
+  },
+  {
+   "chapter": "2.XXVII",
+   "old": "fact that that in such",
+   "new": "fact that in such",
+   "why": "Doubled word."
+  },
+  {
+   "chapter": "2.XXIX",
+   "old": "and I hope—-”",
+   "new": "and I hope—”",
+   "why": "Doubled dash (conversion artefact)."
+  }
+ ],
+ "coverage": "Read every machine group (RU against EN, in full) of 2.XX-2.XXX via show.py. Alignment: checked each group's boundaries and gave fixes where one English paragraph straddles RU paragraphs or the machine mismatched them (2.XXX completely shifted). Differences are from a reading comparison, not a word-by-word diff; small free rephrasings ignored, so a few minor omissions of single words may be unreported. RU fixes: checked raw/cmp_lib_diffs.json for these chapters (only 2 real errors found) plus a regex scan for doubled words/mixed scripts; EN: regex scan and reading. Possible unlisted: stray accent loss in French phrases ('Il vous a remarque') left alone."
+}

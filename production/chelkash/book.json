@@ -1,0 +1,782 @@
+{
+ "slug": "chelkash",
+ "prefix": "Chelkash",
+ "lang": "en",
+ "title": "Chelkash",
+ "author": "Maxim Gorky",
+ "author_ru": "Максим Горький",
+ "year": 1895,
+ "title_original": "Челкаш",
+ "publication_note": "first published in the journal «Русское богатство», 1895, No. 6",
+ "source_note": "Text from ilibrary.ru (https://ilibrary.ru/text/487/), checked against the Russian Wikisource copy of the story.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III"
+ ],
+ "names": {
+  "I": "The Harbour",
+  "II": "The Night's Work",
+  "III": "The Shore"
+ },
+ "art": {
+  "I": "01_harbour",
+  "II": "13_night_boat",
+  "III": "30_grey_sea"
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_harbour"
+  },
+  {
+   "id": 3,
+   "art": "02_porters"
+  },
+  {
+   "id": 6,
+   "art": "03_noon_bell"
+  },
+  {
+   "id": 7,
+   "art": "04_chelkash"
+  },
+  {
+   "id": 21,
+   "art": "05_gates"
+  },
+  {
+   "id": 53,
+   "art": "06_tavern_door"
+  },
+  {
+   "id": 55,
+   "art": "07_lad"
+  },
+  {
+   "id": 64,
+   "art": "08_harvest"
+  },
+  {
+   "id": 86,
+   "art": "09_village_yard"
+  },
+  {
+   "id": 107,
+   "art": "10_bargain"
+  },
+  {
+   "id": 135,
+   "art": "11_cellar_tavern"
+  },
+  {
+   "id": 155,
+   "art": "12_woodpile"
+  },
+  {
+   "id": 156,
+   "art": "13_night_boat"
+  },
+  {
+   "id": 161,
+   "art": "14_lamps"
+  },
+  {
+   "id": 175,
+   "art": "15_open_sea"
+  },
+  {
+   "id": 195,
+   "art": "16_cordon_hail"
+  },
+  {
+   "id": 229,
+   "art": "17_mole_wall"
+  },
+  {
+   "id": 235,
+   "art": "18_black_hulk"
+  },
+  {
+   "id": 238,
+   "art": "19_bales"
+  },
+  {
+   "id": 256,
+   "art": "20_black_barges"
+  },
+  {
+   "id": 265,
+   "art": "21_searchlight"
+  },
+  {
+   "id": 274,
+   "art": "22_wind_chop"
+  },
+  {
+   "id": 285,
+   "art": "23_two_in_boat"
+  },
+  {
+   "id": 298,
+   "art": "24_village_on_hill"
+  },
+  {
+   "id": 312,
+   "art": "25_ploughed_land"
+  },
+  {
+   "id": 326,
+   "art": "26_homecoming"
+  },
+  {
+   "id": 349,
+   "art": "27_greek_barque"
+  },
+  {
+   "id": 365,
+   "art": "28_hold_sleep"
+  },
+  {
+   "id": 369,
+   "art": "29_morning_hatch"
+  },
+  {
+   "id": 389,
+   "art": "30_grey_sea"
+  },
+  {
+   "id": 399,
+   "art": "31_banknotes"
+  },
+  {
+   "id": 422,
+   "art": "32_empty_shore"
+  },
+  {
+   "id": 439,
+   "art": "33_at_his_feet"
+  },
+  {
+   "id": 442,
+   "art": "34_scattered_notes"
+  },
+  {
+   "id": 459,
+   "art": "35_stone"
+  },
+  {
+   "id": 460,
+   "art": "36_rain_steppe"
+  },
+  {
+   "id": 478,
+   "art": "37_bandaged"
+  },
+  {
+   "id": 509,
+   "art": "38_parting"
+  },
+  {
+   "id": 513,
+   "art": "39_washed_shore"
+  }
+ ],
+ "art_alt": {
+  "01_harbour": "A crowded southern harbour at noon: steamers, masts and green water",
+  "02_porters": "Dockers carrying sacks of grain up a gangway into a steamer",
+  "03_noon_bell": "A bell on the quay and dockers sitting down to dinner",
+  "04_chelkash": "A long, lean barefoot man with a heavy moustache stalking along the quay",
+  "05_gates": "Chelkash and a customs watchman at the harbour gates",
+  "06_tavern_door": "Chelkash on a stone post opposite a tavern door, loaded carts going by",
+  "07_lad": "A young peasant with his knapsack and scythe blade sitting by a stone post near Chelkash",
+  "08_harvest": "Mowers in the wheat fields of the Kuban",
+  "09_village_yard": "A village yard: a peasant, a girl and a young man by a log house",
+  "10_bargain": "Chelkash and the lad face to face on the quay",
+  "11_cellar_tavern": "A cellar tavern: two men at a table with a bottle under a lamp",
+  "12_woodpile": "The lad asleep by a woodpile while Chelkash smokes his pipe",
+  "13_night_boat": "Two men in a rowing boat among dark barges at night",
+  "14_lamps": "Masthead lanterns of many colours reflected in the black water",
+  "15_open_sea": "The little boat on the open sea under mountains of cloud",
+  "16_cordon_hail": "A watchman with a lantern hailing across the water",
+  "17_mole_wall": "A man climbing the stone mole while another waits in the boat",
+  "18_black_hulk": "Gavrila alone in the boat between a black hulk and the wall",
+  "19_bales": "Bales being lowered from the wall into the boat",
+  "20_black_barges": "The boat stealing between black barges, a sentry with a lantern",
+  "21_searchlight": "The blue beam of a customs cruiser cutting the night sky",
+  "22_wind_chop": "A freshening wind and small waves around the boat",
+  "23_two_in_boat": "Chelkash at the oars and Gavrila in the stern, stars showing through the clouds",
+  "24_village_on_hill": "A village running down a hill to a stream among birches",
+  "25_ploughed_land": "Ploughed land and green winter corn, a ploughman and his horse",
+  "26_homecoming": "A soldier of the Guards welcomed home by his village",
+  "27_greek_barque": "The boat alongside a barge with a rope ladder, in the rain",
+  "28_hold_sleep": "Two men asleep in the hold of the barge while rain falls through the hatch",
+  "29_morning_hatch": "A man climbing the ladder towards a grey morning sky",
+  "30_grey_sea": "The boat on a grey-green sea, the town and its masts far off",
+  "31_banknotes": "A fan of coloured banknotes in one hand, another hand reaching for them",
+  "32_empty_shore": "Two men on a deserted sandy shore beside the beached boat",
+  "33_at_his_feet": "The lad on his knees before Chelkash on the sand",
+  "34_scattered_notes": "Banknotes flying through the air towards the kneeling lad",
+  "35_stone": "A round stone lying on the wet sand under a black cloud",
+  "36_rain_steppe": "A man running through the pouring rain, another lying on the sand",
+  "37_bandaged": "Chelkash sitting on the sand with a rag round his head, the lad kneeling by him",
+  "38_parting": "Two men walking away from each other along the shore in the rain",
+  "39_washed_shore": "An empty shore washed by rain and surf"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 7,
+   "art": "04_chelkash",
+   "caption": "Grishka Chelkash, like a hawk of the steppes",
+   "caption_ru": "Гришка Челкаш, похожий на степного ястреба"
+  },
+  {
+   "part": "I",
+   "after": 44,
+   "art": "07_lad",
+   "caption": "A lad with a knapsack and a scythe",
+   "caption_ru": "Молодой парень с котомкой и косой"
+  },
+  {
+   "part": "I",
+   "after": 103,
+   "art": "11_cellar_tavern",
+   "caption": "The tavern in the cellar",
+   "caption_ru": "Трактир в подвале"
+  },
+  {
+   "part": "II",
+   "after": 14,
+   "art": "15_open_sea",
+   "caption": "The sea opened out before them",
+   "caption_ru": "Море развернулось перед ними"
+  },
+  {
+   "part": "II",
+   "after": 58,
+   "art": "19_bales",
+   "caption": "Something square and heavy came down from the wall",
+   "caption_ru": "Со стены спускалось что-то кубическое и тяжелое"
+  },
+  {
+   "part": "II",
+   "after": 77,
+   "art": "21_searchlight",
+   "caption": "The sword of fiery blue",
+   "caption_ru": "Огненно-голубой меч"
+  },
+  {
+   "part": "II",
+   "after": 108,
+   "art": "24_village_on_hill",
+   "caption": "Two people were dreaming",
+   "caption_ru": "Двое людей мечтали"
+  },
+  {
+   "part": "III",
+   "after": 46,
+   "art": "32_empty_shore",
+   "caption": "The deserted shore",
+   "caption_ru": "Пустынный берег"
+  },
+  {
+   "part": "III",
+   "after": 92,
+   "art": "38_parting",
+   "caption": "They went opposite ways",
+   "caption_ru": "Они разошлись в разные стороны"
+  }
+ ],
+ "focus": {
+  "01_harbour": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.75,
+    0.6
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "04_chelkash": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.52,
+    0.2
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "05_gates": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.62,
+    0.55
+   ]
+  ],
+  "06_tavern_door": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.23,
+    0.5
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "07_lad": [
+   [
+    0.66,
+    0.7
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.85,
+    0.85
+   ]
+  ],
+  "11_cellar_tavern": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.66,
+    0.7
+   ]
+  ],
+  "12_woodpile": [
+   [
+    0.6,
+    0.8
+   ],
+   [
+    0.8,
+    0.75
+   ],
+   [
+    0.65,
+    0.4
+   ]
+  ],
+  "13_night_boat": [
+   [
+    0.52,
+    0.75
+   ],
+   [
+    0.3,
+    0.58
+   ],
+   [
+    0.7,
+    0.35
+   ]
+  ],
+  "16_cordon_hail": [
+   [
+    0.33,
+    0.72
+   ],
+   [
+    0.82,
+    0.45
+   ],
+   [
+    0.55,
+    0.85
+   ]
+  ],
+  "17_mole_wall": [
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.4,
+    0.82
+   ],
+   [
+    0.7,
+    0.2
+   ]
+  ],
+  "19_bales": [
+   [
+    0.45,
+    0.5
+   ],
+   [
+    0.6,
+    0.15
+   ],
+   [
+    0.55,
+    0.8
+   ]
+  ],
+  "21_searchlight": [
+   [
+    0.75,
+    0.5
+   ],
+   [
+    0.5,
+    0.25
+   ],
+   [
+    0.55,
+    0.85
+   ]
+  ],
+  "23_two_in_boat": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.65,
+    0.2
+   ]
+  ],
+  "26_homecoming": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "30_grey_sea": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.2,
+    0.4
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "31_banknotes": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.4,
+    0.65
+   ],
+   [
+    0.78,
+    0.7
+   ]
+  ],
+  "34_scattered_notes": [
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.73,
+    0.75
+   ]
+  ]
+ },
+ "fx": {
+  "27_greek_barque": "rain",
+  "36_rain_steppe": "rain",
+  "37_bandaged": "rain",
+  "38_parting": "rain",
+  "39_washed_shore": "rain",
+  "11_cellar_tavern": "flicker",
+  "28_hold_sleep": "flicker"
+ },
+ "episodes": [
+  {
+   "title": "The Harbour",
+   "from_part": "I",
+   "to_part": "II",
+   "to_paragraph": 58,
+   "thumb_art": "04_chelkash",
+   "blurb": "A noisy southern port at noon. The thief Chelkash has lost his partner on the eve of a job, and finds another: Gavrila, a young peasant in need of money. After dark they row out into the harbour.",
+   "title_ru": "Гавань",
+   "blurb_ru": "Шумный южный порт в полдень. Вор Челкаш накануне дела остался без напарника и находит другого: молодого крестьянина Гаврилу, которому очень нужны деньги. Ночью они выходят на лодке в море.",
+   "chapters": [
+    [
+     "I",
+     1,
+     "The harbour at noon"
+    ],
+    [
+     "I",
+     8,
+     "Chelkash"
+    ],
+    [
+     "I",
+     45,
+     "The lad with the scythe"
+    ],
+    [
+     "I",
+     102,
+     "In the tavern"
+    ],
+    [
+     "II",
+     1,
+     "Out on the water"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I",
+     1,
+     "Гавань в полдень"
+    ],
+    [
+     "I",
+     8,
+     "Челкаш"
+    ],
+    [
+     "I",
+     45,
+     "Парень с косой"
+    ],
+    [
+     "I",
+     102,
+     "В трактире"
+    ],
+    [
+     "II",
+     1,
+     "Ночное море"
+    ]
+   ]
+  },
+  {
+   "title": "The Money",
+   "from_part": "II",
+   "from_paragraph": 59,
+   "to_part": "III",
+   "thumb_art": "21_searchlight",
+   "blurb": "The goods are in the boat and the customs cordon lies ahead. By morning there is money to share, and on a deserted shore the two men learn what each of them is.",
+   "title_ru": "Деньги",
+   "blurb_ru": "Товар в лодке, а впереди таможенные кордоны. Утром приходит пора делить деньги, и на пустынном берегу каждый из двоих показывает, что он за человек.",
+   "chapters": [
+    [
+     "II",
+     59,
+     "The bales"
+    ],
+    [
+     "II",
+     75,
+     "The cordons"
+    ],
+    [
+     "II",
+     94,
+     "Dreams of the village"
+    ],
+    [
+     "III",
+     1,
+     "Morning"
+    ],
+    [
+     "III",
+     37,
+     "On the shore"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II",
+     59,
+     "Тюки"
+    ],
+    [
+     "II",
+     75,
+     "Кордоны"
+    ],
+    [
+     "II",
+     94,
+     "Мечты о деревне"
+    ],
+    [
+     "III",
+     1,
+     "Утро"
+    ],
+    [
+     "III",
+     37,
+     "На берегу"
+    ]
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "Chelkash",
+   "pronounced chel-KASH; Grishka is a rough familiar form of Grigory (Gregory)."
+  ],
+  [
+   "Semyonych",
+   "the watchman, called familiarly by his patronymic, “son of Semyon”."
+  ],
+  [
+   "Volunteer Fleet",
+   "a Russian steamship line with warehouses in the Black Sea ports."
+  ],
+  [
+   "felucca",
+   "a small sailing vessel of the Mediterranean and Black Sea."
+  ],
+  [
+   "pood, pound",
+   "Russian weights: a pood is 40 pounds, about 16 kilograms."
+  ],
+  [
+   "verst",
+   "about 1.07 kilometres (two thirds of a mile)."
+  ],
+  [
+   "Kuban",
+   "the rich farming region north of the Caucasus, where peasants went to earn at harvest."
+  ],
+  [
+   "Cossack village",
+   "a stanitsa, a large settlement of the Cossacks."
+  ],
+  [
+   "rouble, kopeck",
+   "a rouble is a hundred kopecks."
+  ],
+  [
+   "rainbow note",
+   "the hundred-rouble banknote, named for its colours."
+  ],
+  [
+   "marry into a house",
+   "to live and work in the wife's father's household, a dependent position."
+  ],
+  [
+   "bast shoes",
+   "shoes plaited from the inner bark of trees, the footwear of poor peasants."
+  ],
+  [
+   "passport",
+   "here the internal passport, without which a peasant could not move about."
+  ],
+  [
+   "cordons",
+   "the customs guard posts around the harbour."
+  ],
+  [
+   "Kalimera",
+   "Greek for “good day”."
+  ]
+ ],
+ "thumb_art": "21_searchlight",
+ "thumb_position": "50% 50%",
+ "cover_bg": [
+  "#080d1f",
+  "#04070e"
+ ],
+ "summary": "A hardened thief of the southern docks hires a young peasant to row for him on a night job. Gorky's early story of the sea, of freedom and of what money does to a man.",
+ "site_description": "Grishka Chelkash, drunkard, thief and tramp, is well known in the harbour of a southern port. On the eve of a night job he picks up Gavrila, a broad-shouldered, trusting lad on his way home from the harvest, who dreams of a farm of his own. They row out in the dark past the customs cordons, and in the morning there is money to share. Gorky's story of 1895, which helped to make him famous, set between the din of the docks and the open sea. It contains drinking and a violent quarrel.",
+ "tags": [
+  "Gorky",
+  "Maxim Gorky",
+  "Chelkash",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "short story",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Gorky #audiobook #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "Челкаш",
+  "author": "Максим Горький",
+  "names": {
+   "I": "Гавань",
+   "II": "Ночной промысел",
+   "III": "На берегу"
+  },
+  "note": "Рассказ, напечатанный в 1895 году. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с ilibrary.ru (https://ilibrary.ru/text/487/), сверен с текстом Викитеки.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Гришку Челкаша, пьяницу и смелого вора, хорошо знает весь гаванский люд южного порта. Перед ночным делом он нанимает гребцом Гаврилу, доверчивого деревенского парня, который идёт с косовицы без денег и мечтает о своём хозяйстве. Ночью они проходят на лодке мимо таможенных кордонов, а утром приходит время делить деньги. Ранний рассказ Горького 1895 года о море, свободе и власти денег.",
+  "thumb_sub": "РАССКАЗ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Горький #аудиокнига #русскаяклассика #челкаш #общественноедостояние",
+  "tags": [
+   "Горький",
+   "Максим Горький",
+   "Челкаш",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "рассказ",
+   "слушать книгу"
+  ]
+ }
+}

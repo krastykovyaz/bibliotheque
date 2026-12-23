@@ -1,0 +1,975 @@
+{
+ "boundaries": {
+  "2.XIV": {
+   "en": "2.IX:55",
+   "note": "EN paragraph opens with an extra sentence ('Late that night the mother sank into a heavy sleep, but rose early...'); the translation of the chapter really begins at 'At midday she was sitting in the prison office'. Previous RU chapter ends with 'Погибнет... пропадет!' (EN 2.IX:54 end)."
+  },
+  "2.XV": {
+   "en": "2.X:0",
+   "note": "EN paragraph begins 'The next day, early in the morning' (RU 'На рассвете'); clean start."
+  },
+  "2.XVI": {
+   "en": "2.X:78",
+   "note": "Clean start: 'The commissioner of police walked into the crowd'; RU 2.XV ends with 'Гляди, ребята!' = EN 2.X:77."
+  },
+  "2.XVII": {
+   "en": "2.XI:23",
+   "note": "Clean start ('The mother stopped at the threshold'). EN chapter XI began earlier, inside RU 2.XVI at 2.XVI:104 (= EN 2.XI:0)."
+  },
+  "2.XVIII": {
+   "en": "2.XI:107",
+   "note": "EN paragraph starts with an added sentence ('They both spoke like men walking in darkness, groping for the way with their feet.'), then 'The mother leaned against the wall' = RU 2.XVIII:0. EN chapter division XI/XII falls inside RU 2.XVIII (at 2.XVIII:70 = EN 2.XII:0)."
+  },
+  "2.XIX": {
+   "en": "2.XII:23",
+   "note": "Clean start: 'At home Nikolay opened the door for the mother.' Previous RU chapter's last paragraphs are EN 2.XII:18-22 (the order in the machine alignment was shifted by 4-5 paragraphs there)."
+  },
+  "2.XX": {
+   "en": "2.XIII:0",
+   "note": "EN paragraph starts with an added sentence ('The mother fell quickly into a calm sleep, and rose early in the morning, awakened by a subdued tap...'); RU 'Мать проснулась, разбуженная громким стуком'."
+  }
+ },
+ "anchors": [
+  [
+   "2.XIV:28",
+   "2.IX:82"
+  ],
+  [
+   "2.XIV:29",
+   "2.IX:83"
+  ],
+  [
+   "2.XIV:35",
+   "2.IX:89"
+  ],
+  [
+   "2.XIV:92",
+   "2.IX:136"
+  ],
+  [
+   "2.XIV:93",
+   "2.IX:137"
+  ],
+  [
+   "2.XIV:94",
+   "2.IX:139"
+  ],
+  [
+   "2.XIV:95",
+   "2.IX:140"
+  ],
+  [
+   "2.XIV:96",
+   "2.IX:141"
+  ],
+  [
+   "2.XIV:98",
+   "2.IX:142"
+  ],
+  [
+   "2.XVI:4",
+   "2.X:81"
+  ],
+  [
+   "2.XVI:7",
+   "2.X:82"
+  ],
+  [
+   "2.XVI:8",
+   "2.X:83"
+  ],
+  [
+   "2.XVI:10",
+   "2.X:84"
+  ],
+  [
+   "2.XVI:11",
+   "2.X:85"
+  ],
+  [
+   "2.XVI:12",
+   "2.X:86"
+  ],
+  [
+   "2.XVI:53",
+   "2.X:124"
+  ],
+  [
+   "2.XVI:54",
+   "2.X:125"
+  ],
+  [
+   "2.XVI:55",
+   "2.X:126"
+  ],
+  [
+   "2.XVI:56",
+   "2.X:127"
+  ],
+  [
+   "2.XVI:57",
+   "2.X:128"
+  ],
+  [
+   "2.XVI:58",
+   "2.X:129"
+  ],
+  [
+   "2.XVI:121",
+   "2.XI:13"
+  ],
+  [
+   "2.XVI:122",
+   "2.XI:14"
+  ],
+  [
+   "2.XVI:123",
+   "2.XI:15"
+  ],
+  [
+   "2.XVI:124",
+   "2.XI:16"
+  ],
+  [
+   "2.XVII:33",
+   "2.XI:47"
+  ],
+  [
+   "2.XVII:34",
+   "2.XI:48"
+  ],
+  [
+   "2.XVII:35",
+   "2.XI:49"
+  ],
+  [
+   "2.XVII:38",
+   "2.XI:50"
+  ],
+  [
+   "2.XVII:87",
+   "2.XI:88"
+  ],
+  [
+   "2.XVII:88",
+   "2.XI:89"
+  ],
+  [
+   "2.XVII:89",
+   "2.XI:90"
+  ],
+  [
+   "2.XVII:90",
+   "2.XI:91"
+  ],
+  [
+   "2.XVII:91",
+   "2.XI:92"
+  ],
+  [
+   "2.XVII:102",
+   "2.XI:99"
+  ],
+  [
+   "2.XVIII:2",
+   "2.XI:109"
+  ],
+  [
+   "2.XVIII:3",
+   "2.XI:110"
+  ],
+  [
+   "2.XVIII:4",
+   "2.XI:111"
+  ],
+  [
+   "2.XVIII:5",
+   "2.XI:112"
+  ],
+  [
+   "2.XVIII:6",
+   "2.XI:113"
+  ],
+  [
+   "2.XVIII:7",
+   "2.XI:114"
+  ],
+  [
+   "2.XVIII:8",
+   "2.XI:115"
+  ],
+  [
+   "2.XVIII:9",
+   "2.XI:116"
+  ],
+  [
+   "2.XVIII:10",
+   "2.XI:117"
+  ],
+  [
+   "2.XVIII:12",
+   "2.XI:118"
+  ],
+  [
+   "2.XVIII:13",
+   "2.XI:119"
+  ],
+  [
+   "2.XVIII:14",
+   "2.XI:120"
+  ],
+  [
+   "2.XVIII:15",
+   "2.XI:121"
+  ],
+  [
+   "2.XVIII:25",
+   "2.XI:130"
+  ],
+  [
+   "2.XVIII:26",
+   "2.XI:131"
+  ],
+  [
+   "2.XVIII:27",
+   "2.XI:132"
+  ],
+  [
+   "2.XVIII:28",
+   "2.XI:133"
+  ],
+  [
+   "2.XVIII:29",
+   "2.XI:134"
+  ],
+  [
+   "2.XVIII:30",
+   "2.XI:135"
+  ],
+  [
+   "2.XVIII:33",
+   "2.XI:136"
+  ],
+  [
+   "2.XVIII:36",
+   "2.XI:137"
+  ],
+  [
+   "2.XVIII:38",
+   "2.XI:139"
+  ],
+  [
+   "2.XVIII:39",
+   "2.XI:140"
+  ],
+  [
+   "2.XVIII:40",
+   "2.XI:141"
+  ],
+  [
+   "2.XVIII:41",
+   "2.XI:142"
+  ],
+  [
+   "2.XVIII:43",
+   "2.XI:143"
+  ],
+  [
+   "2.XVIII:48",
+   "2.XI:144"
+  ],
+  [
+   "2.XVIII:49",
+   "2.XI:145"
+  ],
+  [
+   "2.XVIII:50",
+   "2.XI:146"
+  ],
+  [
+   "2.XVIII:51",
+   "2.XI:147"
+  ],
+  [
+   "2.XVIII:52",
+   "2.XI:148"
+  ],
+  [
+   "2.XVIII:53",
+   "2.XI:149"
+  ],
+  [
+   "2.XVIII:54",
+   "2.XI:150"
+  ],
+  [
+   "2.XVIII:55",
+   "2.XI:151"
+  ],
+  [
+   "2.XVIII:56",
+   "2.XI:152"
+  ],
+  [
+   "2.XVIII:58",
+   "2.XI:153"
+  ],
+  [
+   "2.XVIII:77",
+   "2.XII:5"
+  ],
+  [
+   "2.XVIII:78",
+   "2.XII:6"
+  ],
+  [
+   "2.XVIII:79",
+   "2.XII:7"
+  ],
+  [
+   "2.XVIII:80",
+   "2.XII:8"
+  ],
+  [
+   "2.XVIII:82",
+   "2.XII:9"
+  ],
+  [
+   "2.XVIII:83",
+   "2.XII:10"
+  ],
+  [
+   "2.XVIII:84",
+   "2.XII:11"
+  ],
+  [
+   "2.XVIII:85",
+   "2.XII:12"
+  ],
+  [
+   "2.XVIII:86",
+   "2.XII:13"
+  ],
+  [
+   "2.XVIII:87",
+   "2.XII:14"
+  ],
+  [
+   "2.XVIII:88",
+   "2.XII:15"
+  ],
+  [
+   "2.XVIII:89",
+   "2.XII:16"
+  ],
+  [
+   "2.XVIII:90",
+   "2.XII:17"
+  ],
+  [
+   "2.XVIII:91",
+   "2.XII:18"
+  ],
+  [
+   "2.XVIII:92",
+   "2.XII:19"
+  ],
+  [
+   "2.XVIII:93",
+   "2.XII:20"
+  ],
+  [
+   "2.XVIII:94",
+   "2.XII:21"
+  ],
+  [
+   "2.XVIII:96",
+   "2.XII:22"
+  ],
+  [
+   "2.XIX:0",
+   "2.XII:23"
+  ],
+  [
+   "2.XIX:1",
+   "2.XII:24"
+  ],
+  [
+   "2.XIX:2",
+   "2.XII:25"
+  ],
+  [
+   "2.XIX:3",
+   "2.XII:26"
+  ],
+  [
+   "2.XIX:4",
+   "2.XII:27"
+  ],
+  [
+   "2.XIX:6",
+   "2.XII:28"
+  ],
+  [
+   "2.XIX:7",
+   "2.XII:30"
+  ],
+  [
+   "2.XIX:8",
+   "2.XII:31"
+  ],
+  [
+   "2.XIX:9",
+   "2.XII:32"
+  ],
+  [
+   "2.XIX:10",
+   "2.XII:33"
+  ],
+  [
+   "2.XIX:11",
+   "2.XII:34"
+  ],
+  [
+   "2.XIX:12",
+   "2.XII:35"
+  ],
+  [
+   "2.XIX:13",
+   "2.XII:36"
+  ],
+  [
+   "2.XIX:14",
+   "2.XII:37"
+  ],
+  [
+   "2.XIX:15",
+   "2.XII:39"
+  ],
+  [
+   "2.XIX:19",
+   "2.XII:40"
+  ],
+  [
+   "2.XIX:22",
+   "2.XII:41"
+  ],
+  [
+   "2.XIX:24",
+   "2.XII:42"
+  ],
+  [
+   "2.XIX:25",
+   "2.XII:43"
+  ],
+  [
+   "2.XIX:26",
+   "2.XII:44"
+  ],
+  [
+   "2.XIX:27",
+   "2.XII:45"
+  ],
+  [
+   "2.XIX:28",
+   "2.XII:46"
+  ],
+  [
+   "2.XIX:29",
+   "2.XII:47"
+  ],
+  [
+   "2.XIX:30",
+   "2.XII:48"
+  ],
+  [
+   "2.XIX:39",
+   "2.XII:57"
+  ],
+  [
+   "2.XIX:40",
+   "2.XII:58"
+  ],
+  [
+   "2.XIX:41",
+   "2.XII:59"
+  ],
+  [
+   "2.XIX:43",
+   "2.XII:60"
+  ],
+  [
+   "2.XIX:44",
+   "2.XII:61"
+  ],
+  [
+   "2.XIX:45",
+   "2.XII:62"
+  ],
+  [
+   "2.XIX:46",
+   "2.XII:68"
+  ],
+  [
+   "2.XIX:65",
+   "2.XII:87"
+  ],
+  [
+   "2.XIX:66",
+   "2.XII:88"
+  ],
+  [
+   "2.XIX:67",
+   "2.XII:89"
+  ],
+  [
+   "2.XIX:68",
+   "2.XII:90"
+  ],
+  [
+   "2.XIX:69",
+   "2.XII:91"
+  ],
+  [
+   "2.XX:8",
+   "2.XIII:8"
+  ],
+  [
+   "2.XX:9",
+   "2.XIII:9"
+  ],
+  [
+   "2.XX:10",
+   "2.XIII:10"
+  ],
+  [
+   "2.XX:11",
+   "2.XIII:11"
+  ],
+  [
+   "2.XX:12",
+   "2.XIII:12"
+  ],
+  [
+   "2.XX:13",
+   "2.XIII:13"
+  ],
+  [
+   "2.XX:14",
+   "2.XIII:14"
+  ],
+  [
+   "2.XX:15",
+   "2.XIII:15"
+  ],
+  [
+   "2.XX:16",
+   "2.XIII:16"
+  ],
+  [
+   "2.XX:17",
+   "2.XIII:17"
+  ],
+  [
+   "2.XX:18",
+   "2.XIII:19"
+  ],
+  [
+   "2.XX:19",
+   "2.XIII:20"
+  ],
+  [
+   "2.XX:20",
+   "2.XIII:21"
+  ],
+  [
+   "2.XX:21",
+   "2.XIII:22"
+  ],
+  [
+   "2.XX:22",
+   "2.XIII:23"
+  ],
+  [
+   "2.XX:23",
+   "2.XIII:24"
+  ],
+  [
+   "2.XX:25",
+   "2.XIII:26"
+  ],
+  [
+   "2.XX:26",
+   "2.XIII:28"
+  ],
+  [
+   "2.XX:27",
+   "2.XIII:29"
+  ],
+  [
+   "2.XX:28",
+   "2.XIII:30"
+  ],
+  [
+   "2.XX:30",
+   "2.XIII:31"
+  ],
+  [
+   "2.XX:31",
+   "2.XIII:32"
+  ],
+  [
+   "2.XX:32",
+   "2.XIII:33"
+  ],
+  [
+   "2.XX:34",
+   "2.XIII:36"
+  ],
+  [
+   "2.XX:35",
+   "2.XIII:38"
+  ],
+  [
+   "2.XX:36",
+   "2.XIII:39"
+  ],
+  [
+   "2.XX:37",
+   "2.XIII:40"
+  ],
+  [
+   "2.XX:38",
+   "2.XIII:41"
+  ],
+  [
+   "2.XX:39",
+   "2.XIII:42"
+  ],
+  [
+   "2.XX:40",
+   "2.XIII:43"
+  ],
+  [
+   "2.XX:41",
+   "2.XIII:44"
+  ],
+  [
+   "2.XX:42",
+   "2.XIII:45"
+  ],
+  [
+   "2.XX:43",
+   "2.XIII:46"
+  ],
+  [
+   "2.XX:44",
+   "2.XIII:49"
+  ],
+  [
+   "2.XX:45",
+   "2.XIII:50"
+  ],
+  [
+   "2.XX:46",
+   "2.XIII:51"
+  ],
+  [
+   "2.XX:47",
+   "2.XIII:52"
+  ],
+  [
+   "2.XX:48",
+   "2.XIII:53"
+  ],
+  [
+   "2.XX:49",
+   "2.XIII:54"
+  ],
+  [
+   "2.XX:50",
+   "2.XIII:55"
+  ],
+  [
+   "2.XX:51",
+   "2.XIII:56"
+  ],
+  [
+   "2.XX:52",
+   "2.XIII:57"
+  ],
+  [
+   "2.XX:53",
+   "2.XIII:58"
+  ],
+  [
+   "2.XX:54",
+   "2.XIII:59"
+  ],
+  [
+   "2.XX:55",
+   "2.XIII:60"
+  ],
+  [
+   "2.XX:56",
+   "2.XIII:61"
+  ],
+  [
+   "2.XX:57",
+   "2.XIII:62"
+  ],
+  [
+   "2.XX:58",
+   "2.XIII:63"
+  ],
+  [
+   "2.XX:59",
+   "2.XIII:64"
+  ],
+  [
+   "2.XX:60",
+   "2.XIII:65"
+  ],
+  [
+   "2.XX:61",
+   "2.XIII:66"
+  ],
+  [
+   "2.XX:63",
+   "2.XIII:71"
+  ],
+  [
+   "2.XX:64",
+   "2.XIII:72"
+  ],
+  [
+   "2.XX:65",
+   "2.XIII:75"
+  ],
+  [
+   "2.XX:66",
+   "2.XIII:76"
+  ],
+  [
+   "2.XX:67",
+   "2.XIII:77"
+  ],
+  [
+   "2.XX:68",
+   "2.XIII:78"
+  ],
+  [
+   "2.XX:69",
+   "2.XIII:81"
+  ],
+  [
+   "2.XX:71",
+   "2.XIII:82"
+  ],
+  [
+   "2.XX:80",
+   "2.XIII:91"
+  ],
+  [
+   "2.XX:81",
+   "2.XIII:94"
+  ]
+ ],
+ "differences": [
+  {
+   "kind": "en_adds",
+   "ru": "2.XIV:0",
+   "en": "2.IX:55",
+   "note": "EN opens with an extra sentence: the mother slept heavily and rose early (RU chapter starts at midday in the prison office)."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.XIV:28",
+   "en": "2.IX:82",
+   "note": "Only the first sentence is translated; 'she never asked about Pavel... but now she met her with an anxious question' is missing."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.XIV:91",
+   "en": "2.IX:135",
+   "note": "'He fell silent and frowned; it did not suit his face' not translated (or squeezed into EN 135)."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.IX:137",
+   "ru": "2.XIV:93",
+   "note": "EN adds 'Rybin escaped, that's certain.' inside Nikolay's speech."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.IX:138",
+   "ru": "2.XIV:93",
+   "note": "EN has the mother's reply 'That can't be avoided,' said Nilovna, which is not in the RU."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.XIV:99",
+   "en": "2.IX:145",
+   "note": "The sentence about Nikolay taking off his glasses is a separate EN paragraph."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.XV:43",
+   "en": "",
+   "note": "'The people stood silent, looking from under their brows; something invisible but heavy seemed to lie on all of them' is not translated."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.XV:14-15",
+   "en": "2.X:12",
+   "note": "Two RU paragraphs (the tavern window view and the clouds) are merged into one EN paragraph."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.XVI:4-11",
+   "en": "2.X:81-85",
+   "note": "EN reorders the police commissioner's actions: the 'Disperse, you curs!' line and the description of his calm voice come in a different order."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.XVII:100",
+   "en": "",
+   "note": "'It was pleasant for her to carry out her old wish -- she herself was telling people the truth!' is not translated."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.XVII:99-101",
+   "en": "2.XI:98",
+   "note": "RU 99 and 101 (the mother's speech) are merged in one EN paragraph."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.XVIII:43-47",
+   "en": "2.XI:143",
+   "note": "Tatyana's speech (RU 43-47: revolt, young ladies, 'senseless life') is one long EN paragraph."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XI:151",
+   "ru": "2.XVIII:55",
+   "note": "EN adds the mother's question 'But if there is a God, why did He withdraw his good power from us...?'; RU stops at 'в это верю!..'."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.XIX:34-36",
+   "en": "2.XII:48-56",
+   "note": "Nikolay's speech about the young workers, about going mouldy over books, and 'being at the cradle of new thoughts' is not translated."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.XIX:38",
+   "en": "",
+   "note": "'And then you are a terribly good person... how brightly you draw people' is only partly echoed in EN 2.XII:53."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XII:49-52",
+   "ru": "2.XIX:33",
+   "note": "EN adds an embrace scene (she embraces Nikolay, sobs; 'My darling, I love you too'; 'The two voices blended...') not in the RU."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XII:53-56",
+   "ru": "2.XIX:36",
+   "note": "EN adds an exchange of declarations ('Such a large, soft power is in you...', 'It is you who raise the people from the dead...') in place of RU 34-38."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XII:63-67",
+   "ru": "2.XIX:45",
+   "note": "EN adds Nikolay's thanks, a comradely kiss and the mother's laughter ('That's good!') between RU 45 and RU 46."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.XIX:14-23",
+   "en": "2.XII:37-41",
+   "note": "Nikolay's reactions (walking the room, 'a remarkable fellow', 'beastly life', 'Where is your valise?') are reordered and merged inside EN."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XIII:25",
+   "ru": "2.XX:20",
+   "note": "EN adds 'I got frightened. Well, thinks I, I'm a goner.'"
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XIII:37",
+   "ru": "2.XX:36",
+   "note": "EN adds the mother's line 'My darling! They've already seized him by the throat, and he----'."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XIII:47-48",
+   "ru": "2.XX:43",
+   "note": "EN adds a short exchange about tickling ('Why, it's going to tickle me!' - 'You'll be able to bear it')."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XIII:67-70",
+   "ru": "2.XX:62",
+   "note": "EN adds the mother's remark about Mikhail's 'That's it!', Nikolay's offer to wash the feet and the mother ending the washing."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XIII:73-74",
+   "ru": "2.XX:64",
+   "note": "EN adds Ignaty's emotion and 'I don't even know how to thank you!'."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.XX:68-70",
+   "en": "2.XIII:78-81",
+   "note": "EN inserts 'Why a slipknot?' and reorders Ignaty's two answers (RU 68 split in EN 78 and 80)."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.XX:70",
+   "en": "",
+   "note": "Ignaty's objection 'if they fight today and win, tomorrow one is rich and the other poor again... wealth is like loose sand' is not translated."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XIII:92-93",
+   "ru": "2.XX:80",
+   "note": "EN adds Ignaty's speech about hiding the leaflets in the forest and the mother's 'And how about your fear?' (RU 80 only introduces the speech)."
+  },
+  {
+   "kind": "en_adds",
+   "en": "2.XIII:108",
+   "ru": "2.XX:94",
+   "note": "EN adds a descriptive paragraph about the fire in Ignaty's broad chest."
+  }
+ ],
+ "source_errors": [
+  {
+   "key": "2.XVI:94",
+   "old": "кафтан я тихо",
+   "new": "кафтан и тихо"
+  },
+  {
+   "key": "2.XVI:97",
+   "old": "его голое в холоде",
+   "new": "его голос в холоде"
+  },
+  {
+   "key": "2.XIX:9",
+   "old": "что! сразу не заговорила",
+   "new": "что сразу не заговорила"
+  },
+  {
+   "key": "2.XIX:39",
+   "old": "в сто-рону",
+   "new": "в сторону"
+  },
+  {
+   "key": "2.XIX:80",
+   "old": "злобы л лжи",
+   "new": "злобы и лжи"
+  }
+ ]
+}

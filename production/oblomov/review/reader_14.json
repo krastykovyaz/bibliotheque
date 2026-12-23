@@ -1,0 +1,84 @@
+{
+ "starts": {
+  "3.XII": [
+   518,
+   520,
+   521,
+   522,
+   524,
+   525,
+   529,
+   -1,
+   -1,
+   530,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   531,
+   -1,
+   532,
+   534
+  ]
+ },
+ "boundary_notes": [],
+ "differences": [
+  {
+   "chapter": "3.XII",
+   "ru_index": "7-8",
+   "kind": "omitted",
+   "ru": "Прилив был очень жесток",
+   "en": "",
+   "note": "Narrator's reflection on grief and resignation is omitted."
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "10-19",
+   "kind": "omitted",
+   "ru": "Захар отворил подносом дверь",
+   "en": "",
+   "note": "Zakhar's tray and breakfast crash, Anisya, Oblomov's blank look and 'Снег, снег, снег!' are omitted."
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "12-13",
+   "kind": "compressed",
+   "ru": "Ни петухи, ни лай собаки",
+   "en": "Mechanically he gazed in front of him...",
+   "note": "Long catalogue of morning sounds reduced to one sentence."
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "20",
+   "kind": "compressed",
+   "ru": "лег в постель и заснул свинцовым, безотрадным сном",
+   "en": "At length he went to bed, and fell into a leaden, an uncomfortable sleep....",
+   "note": "Going to bed is placed before the landlady's pie, with no snow or Zakhar scene."
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "21-22",
+   "kind": "compressed",
+   "ru": "из двери просунулась обнаженная рука с тарелкой",
+   "en": "\"To-day is Sunday,\" whispered the kindly voice",
+   "note": "Bare arm with the steaming pie omitted; only the landlady's words remain."
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "23",
+   "kind": "compressed",
+   "ru": "у него была горячка",
+   "en": "He returned no answer, for he was in a high fever.",
+   "note": "Summed up with added 'returned no answer'."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "summary": "Aligner roughly right in the first paragraphs but drifted; Hogarth follows the return home and the pie/fever but omits the long morning description and the snow."
+}

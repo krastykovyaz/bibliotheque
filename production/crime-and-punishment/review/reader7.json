@@ -1,0 +1,592 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "4.IV",
+   "replace_groups_from_index": 97,
+   "replace_groups_to_index": 97,
+   "new_groups": [
+    {
+     "ru": [
+      98
+     ],
+     "en": [
+      103
+     ]
+    },
+    {
+     "ru": [
+      99
+     ],
+     "en": [
+      104,
+      105
+     ]
+    },
+    {
+     "ru": [
+      100
+     ],
+     "en": [
+      106
+     ]
+    }
+   ],
+   "why": "RU 98/99/100 are three paragraphs; Garnett splits them as EN 103 / 104+105 / 106 one-to-one."
+  },
+  {
+   "chapter": "4.IV",
+   "replace_groups_from_index": 136,
+   "replace_groups_to_index": 136,
+   "new_groups": [
+    {
+     "ru": [
+      140
+     ],
+     "en": [
+      148
+     ]
+    },
+    {
+     "ru": [
+      141
+     ],
+     "en": [
+      149,
+      150
+     ]
+    }
+   ],
+   "why": "RU 140 = EN 148; RU 141 (thought + 'Read!') = EN 149 + 150."
+  },
+  {
+   "chapter": "4.V",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      7,
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9,
+      10
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      13,
+      14
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      17,
+      18
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      23
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      24
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      25
+     ]
+    },
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      26,
+      27
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      28
+     ]
+    },
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      29
+     ]
+    },
+    {
+     "ru": [
+      26
+     ],
+     "en": [
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "ru": [
+      27
+     ],
+     "en": [
+      33
+     ]
+    },
+    {
+     "ru": [
+      28
+     ],
+     "en": [
+      34
+     ]
+    },
+    {
+     "ru": [
+      29
+     ],
+     "en": [
+      35
+     ]
+    },
+    {
+     "ru": [
+      30
+     ],
+     "en": [
+      36
+     ]
+    }
+   ],
+   "why": "Machine alignment drifts from group 0 (EN 0 holds RU 0 only, EN 1 is the study = RU 1) and stays shifted through the chapter's first half; EN 2-7 are Porfiry's greeting/paper scene = RU 2-6, EN 8 = RU 7-8, and so on paragraph by paragraph up to RU 30 = EN 36. Groups 13-31 are correct."
+  },
+  {
+   "chapter": "4.V",
+   "replace_groups_from_index": 32,
+   "replace_groups_to_index": 39,
+   "new_groups": [
+    {
+     "ru": [
+      51
+     ],
+     "en": [
+      57
+     ]
+    },
+    {
+     "ru": [
+      52
+     ],
+     "en": [
+      58
+     ]
+    },
+    {
+     "ru": [
+      53
+     ],
+     "en": [
+      59
+     ]
+    },
+    {
+     "ru": [
+      54
+     ],
+     "en": [
+      60
+     ]
+    },
+    {
+     "ru": [
+      55
+     ],
+     "en": [
+      61
+     ]
+    },
+    {
+     "ru": [
+      56
+     ],
+     "en": [
+      62
+     ]
+    },
+    {
+     "ru": [
+      57
+     ],
+     "en": [
+      63
+     ]
+    },
+    {
+     "ru": [
+      58
+     ],
+     "en": [
+      64
+     ]
+    },
+    {
+     "ru": [
+      59
+     ],
+     "en": [
+      65
+     ]
+    },
+    {
+     "ru": [
+      60
+     ],
+     "en": [
+      66
+     ]
+    },
+    {
+     "ru": [
+      61
+     ],
+     "en": [
+      67
+     ]
+    },
+    {
+     "ru": [
+      62
+     ],
+     "en": [
+      68
+     ]
+    },
+    {
+     "ru": [
+      63
+     ],
+     "en": [
+      69
+     ]
+    },
+    {
+     "ru": [
+      64
+     ],
+     "en": [
+      70
+     ]
+    },
+    {
+     "ru": [
+      65
+     ],
+     "en": [
+      71
+     ]
+    },
+    {
+     "ru": [
+      66
+     ],
+     "en": [
+      72
+     ]
+    }
+   ],
+   "why": "Machine shifted by one: RU 51 (psychological case) had no EN, and RU 52-59 were lumped onto EN 57-61. Real match is one-to-one: RU 51=EN 57 ... RU 66=EN 72."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "4.IV",
+   "ru_par": 94,
+   "en_par": 99,
+   "kind": "omission",
+   "ru": "я великая, великая грешница!",
+   "en": "(none)",
+   "note": "Sonia's self-accusation 'I am a great, great sinner' is dropped; EN has only 'dishonourable'."
+  },
+  {
+   "chapter": "4.IV",
+   "ru_par": 47,
+   "en_par": 48,
+   "kind": "mistranslation",
+   "ru": "Она справедливая, справедливая!",
+   "en": "She is good!",
+   "note": "'just/righteous' (the very word she stressed in the lines before: 'справедливости ищет') becomes 'good'."
+  },
+  {
+   "chapter": "4.IV",
+   "ru_par": 139,
+   "en_par": 147,
+   "kind": "mistranslation",
+   "ru": "Она была справедливая",
+   "en": "She was good",
+   "note": "Same: 'righteous/just' rendered 'good'."
+  },
+  {
+   "chapter": "4.IV",
+   "ru_par": 112,
+   "en_par": 117,
+   "kind": "mistranslation",
+   "ru": "Юродивая! юродивая!",
+   "en": "She is a religious maniac!",
+   "note": "'holy fool' (yurodivaya) rendered 'religious maniac'; the sacral note is lost."
+  },
+  {
+   "chapter": "4.IV",
+   "ru_par": 140,
+   "en_par": 148,
+   "kind": "mistranslation",
+   "ru": "обе — юродивые",
+   "en": "both of them—religious maniacs",
+   "note": "Same word, same loss; repeated in RU 141 / EN 149."
+  },
+  {
+   "chapter": "4.IV",
+   "ru_par": 55,
+   "en_par": 56,
+   "kind": "mistranslation",
+   "ru": "башмачки Полечке и Лене",
+   "en": "shoes for Polenka and Lida",
+   "note": "Name differs from the Russian text (Лене vs Lida); possibly an edition difference."
+  },
+  {
+   "chapter": "4.IV",
+   "ru_par": 42,
+   "en_par": 43,
+   "kind": "softening",
+   "ru": "Катерина Ивановна ведь вас чуть не била",
+   "en": "Katerina Ivanovna used to beat you, I dare say?",
+   "note": "'чуть не била' (all but beat you) turned into a milder 'used to beat ... I dare say'."
+  },
+  {
+   "chapter": "4.IV",
+   "ru_par": 91,
+   "en_par": 96,
+   "kind": "omission",
+   "ru": "Передо мной!",
+   "en": "(none)",
+   "note": "'Before me!' (kneeling to her) is dropped from Sonia's exclamation."
+  },
+  {
+   "chapter": "4.V",
+   "ru_par": 22,
+   "en_par": 25,
+   "kind": "omission",
+   "ru": "геморрой-с... всё гимнастикой собираюсь лечиться",
+   "en": "I suffer from my sedentary life... I always intend to join a gymnasium",
+   "note": "The hemorrhoids are dropped (physical detail); only 'sedentary life' remains."
+  },
+  {
+   "chapter": "4.V",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "диваном, обитым клеенкой",
+   "en": "a sofa, upholstered in checked material",
+   "note": "'oilcloth' becomes 'checked material' (wrong)."
+  },
+  {
+   "chapter": "4.V",
+   "ru_par": 26,
+   "en_par": 32,
+   "kind": "omission",
+   "ru": "поймет наконец, что он арестант",
+   "en": "(none)",
+   "note": "'he will finally grasp that he is a prisoner' is cut from the argument about locking a man up too soon."
+  },
+  {
+   "chapter": "4.VI",
+   "ru_par": 67,
+   "en_par": 67,
+   "kind": "mistranslation",
+   "ru": "Но часть игры была обнаружена",
+   "en": "But he had already partly shown his hand",
+   "note": "In RU it is Porfiry's game that was partly revealed; EN 'he had already partly shown his hand' reads as Raskolnikov's (ambiguous 'he'); the next sentences about Porfiry's 'lead' are fine. Unsure how serious."
+  },
+  {
+   "chapter": "4.VI",
+   "ru_par": 43,
+   "en_par": 42,
+   "kind": "addition",
+   "ru": "— А сюрпризик-то так и не покажете? — проговорил вдруг Раскольников.",
+   "en": "said Raskolnikov, sarcastically",
+   "note": "Garnett adds 'sarcastically'."
+  },
+  {
+   "chapter": "4.VI",
+   "ru_par": 8,
+   "en_par": 8,
+   "kind": "softening",
+   "ru": "вырвался от него еще раз",
+   "en": "Nikolay pulled his arm away",
+   "note": "RU: Nikolay pulls his arm free and tears away from the warder once more; EN smaller."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.V",
+   "old": "в колокольник звонили",
+   "new": "в колокольчик звонили",
+   "why": "Probable scan/source error: the same bell is 'колокольчик' in RU 49 and (колокольчиков) in RU 66; 'колокольник' is not a word."
+  }
+ ],
+ "en_fixes": [],
+ "uncertain": [
+  "4.V RU 66 'в колокольник звонили': I believe the standard text has 'колокольчик'; I could not check a reference edition.",
+  "4.VI differences entry on RU 67 is a judgement about an ambiguous pronoun; low confidence.",
+  "4.V RU 26: Garnett also drops 'первую параллель' (first parallel) in the Sevastopol anecdote; too small to record as a difference.",
+  "4.IV RU 184/EN 211: EN omits 'чтоб уж во всех отношениях получить полное удовольствие' (to get full enjoyment in every respect); too small to list."
+ ],
+ "coverage": "Read in full, group by group, both languages via showal.py: 4.IV (180 machine groups, RU 185 / EN 212 paragraphs), 4.V (67 groups, RU 95 / EN 103), 4.VI (102 groups, RU 106 / EN 106). 4.IV and 4.VI alignment is sound except two n:m groups in 4.IV (97, 136). 4.V alignment is wrong in groups 0-12 and 32-39 (shifted by one or more paragraphs); groups 13-31 and 40-66 are correct. Ran a script for Latin/Cyrillic mixes, doubled words and spacing errors in all three chapters in both languages. Alignment fixes verified by script (RU and EN index unions equal, in order)."
+}

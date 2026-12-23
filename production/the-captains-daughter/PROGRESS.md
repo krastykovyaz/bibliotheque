@@ -1,0 +1,6 @@
+# The Captain's Daughter (Pushkin, 1836): progress notes (resume here)
+Slug the-captains-daughter, prefix The_Captains_Daughter. Source: ru.wikisource.org 1960 edition (РВБ 1959) chapters I-XIV, compared with az.lib.ru (raw/lib_kd.html, cp1251) and the 1978 Wikisource edition (compare_source.py). The appendix «Пропущенная глава» is left out. Six word-restoring fixes in clean_source.py (FIXES); the proverb epigraph of the book is prepended to chapter I.
+Done: raw/, clean_source.py -> source_clean.json (14 parts); tr/01..07 (EN, checked by check_tr.py, style_sheet.md, gloss_*.txt); build_inputs.py (CUTS table for mixed paragraphs; writes translation_en.json, scenes.json, EN+RU voice scripts, voices_gemini*.json, glossary_all.txt); scenes_def.py (96 scene starts, 91 pictures) + cast.py/scenelib.py/art_a..f.py via make_art.py (pictures + covers, art/png via render.py); make_book_json.py (book.json).
+Run: ./build_all.sh (everything local: PDFs EN/RU, A4 booklets plain and duplex, video_assets EN/RU, episode thumbnails, series card). Hand-set voices in voices_gemini*.json are never overwritten.
+Episodes (book.json): I-II, III-V, VI-VIII, IX-XI, XII-XIV (about 42, 52, 57, 53, 55 min at 150 wpm; 260 min in all).
+No audio, video render, upload or publish was done.

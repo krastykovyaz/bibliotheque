@@ -1,0 +1,192 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "3.II",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "заболел головною болью и рвотой на квартире у Гаганова",
+   "en": "he had been taken ill at Gaganov's lodging",
+   "note": "Headache and vomiting dropped; just 'taken ill'. Minor."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 133,
+   "en_par": 134,
+   "kind": "omission",
+   "ru": "невольный крик погоревшей Коробочки",
+   "en": "an unintentional involuntary shriek of a housewife whose goods were burning",
+   "note": "The Gogol allusion (Korobochka of Dead Souls) is dropped and replaced by a generic 'housewife'."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 155,
+   "en_par": 158,
+   "kind": "mistranslation",
+   "ru": "слесарь, как узнал я после",
+   "en": "a cabinet-maker, as I found out later",
+   "note": "Слесарь is a locksmith/metalworker, not a cabinet-maker (столяр). The same 'cabinet-maker' is then repeated in 3.III."
+  },
+  {
+   "chapter": "3.III",
+   "ru_par": 189,
+   "en_par": 188,
+   "kind": "addition",
+   "ru": "как тот махавший руками мещанин / тот мещанин",
+   "en": "the gesticulatory cabinet-maker / the same cabinetmaker / the cabinet-maker",
+   "note": "Russian only says 'мещанин' (townsman); 'cabinet-maker' is carried over from the earlier mistranslation of слесарь, so the English adds a trade here."
+  },
+  {
+   "chapter": "3.IV",
+   "ru_par": 73,
+   "en_par": 71,
+   "kind": "mistranslation",
+   "ru": "— Нет, мы решаемся, — заявил Лямшин.",
+   "en": "\"Yes, we decide to do it,\" Liputin pronounced.",
+   "note": "Speaker is Lyamshin in the Russian, Liputin in the English."
+  },
+  {
+   "chapter": "3.IV",
+   "ru_par": 110,
+   "en_par": 108,
+   "kind": "mistranslation",
+   "ru": "— А я иначе; неужели вы это сами сочинили?",
+   "en": "\"So do I; surely it isn't your work?\"",
+   "note": "Liputin answers 'And I think differently' (against Pyotr Stepanovitch's 'I think differently'); English 'So do I' reverses it into agreement."
+  },
+  {
+   "chapter": "3.IV",
+   "ru_par": 221,
+   "en_par": 217,
+   "kind": "omission",
+   "ru": "Я думаю... я думаю, что \"от Смоленска до Ташкента вовсе уж не с таким нетерпением ждут студента\".",
+   "en": "\"I think... I think that...\"",
+   "note": "Liputin's quoted jingle (Smolensk to Tashkent) is left out; the English breaks off with an ellipsis, so the point of Pyotr's next question about Fedka's vodka is lost. Real omission."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.II",
+   "old": "Шпигулинские!- вопили",
+   "new": "Шпигулинские! — вопили",
+   "why": "stray hyphen instead of dash/space"
+  },
+  {
+   "chapter": "3.III",
+   "old": "календари,- заметил",
+   "new": "календари, — заметил",
+   "why": "stray hyphen instead of dash/space"
+  },
+  {
+   "chapter": "3.III",
+   "old": "ужас но надоел",
+   "new": "ужасно надоел",
+   "why": "word broken by a space"
+  },
+  {
+   "chapter": "3.III",
+   "old": "тер петь меня",
+   "new": "терпеть меня",
+   "why": "word broken by a space"
+  },
+  {
+   "chapter": "3.III",
+   "old": "пояснил он тот час же",
+   "new": "пояснил он тотчас же",
+   "why": "word broken by a space (тотчас)"
+  },
+  {
+   "chapter": "3.III",
+   "old": "Аи, кто это?",
+   "new": "Ай, кто это?",
+   "why": "OCR: 'Аи' for the interjection 'Ай' (same word elsewhere in chapter)"
+  },
+  {
+   "chapter": "3.III",
+   "old": "страданием. — когда вчера",
+   "new": "страданием, — когда вчера",
+   "why": "full stop inside a speech with the sentence continuing in lower case"
+  },
+  {
+   "chapter": "3.IV",
+   "old": "быстро обошло круг",
+   "new": "быстро обошло круг.",
+   "why": "missing full stop at paragraph end"
+  },
+  {
+   "chapter": "3.IV",
+   "old": "но...Я только",
+   "new": "но... Я только",
+   "why": "missing space after ellipsis"
+  },
+  {
+   "chapter": "3.IV",
+   "old": "тот час же, — это Шатов",
+   "new": "тотчас же, — это Шатов",
+   "why": "word broken by a space (тотчас)"
+  },
+  {
+   "chapter": "3.IV",
+   "old": "русских настоящий эмигрантов",
+   "new": "русских настоящих эмигрантов",
+   "why": "wrong case ending (typo), agrees with эмигрантов"
+  },
+  {
+   "chapter": "3.IV",
+   "old": "что мне его очень жаль",
+   "new": "что мне его очень жаль.",
+   "why": "missing full stop at paragraph end"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.III",
+   "old": "What a tragic fellow you are!",
+   "new": "What a tragic fellow you are!\"",
+   "why": "missing closing quotation mark"
+  },
+  {
+   "chapter": "3.III",
+   "old": "at once \"Simply robbery",
+   "new": "at once. \"Simply robbery",
+   "why": "missing full stop before the continuing speech"
+  },
+  {
+   "chapter": "3.IV",
+   "old": "Liputin confirms about Kirillov, then...",
+   "new": "Liputin confirms about Kirillov, then...\"",
+   "why": "missing closing quotation mark"
+  },
+  {
+   "chapter": "3.IV",
+   "old": "ourselves, contemptible",
+   "new": "ourselves contemptible",
+   "why": "stray comma"
+  }
+ ],
+ "uncertain": [
+  {
+   "chapter": "3.II",
+   "where": "RU par 76",
+   "note": "'\"Там всё узнаете\" Но к Липутину' lacks a full stop after the closing quote; likely the site's loss but I did not change it."
+  },
+  {
+   "chapter": "3.III",
+   "where": "RU par 102 (G101)",
+   "note": "'Я на обезьяну мою смеюсь — пояснил' has no comma before the dash; left alone."
+  },
+  {
+   "chapter": "3.III",
+   "where": "RU par 173-174 (G171)",
+   "note": "Russian paragraph split mid-sentence ('Воротимтесь' / 'уж лучше к Ставрогину'); mapped correctly, but it is a source quirk. English has one paragraph."
+  },
+  {
+   "chapter": "3.IV",
+   "where": "EN par 202 (G198)",
+   "note": "'Pyotr Stepanovitch flew into a violent rage.' is its own paragraph in English (EN 203); RU 206 ends with the same sentence. Alignment is correct."
+  }
+ ],
+ "source_notes": "No footnote markers, no mixed Cyrillic/Latin words and no odd characters found in 3.II, 3.III, 3.IV (checked by script and by eye). Recurring scan issue in the Russian: words broken by a stray space ('тот час же', 'ужас но', 'тер петь') and a few hyphens used for dashes. English: a few missing closing quotation marks. All machine groupings in the three chapters are correct; groups that cross paragraph boundaries (e.g. 3.II G19, G58, G73, G75, G78, 3.IV G1, G198) are in fact right because the English paragraphing differs slightly from the Russian.",
+ "coverage": "Read every group of 3.II, 3.III and 3.IV in full in both languages, comparing sentence by sentence; the long monologues and narration paragraphs were read thoroughly but checked mainly for sentence-level omissions, so small word-level softenings may remain unreported."
+}

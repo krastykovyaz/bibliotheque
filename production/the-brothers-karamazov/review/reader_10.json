@@ -1,0 +1,20 @@
+{"splits": [],
+"realign": [
+{"chapter":"6.III","ru_from":20,"ru_to":21,"spans":[["286","287","288","289","290","291","292","293"],["294","295","296","297","298","299","300","301","302","303","304","305","306","307","308","309","310"]],"why":"sentences 292-293 end the hell paragraph (RU 20), not the closing note"},
+{"chapter":"7.I","ru_from":4,"ru_to":5,"spans":[["53","54","55","56","57","58","59","60","61","62","63","64","65","66","67","68","69","70","71","72","73","74","75","76","77","78","79","80","81","82"],["83","84","85","86","87","88","89","90","91","92","93","94","95","96","97","98","99","100","101","102","103","104","105","106","107","108","109","110","111","112","113","114","115","116","117","118","119","120","121","122","123","124","125","126","127","128","129"]],"why":"sentences 83-85 translate the start of RU 5 (Лишь только начало обнаруживаться тление...)"}
+],
+"differences": [
+{"chapter":"6.III","ru_index":19,"kind":"mistranslated","ru":"не оценило его, не возлюбило","en":"prized it and loved it not","note":"Russian: did not prize it; Garnett drops the negation on 'prized'"},
+{"chapter":"6.III","ru_index":0,"kind":"other","ru":"§ д)","en":"§ (e)","note":"heading letters differ throughout (Garnett's lettering is shifted by one)"},
+{"chapter":"6.III","ru_index":5,"kind":"other","ru":"Боже, кто говорит, и в народе грех","en":"Of course, I don't deny that there is sin","note":"free rendering of the opening"},
+{"chapter":"7.I","ru_index":4,"kind":"mistranslated","ru":"в десятых годах нынешнего столетия","en":"seventy years before","note":"Garnett gives an invented figure instead of 'the 1810s'"},
+{"chapter":"7.I","ru_index":5,"kind":"omitted","ru":"монашек от святого Сильвестра","en":"","note":"the Obdorsk visitor's description is dropped"}
+],
+"ru_fixes": [
+{"chapter":"6.III","ru_index":19,"old":"деятель ной любви","new":"деятельной любви"},
+{"chapter":"6.III","ru_index":19,"old":"O таковых","new":"О таковых"}
+],
+"en_fixes": [
+{"chapter":"6.III","sentence":122,"old":"has became","new":"has become"}
+],
+"summary": "Alignment is very good: only two paragraph-boundary errors (end of the hell paragraph in 6.III, and the start of the decomposition paragraph in 7.I). Garnett is faithful and complete in this chunk, with only a few free renderings, one dropped negation and an invented date."}

@@ -1,0 +1,35 @@
+{
+"alignment_fixes":[
+{"chapter":"4.4.I","replace_groups_from_index":2,"replace_groups_to_index":3,"new_groups":[{"ru":[2,3],"en":[2,3]}],"why":"The last sentence of RU[2] (both avoided mention of the future) is rendered at the start of EN[3]; RU[3] continues in EN[3]."}
+],
+"differences":[],
+"ru_fixes":[
+{"chapter":"4.4.VI","old":"расстроива вших ряды","new":"расстроивавших ряды","why":"stray space inside a word"},
+{"chapter":"4.4.VI","old":"вырази лось радостным","new":"выразилось радостным","why":"stray space inside a word"},
+{"chapter":"4.4.VII","old":"— Все замолкли и негромкий","new":"Все замолкли и негромкий","why":"stray dialogue dash before narrative sentence"},
+{"chapter":"4.4.VIII","old":"Tak, только народу","new":"Так, только народу","why":"Latin letters T-a-k in place of Cyrillic"}
+],
+"en_fixes":[
+{"chapter":"4.4.I","old":"deserted by Princes Mary","new":"deserted by Princess Mary","why":"typo"},
+{"chapter":"4.4.V","old":"events then occuring","new":"events then occurring","why":"typo"}
+],
+"ru_source_decisions":[
+{"chapter":"4.4.VIII","ru_par":0,"decision":"ws","note":"WS has the degree sign '18°'; AZ has Cyrillic 'о' as a degree substitute. WS is right."}
+],
+"captions":{
+"4.4.I":{"en":"Natásha and Princess Mary in mourning","ru":"Наташа и княжна Марья в трауре"},
+"4.4.II":{"en":"News of Pétya's death","ru":"Известие о смерти Пети"},
+"4.4.III":{"en":"Natásha revives; friendship with Princess Mary","ru":"Наташа оживает, дружба с княжной Марьей"},
+"4.4.IV":{"en":"Pursuit of the French to Krásnoe","ru":"Преследование французов до Красного"},
+"4.4.V":{"en":"Kutúzov's character and his critics","ru":"Кутузов и его обвинители"},
+"4.4.VI":{"en":"Kutúzov addresses the troops at Dóbroe","ru":"Кутузов говорит с солдатами в Добром"},
+"4.4.VII":{"en":"Regiment camps for the night","ru":"Полк на ночлеге"},
+"4.4.VIII":{"en":"Soldiers talking round the campfire","ru":"Солдатские разговоры у костра"}
+},
+"uncertain":[
+"4.4.IV G14: the Russian footnote marker '[Записка Вильсона]' (Wilson's memorandum) has no counterpart in the English; footnote only, not reported as a difference.",
+"4.4.VIII G49: RU 'Чтό ... чтό ли' carries odd stress marks in the Russian (original print, left)."
+],
+"source_notes":"Chapters are clean overall; Maude follows the Russian closely. Only one source disagreement (4.4.VIII, degree sign), WS kept.",
+"coverage":"All eight chapters (4.4.I to 4.4.VIII) read in full, every group, both languages."
+}

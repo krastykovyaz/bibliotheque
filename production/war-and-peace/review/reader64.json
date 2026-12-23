@@ -1,0 +1,97 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "4.3.XII",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "В депо, в котором было 120 повозок",
+   "en": "Of the artillery baggage train which had consisted of a hundred and twenty wagons",
+   "note": "'депо' here is the cavalry stores/depot (see RU[4]); Maude says artillery baggage train"
+  },
+  {
+   "chapter": "4.3.XVII",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "сначала вице-короля, потом Даву",
+   "en": "first Murat’s (the vice-king’s)",
+   "note": "The viceroy is Eugène de Beauharnais; Murat is not in the Russian"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.3.XI",
+   "old": "Василий Федорович",
+   "new": "Василий Дмитрич",
+   "why": "Denisov's patronymic is Dmitrievich (Maude: Dmítrich)"
+  },
+  {
+   "chapter": "4.3.XIX",
+   "old": "русские военные историки, что Кутузов",
+   "new": "русские военные историки), что Кутузов",
+   "why": "unclosed parenthesis"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "4.3.XIII",
+   "old": "property. ‘And he went on",
+   "new": "property.’ And he went on",
+   "why": "misplaced quote mark"
+  },
+  {
+   "chapter": "4.3.XVIII",
+   "old": "[(2) That it is great.](2)",
+   "new": "[“That it is great.”]",
+   "why": "footnote marker debris; Russian has no bracket here, bracket kept as Maude's gloss"
+  }
+ ],
+ "ru_source_decisions": [],
+ "captions": {
+  "4.3.XI": {
+   "en": "Pétya's death in the raid",
+   "ru": "Гибель Пети в налёте"
+  },
+  "4.3.XII": {
+   "en": "The prisoners' march from Moscow",
+   "ru": "Этап пленных, Пьер в походе"
+  },
+  "4.3.XIII": {
+   "en": "Karatáev's tale of the merchant",
+   "ru": "Рассказ Каратаева о купце"
+  },
+  "4.3.XIV": {
+   "en": "Karatáev is shot on the march",
+   "ru": "Расстрел Каратаева на этапе"
+  },
+  "4.3.XV": {
+   "en": "Pierre's dream and the rescue",
+   "ru": "Сон Пьера и освобождение"
+  },
+  "4.3.XVI": {
+   "en": "The French army melts away",
+   "ru": "Распад французской армии"
+  },
+  "4.3.XVII": {
+   "en": "The retreat as blindman's buff",
+   "ru": "Отступление как игра в жмурки"
+  },
+  "4.3.XVIII": {
+   "en": "Historians and Napoleon's greatness",
+   "ru": "Историки и величие Наполеона"
+  },
+  "4.3.XIX": {
+   "en": "Why Napoleon was not cut off",
+   "ru": "Почему Наполеона не отрезали"
+  }
+ },
+ "uncertain": [
+  "4.3.XVI RU[3]: Berthier's French has 'etaleurs armes' (probably 'et leurs armes') and 'subsistanses'; left as printed, may be Tolstoy's/edition's own."
+ ],
+ "source_notes": [
+  "No RUSSIAN SOURCE DISAGREEMENTS sections in these files. Alignment of all groups looked correct."
+ ],
+ "coverage": "All nine chapters 4.3.XI-4.3.XIX read in full, every group in both languages."
+}

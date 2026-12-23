@@ -1,0 +1,1876 @@
+{
+ "slug": "the-brothers-karamazov",
+ "prefix": "The_Brothers_Karamazov",
+ "lang": "en",
+ "title": "The Brothers Karamazov",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1880,
+ "title_original": "Братья Карамазовы",
+ "publication_note": "first published in «Русский вестник» (The Russian Messenger), January 1879 to November 1880; as a book in 1880",
+ "source_note": "Russian text from ru.wikisource.org («Братья Карамазовы», the text of Dostoevsky’s Complete Works in 30 volumes), compared with az.lib.ru: the author’s foreword, four parts in twelve books, and the epilogue, 96 chapters, unabridged; only markup and footnotes were left out, the wiki’s own marks of edition misprints were resolved and obvious scan errors were corrected (see source_fixes.json). English translation by Constance Garnett (first published 1912), from Project Gutenberg ebook #28054; her nine footnotes are left out and her paragraphing was adapted to the Russian, so that every English paragraph faces its Russian paragraph. Her version is sometimes free or shorter than the original and has no English for the foreword, which was translated here with AI from the Russian; where she left something out, the English is left empty and nothing is added.",
+ "translated_from": "the Russian original (existing English translation by Constance Garnett, 1912; Project Gutenberg #28054)",
+ "translation_credit": {
+  "translator": "Constance Garnett",
+  "year": 1912,
+  "work": "The Brothers Karamazov",
+  "source": "Project Gutenberg ebook #28054",
+  "gutenberg_id": 28054,
+  "url": "https://www.gutenberg.org/ebooks/28054",
+  "status": "public domain (Garnett’s translation published before 1929; the Gutenberg catalogue lists Garnett, Constance, 1861-1946, and marks the work as public domain in the USA)",
+  "year_note": "The Gutenberg file names the translator (Constance Garnett) and the imprint “The Lowell Press, New York” but gives no year; 1912 is the commonly given year of her translation and is not verified from the file itself.",
+  "edits": "typography only (line breaks joined, _italics_ marks dropped, nine footnotes left out of the text, her paragraphs re-cut to the Russian paragraphs, Book VI re-sorted into the Russian chapters); typographical slips of the Gutenberg text corrected (10, see review/applied_log.json); none of her words changed otherwise",
+  "differences": "alignment.json and review/differences_all.json: Garnett is generally faithful; the foreword “From the Author” is missing from her version and was translated with AI, and about 120 smaller differences are listed"
+ },
+ "text_note": "The English text is Constance Garnett’s translation (1912, public domain), cut to the Russian paragraphs. Garnett has no English for Dostoevsky’s foreword, so it was translated with AI from the Russian; in a few places she is free or shorter than the Russian; where she left something out, the English is left empty or short and nothing is added.",
+ "toc_num_mm": 14,
+ "parts": [
+  "0.I",
+  "1.I",
+  "1.II",
+  "1.III",
+  "1.IV",
+  "1.V",
+  "2.I",
+  "2.II",
+  "2.III",
+  "2.IV",
+  "2.V",
+  "2.VI",
+  "2.VII",
+  "2.VIII",
+  "3.I",
+  "3.II",
+  "3.III",
+  "3.IV",
+  "3.V",
+  "3.VI",
+  "3.VII",
+  "3.VIII",
+  "3.IX",
+  "3.X",
+  "3.XI",
+  "4.I",
+  "4.II",
+  "4.III",
+  "4.IV",
+  "4.V",
+  "4.VI",
+  "4.VII",
+  "5.I",
+  "5.II",
+  "5.III",
+  "5.IV",
+  "5.V",
+  "5.VI",
+  "5.VII",
+  "6.I",
+  "6.II",
+  "6.III",
+  "7.I",
+  "7.II",
+  "7.III",
+  "7.IV",
+  "8.I",
+  "8.II",
+  "8.III",
+  "8.IV",
+  "8.V",
+  "8.VI",
+  "8.VII",
+  "8.VIII",
+  "9.I",
+  "9.II",
+  "9.III",
+  "9.IV",
+  "9.V",
+  "9.VI",
+  "9.VII",
+  "9.VIII",
+  "9.IX",
+  "10.I",
+  "10.II",
+  "10.III",
+  "10.IV",
+  "10.V",
+  "10.VI",
+  "10.VII",
+  "11.I",
+  "11.II",
+  "11.III",
+  "11.IV",
+  "11.V",
+  "11.VI",
+  "11.VII",
+  "11.VIII",
+  "11.IX",
+  "11.X",
+  "12.I",
+  "12.II",
+  "12.III",
+  "12.IV",
+  "12.V",
+  "12.VI",
+  "12.VII",
+  "12.VIII",
+  "12.IX",
+  "12.X",
+  "12.XI",
+  "12.XII",
+  "12.XIII",
+  "12.XIV",
+  "E.I",
+  "E.II",
+  "E.III"
+ ],
+ "names": {
+  "0.I": "From the Author",
+  "1.I": "Fyodor Pavlovitch Karamazov",
+  "1.II": "He Gets Rid of his Eldest Son",
+  "1.III": "The Second Marriage and the Second Family",
+  "1.IV": "The Third Son, Alyosha",
+  "1.V": "Elders",
+  "2.I": "They Arrive at the Monastery",
+  "2.II": "The Old Buffoon",
+  "2.III": "Peasant Women Who Have Faith",
+  "2.IV": "A Lady of Little Faith",
+  "2.V": "So Be It! So Be It!",
+  "2.VI": "Why is Such a Man Alive?",
+  "2.VII": "A Young Man Bent on a Career",
+  "2.VIII": "The Scandalous Scene",
+  "3.I": "In the Servants’ Quarters",
+  "3.II": "Lizaveta",
+  "3.III": "Confession of a Passionate Heart: Verse",
+  "3.IV": "Confession of a Passionate Heart: Anecdote",
+  "3.V": "Confession of a Passionate Heart: “Heels Up”",
+  "3.VI": "Smerdyakov",
+  "3.VII": "The Controversy",
+  "3.VIII": "Over the Brandy",
+  "3.IX": "The Sensualists",
+  "3.X": "Both Together",
+  "3.XI": "Another Reputation Ruined",
+  "4.I": "Father Ferapont",
+  "4.II": "At his Father’s",
+  "4.III": "A Meeting with the Schoolboys",
+  "4.IV": "At the Hohlakovs’",
+  "4.V": "A Laceration in the Drawing-Room",
+  "4.VI": "A Laceration in the Cottage",
+  "4.VII": "And in the Open Air",
+  "5.I": "The Engagement",
+  "5.II": "Smerdyakov with a Guitar",
+  "5.III": "The Brothers Make Friends",
+  "5.IV": "Rebellion",
+  "5.V": "The Grand Inquisitor",
+  "5.VI": "For Awhile a Very Obscure One",
+  "5.VII": "“Worth Speaking to a Clever Man”",
+  "6.I": "Father Zossima and his Visitors",
+  "6.II": "The Life of the Elder Zossima",
+  "6.III": "Zossima’s Conversations and Exhortations",
+  "7.I": "The Breath of Corruption",
+  "7.II": "A Critical Moment",
+  "7.III": "An Onion",
+  "7.IV": "Cana of Galilee",
+  "8.I": "Kuzma Samsonov",
+  "8.II": "Lyagavy",
+  "8.III": "Gold-Mines",
+  "8.IV": "In the Dark",
+  "8.V": "A Sudden Resolution",
+  "8.VI": "“I Am Coming, Too!”",
+  "8.VII": "The First and Rightful Lover",
+  "8.VIII": "Delirium",
+  "9.I": "The Beginning of Perhotin’s Official Career",
+  "9.II": "The Alarm",
+  "9.III": "The Sufferings of a Soul, the First Ordeal",
+  "9.IV": "The Second Ordeal",
+  "9.V": "The Third Ordeal",
+  "9.VI": "The Prosecutor Catches Mitya",
+  "9.VII": "Mitya’s Great Secret. Received with Hisses",
+  "9.VIII": "The Evidence of the Witnesses. The Babe",
+  "9.IX": "They Carry Mitya Away",
+  "10.I": "Kolya Krassotkin",
+  "10.II": "Children",
+  "10.III": "The Schoolboy",
+  "10.IV": "The Lost Dog",
+  "10.V": "By Ilusha’s Bedside",
+  "10.VI": "Precocity",
+  "10.VII": "Ilusha",
+  "11.I": "At Grushenka’s",
+  "11.II": "The Injured Foot",
+  "11.III": "A Little Demon",
+  "11.IV": "A Hymn and a Secret",
+  "11.V": "Not You, Not You!",
+  "11.VI": "The First Interview with Smerdyakov",
+  "11.VII": "The Second Visit to Smerdyakov",
+  "11.VIII": "The Third and Last Interview with Smerdyakov",
+  "11.IX": "The Devil. Ivan’s Nightmare",
+  "11.X": "“It Was He Who Said That”",
+  "12.I": "The Fatal Day",
+  "12.II": "Dangerous Witnesses",
+  "12.III": "The Medical Experts and a Pound of Nuts",
+  "12.IV": "Fortune Smiles on Mitya",
+  "12.V": "A Sudden Catastrophe",
+  "12.VI": "The Prosecutor’s Speech: Characters",
+  "12.VII": "An Historical Survey",
+  "12.VIII": "A Treatise on Smerdyakov",
+  "12.IX": "The Galloping Troika",
+  "12.X": "The Speech for the Defense",
+  "12.XI": "There Was No Money. There Was No Robbery",
+  "12.XII": "And There Was No Murder Either",
+  "12.XIII": "A Corrupter of Thought",
+  "12.XIV": "The Peasants Stand Firm",
+  "E.I": "Plans for Mitya’s Escape",
+  "E.II": "For a Moment the Lie Becomes Truth",
+  "E.III": "Ilusha’s Funeral. The Speech at the Stone"
+ },
+ "art": {
+  "1.I": "k01_town_and_house",
+  "2.I": "k01_monastery_arrival",
+  "3.I": "k02_house_and_lodge",
+  "4.I": "k02_hermitage_dawn",
+  "5.I": "k03_tavern_metropolis",
+  "6.I": "k04_zosima_cell_visitors",
+  "7.I": "k04_zosima_coffin",
+  "8.I": "k05_samsonov_house",
+  "9.I": "k06_mokroe_inn_night",
+  "10.I": "k06_snowy_square",
+  "11.I": "k07_cathedral_square",
+  "12.I": "k08_court_opens",
+  "E.I": "k09_katerina_house"
+ },
+ "figures": [
+  {
+   "part": "1.III",
+   "after": 1,
+   "art": "k01_lodge_kitchen",
+   "caption": "Grigory raises the forgotten boys",
+   "caption_ru": "Григорий растит брошенных мальчиков"
+  },
+  {
+   "part": "1.IV",
+   "after": 6,
+   "art": "k01_mothers_grave",
+   "caption": "Alyosha at his mother's grave",
+   "caption_ru": "Алёша у могилы матери"
+  },
+  {
+   "part": "1.V",
+   "after": 3,
+   "art": "k01_elder_cell",
+   "caption": "Alyosha and Elder Zosima",
+   "caption_ru": "Алёша и старец Зосима"
+  },
+  {
+   "part": "2.III",
+   "after": 1,
+   "art": "k01_gallery_women",
+   "caption": "The elder blesses the people",
+   "caption_ru": "Старец благословляет народ"
+  },
+  {
+   "part": "2.V",
+   "after": 1,
+   "art": "k01_cell_gathering",
+   "caption": "The meeting in the cell",
+   "caption_ru": "Свидание в келье"
+  },
+  {
+   "part": "2.VI",
+   "after": 1,
+   "art": "k01_dmitri_enters",
+   "caption": "Dmitri enters the cell",
+   "caption_ru": "Дмитрий входит в келью"
+  },
+  {
+   "part": "2.VII",
+   "after": 18,
+   "art": "k01_pine_wood_walk",
+   "caption": "Alyosha and Rakitin in the pines",
+   "caption_ru": "Алёша и Ракитин в сосняке"
+  },
+  {
+   "part": "3.III",
+   "after": 4,
+   "art": "k02_fence_lane",
+   "caption": "Dmitri over the fence",
+   "caption_ru": "Митя за плетнём"
+  },
+  {
+   "part": "3.V",
+   "after": 1,
+   "art": "k02_arbor",
+   "caption": "In the arbor",
+   "caption_ru": "В беседке"
+  },
+  {
+   "part": "3.IX",
+   "after": 1,
+   "art": "k02_dmitri_bursts_in",
+   "caption": "Dmitri bursts in",
+   "caption_ru": "Митя врывается"
+  },
+  {
+   "part": "3.X",
+   "after": 29,
+   "art": "k02_two_women",
+   "caption": "Two rivals meet",
+   "caption_ru": "Две соперницы"
+  },
+  {
+   "part": "4.III",
+   "after": 1,
+   "art": "k02_boys_and_stones",
+   "caption": "The boys and the stones",
+   "caption_ru": "Мальчики и камни"
+  },
+  {
+   "part": "4.V",
+   "after": 1,
+   "art": "k03_drawing_room",
+   "caption": "In the drawing-room",
+   "caption_ru": "В гостиной"
+  },
+  {
+   "part": "4.VI",
+   "after": 7,
+   "art": "k03_snegiryov_cottage",
+   "caption": "The captain's cottage",
+   "caption_ru": "В избе штабс-капитана"
+  },
+  {
+   "part": "4.VII",
+   "after": 1,
+   "art": "k03_fresh_air",
+   "caption": "In the open air",
+   "caption_ru": "На свежем воздухе"
+  },
+  {
+   "part": "5.IV",
+   "after": 1,
+   "art": "k03_brothers_table",
+   "caption": "Ivan confides in Alyosha",
+   "caption_ru": "Иван исповедуется Алёше"
+  },
+  {
+   "part": "5.V",
+   "after": 9,
+   "art": "k03_seville_square",
+   "caption": "Christ in Seville",
+   "caption_ru": "Христос в Севилье"
+  },
+  {
+   "part": "5.V",
+   "after": 19,
+   "art": "k03_grand_inquisitor",
+   "caption": "The Grand Inquisitor",
+   "caption_ru": "Великий инквизитор"
+  },
+  {
+   "part": "5.VI",
+   "after": 1,
+   "art": "k04_ivan_gate_smerdyakov",
+   "caption": "Ivan and Smerdyakov at the gate",
+   "caption_ru": "Иван и Смердяков у ворот"
+  },
+  {
+   "part": "6.II",
+   "after": 3,
+   "art": "k04_duel_dawn",
+   "caption": "The duel at dawn",
+   "caption_ru": "Поединок на рассвете"
+  },
+  {
+   "part": "6.II",
+   "after": 17,
+   "art": "k04_night_visitor",
+   "caption": "The mysterious visitor",
+   "caption_ru": "Таинственный посетитель"
+  },
+  {
+   "part": "7.I",
+   "after": 7,
+   "art": "k04_ferapont_cell",
+   "caption": "Father Ferapont at the cell",
+   "caption_ru": "Отец Ферапонт у кельи"
+  },
+  {
+   "part": "7.III",
+   "after": 1,
+   "art": "k05_morozova_house_dusk",
+   "caption": "Grushenka's house at dusk",
+   "caption_ru": "Дом Грушеньки в сумерках"
+  },
+  {
+   "part": "7.III",
+   "after": 65,
+   "art": "k05_onion_champagne",
+   "caption": "The tale of the onion",
+   "caption_ru": "Сказка о луковке"
+  },
+  {
+   "part": "7.IV",
+   "after": 1,
+   "art": "k05_cana_cell",
+   "caption": "Cana of Galilee",
+   "caption_ru": "Кана Галилейская"
+  },
+  {
+   "part": "8.II",
+   "after": 18,
+   "art": "k05_lyagavy_hut",
+   "caption": "The drunken buyer of the grove",
+   "caption_ru": "Пьяный покупатель рощи"
+  },
+  {
+   "part": "8.IV",
+   "after": 2,
+   "art": "k05_dark_garden_window",
+   "caption": "The lit window in the garden",
+   "caption_ru": "Освещённое окно в саду"
+  },
+  {
+   "part": "8.VI",
+   "after": 1,
+   "art": "k05_troika_night",
+   "caption": "The troika to Mokroe",
+   "caption_ru": "Тройка в Мокрое"
+  },
+  {
+   "part": "8.VII",
+   "after": 15,
+   "art": "k05_mokroe_room",
+   "caption": "Mitya enters the room",
+   "caption_ru": "Митя входит в комнату"
+  },
+  {
+   "part": "8.VIII",
+   "after": 1,
+   "art": "k06_mokroe_feast",
+   "caption": "The feast at Mokroe",
+   "caption_ru": "Пир в Мокром"
+  },
+  {
+   "part": "9.II",
+   "after": 3,
+   "art": "k06_garden_lit_window",
+   "caption": "The lit window in the garden",
+   "caption_ru": "Освещённое окно в саду"
+  },
+  {
+   "part": "9.IV",
+   "after": 16,
+   "art": "k06_interrogation",
+   "caption": "The interrogation",
+   "caption_ru": "Допрос"
+  },
+  {
+   "part": "9.V",
+   "after": 95,
+   "art": "k06_night_troika",
+   "caption": "The troika in the night",
+   "caption_ru": "Тройка в ночи"
+  },
+  {
+   "part": "9.VIII",
+   "after": 46,
+   "art": "k06_baby_dream",
+   "caption": "The dream of the babe",
+   "caption_ru": "Сон про дитё"
+  },
+  {
+   "part": "10.III",
+   "after": 1,
+   "art": "k07_market_frost",
+   "caption": "Kolya crosses the market square",
+   "caption_ru": "Коля идёт по рыночной площади"
+  },
+  {
+   "part": "10.V",
+   "after": 1,
+   "art": "k07_ilyusha_room",
+   "caption": "Ilyusha and the boys",
+   "caption_ru": "Илюша и мальчики"
+  },
+  {
+   "part": "10.V",
+   "after": 48,
+   "art": "k07_perezvon_trick",
+   "caption": "Perezvon shows his trick",
+   "caption_ru": "Фокус Перезвона"
+  },
+  {
+   "part": "11.II",
+   "after": 1,
+   "art": "k07_khokhlakov_foot",
+   "caption": "Madame Khokhlakov's confidences",
+   "caption_ru": "Откровенность госпожи Хохлаковой"
+  },
+  {
+   "part": "11.III",
+   "after": 1,
+   "art": "k07_lise_chair",
+   "caption": "Lise and Alyosha",
+   "caption_ru": "Лиза и Алёша"
+  },
+  {
+   "part": "11.IV",
+   "after": 56,
+   "art": "k07_prison_cell",
+   "caption": "Mitya and Alyosha in prison",
+   "caption_ru": "Митя и Алёша в тюрьме"
+  },
+  {
+   "part": "11.VI",
+   "after": 1,
+   "art": "k07_smerdyakov_lodge",
+   "caption": "Ivan and Smerdyakov in the lodge",
+   "caption_ru": "Иван и Смердяков во флигеле"
+  },
+  {
+   "part": "11.VII",
+   "after": 1,
+   "art": "k08_smerdyakov_izba",
+   "caption": "Ivan visits Smerdyakov",
+   "caption_ru": "Иван у Смердякова"
+  },
+  {
+   "part": "11.VIII",
+   "after": 56,
+   "art": "k08_notes_on_table",
+   "caption": "The packets of banknotes",
+   "caption_ru": "Пачки кредиток"
+  },
+  {
+   "part": "11.IX",
+   "after": 22,
+   "art": "k08_ivan_devil",
+   "caption": "Ivan and his visitor",
+   "caption_ru": "Иван и его гость"
+  },
+  {
+   "part": "12.II",
+   "after": 30,
+   "art": "k08_grigory_witness",
+   "caption": "Grigory on the witness stand",
+   "caption_ru": "Григорий свидетелем"
+  },
+  {
+   "part": "12.IV",
+   "after": 30,
+   "art": "k08_katerina_testifies",
+   "caption": "Katerina Ivanovna testifies",
+   "caption_ru": "Показания Катерины Ивановны"
+  },
+  {
+   "part": "12.V",
+   "after": 14,
+   "art": "k08_ivan_in_court",
+   "caption": "Ivan in the witness box",
+   "caption_ru": "Иван на суде"
+  },
+  {
+   "part": "12.VI",
+   "after": 1,
+   "art": "k09_prosecutor_speech",
+   "caption": "The prosecutor's speech",
+   "caption_ru": "Речь прокурора"
+  },
+  {
+   "part": "12.IX",
+   "after": 1,
+   "art": "k09_troika",
+   "caption": "The troika at sunset",
+   "caption_ru": "Тройка на закате"
+  },
+  {
+   "part": "12.XII",
+   "after": 2,
+   "art": "k09_garden_night",
+   "caption": "The open gate in the garden",
+   "caption_ru": "Открытая калитка в саду"
+  },
+  {
+   "part": "E.II",
+   "after": 1,
+   "art": "k09_hospital_ward",
+   "caption": "Mitya in the hospital",
+   "caption_ru": "Митя в больнице"
+  },
+  {
+   "part": "E.III",
+   "after": 44,
+   "art": "k09_ilyusha_stone",
+   "caption": "At Ilyusha's stone",
+   "caption_ru": "У Илюшиного камня"
+  }
+ ],
+ "art_alt": {
+  "k01_town_and_house": "Book I, The History of a Family. The small provincial town on its river with the cathedral, and the Karamazov house behind a wooden fence in the late afternoon.",
+  "k01_lodge_kitchen": "Old Grigory and Marfa in the lodge kitchen at night, a stove glowing, with two small boys at the table under a lamp.",
+  "k01_mothers_grave": "Young Alyosha stands bareheaded by his mother's grave among crosses and golden birches near the monastery wall.",
+  "k01_elder_cell": "In the elder's cell, Alyosha stands before the seated Zosima beside a window, with icons and a red lamp on the wall.",
+  "k01_monastery_arrival": "Book II, An Unfortunate Gathering. Two carriages stand outside the monastery wall on a bright August day as Miusov, Fyodor Pavlovitch and Ivan walk toward the gate.",
+  "k01_gallery_women": "Peasant women crowd below a wooden gallery in the hermitage wall while Zosima blesses them and a lady with her daughter waits above.",
+  "k01_cell_gathering": "The guests sit in the elder's cell around Zosima, Miusov, Ivan, Fyodor Pavlovitch and Father Paissy, in warm light from the window.",
+  "k01_dmitri_enters": "Dmitri Fyodorovitch strides in through the sunlit doorway of the elder's cell while the others turn to look.",
+  "k01_pine_wood_walk": "Alyosha and the seminarian Rakitin talk as they walk on a path through the pine wood of the hermitage at sunset.",
+  "k02_house_and_lodge": "Book III, The Sensualists. The old grey Karamazov house with a mezzanine and red roof, the lodge, the garden and the bath-house at the back, old Grigory at the gate.",
+  "k02_fence_lane": "Alyosha in a back lane looks up as his brother Dmitri, standing behind a wattle fence in a neighbour's garden, beckons to him.",
+  "k02_arbor": "In the old garden arbor Dmitri and Alyosha sit facing each other across a table with a bottle of brandy and talk.",
+  "k02_dmitri_bursts_in": "Dmitri appears in the doorway of the room with raised hands while Grigory, Smerdyakov, Ivan and Alyosha struggle to keep him from his father.",
+  "k02_two_women": "In Katerina Ivanovna's drawing room proud Katerina stands facing Grushenka, who has just come in through the portiere; Alyosha sits by.",
+  "k02_hermitage_dawn": "Book IV, Lacerations. At dawn in the hermitage the elder's cell shows a lit window among the pines; Alyosha sets off along the path while Father Ferapont stands at his door.",
+  "k02_boys_and_stones": "By a ditch on the road a gang of schoolboys throws stones at a lone small boy while Alyosha steps between them with raised hand.",
+  "k03_drawing_room": "In Madame Khokhlakov's drawing room the proud Katerina Ivanovna turns to Alyosha, while Ivan stands ready to go and Madame Khokhlakov sits on the sofa.",
+  "k03_snegiryov_cottage": "In a poor cottage with a huge stove and rags on a line, the ragged Captain Snegiryov bows to Alyosha at the door, while the sick boy lies in his corner.",
+  "k03_fresh_air": "By an old fence in the evening light the captain, hat in hand, stands with Alyosha; two crumpled banknotes lie on the sand near the great stone.",
+  "k03_tavern_metropolis": "Book V, Pro and Contra. In the tavern called the Metropolis, behind a screen by the window, Ivan and Alyosha sit over tea at dusk beneath an icon lamp.",
+  "k03_brothers_table": "Ivan and Alyosha face each other across a tavern table by a dusk window, a candle and teacups between them, as Ivan makes his confession.",
+  "k03_seville_square": "In the hot square of Seville before the cathedral the people kneel round the silent Christ in his plain robe, while a far-off pyre smokes beyond the rooftops.",
+  "k03_grand_inquisitor": "In a stone cell lit by a lamp the old Grand Inquisitor in his red robe speaks to the silent Christ, who stands before him in a plain robe.",
+  "k04_ivan_gate_smerdyakov": "At dusk Ivan walks home to the wooden gate where the footman Smerdyakov sits on a bench, a lit window in the house beyond.",
+  "k04_zosima_cell_visitors": "Book VI, The Russian Monk. In his sunlit cell the frail elder Zosima sits in an armchair among monks and visitors while Alyosha bows before him.",
+  "k04_duel_dawn": "At misty dawn in a birch grove two officers face each other at the duel, the seconds standing aside.",
+  "k04_night_visitor": "By a lamp at night the young officer and the mysterious visitor sit at a table with a closed Gospel between them.",
+  "k04_zosima_coffin": "Book VII, Alyosha. At night in the cell the elder's coffin lies on trestles among candles, with Father Paissy and the monks keeping vigil.",
+  "k04_ferapont_cell": "At sunset the gaunt Father Ferapont crosses the air before the lit door of the cell while monks and Father Paissy watch.",
+  "k05_morozova_house_dusk": "At dusk Alyosha and Rakitin walk to the gate of the old stone house of the widow Morozova, with Grushenka's wooden lodge lit in the yard.",
+  "k05_onion_champagne": "In Grushenka's room Alyosha and Grushenka sit at a table with candles and champagne while Rakitin stands by, listening to the tale of the onion.",
+  "k05_cana_cell": "By candlelight in the cell Father Paissy reads the Gospel of Cana over the coffin, while Alyosha stands bowed near it, the night window open.",
+  "k05_samsonov_house": "Book VIII, Mitya. In an autumn dusk Mitya hurries along the street to the high gate of old Samsonov's big house, with the cathedral and a peasant cart behind him.",
+  "k05_lyagavy_hut": "In the sunny morning in a peasant hut Mitya stands pleading before a curly-haired drunken peasant with a samovar and a bottle on the table.",
+  "k05_dark_garden_window": "In the dark garden the old man's window glows; a guelder-rose bush with red berries and a fence stand in front, and a small shadow waits behind the bush.",
+  "k05_troika_night": "Under the moon a troika gallops on the night road to Mokroe, Mitya in the cart behind the driver, dark pines at the roadside.",
+  "k05_mokroe_room": "In the inn at Mokroe Mitya stands at the card table among Grushenka, Kalganov and the two Polish gentlemen, candles burning, rain on the window.",
+  "k06_mokroe_feast": "A feast in the inn at Mokroe: Grushenka raises a glass, Mitya beside her, Kalganov, old Maximov, two Poles and a chorus of peasant girls.",
+  "k06_mokroe_inn_night": "Book IX, The Preliminary Investigation. The Mokroe inn on a rainy night: lit windows, a steaming troika in the yard, the innkeeper with a lantern on the porch and Mitya below.",
+  "k06_garden_lit_window": "The dark garden at night: the open wicket in the fence, the one lit window of the house, the lodge with a candle and a brass pestle on the path.",
+  "k06_interrogation": "Night interrogation in a room at Mokroe: the prosecutor, the examining magistrate and the police chief behind a green table with candles, Mitya on a chair.",
+  "k06_night_troika": "A troika racing along a dark steppe road at night, a lantern on the cart, the driver and Mitya, who sits with his head bowed.",
+  "k06_baby_dream": "Mitya's dream: a cart on a bleak road past burnt-out huts and thin women, one of whom holds a crying baby with bare arms.",
+  "k06_snowy_square": "Book X, The Boys. The market square of the town in early November, frozen and swept by dry snow, the Plotnikov shop, a church and a group of schoolboys in the foreground.",
+  "k07_market_frost": "Two schoolboys, Kolya and Smurov, cross the frosty market square past stalls, market women and a peasant cart.",
+  "k07_ilyusha_room": "In the poor room of the Snegiryovs the sick Ilyusha lies in bed under the icons, with the visiting schoolboys and Alyosha around.",
+  "k07_perezvon_trick": "Kolya's dog Perezvon stands still with a piece of meat on its nose while Ilyusha watches from his bed and the captain and Alyosha look on.",
+  "k07_cathedral_square": "Book XI, Ivan. Alyosha crosses the cathedral square on a grey November morning towards the wooden house of the widow Morozov.",
+  "k07_khokhlakov_foot": "Madame Khokhlakov, her bandaged foot raised on a stool, pours out her worries to Alyosha in her pink drawing-room.",
+  "k07_lise_chair": "Lise sits in her wheeled invalid chair and speaks earnestly to Alyosha in her bright room.",
+  "k07_prison_cell": "Dmitri and Alyosha embrace in a dim prison cell lit by one lamp, with a barred window and a narrow iron bed.",
+  "k07_smerdyakov_lodge": "Ivan stands before the sick Smerdyakov in the dim lodge, lit by a single lamp.",
+  "k08_smerdyakov_izba": "In a clean whitewashed room by a tiled stove, Ivan in an unbuttoned overcoat stands before Smerdyakov, who sits at the table under a lamp.",
+  "k08_notes_on_table": "By lamplight Ivan and Smerdyakov face each other across a table on which lie the packets of banknotes.",
+  "k08_ivan_devil": "At night Ivan stands pale beside a lamp and a glass of tea while a shabby gentleman sits quietly on the sofa, half unreal.",
+  "k08_court_opens": "Book XII, A Judicial Error. The crowded district court-room on the morning of the trial: judges on the dais, the jury on benches, Mitya between guards, lawyers at their desks, a packed public.",
+  "k08_grigory_witness": "Old Grigory stands at the witness stand while the tall defence lawyer questions him before the judges and the jury.",
+  "k08_katerina_testifies": "Katerina Ivanovna in black stands before the court to give her evidence while Mitya watches from the dock.",
+  "k08_ivan_in_court": "Ivan, feverish and pale, raises a packet of banknotes in the court-room while the public and Mitya stare.",
+  "k09_prosecutor_speech": "In the crowded court-room the thin prosecutor speaks from his lectern before the judges and the jury; Mitya sits in the dock.",
+  "k09_troika": "A troika gallops along a dusty road towards the sunset, a driver and Mitya in the cart behind.",
+  "k09_garden_night": "Night in the garden: the open gate in the fence, old Grigory with a lantern, one lit window in the house and a brass pestle on the path.",
+  "k09_katerina_house": "Epilogue. A frosty early morning: Alyosha walks up to Katerina Ivanovna's house, where the doctor's carriage waits at the gate.",
+  "k09_hospital_ward": "In the bare hospital ward Mitya in a grey gown sits on his iron cot and Alyosha sits on a stool facing him, cold light from the barred window.",
+  "k09_ilyusha_stone": "On a cold sunny morning Alyosha stands before the great stone with flowers on it, the schoolboys gathered round him in a half circle."
+ },
+ "focus": {
+  "k01_town_and_house": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.28,
+    0.72
+   ],
+   [
+    0.75,
+    0.42
+   ]
+  ],
+  "k01_lodge_kitchen": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.55,
+    0.6
+   ]
+  ],
+  "k01_mothers_grave": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.68,
+    0.9
+   ],
+   [
+    0.5,
+    0.85
+   ]
+  ],
+  "k01_elder_cell": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.55,
+    0.85
+   ]
+  ],
+  "k01_monastery_arrival": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.55,
+    0.9
+   ],
+   [
+    0.5,
+    0.4
+   ]
+  ],
+  "k01_gallery_women": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.25,
+    0.78
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "k01_cell_gathering": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "k01_dmitri_enters": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ]
+  ],
+  "k01_pine_wood_walk": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.43,
+    0.85
+   ],
+   [
+    0.63,
+    0.85
+   ]
+  ],
+  "k02_house_and_lodge": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.7,
+    0.6
+   ]
+  ],
+  "k02_fence_lane": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.28,
+    0.75
+   ],
+   [
+    0.58,
+    0.5
+   ]
+  ],
+  "k02_arbor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.82,
+    0.65
+   ]
+  ],
+  "k02_dmitri_bursts_in": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.85,
+    0.55
+   ],
+   [
+    0.3,
+    0.6
+   ]
+  ],
+  "k02_two_women": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.7
+   ],
+   [
+    0.75,
+    0.7
+   ]
+  ],
+  "k02_hermitage_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.62
+   ],
+   [
+    0.55,
+    0.8
+   ]
+  ],
+  "k02_boys_and_stones": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.72,
+    0.75
+   ]
+  ],
+  "k03_drawing_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ]
+  ],
+  "k03_snegiryov_cottage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.52,
+    0.7
+   ],
+   [
+    0.8,
+    0.75
+   ]
+  ],
+  "k03_fresh_air": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.4,
+    0.75
+   ]
+  ],
+  "k03_tavern_metropolis": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.32,
+    0.6
+   ],
+   [
+    0.68,
+    0.6
+   ]
+  ],
+  "k03_brothers_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.26,
+    0.55
+   ],
+   [
+    0.74,
+    0.55
+   ]
+  ],
+  "k03_seville_square": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.45,
+    0.75
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "k03_grand_inquisitor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "k04_ivan_gate_smerdyakov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.78
+   ],
+   [
+    0.42,
+    0.7
+   ]
+  ],
+  "k04_zosima_cell_visitors": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.53,
+    0.75
+   ],
+   [
+    0.35,
+    0.8
+   ]
+  ],
+  "k04_duel_dawn": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.85
+   ],
+   [
+    0.7,
+    0.85
+   ]
+  ],
+  "k04_night_visitor": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.7,
+    0.85
+   ]
+  ],
+  "k04_zosima_coffin": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.27,
+    0.8
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "k04_ferapont_cell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.85
+   ],
+   [
+    0.56,
+    0.5
+   ]
+  ],
+  "k05_morozova_house_dusk": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.84,
+    0.6
+   ],
+   [
+    0.38,
+    0.88
+   ]
+  ],
+  "k05_onion_champagne": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.28,
+    0.78
+   ],
+   [
+    0.74,
+    0.78
+   ]
+  ],
+  "k05_cana_cell": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.4,
+    0.78
+   ],
+   [
+    0.74,
+    0.5
+   ]
+  ],
+  "k05_samsonov_house": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.64,
+    0.8
+   ],
+   [
+    0.4,
+    0.58
+   ]
+  ],
+  "k05_lyagavy_hut": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.74,
+    0.68
+   ],
+   [
+    0.26,
+    0.72
+   ]
+  ],
+  "k05_dark_garden_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.74,
+    0.48
+   ],
+   [
+    0.52,
+    0.75
+   ]
+  ],
+  "k05_troika_night": [
+   [
+    0.62,
+    0.78
+   ],
+   [
+    0.84,
+    0.84
+   ],
+   [
+    0.5,
+    0.8
+   ]
+  ],
+  "k05_mokroe_room": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.78,
+    0.75
+   ]
+  ],
+  "k06_mokroe_feast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.35
+   ],
+   [
+    0.55,
+    0.62
+   ]
+  ],
+  "k06_mokroe_inn_night": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.45,
+    0.75
+   ],
+   [
+    0.7,
+    0.8
+   ]
+  ],
+  "k06_garden_lit_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.78,
+    0.28
+   ],
+   [
+    0.15,
+    0.45
+   ]
+  ],
+  "k06_interrogation": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.3,
+    0.55
+   ]
+  ],
+  "k06_night_troika": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.7,
+    0.62
+   ]
+  ],
+  "k06_baby_dream": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.72,
+    0.82
+   ],
+   [
+    0.14,
+    0.9
+   ]
+  ],
+  "k06_snowy_square": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.85
+   ],
+   [
+    0.8,
+    0.85
+   ]
+  ],
+  "k07_market_frost": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.38,
+    0.78
+   ],
+   [
+    0.72,
+    0.68
+   ]
+  ],
+  "k07_ilyusha_room": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.62
+   ],
+   [
+    0.58,
+    0.85
+   ]
+  ],
+  "k07_perezvon_trick": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.42,
+    0.82
+   ],
+   [
+    0.12,
+    0.6
+   ]
+  ],
+  "k07_cathedral_square": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.49,
+    0.88
+   ],
+   [
+    0.72,
+    0.45
+   ]
+  ],
+  "k07_khokhlakov_foot": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.28,
+    0.85
+   ],
+   [
+    0.53,
+    0.9
+   ]
+  ],
+  "k07_lise_chair": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.36,
+    0.88
+   ],
+   [
+    0.54,
+    0.9
+   ]
+  ],
+  "k07_prison_cell": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.47,
+    0.88
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "k07_smerdyakov_lodge": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.4,
+    0.9
+   ],
+   [
+    0.74,
+    0.9
+   ]
+  ],
+  "k08_smerdyakov_izba": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.69,
+    0.55
+   ]
+  ],
+  "k08_notes_on_table": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.28,
+    0.5
+   ],
+   [
+    0.72,
+    0.5
+   ]
+  ],
+  "k08_ivan_devil": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.27,
+    0.6
+   ],
+   [
+    0.74,
+    0.62
+   ]
+  ],
+  "k08_court_opens": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.8,
+    0.8
+   ]
+  ],
+  "k08_grigory_witness": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.27,
+    0.78
+   ],
+   [
+    0.64,
+    0.72
+   ]
+  ],
+  "k08_katerina_testifies": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.66,
+    0.85
+   ]
+  ],
+  "k08_ivan_in_court": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.45
+   ],
+   [
+    0.74,
+    0.8
+   ]
+  ],
+  "k09_prosecutor_speech": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.32,
+    0.7
+   ],
+   [
+    0.82,
+    0.62
+   ]
+  ],
+  "k09_troika": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.6,
+    0.85
+   ],
+   [
+    0.3,
+    0.55
+   ]
+  ],
+  "k09_garden_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.85
+   ],
+   [
+    0.8,
+    0.4
+   ]
+  ],
+  "k09_katerina_house": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.35,
+    0.85
+   ],
+   [
+    0.7,
+    0.85
+   ]
+  ],
+  "k09_hospital_ward": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.62,
+    0.75
+   ]
+  ],
+  "k09_ilyusha_stone": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.85
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ]
+ },
+ "fx": {
+  "k01_lodge_kitchen": "flicker",
+  "k01_mothers_grave": "leaves",
+  "k01_elder_cell": "flicker",
+  "k02_dmitri_bursts_in": "flicker",
+  "k03_tavern_metropolis": "flicker",
+  "k03_brothers_table": "flicker",
+  "k03_grand_inquisitor": "flicker",
+  "k04_night_visitor": "flicker",
+  "k04_zosima_coffin": "flicker",
+  "k05_onion_champagne": "flicker",
+  "k05_cana_cell": "flicker",
+  "k05_samsonov_house": "leaves",
+  "k05_mokroe_room": "flicker",
+  "k06_mokroe_feast": "flicker",
+  "k06_mokroe_inn_night": "rain",
+  "k06_interrogation": "flicker",
+  "k06_night_troika": "rain",
+  "k06_snowy_square": "snow",
+  "k07_market_frost": "snow",
+  "k07_cathedral_square": "snow",
+  "k07_prison_cell": "flicker",
+  "k07_smerdyakov_lodge": "flicker",
+  "k08_notes_on_table": "flicker",
+  "k08_ivan_devil": "flicker"
+ },
+ "glossary": [
+  [
+   "Names and patronymics",
+   "Russians address one another by first name and patronymic: Alexey Fyodorovitch is Alexey, son of Fyodor, and Fyodor Pavlovitch is Fyodor, son of Pavel. Intimates use diminutives: Alyosha (Alexey), Mitya or Mitenka (Dmitri), Vanya (Ivan), Grushenka (Agrafena Alexandrovna), Katya (Katerina Ivanovna), Lise (Elizaveta). Garnett’s spellings are kept: Pavlovitch, Dmitri Fyodorovitch, Zossima, Smerdyakov."
+  ],
+  [
+   "Elder (starets)",
+   "In Russian monasteries a starets was a venerated monk, a spiritual guide to whom both monks and laymen came for counsel and confession; Father Zossima is such an elder, and his cell is in the hermitage beside the monastery."
+  ],
+  [
+   "Hermitage and monastery",
+   "The hermitage (skete) was a quieter, stricter settlement of monks within the monastery grounds, where the elder lived apart; guests were received in the guest-house and the Father Superior’s rooms."
+  ],
+  [
+   "Rouble, kopeck, verst",
+   "The rouble was divided into a hundred kopecks; three thousand roubles, the sum at the heart of the plot, was a considerable fortune for a young officer or a clerk. A verst is about two thirds of a mile (1.07 km)."
+  ],
+  [
+   "Ranks and titles",
+   "The Table of Ranks gave every official or officer a numbered rank (staff-captain, collegiate assessor, councillor of state); forms of address follow rank. A “marshal of the nobility” was an elected provincial noble official."
+  ],
+  [
+   "Fasts and saints’ days",
+   "The Orthodox Church has long fasts (the Lenten fast before Easter, the Assumption fast) and many saints’ days; Zossima’s funeral, the “odour of corruption” and Ferapont’s fast all turn on these customs."
+  ],
+  [
+   "Klikushi",
+   "“Shriekers”: peasant women, often thought possessed, who cried out in church, in the presence of holy things; the elder lays his stole on them at the monastery gate."
+  ],
+  [
+   "Schiller",
+   "In Book III, Mitya recites lines of Schiller (the “Hymn to Joy” and the Ceres and Proserpine verses of “The Eleusinian Festival”) in Russian versions; Schiller’s ode to joy and brotherhood is the background of Mitya’s “confession of a passionate heart”."
+  ],
+  [
+   "Pro and Contra; the Grand Inquisitor",
+   "Book V is headed “Pro and Contra”, the case for and against God and the world as it is; Ivan tells Alyosha his “poem” of the Grand Inquisitor, set in sixteenth-century Seville, in which Christ returns and is arrested by the aged cardinal."
+  ],
+  [
+   "Pestle; troika",
+   "A troika is a sleigh or carriage drawn by three horses abreast, the fastest road transport; Mitya’s mad drive to Mokroe and the final image of the prosecutor’s speech use it. The pestle is the brass pestle that Mitya takes from Fenya’s kitchen."
+  ],
+  [
+   "The jury trial",
+   "Russian trial by jury, introduced in the judicial reform of 1864, with an examining magistrate and a prosecutor, a defence counsel (here brought from Petersburg), and a jury of local townsmen and peasants, is the setting of Book XII."
+  ]
+ ],
+ "books": [
+  {
+   "book": "1",
+   "part": 1,
+   "en": "The History of a Family",
+   "ru": "История одной семейки"
+  },
+  {
+   "book": "2",
+   "part": 1,
+   "en": "An Unfortunate Gathering",
+   "ru": "Неуместное собрание"
+  },
+  {
+   "book": "3",
+   "part": 1,
+   "en": "The Sensualists",
+   "ru": "Сладострастники"
+  },
+  {
+   "book": "4",
+   "part": 2,
+   "en": "Lacerations",
+   "ru": "Надрывы"
+  },
+  {
+   "book": "5",
+   "part": 2,
+   "en": "Pro and Contra",
+   "ru": "Pro и contra"
+  },
+  {
+   "book": "6",
+   "part": 2,
+   "en": "The Russian Monk",
+   "ru": "Русский инок"
+  },
+  {
+   "book": "7",
+   "part": 2,
+   "en": "Alyosha",
+   "ru": "Алеша"
+  },
+  {
+   "book": "8",
+   "part": 3,
+   "en": "Mitya",
+   "ru": "Митя"
+  },
+  {
+   "book": "9",
+   "part": 3,
+   "en": "The Preliminary Investigation",
+   "ru": "Предварительное следствие"
+  },
+  {
+   "book": "10",
+   "part": 4,
+   "en": "The Boys",
+   "ru": "Мальчики"
+  },
+  {
+   "book": "11",
+   "part": 4,
+   "en": "Ivan",
+   "ru": "Брат Иван Фёдорович"
+  },
+  {
+   "book": "12",
+   "part": 4,
+   "en": "A Judicial Error",
+   "ru": "Судебная ошибка"
+  }
+ ],
+ "thumb_art": "k01_town_and_house",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVEL<br>IN TWELVE BOOKS",
+ "cover_bg": [
+  "#10162a",
+  "#1a1620"
+ ],
+ "summary": "Three brothers, a wicked old father, an elder in a monastery, a quarrel over money and a woman, and a murder: Dostoevsky’s last and greatest novel, with Ivan’s Grand Inquisitor, Zossima’s teaching and the trial of Mitya.",
+ "site_description": "“Alexey Fyodorovitch Karamazov was the third son of Fyodor Pavlovitch Karamazov, a land owner well known in our district in his own day.” In a small Russian town an old buffoon and sensualist, Fyodor Pavlovitch, is murdered thirteen years after the story begins; around him stand his three sons: the passionate officer Dmitri, the intellectual Ivan, the novice Alyosha, and the servant Smerdyakov, who may be a fourth. Dostoevsky’s last novel (1879–1880) carries the story through the monastery and the elder Zossima, Ivan’s “Rebellion” and the Grand Inquisitor, the inn at Mokroe and the great trial. Complete: the foreword, four parts in twelve books and the epilogue, 96 chapters, in Constance Garnett’s English translation (1912), paragraph by paragraph beside the Russian original, with illustrations.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "The Brothers Karamazov",
+  "Grand Inquisitor",
+  "Alyosha",
+  "Dmitri Karamazov",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "public domain",
+  "English translation",
+  "Constance Garnett"
+ ],
+ "hashtags": "#Dostoevsky #TheBrothersKaramazov #classicliterature #russianliterature #publicdomain #novel",
+ "ru": {
+  "title": "Братья Карамазовы",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "0.I": "От автора",
+   "1.I": "Фёдор Павлович Карамазов",
+   "1.II": "Первого сына спровадил",
+   "1.III": "Второй брак и вторые дети",
+   "1.IV": "Третий сын Алёша",
+   "1.V": "Старцы",
+   "2.I": "Приехали в монастырь",
+   "2.II": "Старый шут",
+   "2.III": "Верующие бабы",
+   "2.IV": "Маловерная дама",
+   "2.V": "Бу́ди, бу́ди!",
+   "2.VI": "Зачем живет такой человек!",
+   "2.VII": "Семинарист-карьерист",
+   "2.VIII": "Скандал",
+   "3.I": "В лакейской",
+   "3.II": "Лизавета смердящая",
+   "3.III": "Исповедь горячего сердца. В стихах",
+   "3.IV": "Исповедь горячего сердца. В анекдотах",
+   "3.V": "Исповедь горячего сердца. «Вверх пятами»",
+   "3.VI": "Смердяков",
+   "3.VII": "Контроверза",
+   "3.VIII": "За коньячком",
+   "3.IX": "Сладострастники",
+   "3.X": "Обе вместе",
+   "3.XI": "Еще одна погибшая репутация",
+   "4.I": "Отец Ферапонт",
+   "4.II": "У отца",
+   "4.III": "Связался со школьниками",
+   "4.IV": "У Хохлаковых",
+   "4.V": "Надрыв в гостиной",
+   "4.VI": "Надрыв в избе",
+   "4.VII": "И на чистом воздухе",
+   "5.I": "Сговор",
+   "5.II": "Смердяков с гитарой",
+   "5.III": "Братья знакомятся",
+   "5.IV": "Бунт",
+   "5.V": "Великий инквизитор",
+   "5.VI": "Пока еще очень неясная",
+   "5.VII": "«С умным человеком и поговорить любопытно»",
+   "6.I": "Старец Зосима и его гости",
+   "6.II": "Из жития старца Зосимы",
+   "6.III": "Из бесед и поучений старца Зосимы",
+   "7.I": "Тлетворный дух",
+   "7.II": "Такая минутка",
+   "7.III": "Луковка",
+   "7.IV": "Кана Галилейская",
+   "8.I": "Кузьма Самсонов",
+   "8.II": "Лягавый",
+   "8.III": "Золотые прииски",
+   "8.IV": "В темноте",
+   "8.V": "Внезапное решение",
+   "8.VI": "Сам еду!",
+   "8.VII": "Прежний и бесспорный",
+   "8.VIII": "Бред",
+   "9.I": "Начало карьеры чиновника Перхотина",
+   "9.II": "Тревога",
+   "9.III": "Хождение души по мытарствам: первое",
+   "9.IV": "Мытарство второе",
+   "9.V": "Третье мытарство",
+   "9.VI": "Прокурор поймал Митю",
+   "9.VII": "Великая тайна Мити. Освистали",
+   "9.VIII": "Показание свидетелей, дитё",
+   "9.IX": "Увезли Митю",
+   "10.I": "Коля Красоткин",
+   "10.II": "Детвора",
+   "10.III": "Школьник",
+   "10.IV": "Жучка",
+   "10.V": "У Илюшиной постельки",
+   "10.VI": "Раннее развитие",
+   "10.VII": "Илюша",
+   "11.I": "У Грушеньки",
+   "11.II": "Больная ножка",
+   "11.III": "Бесёнок",
+   "11.IV": "Гимн и секрет",
+   "11.V": "Не ты, не ты!",
+   "11.VI": "Первое свидание со Смердяковым",
+   "11.VII": "Второй визит к Смердякову",
+   "11.VIII": "Третье, и последнее, свидание со Смердяковым",
+   "11.IX": "Чёрт. Кошмар Ивана Фёдоровича",
+   "11.X": "«Это он говорил!»",
+   "12.I": "Роковой день",
+   "12.II": "Опасные свидетели",
+   "12.III": "Медицинская экспертиза и один фунт орехов",
+   "12.IV": "Счастье улыбается Мите",
+   "12.V": "Внезапная катастрофа",
+   "12.VI": "Речь прокурора. Характеристика",
+   "12.VII": "Обзор исторический",
+   "12.VIII": "Трактат о Смердякове",
+   "12.IX": "Психология на всех парах. Скачущая тройка",
+   "12.X": "Речь защитника. Палка о двух концах",
+   "12.XI": "Денег не было. Грабежа не было",
+   "12.XII": "Да и убийства не было",
+   "12.XIII": "Прелюбодей мысли",
+   "12.XIV": "Мужички за себя постояли",
+   "E.I": "Проекты спасти Митю",
+   "E.II": "На минутку ложь стала правдой",
+   "E.III": "Похороны Илюшечки. Речь у камня"
+  },
+  "note": "Роман в четырёх частях с эпилогом, 1879–1880. Полный текст для чтения с английским переводом Констанс Гарнетт и оригинальными иллюстрациями.",
+  "source_note": "Текст с ru.wikisource.org («Братья Карамазовы», по Полному собранию сочинений Достоевского в 30 томах), сверен с az.lib.ru: предисловие «От автора», четыре части в двенадцати книгах и эпилог, 96 глав, без сокращений; убраны только разметка и сноски, исправлены отмеченные в викитеке опечатки издания и явные ошибки распознавания (см. source_fixes.json). Английский перевод Констанс Гарнетт (впервые 1912) по изданию Project Gutenberg № 28054; сноски переводчицы опущены, абзацы приведены к русскому тексту. Перевод местами свободный и короче оригинала. Предисловия в нём нет, оно переведено с русского с помощью ИИ; остальное, чего переводчица не переводила, остаётся пустым и не восполняется.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "«Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова, столь известного в свое время». В маленьком русском городе спустя тринадцать лет после начала рассказа убит старый шут и сластолюбец Фёдор Павлович; вокруг него три сына — страстный офицер Дмитрий, мыслитель Иван, послушник Алёша — и слуга Смердяков. Последний роман Достоевского (1879–1880): монастырь и старец Зосима, «Бунт» Ивана и Великий инквизитор, Мокрое и великий суд. Полностью: предисловие, четыре части в двенадцати книгах и эпилог, 96 глав; английский перевод Констанс Гарнетт (1912) абзац за абзацем рядом с русским текстом.",
+  "thumb_sub": "РОМАН<br>В ДВЕНАДЦАТИ КНИГАХ",
+  "hashtags": "#Достоевский #БратьяКарамазовы #русскаяклассика #общественноедостояние #роман",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Братья Карамазовы",
+   "Великий инквизитор",
+   "Алёша Карамазов",
+   "русская классика",
+   "роман",
+   "читать онлайн"
+  ]
+ }
+}

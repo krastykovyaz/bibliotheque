@@ -1,0 +1,3857 @@
+{
+ "note": "Differences between C. J. Hogarth's abridged English and Goncharov's Russian found by 18 second readers (one per chunk of 1-4 chapters). ru_index is the 0-based Russian paragraph of the chapter (or a range 'a-b'). Not exhaustive: stretches of omission are described, not every empty paragraph.",
+ "differences": [
+  {
+   "chapter": "1.I",
+   "ru_index": "28-29",
+   "kind": "omitted",
+   "ru": "Более ничто не напоминало старику барского широкого и покойного быта",
+   "en": "",
+   "note": "Zakhar's memories of the old masters and the grey coat's meaning are dropped (RU 28-29, 31).",
+   "reader": 1
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": "27",
+   "kind": "compressed",
+   "ru": "Платье ему шилось по вывезенному им из деревни образцу",
+   "en": "His clothes... cut according to a country pattern",
+   "note": "Zakhar's costume, livery and whiskers reduced to one sentence.",
+   "reader": 1
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": "22",
+   "kind": "mistranslated",
+   "ru": "Пробило половина десятого",
+   "en": "Half-past ten struck",
+   "note": "Half-past nine becomes half-past ten.",
+   "reader": 1
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": "5-7",
+   "kind": "other",
+   "ru": "Халат имел в глазах Обломова тьму неоцененных достоинств",
+   "en": "In Oblomov's eyes It was a garment",
+   "note": "Dressing-gown/room description is chopped into interleaved single sentences; text order follows Russian but the aligner mixed them.",
+   "reader": 1
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": "10-12",
+   "kind": "compressed",
+   "ru": "decorum неизбежных приличий",
+   "en": "les convenances",
+   "note": "Description of the shabby furnishings shortened; Latin decorum becomes French les convenances.",
+   "reader": 1
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": "69-105",
+   "kind": "omitted",
+   "ru": "А это что? ... моль ... клопы ... немцы",
+   "en": "",
+   "note": "Long quarrel about dust, moths, bugs, mice and the Germans' thrift is omitted; only the sweeping retort (134-135) remains.",
+   "reader": 1
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": "131-146",
+   "kind": "omitted",
+   "ru": "Они говорят: вы уж с месяц обещали, а все не съезжаете",
+   "en": "",
+   "note": "The flat-eviction wrangle (wedding of the landlord's son, writing to the landlord) is omitted; only the first demand and 'Then tell them we intend to go' remain.",
+   "reader": 1
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": "148",
+   "kind": "omitted",
+   "ru": "Но он был в затруднении, о чем думать",
+   "en": "",
+   "note": "Oblomov's confused musings and exclamations omitted.",
+   "reader": 1
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": "25-29",
+   "kind": "other",
+   "ru": "Захар... лежанка",
+   "en": "",
+   "note": "Zakhar's leap from the stove-bench and growling are not rendered.",
+   "reader": 1
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "4",
+   "kind": "omitted",
+   "ru": "Не подходите: вы с холода!",
+   "en": "",
+   "note": "Oblomov's 'don't come near, you are cold' (a running joke) is dropped here and with Sudbinski and Penkin",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "8-10",
+   "kind": "omitted",
+   "ru": "Здоровы ли вы? ... приливы замучили",
+   "en": "",
+   "note": "the health exchange between Volkov and Oblomov is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "18",
+   "kind": "mistranslated",
+   "ru": "рыжая лошадь",
+   "en": "roan horse",
+   "note": "рыжая is chestnut/red, not roan",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "36",
+   "kind": "compressed",
+   "ru": "Утонула в цветах! Галерею пристроили, gothique",
+   "en": "",
+   "note": "description of the Tiumenev dacha cut; 'gothique' lost",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "53",
+   "kind": "omitted",
+   "ru": "у Савиновых по четвергам обедают...",
+   "en": "",
+   "note": "the list of reception days of the various houses is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "55",
+   "kind": "compressed",
+   "ru": "Утро почитаешь, надо быть au courant",
+   "en": "Every morning I like to go out and learn the news",
+   "note": "Volkov's speech is shortened; 'au courant' and the 'neighbours' details trimmed",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "56-68",
+   "kind": "compressed",
+   "ru": "Pardon, некогда ... lacets ... визитная карточка",
+   "en": "[283] returning once more to show his friend the newest thing in Parisian gloves",
+   "note": "gloves/lacets and the visiting-card brelok scene reduced to one sentence; 'Pr. prince M.' joke lost",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "69",
+   "kind": "compressed",
+   "ru": "В десять мест в один день — несчастный!",
+   "en": "[285]-[288] squandering and a wasting of his all",
+   "note": "Oblomov's reflection is rephrased; 'squandering and wasting of his all' is Hogarth's own addition",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "80-81",
+   "kind": "omitted",
+   "ru": "Начальник отделения — вот как! Поздравляю ... корону надо получить",
+   "en": "",
+   "note": "congratulation and the talk about the Order are omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "84-101",
+   "kind": "omitted",
+   "ru": "Свинкин дело потерял ... тысяча двести рублей жалованья",
+   "en": "[323] Nothing at present, except that Svinkin has lost his case",
+   "note": "Svinkin affair, Sudbinski's salary list, 'Italian singer', 'украшение министерства' omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "106-107",
+   "kind": "omitted",
+   "ru": "Я и теперь только и делаю, что читаю да пишу",
+   "en": "",
+   "note": "exchange about printing is dropped, answer merged into [328]",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "111",
+   "kind": "omitted",
+   "ru": "Эк ломят! — с завистью",
+   "en": "",
+   "note": "Oblomov's envy is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "122",
+   "kind": "omitted",
+   "ru": "Каков Судьбинский!",
+   "en": "",
+   "note": "Oblomov's envious remark is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "124-131",
+   "kind": "omitted",
+   "ru": "Ну, а что Кузнецов, Васильев, Махов? ... Семен Семеныч ... собачьих конур",
+   "en": "",
+   "note": "talk about former colleagues and the dog-kennel anecdote about Semen Semenych are omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "136",
+   "kind": "added",
+   "ru": "",
+   "en": "[362] Yet by going into society ... you will yet win distinction, and promotion",
+   "note": "Hogarth adds a sentence of his own; Oblomov in the original only thinks of the 'career'",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "141",
+   "kind": "omitted",
+   "ru": "Ах вы, чудак! ... неисправимый, беззаботный ленивец",
+   "en": "",
+   "note": "Penkin's greeting is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "147",
+   "kind": "mistranslated",
+   "ru": "вновь изобретенном составе против пожаров",
+   "en": "newly formed fire-brigade",
+   "note": "a newly invented fire-proofing composition becomes a fire-brigade",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "160",
+   "kind": "mistranslated",
+   "ru": "Вон куда хватили!",
+   "en": "And whence has he originated?",
+   "note": "exclamation of astonishment turned into a question about the author; Penkin's silence also changed",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "161-162",
+   "kind": "compressed",
+   "ru": "Пенкин вдруг смолк",
+   "en": "[415] Penkin ... merely repeated that Oblomov must read the poem",
+   "note": "two paragraphs merged into one sentence",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "190-206",
+   "kind": "compressed",
+   "ru": "Ночью писать ... Алексеев ... ни кожи, ни рожи, ни ведения",
+   "en": "[496]-[498] a man of uncertain age ... no sharp-cut features",
+   "note": "Penkin reflection kept, but the long portrait of Alexiev (names, income, service, Zakhar's verdict) is reduced to three sentences; paragraphs 196-206 omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "211-222",
+   "kind": "compressed",
+   "ru": "Овчинин зовет вас обедать ... Так умывайтесь",
+   "en": "[506]-[513]",
+   "note": "the invitation to Ovchinin's is shortened; Alexiev's 'kind of hour/12 o'clock' details cut",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "233-257",
+   "kind": "omitted",
+   "ru": "Захар ... баб ... Дался вам этот Екатерингоф ... квартира",
+   "en": "",
+   "note": "Alexiev's pacing/talk about the windows, Zakhar's women, and the whole discussion of the flat (contract, moving, 8 years) are omitted; the order of the dialogue is also rearranged ([518]-[536])",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "259-270",
+   "kind": "omitted",
+   "ru": "Ах ты, владычица небесная! ... Я не умею читать",
+   "en": "[537] Zakhar was summoned to search for it",
+   "note": "the quarrel with Zakhar over the lost letter is reduced to one sentence",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "271-272",
+   "kind": "compressed",
+   "ru": "Милостивый государь ... Прокофий Вытягушкин",
+   "en": "[538] The gist of the epistle was that the bulk of the crops ... were likely to fail for want of rain",
+   "note": "the starosta's whole letter (runaway peasants, Sychug, 'тысящи яко две помене') is replaced by a summary",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "273-278",
+   "kind": "omitted",
+   "ru": "Месяца и года нет ... Надо Штольца спросить",
+   "en": "",
+   "note": "Oblomov's calculation of his income is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "280-283",
+   "kind": "omitted",
+   "ru": "Алексей Логиныч ... двенадцать вместо семнадцати",
+   "en": "",
+   "note": "Alexiev's remarks on losses are omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "286-288",
+   "kind": "omitted",
+   "ru": "К губернатору, что ли, написать! ... А кто у вас губернатор?",
+   "en": "",
+   "note": "the idea of writing to the governor is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": "291-292",
+   "kind": "omitted",
+   "ru": "Вот тут что надо делать! ... Во-первых…",
+   "en": "",
+   "note": "Oblomov's near resolution to act is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": "0-1",
+   "kind": "omitted",
+   "ru": "Дома? ... Куда об эту пору идти?",
+   "en": "",
+   "note": "Zakhar's rude exchange at the door is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": "2-8",
+   "kind": "compressed",
+   "ru": "Вошел человек лет сорока ... Тарантьев мастер был только говорить",
+   "en": "[549]-[552]",
+   "note": "portrait of Tarantiev cut to four sentences; age, build, manner, 'three empty carts' lost",
+   "reader": 2
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": "9-17",
+   "kind": "omitted",
+   "ru": "Отец его, провинциальный подьячий ... латынь ... взяточник в душе",
+   "en": "",
+   "note": "Tarantiev's biography (father, Latin, Petersburg clerk, his theory of bribes, 'watch dog') is omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": "18-25",
+   "kind": "omitted",
+   "ru": "Таковы были два самые усердные посетители ... Штольц",
+   "en": "",
+   "note": "why Oblomov receives Tarantiev and Alexiev, the 'Oblomovka hangers-on', the other guests and the introduction of Stolz are omitted",
+   "reader": 2
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "6-9",
+   "kind": "omitted",
+   "ru": "А вы заведите-ка прежде своего Захара, да и лайтесь тогда!",
+   "en": "",
+   "note": "Zakhar's quarrel with Tarantiev (he raises a foot to kick him) is omitted; Oblomov's 'Давай, Захар' is absorbed into Tarantiev's line (559).",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "23",
+   "kind": "compressed",
+   "ru": "Дай-ка табаку!.. пятьдесят рублей взаймы",
+   "en": "On one occasion I borrowed of him fifty roubles.",
+   "note": "Tarantiev's rant is kept but trimmed; the tale of the 'poor man needs it myself' retort and the ending are shortened.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "26-28",
+   "kind": "compressed",
+   "ru": "Э! Да это все те же? ... Курить нельзя",
+   "en": "What a rubbishy weed!",
+   "note": "Tarantiev's demand for foreign cigars 'by next Saturday' is dropped.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "35",
+   "kind": "other",
+   "ru": "Говядина и телятина!",
+   "en": "We are to have beef and veal",
+   "note": "Tarantiev goes to the kitchen but the 'whole sum of the lunch' order is only briefly kept; 'по-мещански живешь' becomes 'ménage of a tradesman'.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "46-48",
+   "kind": "omitted",
+   "ru": "Что, лень или денег жаль? Эх ты, мешок!",
+   "en": "",
+   "note": "The exchange about the carriage to Ekaterinhof is cut to one request; the ending 'мешок' and Oblomov's 'Постой' are omitted.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "54-60",
+   "kind": "compressed",
+   "ru": "Ну, так и быть, благодари меня... пиши шампанское",
+   "en": "Oblomov, hand me a cigar / ... I should advise you to move to another flat.",
+   "note": "The haggling over champagne as the price of advice is cut; only 'Do you think I give advice for nothing? Ask him' remains.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "66-67",
+   "kind": "compressed",
+   "ru": "там кума моя живет: у ней свой дом, с большими огородами",
+   "en": "my friend's house has high walls to it",
+   "note": "'кума' (godmother) becomes 'a friend of mine'; the widow with two children becomes 'her family'; the market gardens are replaced by invented 'high walls'.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "73-81",
+   "kind": "omitted",
+   "ru": "От всего близко, ... Полторы тысячи ... тысячу рублей почти за целый дом",
+   "en": "",
+   "note": "The argument about the old flat (shops, theatre, 1500 roubles against 1000 for a whole house) is omitted; Zakhar's growling in the hall (81, 83) too.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "82-85",
+   "kind": "compressed",
+   "ru": "ни тебе, ни твоему дураку, Захару ... На всем готовом",
+   "en": "Here one has to sit at a dirty table... dust, dust, dust",
+   "note": "Tarantiev's list of disorder is kept in one sentence; the insults to Zakhar are dropped.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "86",
+   "kind": "compressed",
+   "ru": "Там Безбородкин сад, Охта под боком, Нева в двух шагах",
+   "en": "Give me my cab-fare, and I will go and secure you the flat at once.",
+   "note": "Description of the Vyborg side (garden, Okhta, Neva) omitted.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "96-111",
+   "kind": "omitted",
+   "ru": "Пропащий, совсем пропащий человек! ... Вот теперь портер!",
+   "en": "",
+   "note": "The bargaining for champagne, porter and cab money is mostly cut (only one cab-fare request remains); Oblomov's complaint about the starosta's 'две тысячи яко помене' is omitted.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "112",
+   "kind": "compressed",
+   "ru": "в Шумиловой вотчине, прошлогодним урожаем все долги уплатили",
+   "en": "I know an estate, only fifty versts from yours",
+   "note": "Shumilov estate is renamed as a nameless estate; the arguments about arrears and peasants running away are shortened.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "113-116",
+   "kind": "omitted",
+   "ru": "он даже и ответ исправника передает в письме... Смени его сейчас же",
+   "en": "",
+   "note": "Oblomov's defence of the starosta's letter and the advice 'dismiss him at once' are omitted.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "120",
+   "kind": "mistranslated",
+   "ru": "заложил имение да купил бы другое",
+   "en": "I should have sold that property of yours, and bought another",
+   "note": "'заложил' means mortgaged, not sold; the idea of repeated mortgaging is lost.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "121-186",
+   "kind": "omitted",
+   "ru": "Перестань хвастаться... Дай сюда мой черный фрак!",
+   "en": "",
+   "note": "Very long omission: the advice to write to the district officer and governor ('двенадцать человек детей'), Dobrynin, the whole quarrel about Stolz and Germans (122-169), the frock-coat scene with Zakhar (173-186). Only sentence 687 sums up 'half-hearted consent' to the flat and the letters.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "126-134",
+   "kind": "compressed",
+   "ru": "напиши к исправнику ... к губернатору",
+   "en": "Oblomov accorded a half-hearted consent ... writing to the governor",
+   "note": "Hogarth's own summarising sentence (687) replaces about nine paragraphs of dialogue.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "138-169",
+   "kind": "omitted",
+   "ru": "Ах, хоть бы Андрей поскорей приехал! ... Ох, эти мне акции",
+   "en": "",
+   "note": "Oblomov's wish for Stolz and Tarantiev's tirade against Germans and Stolz ('Немец проклятый') are completely absent, so Stolz is not mentioned in this chapter.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "187-190",
+   "kind": "compressed",
+   "ru": "Смотри же, Илья Ильич, я найму тебе квартиру",
+   "en": "After that Tarantiev departed, stating that he would return to dinner at five o'clock.",
+   "note": "The exit is summarised in one narrator sentence; 'twelve children' reminder, the pie and the threatening fist at Zakhar are lost.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "191",
+   "kind": "added",
+   "ru": "С уходом Тарантьева в комнате водворилась ненарушимая тишина",
+   "en": "Also, the tumultuous Tarantiev had thoroughly tired him out.",
+   "note": "Hogarth splits the paragraph and adds 'a calm of ten minutes' from the original but reorders and trims its sighs.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": "192-195",
+   "kind": "other",
+   "ru": "Что ж вы не пишете? ... Прощайте, Илья Ильич",
+   "en": "But now I must be off, or I shall be delaying the Ekaterinhov party.",
+   "note": "Alexiev's lines are rearranged: he offers to clean the inkstand and says 'Good-bye' rather than 'I'll go and tell them not to expect us'.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": "0-44",
+   "kind": "omitted",
+   "ru": "Обломов, дворянин родом, коллежский секретарь чином",
+   "en": "",
+   "note": "Whole chapter omitted: Oblomov's twelve years in Petersburg, his two-year service, the Archangel/Astrakhan error and the medical certificate, his shy loves, withdrawal from society.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": "0-65",
+   "kind": "omitted",
+   "ru": "Что ж он делал дома? Читал? Писал? Учился?",
+   "en": "",
+   "note": "Whole chapter omitted: his reading habits, schooling, Stolz and the poets, 'И ты, Брут', his estate plan, daydreams of sunset and of being a general. No English in the neighbouring context.",
+   "reader": 3
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": "0-58",
+   "kind": "omitted",
+   "ru": "Захару было за пятьдесят лет",
+   "en": "",
+   "note": "Whole chapter omitted: the long portrait of Zakhar (the Caleb comparison, his clumsiness, his devotion, the relation to Oblomov).",
+   "reader": 3
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "10",
+   "kind": "omitted",
+   "ru": "Деревенское утро давно прошло",
+   "en": "",
+   "note": "Street noises of Petersburg (wandering musicians, dogs, hawkers) in the opening are dropped here; only partly echoed at 745",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "17",
+   "kind": "compressed",
+   "ru": "Праздная дворня сидит у ворот",
+   "en": "[729]-[734]",
+   "note": "Evening dream of home, wife, children and Zakhar as major-domo is shortened but kept",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "29-31",
+   "kind": "other",
+   "ru": "Захар! ... дай мадеры",
+   "en": "[761] I want you to, to----",
+   "note": "Oblomov's request for cheese and madeira is replaced by a vague pointing at the inkstand",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "32-128",
+   "kind": "omitted",
+   "ru": "Там оставался у нас сыр",
+   "en": "",
+   "note": "Cheese/small-coins quarrel, breakfast, 'ядовитый человек' scene, failed letter to the landlord, tradesmen's bills (86 rubles to the butcher, 205 rubles 72 kopecks): all omitted",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "130-131",
+   "kind": "compressed",
+   "ru": "Явился низенький человек ... лысиной",
+   "en": "[762] a little man with a bald head entered",
+   "note": "Long portrait of the doctor reduced to one clause",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "134-135",
+   "kind": "omitted",
+   "ru": "что сосед? ... водяная в груди",
+   "en": "",
+   "note": "The dying neighbour upstairs (dropsy) is not mentioned beyond 'neighbour on the upper floor' [768]",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "141-162",
+   "kind": "other",
+   "ru": "Если вы еще года два-три...",
+   "en": "[782]-[799]",
+   "note": "Doctor's advice is reordered and abridged; 'Why not? Does money prevent you?' is moved before the starosta letter; Tyrol, Egypt and cares kept, ironic asides dropped",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "170-181",
+   "kind": "compressed",
+   "ru": "Пищи мясной ... Заведите ружье",
+   "en": "[815]-[829]",
+   "note": "Diet and regimen kept in outline; the doctor's 'America by steamer' and Oblomov's curt reply shortened",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "183-312",
+   "kind": "omitted",
+   "ru": "Илья Ильич! А что ж управляющему-то сказать?",
+   "en": "[831]-[832]",
+   "note": "Entire Zakhar scene (moving house, 'другой', quarrel, tears, 'два несчастья' fading) omitted; two Hogarth sentences sum it up, and the line 'comparisons which Zakhar had drawn' is Hogarth's own link",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "302-309",
+   "kind": "omitted",
+   "ru": "Два несчастья вдруг!",
+   "en": "",
+   "note": "Oblomov's consoling 'авось, может быть, как-нибудь' (the ark of hopes) is lost",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "311-312",
+   "kind": "omitted",
+   "ru": "А ведь я не умылся!",
+   "en": "",
+   "note": "His review of the wasted morning and 'Что же это такое другой?' is dropped; link sentence [832] stands in",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "323-324",
+   "kind": "compressed",
+   "ru": "события его жизни умельчились",
+   "en": "[843]-[847]",
+   "note": "Order shifted: 'brain and volition paralysed' placed before the events; text is close otherwise",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "325-336",
+   "kind": "omitted",
+   "ru": "Это все… Захар!",
+   "en": "",
+   "note": "Oblomov's shame over Zakhar, 'Отчего я такой?' and his drowsy murmurs ('Яко две тысячи') omitted",
+   "reader": 4
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": "338",
+   "kind": "other",
+   "ru": "в следующей главе",
+   "en": "[849] Let us follow him thither",
+   "note": "Hogarth continues the chapter; the Russian points to the next chapter",
+   "reader": 4
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "1",
+   "kind": "compressed",
+   "ru": "Нет, правда, там ни моря",
+   "en": "850",
+   "note": "Paragraphs 0-1 are given one sentence (850); the 'no sea, no mountains, no forests' list is shortened.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "25",
+   "kind": "omitted",
+   "ru": "Марина Кулькова, двадцати восьми лет, не родила зараз четырех младенцев",
+   "en": "",
+   "note": "The newspaper joke about the peasant widow Marina Kulkova and her quadruplets is left out.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "32",
+   "kind": "compressed",
+   "ru": "в швейцарском или шотландском вкусе ... Вальтера Скотта",
+   "en": "907",
+   "note": "The Scott-style evening scene is kept, but shortened; 'sandy hills' and 'grandfather's tale' trimmed.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "37",
+   "kind": "omitted",
+   "ru": "Не всякий и сумеет войти в избу к Онисиму",
+   "en": "913",
+   "note": "The joke that Onisim's hut must be asked to turn its back to the forest is dropped.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "54",
+   "kind": "mistranslated",
+   "ru": "кузнец Тарас",
+   "en": "940",
+   "note": "Blacksmith Taras becomes 'the trader Tarass' (later the text calls him blacksmith again).",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "61",
+   "kind": "mistranslated",
+   "ru": "две пары лаптей",
+   "en": "956",
+   "note": "Two pairs of bast shoes become 'a pair of boots'.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "88",
+   "kind": "mistranslated",
+   "ru": "немного помешанный деверь его матери, и помещик семи душ, Чекменев",
+   "en": "1001",
+   "note": "Two persons (a half-mad brother-in-law and the seven-serf landowner Chekmenev) are fused into one 'weak-minded gentleman named Chekmenev'.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "92",
+   "kind": "compressed",
+   "ru": "бешеною потому только, что она бросалась от людей прочь",
+   "en": "1005",
+   "note": "The dog 'confessed itself mad' by running away is kept, but the cart-borne carrion and the ravine's reputation are shortened.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "112-114",
+   "kind": "compressed",
+   "ru": "стук ножей ... Арапка",
+   "en": "1042-1044",
+   "note": "The kitchen scenes are condensed; Arapka (a dog in the Russian) becomes 'the cat Arapka'.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "123-124",
+   "kind": "mistranslated",
+   "ru": "Захарка ... шел опять дремать в прихожую",
+   "en": "1055-1058",
+   "note": "Zakharka is called 'her' (a girl) in 'returned to her day-dreams'; he is a boy.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "126-130",
+   "kind": "compressed",
+   "ru": "она часа три толкует с Аверкой ... Какие телята утучнялись",
+   "en": "1061-1074",
+   "note": "The mistress's household rounds and the menu debate (soup with giblets, noodles, tripe, sauces) are shortened; dishes are no longer named.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "141",
+   "kind": "omitted",
+   "ru": "подув на плавающих там мух",
+   "en": "",
+   "note": "The sleeper who drinks kvass and blows the flies aside is omitted.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "149",
+   "kind": "compressed",
+   "ru": "поймает стрекозу ... проткнет сквозь нее соломинку",
+   "en": "1101-1105",
+   "note": "Boy's explorations shortened; the final 'kills victim and torturer' kept.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "184",
+   "kind": "compressed",
+   "ru": "Ильи Муромца, Добрыни Никитича, Алеши Поповича, о Полкане-богатыре",
+   "en": "1167",
+   "note": "The names of the bogatyrs (Ilya Muromets, Dobrynya, Polkan, Kolechishche) are dropped; only 'Russian Achilleses and Ulysseses' remains.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "186-192",
+   "kind": "compressed",
+   "ru": "Страшна и неверна была жизнь тогдашнего человека",
+   "en": "1171-1179",
+   "note": "Mostly kept; the portents, possession and superstitions are shortened and the sparks-from-splinter detail kept only partly.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "194",
+   "kind": "mistranslated",
+   "ru": "нашем золотом руне — Жар-птице",
+   "en": "1182",
+   "note": "Zhar-ptitsa (the Firebird) becomes 'the great Cassowary Bird'.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "198",
+   "kind": "compressed",
+   "ru": "Скрипи, скрипи, нога липовая",
+   "en": "1186-1187",
+   "note": "The bear's chant is shortened.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "209",
+   "kind": "omitted",
+   "ru": "отец и мать посадили баловника Илюшу за книгу",
+   "en": "",
+   "note": "The tears and tantrums when Ilya is sent to Schtoltz's school are skipped.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "226-238",
+   "kind": "compressed",
+   "ru": "роди́ны, свадьба, похороны",
+   "en": "1239-1254",
+   "note": "Mostly kept but condensed; the lark-pie custom (RU231) is moved after the 'plump cupids' (RU230); the 'forgot man and fate' line follows later.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "263",
+   "kind": "compressed",
+   "ru": "большая темная гостиная ... ясеневыми старинными креслами",
+   "en": "1295",
+   "note": "The detailed description of the drawing-room furniture (ash chairs, blue sofa, leather chair) is reduced to 'great, dark drawing-room'; sofa and chair reappear later in 1308.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "262",
+   "kind": "mistranslated",
+   "ru": "славно вздули бока",
+   "en": "1293-1294",
+   "note": "The cows and goat 'got their sides thrashed'; the English adds 'the distension of their stomachs with the generous fare'.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "277-278",
+   "kind": "compressed",
+   "ru": "триста рублей за дюжину рубашек ... держать их в сундуке",
+   "en": "1311-1314",
+   "note": "Kept but trimmed.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "287-296",
+   "kind": "omitted",
+   "ru": "Кто ж бы это гость? ... Марья Онисимовна: она любит пироги с грибами",
+   "en": "1325-1328",
+   "note": "The long talk about who the 'unexpected guest' might be, and the argument over dates, is skipped.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "299-310",
+   "kind": "omitted",
+   "ru": "Вот жизнь-то человеческая!",
+   "en": "",
+   "note": "Death and births among neighbours, Oblomov's musings on life, and the hostess's Christmas plans are omitted.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "311-330",
+   "kind": "omitted",
+   "ru": "Лука Савич ... салазки",
+   "en": "",
+   "note": "The whole Luka Savich sleigh story with the household's long laughter is omitted.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "331-338",
+   "kind": "compressed",
+   "ru": "Быть покойнику: у меня кончик носа все чешется",
+   "en": "1332-1343",
+   "note": "The itching-nose scene is recast as a stage dialogue ('The master of the house: ... His wife:'); Pelagia's list is given to the wife, 'look into the glass' and the butter joke are dropped.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "339-344",
+   "kind": "omitted",
+   "ru": "Это загудели часы ... Эй! Васька! Ванька, Мотька!",
+   "en": "1344",
+   "note": "The striking clock, the three sleepy servants and the vodka joke are skipped; supper and bed shrunk into one sentence (1344), which stands before the 'weeks and months' paragraphs.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "353",
+   "kind": "compressed",
+   "ru": "Наталья Фаддеевна гостить",
+   "en": "1356",
+   "note": "The guest Natalia Faddeevna is not named.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "356-361",
+   "kind": "omitted",
+   "ru": "Нечего… восстанет язык на язык",
+   "en": "",
+   "note": "The two old women's weeping over the coming end of the world is left out.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "362-363",
+   "kind": "mistranslated",
+   "ru": "все угорят целым домом",
+   "en": "1359",
+   "note": "Carbon-monoxide poisoning (угорят) is rendered as 'falling ill of a fever'.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "365",
+   "kind": "compressed",
+   "ru": "один обложит голову огурцами ... четвертый просто валяется",
+   "en": "1362-1364",
+   "note": "Garbled sentence 1364; the fourth patient lying unconscious is mangled.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "366",
+   "kind": "omitted",
+   "ru": "как в «Роберте-Дьяволе»",
+   "en": "1365-1366",
+   "note": "The comparison with the flames in Robert le Diable is dropped.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "367-368",
+   "kind": "other",
+   "ru": "Однажды только однообразие их быта нарушилось",
+   "en": "1367-1368",
+   "note": "Moved up: the English opens the letter episode a little differently but follows the Russian.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "405-406",
+   "kind": "omitted",
+   "ru": "Голиков ... Новейший Сонник, Хераскова Россияда, трагедии Сумарокова",
+   "en": "1452",
+   "note": "The list of books he picks up (Golikov, dream-book, Kheraskov, Sumarokov) and his curses at authors are omitted.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "409-412",
+   "kind": "compressed",
+   "ru": "из Гаги пишут ... сочинения госпожи Жанлис",
+   "en": "1454-1455",
+   "note": "Newspaper items summarised; Madame Genlis is replaced by 'a certain work by a foreign writer'.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "418",
+   "kind": "mistranslated",
+   "ru": "супу, да жаркого, да картофелю, к чаю масла",
+   "en": "1461",
+   "note": "Potatoes and butter become 'cabbage' and 'cold meat'.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "423-434",
+   "kind": "omitted",
+   "ru": "Что-то у тебя глаза несвежи сегодня ... ученье-то не свой брат",
+   "en": "1465-1468",
+   "note": "Servants' grumbling, Antipka's recalls for guests, the half-year of absences and the parents' remarks are condensed to a few lines.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "429-431",
+   "kind": "omitted",
+   "ru": "в другой раз вдруг к немцу Антипка явится",
+   "en": "",
+   "note": "Visits of Marya Savishna or Natalia Faddeevna as excuse, and the three weeks at home, are omitted.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "435-437",
+   "kind": "omitted",
+   "ru": "Времена Простаковых и Скотининых миновались",
+   "en": "",
+   "note": "The list of excuses (cold, heat, rain, mud, Antipka looking drunk), Schtoltz's donnerwetters, and the Prostakov/Skotinin allusion are skipped.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "440",
+   "kind": "omitted",
+   "ru": "Старые служаки, чада привычки и питомцы взяток",
+   "en": "",
+   "note": "The fate of the old clerks, driven out or tried, is omitted.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "445-449",
+   "kind": "compressed",
+   "ru": "Захарка, впоследствии знаменитый камердинер",
+   "en": "1478-1482",
+   "note": "Zakharka's later fame as valet is omitted; Zakhar washing/dressing Ilya trimmed.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "451-456",
+   "kind": "omitted",
+   "ru": "А Васька, а Ванька, а Захарка на что?",
+   "en": "1481",
+   "note": "The family's shouts and Ilya learning to bark orders himself are condensed.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "458",
+   "kind": "compressed",
+   "ru": "сесть на савраску ... пуститься бегом по деревне",
+   "en": "1483",
+   "note": "The imp's temptations (pony, village, birch grove, ravine) are shortened.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": "462",
+   "kind": "omitted",
+   "ru": "А в доме гвалт: Илюши нет!",
+   "en": "",
+   "note": "The household uproar and the chase by Zakharka and the others are skipped.",
+   "reader": 5
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": "0-91",
+   "kind": "omitted",
+   "ru": "Только что храпенье Ильи Ильича достигло слуха Захара",
+   "en": "",
+   "note": "Whole chapter omitted: Zakhar's gossip with the yard servants and the quarrel with the coachman.",
+   "reader": 6
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": "1-44",
+   "kind": "compressed",
+   "ru": "Илья Ильич! А, Илья Ильич! ... Вставайте, вставайте!",
+   "en": "Zakhar tried to arouse the sleeper, but failed.",
+   "note": "The long waking scene is summed up in one sentence.",
+   "reader": 6
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": "45-48",
+   "kind": "other",
+   "ru": "Обломов вдруг вскочил на ноги и ринулся на Захара",
+   "en": "Suddenly a loud laugh... Oblomov started up.",
+   "note": "Order reversed: Hogarth gives the laugh before Oblomov starts up; Oblomov's chase and the demand for kvass are lost.",
+   "reader": 6
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": "51-52",
+   "kind": "omitted",
+   "ru": "Андрей Иваныч! — осклабясь, говорил Захар",
+   "en": "",
+   "note": "Zakhar's greeting and Stolz still laughing at the scene are omitted.",
+   "reader": 6
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": "0-94",
+   "kind": "omitted",
+   "ru": "Штольц был немец только вполовину...",
+   "en": "",
+   "note": "Whole chapter on Stolz's childhood in Verkhlevo, his father and mother, his schooling and leaving home is omitted; Hogarth has no English here.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": "0-34",
+   "kind": "omitted",
+   "ru": "Штольц ровесник Обломову...",
+   "en": "",
+   "note": "Whole chapter (Stolz's character, his work, restraint, mixed German-Russian origin, visits to Oblomov's sofa) is omitted.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.III",
+   "ru_index": "0-123",
+   "kind": "omitted",
+   "ru": "— Здравствуй, Илья. Как я рад тебя видеть!",
+   "en": "",
+   "note": "Whole chapter (Stolz arrives at Oblomov's, the estate letter, Zakhar, the Verkhlevo wharf plan, Stolz hustles Oblomov out to dress) is omitted.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "0-1",
+   "kind": "compressed",
+   "ru": "они успели заехать куда-то по делам... целая неделя промелькнула",
+   "en": "had endeavoured--though in vain--to wean his comrade",
+   "note": "The week of Stolz dragging Oblomov round Petersburg is reduced to one linking sentence of Hogarth's own.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "2",
+   "kind": "added",
+   "ru": "Однажды, возвратясь откуда-то поздно",
+   "en": "The pair were discussing the same subject in Oblomov's study.",
+   "note": "Hogarth's own scene-setting sentence.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "3-124",
+   "kind": "omitted",
+   "ru": "Не нравится мне эта ваша петербургская жизнь!",
+   "en": "",
+   "note": "Oblomov's attack on society, the dialogue on the ideal life (village, wife, estate, Zakhar and 'барин' vs gentleman), the coining of 'обломовщина', Stolz's 'труд' speech are omitted; the word Oblomovstchina appears only in a later invented scene.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "108-112",
+   "kind": "omitted",
+   "ru": "Не ты ли со слезами говорил, глядя на гравюры рафаэлевских мадонн",
+   "en": "",
+   "note": "Stolz's reminders of the abandoned plans (Europe, Raphael, translations, mathematics) are dropped; only the Rousseau/Schiller/Goethe/Byron reference survives.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "125",
+   "kind": "compressed",
+   "ru": "А помню я тебя тоненьким, живым мальчиком... Руссо, Шиллера, Гете, Байрона",
+   "en": "I remember you a slim, lively young fellow. Have you forgotten our joint readings",
+   "note": "Kudrino garden and the two sisters are cut; Hogarth makes it a general reminiscence.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "127",
+   "kind": "mistranslated",
+   "ru": "Там все это и умерло, больше не повторялось никогда!",
+   "en": "that expired at Verklevo",
+   "note": "'Там' is the sisters' garden at Kudrino; Hogarth relocates it to Verkhlevo (Stolz's village). Also Oblomov's answer is not a reply to Stolz's question in the same way.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "129",
+   "kind": "compressed",
+   "ru": "гаснул над писаньем бумаг... с Миной... по Невскому",
+   "en": "I realized that fact as I sat at my desk in the chancellory",
+   "note": "The refrain 'гаснул' becomes 'realized'; the list is kept but the oysters and lobsters, seasons and 'ленивая дремота' passage is dropped; Мина becomes Minia.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "131-135",
+   "kind": "compressed",
+   "ru": "двенадцать лет во мне был заперт свет... Михайлов, Петров, Семенов",
+   "en": "Am I alone in this, however? Look around you.",
+   "note": "The names Mikhailov, Petrov etc. and the 'Siberia, Sitka' advice of Stolz (132-134) are omitted.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": "137-145",
+   "kind": "compressed",
+   "ru": "Завтра начнем хлопотать о паспорте... Обломовщина, обломовщина!",
+   "en": "I intend to take you travelling with me... We will start to-morrow.",
+   "note": "Argument about tarantas, apartment, Zakhar, Oblomovka cut; Stolz's laughing 'Обломовщина' lost; 'Теперь или никогда' kept. 'With that he went to bed' is a shortened ending.",
+   "reader": 7
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "2-3",
+   "kind": "compressed",
+   "ru": "Захар! ... Штольц услал его на почту",
+   "en": "He approached his dusty writing-table",
+   "note": "Calling Zakhar and Stolz sending him to the post are dropped.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "7-13",
+   "kind": "omitted",
+   "ru": "Захар ... «Обломовщина!» ... Поди ты к черту!",
+   "en": "Often in his dreams had he seen the word written in letters of fire",
+   "note": "Zakhar's stupid look, the comb and brush thrown down and the request for ink and paper are omitted; the Belshazzar dream sentence is moved up to follow the word in the dust.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "18",
+   "kind": "compressed",
+   "ru": "В неделю ... набросать подробную инструкцию поверенному ... заложить, прикупить земли, ... без Захара и Тарантьева",
+   "en": "Go to Oblomovka, and there learn what sowing and grinding mean",
+   "note": "Stolz's long programme (instructions to the steward, mortgage, trip abroad, railways, newspapers) is cut to the estate-visiting part only.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "23-25",
+   "kind": "omitted",
+   "ru": "Захар глубокомысленно доказывал ... Что он там один-то будет делать?",
+   "en": "",
+   "note": "Preparations for the journey, Zakhar's boot argument and his grumbling about girl-servants abroad are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "27-29",
+   "kind": "compressed",
+   "ru": "«Едет; представьте, Обломов сдвинулся с места!» ... у него ночью раздулась губа. «Муха укусила»",
+   "en": "A month went by--three months; yet Oblomov still did not start.",
+   "note": "The gossip and the swollen-lip excuse for missing the steamer are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "35-37",
+   "kind": "compressed",
+   "ru": "сидит у окна своей дачи ... подле него лежит букет цветов ... Это вы, Ольга Сергеевна?",
+   "en": "The reason was that there had come into his life two friends of Schtoltz's",
+   "note": "The mystery-picture of Oblomov leaving with a bouquet for a walk with Olga is replaced by a plain explanation; the dacha setting is not mentioned yet.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "38-42",
+   "kind": "omitted",
+   "ru": "Захар ... запер комнату и пошел в кухню ... женат на Анисье",
+   "en": "",
+   "note": "Zakhar and Anisya's brief dialogue and the news that Zakhar has married Anisya are omitted here.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "45-59",
+   "kind": "omitted",
+   "ru": "Штольц сел подле Ольги ... Она называла его другом ... Одни считали ее простой",
+   "en": "",
+   "note": "Long portrait of Olga's character, her naturalness and relation to Stolz, and the guests' opinion of her are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "73-79",
+   "kind": "omitted",
+   "ru": "Он велел вынести вон несколько дрянных картин ... Ольга в строгом смысле не была красавица",
+   "en": "",
+   "note": "Oblomov tidying his room and the detailed description of Olga's face, brows and bearing are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "80-82",
+   "kind": "compressed",
+   "ru": "Андрей божится, что о чулках ... не говорил ... Проходили дни за днями",
+   "en": "Surely, on the balcony, he thought",
+   "note": "Oblomov's reflections on what Stolz told Olga are omitted; passing of days is skipped.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "63",
+   "kind": "added",
+   "ru": "",
+   "en": "Presently he encountered a screen, with behind it, the grand piano.",
+   "note": "The biscuit episode is told with a changed order and Hogarth's own linking sentences ([102],[103]); Oblomov bows and finds Olga behind the piano (Goncharov: behind a bust, then behind the piano screen).",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "83-84",
+   "kind": "mistranslated",
+   "ru": "нанял ее заочно",
+   "en": "Consequently he hired it (furnished) at sight",
+   "note": "заочно means sight unseen, not at sight; 'furnished' is Hogarth's addition.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "37",
+   "kind": "other",
+   "ru": "Ольга Сергеевна",
+   "en": "Olga Sergievna Ilyinitch",
+   "note": "Surname Ильинская (Ilyinskaya, used in 2.VIII) is rendered as a patronymic-like 'Ilyinitch'.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "136",
+   "kind": "added",
+   "ru": "— Нет, это он хочет, — отвечал Обломов, указывая на Штольца.",
+   "en": "At this moment Schtoltz (who had now returned from abroad) appeared on the scene.",
+   "note": "Stolz is already in the room in Goncharov (he sits by Olga and is present all along); Hogarth, having sent him to England earlier, has him re-enter. Contradicts RU 43-70.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "146-151",
+   "kind": "compressed",
+   "ru": "Засветили лампу, которая, как луна ... Casta diva ... он изнемог",
+   "en": "Moonlike, it cast through the ivy-covered trellis a light so dim",
+   "note": "Description of the singing, the effect on Oblomov and Casta diva are shortened to a few sentences.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "150",
+   "kind": "mistranslated",
+   "ru": "Он в эту минуту уехал бы даже за границу, если б ему оставалось только сесть и поехать.",
+   "en": "he would have undertaken the tour abroad if thereby he could have remained where he was at that moment, and then gone",
+   "note": "The sense (he would go abroad if all he had to do was get in and go) is garbled.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "154-166",
+   "kind": "compressed",
+   "ru": "Ах! ... схватил Ольгу за руку ... Штольц уехал ... Андрей! Андрей!",
+   "en": "Ask, rather, Oblomov",
+   "note": "Oblomov seizing Olga's hand, Stolz kissing her fingers, Stolz leaving and Oblomov's plea to stay are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "169-170",
+   "kind": "omitted",
+   "ru": "Хотите, я вам покажу коллекцию рисунков ... Вы, кажется, стараетесь по обязанности хозяйки",
+   "en": "",
+   "note": "Olga's offer of the drawings and the 'hostess's duty' exchange are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "176-177",
+   "kind": "omitted",
+   "ru": "Любопытство в ее глазах удвоилось ... Где моя шляпа?",
+   "en": "",
+   "note": "Short beats are omitted; the dialogue on the 'look' is otherwise followed in compressed form.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "190-209",
+   "kind": "compressed",
+   "ru": "Все это еще во-первых ... Это тоже ... Ах! простите, несносный язык",
+   "en": "[239] Then pray do not look at me ... [261] Pardon me this once",
+   "note": "Much of the gently teasing exchange (Olga's gaze, 'second, what to do', lilac of memory) is merged and shortened; Oblomov's long hat-grabbing scene reduced.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "217-232",
+   "kind": "omitted",
+   "ru": "самолюбие везде есть ... Андрей Иваныч говорит, что это почти единственный двигатель ... Анна Васильевна ... Зинаида Михайловна",
+   "en": "",
+   "note": "Olga's long speech on self-love and why she loves Stolz, her remark on tears and men's shame, and the exchange about 'banal' compliments are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "235-239",
+   "kind": "compressed",
+   "ru": "Долго пела она ... Щеки и уши рдели ... Оба они, снаружи неподвижные",
+   "en": "It seemed to be charged with her very soul.",
+   "note": "The second song, its emotional description and the shared trembling of the two are reduced to two sentences.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": "228-229",
+   "kind": "other",
+   "ru": "Что с вами? ... Какое у вас лицо!",
+   "en": "Come!",
+   "note": "[279] 'Come!' replaces 'Что с вами?'; Olga's taking his hand is omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": "0-14",
+   "kind": "omitted",
+   "ru": "Обломову ... грезилась женщина как жена ... Страсть! Все это хорошо в стихах да на сцене",
+   "en": "",
+   "note": "Oblomov's dream of the ideal wife, his theory of calm love versus passion (George Sand, theatre murderers dining together) are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": "15-45",
+   "kind": "omitted",
+   "ru": "Но посмотрим, что за женщина Ольга! ... Они не видались наедине ... Сонечка",
+   "en": "",
+   "note": "Olga's and Oblomov's weeks of embarrassed avoidance and her long inner monologue (plan to reform him, Sonechka, 'I must have encouraged him') are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": "46-137",
+   "kind": "omitted",
+   "ru": "Идет кто-то... ландыши... ветка сирени ... «Неправда?» ... поцеловал в ладонь",
+   "en": "",
+   "note": "The whole park scene is omitted: the meeting, the lilac and lily-of-the-valley, Oblomov's retraction 'it was only the music', Olga's wounded reaction and forgiveness, the kiss on her palm.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": "0-57",
+   "kind": "omitted",
+   "ru": "Он опять пошел по той же аллее ... Анисья ... Захар",
+   "en": "",
+   "note": "Oblomov's joy ('Ольга' written in dust), the Zakhar and Anisya household chapter (her order, his jealousy, the tray, the tea and soap) are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": "58-112",
+   "kind": "omitted",
+   "ru": "Обломов все лежал на диване ... Ольга любит меня ... ветка ... «Только музыка действует на вас?»",
+   "en": "",
+   "note": "Oblomov's dreams of a life with Olga, his doubts (Stolz as rival) and the second lilac-branch conversation, ending with Olga guessing his thought, are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": "0-53",
+   "kind": "omitted",
+   "ru": "Весь этот день был днем постепенного разочарования ... тетка Ольги ... барон фон Лангваген",
+   "en": "",
+   "note": "Portrait of the aunt, Baron von Langwagen, and the cool, correct relations of aunt and niece are omitted; Hogarth's earlier 'aunt' is never described.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": "54-91",
+   "kind": "omitted",
+   "ru": "Ольга не показывалась ... Она пела так чисто ... как все",
+   "en": "",
+   "note": "Olga's sudden maturity and cool manner, her colourless singing and Oblomov's disappointment and sulking are omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": "92-153",
+   "kind": "omitted",
+   "ru": "Захар! ... Дур-р-р-ак! ... Не ужинайте ... ячмень",
+   "en": "",
+   "note": "The comic Zakhar scene (Olga's messages, 'he ate two chickens', 'lies all day') is omitted.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": "154-246",
+   "kind": "omitted",
+   "ru": "Обломов избегал весь парк ... Сонетку ... Цвет жизни и... Мою досаду",
+   "en": "",
+   "note": "The reconciliation walk, Olga embroidering a sonetka for the baron, 'lilac branch means my vexation', and 'Half... search for the other half' are omitted; Hogarth passes straight to the later 'she lived in him alone' summary.",
+   "reader": 8
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "0-49",
+   "kind": "omitted",
+   "ru": "С тех пор не было внезапных перемен в Ольге",
+   "en": "",
+   "note": "Olga's quiet new inner life, nature and dreams, Stolz's prophecy, Oblomov's thoughts of her, his errands and outings, her beauty are mostly omitted; only 288 sums up.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "50-52",
+   "kind": "compressed",
+   "ru": "Как он любит меня!",
+   "en": "Whenever she detected in his soul...",
+   "note": "Her reproaches and his yawn-snapping are kept but condensed; also placed before the question scenes.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "54",
+   "kind": "omitted",
+   "ru": "Какой еще жизни и деятельности хочет Андрей?",
+   "en": "",
+   "note": "Oblomov's complaint about Stolz and his daily walks is omitted.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "26-40",
+   "kind": "omitted",
+   "ru": "Ольга, Ольга! — осторожно, почти шепотом",
+   "en": "",
+   "note": "The hill scene (Olga hiding, Oblomov climbing) is omitted; the dialogue starts without setting.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "60-61",
+   "kind": "omitted",
+   "ru": "отыскивать гравюры",
+   "en": "",
+   "note": "Searching shops for engravings and sleepless nights of reading are omitted.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "63-65",
+   "kind": "mistranslated",
+   "ru": "А не спроси я, оно и не похоже",
+   "en": "Do you really? But that is not what I have just asked you.",
+   "note": "Olga's remark that he does not look in love unless asked is turned into a deflection.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "66",
+   "kind": "other",
+   "ru": "Если б я заплакал, мне бы так же, как в горе, от слез стало бы легко",
+   "en": "On another occasion he said to her--",
+   "note": "Hogarth adds a linking sentence; the scene is the same.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "68",
+   "kind": "omitted",
+   "ru": "Что со мной?",
+   "en": "",
+   "note": "Oblomov's question is dropped; 'Shall I tell you?' is assigned to Olga.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "72-74",
+   "kind": "mistranslated",
+   "ru": "не поцеловал, а только крепко прижал ее пальцы к губам",
+   "en": "He kissed her hand.",
+   "note": "Pressing fingers to lips and her trying to withdraw are lost.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "75-77",
+   "kind": "mistranslated",
+   "ru": "я не люблю этого: я вас люблю!",
+   "en": "I do not like the term for myself. I like you: that is better.",
+   "note": "'Люблю' (love) is turned into 'like' here and in 'father or mother or nurse or dog', weakening Olga's declaration.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "78-81",
+   "kind": "omitted",
+   "ru": "A propos, где ваш халат?",
+   "en": "",
+   "note": "The dressing-gown joke and Oblomov's reply on 'влюблен' versus 'любить' are omitted; 'can, can--' is garbled.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "83-89",
+   "kind": "omitted",
+   "ru": "Вот где разница между влюбленным и любящим",
+   "en": "",
+   "note": "Dialogue on the difference between being in love and loving is omitted.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "90-91",
+   "kind": "compressed",
+   "ru": "Я люблю иначе",
+   "en": "I feel lost without you.",
+   "note": "Her long answer is cut; Oblomov's thought 'Корделии' is dropped (also 96).",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "97",
+   "kind": "omitted",
+   "ru": "у меня, кажется, достанет сил прожить и пролюбить всю жизнь",
+   "en": "",
+   "note": "Olga's claim that she can love all her life is omitted.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "99",
+   "kind": "mistranslated",
+   "ru": "А есть радости живые, есть страсти?",
+   "en": "Then, since there is joy in life, is there also suffering?",
+   "note": "'Живые радости, страсти' becomes 'suffering'.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "101-104",
+   "kind": "compressed",
+   "ru": "В чем? А вот в чем!",
+   "en": "What? Is not all this so much ecstatic delight?",
+   "note": "Olga's long speech on her happiness in silent company is reduced to two sentences.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": "108-124",
+   "kind": "omitted",
+   "ru": "Верьте же мне",
+   "en": "",
+   "note": "Olga's 'Ни собачонку', her appeal to trust, Oblomov's doubts, 'Люблю, люблю, люблю', and the closing paragraphs on Cordelia and the changing melody are omitted.",
+   "reader": 9
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "0-2",
+   "kind": "omitted",
+   "ru": "Обломов был в том состоянии… закатившееся летнее солнце",
+   "en": "",
+   "note": "Opening of the chapter (afterglow of the meeting, «Люблю, люблю, люблю») is omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "5",
+   "kind": "omitted",
+   "ru": "Он был мрачен, иногда вздыхал",
+   "en": "",
+   "note": "Gestures of gloom are dropped",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "9",
+   "kind": "compressed",
+   "ru": "Не увидимся с Ольгой… где же взять силы?",
+   "en": "“No, I cannot visit Olga to-day”",
+   "note": "Resolve to part is shortened to a few lines (380-382)",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "8",
+   "kind": "other",
+   "ru": "Олин «долг» и «Кто выдумал, что жизнь — счастье?»",
+   "en": "Who was it first pictured life as happiness… ‘Life is a duty,’ says Olga",
+   "note": "Hogarth turns the inner voice into Oblomov's own musing and keeps most of it; the passage is moved before the 'wind/clouds' narration",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "11",
+   "kind": "omitted",
+   "ru": "поужинал или полежал на спине",
+   "en": "",
+   "note": "Narrator's ironic explanation for the mood (supper, lying on back) is omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "13",
+   "kind": "omitted",
+   "ru": "прислушивался к биению своего сердца… попал в каплю горечи",
+   "en": "",
+   "note": "The heart-checking and 'drop of bitterness' are omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "16-17",
+   "kind": "omitted",
+   "ru": "троекратное «люблю» — обман ее глаз… гул от этого голоса",
+   "en": "",
+   "note": "Doubt about Olga's 'I love you' and the future 'chord' of true love are omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "19",
+   "kind": "compressed",
+   "ru": "Штольц указал на него, заразил молодое… сострадание",
+   "en": "Never would she have noticed him… Schtoltz pointed him out",
+   "note": "Shortened; moved after the embroidery image",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "24-26",
+   "kind": "omitted",
+   "ru": "— Захар! … Если от Ильинских придет человек",
+   "en": "He gave orders that he was to be reported as “not at home”",
+   "note": "Dialogue with Zakhar is reduced to one narrative sentence",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "29-39",
+   "kind": "omitted",
+   "ru": "«Вам странно, Ольга Сергеевна (писал он)…",
+   "en": "",
+   "note": "The whole text of Oblomov's letter (paragraphs 29-39) is omitted; only 'he wrote it swiftly' remains",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "42-83",
+   "kind": "omitted",
+   "ru": "Захар … Анисья … горничная Катя, письмо запачкано",
+   "en": "",
+   "note": "The comic scene of the letter, Zakhar's mix-up, Anisya, the maid Katya and the stained letter is omitted (paragraphs 42-83, except the dispatch sentence)",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "43",
+   "kind": "compressed",
+   "ru": "Когда придет человек, отдай ему это письмо",
+   "en": "he dispatched the letter by the hand of Zakhar",
+   "note": "Zakhar's botching of the delivery is lost, so the letter simply reaches Olga",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "45-46",
+   "kind": "omitted",
+   "ru": "Съел два яйца… прислушивался к стуку двери",
+   "en": "",
+   "note": "Oblomov's cheerful breakfast and waiting for a reply are omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "84-86",
+   "kind": "omitted",
+   "ru": "Обломов пошел в обход… Он ждал с замирающим сердцем",
+   "en": "",
+   "note": "Hiding in the bushes to watch Olga is reduced to 'seated himself on the grass'; the motive of spying is lost",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "90",
+   "kind": "omitted",
+   "ru": "«Какая тут возня!»",
+   "en": "",
+   "note": "Oblomov's reflection on the bustle of nature is omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "87-89",
+   "kind": "compressed",
+   "ru": "муравьи… шмель… бабочки",
+   "en": "Among the turf-shoots ants were scurrying",
+   "note": "Nature description shortened; butterflies waltzing dropped",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "99-101",
+   "kind": "omitted",
+   "ru": "— Что я наделал! … Что делать, чтоб не было этих слез?",
+   "en": "",
+   "note": "Oblomov's kneeling and Olga's reproach are omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "103",
+   "kind": "omitted",
+   "ru": "Он посмотрел на нее и мысленно читал себе проклятия",
+   "en": "",
+   "note": "",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "109-112",
+   "kind": "omitted",
+   "ru": "вам завидно стало, что я так тихо была счастлива",
+   "en": "",
+   "note": "Olga's accusation that he envied her calm happiness is omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "114",
+   "kind": "compressed",
+   "ru": "Затем же, зачем спрятались теперь в кусты",
+   "en": "“For the reason that you wished to surprise me here”",
+   "note": "Hogarth keeps the point but drops the 'hid in the bushes' image",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "119-123",
+   "kind": "omitted",
+   "ru": "— Да разве я знал?! … Мне вчера нельзя было прийти сюда",
+   "en": "“And may you always be happy!”",
+   "note": "Olga's speech about the heart's own reason and yesterday's guests is omitted; sentence 420 has no clear source",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "127-130",
+   "kind": "omitted",
+   "ru": "«Она что-то хочет добыть из меня!… Держись, Илья Ильич!»",
+   "en": "",
+   "note": "Oblomov's wariness is omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "132-137",
+   "kind": "omitted",
+   "ru": "Он все еще плохо понимал… Вон какая вышла логика!",
+   "en": "",
+   "note": "Olga's turning of his argument ('then I shall be happy') and his bewilderment are omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "140-144",
+   "kind": "omitted",
+   "ru": "— Эгоизм! — досказал Обломов",
+   "en": "",
+   "note": "Her charge of ingratitude and egoism is omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "145-162",
+   "kind": "omitted",
+   "ru": "— Идите, куда вы хотели идти… Пейте квас: не отравитесь",
+   "en": "",
+   "note": "Most of the quarrel (kvass jibe, 'you condemn yourself in words', 'love only once') is omitted or merged into a few lines (sentences 481-483 are in a different order from the Russian)",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "141",
+   "kind": "other",
+   "ru": "Olga's 'Я во что-нибудь ценю…' and 'Только за одним сидела и ждала счастья'",
+   "en": "Often and often do such questions prevent my sleeping… ‘Even if I have made a mistake…’",
+   "note": "Hogarth merges and reorders Olga's speeches (paragraphs 141-161 are spread over sentences 474-483)",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "167-231",
+   "kind": "omitted",
+   "ru": "— Эти слова… у Сю, кажется… Сирени отошли… Боже мой! Как хорошо жить на свете!",
+   "en": "",
+   "note": "Whole end of the chapter (Sue joke, lilac, 'letter was not needed', the kiss refused, «Никогда!», Olga's running away to sing, Schubert, Oblomov's final thoughts) is omitted; Hogarth ends Part II on 'With you by my side nothing terrible can fall to my lot'",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "177-194",
+   "kind": "omitted",
+   "ru": "Хитрят только ограниченные женщины… Ольга просто умна",
+   "en": "",
+   "note": "Narrator's discussion of cunning vs. Olga's candour is omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": "195-201",
+   "kind": "omitted",
+   "ru": "В-третьих, потому, что в письме этом, как в зеркале",
+   "en": "",
+   "note": "Olga's three reasons why the letter was necessary are omitted",
+   "reader": 10
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": "0-125",
+   "kind": "omitted",
+   "ru": "Обломов дома нашел еще письмо от Штольца… Теперь или никогда!",
+   "en": "",
+   "note": "Whole chapter omitted: Stolz's letter, plans for the house, Olga's character, the night walk in the park and her nervous fit, Sonechka's visit and gossip, Oblomov's vision of Oblomovka and the resolve to propose. Confirmed: no English; Part II ends at sentence 488",
+   "reader": 10
+  },
+  {
+   "chapter": "2.XII",
+   "ru_index": "0-216",
+   "kind": "omitted",
+   "ru": "Он побежал отыскивать Ольгу… Никогда!",
+   "en": "",
+   "note": "Whole chapter omitted: fortune-telling, the confession about meeting secretly, Olga's walking off, the proposal ('будь моей женой'), the 'path of sacrifice' talk and her 'Никогда!'. The engagement is therefore never shown in Hogarth's Part II",
+   "reader": 10
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": "10",
+   "kind": "omitted",
+   "ru": "«Ах, боже мой, что я наделал!»",
+   "en": "",
+   "note": "Oblomov's inner cry at the forgotten lease is not rendered; Hogarth only says he remembered signing.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": "13-20",
+   "kind": "compressed",
+   "ru": "Я еду за границу… Не поедешь!",
+   "en": "\"I am sure you are not\"; \"half-year's rent\"",
+   "note": "The quarrel over the passport, the 800-rouble penalty, four other tenants and the landlady's brother Ivan Matveich is boiled down to a few lines; Ivan Matveich is not named.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": "22-31",
+   "kind": "compressed",
+   "ru": "От центра... Лежать-то? Нет, уж я теперь не лежу",
+   "en": "\"From the centre of the city?\"",
+   "note": "Tarantiev's jibe about lying down and Oblomov's \"I no longer lie\" are lost; Hogarth just says Oblomov would not say why.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": "38-50",
+   "kind": "compressed",
+   "ru": "три целковых... двадцать два рубля... на обед",
+   "en": "\"cab fare... three roubles\"",
+   "note": "The cab-fare haggling is shortened; the arithmetic (22 roubles, 7 roubles owing) is blurred and the order of lines changed.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": "51-62",
+   "kind": "compressed",
+   "ru": "Захар: Ничего нету... щетка да две чашки",
+   "en": "\"We have no food ready\"",
+   "note": "The Zakhar/Tarantiev row over shirt, waistcoat, brush and cups is kept but Zakhar's \"пропил\" accusation and the swearing are dropped.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": "63-81",
+   "kind": "omitted",
+   "ru": "Диво, право: Обломов гуляет в роще... Иван Матвеич... золотой человек... Тарантьев! Молчи, чего не понимаешь!",
+   "en": "",
+   "note": "Tarantiev's praise of Ivan Matveich, the request to attest the power of attorney, and Oblomov's first outburst striking the table at his insulting Stolz are all omitted.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": "82-84",
+   "kind": "compressed",
+   "ru": "шляпа... Дай-ка, брат, на лето",
+   "en": "\"attempted unsuccessfully to borrow the former\"",
+   "note": "The hat scene and Tarantiev's exit are summed up in one sentence.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": "82-84",
+   "kind": "added",
+   "ru": "",
+   "en": "\"perceiving Oblomov to be possessed both of a hat and a cap\"",
+   "note": "Hogarth's own summary sentence; the Russian has Oblomov silently taking the hat from Tarantiev's head.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": "1-2",
+   "kind": "omitted",
+   "ru": "Он стал перед зеркалом... Два «никогда»",
+   "en": "",
+   "note": "The mirror, smile and the 'two nevers' remark are omitted.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": "6-7",
+   "kind": "compressed",
+   "ru": "щелканье счетов... Разве это жизнь?.. И Андрею она нравится!",
+   "en": "\"What would this amount to? ... Was it life?\"",
+   "note": "Compressed into rhetorical questions; the clause about the bailiff and Casta diva is merged into one sentence.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": "10",
+   "kind": "compressed",
+   "ru": "побегу к Ольге... дам ему двадцать пять рублей",
+   "en": "\"Unable any longer to keep his fancies to himself\"",
+   "note": "Oblomov's long daydream of telling aunt, baron, Stolz, Zakhar and Anisya is reduced to one sentence.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": "14-32",
+   "kind": "compressed",
+   "ru": "Первый... идти в палату... Андрей Иванович писал...",
+   "en": "\"What ought we to do first, then?\"",
+   "note": "Olga's step-by-step dialogue is shortened to a few lines; mention of Stolz's letter and the second step is lost.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": "33",
+   "kind": "compressed",
+   "ru": "Какая странная эта Ольга!",
+   "en": "\"Olga wishes for ever to be on the move.\"",
+   "note": "Oblomov's disappointment at no 'long whisper' is shortened; 'торопиться жить' becomes 'live life at top speed'.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": "34-150",
+   "kind": "omitted",
+   "ru": "На другой день он... Пшеницына... Агафья Матвеевна... Акулина с петухом... братец идет",
+   "en": "",
+   "note": "The whole visit to the Vyborg side is omitted: the trip to town, the street, the widow Pshenitsyn and her household, her brother's approach. Agafya Matveevna is not introduced here.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": "1",
+   "kind": "compressed",
+   "ru": "мебель Ильинских... не знал, где и на ночь приклонить голову",
+   "en": "\"Oblomov saw a vanload of the Ilyinskis' furniture come past\"",
+   "note": "Compressed.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": "3",
+   "kind": "omitted",
+   "ru": "Он прошелся по ее пустым комнатам",
+   "en": "",
+   "note": "Oblomov's walk through Olga's empty rooms is omitted.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": "8-16",
+   "kind": "compressed",
+   "ru": "Три дня сряду... на шестой Ольга... ехать с Выборгской стороны — три часа",
+   "en": "\"on the sixth day... a trifle awkward\"",
+   "note": "Days three to six, the shop meetings and meeting acquaintances are compressed; the three-hour trip is dropped.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": "15-20",
+   "kind": "omitted",
+   "ru": "Скажем тетке... А ты в палате был?",
+   "en": "",
+   "note": "Oblomov asks to tell the aunt, Olga asks if he has been to the office and spoken to the landlord's brother.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": "29-148",
+   "kind": "omitted",
+   "ru": "Захар... кофе... хозяйка... пирог... Иван Матвеич... контракт на 1354 рубля... куда деньги вышли",
+   "en": "",
+   "note": "Entire sequel is omitted: Agafya Matveevna's coffee and pie, her bare elbows, Ivan Matveich's portrait and contract demands (700 + 150 + 250 + 154 roubles), the missing money and Zakhar's bookkeeping scene.",
+   "reader": 11
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "0-105",
+   "kind": "omitted",
+   "ru": "Он сказал Ольге, что переговорил с братом хозяйки",
+   "en": "",
+   "note": "Flat-hunting prices, Olga's party and theatre box, Agafya and Anisya in the kitchen, Oblomov's quiet days, the long talk with Agafya, the opera scene are all omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "106-107",
+   "kind": "added",
+   "ru": "Однажды тишина в природе и в доме была идеальная",
+   "en": "A few days later, Oblomov was lolling on the sofa and playing with one of his slippers",
+   "note": "Hogarth's own linking sentence introduces the Zakhar scene; the quiet atmosphere is dropped",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "89-99",
+   "kind": "omitted",
+   "ru": "— Что это за господин... — Dieu sait!",
+   "en": "",
+   "note": "The overheard 'Какой-то Обломов... Dieu sait' scene at the opera, which sets off his fear of gossip, is missing, along with the French phrase",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "108-134",
+   "kind": "compressed",
+   "ru": "— Вы нашли квартиру? ... — Известно какая: ваша!",
+   "en": "“Have you yet found for yourself another flat?” ... “Because I suppose the wedding will be taking place soon after Christmas.”",
+   "note": "Zakhar's wedding question is kept but the dialogue is trimmed; Zakhar's retreat to the kitchen and Oblomov's reaction are shortened",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "136-162",
+   "kind": "compressed",
+   "ru": "Через час он кликнул Захара... Захар сделал шаг и стал как монумент",
+   "en": "Summoning Zakhar to his presence, he again asked him how he had dared to spread such rumours.",
+   "note": "The long comic scene of calling Zakhar, his refusal to approach, and the second interrogation is reduced to one sentence",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "148-162",
+   "kind": "other",
+   "ru": "",
+   "en": "‘Have you yet heard the news?’ ... ‘And what is she like?",
+   "note": "Hogarth moves the imitated gossip voices (RU 168) into the middle of the marriage speech",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "157-162",
+   "kind": "omitted",
+   "ru": "Катя сказала Семену, Семен Никите, Никита Василисе",
+   "en": "",
+   "note": "The comic chain of gossip (Катя - Семен - Никита - Василиса - Анисья) and Zakhar's 'все женятся' are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "164-177",
+   "kind": "omitted",
+   "ru": "Как же с тремястами душ женятся другие?",
+   "en": "",
+   "note": "Zakhar's remark that others marry on 300 souls, Oblomov's rant about small flats and Olga at the market, and the Oblomovka income 'тысящи яко две помене' are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "133",
+   "kind": "mistranslated",
+   "ru": "вся дворня Ильинских",
+   "en": "the whole staff of the Ilyinskis’ servants’ ball",
+   "note": "'дворня' means the household serfs; 'servants' ball' is invented",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "179-213",
+   "kind": "omitted",
+   "ru": "Ты, а не Анисья... Анисья... барон, слышь, сватался за барышню",
+   "en": "",
+   "note": "Anisya's visit is omitted: her denial, the rumour that the baron is courting Olga, and the report that the Ilyinskis pledged their silver (a sign of their money trouble)",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "173",
+   "kind": "compressed",
+   "ru": "А издержки какие? ... Здесь надо тысячу рублей заплатить",
+   "en": "Besides, how could I have afforded the necessary expenses? ... three thousand roubles more",
+   "note": "Expenses speech is shortened, and Hogarth adds the cost of a carriage and a cook in place of Goncharov's 'на отделку... экипаж, повар'",
+   "reader": 12
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": "216-218",
+   "kind": "omitted",
+   "ru": "А он не так воображал себе разговор с Захаром",
+   "en": "",
+   "note": "Oblomov's recalled fantasy of rewarding Zakhar (25 roubles) and the closing 'Что же теперь?' are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "1",
+   "kind": "omitted",
+   "ru": "Сказать ей о глупых толках людей он не хотел",
+   "en": "",
+   "note": "Oblomov's decision not to tell Olga the rumours is omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "0",
+   "kind": "mistranslated",
+   "ru": "решился не ехать к ней в среду, а отложить свидание до воскресенья",
+   "en": "he decided to defer his visit until the following Wednesday",
+   "note": "Goncharov says he postpones it to Sunday; Hogarth gives Wednesday",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "2-5",
+   "kind": "compressed",
+   "ru": "написал в деревню к соседу, своему поверенному, другое письмо",
+   "en": "Having arrived at this decision, he felt easier.",
+   "note": "The second letter to the neighbour and the plan to dine at Ivan Gerasimovich's are dropped",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "7-10",
+   "kind": "omitted",
+   "ru": "— От Ильинской барышни, — сказал Захар.",
+   "en": "",
+   "note": "Zakhar's guess about the letter and Oblomov's worry about Olga's health are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "13-25",
+   "kind": "compressed",
+   "ru": "Опять поднялась было тревога со дна души",
+   "en": "“I cannot go,” he thought to himself.",
+   "note": "Walk to the Summer Garden, the veiled woman, the autumn garden and Olga's walk are mostly omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "27-28",
+   "kind": "omitted",
+   "ru": "— Как ты сюда, каким образом?",
+   "en": "",
+   "note": "His first question how she got there, and her 'Оставь; что за расспросы' are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "40-50",
+   "kind": "omitted",
+   "ru": "feuilles d’automne — помнишь Гюго?",
+   "en": "Let us go for a row in a boat.",
+   "note": "Her forgotten remark, the Hugo phrase 'feuilles d'automne', the cold quilted coats and the Neva view are omitted; the boat invitation is kept",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "58-62",
+   "kind": "omitted",
+   "ru": "— Я за тем звала тебя сегодня сюда",
+   "en": "",
+   "note": "Olga's teasing 'I called you here to say: come tomorrow' is dropped",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "65-86",
+   "kind": "compressed",
+   "ru": "Из какого магазина? ... Смольный!",
+   "en": "“Then you have not come straight from home to-day?” “No, but from a shop, from a jeweller’s.”",
+   "note": "Questions about the shop, the servant, the bracelet and the Smolny church are cut to two lines",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "85-94",
+   "kind": "omitted",
+   "ru": "Я нарочно забыла дома браслет, а ma tante просила меня сходить в магазин",
+   "en": "",
+   "note": "Olga's ruse (the bracelet left at home on purpose, the servant sent home, a story about a dressmaker) is omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "95",
+   "kind": "omitted",
+   "ru": "если Морская и наш дом провалятся",
+   "en": "",
+   "note": "'Морская' (street name) is lost; 'our house were to fall down' remains",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "106-113",
+   "kind": "omitted",
+   "ru": "— Ты говорил это еще на даче",
+   "en": "",
+   "note": "'You said that at the dacha', 'one hand pushing away, the other holding', and the aunt fainting if she said it on Sunday are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "102-120",
+   "kind": "compressed",
+   "ru": "Послушай, Ольга ... Скажут, я увлекал",
+   "en": "“At the risk of vexing and offending you, I ought to tell you something.” ... “To me your conduct seems solely honourable and modest”",
+   "note": "The talk on duty and propriety is shortened; Hogarth says 'walking along this avenue publicly' and reorders some lines",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "126-134",
+   "kind": "compressed",
+   "ru": "Не ты ли, две недели назад, сам торопил меня?",
+   "en": "“I know that, two weeks ago, I myself was urging haste; but at that time I had not thought of the necessary preparations.”",
+   "note": "Olga's reproach 'you urged me two weeks ago' is moved into Oblomov's mouth",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "128-134",
+   "kind": "added",
+   "ru": "Ничего не вижу, вижу только, что ты трус",
+   "en": "“Then your heart is failing you? That I can see clearly.”",
+   "note": "Free version of Olga's 'I see only that you are a coward'; the word 'трус' is softened",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "130-133",
+   "kind": "omitted",
+   "ru": "все замечают, ко мне пристают, намекают лукаво на тебя... по милости Сонечки",
+   "en": "",
+   "note": "Olga's complaint about hints from others, and Sonechka's part in them, is omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "136-141",
+   "kind": "compressed",
+   "ru": "Но завтра таќ приди, к обеду",
+   "en": "“No, no; you must come to-morrow. Do you hear?”",
+   "note": "The farewell is trimmed; the 'wait for the letter' excuse is dropped",
+   "reader": 12
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": "144",
+   "kind": "other",
+   "ru": "«Ах, боже мой, до чего дошло! Какой камень вдруг упал на меня!»",
+   "en": "“What have we not come to! What a mountain of sorrow are you not threatening to bring upon my head!”",
+   "note": "Oblomov's inner cry is given to Olga as speech; the Sonechka, Zakhar, 'франты' list is omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "1-3",
+   "kind": "omitted",
+   "ru": "«Жених, жених!» — написано у всех на лбу",
+   "en": "",
+   "note": "His dread of being looked at as a 'жених' in the Ilyinskis' house (porter, Semyon, Katya) is omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "1-43",
+   "kind": "omitted",
+   "ru": "Он решил, что до получения положительных известий из деревни он будет видеться с Ольгой только в воскресенье",
+   "en": "",
+   "note": "The Wednesday spent at home, the children's lessons, kovrizhki, Agafya's stockings and her 'к свадьбе!' slip, and Anisya's second denial are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "38-43",
+   "kind": "omitted",
+   "ru": "пусть вымоют: может быть, наденете когда-нибудь… к свадьбе!",
+   "en": "",
+   "note": "Agafya's hint of the wedding, Oblomov's 'и она знает — все!' and Zakhar's ban on visiting are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "44-45",
+   "kind": "compressed",
+   "ru": "В четверг Обломов получил опять по городской почте письмо",
+   "en": "“Next day he received a letter in which Olga said that she had spent the whole night weeping.”",
+   "note": "Hogarth says 'next day' and drops the Wednesday/Thursday timing; 'Андрей... привил любовь, как оспу' becomes Schtoltz's fault",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "47",
+   "kind": "omitted",
+   "ru": "Это болезнь — горячка, скаканье с порогами",
+   "en": "",
+   "note": "Oblomov's 'life as fever, rapids and floods' remark is omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "50-51",
+   "kind": "omitted",
+   "ru": "Ответ принес Никита, тот самый... выпроводил его на двор",
+   "en": "",
+   "note": "Nikita's visit with the books, and Oblomov's care that he not gossip in the kitchen, are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "53-60",
+   "kind": "omitted",
+   "ru": "В воскресенье он был с визитом у хозяйки",
+   "en": "",
+   "note": "The Sunday visit with ice cream for the children, the freezing Neva, his thought of crossing to Ivan Gerasimovich's, and Masha's invitation to see the river are omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "63-65",
+   "kind": "omitted",
+   "ru": "вторичный приход Никиты... опухоль в горле",
+   "en": "",
+   "note": "Nikita's second visit and the invented swollen throat are omitted; only the general excuse is given",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "61-62",
+   "kind": "mistranslated",
+   "ru": "заставит Ваню прочесть вслух, тогда и бабушка послушает",
+   "en": "she would get her little girl to read the work to her",
+   "note": "Vanya is her son; Hogarth makes it a girl; 'святки' and the grandmother are dropped",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": "61",
+   "kind": "omitted",
+   "ru": "Он даже смолол ей однажды фунта три кофе",
+   "en": "",
+   "note": "The coffee-grinding detail is omitted",
+   "reader": 12
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "0-6",
+   "kind": "compressed",
+   "ru": "Прошла неделя... Ваня такой понятливый мальчик",
+   "en": "Day succeeded day throughout the week.",
+   "note": "The week at the landlady's (chicks, unread book, Vanya and Masha, the grandmother, the brother) is reduced to two sentences.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "4",
+   "kind": "added",
+   "ru": "",
+   "en": "So comfortable did she make him that he even thought of giving her a book to read",
+   "note": "Invented: Oblomov offering the landlady a book; nothing like it in the Russian.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "7-15",
+   "kind": "omitted",
+   "ru": "мосты наведены... А у него двести рублей в кармане",
+   "en": "That very day he was to come.",
+   "note": "Oblomov learns the bridges are built, imagines the engagement and the present he cannot afford; omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "16-27",
+   "kind": "omitted",
+   "ru": "Катя, навели мосты?",
+   "en": "",
+   "note": "Olga's maid, the bridges, the tip, the plan to pray at Smolny church are omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "28-33",
+   "kind": "omitted",
+   "ru": "надела белое платье... Casta diva",
+   "en": "",
+   "note": "Olga's Sunday preparations and the baron's compliments omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "34-48",
+   "kind": "compressed",
+   "ru": "В апреле вы можете ехать в свое имение",
+   "en": "a lawsuit with regard to her property had ended in her favour",
+   "note": "Baron's news and Olga's scheming about Oblomov (RU 40-48) are two sentences; Hogarth places them before the waiting, as an added link 'Meanwhile'.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "49-56",
+   "kind": "compressed",
+   "ru": "Три, четыре часа — все нет!",
+   "en": "Yet three o'clock arrived--four o'clock--and no Oblomov.",
+   "note": "Olga's waiting compressed; her piano and the two red patches omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "57-107",
+   "kind": "compressed",
+   "ru": "Захар, ты недавно просился у меня в гости",
+   "en": "There was no help for it, so he went out, and found Olga alone.",
+   "note": "Katia's warning and the whole comedy of sending Zakhar, Anisya and the coachman away (RU 70-106) are replaced by one sentence.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "111-133",
+   "kind": "compressed",
+   "ru": "Не ячмень ли сел?",
+   "en": "",
+   "note": "Short exchange kept but Olga's questions and Oblomov's evasions shortened; RU 131 (he cannot talk to the aunt before the lawyer's letter) omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "134-146",
+   "kind": "omitted",
+   "ru": "Катя и няня давно донесли мне... поздравляли меня",
+   "en": "",
+   "note": "Olga's calm reply that servants have long congratulated her, the nanny's pilgrimage, Katia's romance omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "149-153",
+   "kind": "omitted",
+   "ru": "у меня все это время так напугано воображение",
+   "en": "",
+   "note": "Oblomov's plea that his organism is exhausted and Olga's retort omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "162-168",
+   "kind": "compressed",
+   "ru": "Ты спал после обеда",
+   "en": "When dinner is over you need to go to sleep.",
+   "note": "Olga's guess about the after-dinner sleep is kept, but the cluttered room and the dusty inkwell are only partly rendered.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "175-176",
+   "kind": "omitted",
+   "ru": "Ты сомневаешься в моей любви?",
+   "en": "",
+   "note": "Oblomov's offer to die for her and Olga's remark about cunning offers of sacrifice omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "177-194",
+   "kind": "compressed",
+   "ru": "Ты огонь и сила этой машины",
+   "en": "Yes, I am like a machine whereof only you are the fuel",
+   "note": "Oblomov's rapture, Olga's doubt ('Я видала счастливых людей'), his demand to leave the room, the glove-less departure and Anisya in the ditch are omitted; only the machine speech stays.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": "196-209",
+   "kind": "compressed",
+   "ru": "Лишь только замолк скрип колес",
+   "en": "When she had gone he trod the floor as on air.",
+   "note": "His elation, the glove, landlady's linen, opera and evening tea with the baron, the books at night are mostly omitted; the two-rivers thought is moved after 'how clearly she sees life'.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_index": "0-24",
+   "kind": "omitted",
+   "ru": "Захар... нашел... маленькую перчатку",
+   "en": "",
+   "note": "Glove, Zakhar's gossip, Oblomov's lie to the landlady about a seamstress are omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_index": "25-26",
+   "kind": "compressed",
+   "ru": "Прошу покорно передать доверенность другому лицу",
+   "en": "Next day there arrived a letter from the lawyer",
+   "note": "The long letter (income about 3,000, no cash, the road, elections, the ruined house) is one sentence; 'Next day' contradicts the Russian (same evening).",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_index": "27-31",
+   "kind": "omitted",
+   "ru": "Денег ни гроша, три месяца",
+   "en": "",
+   "note": "Oblomov's fears, what he had hoped the letter would say, omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_index": "33-41",
+   "kind": "omitted",
+   "ru": "Занять!... долг — это демон",
+   "en": "",
+   "note": "Debt and mortgage reflections and the call for the landlady's brother are omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": "0-46",
+   "kind": "omitted",
+   "ru": "Я не знаю, что такое барщина",
+   "en": "",
+   "note": "Whole chapter: Oblomov and Ivan Matveyich about the letter, Zatiorty as agent, 'я ничего не знаю', is omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": "0-28",
+   "kind": "omitted",
+   "ru": "Чистейший ямайский... кум",
+   "en": "",
+   "note": "Whole chapter: Ivan Matveyich and Tarantyev scheming over rum is omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.XI",
+   "ru_index": "0-62",
+   "kind": "omitted",
+   "ru": "Четыре месяца! Еще четыре месяца принуждений",
+   "en": "",
+   "note": "Oblomov's climb, the lawyer Zatiorty plan, Olga's faint, Oblomov's new resolve and his bridegroom plan are omitted; Hogarth jumps from the letter to Olga's question.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.XI",
+   "ru_index": "63",
+   "kind": "added",
+   "ru": "Убежден ли ты, что нам ничего не осталось",
+   "en": "asked Olga a few days later",
+   "note": "'A few days later' is invented; in the Russian the scene follows at once; the Hogarth question also merges the earlier chapter's 'marriage not before a year' lines.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.XI",
+   "ru_index": "59-61",
+   "kind": "omitted",
+   "ru": "я наказана, я слишком понадеялась на свои силы... ты уж давно умер",
+   "en": "",
+   "note": "Olga's confession of pride and 'ты уже давно умер' is omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.XI",
+   "ru_index": "47-58",
+   "kind": "compressed",
+   "ru": "Ты не возненавидишь меня?",
+   "en": "",
+   "note": "The exchange of forgiveness ('Любил тебя: это оскорбление!') omitted; only the weeping remains.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.XI",
+   "ru_index": "67-73",
+   "kind": "compressed",
+   "ru": "Если ты скажешь смело и обдуманно да",
+   "en": "I will give you my hand, and together we will go abroad",
+   "note": "The portrait of her mother is omitted; 'Выборгская сторона' kept as 'Veaborg Quarter'.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.XI",
+   "ru_index": "99",
+   "kind": "omitted",
+   "ru": "Я мечтательница, фантазерка!",
+   "en": "",
+   "note": "Olga's self-reproach about her unhappy nature and Sonia omitted.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.XI",
+   "ru_index": "106",
+   "kind": "other",
+   "ru": "Обломовщина!",
+   "en": "“The Disease of Oblomovka.”",
+   "note": "The famous word 'Oblomovshchina' is rendered as 'The Disease of Oblomovka'; Oblomov's kiss and tears on her fingers are cut.",
+   "reader": 13
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "7-8",
+   "kind": "omitted",
+   "ru": "Прилив был очень жесток",
+   "en": "",
+   "note": "Narrator's reflection on grief and resignation is omitted.",
+   "reader": 14
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "10-19",
+   "kind": "omitted",
+   "ru": "Захар отворил подносом дверь",
+   "en": "",
+   "note": "Zakhar's tray and breakfast crash, Anisya, Oblomov's blank look and 'Снег, снег, снег!' are omitted.",
+   "reader": 14
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "12-13",
+   "kind": "compressed",
+   "ru": "Ни петухи, ни лай собаки",
+   "en": "Mechanically he gazed in front of him...",
+   "note": "Long catalogue of morning sounds reduced to one sentence.",
+   "reader": 14
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "20",
+   "kind": "compressed",
+   "ru": "лег в постель и заснул свинцовым, безотрадным сном",
+   "en": "At length he went to bed, and fell into a leaden, an uncomfortable sleep....",
+   "note": "Going to bed is placed before the landlady's pie, with no snow or Zakhar scene.",
+   "reader": 14
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "21-22",
+   "kind": "compressed",
+   "ru": "из двери просунулась обнаженная рука с тарелкой",
+   "en": "\"To-day is Sunday,\" whispered the kindly voice",
+   "note": "Bare arm with the steaming pie omitted; only the landlady's words remain.",
+   "reader": 14
+  },
+  {
+   "chapter": "3.XII",
+   "ru_index": "23",
+   "kind": "compressed",
+   "ru": "у него была горячка",
+   "en": "He returned no answer, for he was in a high fever.",
+   "note": "Summed up with added 'returned no answer'.",
+   "reader": 14
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": "0-6",
+   "kind": "omitted",
+   "ru": "Год прошел со времени болезни",
+   "en": "",
+   "note": "Opening omitted: the year that passed, Zatertyi's report on grain money, quitrent, road and building plan",
+   "reader": 15
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": "7-11",
+   "kind": "compressed",
+   "ru": "повергался в болезненную задумчивость... треск кофейной мельницы",
+   "en": "For many a day after his illness... grinding of the landlady's coffee-mill",
+   "note": "Gloom, snow, landlady and children squeezed into four sentences; id 3 'regained his former mode of life' sums up RU 11",
+   "reader": 15
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": "12-112",
+   "kind": "omitted",
+   "ru": "Осень, лето и зима прошли вяло... Агафья Матвеевна",
+   "en": "",
+   "note": "Rest of chapter omitted: Pshenitsyna's housekeeping, Mukhoyarov's feasts, Oblomov's idyll, her unconscious love for him",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "0-16",
+   "kind": "omitted",
+   "ru": "Иванов день прошел торжественно",
+   "en": "",
+   "note": "Ivan's name-day and Oblomov's name-day dinners, Zakhar's boasting, Tarantiev and Mukhoyarov are omitted",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "17-30",
+   "kind": "compressed",
+   "ru": "Штольц... 'Как я кстати, к самому обеду!'",
+   "en": "One day Schtoltz walked into his room.",
+   "note": "Schtoltz's arrival at the dinner, the flight of Tarantiev and Mukhoyarov, the meal are one sentence; scene moved indoors",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "50",
+   "kind": "mistranslated",
+   "ru": "грустит, плачет неутешными слезами и проклинает тебя",
+   "en": "She is in great distress. She weeps, and will not be comforted.",
+   "note": "'Curses you' dropped; the Russian has Oblomov's alarm and his plea to go at once, kept in 'beg her pardon on my knees'",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "55-58",
+   "kind": "omitted",
+   "ru": "Теперь в Швейцарии... Барон... посватался",
+   "en": "",
+   "note": "Olga in Switzerland, the Baron's refused proposal, Schtoltz's business in the Chamber are omitted",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "61-68",
+   "kind": "compressed",
+   "ru": "Заниматься… в деревню, Илья",
+   "en": "'Because it is quiet here'... 'Oblomovka over again, only worse.'",
+   "note": "Argument about going to the estate and Oblomov's evasions cut; Schtoltz's 'Oblomovka, only worse' kept",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "77-88",
+   "kind": "omitted",
+   "ru": "Поверенный... ограблен кругом",
+   "en": "",
+   "note": "Whole passage on Zatertyi's cheating, the 1,500 roubles, Schtoltz taking Oblomov's power of attorney and the estate lease is omitted",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "92",
+   "kind": "compressed",
+   "ru": "Жизнь мелькнет, как мгновение",
+   "en": "Life passes too swiftly... Would, rather, it were a perpetual fire!",
+   "note": "Schtoltz's speech shortened and partly changed",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "96-100",
+   "kind": "compressed",
+   "ru": "Нет человека, который бы не умел... письмо к Ольге",
+   "en": "Rather, you are determined to be powerless.",
+   "note": "The letter-to-Olga argument is dropped; only the point about Oblomovka upbringing remains",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "103",
+   "kind": "omitted",
+   "ru": "Но Штольц уехал в деревню один",
+   "en": "",
+   "note": "Schtoltz leaving alone, Oblomov's promise to come in autumn omitted",
+   "reader": 15
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": "107-111",
+   "kind": "compressed",
+   "ru": "Она не поверит... жизнь и труд есть цель жизни",
+   "en": "Or say that you have not seen me....",
+   "note": "Dialogue about what to tell Olga and Schtoltz's closing remark that work, not woman, is life's aim are cut",
+   "reader": 15
+  },
+  {
+   "chapter": "4.III",
+   "ru_index": "0-67",
+   "kind": "omitted",
+   "ru": "Тарантьев и Иван Матвеевич... Затертый",
+   "en": "",
+   "note": "Whole chapter has no English: Tarantiev and Mukhoyarov plot in the tavern after the name-day, the lost power of attorney, the plan to swindle Oblomov. Ids 98+ belong to 4.V",
+   "reader": 15
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": "0-269",
+   "kind": "omitted",
+   "ru": "Однажды в Париже Штольц шел по бульвару",
+   "en": "",
+   "note": "Whole chapter has no English (checked ctx lines: ids 98+ belong to 4.V): the Paris meeting with Olga and her aunt, half a year in Paris and Switzerland, Olga's recovery, Schtoltz's love, the proposal and her acceptance",
+   "reader": 15
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": "4-7",
+   "kind": "omitted",
+   "ru": "Захар принес старую скатерть",
+   "en": "",
+   "note": "Zakhar's laying the table and Agafya Matveevna's changed look (thin, worn dress, rough hands) are not shown",
+   "reader": 16
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": "8-39",
+   "kind": "omitted",
+   "ru": "Агафья Матвеевна... вздыхает",
+   "en": "",
+   "note": "Whole backstory omitted: the IOU, Tarankiev's 'legal' scheme, Mukhoyarov's move, the pawned pearls and silver, her sacrifices",
+   "reader": 16
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": "40-57",
+   "kind": "omitted",
+   "ru": "Ваня... по-французски есть много нехороших слов",
+   "en": "",
+   "note": "Breakfast scene with Agafya Matveevna, Vanya and Masha omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": "2-3",
+   "kind": "compressed",
+   "ru": "Захар стал еще неуклюжее",
+   "en": "As for Zakhar, he was more seedy and untidy than ever",
+   "note": "Details of Zakhar and the room kept in brief, matching the Russian closely",
+   "reader": 16
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": "58-79",
+   "kind": "compressed",
+   "ru": "Штольц? ... Надо послать за лафитом",
+   "en": "\"Then it must be Schtoltz again!\"",
+   "note": "Panic over a second dinner (tongue, beans, Swiss cheese, Lafite, no money) reduced to Oblomov's horror",
+   "reader": 16
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": "58-62",
+   "kind": "added",
+   "ru": "Нет, нет, тот, что обедал в ильин день",
+   "en": "\"What can he want with me? However, it does not matter.\"",
+   "note": "Oblomov's reflection is Hogarth's own; in Russian he hides and says he is out",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "0",
+   "kind": "omitted",
+   "ru": "Через два часа пришел Штольц",
+   "en": "",
+   "note": "Two-hour wait and Stolz's return omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "33-35",
+   "kind": "compressed",
+   "ru": "Что, если б другой... Захар, шампанского",
+   "en": "",
+   "note": "Oblomov's long blessing speech and the champagne order shortened",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "37-48",
+   "kind": "omitted",
+   "ru": "Захар... Денег пожалуйте",
+   "en": "",
+   "note": "Zakhar's whispered request for money, the congratulations and Zakhar's confession about the rumour omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "44-45",
+   "kind": "omitted",
+   "ru": "Штольц вынул ассигнацию",
+   "en": "",
+   "note": "Tip for a new coat omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "54-56",
+   "kind": "omitted",
+   "ru": "Casta diva",
+   "en": "",
+   "note": "Olga's singing and Stolz's invitation to the memories of the park and lilac omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "58",
+   "kind": "compressed",
+   "ru": "Мост построен, дом возведен под крышу",
+   "en": "\"You will find great changes occurred in the place.\"",
+   "note": "Stolz's report on bridge, house and new steward reduced to one sentence",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "64-67",
+   "kind": "omitted",
+   "ru": "Штольц поморщился, садясь за стол",
+   "en": "",
+   "note": "Description of the poor dinner, the sour wine and the currant vodka omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "68-79",
+   "kind": "compressed",
+   "ru": "Агафья Матвеевна сама настаивает... Сама крахмалит мне рубашки",
+   "en": "\"No man could be better looked after by a woman than I am by my landlady\"",
+   "note": "Oblomov's long drunken praise of Agafya Matveevna (cooking, shirts, picnic dreams) shortened to a few sentences",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "80-91",
+   "kind": "changed",
+   "ru": "А долг? — вдруг вырвалось у Обломова",
+   "en": "\"I owe her ten thousand roubles on note of hand.\"",
+   "note": "The slip about the debt and Stolz's questioning are replaced by Oblomov stating the sum outright",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "84-88",
+   "kind": "omitted",
+   "ru": "как грозный учитель, глядел на прячущегося ребенка",
+   "en": "",
+   "note": "Oblomov's lie 'Никому, я соврал' omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "94",
+   "kind": "added",
+   "ru": "За припасы?",
+   "en": "\"For board and lodging?\" gasped Schtoltz, horrified.",
+   "note": "Hogarth makes the debt for board and lodging; Russian says for supplies",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "96-97",
+   "kind": "omitted",
+   "ru": "Вдруг Штольц изменился в лице, поймав истину",
+   "en": "",
+   "note": "Stolz's silent deduction omitted; Hogarth makes the question direct",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "99-146",
+   "kind": "omitted",
+   "ru": "Штольц встал и быстро отворил дверь к хозяйке",
+   "en": "",
+   "note": "The long interview with Agafya Matveevna (no IOU, pearls, signing the paper) is omitted entirely",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "137-146",
+   "kind": "omitted",
+   "ru": "Прощайте, до завтра",
+   "en": "",
+   "note": "The promise to return with witnesses and the paper signed by Agafya Matveevna omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "36",
+   "kind": "mistranslated",
+   "ru": "сердце, как колодезь, глубоко",
+   "en": "a heart as deep as the sea",
+   "note": "Well changed to sea",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": "57",
+   "kind": "compressed",
+   "ru": "Воспоминания — или величайшая поэзия",
+   "en": "\"Memories are the height of poetry only when they are memories of happiness.\"",
+   "note": "Rendered fairly; the rest of the speech (thanks, the trip to Oblomovka) reduced",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": "0-58",
+   "kind": "omitted",
+   "ru": "Агафья Матвеевна дала Штольцу свидетельство ... Мухояров",
+   "en": "",
+   "note": "Whole scene of Stolz's certificate, Mukhoyarov's dismissal and the plot with Tarantiev omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": "59",
+   "kind": "compressed",
+   "ru": "Штольц попытался увезти Обломова",
+   "en": "Desirous of taking Oblomov away with him, he nevertheless found all his efforts in that direction ineffectual.",
+   "note": "Oblomov's request for a month and his plans condensed into a linking sentence of Hogarth's",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": "60-74",
+   "kind": "compressed",
+   "ru": "Смотри, Илья, не упади в яму",
+   "en": "\"A warning against a pit into which you may fall\"",
+   "note": "Warning about the landlady kept in outline; her description ('простая баба... грязный быт') and Oblomov's denials cut. This passage is moved into Chapter VI by Hogarth's numbering.",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": "62-70",
+   "kind": "added",
+   "ru": "Отчего ж ты покраснел?",
+   "en": "\"Why are you desirous of knowing?\" he countered.",
+   "note": "Reworded question and answer; the sharp exchange about morality is cut",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": "75-110",
+   "kind": "omitted",
+   "ru": "Ну, прощай ... Тарантьев и Обломов не видались более",
+   "en": "",
+   "note": "Stolz's departure, Tarantiev's last visit and the slap, Zakhar's ejecting him are omitted",
+   "reader": 16
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "0-1",
+   "kind": "compressed",
+   "ru": "Штольц не приезжал несколько лет",
+   "en": "Not for some years did he visit the capital again",
+   "note": "Stolz's letter urging Oblomov to go to the estate, Odessa business and the Crimean cottage are reduced to a sentence about Olga's health; 'for some years' is Hogarth's framing",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "1-65",
+   "kind": "omitted",
+   "ru": "Они поселились в тихом уголке, на морском берегу",
+   "en": "(none)",
+   "note": "The Crimean house and its furnishings, Stolz's views on love and marriage, his education of Olga, their shared reading and work, the lost money and the aunt's death are all omitted",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "66",
+   "kind": "compressed",
+   "ru": "долго оправлялась после родов",
+   "en": "her recovery after the birth of a child had been slow",
+   "note": "Stolz's worry about Olga's health is turned into a bare linking sentence",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "67-78",
+   "kind": "compressed",
+   "ru": "Странен человек! Чем счастье ее было полнее",
+   "en": "What a curious person she was!",
+   "note": "Olga's brooding is kept but shortened; the Russian 'Oblomov-like' fear and her hiding behind a migraine are condensed; the order of the two parts is changed (Olga's mood now follows the Crimea sentence directly)",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "86-91",
+   "kind": "omitted",
+   "ru": "Я кланялся от тебя Бичурину",
+   "en": "(none)",
+   "note": "Stolz's remark about Bichurin, Olga's dry smile and the short exchange about sleepiness are omitted",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "112",
+   "kind": "compressed",
+   "ru": "все тянет меня куда-то еще; я делаюсь ничем недовольна",
+   "en": "something seems still to be drawing me onwards",
+   "note": "Mostly faithful; the plea 'do not look at me' is dropped",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "126-127",
+   "kind": "mistranslated",
+   "ru": "может быть, ты созрела до той поры",
+   "en": "You are too full of life and hitherto been maturing",
+   "note": "Garbled: Stolz half-says 'perhaps you have matured to the point...'; Hogarth turns it into 'hitherto been maturing'; 'It is over--I am still maturing' is Hogarth's own invention",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "127",
+   "kind": "added",
+   "ru": "Говори, пожалуйста, вслух, Андрей",
+   "en": "It is over--I am still maturing,",
+   "note": "Added sentence [329] with no Russian counterpart, inserted into Olga's complaint",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "139",
+   "kind": "mistranslated",
+   "ru": "Но с ними не справишься",
+   "en": "But one can never get even with them.",
+   "note": "Olga says she cannot cope with these thoughts; the English reads oddly and loses the sense",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "160-175",
+   "kind": "omitted",
+   "ru": "Она росла все выше, выше… Андрей видел",
+   "en": "(none)",
+   "note": "Stolz's anxiety to keep Olga's belief in him, the contrast with ordinary wives, Olga's faith and the horror at the thought of Olga living Oblomov's life ('Бедный Илья') are omitted",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "176-177",
+   "kind": "compressed",
+   "ru": "— Бедный Илья! — сказал однажды Андрей вслух",
+   "en": "when Schtoltz happened to mention Oblomov's name, she let fall her sewing",
+   "note": "The spoken cry and Olga's reaction are merged into one sentence; Stolz's name for the thought is lost",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "179-180",
+   "kind": "omitted",
+   "ru": "Подумаешь, что мы живем в то время, когда не было почт",
+   "en": "(none)",
+   "note": "Stolz's remark about vanished friends in the days before the post is omitted",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "185-186",
+   "kind": "compressed",
+   "ru": "Весной будем в Петербурге — узнаем сами",
+   "en": "Next spring we ourselves shall be in Petrograd",
+   "note": "Petersburg rendered 'Petrograd' (the 1914 name); Olga's reply is attached as a separate line",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "189-194",
+   "kind": "omitted",
+   "ru": "Вот далась нам с тобой забота!",
+   "en": "(none)",
+   "note": "Stolz's complaint that the concern has no end, Olga's rebuke and his 'not troublesome but useless' are omitted",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "200",
+   "kind": "compressed",
+   "ru": "Кто же иные? Скажи, ядовитая змея",
+   "en": "Shall I tell you what that something is?",
+   "note": "Stolz's teasing about 'others' and his claim to have taught Olga to love Oblomov are omitted",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "202",
+   "kind": "compressed",
+   "ru": "Узнав раз, его разлюбить нельзя",
+   "en": "Once known, his personality is an entity for which one's love could never die....",
+   "note": "Full speech nearly complete; 'Вот чему ты осталась верна' moved and some phrases shortened",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "202-203",
+   "kind": "other",
+   "ru": "Так это? Угадал?",
+   "en": "Is that so? Have I divined aright?",
+   "note": "Stolz's question is placed before Olga's silence in Hogarth; in Russian Olga is silent after the question",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "204",
+   "kind": "omitted",
+   "ru": "Совсем забыл «голубиную нежность»",
+   "en": "(none)",
+   "note": "The joke about Oblomov's 'dove-like tenderness' is omitted",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "209-216",
+   "kind": "omitted",
+   "ru": "В Петербурге ты возьмешь меня к нему?",
+   "en": "(none)",
+   "note": "Olga's demand to be taken to Oblomov in Petersburg, Stolz's hesitation and warning are omitted; only the final promise survives",
+   "reader": 17
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": "217",
+   "kind": "compressed",
+   "ru": "Помни же, ... Я не забуду этих слов",
+   "en": "Nor shall I ever forget the words which you have just spoken",
+   "note": "Olga's reminder of the 'abyss or wall' condition is shortened to a general remark",
+   "reader": 17
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "0",
+   "kind": "mistranslated",
+   "ru": "Выборгской стороне",
+   "en": "Veaborg Quarter",
+   "note": "Vyborg Side (a district of St Petersburg) rendered as 'Veaborg Quarter' (garbled place name).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "3-10",
+   "kind": "compressed",
+   "ru": "Кухня, чуланы, буфет... камфара...",
+   "en": "The kitchen, the lumber-room, and the pantry... Hams hung from the ceiling",
+   "note": "Long inventory of crockery, teapots, jars, medicine shelves is squeezed into a few sentences and reordered (the camphor smell moved before the hams); RU 6-7 have no English of their own.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "3",
+   "kind": "added",
+   "ru": "братцем",
+   "en": "her brother, Tarantiev's bosom friend",
+   "note": "Hogarth adds an identification the Russian paragraph does not give.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "10-11",
+   "kind": "added",
+   "ru": "",
+   "en": "In short, the place abounded in such commodities as are to be found in the abode of every frugal housewife.",
+   "note": "Hogarth's own summing-up sentence; the Russian has the similar remark about 'any house in any province' only in RU 7.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "16-18",
+   "kind": "omitted",
+   "ru": "Подушки белели, как снег... стеганые",
+   "en": "",
+   "note": "Agafia's quilting of the blankets and dressing-gown on card tables is omitted.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "22-24",
+   "kind": "mistranslated",
+   "ru": "Канарейки весело трещали",
+   "en": "ducks quacked cheerfully",
+   "note": "Canaries rendered as ducks; also 'пока' about the dioramic cage is kept but 'сигары' etc. condensed.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "26-32",
+   "kind": "omitted",
+   "ru": "Агафья Матвеевна была в зените своей жизни... Анисья стала еще живее... шерстяное платье... Захар из серого фрака сделал себе куртку",
+   "en": "",
+   "note": "Agafia's happiness and fullness, Anisia's liveliness, the women's new dresses and hats, Akulina, the dvornik and Zakhar's habits are omitted (only 'every adverse element had disappeared' is kept).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "33-35",
+   "kind": "compressed",
+   "ru": "идеал его жизни осуществился... молнии великих радостей",
+   "en": "the ideal of his life would best be preserved where he was",
+   "note": "Rendered rather freely and expanded ('where humanity engages in constant warfare'); sense kept.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "41-44",
+   "kind": "omitted",
+   "ru": "Илья Ильич завел даже пару лошадей... на масленице и на святой... Пороховые Заводы",
+   "en": "",
+   "note": "Oblomov's pair of slow horses, the family outings at Shrovetide, Easter and Ilyin's Friday, and the closing 'thunderclap' sentence are omitted.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "45",
+   "kind": "mistranslated",
+   "ru": "смородиновая водка",
+   "en": "vodka à raisin",
+   "note": "Currant vodka rendered as 'vodka à raisin' (and 'вино' as beer first).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "52",
+   "kind": "mistranslated",
+   "ru": "на вино",
+   "en": "in wind",
+   "note": "Misprint in the English ('wind' for wine); see en_fixes.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "54",
+   "kind": "omitted",
+   "ru": "Маша, или Ваня, или старый знакомый ... Алексеев",
+   "en": "",
+   "note": "Mostly kept; only 'two hours twice a day' detail kept; no real loss.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "68",
+   "kind": "mistranslated",
+   "ru": "ершика",
+   "en": "herring",
+   "note": "'Ёрш' is a ruff (small perch-like river fish), not a herring.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "70-71",
+   "kind": "compressed",
+   "ru": "забыла капусты к котлетам",
+   "en": "the cutlets and the cabbage",
+   "note": "Kept, but Agafia's 'artful' trick explained as 'The artful Agafia' only.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "78-80",
+   "kind": "omitted",
+   "ru": "Полно дразнить Андрюшу... Машенька, смотри...",
+   "en": "",
+   "note": "Oblomov's scolding of the children during their play is omitted; only the general statement of RU 77 is kept.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "87",
+   "kind": "other",
+   "ru": "Когда же я задремал?",
+   "en": "\"I had gone to sleep, indeed?\" retorted Oblomov",
+   "note": "The English splits Oblomov's retort and places the sentence 'I had gone to sleep' where the Russian has Alexiev's 'Все переговорили'; dialogue lines are shifted by two turns (RU 87-90).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "91-100",
+   "kind": "omitted",
+   "ru": "про англичан, что они ружья да пороху привезли... Пушкин",
+   "en": "",
+   "note": "Alexiev's news (English guns for Spain or India, war with a Turkish pasha) is omitted.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "101",
+   "kind": "other",
+   "ru": "земной шар все охлаждается",
+   "en": "the earth is growing colder every day",
+   "note": "Kept, but the English puts it as a reply to 'Is there nothing new in the political world?' earlier than the Russian, with the Russian's 'silence' question shortened.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "103-108",
+   "kind": "omitted",
+   "ru": "Дмитрий Алексеич сначала упомянули политику... Дмитриев, Карамзин, Батюшков и Жуковский... А Пушкин?... хений",
+   "en": "",
+   "note": "Alexiev's muddled report on literature (Dmitriev, Karamzin, Batiushkov, Zhukovsky, 'genius' Pushkin) is omitted, including the joke on 'хений'.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "109",
+   "kind": "compressed",
+   "ru": "Хозяйка принесла работу... прислушиваясь чуткими ушами",
+   "en": "",
+   "note": "Agafia's sewing and her attentive listening to every sound in the house are omitted.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "116",
+   "kind": "mistranslated",
+   "ru": "Милитриса Кирбитьевна",
+   "en": "Militrissa Kirbitievna",
+   "note": "Nurse's pointing at 'the image of the landlady' is rendered as pointing at 'the figure of his landlady'; sense slightly lost (the fairy-tale beauty of the tale).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "118",
+   "kind": "mistranslated",
+   "ru": "Андрей приехал с отцом",
+   "en": "old Schtoltz and his little boy",
+   "note": "Reasonable; but 'праздник для него' becomes 'to-day is a holiday'.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "131",
+   "kind": "omitted",
+   "ru": "возможно ли? ... без последствий?... левой ногой",
+   "en": "",
+   "note": "Schtoltz's alarmed questions about consequences and Oblomov's lame left leg are omitted from the dialogue (the leg appears earlier, 552).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "147",
+   "kind": "mistranslated",
+   "ru": "Слава богу, что я застал тебя таким же, а не хуже",
+   "en": "Thank God that I have found you the same as before, and not worse!",
+   "note": "Sense kept; but Russian 'задал себе эту задачу' is rendered 'long ago I undertook this task' correctly.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "151",
+   "kind": "mistranslated",
+   "ru": "Услышат... хозяйка",
+   "en": "Is the landlady",
+   "note": "Garbled: the English has 'Is the landlady, and, should she hear us' - the reply is broken.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "155-158",
+   "kind": "compressed",
+   "ru": "Ты погиб, Илья!... Вон из этой ямы",
+   "en": "",
+   "note": "Kept but 'тащил к двери' and 'как крот в норе' only lightly rendered; fine.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "174",
+   "kind": "added",
+   "ru": "Этот ребенок, что я сейчас видел",
+   "en": "So that child which I saw just now is your child?",
+   "note": "Hogarth adds the guess 'is your child', which the Russian does not make before Oblomov's reply.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "178",
+   "kind": "mistranslated",
+   "ru": "отверзлась бездна... каменная стена",
+   "en": "A gulf had opened before him, a high wall had suddenly shot up",
+   "note": "Kept; echo of the earlier line (476/478 of Part 3) preserved.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "183",
+   "kind": "mistranslated",
+   "ru": "Обломовка не в глуши больше... насыпь",
+   "en": "your Oblomovka is no longer in ruins ... clearing away the rubbish",
+   "note": "'Не в глуши' (no longer in a remote backwater) becomes 'no longer in ruins'; 'насыпь' (embankment) becomes 'rubbish'; 'ему поведу Андрея' fine.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": "193",
+   "kind": "other",
+   "ru": "Обломовщина!",
+   "en": "The disease of Oblomovka",
+   "note": "Goncharov's coined word 'Oblomovshchina' is never used; Hogarth always glosses it as 'the disease of Oblomovka'.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "7",
+   "kind": "omitted",
+   "ru": "Три года вдовеет Агафья Матвеевна... занимались подрядами, но разорились... секретаря в канцелярии",
+   "en": "",
+   "note": "The three years of widowhood and the brother's bankruptcy and return to his clerkship are omitted; only 'Later, however, Oblomov became pale' and the death account are in that place.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "5-7",
+   "kind": "other",
+   "ru": "Никто не видел последних его минут... Апоплексический удар повторился еще раз",
+   "en": "No one witnessed his last moments",
+   "note": "The order of sentences differs: the English places the second stroke after the death sentence and compresses the 'Несколько раз делалось ему дурно' passage.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "6",
+   "kind": "omitted",
+   "ru": "принесла было ему, по обыкновению, кофе",
+   "en": "",
+   "note": "The coffee detail is omitted ('entered his room, one morning').",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "8",
+   "kind": "mistranslated",
+   "ru": "Ирина Пантелеевна",
+   "en": "Irina Paptelievna",
+   "note": "Patronymic misprinted (Pantelievna); see en_fixes.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "2",
+   "kind": "added",
+   "ru": "",
+   "en": "Lastly, the same old sleepy dvornik...",
+   "note": "The English sentence about the brother is placed after RU 2's text in the English; ok. Zakhar and Anisia's absence is explained only later.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "11-19",
+   "kind": "omitted",
+   "ru": "Те что? Такие же замарашки ... полгода по смерти Обломова ... нашествие всего семейства братца",
+   "en": "",
+   "note": "Agafia's remark about her own children being 'замарашки' versus the 'барчонок' is kept (858-862), but her first half-year of grief, the tradesman's and the starosta's remarks, and the family's visit and persuasion to live together are omitted (RU 13-19).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "21-25",
+   "kind": "omitted",
+   "ru": "Она двигалась по дому... Она была чужда всего окружающего... в святки... зальется горячими слезами",
+   "en": "",
+   "note": "Agafia's absence of mind, the family's reproaches and the Christmas tears are omitted.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "28",
+   "kind": "omitted",
+   "ru": "С летами она понимала свое прошедшее... семи лет",
+   "en": "",
+   "note": "Her growing understanding of the past and the 'seven years' light is omitted.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "29",
+   "kind": "compressed",
+   "ru": "приезжал на зиму Штольц из деревни",
+   "en": "next winter, when Schtoltz came to town",
+   "note": "Compressed; Schtoltz in the Russian is 'Андрей Иванович' and comes in winters (plural).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": "30-32",
+   "kind": "compressed",
+   "ru": "Напрасно давал ей Штольц отчет в управлении имением",
+   "en": "Likewise, when Schtoltz proposed to render her an account",
+   "note": "Kept but without the detail of the manager sending the income.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "0",
+   "kind": "other",
+   "ru": "Выборгской стороне",
+   "en": "Veaborg Quarter",
+   "note": "Place-name garbled as in 4.IX.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "4",
+   "kind": "mistranslated",
+   "ru": "Mystères de Pétersbourg",
+   "en": "'Mysteries of Petrograd'",
+   "note": "French title lost and Petrograd (renamed only in 1914) substituted.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "12",
+   "kind": "mistranslated",
+   "ru": "Забыл друга своего барина",
+   "en": "your old friend, the bavin Schtoltz",
+   "note": "Misprint 'bavin' for 'barin'; see en_fixes. Zakhar's 'барина' is Oblomov's friend, in English it becomes Zakhar's friend.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "16",
+   "kind": "mistranslated",
+   "ru": "меховую совсем обтертую шапку",
+   "en": "a cap from which the fur had become worn away",
+   "note": "Kept; 'босу ногу' (bare feet) is rendered 'down-at-heel goloshes' (bare feet lost).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "20",
+   "kind": "compressed",
+   "ru": "Бывало, когда Анисья была жива... Тарантьев... ногой ударить",
+   "en": "",
+   "note": "Zakhar's long account compressed; 'Тарантьев все норовил сзади ногой ударить' becomes 'shameful abuse'; 'second year' kept.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "20",
+   "kind": "mistranslated",
+   "ru": "братец барынин",
+   "en": "her brother",
+   "note": "In the English 'her brother' follows Anisia's death and reads as Anisia's brother; the Russian means the mistress's brother.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "22",
+   "kind": "mistranslated",
+   "ru": "Сапоги сами снимают... машинку",
+   "en": "take off their own boots",
+   "note": "Kept; added 'Evidently the idea cut Zakhar to the heart' (939).",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "24",
+   "kind": "mistranslated",
+   "ru": "швейцары",
+   "en": "Swiss lacqueys",
+   "note": "'Швейцар' (porter) rendered as 'Swiss lacqueys'; 'ему ... булавой наотмашь' rendered 'wave one's staff'; 'rascal'/'push by the neck' blurred.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "24",
+   "kind": "compressed",
+   "ru": "Вдругорядь одной старой графине... клопа",
+   "en": "",
+   "note": "Compressed but kept.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "26",
+   "kind": "compressed",
+   "ru": "Нанялся к хозяину, да ноги ознобил",
+   "en": "",
+   "note": "Kept in one sentence.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "30",
+   "kind": "compressed",
+   "ru": "А вас-то как любил",
+   "en": "how fond of yourself he was",
+   "note": "Kept; 'во царствии своем' rendered 'when the heavenly kingdom shall come'.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "31",
+   "kind": "mistranslated",
+   "ru": "приходи на Андрюшу взглянуть: я тебя велю накормить, одеть",
+   "en": "If you like, you can have charge of him",
+   "note": "Schtoltz's offer of food and clothing is changed to putting Zakhar in charge of little Andrei; Russian: 'come to see Andriusha: I'll have you fed and clothed'.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "32",
+   "kind": "added",
+   "ru": "",
+   "en": "But it was after a departing carriage that Zakhar was dispatching his benedictions.",
+   "note": "Hogarth adds a final comic sentence; the Russian says only 'ворчал ... вслед'.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "41-44",
+   "kind": "mistranslated",
+   "ru": "Обломовщина!",
+   "en": "The disease of Oblomovka",
+   "note": "Again the coined word is replaced by an explanatory phrase; 'запиши: может быть, кому-нибудь пригодится' kept.",
+   "reader": 18
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": "45",
+   "kind": "omitted",
+   "ru": "1857 и 1858 гг.",
+   "en": "",
+   "note": "The date line at the end of the novel is omitted.",
+   "reader": 18
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "2.1.XIV",
+   "old": "человека», — — думал",
+   "new": "человека», — думал",
+   "why": "doubled dash"
+  },
+  {
+   "chapter": "2.2.I",
+   "old": "возвращался b00000615.png",
+   "new": "возвращался",
+   "why": "stray image filename from Wikisource page break; AZ reads clean"
+  },
+  {
+   "chapter": "2.2.II",
+   "old": "опять масон. глядя не на лицо",
+   "new": "опять масон, глядя не на лицо",
+   "why": "period instead of comma mid-sentence"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.2.II",
+   "old": "Being? didst thou, and why",
+   "new": "Being? Why didst thou, and why",
+   "why": "word 'Why' dropped and lowercase after question mark; RU 'Почему ты и весь мир...'"
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "2.2.I",
+   "ru_par": 3,
+   "decision": "az",
+   "note": "WS has stray 'b00000615.png' image name in the paragraph (page-break artifact); AZ clean. The page break also splits one paragraph into RU[3]/RU[4] in WS; Maude has it as one paragraph (EN[3]), so group G3 should be read as one paragraph."
+  }
+ ],
+ "captions": {
+  "2.1.XIV": {
+   "en": "Rostóv loses forty-three thousand",
+   "ru": "Ростов проигрывает сорок три тысячи"
+  },
+  "2.1.XV": {
+   "en": "Rostóv returns home; Natásha sings",
+   "ru": "Возвращение Ростова; пение Наташи"
+  },
+  "2.1.XVI": {
+   "en": "Confession to father; Denísov refused",
+   "ru": "Признание отцу; отказ Денисову"
+  },
+  "2.2.I": {
+   "en": "Pierre waits at Torzhók station",
+   "ru": "Пьер на станции в Торжке"
+  },
+  "2.2.II": {
+   "en": "Pierre meets a Freemason",
+   "ru": "Пьер и масон"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "2.1.XV",
+   "en_par": 22,
+   "note": "EN 'It's one—let them sing!' for RU 'всё равно'; Maude probably 'It's all one'; possible dropped word 'all', not fixed"
+  },
+  {
+   "chapter": "2.2.II",
+   "ru_par": 9,
+   "note": "RU 'каменьщиков, сказал проезжий' lacks the dash before 'сказал'; may be source typo, not fixed"
+  },
+  {
+   "chapter": "2.1.XVI",
+   "ru_par": 12,
+   "note": "RU 'рыдая, простите меня!' lacks dash; likely as printed, not fixed"
+  }
+ ],
+ "source_notes": "No omissions or mistranslations found in these five chapters; alignment of all machine groups is acceptable (G3 of 2.2.I merges WS page-break-split paragraphs RU[3]+RU[4] correctly against EN[3]). Maude spells Emilie for Tolstoy's Amélie de Mansfeld and Joseph for Осип: her choices.",
+ "coverage": "All five chapters (2.1.XIV-XVI, 2.2.I-II) read completely, every group in both languages."
+}

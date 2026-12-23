@@ -1,0 +1,1075 @@
+{
+ "slug": "in-the-ravine",
+ "prefix": "In_the_Ravine",
+ "lang": "en",
+ "title": "In the Ravine",
+ "author": "Anton Chekhov",
+ "author_ru": "Антон Чехов",
+ "year": 1900,
+ "title_original": "В овраге",
+ "publication_note": "written in November-December 1899 and first published in 1900 in the magazine «Жизнь»; Chekhov’s last great story of village life",
+ "source_note": "Russian text from ru.wikisource.org (taken from the Academy edition, A. P. Chekhov, Complete Works and Letters, vol. 10, Moscow, 1986), compared word for word with az.lib.ru; one scan error was corrected (“на допил” to “не допил”) and two stray stress marks were removed. Chekhov’s chapters are numbered I-IX; their titles were made for this edition. The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX"
+ ],
+ "names": {
+  "I": "The Village in the Ravine",
+  "II": "The Matchmaking",
+  "III": "The Wedding",
+  "IV": "Anisim’s Farewell",
+  "V": "The Pilgrimage",
+  "VI": "The False Roubles",
+  "VII": "The Keys",
+  "VIII": "The Night Road",
+  "IX": "Three Years On"
+ },
+ "art": {
+  "I": "01_ukleyevo_ravine",
+  "II": "08_bride_viewing",
+  "III": "12_church_wedding",
+  "IV": "16_leaving_ukleyevo",
+  "V": "20_ravine_view",
+  "VI": "26_baby_nikifor",
+  "VII": "29_keys_thrown",
+  "VIII": "32_night_field",
+  "IX": "37_church_gate_bench"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 15,
+   "art": "04_morning_droshky",
+   "caption": "The racing droshky",
+   "caption_ru": "Беговые дрожки"
+  },
+  {
+   "part": "II",
+   "after": 1,
+   "art": "06_anisim_letters",
+   "caption": "Anisim’s letters",
+   "caption_ru": "Письма Анисима"
+  },
+  {
+   "part": "III",
+   "after": 2,
+   "art": "10_samorodov_talk",
+   "caption": "Samorodov and the shirt",
+   "caption_ru": "Самородов и рубаха"
+  },
+  {
+   "part": "III",
+   "after": 20,
+   "art": "13_wedding_feast",
+   "caption": "The wedding dinner",
+   "caption_ru": "Свадебный обед"
+  },
+  {
+   "part": "III",
+   "after": 32,
+   "art": "14_wedding_dance",
+   "caption": "Aksinya dances",
+   "caption_ru": "Аксинья пляшет"
+  },
+  {
+   "part": "IV",
+   "after": 28,
+   "art": "17_lipa_stairs",
+   "caption": "Lipa and the lark",
+   "caption_ru": "Липа и жаворонок"
+  },
+  {
+   "part": "V",
+   "after": 21,
+   "art": "22_tea_at_the_gate",
+   "caption": "Tea at the gate",
+   "caption_ru": "Чай у ворот"
+  },
+  {
+   "part": "V",
+   "after": 34,
+   "art": "24_shed_moon",
+   "caption": "The shed in the moonlight",
+   "caption_ru": "Сарай при луне"
+  },
+  {
+   "part": "VI",
+   "after": 28,
+   "art": "28_old_man_fears",
+   "caption": "The false roubles",
+   "caption_ru": "Фальшивые рубли"
+  },
+  {
+   "part": "VIII",
+   "after": 8,
+   "art": "33_carters_fire",
+   "caption": "The fire by the road",
+   "caption_ru": "Костёр у дороги"
+  },
+  {
+   "part": "VIII",
+   "after": 52,
+   "art": "35_funeral_table",
+   "caption": "After the funeral",
+   "caption_ru": "После похорон"
+  },
+  {
+   "part": "IX",
+   "after": 27,
+   "art": "38_brick_girls_road",
+   "caption": "Coming home from the brick works",
+   "caption_ru": "С кирпичного завода"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_ukleyevo_ravine"
+  },
+  {
+   "id": 4,
+   "art": "02_tsybukin_house"
+  },
+  {
+   "id": 9,
+   "art": "03_varvara_alms"
+  },
+  {
+   "id": 20,
+   "art": "04_morning_droshky"
+  },
+  {
+   "id": 25,
+   "art": "05_khryminy_joyride"
+  },
+  {
+   "id": 29,
+   "art": "06_anisim_letters"
+  },
+  {
+   "id": 33,
+   "art": "07_anisim_sleigh"
+  },
+  {
+   "id": 44,
+   "art": "08_bride_viewing"
+  },
+  {
+   "id": 55,
+   "art": "09_dressmakers"
+  },
+  {
+   "id": 57,
+   "art": "10_samorodov_talk"
+  },
+  {
+   "id": 78,
+   "art": "11_wedding_morning"
+  },
+  {
+   "id": 81,
+   "art": "12_church_wedding"
+  },
+  {
+   "id": 86,
+   "art": "13_wedding_feast"
+  },
+  {
+   "id": 100,
+   "art": "13b_samorodov_toast"
+  },
+  {
+   "id": 104,
+   "art": "14_wedding_dance"
+  },
+  {
+   "id": 118,
+   "art": "15_varvara_unbelief"
+  },
+  {
+   "id": 137,
+   "art": "15b_anisim_bows"
+  },
+  {
+   "id": 147,
+   "art": "16_leaving_ukleyevo"
+  },
+  {
+   "id": 162,
+   "art": "17_lipa_stairs"
+  },
+  {
+   "id": 167,
+   "art": "18_pilgrims_road"
+  },
+  {
+   "id": 185,
+   "art": "19_grove_rest"
+  },
+  {
+   "id": 192,
+   "art": "20_ravine_view"
+  },
+  {
+   "id": 197,
+   "art": "20b_crutch_tells"
+  },
+  {
+   "id": 202,
+   "art": "21_fog_hill"
+  },
+  {
+   "id": 203,
+   "art": "22_tea_at_the_gate"
+  },
+  {
+   "id": 231,
+   "art": "24_shed_moon"
+  },
+  {
+   "id": 252,
+   "art": "25_prison_shadow"
+  },
+  {
+   "id": 258,
+   "art": "26_baby_nikifor"
+  },
+  {
+   "id": 276,
+   "art": "27_cart_with_news"
+  },
+  {
+   "id": 291,
+   "art": "28_old_man_fears"
+  },
+  {
+   "id": 319,
+   "art": "29_keys_thrown"
+  },
+  {
+   "id": 347,
+   "art": "30_steam_and_shadow"
+  },
+  {
+   "id": 355,
+   "art": "31_hospital_pond"
+  },
+  {
+   "id": 363,
+   "art": "32_night_field"
+  },
+  {
+   "id": 366,
+   "art": "33_carters_fire"
+  },
+  {
+   "id": 402,
+   "art": "34_cart_under_stars"
+  },
+  {
+   "id": 434,
+   "art": "35_funeral_table"
+  },
+  {
+   "id": 461,
+   "art": "36_aksinya_works"
+  },
+  {
+   "id": 470,
+   "art": "36b_old_man_fur_coat"
+  },
+  {
+   "id": 476,
+   "art": "37_church_gate_bench"
+  },
+  {
+   "id": 498,
+   "art": "38_brick_girls_road"
+  }
+ ],
+ "art_alt": {
+  "01_ukleyevo_ravine": "Two travellers on the highway look down toward the hollow where only a belfry and factory chimneys show above the fields",
+  "02_tsybukin_house": "The two-storey stone house of old Tsybukin opposite the white church, with the factory chimneys smoking behind and the old man standing in the street",
+  "03_varvara_alms": "Varvara in the doorway of the house gives alms to a beggar woman, an old man and a wanderer waiting in the yard, geraniums in the windows",
+  "04_morning_droshky": "Early morning: old Tsybukin in a big cap in the racing droshky behind a black stallion, his wife and daughter-in-law watching from the house",
+  "05_khryminy_joyride": "At dusk the mill-owners’ sons race a pair of horses through the village while Aksinya strolls in starched skirts with a parasol, a moon rising",
+  "06_anisim_letters": "In the parlour old Tsybukin reads aloud a long letter from his son while Varvara listens by the samovar",
+  "07_anisim_sleigh": "Sleet and slush on the road: a horse draws a sleigh with Anisim to the house, where his father and stepmother watch from the window",
+  "08_bride_viewing": "The viewing of the bride: Lipa in a new pink dress with a scarlet ribbon stands by the door, the old man and Anisim sit at the table, her frightened mother peeks from the kitchen",
+  "09_dressmakers": "Two dressmaker sisters sit on a little mound in the fields with bundles of candles and sardines and weep",
+  "10_samorodov_talk": "Anisim in shiny galoshes and a red cord for a tie tells his stories at the table, new silver coins shining before his father and stepmother",
+  "11_wedding_morning": "The wedding morning: tables laden with fish and hams in the yard, the old man whetting knives, Aksinya running about and a horse with ribbons at the gate",
+  "12_church_wedding": "In the packed church the priest marries Anisim in a black frock coat and dazed Lipa in pink, candles and a chandelier burning before the icon wall",
+  "13_wedding_feast": "The wedding dinner: a long table full of guests while tall, thin Yelizarov raises his glass",
+  "13b_samorodov_toast": "Anisim, drunk, raises a glass to the aunt across the table while Lipa sits beside him turned to stone",
+  "14_wedding_dance": "The evening dance: Aksinya in green whirls with her train, a Khrymin holds a bottle in each hand, the deaf Stepan cracks nuts",
+  "15_varvara_unbelief": "Varvara in her room of icon lamps knits a red stocking while Anisim stands before her and says he does not believe",
+  "15b_anisim_bows": "Anisim bows down to the floor at Varvara’s feet in farewell, she sits startled among the icon lamps",
+  "16_leaving_ukleyevo": "A white horse draws the carriage with the old man and Anisim up out of the ravine, the village, the church and the herd far below",
+  "17_lipa_stairs": "Barefoot Lipa, sleeves rolled, scrubs the porch steps and sings, an old workman and the old man watching",
+  "18_pilgrims_road": "In the evening light Yelizarov and Lipa walk home from the pilgrimage along the road, Praskovya far behind",
+  "19_grove_rest": "In a young aspen grove at sunset they rest by a boundary post, girls’ voices in the trees",
+  "20_ravine_view": "From the hill above the village on a sultry evening: the church and mills in the hollow, rye in stooks, the fair crowd, a boy blowing a toy trumpet and distant thunder",
+  "20b_crutch_tells": "Yelizarov, tall and white-bearded, tells his story on the grass while Lipa and her mother put on their shoes, the village below",
+  "21_fog_hill": "Lipa and Praskovya sit on the hill above a sea of white fog in the ravine, with lights and the cross of the belfry showing through",
+  "22_tea_at_the_gate": "Night in the yard: old Tsybukin and Aksinya at tea by the lamp under the birch, hired mowers sitting in the dark at the gate",
+  "24_shed_moon": "Moonlight in the shed: Lipa and her mother lie by the sleigh, Aksinya lies by the door, the old man in white stands in the doorway",
+  "25_prison_shadow": "The house has darkened and the roof has rusted; old Tsybukin, grey and unkempt, stands in the yard, and in a roundel a barred window of the prison",
+  "26_baby_nikifor": "In the warm room Lipa bows to the baby in his cradle and greets him as grown-up Nikifor Anisimych, Varvara looking on",
+  "27_cart_with_news": "A cart rattles by full of peasants, the old workman has jumped down to tell the news, Aksinya comes from the shop with a bottle and a funnel",
+  "28_old_man_fears": "Night by the lamp: the old man sits bent over the false roubles and tells his troubles to Varvara",
+  "29_keys_thrown": "Aksinya, red-faced, flings a bunch of keys at the feet of the old man and Varvara at their tea under the birch, a crowd gathering at the gate",
+  "30_steam_and_shadow": "The kitchen from the yard: steam pouring from the window and door, two shadows standing still behind it, the deaf Stepan with washing in his arms",
+  "31_hospital_pond": "At sunset the hospital windows blaze on the hill; below by the pond a woman with a horse that will not drink, a boy washing boots, and Lipa sitting alone",
+  "32_night_field": "Under a half-moon and stars Lipa walks fast along the field road with her bundle, her kerchief lost behind her",
+  "33_carters_fire": "By the road at night two carts and a dying fire: the old carter lights his face with an ember to look at Lipa, tall Vavila and a dog beside him",
+  "34_cart_under_stars": "Two carts roll along the night road under the stars, Lipa and the old carter on one, Vavila ahead",
+  "35_funeral_table": "The funeral meal: the guests and the priest with a salted mushroom on his fork, Lipa waiting at table in black",
+  "36_aksinya_works": "Three years on: Aksinya in her carriage with a parasol, a naive smile, the brick works and the women carrying bricks",
+  "36b_old_man_fur_coat": "In an autumn village the old man walks alone in his fur coat with the collar turned up",
+  "37_church_gate_bench": "On the bench by the church gates Yelizarov, the toothless watchman Yakov and old Tsybukin in his fur coat talk at sunset",
+  "38_brick_girls_road": "The women, their faces red with brick dust, come singing home, Lipa in front looking up at the sky; the old man meets them and Lipa gives him a piece of pie"
+ },
+ "focus": {
+  "01_ukleyevo_ravine": [
+   [
+    0.32,
+    0.5
+   ],
+   [
+    0.76,
+    0.42
+   ],
+   [
+    0.55,
+    0.7
+   ]
+  ],
+  "02_tsybukin_house": [
+   [
+    0.45,
+    0.58
+   ],
+   [
+    0.85,
+    0.6
+   ],
+   [
+    0.25,
+    0.55
+   ]
+  ],
+  "03_varvara_alms": [
+   [
+    0.25,
+    0.55
+   ],
+   [
+    0.7,
+    0.8
+   ],
+   [
+    0.4,
+    0.7
+   ]
+  ],
+  "04_morning_droshky": [
+   [
+    0.78,
+    0.65
+   ],
+   [
+    0.15,
+    0.7
+   ],
+   [
+    0.55,
+    0.7
+   ]
+  ],
+  "05_khryminy_joyride": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_anisim_letters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_anisim_sleigh": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_bride_viewing": [
+   [
+    0.83,
+    0.65
+   ],
+   [
+    0.42,
+    0.72
+   ],
+   [
+    0.62,
+    0.68
+   ]
+  ],
+  "09_dressmakers": [
+   [
+    0.38,
+    0.7
+   ],
+   [
+    0.55,
+    0.7
+   ],
+   [
+    0.8,
+    0.35
+   ]
+  ],
+  "10_samorodov_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_wedding_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_church_wedding": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.5,
+    0.2
+   ],
+   [
+    0.82,
+    0.75
+   ]
+  ],
+  "13_wedding_feast": [
+   [
+    0.52,
+    0.5
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "13b_samorodov_toast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_wedding_dance": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.78,
+    0.7
+   ]
+  ],
+  "15_varvara_unbelief": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15b_anisim_bows": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_leaving_ukleyevo": [
+   [
+    0.78,
+    0.7
+   ],
+   [
+    0.2,
+    0.75
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "17_lipa_stairs": [
+   [
+    0.27,
+    0.7
+   ],
+   [
+    0.7,
+    0.8
+   ],
+   [
+    0.4,
+    0.4
+   ]
+  ],
+  "18_pilgrims_road": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.2,
+    0.8
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "19_grove_rest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_ravine_view": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.85,
+    0.85
+   ],
+   [
+    0.1,
+    0.3
+   ]
+  ],
+  "20b_crutch_tells": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21_fog_hill": [
+   [
+    0.3,
+    0.8
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.85,
+    0.65
+   ]
+  ],
+  "22_tea_at_the_gate": [
+   [
+    0.4,
+    0.68
+   ],
+   [
+    0.85,
+    0.75
+   ],
+   [
+    0.6,
+    0.45
+   ]
+  ],
+  "24_shed_moon": [
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.35,
+    0.9
+   ],
+   [
+    0.75,
+    0.9
+   ]
+  ],
+  "25_prison_shadow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_baby_nikifor": [
+   [
+    0.48,
+    0.8
+   ],
+   [
+    0.72,
+    0.6
+   ],
+   [
+    0.28,
+    0.7
+   ]
+  ],
+  "27_cart_with_news": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_old_man_fears": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_keys_thrown": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_steam_and_shadow": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.72,
+    0.65
+   ],
+   [
+    0.9,
+    0.8
+   ]
+  ],
+  "31_hospital_pond": [
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.75,
+    0.75
+   ],
+   [
+    0.62,
+    0.9
+   ]
+  ],
+  "32_night_field": [
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.82,
+    0.2
+   ],
+   [
+    0.15,
+    0.62
+   ]
+  ],
+  "33_carters_fire": [
+   [
+    0.58,
+    0.72
+   ],
+   [
+    0.22,
+    0.72
+   ],
+   [
+    0.82,
+    0.75
+   ]
+  ],
+  "34_cart_under_stars": [
+   [
+    0.6,
+    0.72
+   ],
+   [
+    0.82,
+    0.2
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "35_funeral_table": [
+   [
+    0.52,
+    0.65
+   ],
+   [
+    0.7,
+    0.8
+   ],
+   [
+    0.2,
+    0.65
+   ]
+  ],
+  "36_aksinya_works": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.75,
+    0.75
+   ],
+   [
+    0.2,
+    0.6
+   ]
+  ],
+  "36b_old_man_fur_coat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_church_gate_bench": [
+   [
+    0.42,
+    0.7
+   ],
+   [
+    0.75,
+    0.3
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "38_brick_girls_road": [
+   [
+    0.25,
+    0.75
+   ],
+   [
+    0.6,
+    0.72
+   ],
+   [
+    0.88,
+    0.75
+   ]
+  ]
+ },
+ "fx": {
+  "06_anisim_letters": "flicker",
+  "08_bride_viewing": "flicker",
+  "10_samorodov_talk": "flicker",
+  "12_church_wedding": "flicker",
+  "13_wedding_feast": "flicker",
+  "13b_samorodov_toast": "flicker",
+  "14_wedding_dance": "flicker",
+  "15_varvara_unbelief": "flicker",
+  "15b_anisim_bows": "flicker",
+  "22_tea_at_the_gate": "flicker",
+  "26_baby_nikifor": "flicker",
+  "28_old_man_fears": "flicker",
+  "33_carters_fire": "flicker",
+  "35_funeral_table": "flicker",
+  "07_anisim_sleigh": "snow",
+  "36b_old_man_fur_coat": "leaves",
+  "37_church_gate_bench": "leaves",
+  "30_steam_and_shadow": "flicker"
+ },
+ "glossary": [
+  [
+   "sexton",
+   "the parish clerk (dyachok) who read and sang in church; his greed for caviar is all the village is remembered for."
+  ],
+  [
+   "calico mills",
+   "factories that printed patterns on cotton cloth; the village lives off them, and from them comes its smell of acid and refuse."
+  ],
+  [
+   "Khlysty",
+   "a secret Russian religious sect; the two dressmakers who sew for the wedding belong to it."
+  ],
+  [
+   "district office, elder, clerk",
+   "the volost, the lowest unit of peasant administration: the elder (starshina) and the clerk (pisar) run it and, in the story, cheat everyone who comes."
+  ],
+  [
+   "verst",
+   "an old Russian measure of distance, about a kilometre."
+  ],
+  [
+   "desyatina",
+   "an old measure of land, about 1.1 hectares; Butyokino, the land at the centre of the quarrel, is forty of them."
+  ],
+  [
+   "droshky, tarantass",
+   "light open carriages; the old man’s racing droshky and his tarantass are the signs of his standing."
+  ],
+  [
+   "Krasnaya Gorka",
+   "“Red Hill”, the Sunday after Easter week, the traditional time for weddings."
+  ],
+  [
+   "Thomas week",
+   "the week after Easter Sunday; Anisim brings his gift of new coins then."
+  ],
+  [
+   "an eighth of tea",
+   "the old measure of a trader, one eighth of a pound, about fifty grams."
+  ],
+  [
+   "“God will provide!”",
+   "the usual curt answer to a beggar, meaning: go away, God may give you something, I won’t."
+  ],
+  [
+   "Personal Honorary Citizen",
+   "a civil rank, below the nobility, given to educated men of humble birth; Samorodov, Anisim’s friend, claims it."
+  ],
+  [
+   "Mukhtar",
+   "a nickname, a Muslim name; Anisim gives it to Samorodov for his dark looks."
+  ],
+  [
+   "bittern",
+   "a marsh bird whose deep, hollow booming at night sounds like a cow lowing."
+  ],
+  [
+   "requiem",
+   "the short memorial service (panikhida) for the dead, held in the morning and evening before a funeral."
+  ]
+ ],
+ "thumb_art": "12_church_wedding",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A STORY<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#1a1830",
+  "#0e1018"
+ ],
+ "summary": "A village in a ravine, a rich family that cheats its neighbours, a gentle girl married into it, and what greed does to the people around it. Chekhov’s quiet, devastating story of 1900.",
+ "site_description": "The village of Ukleyevo lies in a ravine, famous for nothing but a sexton who once ate all the caviar at a funeral. Its richest man, old Tsybukin, trades in vodka and rotten meat and gives his elder son Anisim, a detective in the town, a bride: Lipa, a poor and trusting girl. But the son brings home false coins, his younger brother’s wife Aksinya wants everything for herself, and a young mother’s patience is tested to the limit. In nine short chapters Chekhov sets the cruelty of money beside the endurance of simple people, and ends on an evening road, with a mother who is still able to sing. A story of loss, so be ready: a small child dies in it.",
+ "tags": [
+  "Chekhov",
+  "Anton Chekhov",
+  "In the Ravine",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "short story",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Chekhov #audiobook #classicliterature #russianliterature #shortstory #publicdomain",
+ "episodes": [
+  {
+   "title": "The Wedding",
+   "from_part": "I",
+   "to_part": "IV",
+   "thumb_art": "14_wedding_dance",
+   "blurb": "The village of Ukleyevo in its ravine, the rich Tsybukins and their trade in everything, the bride from a poor family, and a wedding feast at which no one sees clearly what is coming.",
+   "title_ru": "Свадьба",
+   "blurb_ru": "Село Уклеево в овраге, богатые Цыбукины, у которых торговля всем на свете, невеста из бедной семьи и свадебный пир, на котором никто не видит, что ждёт впереди."
+  },
+  {
+   "title": "Great Is Mother Russia",
+   "from_part": "V",
+   "to_part": "IX",
+   "thumb_art": "33_carters_fire",
+   "blurb": "A pilgrimage, a false coin, a prison sentence and a quarrel over land that ends in a loss no one can undo; then a night road across the fields, an old carter’s kindness, and the village as it is three years later.",
+   "title_ru": "Велика матушка Россия",
+   "blurb_ru": "Богомолье, фальшивая монета, приговор, ссора из-за земли, после которой уже ничего нельзя вернуть; затем ночная дорога через поля, доброта старика-возчика и село три года спустя."
+  }
+ ],
+ "ru": {
+  "title": "В овраге",
+  "author": "Антон Чехов",
+  "names": {
+   "I": "Село в овраге",
+   "II": "Сватовство",
+   "III": "Свадьба",
+   "IV": "Прощание Анисима",
+   "V": "Богомолье",
+   "VI": "Фальшивые рубли",
+   "VII": "Ключи",
+   "VIII": "Ночная дорога",
+   "IX": "Три года спустя"
+  },
+  "note": "Рассказ 1900 года (написан в конце 1899-го). Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (по изданию: А. П. Чехов, Полное собрание сочинений и писем, т. 10, М., 1986), сверенный слово в слово с az.lib.ru; исправлена одна ошибка сканирования («на допил» на «не допил») и убраны два лишних знака ударения. Главы у Чехова пронумерованы I-IX; названия глав сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Село Уклеево лежит в овраге и известно разве тем, что дьячок на похоронах съел всю икру. Самый богатый человек здесь, старик Цыбукин, торгует водкой, тухлой солониной и всем, что подвернётся, а старшему сыну Анисиму, служащему в сыскном отделении, берут в жёны бедную, доверчивую Липу. Но сын привозит домой фальшивые деньги, жена младшего сына Аксинья хочет всего для себя, и терпение молодой матери испытывается до предела. В девяти коротких главах Чехов ставит рядом жестокость денег и выносливость простых людей и заканчивает вечерней дорогой, по которой мать всё-таки идёт и поёт. Это история утраты, будьте готовы: в ней умирает маленький ребёнок.",
+  "thumb_sub": "РАССКАЗ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Чехов #аудиокнига #русскаяклассика #рассказ #общественноедостояние",
+  "tags": [
+   "Чехов",
+   "Антон Чехов",
+   "В овраге",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "рассказ",
+   "слушать книгу"
+  ]
+ }
+}

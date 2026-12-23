@@ -1,0 +1,236 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.5.XX",
+   "replace_groups_from_index": 30,
+   "replace_groups_to_index": 31,
+   "new_groups": [
+    {
+     "ru": [
+      32,
+      33
+     ],
+     "en": [
+      34,
+      35
+     ]
+    }
+   ],
+   "why": "RU[32] ends with 'Анатоль улыбнулся.' which is EN[35] opening sentence; the two sentences straddle both groups."
+  },
+  {
+   "chapter": "2.5.XXII",
+   "replace_groups_from_index": 18,
+   "replace_groups_to_index": 19,
+   "new_groups": [
+    {
+     "ru": [
+      18,
+      19
+     ],
+     "en": [
+      20,
+      21
+     ]
+    }
+   ],
+   "why": "RU[18] ends 'Она опять заплакала.' which is EN[21] opening 'She began to cry'."
+  },
+  {
+   "chapter": "3.1.II",
+   "replace_groups_from_index": 5,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      11
+     ]
+    }
+   ],
+   "why": "Machine pairing is shifted: Poles' 'Vivat' (RU[7] start) is EN[7], Napoleon at the log is EN[8], and the following RU paragraphs 8-10 map to EN 9-11 one to one."
+  },
+  {
+   "chapter": "3.1.III",
+   "replace_groups_from_index": 15,
+   "replace_groups_to_index": 16,
+   "new_groups": [
+    {
+     "ru": [
+      17,
+      18
+     ],
+     "en": [
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   ],
+   "why": "The letter is split in the Russian at 'Je suis, etc.' and in English into salutation, body, 'I am, etc.', signature; one group is cleaner."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.1.III",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "omission",
+   "ru": "(Russian ends at 'стоявший с высшими из своих сверстников.')",
+   "en": "He was meeting Hélène in Vílna after not having seen her for a long time and did not recall the past, but as Hélène was enjoying the favors of a very important personage and Borís had only recently married, they met as good friends of long standing.",
+   "note": "Maude has a passage that is absent from both the WS and AZ-based Russian text as given; Tolstoy's original has it (Борис встретился в Вильне с Элен...), so the Russian text appears to lack a sentence. Not fixed: exact wording not verifiable here."
+  },
+  {
+   "chapter": "3.1.III",
+   "ru_par": 18,
+   "en_par": 20,
+   "kind": "other",
+   "ru": "Je suis, etc.",
+   "en": "(signed) Alexander",
+   "note": "WS lacks the signature '(signé) Alexandre' and Tolstoy's printed Russian translation of the letter; both are in AZ and the English has the signature. See ru_fix."
+  },
+  {
+   "chapter": "3.1.II",
+   "ru_par": 10,
+   "en_par": 11,
+   "kind": "addition",
+   "ru": "Лошади некоторые тонули, тонули и люди, остальные старались плыть вперед",
+   "en": "the others tried to swim on, some in the saddle and some clinging to their horses' manes",
+   "note": "Small added detail in English, no Russian counterpart."
+  },
+  {
+   "chapter": "2.5.XXII",
+   "ru_par": 29,
+   "en_par": 32,
+   "kind": "addition",
+   "ru": "— Теперь куда прикажете?",
+   "en": "Where to now, your excellency?",
+   "note": "Harmless addition of 'your excellency'; minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.1.II",
+   "old": "несмотря на то. что император",
+   "new": "несмотря на то, что император",
+   "why": "period instead of comma"
+  },
+  {
+   "chapter": "3.1.II",
+   "old": "расчищая дорогу по войскам. скакали",
+   "new": "расчищая дорогу по войскам, скакали",
+   "why": "period and lowercase mid-sentence; comma"
+  },
+  {
+   "chapter": "3.1.II",
+   "old": "— Что ? Что он сказал?",
+   "new": "— Что? Что он сказал?",
+   "why": "stray space before question mark"
+  },
+  {
+   "chapter": "3.1.III",
+   "old": "Je suis, etc.",
+   "new": "Je suis, etc. (signé) Alexandre». [Государь брат мой! Вчера дошло до меня, что, несмотря на прямодушие, с которым соблюдал я мои обязательства в отношении к вашему императорскому величеству, войска ваши перешли русские границы, и только лишь теперь получил из Петербурга ноту, которою граф Лористон извещает меня, по поводу сего вторжения, что ваше величество считаете себя в неприязненных отношениях со мною, с того времени как князь Куракин потребовал свои паспорты. Причины, на которых герцог Бассано основывал свой отказ выдать сии паспорты, никогда не могли бы заставить меня предполагать, чтобы поступок моего посла послужил поводом к нападению. И в действительности, он не имел на то от меня повеления, как было объявлено им самим; и как только я узнал о сем, то немедленно выразил мое неудовольствие князю Куракину, повелев ему исполнять по-прежнему порученные ему обязанности. Ежели ваше величество не расположены проливать кровь наших подданных из-за подобного недоразумения, и ежели вы согласны вывести свои войска из русских владений, то я оставлю без внимания всё происшедшее, и соглашение между нами будет возможно. В противном случае, я буду принужден отражать нападение, которое ничем не было возбуждено с моей стороны. Ваше величество еще имеете возможность избавить человечество от бедствий новой войны. Александр.]",
+   "why": "WS drops the signature, closing guillemet and Tolstoy's printed translation of the letter, present in AZ (and signature in Maude); AZ's OCR garbage 'reèois' is not adopted."
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [
+  {
+   "chapter": "2.5.XXI",
+   "ru_par": 33,
+   "decision": "ws",
+   "note": "AZ contains pasted website junk (comments, ratings) inside the bracketed translation; WS is clean and matches Maude."
+  },
+  {
+   "chapter": "3.1.III",
+   "ru_par": 17,
+   "decision": "ws",
+   "note": "WS 'je reçois' is right; AZ 'reèois' is an encoding error. Both read 'franchis' (printed so)."
+  },
+  {
+   "chapter": "3.1.III",
+   "ru_par": 18,
+   "decision": "other",
+   "note": "WS lacks '(signé) Alexandre' and the translation bracket that AZ has; add them (ru_fix), without AZ's quotation marks and junk."
+  }
+ ],
+ "captions": {
+  "2.5.XX": {
+   "en": "Pierre confronts Anatole",
+   "ru": "Пьер и Анатоль объясняются"
+  },
+  "2.5.XXI": {
+   "en": "Prince Andrew returns to Moscow",
+   "ru": "Возвращение князя Андрея в Москву"
+  },
+  "2.5.XXII": {
+   "en": "Pierre and Natásha; the comet",
+   "ru": "Пьер и Наташа; комета 1812 года"
+  },
+  "3.1.I": {
+   "en": "The causes of the war of 1812",
+   "ru": "Причины войны 1812 года"
+  },
+  "3.1.II": {
+   "en": "Napoleon reaches the Niemen",
+   "ru": "Наполеон на Немане"
+  },
+  "3.1.III": {
+   "en": "Alexander's ball at Zakret",
+   "ru": "Бал у Бенигсена в Закрете"
+  }
+ },
+ "uncertain": [
+  "3.1.III RU[5]: apparent missing sentence about Borís meeting Hélène (see differences); likely a gap in the Russian source text, wording not checked against a third source.",
+  "2.5.XXI G9: EN[9] contains the Speránski sentence (RU[10]) inside the machine group; harmless."
+ ],
+ "source_notes": [
+  "Chapters 3.1.I, 3.1.II, 3.1.III: Maude's footnote '[Old style.]' in 3.1.II is Maude's own, no Russian counterpart; French Napoleonic-soldier speech in 3.1.II appears with Tolstoy's Russian translation in the Russian, English plain, as expected."
+ ],
+ "coverage": "All six chapters (2.5.XX-XXII, 3.1.I-III) read fully, both languages, every group."
+}

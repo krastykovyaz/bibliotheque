@@ -1,0 +1,2999 @@
+{
+ "slug": "the-enchanted-wanderer",
+ "prefix": "The_Enchanted_Wanderer",
+ "lang": "en",
+ "title": "The Enchanted Wanderer",
+ "author": "Nikolai Leskov",
+ "author_ru": "Николай Лесков",
+ "year": 1873,
+ "title_original": "Очарованный странник",
+ "publication_note": "first published in 1873 in the magazine «Русский мир» under the title «Черноземный Телемак» (The Black-Earth Telemachus)",
+ "source_note": "Russian text from ru.wikisource.org (the text of N. Leskov, “Povesti. Rasskazy”, Moscow, Khudozhestvennaya literatura, 1973), compared word for word with az.lib.ru (the same edition). Where the Wikisource copy had scanning errors a word was restored from the other copy (about forty places: for instance «в сидении» → «в видении», «владыка» → «владыко», «лень» → «день»); the editors’ footnotes were left out. Leskov’s chapters are numbered 1-20; their titles were made for this edition. The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX"
+ ],
+ "names": {
+  "I": "The Ladoga Steamer",
+  "II": "The Boy Postilion",
+  "III": "The Pigeons and the Gypsy",
+  "IV": "The Nursemaid",
+  "V": "The Horse Fair",
+  "VI": "The Flogging Match",
+  "VII": "Among the Tatars",
+  "VIII": "The Missionaries",
+  "IX": "The Fire of Talafa",
+  "X": "The Prince’s Horses",
+  "XI": "The Magnetiser",
+  "XII": "The Goblins",
+  "XIII": "Grusha",
+  "XIV": "The Fifty Thousand",
+  "XV": "Evgenia Semyonovna",
+  "XVI": "Makary’s Fair",
+  "XVII": "The Night Bank",
+  "XVIII": "Grusha’s Story",
+  "XIX": "The Caucasus",
+  "XX": "The Monastery"
+ },
+ "art": {
+  "I": "01b_monk_on_deck",
+  "II": "02d_precipice",
+  "III": "03a_pigeons_in_the_stable",
+  "IV": "04d_the_nursemaid_and_the_goat",
+  "V": "05h_two_riders",
+  "VI": "06b_savakirei",
+  "VII": "07a_agashimolla_camp",
+  "VIII": "08b_missionaries_in_yurt",
+  "IX": "09c_fireworks",
+  "X": "10c_horse_lesson",
+  "XI": "11b_the_glass_eater",
+  "XII": "12d_the_goblins",
+  "XIII": "13e_the_boat",
+  "XIV": "14c_fifty_thousand",
+  "XV": "15e_evgenia_semyonovna",
+  "XVI": "16d_makarys_fair",
+  "XVII": "17a_grusha_in_the_dark",
+  "XVIII": "18c_the_old_beekeeper",
+  "XIX": "19c_koisu_swim",
+  "XX": "20h_ladoga_silence"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 23,
+   "art": "01c_sergius_appears",
+   "caption": "Saint Sergius comes to the Metropolitan",
+   "caption_ru": "Преподобный Сергий является владыке"
+  },
+  {
+   "part": "I",
+   "after": 64,
+   "art": "01f_maneater_horse",
+   "caption": "The man-eating horse in the riding-school",
+   "caption_ru": "Конь-людоед в манеже"
+  },
+  {
+   "part": "I",
+   "after": 73,
+   "art": "01h_rarey_and_rum",
+   "caption": "Mr Rarey takes fright over the rum",
+   "caption_ru": "Рарей пугается за ромом"
+  },
+  {
+   "part": "II",
+   "after": 3,
+   "art": "02c_monk_in_dream",
+   "caption": "The monk comes to Golovan in a dream",
+   "caption_ru": "Монах является Головану во сне"
+  },
+  {
+   "part": "II",
+   "after": 35,
+   "art": "02f_count_rooms",
+   "caption": "The count rewards Golovan",
+   "caption_ru": "Граф награждает Голована"
+  },
+  {
+   "part": "IV",
+   "after": 49,
+   "art": "04e_the_dream_by_the_estuary",
+   "caption": "The dream by the estuary: the steppe and the white monastery",
+   "caption_ru": "Сон над лиманом: степь и белый монастырь"
+  },
+  {
+   "part": "IV",
+   "after": 79,
+   "art": "04h_the_uhlan_comes",
+   "caption": "The remount officer comes across the steppe",
+   "caption_ru": "По степи идёт ремонтёр-улан"
+  },
+  {
+   "part": "V",
+   "after": 40,
+   "art": "05d_puffed_cheeks",
+   "caption": "Flyagin puffs out his cheeks for punishment",
+   "caption_ru": "Флягин надул щёки: «извольте ударить»"
+  },
+  {
+   "part": "V",
+   "after": 75,
+   "art": "05i_pulled_apart",
+   "caption": "The Tatars pull the two bidders apart",
+   "caption_ru": "Татары растаскивают спорщиков"
+  },
+  {
+   "part": "V",
+   "after": 125,
+   "art": "05l_the_connoisseur",
+   "caption": "“Chepkun will beat Bakshey down”",
+   "caption_ru": "«Чепкун Бакшея перепорет»"
+  },
+  {
+   "part": "VI",
+   "after": 30,
+   "art": "06e_steppe_doctor",
+   "caption": "Flyagin, the steppe doctor",
+   "caption_ru": "Флягин — степной лекарь"
+  },
+  {
+   "part": "VI",
+   "after": 65,
+   "art": "06h_natasha_skullcap",
+   "caption": "Natasha runs off with Flyagin's skullcap",
+   "caption_ru": "Наташа утащила у Флягина тюбетейку"
+  },
+  {
+   "part": "VIII",
+   "after": 43,
+   "art": "08e_old_jew_by_the_fire",
+   "caption": "An old Jew tells the Tatars of the learned rabbi",
+   "caption_ru": "Старый еврей рассказывает татарам об учёном раввине"
+  },
+  {
+   "part": "IX",
+   "after": 27,
+   "art": "09d_ice_hole",
+   "caption": "The christening at the ice-hole",
+   "caption_ru": "Крещение у проруби"
+  },
+  {
+   "part": "IX",
+   "after": 84,
+   "art": "09g_father_ilya",
+   "caption": "Confession to Father Ilya",
+   "caption_ru": "Исповедь у отца Ильи"
+  },
+  {
+   "part": "X",
+   "after": 12,
+   "art": "10d_bad_horses",
+   "caption": "The prince's purchase",
+   "caption_ru": "Княжеская покупка"
+  },
+  {
+   "part": "XI",
+   "after": 19,
+   "art": "11c_tea_and_decanters",
+   "caption": "Tea on one side, vodka on the other",
+   "caption_ru": "С одной стороны чай, с другой водка"
+  },
+  {
+   "part": "XI",
+   "after": 71,
+   "art": "11f_the_cure",
+   "caption": "The magnetiser's cure",
+   "caption_ru": "Лечение магнетизёра"
+  },
+  {
+   "part": "XII",
+   "after": 73,
+   "art": "12e_the_lit_house",
+   "caption": "Alone before the lit house",
+   "caption_ru": "Один перед освещённым домом"
+  },
+  {
+   "part": "XIII",
+   "after": 14,
+   "art": "13d_front_row",
+   "caption": "In the very front row",
+   "caption_ru": "В самом первом ряду"
+  },
+  {
+   "part": "XIII",
+   "after": 29,
+   "art": "13g_swans_under_her_feet",
+   "caption": "Swans under her feet",
+   "caption_ru": "Лебеди ей под ноги"
+  },
+  {
+   "part": "XIV",
+   "after": 73,
+   "art": "14d_grusha_on_sofa",
+   "caption": "Grusha on the prince’s sofa",
+   "caption_ru": "Груша на княжеском диване"
+  },
+  {
+   "part": "XV",
+   "after": 64,
+   "art": "15f_the_nurses_tea",
+   "caption": "“Our dear little prince has come to see us!”",
+   "caption_ru": "«Князинька к нам приехали!»"
+  },
+  {
+   "part": "XVI",
+   "after": 68,
+   "art": "16e_the_wing_is_gone",
+   "caption": "Of the wing where Grusha lived, not a trace.",
+   "caption_ru": "А от флигеля, где Груша жила, и следа нет."
+  },
+  {
+   "part": "XVIII",
+   "after": 43,
+   "art": "18d_the_last_plea",
+   "caption": "Her last plea on the steep bank",
+   "caption_ru": "Последняя просьба на крутом берегу"
+  },
+  {
+   "part": "XIX",
+   "after": 24,
+   "art": "19d_colonel_tent",
+   "caption": "A confession in the tent",
+   "caption_ru": "Исповедь в палатке"
+  },
+  {
+   "part": "XIX",
+   "after": 58,
+   "art": "19g_fairy_fortune",
+   "caption": "The fairy and the stage prince",
+   "caption_ru": "Фея и театральный князь"
+  },
+  {
+   "part": "XX",
+   "after": 29,
+   "art": "20d_peter_door",
+   "caption": "The door with the Apostle Peter",
+   "caption_ru": "Дверь с апостолом Петром"
+  },
+  {
+   "part": "XX",
+   "after": 58,
+   "art": "20g_pit_newspaper",
+   "caption": "A newspaper for the pit",
+   "caption_ru": "Газета в яму"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01a_steamer_korela"
+  },
+  {
+   "id": 19,
+   "art": "01b_monk_on_deck"
+  },
+  {
+   "id": 34,
+   "art": "01c_sergius_appears"
+  },
+  {
+   "id": 44,
+   "art": "01d_vision_knights"
+  },
+  {
+   "id": 55,
+   "art": "01e_merchant_asks"
+  },
+  {
+   "id": 89,
+   "art": "01f_maneater_horse"
+  },
+  {
+   "id": 97,
+   "art": "01g_taming_at_fili"
+  },
+  {
+   "id": 102,
+   "art": "01h_rarey_and_rum"
+  },
+  {
+   "id": 125,
+   "art": "01i_tale_begins"
+  },
+  {
+   "id": 144,
+   "art": "02a_count_stables"
+  },
+  {
+   "id": 146,
+   "art": "02b_monks_road"
+  },
+  {
+   "id": 147,
+   "art": "02c_monk_in_dream"
+  },
+  {
+   "id": 165,
+   "art": "02d_precipice"
+  },
+  {
+   "id": 173,
+   "art": "02e_road_with_accordion"
+  },
+  {
+   "id": 182,
+   "art": "02f_count_rooms"
+  },
+  {
+   "id": 198,
+   "art": "03a_pigeons_in_the_stable"
+  },
+  {
+   "id": 200,
+   "art": "03b_the_maid_with_the_parasol"
+  },
+  {
+   "id": 217,
+   "art": "03c_the_gypsy_in_the_aspen_copse"
+  },
+  {
+   "id": 230,
+   "art": "04a_the_stolen_horses"
+  },
+  {
+   "id": 243,
+   "art": "04b_the_clerks_release_paper"
+  },
+  {
+   "id": 254,
+   "art": "04c_hired_in_nikolayev"
+  },
+  {
+   "id": 274,
+   "art": "04d_the_nursemaid_and_the_goat"
+  },
+  {
+   "id": 279,
+   "art": "04e_the_dream_by_the_estuary"
+  },
+  {
+   "id": 286,
+   "art": "04f_the_lady_digs_out_the_child"
+  },
+  {
+   "id": 303,
+   "art": "04g_meetings_over_the_estuary"
+  },
+  {
+   "id": 317,
+   "art": "04h_the_uhlan_comes"
+  },
+  {
+   "id": 332,
+   "art": "05a_notes_flung"
+  },
+  {
+   "id": 346,
+   "art": "05b_child_handed"
+  },
+  {
+   "id": 357,
+   "art": "05c_road_to_penza"
+  },
+  {
+   "id": 374,
+   "art": "05d_puffed_cheeks"
+  },
+  {
+   "id": 384,
+   "art": "05e_penza_fair"
+  },
+  {
+   "id": 390,
+   "art": "05f_khan_and_mare"
+  },
+  {
+   "id": 392,
+   "art": "05g_mare_in_flight"
+  },
+  {
+   "id": 398,
+   "art": "05h_two_riders"
+  },
+  {
+   "id": 409,
+   "art": "05i_pulled_apart"
+  },
+  {
+   "id": 438,
+   "art": "05j_equal_whips"
+  },
+  {
+   "id": 454,
+   "art": "05k_the_wager"
+  },
+  {
+   "id": 466,
+   "art": "05l_the_connoisseur"
+  },
+  {
+   "id": 480,
+   "art": "05m_chepkun_rides_off"
+  },
+  {
+   "id": 494,
+   "art": "06a_bay_colt"
+  },
+  {
+   "id": 497,
+   "art": "06b_savakirei"
+  },
+  {
+   "id": 507,
+   "art": "06c_before_the_duel"
+  },
+  {
+   "id": 515,
+   "art": "06d_hidden_by_tatars"
+  },
+  {
+   "id": 528,
+   "art": "06e_steppe_doctor"
+  },
+  {
+   "id": 545,
+   "art": "06f_lost_in_steppe"
+  },
+  {
+   "id": 559,
+   "art": "06g_ankle_walk"
+  },
+  {
+   "id": 571,
+   "art": "06h_natasha_skullcap"
+  },
+  {
+   "id": 587,
+   "art": "06i_carried_off"
+  },
+  {
+   "id": 613,
+   "art": "07a_agashimolla_camp"
+  },
+  {
+   "id": 628,
+   "art": "07b_kolka_at_the_tent"
+  },
+  {
+   "id": 642,
+   "art": "07c_winter_prayer"
+  },
+  {
+   "id": 651,
+   "art": "08a_unfeeling_statue"
+  },
+  {
+   "id": 660,
+   "art": "08b_missionaries_in_yurt"
+  },
+  {
+   "id": 668,
+   "art": "08c_the_little_book"
+  },
+  {
+   "id": 682,
+   "art": "08d_grave_by_the_lake"
+  },
+  {
+   "id": 694,
+   "art": "08e_old_jew_by_the_fire"
+  },
+  {
+   "id": 710,
+   "art": "09a_khivans_arrive"
+  },
+  {
+   "id": 714,
+   "art": "09b_talafa_night"
+  },
+  {
+   "id": 722,
+   "art": "09c_fireworks"
+  },
+  {
+   "id": 737,
+   "art": "09d_ice_hole"
+  },
+  {
+   "id": 749,
+   "art": "09e_chuvash"
+  },
+  {
+   "id": 768,
+   "art": "09f_fishermen_fire"
+  },
+  {
+   "id": 795,
+   "art": "09g_father_ilya"
+  },
+  {
+   "id": 801,
+   "art": "09h_free_with_passport"
+  },
+  {
+   "id": 817,
+   "art": "10a_gypsy_fair"
+  },
+  {
+   "id": 818,
+   "art": "10b_prince_offer"
+  },
+  {
+   "id": 829,
+   "art": "10c_horse_lesson"
+  },
+  {
+   "id": 830,
+   "art": "10d_bad_horses"
+  },
+  {
+   "id": 836,
+   "art": "10e_prince_stable"
+  },
+  {
+   "id": 871,
+   "art": "10f_goings_out"
+  },
+  {
+   "id": 881,
+   "art": "11a_dido_in_the_stable"
+  },
+  {
+   "id": 883,
+   "art": "11b_the_glass_eater"
+  },
+  {
+   "id": 902,
+   "art": "11c_tea_and_decanters"
+  },
+  {
+   "id": 916,
+   "art": "11d_job_on_the_dunghill"
+  },
+  {
+   "id": 930,
+   "art": "11e_before_the_icon"
+  },
+  {
+   "id": 958,
+   "art": "11f_the_cure"
+  },
+  {
+   "id": 974,
+   "art": "11g_put_out_at_night"
+  },
+  {
+   "id": 988,
+   "art": "12a_the_dark_fair"
+  },
+  {
+   "id": 991,
+   "art": "12b_two_noses"
+  },
+  {
+   "id": 1025,
+   "art": "12c_magnetism"
+  },
+  {
+   "id": 1045,
+   "art": "12d_the_goblins"
+  },
+  {
+   "id": 1063,
+   "art": "12e_the_lit_house"
+  },
+  {
+   "id": 1070,
+   "art": "13a_gypsy_house_passage"
+  },
+  {
+   "id": 1074,
+   "art": "13b_smoky_room_tray"
+  },
+  {
+   "id": 1075,
+   "art": "13c_drink_dear_guest"
+  },
+  {
+   "id": 1085,
+   "art": "13d_front_row"
+  },
+  {
+   "id": 1095,
+   "art": "13e_the_boat"
+  },
+  {
+   "id": 1107,
+   "art": "13f_hussar_cap"
+  },
+  {
+   "id": 1112,
+   "art": "13g_swans_under_her_feet"
+  },
+  {
+   "id": 1115,
+   "art": "14a_crystal_cabinet"
+  },
+  {
+   "id": 1132,
+   "art": "14b_reckoning"
+  },
+  {
+   "id": 1170,
+   "art": "14c_fifty_thousand"
+  },
+  {
+   "id": 1213,
+   "art": "14d_grusha_on_sofa"
+  },
+  {
+   "id": 1220,
+   "art": "14e_she_weeps"
+  },
+  {
+   "id": 1232,
+   "art": "15a_grusha_sings_the_prince_yawns"
+  },
+  {
+   "id": 1243,
+   "art": "15b_my_affairs_are_bad"
+  },
+  {
+   "id": 1270,
+   "art": "15c_the_horse_yard"
+  },
+  {
+   "id": 1283,
+   "art": "15d_tea_in_grushas_wing"
+  },
+  {
+   "id": 1303,
+   "art": "15e_evgenia_semyonovna"
+  },
+  {
+   "id": 1332,
+   "art": "15f_the_nurses_tea"
+  },
+  {
+   "id": 1337,
+   "art": "15g_behind_the_cupboards"
+  },
+  {
+   "id": 1377,
+   "art": "16a_through_the_crack"
+  },
+  {
+   "id": 1396,
+   "art": "16b_twenty_thousand"
+  },
+  {
+   "id": 1420,
+   "art": "16c_the_cloudberries"
+  },
+  {
+   "id": 1485,
+   "art": "16d_makarys_fair"
+  },
+  {
+   "id": 1487,
+   "art": "16e_the_wing_is_gone"
+  },
+  {
+   "id": 1488,
+   "art": "16f_night_by_the_river"
+  },
+  {
+   "id": 1490,
+   "art": "17a_grusha_in_the_dark"
+  },
+  {
+   "id": 1506,
+   "art": "17b_her_hands_in_his"
+  },
+  {
+   "id": 1514,
+   "art": "17c_tight_dresses"
+  },
+  {
+   "id": 1525,
+   "art": "18a_the_blue_dress"
+  },
+  {
+   "id": 1546,
+   "art": "18b_the_bee_garden"
+  },
+  {
+   "id": 1559,
+   "art": "18c_the_old_beekeeper"
+  },
+  {
+   "id": 1577,
+   "art": "18d_the_last_plea"
+  },
+  {
+   "id": 1593,
+   "art": "19a_willow_road"
+  },
+  {
+   "id": 1603,
+   "art": "19b_koisu_colonel"
+  },
+  {
+   "id": 1606,
+   "art": "19c_koisu_swim"
+  },
+  {
+   "id": 1617,
+   "art": "19d_colonel_tent"
+  },
+  {
+   "id": 1632,
+   "art": "19e_fita_bureau"
+  },
+  {
+   "id": 1639,
+   "art": "19f_show_booth"
+  },
+  {
+   "id": 1655,
+   "art": "19g_fairy_fortune"
+  },
+  {
+   "id": 1660,
+   "art": "19h_monastery_coachman"
+  },
+  {
+   "id": 1677,
+   "art": "20a_steamer_deck"
+  },
+  {
+   "id": 1686,
+   "art": "20b_elder_prostrations"
+  },
+  {
+   "id": 1700,
+   "art": "20c_stable_sighs"
+  },
+  {
+   "id": 1709,
+   "art": "20d_peter_door"
+  },
+  {
+   "id": 1720,
+   "art": "20e_candles_vigil"
+  },
+  {
+   "id": 1726,
+   "art": "20f_cellar_pit"
+  },
+  {
+   "id": 1739,
+   "art": "20g_pit_newspaper"
+  },
+  {
+   "id": 1744,
+   "art": "20h_ladoga_silence"
+  }
+ ],
+ "art_alt": {
+  "01a_steamer_korela": "A paddle steamer with a tall black funnel trailing smoke sails across grey-blue Lake Ladoga, leaving behind the small wooden town of Korela with its white church and landing-stage.",
+  "01b_monk_on_deck": "On the steamer's deck a row of passengers, among them a bearded merchant, turn towards a huge grey-haired man in a black cassock and tall black cap standing by the rail.",
+  "01c_sergius_appears": "In a dim cell lit by an icon lamp the Metropolitan in his white cowl dozes on a sofa with a book, while through the opened doors an old, kindly saint with a long white beard steps in out of a golden light.",
+  "01d_vision_knights": "In a dark green night sky knights in green on raven-black horses gallop behind a leader with a dark serpent banner, and pale grey shades trail after them like a flock of geese above a sleeping monastery.",
+  "01e_merchant_asks": "On the deck the merchant leans forward and points as he questions the giant monk, who sits calmly on a bench by the rail while other passengers listen.",
+  "01f_maneater_horse": "In a Moscow riding-school with tall arched windows a vicious black horse rears up between two grooms clinging to the reins, while a red-haired Englishman sits thrown on the sand beside his fallen top hat.",
+  "01g_taming_at_fili": "In a green hollow with summer villas beyond, the young giant Flyagin, bare to the waist, gallops on the dark horse with a whip raised high while the grooms run off in all directions.",
+  "01h_rarey_and_rum": "In a lamplit tavern room with a bottle of rum on the table, Flyagin rises and swings up a tumbler with a terrible look, and the red-faced Englishman Rarey makes for the door.",
+  "01i_tale_begins": "At sunset on the steamer the old monk sits on a bench, his listeners gathered round him, with the orange lake and a dark island behind.",
+  "02a_count_stables": "Before Count K.'s yellow mansion with white columns and the long stables, wild steppe horses stand in a fenced yard, and the coachman Severyan stands among them with his small son.",
+  "02b_monks_road": "On a birch-lined road to a monastery the boy postilion on the lead horse stands in his stirrups with his whip raised, nearing a cart where an old monk lies asleep on the hay, the count's calash following behind.",
+  "02c_monk_in_dream": "On a moonlit night the boy sleeps on the hay by the stables, and the pale, weeping ghost of the old monk stands over him.",
+  "02d_precipice": "On a steep road above a deep wooded chasm the count's carriage is held back at the very edge, while the boy hangs from the end of the shaft over the drop and his father picks himself up on the road above.",
+  "02e_road_with_accordion": "A hefty peasant plays the accordion on a hay cart as he drives the boy across golden fields towards the white churches of Voronezh.",
+  "02f_count_rooms": "In the count's rooms the countess sits on a green sofa, the white-whiskered count points to the boy, and the boy stands holding his new accordion while a footman looks on.",
+  "03a_pigeons_in_the_stable": "In a dim stable with horses in their stalls, the young giant Flyagin holds a tiny yellow baby pigeon up to his face while the cock pigeon flutters at him and the hen sits on the nest on a shelf above his bed.",
+  "03b_the_maid_with_the_parasol": "Outside the log stable, the countess's maid in a pink dress, holding a little parasol, scolds Flyagin, who stands by the door near a broom, under the window where the cat's tail is nailed.",
+  "03c_the_gypsy_in_the_aspen_copse": "On a moonlit night in an aspen copse, Flyagin sits on the ground under a bough with a cut cord hanging from it, and a gypsy with a knife stands over him, laughing.",
+  "04a_the_stolen_horses": "At dawn the gypsy and Flyagin gallop across the open country on two stolen horses with wolf's teeth hung on their necks, past a little river, a town with domes far away.",
+  "04b_the_clerks_release_paper": "In a district office, a bald clerk sitting at his desk holds up Flyagin's silver cross and earring, while Flyagin stands waiting for his release paper.",
+  "04c_hired_in_nikolayev": "On the hiring square of Nikolayev, among white houses, cypresses and ships' masts, an enormous tearful official seizes Flyagin by the hand while other men look on.",
+  "04d_the_nursemaid_and_the_goat": "On the sandy bank of the estuary, Flyagin carries the little girl in his arms and the white nanny-goat walks after him, with a whitewashed hut and washing on a line behind.",
+  "04e_the_dream_by_the_estuary": "Flyagin dozes on the sand by the estuary beside the little girl buried to her waist and the goat, while in the scarlet sky a vision floats: steppe riders in shaggy caps, the pale monk on a cloud, and a white monastery with golden domes and angels on its walls, ringed by the sea.",
+  "04f_the_lady_digs_out_the_child": "A weeping lady in a lilac dress kneels on the sand holding the little girl she has dug out, while Flyagin, just awake, looks at her and the goat stands by.",
+  "04g_meetings_over_the_estuary": "In the warm evening by the estuary the lady sits nursing the child with little toys, Flyagin smokes the pipe she gave him, and the goat wears a little bell on a red band.",
+  "04h_the_uhlan_comes": "On the steppe by the estuary, Flyagin holds the child and turns towards an uhlan remount officer who comes striding up, arms akimbo, his greatcoat thrown over his shoulders, while the lady weeps.",
+  "05a_notes_flung": "On the sandy shore of the estuary the giant Flyagin flings the officer's banknotes into the air, while the red-faced uhlan, the young lady and the little girl look on.",
+  "05b_child_handed": "Flyagin hands the little girl to her mother and the uhlan beside their waiting tarantass, while far off his master runs from the town firing a pistol.",
+  "05c_road_to_penza": "At sunset Flyagin drives the tarantass along a steppe road towards Penza, with the uhlan, the lady and the child under its hood.",
+  "05d_puffed_cheeks": "In a room at Penza Flyagin stands to attention with his cheeks puffed out, waiting to be struck, while the uhlan jumps up to embrace him instead.",
+  "05e_penza_fair": "Beyond the river Sura, below the town of Penza, felt tents and droves of horses fill the steppe; gentlemen crowd round a motley tent where Khan Dzhangar sits on a coloured felt, and Flyagin listens to a man from the tavern.",
+  "05f_khan_and_mare": "Tall, thin Khan Dzhangar stands motionless before a small white mare, holding his long whip out to her forehead, as the gentlemen and Flyagin watch.",
+  "05g_mare_in_flight": "A Tatar lad races the white mare across the sand in a cloud of dust, while a rider on a black horse gallops up from beyond the river and Flyagin gazes in delight.",
+  "05h_two_riders": "Fat, sunburnt Bakshey Otuchev and lean, yellow Chepkun Emgurcheyev stand at the white mare's head, each claiming her, while Khan Dzhangar sits on his felt.",
+  "05i_pulled_apart": "Having bid away their robes and saddles, Bakshey and Chepkun strain towards the mare as Tatar peacemakers hold them apart.",
+  "05j_equal_whips": "Stripped to their drawers, Chepkun and Bakshey sit on the ground sole to sole, gripping left hands, while an old Tatar holds up two equal whips before the crowd.",
+  "05k_the_wager": "In the evening light spectators lay wagers on the contest, which goes on far off inside a ring of Tatars, only the raised whips showing above their heads.",
+  "05l_the_connoisseur": "Flyagin's acquaintance holds up his twenty-kopeck piece and explains the art of the contest, while behind them the whips rise above the ring of spectators.",
+  "05m_chepkun_rides_off": "At sunset Chepkun rides away lying on his belly across the white mare, while Khan Dzhangar puffs at his pipe and Flyagin watches.",
+  "06a_bay_colt": "A Tatar lad brings a dark-bay colt racing across the golden steppe so lightly he seems to ride on the air, like the corncrake flying low over the grass.",
+  "06b_savakirei": "Stumpy, red-faced Savakirei raises his fist and challenges all comers, while Flyagin tugs the uhlan by the sleeve and the gentlemen step back.",
+  "06c_before_the_duel": "At dusk Flyagin and Savakirei sit on the ground sole to sole, gripping left hands, with whips lowered, as the old Tatar waits to clap.",
+  "06d_hidden_by_tatars": "As the Russians shout and point, a knot of Tatars closes round the towering Flyagin and hurries him away towards their horses.",
+  "06e_steppe_doctor": "In the Ryn sands, shaven-headed in a skullcap and Tatar robe, Flyagin doctors a horse beside a sack of aloes, as Tatar women and sheep look on.",
+  "06f_lost_in_steppe": "Flyagin trudges alone across the flat, roadless steppe under a blazing sky, as tiny riders appear on the horizon.",
+  "06g_ankle_walk": "Leaning on a stick, Flyagin hobbles bow-legged on his ankles between the felt tents, while the Tatars cheer him on.",
+  "06h_natasha_skullcap": "Inside a felt tent by the fire, the girl Natasha runs off laughing with Flyagin's skullcap held high, while the elder wife sits quietly on her cushions.",
+  "06i_carried_off": "Under the moon, Agashimolla's horsemen gallop away from the feasting camp of the Emgurcheyev horde, carrying Flyagin off with them.",
+  "07a_agashimolla_camp": "In a sunlit steppe camp of white felt tents, a Tatar in a green robe offers two young Tatar wives in long dresses and headscarves to the huge dark-haired Flyagin, who sits crippled on a red felt rug.",
+  "07b_kolka_at_the_tent": "At the open flap of his felt tent Flyagin sits on the ground and lays his hand on a little Tatar child's head, while the silver feather-grass rolls to the horizon, where a pale church seems to rise out of the heat.",
+  "07c_winter_prayer": "On a snowy winter night behind the Tatar camp, with smoking felt tents and two thin horses in the moonlight, Flyagin kneels in the snow and prays.",
+  "08a_unfeeling_statue": "At sunset Flyagin sits motionless with a staff in front of his tent, while Tatars point excitedly towards two bearded strangers in black arriving with a cart.",
+  "08b_missionaries_in_yurt": "Inside a large yurt, mullahs and Tatars sit cross-legged round a red felt while two bearded Russian clergymen in black preach, and Flyagin falls at their feet.",
+  "08c_the_little_book": "In the shade of a tent apart, Flyagin kneels and begs two missionaries for a ransom; the seated one shows him an open register book.",
+  "08d_grave_by_the_lake": "At sunset by a reedy steppe lake, Flyagin bows to the ground beside a fresh low grave marked with a small wooden cross, while his little son stands watching.",
+  "08e_old_jew_by_the_fire": "At night by a campfire among the felt tents, an old white-bearded Jew in rags tells his tale to Tatars sitting round the fire, and Flyagin listens among them.",
+  "09a_khivans_arrive": "On a winter evening in the snowy steppe two strangers ride into the Tatar camp of felt tents, a black-bearded man in a red robe and a red-haired one with little boxes, while Flyagin and the Tatars watch.",
+  "09b_talafa_night": "At night fiery rockets burst red, gold and blue over the dark felt tents, the frightened herd bolts across the snow, and a face peers from a lit tent door.",
+  "09c_fireworks": "Flyagin, huge in his sheepskin, holds up a spinning fire wheel under a bursting rocket, while the old Tatars bow down to the snow around him.",
+  "09d_ice_hole": "At a frozen little river Flyagin pours water from a wooden ladle over a kneeling Tatar's head beside an ice-hole, a line of kneeling Tatars waits, and a small wooden cross marks the missionary's grave.",
+  "09e_chuvash": "In the bare thawing steppe a Chuvash on horseback with his little herd calls to Flyagin, who strides away on foot with a staff.",
+  "09f_fishermen_fire": "At night by the water, among reeds and drying nets, Flyagin sits by a campfire telling his story to a gang of bearded fishermen.",
+  "09g_father_ilya": "In a dim room with icons and a candle, old Father Ilya lays his stole over the head of Flyagin, kneeling for confession at the lectern.",
+  "09h_free_with_passport": "On a sunny country road leading away from the manor and the village church, Flyagin, a free man, holds up his passport with a bundle on a stick.",
+  "10a_gypsy_fair": "At a country fair with striped booths, a gypsy tests horses harnessed to a cart of millet and a cart of apples, while Flyagin points out the fire mark on the horse's forehead to a peasant.",
+  "10b_prince_offer": "By a line of tethered horses at the fair, a slim prince in an officer's coat holds out a banknote to the giant Flyagin.",
+  "10c_horse_lesson": "Flyagin lays his hand on a horse's head and explains its points to the listening prince, while far off a dealer twirls a horse for an officer.",
+  "10d_bad_horses": "In a paddock the proud prince points at the three drooping jades he has bought, and Flyagin laughs.",
+  "10e_prince_stable": "In the morning stable, among horses looking out of their stalls, the prince in a little quilted coat asks Flyagin, standing by the money box, for money.",
+  "10f_goings_out": "At dusk Flyagin stands by a fence gazing after a fine white horse led away down the road, a tavern with lit windows beside him.",
+  "11a_dido_in_the_stable": "In a sunlit stable the huge dark-haired Flyagin wipes the golden-bay mare Dido with a white handkerchief, while a white church shows through the open door.",
+  "11b_the_glass_eater": "In a log-walled fair tavern a ruined gentleman in a shabby black coat crunches an empty vodka glass while customers laugh and Flyagin watches over his teapot.",
+  "11c_tea_and_decanters": "At one table Flyagin sits by his samovar and teacup, facing the long-haired gentleman who gestures beside his vodka decanters.",
+  "11d_job_on_the_dunghill": "At dusk the gentleman stands and raises his hand as he holds forth over a row of empty decanters, while Flyagin listens, chin in hand, by a candle.",
+  "11e_before_the_icon": "Flyagin turns to the icon in the corner to say the Lord's Prayer, while behind him the gentleman stands upright and sober, smiling.",
+  "11f_the_cure": "By candlelight the gentleman waves both hands over a glass of vodka like a choirmaster while Flyagin, seated at the table, waits to drink it.",
+  "11g_put_out_at_night": "Late at night the two drinkers stand swaying outside the bolted door of the lit tavern under a starry sky.",
+  "12a_the_dark_fair": "Alone among the dark booths of the fair on a warm starry night, Flyagin presses his hand to the money under his coat while shadowy figures lurk at the edges.",
+  "12b_two_noses": "Under a hanging lantern Flyagin holds the magnetiser by the shoulders and peers at him, and the drunk man's face seems doubled, with two noses.",
+  "12c_magnetism": "Staggering through the dark lanes of the fair, the magnetiser reaches up and fingers the back of the giant Flyagin's head, letting in his magnetism.",
+  "12d_the_goblins": "Flyagin stands with his back to a lit house full of music, the magnetiser waves glowing hands before him, and little imps with yellow eyes gather at the crossroads.",
+  "12e_the_lit_house": "The magnetiser fades into the dark, and Flyagin, alone and sober, stands before the lit doorway of a strange house, wondering if it is real.",
+  "13a_gypsy_house_passage": "A long dark passage in the gypsy house with matting-covered doors and mirror-star sconces; far down it a tall old gypsy shows a thin guest out, while the huge young Flyagin stands in the foreground listening to a song behind the doors.",
+  "13b_smoky_room_tray": "A low, smoky room under a sagging ceiling, full of gentlemen sitting in a half-circle; the gypsy girl Grusha in a red dress and gold shawl carries a tray of champagne and money among them, and Flyagin stands tall at the back.",
+  "13c_drink_dear_guest": "Grusha bends over her tray of glasses and banknotes before Flyagin, who drinks to her health, while her old father, the gypsy Vasily, points him out to her.",
+  "13d_front_row": "Flyagin, now seated in the front row beside the stout police chief, is touched on the lips with a white handkerchief by Grusha, while the gypsy chorus sits behind in the smoke.",
+  "13e_the_boat": "Grusha sings 'The Boat' with her arm stretched out, her young brother playing the guitar beside her; in the smoke above the listeners float pale waves, a little boat and a golden star.",
+  "13f_hussar_cap": "At dawn the whole room dances: Grusha whirls with a raised arm, a hussar captain in blue and red has thrown his cap at her feet, the stout police chief and others caper behind, and Flyagin alone stays sitting on his chair.",
+  "13g_swans_under_her_feet": "Flyagin dances in a deep squat before Grusha, flinging white hundred-rouble notes into the air, which fall in a heap under her feet; the hussar stands pushed aside and the old gypsy watches.",
+  "14a_crystal_cabinet": "At night in the prince's quarters the dazed Flyagin stands among the shattered glass of a toppled crystal cabinet, while an orderly holds up a candle in the doorway and the prince looks on.",
+  "14b_reckoning": "In a bright room of the prince's estate Flyagin bows low before the prince, who sits in a chair with his long pipe and refuses to be angry.",
+  "14c_fifty_thousand": "In the evening light the prince, his pipe planted on the floor, stretches out his hand and confesses he gave fifty thousand for Grusha, while Flyagin stares at him aghast.",
+  "14d_grusha_on_sofa": "Grusha sits with bowed head in the corner of a wide red sofa, a guitar with a scarlet ribbon on her knees; the prince sits on the floor at her slipper, and Flyagin sits on the floor by the threshold.",
+  "14e_she_weeps": "Grusha, calmed, lays her hand on the head of the weeping prince, who sits on the floor with the guitar, while Flyagin quietly steps out through the lit doorway.",
+  "15a_grusha_sings_the_prince_yawns": "By candlelight Grusha in her red dress sings with a guitar while the prince lolls on a green sofa yawning and the huge young Flyagin sits on a chair by the door, listening.",
+  "15b_my_affairs_are_bad": "In a green drawing room the prince, grown gloomy, waves his hand beside a dinner table with a single bottle of wine, while Flyagin stands by the window and listens.",
+  "15c_the_horse_yard": "A horse-yard full of newly bought horses on a summer day; Flyagin stands among them, the prince's carriage rolls away along the road, and Grusha, with child, watches from the porch of her little wing.",
+  "15d_tea_in_grushas_wing": "Evening tea at a samovar in Grusha's wing: Grusha in dark red presses her fists to her breast in jealous grief, while Flyagin sits at the table trying to comfort her.",
+  "15e_evgenia_semyonovna": "In a light town parlour with an upright piano and a window onto church domes, gentle Evgenia Semyonovna sits with her head bowed while Flyagin stands before her.",
+  "15f_the_nurses_tea": "In a sunny nursery with a cot, the old nurse in a lilac kerchief pours tea from the samovar for Flyagin, a little girl stands nearby, and the housemaid runs in at the door with the news.",
+  "15g_behind_the_cupboards": "In a narrow dim corridor between two big cupboards Flyagin sits half hidden among the lady's hanging skirts, listening towards a locked door at the end edged with light.",
+  "16a_through_the_crack": "Seen as through a crack above a door: the prince sits on a sofa while Evgenia Semyonovna stands at the window, where the carriage is taking her little daughter away.",
+  "16b_twenty_thousand": "The prince stands with both hands thrown out, painting his plans for a cloth mill, while Evgenia Semyonovna sits silent on the sofa beside a table with papers and a lamp.",
+  "16c_the_cloudberries": "The prince takes Evgenia Semyonovna's hand in farewell beside a table with a glass dish of cloudberries, while through the window the carriage comes back with the child.",
+  "16d_makarys_fair": "Makary's fair on the broad Volga: striped stalls and bales of bright cloth, Asiatic merchants in long robes, sailing barges on the river and a red-walled kremlin with golden domes beyond, and Flyagin in the middle taking orders.",
+  "16e_the_wing_is_gone": "On an autumn day Flyagin stands aghast before a freshly painted new house where Grusha's wing used to be; haughty liveried servants watch him and an old woman of the household stands aside.",
+  "16f_night_by_the_river": "On the wedding night Flyagin sits alone on the dark steep bank of a little river, looking at the manor across the water blazing with lights and their trembling reflections, while a pale girl's shape comes running at him out of the dark.",
+  "17a_grusha_in_the_dark": "At night on the steep river bank, the young Flyagin sits on a stone while Grusha, thin and ragged, comes out of the dark and reaches for him; across the river the prince's house blazes with lights.",
+  "17b_her_hands_in_his": "Flyagin holds the hands of Grusha, barefoot in a torn dark dress, on the river bank under the moon, the lit wedding house reflected in the water behind them.",
+  "17c_tight_dresses": "In Grusha's cottage by candlelight she reaches out to the prince in a loose gown, while he turns away to the door; the tight blue dress he had made for her lies over a chair.",
+  "18a_the_blue_dress": "On a summer day Grusha, in her blue moiré dress with a red shawl thrown over it, runs down the porch steps with open arms towards the prince, who has just arrived in his carriage.",
+  "18b_the_bee_garden": "In wild forest country with marsh pools, the prince's carriage stops by a bee-garden and a log farmstead, and three strapping girls in red skirts take Grusha by the arms.",
+  "18c_the_old_beekeeper": "In a sunny forest thicket among old log beehives, an old beekeeper covered in wax gives the exhausted Grusha a cup of water and a cucumber with honey, bees flying round them.",
+  "18d_the_last_plea": "On the steep bank at night Grusha kneels and clasps Flyagin's knees, begging him, and he raises his hand over her head in the sign of the cross; the dark river lies below.",
+  "19a_willow_road": "Under a willow by an autumn high road the young giant Flyagin sits stunned, while far up the road a little winged girl, Grusha's soul, flies away in a whirl of dust and yellow leaves.",
+  "19b_koisu_colonel": "On the bank of the swift Koisu in the Caucasus mountains the colonel sits with his boots off and his feet in the icy water, soldiers and the huge Flyagin behind him, the Tatars hidden in a cleft of the rocks across the river.",
+  "19c_koisu_swim": "Flyagin swims the icy river with a cord in his teeth, and above him Grusha, now a maiden, spreads huge bright wings across the whole river.",
+  "19d_colonel_tent": "At night in a tent, by a candle standing on a drum, Flyagin tells the grey-whiskered colonel the whole story of his life.",
+  "19e_fita_bureau": "In the Petersburg address bureau the other clerks have callers, while Flyagin, a retired officer with the St George's Cross, sits idle at his desk under the useless letter fita.",
+  "19f_show_booth": "On snowy Admiralty Square a crowd watches a show-booth gallery where Flyagin, sewn into a shaggy goat-hide devil's costume with horns and tail, is chased by clerks with padded canvas cudgels.",
+  "19g_fairy_fortune": "Backstage by a brazier of coals, the young fairy Fortune in tulle and wings warms her blue hands; behind her sneaks the stage prince in a paper crown, and the huge devil Flyagin watches him.",
+  "19h_monastery_coachman": "Before a white monastery by the lake, Flyagin, now Father Izmail in a black cassock and tall cap, holds the horse he is harnessing to a cart, still a coachman.",
+  "20a_steamer_deck": "On the deck of the Ladoga steamer at evening the passengers sit and listen as the giant monk Flyagin tells of the devil's temptations in the monastery.",
+  "20b_elder_prostrations": "In a dim cell a white-bearded elder teaches Flyagin, who bows to the ground with his prayer rope before an icon and its red lamp, while a pitiful little imp slinks off in the corner.",
+  "20c_stable_sighs": "Night in the monastery stable: Flyagin lies on the straw under his sheepskin while a dark shape sighs at the moonlit door and little imps grin from the rafters.",
+  "20d_peter_door": "The old church door painted with the Apostle Peter, hung with a cobblestone weight, is pushed open by a horned head, the monastery cow, as Flyagin rises from his sheepskin.",
+  "20e_candles_vigil": "At the all-night vigil before a golden iconostasis, the abbot blesses the loaves while Flyagin, under the candlestand, sends the candles showering down; an old pilgrim woman holds out her candle.",
+  "20f_cellar_pit": "Flyagin sits in a cellar pit grinding salt on a millstone while his fellow monks stand at the edge above and talk down to him, the churches of the monastery behind.",
+  "20g_pit_newspaper": "On a moonlit night Flyagin kneels in prayer in his pit, while the monk Geronty, passing above, throws him down a newspaper.",
+  "20h_ladoga_silence": "At sunset on Lake Ladoga the giant monk stands silent at the steamer's rail, gazing into the distance, the passengers quiet beside him and a monastery island far on the water."
+ },
+ "focus": {
+  "01a_steamer_korela": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.6,
+    0.42
+   ],
+   [
+    0.15,
+    0.25
+   ]
+  ],
+  "01b_monk_on_deck": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.74,
+    0.4
+   ],
+   [
+    0.3,
+    0.4
+   ]
+  ],
+  "01c_sergius_appears": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.75,
+    0.45
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "01d_vision_knights": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.82,
+    0.3
+   ],
+   [
+    0.2,
+    0.4
+   ]
+  ],
+  "01e_merchant_asks": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.65,
+    0.45
+   ],
+   [
+    0.35,
+    0.4
+   ]
+  ],
+  "01f_maneater_horse": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.82,
+    0.65
+   ]
+  ],
+  "01g_taming_at_fili": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.48,
+    0.25
+   ],
+   [
+    0.15,
+    0.7
+   ]
+  ],
+  "01h_rarey_and_rum": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.2,
+    0.3
+   ],
+   [
+    0.82,
+    0.45
+   ]
+  ],
+  "01i_tale_begins": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.4
+   ],
+   [
+    0.75,
+    0.45
+   ]
+  ],
+  "02a_count_stables": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.45,
+    0.62
+   ],
+   [
+    0.35,
+    0.3
+   ]
+  ],
+  "02b_monks_road": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.72,
+    0.3
+   ],
+   [
+    0.2,
+    0.4
+   ]
+  ],
+  "02c_monk_in_dream": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.62,
+    0.5
+   ],
+   [
+    0.2,
+    0.85
+   ]
+  ],
+  "02d_precipice": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.66,
+    0.68
+   ],
+   [
+    0.4,
+    0.25
+   ]
+  ],
+  "02e_road_with_accordion": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.42,
+    0.32
+   ],
+   [
+    0.83,
+    0.52
+   ]
+  ],
+  "02f_count_rooms": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "03a_pigeons_in_the_stable": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.77,
+    0.42
+   ],
+   [
+    0.6,
+    0.45
+   ]
+  ],
+  "03b_the_maid_with_the_parasol": [
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.6,
+    0.37
+   ],
+   [
+    0.37,
+    0.5
+   ]
+  ],
+  "03c_the_gypsy_in_the_aspen_copse": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.4,
+    0.33
+   ],
+   [
+    0.62,
+    0.55
+   ]
+  ],
+  "04a_the_stolen_horses": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.38,
+    0.55
+   ],
+   [
+    0.66,
+    0.5
+   ]
+  ],
+  "04b_the_clerks_release_paper": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.62
+   ],
+   [
+    0.83,
+    0.55
+   ]
+  ],
+  "04c_hired_in_nikolayev": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.6,
+    0.45
+   ]
+  ],
+  "04d_the_nursemaid_and_the_goat": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.48,
+    0.6
+   ],
+   [
+    0.65,
+    0.8
+   ]
+  ],
+  "04e_the_dream_by_the_estuary": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.74,
+    0.3
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "04f_the_lady_digs_out_the_child": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.46,
+    0.62
+   ],
+   [
+    0.22,
+    0.55
+   ]
+  ],
+  "04g_meetings_over_the_estuary": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.72
+   ],
+   [
+    0.66,
+    0.66
+   ]
+  ],
+  "04h_the_uhlan_comes": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.78,
+    0.6
+   ],
+   [
+    0.45,
+    0.62
+   ]
+  ],
+  "05a_notes_flung": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.67,
+    0.33
+   ],
+   [
+    0.45,
+    0.4
+   ]
+  ],
+  "05b_child_handed": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.45,
+    0.45
+   ],
+   [
+    0.21,
+    0.6
+   ]
+  ],
+  "05c_road_to_penza": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.42
+   ],
+   [
+    0.22,
+    0.45
+   ]
+  ],
+  "05d_puffed_cheeks": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.62,
+    0.41
+   ],
+   [
+    0.42,
+    0.47
+   ]
+  ],
+  "05e_penza_fair": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.62,
+    0.66
+   ],
+   [
+    0.18,
+    0.45
+   ]
+  ],
+  "05f_khan_and_mare": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.44,
+    0.4
+   ],
+   [
+    0.58,
+    0.6
+   ]
+  ],
+  "05g_mare_in_flight": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.6,
+    0.55
+   ],
+   [
+    0.84,
+    0.48
+   ]
+  ],
+  "05h_two_riders": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.58,
+    0.4
+   ],
+   [
+    0.2,
+    0.72
+   ]
+  ],
+  "05i_pulled_apart": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.33,
+    0.42
+   ],
+   [
+    0.73,
+    0.42
+   ]
+  ],
+  "05j_equal_whips": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "05k_the_wager": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.68,
+    0.45
+   ]
+  ],
+  "05l_the_connoisseur": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.36,
+    0.38
+   ],
+   [
+    0.59,
+    0.38
+   ]
+  ],
+  "05m_chepkun_rides_off": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.17,
+    0.35
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "06a_bay_colt": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.15,
+    0.88
+   ]
+  ],
+  "06b_savakirei": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.36,
+    0.45
+   ],
+   [
+    0.62,
+    0.4
+   ]
+  ],
+  "06c_before_the_duel": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.62,
+    0.6
+   ]
+  ],
+  "06d_hidden_by_tatars": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.6,
+    0.38
+   ],
+   [
+    0.12,
+    0.35
+   ]
+  ],
+  "06e_steppe_doctor": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.45
+   ],
+   [
+    0.83,
+    0.5
+   ]
+  ],
+  "06f_lost_in_steppe": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.45
+   ],
+   [
+    0.87,
+    0.58
+   ]
+  ],
+  "06g_ankle_walk": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.72,
+    0.5
+   ]
+  ],
+  "06h_natasha_skullcap": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "06i_carried_off": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.48,
+    0.45
+   ],
+   [
+    0.2,
+    0.62
+   ]
+  ],
+  "07a_agashimolla_camp": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.33,
+    0.7
+   ],
+   [
+    0.6,
+    0.66
+   ]
+  ],
+  "07b_kolka_at_the_tent": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.76
+   ],
+   [
+    0.82,
+    0.5
+   ]
+  ],
+  "07c_winter_prayer": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.25,
+    0.66
+   ],
+   [
+    0.7,
+    0.68
+   ]
+  ],
+  "08a_unfeeling_statue": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.66
+   ],
+   [
+    0.75,
+    0.55
+   ]
+  ],
+  "08b_missionaries_in_yurt": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.6,
+    0.5
+   ],
+   [
+    0.44,
+    0.72
+   ]
+  ],
+  "08c_the_little_book": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.66,
+    0.66
+   ],
+   [
+    0.48,
+    0.66
+   ]
+  ],
+  "08d_grave_by_the_lake": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.4,
+    0.82
+   ],
+   [
+    0.7,
+    0.85
+   ]
+  ],
+  "08e_old_jew_by_the_fire": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.31,
+    0.6
+   ],
+   [
+    0.8,
+    0.8
+   ]
+  ],
+  "09a_khivans_arrive": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.82,
+    0.55
+   ],
+   [
+    0.18,
+    0.6
+   ]
+  ],
+  "09b_talafa_night": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.34,
+    0.22
+   ],
+   [
+    0.86,
+    0.72
+   ]
+  ],
+  "09c_fireworks": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.56,
+    0.35
+   ],
+   [
+    0.78,
+    0.76
+   ]
+  ],
+  "09d_ice_hole": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.52
+   ],
+   [
+    0.75,
+    0.8
+   ]
+  ],
+  "09e_chuvash": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.66
+   ],
+   [
+    0.76,
+    0.6
+   ]
+  ],
+  "09f_fishermen_fire": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.82,
+    0.8
+   ]
+  ],
+  "09g_father_ilya": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.6,
+    0.66
+   ],
+   [
+    0.66,
+    0.2
+   ]
+  ],
+  "09h_free_with_passport": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.18,
+    0.38
+   ],
+   [
+    0.74,
+    0.42
+   ]
+  ],
+  "10a_gypsy_fair": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.36,
+    0.72
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "10b_prince_offer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.56
+   ],
+   [
+    0.63,
+    0.5
+   ]
+  ],
+  "10c_horse_lesson": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.6,
+    0.5
+   ],
+   [
+    0.22,
+    0.66
+   ]
+  ],
+  "10d_bad_horses": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.24,
+    0.75
+   ],
+   [
+    0.76,
+    0.55
+   ]
+  ],
+  "10e_prince_stable": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.63,
+    0.5
+   ]
+  ],
+  "10f_goings_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.16,
+    0.66
+   ],
+   [
+    0.47,
+    0.6
+   ]
+  ],
+  "11a_dido_in_the_stable": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.6,
+    0.5
+   ],
+   [
+    0.77,
+    0.36
+   ]
+  ],
+  "11b_the_glass_eater": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.32
+   ],
+   [
+    0.86,
+    0.45
+   ]
+  ],
+  "11c_tea_and_decanters": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.27,
+    0.43
+   ],
+   [
+    0.74,
+    0.47
+   ]
+  ],
+  "11d_job_on_the_dunghill": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.34,
+    0.38
+   ],
+   [
+    0.78,
+    0.45
+   ]
+  ],
+  "11e_before_the_icon": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.48,
+    0.4
+   ],
+   [
+    0.78,
+    0.25
+   ]
+  ],
+  "11f_the_cure": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.53,
+    0.6
+   ],
+   [
+    0.26,
+    0.41
+   ]
+  ],
+  "11g_put_out_at_night": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.36,
+    0.6
+   ],
+   [
+    0.5,
+    0.42
+   ]
+  ],
+  "12a_the_dark_fair": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.54,
+    0.31
+   ],
+   [
+    0.86,
+    0.46
+   ]
+  ],
+  "12b_two_noses": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.33,
+    0.26
+   ],
+   [
+    0.55,
+    0.4
+   ]
+  ],
+  "12c_magnetism": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.4,
+    0.42
+   ],
+   [
+    0.57,
+    0.32
+   ]
+  ],
+  "12d_the_goblins": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.47,
+    0.36
+   ],
+   [
+    0.84,
+    0.78
+   ]
+  ],
+  "12e_the_lit_house": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.29,
+    0.62
+   ],
+   [
+    0.5,
+    0.36
+   ]
+  ],
+  "13a_gypsy_house_passage": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.33,
+    0.42
+   ],
+   [
+    0.76,
+    0.42
+   ]
+  ],
+  "13b_smoky_room_tray": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.47,
+    0.4
+   ],
+   [
+    0.93,
+    0.36
+   ]
+  ],
+  "13c_drink_dear_guest": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.46,
+    0.5
+   ],
+   [
+    0.73,
+    0.32
+   ]
+  ],
+  "13d_front_row": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.63,
+    0.47
+   ],
+   [
+    0.84,
+    0.66
+   ]
+  ],
+  "13e_the_boat": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.42
+   ],
+   [
+    0.7,
+    0.12
+   ]
+  ],
+  "13f_hussar_cap": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.88,
+    0.45
+   ]
+  ],
+  "13g_swans_under_her_feet": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.33,
+    0.42
+   ],
+   [
+    0.66,
+    0.78
+   ]
+  ],
+  "14a_crystal_cabinet": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.85,
+    0.45
+   ]
+  ],
+  "14b_reckoning": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.43,
+    0.48
+   ],
+   [
+    0.65,
+    0.5
+   ]
+  ],
+  "14c_fifty_thousand": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.28,
+    0.33
+   ],
+   [
+    0.7,
+    0.4
+   ]
+  ],
+  "14d_grusha_on_sofa": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.66,
+    0.68
+   ],
+   [
+    0.17,
+    0.65
+   ]
+  ],
+  "14e_she_weeps": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.12,
+    0.42
+   ]
+  ],
+  "15a_grusha_sings_the_prince_yawns": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.22,
+    0.52
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "15b_my_affairs_are_bad": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.33,
+    0.62
+   ],
+   [
+    0.68,
+    0.42
+   ]
+  ],
+  "15c_the_horse_yard": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.82,
+    0.62
+   ]
+  ],
+  "15d_tea_in_grushas_wing": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.45
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "15e_evgenia_semyonovna": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.36,
+    0.45
+   ],
+   [
+    0.75,
+    0.38
+   ]
+  ],
+  "15f_the_nurses_tea": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.5
+   ],
+   [
+    0.88,
+    0.5
+   ]
+  ],
+  "15g_behind_the_cupboards": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.52,
+    0.45
+   ]
+  ],
+  "16a_through_the_crack": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.45
+   ]
+  ],
+  "16b_twenty_thousand": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.68,
+    0.38
+   ],
+   [
+    0.2,
+    0.5
+   ]
+  ],
+  "16c_the_cloudberries": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.42
+   ],
+   [
+    0.84,
+    0.35
+   ]
+  ],
+  "16d_makarys_fair": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.56,
+    0.6
+   ],
+   [
+    0.75,
+    0.3
+   ]
+  ],
+  "16e_the_wing_is_gone": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.75,
+    0.55
+   ]
+  ],
+  "16f_night_by_the_river": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.66,
+    0.45
+   ],
+   [
+    0.2,
+    0.6
+   ]
+  ],
+  "17a_grusha_in_the_dark": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.46,
+    0.58
+   ],
+   [
+    0.66,
+    0.38
+   ]
+  ],
+  "17b_her_hands_in_his": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.46,
+    0.5
+   ],
+   [
+    0.75,
+    0.4
+   ]
+  ],
+  "17c_tight_dresses": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.45,
+    0.48
+   ],
+   [
+    0.8,
+    0.68
+   ]
+  ],
+  "18a_the_blue_dress": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.46
+   ],
+   [
+    0.56,
+    0.5
+   ]
+  ],
+  "18b_the_bee_garden": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.62
+   ],
+   [
+    0.2,
+    0.68
+   ]
+  ],
+  "18c_the_old_beekeeper": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.46,
+    0.6
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "18d_the_last_plea": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.48,
+    0.6
+   ],
+   [
+    0.72,
+    0.72
+   ]
+  ],
+  "19a_willow_road": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.22,
+    0.6
+   ],
+   [
+    0.66,
+    0.5
+   ]
+  ],
+  "19b_koisu_colonel": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.37,
+    0.55
+   ],
+   [
+    0.77,
+    0.4
+   ]
+  ],
+  "19c_koisu_swim": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "19d_colonel_tent": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.33,
+    0.75
+   ],
+   [
+    0.69,
+    0.72
+   ]
+  ],
+  "19e_fita_bureau": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.88,
+    0.55
+   ],
+   [
+    0.7,
+    0.45
+   ]
+  ],
+  "19f_show_booth": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.75,
+    0.3
+   ],
+   [
+    0.1,
+    0.35
+   ]
+  ],
+  "19g_fairy_fortune": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.74,
+    0.5
+   ]
+  ],
+  "19h_monastery_coachman": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.82,
+    0.6
+   ],
+   [
+    0.55,
+    0.3
+   ]
+  ],
+  "20a_steamer_deck": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.18,
+    0.45
+   ]
+  ],
+  "20b_elder_prostrations": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.68,
+    0.45
+   ],
+   [
+    0.92,
+    0.9
+   ]
+  ],
+  "20c_stable_sighs": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.75,
+    0.45
+   ],
+   [
+    0.92,
+    0.1
+   ]
+  ],
+  "20d_peter_door": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.78,
+    0.45
+   ],
+   [
+    0.55,
+    0.8
+   ]
+  ],
+  "20e_candles_vigil": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.8,
+    0.45
+   ],
+   [
+    0.15,
+    0.6
+   ]
+  ],
+  "20f_cellar_pit": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.48,
+    0.75
+   ],
+   [
+    0.63,
+    0.2
+   ]
+  ],
+  "20g_pit_newspaper": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.8
+   ],
+   [
+    0.72,
+    0.35
+   ]
+  ],
+  "20h_ladoga_silence": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.8,
+    0.55
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ]
+ },
+ "fx": {
+  "01c_sergius_appears": "flicker",
+  "01h_rarey_and_rum": "flicker",
+  "06h_natasha_skullcap": "flicker",
+  "07c_winter_prayer": "snow",
+  "08e_old_jew_by_the_fire": "flicker",
+  "09a_khivans_arrive": "snow",
+  "09b_talafa_night": "flicker",
+  "09c_fireworks": "flicker",
+  "09d_ice_hole": "snow",
+  "09f_fishermen_fire": "flicker",
+  "09g_father_ilya": "flicker",
+  "11d_job_on_the_dunghill": "flicker",
+  "11e_before_the_icon": "flicker",
+  "11f_the_cure": "flicker",
+  "12b_two_noses": "flicker",
+  "12d_the_goblins": "flicker",
+  "13a_gypsy_house_passage": "flicker",
+  "13b_smoky_room_tray": "flicker",
+  "13c_drink_dear_guest": "flicker",
+  "13d_front_row": "flicker",
+  "13e_the_boat": "flicker",
+  "13f_hussar_cap": "flicker",
+  "13g_swans_under_her_feet": "flicker",
+  "14a_crystal_cabinet": "flicker",
+  "14d_grusha_on_sofa": "flicker",
+  "14e_she_weeps": "flicker",
+  "15a_grusha_sings_the_prince_yawns": "flicker",
+  "15d_tea_in_grushas_wing": "flicker",
+  "16f_night_by_the_river": "flicker",
+  "17c_tight_dresses": "flicker",
+  "19d_colonel_tent": "flicker",
+  "19f_show_booth": "snow",
+  "19g_fairy_fortune": "flicker",
+  "20b_elder_prostrations": "flicker",
+  "20e_candles_vigil": "flicker"
+ },
+ "glossary": [
+  [
+   "Ivan Severyanych Flyagin",
+   "the wanderer. As a boy postilion he was nicknamed Golovan (‘big-head’), and his masters go on calling him Ivan Golovan; as a monk he is Father Izmail."
+  ],
+  [
+   "skaz",
+   "Leskov’s manner here: the whole story is told aloud by Flyagin to his fellow-passengers, in his own speech, with its comic mistakes in learned and foreign words."
+  ],
+  [
+   "connoisseur",
+   "Flyagin’s word (‘konesser’) for a man who knows horses: he is a horse-whisperer and judge of horseflesh."
+  ],
+  [
+   "Lake Ladoga, Valaam, Konevets, Korela",
+   "the great lake north-east of St Petersburg, the two island monasteries on it and the poor old town on its shore where the steamer calls."
+  ],
+  [
+   "Metropolitan Filaret, St Sergius",
+   "Filaret was Metropolitan of Moscow (d. 1867); St Sergius of Radonezh (14th century) is the great saint of Russian monasticism."
+  ],
+  [
+   "kolpak, kamilavka, cassock",
+   "a monk’s black cap and robe; the novice wears a cassock (ryasa) and a cap but has not yet taken the monastic tonsure."
+  ],
+  [
+   "tarantass",
+   "a long, springless Russian travelling carriage on poles, with a box seat for the driver."
+  ],
+  [
+   "remount officer",
+   "an army officer who buys horses for the cavalry; Flyagin’s Prince is one."
+  ],
+  [
+   "Tatars, khan, felt tent",
+   "the nomad horse-breeders of the Caspian steppe, ruled by khans and living in felt tents (kibitkas); they buy and sell horses at the fairs."
+  ],
+  [
+   "Natasha, Kolka",
+   "the Tatars call every Russian woman Natasha and every Russian boy Kolka, so Flyagin’s Tatar wives and sons are all the Natashas and the Kolki."
+  ],
+  [
+   "Keremet",
+   "the evil god of the Mordvins and Chuvash (Volga peoples), to whom they sacrificed."
+  ],
+  [
+   "gypsy chorus",
+   "the singers and dancers who performed in the gentlemen’s taverns and houses; Grusha is the star of one."
+  ],
+  [
+   "magnetiser",
+   "in the 19th century a hypnotist; Leskov’s ruined gentleman claims to cure drunkenness by ‘magnetism’."
+  ],
+  [
+   "rouble, banknote, ‘swan’",
+   "the paper money of the time: the blue, the grey, the red notes, and the white hundred-rouble note, which Flyagin calls a swan."
+  ],
+  [
+   "Makary’s fair",
+   "the great trading fair at Nizhny Novgorod on the Volga, held in the summer."
+  ],
+  [
+   "verst",
+   "an old Russian measure of distance, about a kilometre."
+  ],
+  [
+   "Ilya Muromets",
+   "the best-loved hero of Russian epic songs, a giant peasant warrior; the narrator compares Flyagin to him."
+  ]
+ ],
+ "thumb_art": "01b_monk_on_deck",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A TALE<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#101826",
+  "#0a0f1a"
+ ],
+ "summary": "On a steamer on Lake Ladoga a giant monk tells his life: the horse-whisperer who was tamed by every kind of fate, enslaved by the Tatars on the steppe, loved a gypsy singer and was meant to pray for the people at last. Leskov’s great tale in the voice of the storyteller himself.",
+ "site_description": "On a steamer crossing Lake Ladoga, a huge grey-haired man in a monk’s cassock joins the passengers’ talk and, asked about his life, begins to tell it: Ivan Severyanych Flyagin, once a serf coachman and a wonderful judge of horses. He was meant to die many times and never died; he killed a monk by accident as a boy, was hired as a nursemaid, fought a Tatar with whips on the steppe and lived ten years as a captive among the nomads, was the Prince’s horse-expert, and loved a gypsy singer, Grusha, with a love that cost them both everything. Told in Flyagin’s own voice, full of humour, folk faith and sudden tragedy, The Enchanted Wanderer (1873) is Leskov’s masterpiece and one of the most vivid stories in Russian literature. The story contains the death of a monk by a whip, a duel with whips on the steppe in which a man dies, and a suicide.",
+ "tags": [
+  "Leskov",
+  "Nikolai Leskov",
+  "The Enchanted Wanderer",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novella",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Leskov #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Monk and the Horse",
+   "from_part": "I",
+   "to_part": "III",
+   "thumb_art": "01b_monk_on_deck",
+   "blurb": "On a steamer crossing Lake Ladoga a giant monk tells why suicides are not lost, then the story of his own life begins: the horse-tamer, the boy postilion and the monk who was always to be killed.",
+   "title_ru": "Монах и конь",
+   "blurb_ru": "На пароходе по Ладоге богатырь-монах рассказывает о том, как молятся за самоубийц, а потом начинает историю собственной жизни: конюх, мальчик-форейтор и монах, которого ему суждено было погубить."
+  },
+  {
+   "title": "The Nursemaid and the Fair",
+   "from_part": "IV",
+   "to_part": "V",
+   "thumb_art": "05h_two_riders",
+   "blurb": "Run away from his master, Flyagin is hired in Nikolayev as a nursemaid to a little girl; then an officer, a lady, and the horse fair beyond the Sura, where two Tatars quarrel over a mare.",
+   "title_ru": "Нянька и ярмарка",
+   "blurb_ru": "Беглый Флягин нанимается в Николаеве нянькой к маленькой девочке; потом офицер, барыня и конная ярмарка за Сурой, где два татарина спорят из-за кобылицы."
+  },
+  {
+   "title": "Among the Tatars",
+   "from_part": "VI",
+   "to_part": "VIII",
+   "thumb_art": "07c_winter_prayer",
+   "blurb": "A flogging match on the steppe, a flight and a long captivity: Flyagin among the Tatar horse-breeders, with his wives, his sons and his crippled feet, until strangers from Russia arrive.",
+   "title_ru": "У татар",
+   "blurb_ru": "Порка по уговору в степи, бегство и долгий плен: Флягин среди татар-коневодов, с жёнами, детьми и больными ногами, пока не приезжают гости из России."
+  },
+  {
+   "title": "The Way Home",
+   "from_part": "IX",
+   "to_part": "X",
+   "thumb_art": "09c_fireworks",
+   "blurb": "The fire of Talafa, the christening at the ice-hole, a confession to Father Ilya and the long road back to Russia; and a prince who buys horses.",
+   "title_ru": "Дорога домой",
+   "blurb_ru": "Огонь Талафы, крещение у проруби, исповедь у отца Ильи и долгая дорога домой; и князь, покупающий лошадей."
+  },
+  {
+   "title": "The Magnetiser and the Gypsy",
+   "from_part": "XI",
+   "to_part": "XIII",
+   "thumb_art": "13e_the_boat",
+   "blurb": "A ruined gentleman who eats glass and swears to cure Flyagin of drink; a night of goblins; and a gypsy house where a young singer carries round the tray.",
+   "title_ru": "Магнетизёр и цыганка",
+   "blurb_ru": "Промотавшийся барин, который ест стекло и обещает вылечить Флягина от пьянства; ночь с бесами; и цыганский дом, где молодая певица обносит гостей подносом."
+  },
+  {
+   "title": "Grusha and the Prince",
+   "from_part": "XIV",
+   "to_part": "XVII",
+   "thumb_art": "14c_fifty_thousand",
+   "blurb": "Fifty thousand roubles for Grusha, a prince who cannot love, a rival, a fair on the Volga and a night on the river bank.",
+   "title_ru": "Груша и князь",
+   "blurb_ru": "Пятьдесят тысяч за Грушу, князь, который не умеет любить, соперница, ярмарка на Волге и ночь на берегу реки."
+  },
+  {
+   "title": "The Enchanted Wanderer",
+   "from_part": "XVIII",
+   "to_part": "XX",
+   "thumb_art": "20h_ladoga_silence",
+   "blurb": "Grusha’s story, the war in the Caucasus, the Admiralty Square show-booth and the monastery, where Father Izmail learns what is to become of him.",
+   "title_ru": "Очарованный странник",
+   "blurb_ru": "Рассказ Груши, война на Кавказе, балаган на Адмиралтейской площади и монастырь, где отец Измаил узнаёт, что с ним будет."
+  }
+ ],
+ "ru": {
+  "title": "Очарованный странник",
+  "author": "Николай Лесков",
+  "names": {
+   "I": "Пароход на Ладоге",
+   "II": "Мальчик-форейтор",
+   "III": "Голуби и цыган",
+   "IV": "Нянька",
+   "V": "Конная ярмарка",
+   "VI": "Порка по уговору",
+   "VII": "У татар",
+   "VIII": "Миссионеры",
+   "IX": "Огонь Талафы",
+   "X": "Княжеские лошади",
+   "XI": "Магнетизёр",
+   "XII": "Рожи на ножках",
+   "XIII": "Груша",
+   "XIV": "Пятьдесят тысяч",
+   "XV": "Евгения Семёновна",
+   "XVI": "Ярмарка у Макария",
+   "XVII": "Ночь на берегу",
+   "XVIII": "Рассказ Груши",
+   "XIX": "Кавказ",
+   "XX": "Монастырь"
+  },
+  "note": "Повесть 1873 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (по изданию: Н. Лесков. Повести. Рассказы. М., «Художественная литература», 1973), сверенный слово в слово с az.lib.ru (то же издание). Там, где в копии Викитеки были ошибки распознавания, слово восстановлено по второй копии (около сорока мест, например «в сидении» → «в видении», «владыка» → «владыко», «лень» → «день»); примечания составителей опущены. Главы у Лескова пронумерованы 1-20; названия глав сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "На пароходе по Ладожскому озеру к пассажирам присоединяется огромный седой человек в монашеском подряснике и, когда его просят рассказать о своей жизни, начинает рассказ: Иван Северьяныч Флягин, бывший крепостной кучер и удивительный знаток лошадей. Ему много раз суждено было погибнуть, и он ни разу не погиб; он нечаянно убил монаха, нанимался нянькой, бился с татарином на плётках, десять лет жил в плену у кочевников, был у князя конэсером и полюбил цыганку Грушу так, что это стоило обоим всего. В повести есть смерть монаха от кнута, поединок на плётках, в котором погибает человек, и самоубийство.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Лесков #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Лесков",
+   "Николай Лесков",
+   "Очарованный странник",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

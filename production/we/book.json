@@ -1,0 +1,4761 @@
+{
+ "slug": "we",
+ "prefix": "We",
+ "lang": "en",
+ "title": "We",
+ "author": "Yevgeny Zamyatin",
+ "author_ru": "Евгений Замятин",
+ "year": 1920,
+ "title_original": "Мы",
+ "publication_note": "a novel in forty records, written in 1920-21; first published in English in 1924 (New York), in Russian in 1927 (Prague, abridged) and in full in 1952 (New York)",
+ "source_note": "Russian text from ru.wikisource.org (E. I. Zamyatin, Collected Works in 5 volumes, Moscow: Russkaya Kniga, 2003, vol. 2, in modern spelling, proofread by the Wikisource community), compared word for word with az.lib.ru; the differences between the two copies are left as published, and only plain scanning errors are corrected, six in all, each restoring a word and none removing one. The novel has forty records (записи), marked here 1 to 40; the author's own footnotes are kept, each as a short paragraph after the paragraph it belongs to. The English translation was made for this edition, paragraph for paragraph; Latin phrases are kept as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40"
+ ],
+ "names": {
+  "1": "Announcement. The Wisest of Lines. A Poem",
+  "2": "Ballet. Square Harmony. X",
+  "3": "The Jacket. The Wall. The Table",
+  "4": "The Savage with the Barometer. Epilepsy. If Only",
+  "5": "A Square. Rulers of the World. A Pleasant-and-useful Function",
+  "6": "An Accident. The Damned “Clear”. 24 Hours",
+  "7": "Eyelash. Taylor. Henbane and Lily of the Valley",
+  "8": "Irrational Root. R-13. Triangle",
+  "9": "Liturgy. Iambs and Trochees. Cast-Iron Hand",
+  "10": "Letter. Membrane. Shaggy Me",
+  "11": "…No, I Can’t, Let It Be So, Without a Summary",
+  "12": "Limiting Infinity. An Angel. Thoughts on Poetry",
+  "13": "Fog. You. A Perfectly Absurd Occurrence",
+  "14": "“Mine.” Impossible. A Cold Floor",
+  "15": "The Bell. A Mirror Sea. Doomed to Burn Forever",
+  "16": "Yellow. A Two-Dimensional Shadow. An Incurable Soul",
+  "17": "Through Glass. I Died. Corridors",
+  "18": "Logical Thickets. Wounds and Plaster. Never Again",
+  "19": "An Infinitesimal of the Third Order. From Under the Brows. Over the Parapet",
+  "20": "Discharge. Material of Ideas. The Zero Cliff",
+  "21": "An Author's Duty. The Ice Swells. The Hardest Love",
+  "22": "Numbed Waves. Everything is Perfected. I Am a Microbe",
+  "23": "Flowers. The Crystal Dissolves. If Only",
+  "24": "The Limit of a Function. Easter. Cross Out Everything",
+  "25": "The Descent from the Heavens. The Greatest Catastrophe in History. The Known is Over",
+  "26": "The World Exists. A Rash. 41°",
+  "27": "No Summary — Impossible",
+  "28": "Both. Entropy and Energy. The Opaque Part of the Body",
+  "29": "Threads on the Face. Shoots. Unnatural Compression",
+  "30": "The Last Number. Galileo’s Error. Would It not Be Better?",
+  "31": "The Great Operation. I Forgave Everything. A Collision of Trains",
+  "32": "I do not Believe. Tractors. A Human Sliver",
+  "33": "(This is Without a Summary, in Haste, the Last.)",
+  "34": "The Releasees. A Sunny Night. A Radio Valkyrie",
+  "35": "In the Hoop. The Carrot. Murder",
+  "36": "Empty Pages. The Christian God. About My Mother",
+  "37": "The Infusorian. The End of the World. Her Room",
+  "38": "(I Don’t Know Which. Perhaps the Whole Summary is One Thing: a Dropped Cigarette.)",
+  "39": "The End",
+  "40": "Facts. The Bell. I Am Certain"
+ },
+ "art": {
+  "1": "101_state_gazette",
+  "2": "104_avenue_four_abreast",
+  "3": "108_table_of_hours",
+  "4": "110_auditorium_112",
+  "5": "113_the_square_speaks",
+  "6": "117_ancient_apartment",
+  "7": "201_dream_juice",
+  "8": "206_bureau_queue",
+  "9": "210_cube_square",
+  "10": "215_yellow_dress",
+  "11": "219_mirror_morning",
+  "12": "301_train_guardian",
+  "13": "305_fog_corner",
+  "14": "310_curtains_O",
+  "15": "311_second_builder",
+  "16": "319_doctor_soul",
+  "17": "406_i330_saffron",
+  "18": "410_controller_letter",
+  "19": "412_integral_engine_test",
+  "20": "418_scales_in_the_blue",
+  "21": "502_old_woman_birds",
+  "22": "507_woman_runs",
+  "23": "510_armchair_crystal",
+  "24": "513_desk_sunset_unif",
+  "25": "516_anthem_square",
+  "26": "602_avenue_mephi_crowd",
+  "27": "606_clearing_stone",
+  "28": "611_hairy_hand",
+  "29": "616_o90_at_wall",
+  "30": "618_ancient_room_plan",
+  "31": "701_gazette_morning",
+  "32": "712_three_in_the_dusk",
+  "33": "714_last_room",
+  "34": "718_black_sunny_night",
+  "35": "803_platform_voice",
+  "36": "806_benefactor_hands",
+  "37": "810_sky_swarm_birds",
+  "38": "812_smoke_at_table",
+  "39": "815_empty_city_morning",
+  "40": "820_gas_bell_chamber"
+ },
+ "figures": [
+  {
+   "part": "1",
+   "after": 9,
+   "art": "102_integral_on_the_dock",
+   "caption": "The INTEGRAL on its dock",
+   "caption_ru": "ИНТЕГРАЛ на стапеле"
+  },
+  {
+   "part": "2",
+   "after": 21,
+   "art": "105_i330_laughs",
+   "caption": "I-330 laughs on the Avenue",
+   "caption_ru": "I-330 смеётся на проспекте"
+  },
+  {
+   "part": "3",
+   "after": 7,
+   "art": "108_table_of_hours",
+   "caption": "The Table of Hours",
+   "caption_ru": "Часовая Скрижаль"
+  },
+  {
+   "part": "4",
+   "after": 11,
+   "art": "111_black_dress_piano",
+   "caption": "I-330 at the ancient piano",
+   "caption_ru": "I-330 за древним роялем"
+  },
+  {
+   "part": "5",
+   "after": 8,
+   "art": "114_sex_bureau",
+   "caption": "The Sex Bureau",
+   "caption_ru": "Сексуальное Бюро"
+  },
+  {
+   "part": "6",
+   "after": 32,
+   "art": "117_ancient_apartment",
+   "caption": "In the Ancient House",
+   "caption_ru": "В Древнем Доме"
+  },
+  {
+   "part": "6",
+   "after": 45,
+   "art": "119_yellow_dress",
+   "caption": "The yellow dress",
+   "caption_ru": "Жёлтое платье"
+  },
+  {
+   "part": "7",
+   "after": 17,
+   "art": "202_s4711_train",
+   "caption": "S-4711 sits down beside D-503",
+   "caption_ru": "S-4711 садится рядом с D-503"
+  },
+  {
+   "part": "8",
+   "after": 30,
+   "art": "207_r13_room",
+   "caption": "In R-13's room",
+   "caption_ru": "В комнате у R-13"
+  },
+  {
+   "part": "9",
+   "after": 16,
+   "art": "211_machine_ray",
+   "caption": "The Machine of the Benefactor",
+   "caption_ru": "Машина Благодетеля"
+  },
+  {
+   "part": "10",
+   "after": 44,
+   "art": "215_yellow_dress",
+   "caption": "The saffron dress and the green liqueur",
+   "caption_ru": "Шафранное платье и зелёный ликёр"
+  },
+  {
+   "part": "11",
+   "after": 16,
+   "art": "220_paradise_poem",
+   "caption": "R-13 reads his poem about paradise",
+   "caption_ru": "R-13 читает поэму о рае"
+  },
+  {
+   "part": "12",
+   "after": 3,
+   "art": "301_train_guardian",
+   "caption": "In the underground train: the guardian angel behind D-503's shoulder",
+   "caption_ru": "В подземке: ангел-хранитель за плечом Д-503"
+  },
+  {
+   "part": "13",
+   "after": 15,
+   "art": "305_fog_corner",
+   "caption": "On the corner, in the white fog",
+   "caption_ru": "На углу, в белом тумане"
+  },
+  {
+   "part": "13",
+   "after": 41,
+   "art": "308_wardrobe_ring",
+   "caption": "The ring on the key is still swinging",
+   "caption_ru": "Кольцо на ключе всё ещё качается"
+  },
+  {
+   "part": "15",
+   "after": 6,
+   "art": "312_gas_bell",
+   "caption": "The Gas Bell",
+   "caption_ru": "Газовый колокол"
+  },
+  {
+   "part": "16",
+   "after": 30,
+   "art": "319_doctor_soul",
+   "caption": "“Apparently you have developed a soul.”",
+   "caption_ru": "«У вас, по-видимому, образовалась душа»"
+  },
+  {
+   "part": "17",
+   "after": 7,
+   "art": "401_wall_and_beast",
+   "caption": "Through the glass of the Green Wall, the yellow eyes of a beast.",
+   "caption_ru": "За стеклом Зелёной Стены жёлтые глаза зверя."
+  },
+  {
+   "part": "17",
+   "after": 44,
+   "art": "406_i330_saffron",
+   "caption": "In the ancient corridor: the saffron-yellow silk, the eyes drawn shut like a blind.",
+   "caption_ru": "В древнем коридоре: шафранно-жёлтый шёлк, глаза, закрытые, как штора."
+  },
+  {
+   "part": "18",
+   "after": 18,
+   "art": "410_controller_letter",
+   "caption": "U, the controller, hands over a letter in the pink ash of the evening.",
+   "caption_ru": "Контролёрша У. вручает письмо в розовом пепле вечера."
+  },
+  {
+   "part": "19",
+   "after": 20,
+   "art": "414_lecture_old_woman",
+   "caption": "Three points: she, I, and the child on the table of the platform.",
+   "caption_ru": "Три точки: она, я и ребёнок на столе платформы."
+  },
+  {
+   "part": "20",
+   "after": 8,
+   "art": "418_scales_in_the_blue",
+   "caption": "A gram on one pan, a ton on the other: right is a function of might.",
+   "caption_ru": "На одной чаше грамм, на другой тонна: право есть функция силы."
+  },
+  {
+   "part": "21",
+   "after": 7,
+   "art": "502_old_woman_birds",
+   "caption": "The old gatekeeper searches the sky above the Green Wall.",
+   "caption_ru": "Старуха-привратница ищет глазами небо над Зелёной Стеной."
+  },
+  {
+   "part": "21",
+   "after": 27,
+   "art": "504_u_gills_evening",
+   "caption": "U comes to his glass room as the wind beats on the walls.",
+   "caption_ru": "У приходит в стеклянную комнату, а ветер бьёт в стены."
+  },
+  {
+   "part": "22",
+   "after": 5,
+   "art": "507_woman_runs",
+   "caption": "A woman tears out of the ranks into the quadrangle.",
+   "caption_ru": "Женщина вырывается из рядов на площадь."
+  },
+  {
+   "part": "23",
+   "after": 3,
+   "art": "509_moon_ticket",
+   "caption": "\"The moon, do you see?\"",
+   "caption_ru": "«Луна, видите?»"
+  },
+  {
+   "part": "23",
+   "after": 19,
+   "art": "510_armchair_crystal",
+   "caption": "I am a crystal, and I dissolve in her.",
+   "caption_ru": "Я — кристалл, и я растворяюсь в ней."
+  },
+  {
+   "part": "24",
+   "after": 8,
+   "art": "513_desk_sunset_unif",
+   "caption": "The eve of the Day of Unanimity.",
+   "caption_ru": "Накануне Дня Единогласия."
+  },
+  {
+   "part": "25",
+   "after": 2,
+   "art": "516_anthem_square",
+   "caption": "The Day of Unanimity: the Benefactor descends.",
+   "caption_ru": "День Единогласия: Благодетель спускается с небес."
+  },
+  {
+   "part": "25",
+   "after": 20,
+   "art": "518_hands_against",
+   "caption": "\"Who is against?\"",
+   "caption_ru": "«Кто против?»"
+  },
+  {
+   "part": "26",
+   "after": 12,
+   "art": "602_avenue_mephi_crowd",
+   "caption": "A crowd under the white sheet on the wall",
+   "caption_ru": "Толпа под белым листом на стене"
+  },
+  {
+   "part": "27",
+   "after": 27,
+   "art": "606_clearing_stone",
+   "caption": "The clearing beyond the Wall, round the yellow stone",
+   "caption_ru": "Поляна за Стеной, вокруг жёлтого камня"
+  },
+  {
+   "part": "28",
+   "after": 34,
+   "art": "611_hairy_hand",
+   "caption": "\"Your hand...\"",
+   "caption_ru": "«Твоя рука…»"
+  },
+  {
+   "part": "29",
+   "after": 9,
+   "art": "616_o90_at_wall",
+   "caption": "O-90 by the Green Wall",
+   "caption_ru": "О-90 у Зелёной Стены"
+  },
+  {
+   "part": "30",
+   "after": 13,
+   "art": "619_last_number",
+   "caption": "\"Name me the last number\"",
+   "caption_ru": "«Назови мне последнее число»"
+  },
+  {
+   "part": "31",
+   "after": 34,
+   "art": "703_operation_window",
+   "caption": "Foreheads pressed to the glass: the Operation, seen from the street",
+   "caption_ru": "Лбы у стекла: Операция, увиденная с улицы"
+  },
+  {
+   "part": "31",
+   "after": 58,
+   "art": "706_at_her_feet",
+   "caption": "On the floor beside her chair, to look into her eyes",
+   "caption_ru": "На полу у её кресла, чтобы смотреть ей в глаза"
+  },
+  {
+   "part": "32",
+   "after": 28,
+   "art": "711_o_at_the_door",
+   "caption": "O in the doorway, in the wind",
+   "caption_ru": "О у двери, на ветру"
+  },
+  {
+   "part": "34",
+   "after": 20,
+   "art": "718_black_sunny_night",
+   "caption": "The black, starry, sunny night beyond the atmosphere",
+   "caption_ru": "Чёрная, звёздная, солнечная ночь за пределами атмосферы"
+  },
+  {
+   "part": "34",
+   "after": 62,
+   "art": "721_dinner_hall_ranks",
+   "caption": "The bell for dinner: the clock is about to strike twelve",
+   "caption_ru": "Звонок к обеду: часы сейчас пробьют двенадцать"
+  },
+  {
+   "part": "35",
+   "after": 5,
+   "art": "802_street_scattered",
+   "caption": "Outside. Wind. A scattered crowd, and a banner above the heads.",
+   "caption_ru": "На улице ветер, рассыпанная толпа, над головами транспарант."
+  },
+  {
+   "part": "35",
+   "after": 24,
+   "art": "804_u_with_rod",
+   "caption": "U came herself; the rod lay on the table.",
+   "caption_ru": "Пришла сама Ю; шток лежал на столе."
+  },
+  {
+   "part": "36",
+   "after": 8,
+   "art": "807_benefactor_hammer",
+   "caption": "The hammer hung over me in silence.",
+   "caption_ru": "Молот молча повис надо мной."
+  },
+  {
+   "part": "37",
+   "after": 5,
+   "art": "809_dining_hall_tremor",
+   "caption": "The tables shuddered; forks froze in the air.",
+   "caption_ru": "Столы вздрогнули; вилки замерли в воздухе."
+  },
+  {
+   "part": "38",
+   "after": 4,
+   "art": "813_white_pillow_blinds",
+   "caption": "Those ten or fifteen minutes.",
+   "caption_ru": "Эти десять, пятнадцать минут."
+  },
+  {
+   "part": "39",
+   "after": 25,
+   "art": "817_smirk_backing",
+   "caption": "The smirk grew ever more crooked.",
+   "caption_ru": "Усмешка всё кривее."
+  },
+  {
+   "part": "39",
+   "after": 38,
+   "art": "818_lavatory_neighbour",
+   "caption": "A neighbour with an enormous bald brow.",
+   "caption_ru": "Сосед с огромным лысым лбом."
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "101_state_gazette"
+  },
+  {
+   "id": 8,
+   "art": "102_integral_on_the_dock"
+  },
+  {
+   "id": 11,
+   "art": "103_spring_over_green_wall"
+  },
+  {
+   "id": 23,
+   "art": "104_avenue_four_abreast"
+  },
+  {
+   "id": 28,
+   "art": "105_i330_laughs"
+  },
+  {
+   "id": 52,
+   "art": "106_hairy_hands"
+  },
+  {
+   "id": 73,
+   "art": "107_writing_for_the_unknown_reader"
+  },
+  {
+   "id": 77,
+   "art": "108_table_of_hours"
+  },
+  {
+   "id": 80,
+   "art": "109_ancient_night_street"
+  },
+  {
+   "id": 88,
+   "art": "110_auditorium_112"
+  },
+  {
+   "id": 96,
+   "art": "111_black_dress_piano"
+  },
+  {
+   "id": 103,
+   "art": "112_pink_ticket_blinds"
+  },
+  {
+   "id": 108,
+   "art": "113_the_square_speaks"
+  },
+  {
+   "id": 113,
+   "art": "114_sex_bureau"
+  },
+  {
+   "id": 120,
+   "art": "115_cube_square_festival_eve"
+  },
+  {
+   "id": 130,
+   "art": "116_aero_flight"
+  },
+  {
+   "id": 150,
+   "art": "117_ancient_apartment"
+  },
+  {
+   "id": 165,
+   "art": "118_mirror_eyes"
+  },
+  {
+   "id": 176,
+   "art": "119_yellow_dress"
+  },
+  {
+   "id": 213,
+   "art": "120_old_woman_at_the_exit"
+  },
+  {
+   "id": 219,
+   "art": "201_dream_juice"
+  },
+  {
+   "id": 226,
+   "art": "202_s4711_train"
+  },
+  {
+   "id": 244,
+   "art": "203_lilies_avenue"
+  },
+  {
+   "id": 267,
+   "art": "204_problem_book"
+  },
+  {
+   "id": 269,
+   "art": "205_plapa_school"
+  },
+  {
+   "id": 271,
+   "art": "206_bureau_queue"
+  },
+  {
+   "id": 295,
+   "art": "207_r13_room"
+  },
+  {
+   "id": 310,
+   "art": "208_r13_silence"
+  },
+  {
+   "id": 320,
+   "art": "209_curtained_houses"
+  },
+  {
+   "id": 322,
+   "art": "210_cube_square"
+  },
+  {
+   "id": 335,
+   "art": "211_machine_ray"
+  },
+  {
+   "id": 345,
+   "art": "212_vestibule_letter"
+  },
+  {
+   "id": 352,
+   "art": "213_white_night"
+  },
+  {
+   "id": 357,
+   "art": "214_office_ticket"
+  },
+  {
+   "id": 377,
+   "art": "215_yellow_dress"
+  },
+  {
+   "id": 396,
+   "art": "216_kiss_chair"
+  },
+  {
+   "id": 402,
+   "art": "217_crimson_glass"
+  },
+  {
+   "id": 419,
+   "art": "218_badge_pavement"
+  },
+  {
+   "id": 427,
+   "art": "219_mirror_morning"
+  },
+  {
+   "id": 433,
+   "art": "220_paradise_poem"
+  },
+  {
+   "id": 449,
+   "art": "221_r13_leaves"
+  },
+  {
+   "id": 476,
+   "art": "301_train_guardian"
+  },
+  {
+   "id": 485,
+   "art": "302_table_poet"
+  },
+  {
+   "id": 487,
+   "art": "303_musical_factory"
+  },
+  {
+   "id": 494,
+   "art": "304_fog_room"
+  },
+  {
+   "id": 501,
+   "art": "305_fog_corner"
+  },
+  {
+   "id": 522,
+   "art": "306_medical_bureau"
+  },
+  {
+   "id": 536,
+   "art": "307_ancient_room_after"
+  },
+  {
+   "id": 543,
+   "art": "308_wardrobe_ring"
+  },
+  {
+   "id": 546,
+   "art": "309_duty_officer"
+  },
+  {
+   "id": 555,
+   "art": "310_curtains_O"
+  },
+  {
+   "id": 581,
+   "art": "311_second_builder"
+  },
+  {
+   "id": 585,
+   "art": "312_gas_bell"
+  },
+  {
+   "id": 599,
+   "art": "313_integral_sunrise"
+  },
+  {
+   "id": 601,
+   "art": "314_dock_workers"
+  },
+  {
+   "id": 611,
+   "art": "315_deck_noon"
+  },
+  {
+   "id": 617,
+   "art": "316_yellow_road"
+  },
+  {
+   "id": 623,
+   "art": "317_shadow_S"
+  },
+  {
+   "id": 631,
+   "art": "318_glass_desert"
+  },
+  {
+   "id": 653,
+   "art": "319_doctor_soul"
+  },
+  {
+   "id": 660,
+   "art": "320_big_doctor"
+  },
+  {
+   "id": 677,
+   "art": "401_wall_and_beast"
+  },
+  {
+   "id": 684,
+   "art": "402_old_woman_wormwood"
+  },
+  {
+   "id": 694,
+   "art": "403_ancient_bedroom"
+  },
+  {
+   "id": 704,
+   "art": "404_stair_shadow"
+  },
+  {
+   "id": 711,
+   "art": "405_mephi_corridor"
+  },
+  {
+   "id": 722,
+   "art": "406_i330_saffron"
+  },
+  {
+   "id": 737,
+   "art": "407_green_morning_bed"
+  },
+  {
+   "id": 743,
+   "art": "408_wild_logic"
+  },
+  {
+   "id": 750,
+   "art": "409_empty_avenue"
+  },
+  {
+   "id": 752,
+   "art": "410_controller_letter"
+  },
+  {
+   "id": 764,
+   "art": "411_o_letter_ash"
+  },
+  {
+   "id": 771,
+   "art": "412_integral_engine_test"
+  },
+  {
+   "id": 776,
+   "art": "413_lift_and_the_letter"
+  },
+  {
+   "id": 787,
+   "art": "414_lecture_old_woman"
+  },
+  {
+   "id": 794,
+   "art": "415_o_at_the_table"
+  },
+  {
+   "id": 812,
+   "art": "416_accumulator_parapet"
+  },
+  {
+   "id": 824,
+   "art": "417_the_quiet_after"
+  },
+  {
+   "id": 829,
+   "art": "418_scales_in_the_blue"
+  },
+  {
+   "id": 832,
+   "art": "419_zero_cliff"
+  },
+  {
+   "id": 835,
+   "art": "501_ticket_room"
+  },
+  {
+   "id": 837,
+   "art": "502_old_woman_birds"
+  },
+  {
+   "id": 842,
+   "art": "503_stone_wasteland"
+  },
+  {
+   "id": 861,
+   "art": "504_u_gills_evening"
+  },
+  {
+   "id": 875,
+   "art": "505_wind_twilight_u"
+  },
+  {
+   "id": 887,
+   "art": "506_column_tower"
+  },
+  {
+   "id": 892,
+   "art": "507_woman_runs"
+  },
+  {
+   "id": 904,
+   "art": "508_s_testifies"
+  },
+  {
+   "id": 917,
+   "art": "509_moon_ticket"
+  },
+  {
+   "id": 924,
+   "art": "510_armchair_crystal"
+  },
+  {
+   "id": 940,
+   "art": "511_cross_brows"
+  },
+  {
+   "id": 949,
+   "art": "512_stockings_page"
+  },
+  {
+   "id": 964,
+   "art": "513_desk_sunset_unif"
+  },
+  {
+   "id": 977,
+   "art": "514_night_election"
+  },
+  {
+   "id": 979,
+   "art": "515_telephone"
+  },
+  {
+   "id": 986,
+   "art": "516_anthem_square"
+  },
+  {
+   "id": 993,
+   "art": "517_s_stops_row"
+  },
+  {
+   "id": 1002,
+   "art": "518_hands_against"
+  },
+  {
+   "id": 1012,
+   "art": "519_r13_i_rescue"
+  },
+  {
+   "id": 1026,
+   "art": "520_bench_evening"
+  },
+  {
+   "id": 1038,
+   "art": "601_morning_gazette"
+  },
+  {
+   "id": 1045,
+   "art": "602_avenue_mephi_crowd"
+  },
+  {
+   "id": 1055,
+   "art": "603_dock_second_builder"
+  },
+  {
+   "id": 1062,
+   "art": "604_corridor_kiss"
+  },
+  {
+   "id": 1072,
+   "art": "605_beyond_the_wall"
+  },
+  {
+   "id": 1083,
+   "art": "606_clearing_stone"
+  },
+  {
+   "id": 1091,
+   "art": "607_i_speaks_on_stone"
+  },
+  {
+   "id": 1107,
+   "art": "608_bird_in_leaves"
+  },
+  {
+   "id": 1122,
+   "art": "609_room_u_and_i"
+  },
+  {
+   "id": 1138,
+   "art": "610_i_cloud"
+  },
+  {
+   "id": 1157,
+   "art": "611_hairy_hand"
+  },
+  {
+   "id": 1162,
+   "art": "612_war_smoke"
+  },
+  {
+   "id": 1187,
+   "art": "613_hiding_notes"
+  },
+  {
+   "id": 1195,
+   "art": "614_s_over_shoulder"
+  },
+  {
+   "id": 1207,
+   "art": "615_storm_threads"
+  },
+  {
+   "id": 1210,
+   "art": "616_o90_at_wall"
+  },
+  {
+   "id": 1222,
+   "art": "617_o90_clutches"
+  },
+  {
+   "id": 1236,
+   "art": "618_ancient_room_plan"
+  },
+  {
+   "id": 1249,
+   "art": "619_last_number"
+  },
+  {
+   "id": 1272,
+   "art": "620_sunset_auditorium"
+  },
+  {
+   "id": 1275,
+   "art": "701_gazette_morning"
+  },
+  {
+   "id": 1288,
+   "art": "702_machines_without_dreams"
+  },
+  {
+   "id": 1309,
+   "art": "703_operation_window"
+  },
+  {
+   "id": 1316,
+   "art": "704_integral_dock_icy"
+  },
+  {
+   "id": 1324,
+   "art": "705_u_at_the_table"
+  },
+  {
+   "id": 1340,
+   "art": "706_at_her_feet"
+  },
+  {
+   "id": 1353,
+   "art": "707_farewell_kiss"
+  },
+  {
+   "id": 1373,
+   "art": "708_midnight_clock"
+  },
+  {
+   "id": 1376,
+   "art": "709_fuel_drawing"
+  },
+  {
+   "id": 1390,
+   "art": "710_auditorium_chain"
+  },
+  {
+   "id": 1396,
+   "art": "711_o_at_the_door"
+  },
+  {
+   "id": 1407,
+   "art": "712_three_in_the_dusk"
+  },
+  {
+   "id": 1413,
+   "art": "713_vestibule_shadow"
+  },
+  {
+   "id": 1432,
+   "art": "714_last_room"
+  },
+  {
+   "id": 1444,
+   "art": "715_boarding_the_integral"
+  },
+  {
+   "id": 1460,
+   "art": "716_corridor_glimpse"
+  },
+  {
+   "id": 1463,
+   "art": "717_command_cabin_up"
+  },
+  {
+   "id": 1466,
+   "art": "718_black_sunny_night"
+  },
+  {
+   "id": 1483,
+   "art": "719_radio_room_i330"
+  },
+  {
+   "id": 1502,
+   "art": "720_green_desert_rail"
+  },
+  {
+   "id": 1511,
+   "art": "721_dinner_hall_ranks"
+  },
+  {
+   "id": 1533,
+   "art": "722_the_fall"
+  },
+  {
+   "id": 1537,
+   "art": "801_room_hoop"
+  },
+  {
+   "id": 1544,
+   "art": "802_street_scattered"
+  },
+  {
+   "id": 1558,
+   "art": "803_platform_voice"
+  },
+  {
+   "id": 1573,
+   "art": "804_u_with_rod"
+  },
+  {
+   "id": 1585,
+   "art": "805_laughing_rod"
+  },
+  {
+   "id": 1609,
+   "art": "806_benefactor_hands"
+  },
+  {
+   "id": 1618,
+   "art": "807_benefactor_hammer"
+  },
+  {
+   "id": 1638,
+   "art": "808_empty_square_machine"
+  },
+  {
+   "id": 1641,
+   "art": "809_dining_hall_tremor"
+  },
+  {
+   "id": 1653,
+   "art": "810_sky_swarm_birds"
+  },
+  {
+   "id": 1669,
+   "art": "811_room_overturned"
+  },
+  {
+   "id": 1679,
+   "art": "812_smoke_at_table"
+  },
+  {
+   "id": 1695,
+   "art": "813_white_pillow_blinds"
+  },
+  {
+   "id": 1707,
+   "art": "814_night_storm_room"
+  },
+  {
+   "id": 1710,
+   "art": "815_empty_city_morning"
+  },
+  {
+   "id": 1724,
+   "art": "816_office_confession"
+  },
+  {
+   "id": 1740,
+   "art": "817_smirk_backing"
+  },
+  {
+   "id": 1745,
+   "art": "818_lavatory_neighbour"
+  },
+  {
+   "id": 1758,
+   "art": "819_clean_morning"
+  },
+  {
+   "id": 1763,
+   "art": "820_gas_bell_chamber"
+  }
+ ],
+ "art_alt": {
+  "101_state_gazette": "Illustration: state gazette",
+  "102_integral_on_the_dock": "Illustration: integral on the dock",
+  "103_spring_over_green_wall": "Illustration: spring over green wall",
+  "104_avenue_four_abreast": "Illustration: avenue four abreast",
+  "105_i330_laughs": "Illustration: i330 laughs",
+  "106_hairy_hands": "Illustration: hairy hands",
+  "107_writing_for_the_unknown_reader": "Illustration: writing for the unknown reader",
+  "108_table_of_hours": "Illustration: table of hours",
+  "109_ancient_night_street": "Illustration: ancient night street",
+  "110_auditorium_112": "Illustration: auditorium 112",
+  "111_black_dress_piano": "Illustration: black dress piano",
+  "112_pink_ticket_blinds": "Illustration: pink ticket blinds",
+  "113_the_square_speaks": "Illustration: the square speaks",
+  "114_sex_bureau": "Illustration: sex bureau",
+  "115_cube_square_festival_eve": "Illustration: cube square festival eve",
+  "116_aero_flight": "Illustration: aero flight",
+  "117_ancient_apartment": "Illustration: ancient apartment",
+  "118_mirror_eyes": "Illustration: mirror eyes",
+  "119_yellow_dress": "Illustration: yellow dress",
+  "120_old_woman_at_the_exit": "Illustration: old woman at the exit",
+  "201_dream_juice": "Illustration: dream juice",
+  "202_s4711_train": "Illustration: s4711 train",
+  "203_lilies_avenue": "Illustration: lilies avenue",
+  "204_problem_book": "Illustration: problem book",
+  "205_plapa_school": "Illustration: plapa school",
+  "206_bureau_queue": "Illustration: bureau queue",
+  "207_r13_room": "Illustration: r13 room",
+  "208_r13_silence": "Illustration: r13 silence",
+  "209_curtained_houses": "Illustration: curtained houses",
+  "210_cube_square": "Illustration: cube square",
+  "211_machine_ray": "Illustration: machine ray",
+  "212_vestibule_letter": "Illustration: vestibule letter",
+  "213_white_night": "Illustration: white night",
+  "214_office_ticket": "Illustration: office ticket",
+  "215_yellow_dress": "Illustration: yellow dress",
+  "216_kiss_chair": "Illustration: kiss chair",
+  "217_crimson_glass": "Illustration: crimson glass",
+  "218_badge_pavement": "Illustration: badge pavement",
+  "219_mirror_morning": "Illustration: mirror morning",
+  "220_paradise_poem": "Illustration: paradise poem",
+  "221_r13_leaves": "Illustration: r13 leaves",
+  "301_train_guardian": "Illustration: train guardian",
+  "302_table_poet": "Illustration: table poet",
+  "303_musical_factory": "Illustration: musical factory",
+  "304_fog_room": "Illustration: fog room",
+  "305_fog_corner": "Illustration: fog corner",
+  "306_medical_bureau": "Illustration: medical bureau",
+  "307_ancient_room_after": "Illustration: ancient room after",
+  "308_wardrobe_ring": "Illustration: wardrobe ring",
+  "309_duty_officer": "Illustration: duty officer",
+  "310_curtains_O": "Illustration: curtains O",
+  "311_second_builder": "Illustration: second builder",
+  "312_gas_bell": "Illustration: gas bell",
+  "313_integral_sunrise": "Illustration: integral sunrise",
+  "314_dock_workers": "Illustration: dock workers",
+  "315_deck_noon": "Illustration: deck noon",
+  "316_yellow_road": "Illustration: yellow road",
+  "317_shadow_S": "Illustration: shadow S",
+  "318_glass_desert": "Illustration: glass desert",
+  "319_doctor_soul": "Illustration: doctor soul",
+  "320_big_doctor": "Illustration: big doctor",
+  "401_wall_and_beast": "Illustration: wall and beast",
+  "402_old_woman_wormwood": "Illustration: old woman wormwood",
+  "403_ancient_bedroom": "Illustration: ancient bedroom",
+  "404_stair_shadow": "Illustration: stair shadow",
+  "405_mephi_corridor": "Illustration: mephi corridor",
+  "406_i330_saffron": "Illustration: i330 saffron",
+  "407_green_morning_bed": "Illustration: green morning bed",
+  "408_wild_logic": "Illustration: wild logic",
+  "409_empty_avenue": "Illustration: empty avenue",
+  "410_controller_letter": "Illustration: controller letter",
+  "411_o_letter_ash": "Illustration: o letter ash",
+  "412_integral_engine_test": "Illustration: integral engine test",
+  "413_lift_and_the_letter": "Illustration: lift and the letter",
+  "414_lecture_old_woman": "Illustration: lecture old woman",
+  "415_o_at_the_table": "Illustration: o at the table",
+  "416_accumulator_parapet": "Illustration: accumulator parapet",
+  "417_the_quiet_after": "Illustration: the quiet after",
+  "418_scales_in_the_blue": "Illustration: scales in the blue",
+  "419_zero_cliff": "Illustration: zero cliff",
+  "501_ticket_room": "Illustration: ticket room",
+  "502_old_woman_birds": "Illustration: old woman birds",
+  "503_stone_wasteland": "Illustration: stone wasteland",
+  "504_u_gills_evening": "Illustration: u gills evening",
+  "505_wind_twilight_u": "Illustration: wind twilight u",
+  "506_column_tower": "Illustration: column tower",
+  "507_woman_runs": "Illustration: woman runs",
+  "508_s_testifies": "Illustration: s testifies",
+  "509_moon_ticket": "Illustration: moon ticket",
+  "510_armchair_crystal": "Illustration: armchair crystal",
+  "511_cross_brows": "Illustration: cross brows",
+  "512_stockings_page": "Illustration: stockings page",
+  "513_desk_sunset_unif": "Illustration: desk sunset unif",
+  "514_night_election": "Illustration: night election",
+  "515_telephone": "Illustration: telephone",
+  "516_anthem_square": "Illustration: anthem square",
+  "517_s_stops_row": "Illustration: s stops row",
+  "518_hands_against": "Illustration: hands against",
+  "519_r13_i_rescue": "Illustration: r13 i rescue",
+  "520_bench_evening": "Illustration: bench evening",
+  "601_morning_gazette": "Illustration: morning gazette",
+  "602_avenue_mephi_crowd": "Illustration: avenue mephi crowd",
+  "603_dock_second_builder": "Illustration: dock second builder",
+  "604_corridor_kiss": "Illustration: corridor kiss",
+  "605_beyond_the_wall": "Illustration: beyond the wall",
+  "606_clearing_stone": "Illustration: clearing stone",
+  "607_i_speaks_on_stone": "Illustration: i speaks on stone",
+  "608_bird_in_leaves": "Illustration: bird in leaves",
+  "609_room_u_and_i": "Illustration: room u and i",
+  "610_i_cloud": "Illustration: i cloud",
+  "611_hairy_hand": "Illustration: hairy hand",
+  "612_war_smoke": "Illustration: war smoke",
+  "613_hiding_notes": "Illustration: hiding notes",
+  "614_s_over_shoulder": "Illustration: s over shoulder",
+  "615_storm_threads": "Illustration: storm threads",
+  "616_o90_at_wall": "Illustration: o90 at wall",
+  "617_o90_clutches": "Illustration: o90 clutches",
+  "618_ancient_room_plan": "Illustration: ancient room plan",
+  "619_last_number": "Illustration: last number",
+  "620_sunset_auditorium": "Illustration: sunset auditorium",
+  "701_gazette_morning": "Illustration: gazette morning",
+  "702_machines_without_dreams": "Illustration: machines without dreams",
+  "703_operation_window": "Illustration: operation window",
+  "704_integral_dock_icy": "Illustration: integral dock icy",
+  "705_u_at_the_table": "Illustration: u at the table",
+  "706_at_her_feet": "Illustration: at her feet",
+  "707_farewell_kiss": "Illustration: farewell kiss",
+  "708_midnight_clock": "Illustration: midnight clock",
+  "709_fuel_drawing": "Illustration: fuel drawing",
+  "710_auditorium_chain": "Illustration: auditorium chain",
+  "711_o_at_the_door": "Illustration: o at the door",
+  "712_three_in_the_dusk": "Illustration: three in the dusk",
+  "713_vestibule_shadow": "Illustration: vestibule shadow",
+  "714_last_room": "Illustration: last room",
+  "715_boarding_the_integral": "Illustration: boarding the integral",
+  "716_corridor_glimpse": "Illustration: corridor glimpse",
+  "717_command_cabin_up": "Illustration: command cabin up",
+  "718_black_sunny_night": "Illustration: black sunny night",
+  "719_radio_room_i330": "Illustration: radio room i330",
+  "720_green_desert_rail": "Illustration: green desert rail",
+  "721_dinner_hall_ranks": "Illustration: dinner hall ranks",
+  "722_the_fall": "Illustration: the fall",
+  "801_room_hoop": "Illustration: room hoop",
+  "802_street_scattered": "Illustration: street scattered",
+  "803_platform_voice": "Illustration: platform voice",
+  "804_u_with_rod": "Illustration: u with rod",
+  "805_laughing_rod": "Illustration: laughing rod",
+  "806_benefactor_hands": "Illustration: benefactor hands",
+  "807_benefactor_hammer": "Illustration: benefactor hammer",
+  "808_empty_square_machine": "Illustration: empty square machine",
+  "809_dining_hall_tremor": "Illustration: dining hall tremor",
+  "810_sky_swarm_birds": "Illustration: sky swarm birds",
+  "811_room_overturned": "Illustration: room overturned",
+  "812_smoke_at_table": "Illustration: smoke at table",
+  "813_white_pillow_blinds": "Illustration: white pillow blinds",
+  "814_night_storm_room": "Illustration: night storm room",
+  "815_empty_city_morning": "Illustration: empty city morning",
+  "816_office_confession": "Illustration: office confession",
+  "817_smirk_backing": "Illustration: smirk backing",
+  "818_lavatory_neighbour": "Illustration: lavatory neighbour",
+  "819_clean_morning": "Illustration: clean morning",
+  "820_gas_bell_chamber": "Illustration: gas bell chamber"
+ },
+ "focus": {
+  "101_state_gazette": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "102_integral_on_the_dock": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "103_spring_over_green_wall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "104_avenue_four_abreast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "105_i330_laughs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "106_hairy_hands": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "107_writing_for_the_unknown_reader": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "108_table_of_hours": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "109_ancient_night_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "110_auditorium_112": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "111_black_dress_piano": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "112_pink_ticket_blinds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "113_the_square_speaks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "114_sex_bureau": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "115_cube_square_festival_eve": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "116_aero_flight": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "117_ancient_apartment": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "118_mirror_eyes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "119_yellow_dress": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "120_old_woman_at_the_exit": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "201_dream_juice": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "202_s4711_train": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "203_lilies_avenue": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "204_problem_book": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "205_plapa_school": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "206_bureau_queue": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "207_r13_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "208_r13_silence": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "209_curtained_houses": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "210_cube_square": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "211_machine_ray": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "212_vestibule_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "213_white_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "214_office_ticket": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "215_yellow_dress": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "216_kiss_chair": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "217_crimson_glass": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "218_badge_pavement": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "219_mirror_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "220_paradise_poem": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "221_r13_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "301_train_guardian": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "302_table_poet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "303_musical_factory": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "304_fog_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "305_fog_corner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "306_medical_bureau": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "307_ancient_room_after": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "308_wardrobe_ring": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "309_duty_officer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "310_curtains_O": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "311_second_builder": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "312_gas_bell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "313_integral_sunrise": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "314_dock_workers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "315_deck_noon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "316_yellow_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "317_shadow_S": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "318_glass_desert": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "319_doctor_soul": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "320_big_doctor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "401_wall_and_beast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "402_old_woman_wormwood": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "403_ancient_bedroom": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "404_stair_shadow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "405_mephi_corridor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "406_i330_saffron": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "407_green_morning_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "408_wild_logic": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "409_empty_avenue": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "410_controller_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "411_o_letter_ash": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "412_integral_engine_test": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "413_lift_and_the_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "414_lecture_old_woman": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "415_o_at_the_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "416_accumulator_parapet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "417_the_quiet_after": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "418_scales_in_the_blue": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "419_zero_cliff": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "501_ticket_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "502_old_woman_birds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "503_stone_wasteland": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "504_u_gills_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "505_wind_twilight_u": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "506_column_tower": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "507_woman_runs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "508_s_testifies": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "509_moon_ticket": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "510_armchair_crystal": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "511_cross_brows": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "512_stockings_page": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "513_desk_sunset_unif": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "514_night_election": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "515_telephone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "516_anthem_square": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "517_s_stops_row": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "518_hands_against": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "519_r13_i_rescue": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "520_bench_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "601_morning_gazette": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "602_avenue_mephi_crowd": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "603_dock_second_builder": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "604_corridor_kiss": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "605_beyond_the_wall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "606_clearing_stone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "607_i_speaks_on_stone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "608_bird_in_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "609_room_u_and_i": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "610_i_cloud": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "611_hairy_hand": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "612_war_smoke": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "613_hiding_notes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "614_s_over_shoulder": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "615_storm_threads": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "616_o90_at_wall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "617_o90_clutches": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "618_ancient_room_plan": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "619_last_number": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "620_sunset_auditorium": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "701_gazette_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "702_machines_without_dreams": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "703_operation_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "704_integral_dock_icy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "705_u_at_the_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "706_at_her_feet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "707_farewell_kiss": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "708_midnight_clock": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "709_fuel_drawing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "710_auditorium_chain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "711_o_at_the_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "712_three_in_the_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "713_vestibule_shadow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "714_last_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "715_boarding_the_integral": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "716_corridor_glimpse": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "717_command_cabin_up": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "718_black_sunny_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "719_radio_room_i330": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "720_green_desert_rail": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "721_dinner_hall_ranks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "722_the_fall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "801_room_hoop": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "802_street_scattered": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "803_platform_voice": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "804_u_with_rod": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "805_laughing_rod": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "806_benefactor_hands": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "807_benefactor_hammer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "808_empty_square_machine": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "809_dining_hall_tremor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "810_sky_swarm_birds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "811_room_overturned": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "812_smoke_at_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "813_white_pillow_blinds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "814_night_storm_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "815_empty_city_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "816_office_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "817_smirk_backing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "818_lavatory_neighbour": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "819_clean_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "820_gas_bell_chamber": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "109_ancient_night_street": "flicker",
+  "213_white_night": "flicker",
+  "514_night_election": "flicker",
+  "615_storm_threads": "rain",
+  "708_midnight_clock": "flicker",
+  "718_black_sunny_night": "flicker",
+  "814_night_storm_room": "flicker"
+ },
+ "glossary": [
+  [
+   "Integral",
+   "The spaceship being built by D-503; also a mathematical operation, hence the pun on integrating the equation of the universe."
+  ],
+  [
+   "asymptote",
+   "A straight line a curve approaches but never meets; used as an image of the State's straight line."
+  ],
+  [
+   "uniforme",
+   "The author's footnote on \"unif\": probably from the ancient word for uniform."
+  ],
+  [
+   "Maternal Norm",
+   "The State's prescribed standard height and build for women; O-90 is 10 cm below it."
+  ],
+  [
+   "Taylor exercises",
+   "Labour and physical drill based on F. W. Taylor's \"scientific management\" of work."
+  ],
+  [
+   "Taylor, Maclaurin",
+   "Mathematicians whose series formulas the \"music\" of the One State sums up."
+  ],
+  [
+   "Pythagorean trousers",
+   "Schoolboy joke name for the Pythagorean theorem (the \"Pythagorean pants\")."
+  ],
+  [
+   "Fraunhofer lines",
+   "Dark lines in the solar spectrum; used for spectral analysis of planets."
+  ],
+  [
+   "Scriabin",
+   "Russian composer (1872-1915), here mocked as ancient \"epileptic\" music."
+  ],
+  [
+   "Kants",
+   "Plural of Kant; the philosopher, here a joke on ancient ethics without arithmetic."
+  ],
+  [
+   "Newton’s binomial",
+   "The binomial theorem, a standard example of complicated mathematics."
+  ],
+  [
+   "irrational term",
+   "A number that cannot be expressed as a ratio; here an image of the unaccountable."
+  ],
+  [
+   "Ergo",
+   "Latin \"therefore\", in the style of ancient logic."
+  ],
+  [
+   "Lex sexualis",
+   "Latin \"sexual law\": the One State law giving every number the right to any other number."
+  ],
+  [
+   "sic!",
+   "Latin \"thus\", marking the ancient phrase \"my house is my fortress\" as an oddity."
+  ],
+  [
+   "Two Hundred Years’ War",
+   "The war between city and country that ended with the One State and left 0.2 of the population alive."
+  ],
+  [
+   "Green Wall",
+   "The wall of green glass cutting the city off from the wild land outside."
+  ],
+  [
+   "Table of Hours",
+   "The schedule that regulates every minute of every number's day."
+  ],
+  [
+   "Personal Hours",
+   "The two daily hours (16-17 and 21-22) when numbers are free of the Table."
+  ],
+  [
+   "pink ticket",
+   "The ticket-book that gives a number the right to a chosen partner on sex days and to lower the blinds."
+  ],
+  [
+   "Ancient House",
+   "A preserved house from the ancient pre-One State era, kept as a museum."
+  ],
+  [
+   "negro-lipped",
+   "Zamyatin's phrase for R-13's thick lips, kept as in the source."
+  ],
+  [
+   "love and hunger rule the world",
+   "An old saying, here attributed to an \"ancient sage\" (it echoes Schiller)."
+  ],
+  [
+   "phonolecturer",
+   "The lecturer who speaks through a loudspeaker."
+  ],
+  [
+   "musicometer",
+   "The invented machine that produces music by turning a handle."
+  ],
+  [
+   "Pushkin",
+   "The Russian national poet, whose snub-nosed bust stands in the Ancient House."
+  ],
+  [
+   "Festival of Justice",
+   "The public ceremony in which the State punishes a criminal number."
+  ],
+  [
+   "Cube Square",
+   "The square where public ceremonies are held."
+  ],
+  [
+   "Taylor",
+   "Frederick Winslow Taylor, American founder of \"scientific management\" (time-and-motion efficiency), the State's prophet."
+  ],
+  [
+   "Kant",
+   "Immanuel Kant, German philosopher; the ancients wrote libraries about him."
+  ],
+  [
+   "Buddha",
+   "Siddhartha Gautama, the founder of Buddhism; the dream-image of the copper Buddha."
+  ],
+  [
+   "ratio",
+   "Latin: reason, ratio; the irrational root lies outside it (also the pun on irrational numbers)."
+  ],
+  [
+   "√−1",
+   "The square root of minus one, the imaginary unit; D-503's \"irrational root\" of the soul."
+  ],
+  [
+   "Plapa",
+   "Nickname of the old robot teacher of mathematics, from the sound \"Plya-plya-plya-tsshh\" of his loudspeaker."
+  ],
+  [
+   "non-Euclidean",
+   "Geometry of curved space (Lobachevsky); R's room warps the planes."
+  ],
+  [
+   "Shakespeare",
+   "William Shakespeare; with Dostoevsky, a symbol of the \"antediluvian\" age of genius and unhappiness."
+  ],
+  [
+   "Dostoevsky",
+   "Fyodor Dostoevsky, Russian novelist; the \"ancients\" of the State's view."
+  ],
+  [
+   "Prometheus",
+   "Greek Titan who stole fire from the gods; here the State (\"we\") that harnesses fire."
+  ],
+  [
+   "iambs",
+   "Verse metres: iambic (rising) and trochaic (falling); the Poets' public verses."
+  ],
+  [
+   "differential of a second",
+   "An infinitesimal of time (calculus)."
+  ],
+  [
+   "sinusoid",
+   "A sine curve; the bed rocks along it."
+  ],
+  [
+   "numerator",
+   "The apparatus (numbers' call device) that clicks with the visitor's number."
+  ],
+  [
+   "Adam and Eve",
+   "The biblical first couple; R's \"poem of paradise\" about happiness without freedom."
+  ],
+  [
+   "Law Teacher",
+   "The old Russian \"Закон Божий\" (Divinity lesson) turned into the One State's \"law\" lessons; the narrator notes it is the State's law."
+  ],
+  [
+   "In the Carriage",
+   "An old painting (\"В карете\"), whose figure R's square nape recalls."
+  ],
+  [
+   "unif",
+   "The uniform of the numbers (footnote: from ancient \"uniforme\")."
+  ],
+  [
+   "Benefactor’s Machine",
+   "The execution apparatus on the Cube; dissociates a body into pure water."
+  ],
+  [
+   "Botanical Museum",
+   "The place where the old plants (flowers) are kept."
+  ],
+  [
+   "Columbus",
+   "Christopher Columbus, discoverer of America; the poet as discoverer of a new country (the multiplication table)"
+  ],
+  [
+   "Eldorado",
+   "the legendary land of gold sought by the conquistadors; here the \"new Eldorado\" in the thicket of figures"
+  ],
+  [
+   "doubly-curved",
+   "S's characteristic posture, bent two ways like a curve"
+  ],
+  [
+   "kilogrammetres",
+   "килограммометр, the old unit of work (kgf·m), the energy of the waves wasted on lovers"
+  ],
+  [
+   "Tamerlane",
+   "the fourteenth-century Central Asian conqueror; \"the fiery Tamerlane of happiness\""
+  ],
+  [
+   "inquisition",
+   "the medieval Church tribunal; the Operating Room is compared to it by \"fools\""
+  ],
+  [
+   "tracheotomy",
+   "surgical cut into the windpipe; the surgeon and the highwayman with the same knife"
+  ],
+  [
+   "the sign +",
+   "the plus and minus signs: the benefactor and the criminal as opposite signs"
+  ],
+  [
+   "the roots of minus one",
+   "√−1, the imaginary number; the ancient, delirious world as opposed to the reasonable one"
+  ],
+  [
+   "parabola",
+   "the curve; D-503 sees his neighbour's bald forehead as a yellow parabola"
+  ],
+  [
+   "Gas Bell",
+   "the State's instrument of execution: the old school experiment of a mouse under a glass bell, with the air pumped out"
+  ],
+  [
+   "guardian angel",
+   "the ancients' protecting spirit; D-503's analogy for the Guardian S"
+  ],
+  [
+   "multiplication table",
+   "\"twice two is four\": the symbol of the State's certainty and of happiness without error"
+  ],
+  [
+   "Mathematical Nonnas",
+   "\"Математические Нонны\", an invented State poem-cycle for schools"
+  ],
+  [
+   "“Soul in soul”, “soullessly”, “soul-slayer”",
+   "the Russian words «душа в душу» (in perfect accord), «равнодушно» (indifferently), «душегуб» (murderer) all contain \"soul\""
+  ],
+  [
+   "mirror world",
+   "the Doctor's image of the soul: a plane that becomes a volume and absorbs, instead of reflecting"
+  ],
+  [
+   "no feathers, no wings",
+   "the Doctor's joke: we have no feathers or wings because we have arrived; only the shoulder blades remain"
+  ],
+  [
+   "Musical Factory",
+   "the factory that makes the State's music; its sound is heard at the end of the working day"
+  ],
+  [
+   "membranes",
+   "the street membranes, the State's listening devices"
+  ],
+  [
+   "the origin of coordinates",
+   "in analytic geometry, the point (0,0,0) from which the X, Y, Z axes run; D-503 makes the Ancient House the centre of his world"
+  ],
+  [
+   "axes of X’s, Y’s, Z’s",
+   "the three coordinate axes; X is also the unknown quantity of his \"equation\""
+  ],
+  [
+   "hypotenuse",
+   "in a right triangle the straight side and the two shorter sides; D-503 takes the longer way as the doctor prescribed (walking)"
+  ],
+  [
+   "irrational magnitudes",
+   "quantities that cannot be written as a ratio of whole numbers; they stand for the unreasoning, the unmeasurable"
+  ],
+  [
+   "scorpion of the ancients",
+   "the old belief that a scorpion ringed with fire stings itself to death"
+  ],
+  [
+   "infinitesimal of the third order",
+   "a mathematical quantity vanishingly small compared even with other infinitesimals; the State's way of counting the ten dead as nothing"
+  ],
+  [
+   "like peas against a wall",
+   "the Russian proverb \"горох об стену\" (peas thrown at a wall): to no effect, to nothing"
+  ],
+  [
+   "thousand-pood silence",
+   "a pood is an old Russian weight of about 16 kg; a silence \"weighing a thousand poods\""
+  ],
+  [
+   "the Two Hundred Years’ War",
+   "the war that destroyed the old world; the cellars and tunnels where people supposedly hid"
+  ],
+  [
+   "yellow Buddha",
+   "a small statue in the Ancient House's decor, among its \"ancient\" curiosities"
+  ],
+  [
+   "Sex Table",
+   "the Table of Sex days; each number's list of assigned partners"
+  ],
+  [
+   "the Benefactor’s Machine",
+   "the Benefactor's Machine, the instrument of public execution; O-90's pregnancy is illegal and would end there"
+  ],
+  [
+   "the Cube",
+   "Cube Square, where the public execution takes place"
+  ],
+  [
+   "reductio ad finem",
+   "the author's play on reductio ad absurdum: pushing an idea to its end to test its material"
+  ],
+  [
+   "Venusians",
+   "inhabitants of the other planets, imagined as the readers on other worlds: soft and pink, or stern and black"
+  ],
+  [
+   "ancient Spaniards",
+   "the Spanish Inquisition, which burned heretics"
+  ],
+  [
+   "stone-house people",
+   "the ancients, who lived in houses of stone (the Russian \"каменнодомовые\")"
+  ],
+  [
+   "Zero Cliff",
+   "D-503's image of mathematical zero, a knife-edge cliff, passed in a full 360-degree circle"
+  ],
+  [
+   "360 degrees",
+   "the circle; D-503 turns history into an aero's spiral from zero back to zero, minus zero"
+  ],
+  [
+   "minus zero",
+   "zero approached from the left instead of the right: the paradox of the 'new' zero"
+  ],
+  [
+   "guillotine",
+   "the knife of the French Revolution; the knife as the symbol of the State's solution"
+  ],
+  [
+   "pneumatic tyre",
+   "an inflated tyre that bursts with a light crack; a comic technical image for his reasoning"
+  ],
+  [
+   "the source of right is might",
+   "right as a function of force: the State's mathematics of \"I\" and \"We\" as gram and ton"
+  ],
+  [
+   "homo sapiens",
+   "Latin: \"wise man\", the human species; D-503 uses it in a pedantic definition."
+  ],
+  [
+   "Great Two Hundred Years’ War",
+   "the war that destroyed the old world; its ruins are a \"monument\"."
+  ],
+  [
+   "Assyrian monuments",
+   "ancient reliefs of marching warriors; D-503 compares the column of numbers to them."
+  ],
+  [
+   "phagocyte",
+   "a white blood cell that devours microbes; D-503 sees himself first as one, then as a microbe."
+  ],
+  [
+   "Day of Unanimity",
+   "the yearly ritual election of the Benefactor, always with a unanimous vote."
+  ],
+  [
+   "Chalice of Concord",
+   "the Cup/Chalice of Agreement (Чаша Согласия), the central vessel of the Day of Unanimity."
+  ],
+  [
+   "Easter",
+   "the Christian festival, to which D-503 compares the Day of Unanimity."
+  ],
+  [
+   "Jehovah",
+   "the God of the Old Testament, to whom the Benefactor descending in his aero is compared."
+  ],
+  [
+   "Gospel",
+   "the New Testament, quoted for \"one Church\"."
+  ],
+  [
+   "hexameter",
+   "the classical verse line of the Poet's pre-election ode."
+  ],
+  [
+   "Number of Numbers",
+   "the Benefactor as the highest number."
+  ],
+  [
+   "accumulator tower",
+   "one of the towers that gather atmospheric electricity and so \"tamed\" the sky and thunderstorms."
+  ],
+  [
+   "Prehistoric Museum",
+   "the museum of ancient things where hooks for catching fish are kept."
+  ],
+  [
+   "L=f(D)",
+   "D-503's \"equation\" of love as a function of death, taken at the limit."
+  ],
+  [
+   "Child-Rearing Factory",
+   "the State institution where U works as a teacher."
+  ],
+  [
+   "electric whip",
+   "the guards' weapon that gives off blue sparks."
+  ],
+  [
+   "the soul in the heels",
+   "an ancient saying (душа в пятки), \"one's heart sinks into one's boots\"."
+  ],
+  [
+   "MEPHI",
+   "the underground rebels; the name is a variant of Mephistopheles (Mephisto), the tempter who opposes the \"God\" of entropy"
+  ],
+  [
+   "entropy",
+   "entropy: the tendency to uniform equilibrium and rest; for I-330 the \"God\" of the Christians and of the One State"
+  ],
+  [
+   "energy",
+   "energy: the opposing force, towards motion and the destruction of equilibrium; the force of the Mephi"
+  ],
+  [
+   "H₂ and O",
+   "hydrogen and oxygen making water: the two lost halves of mankind must join to produce life"
+  ],
+  [
+   "last number",
+   "the last number: I-330's proof that there can be no last number, hence no last revolution"
+  ],
+  [
+   "error of Galileo",
+   "Galileo's error: he knew the Earth circles the Sun but not that the Sun itself moves on in a larger orbit"
+  ],
+  [
+   "gehenna",
+   "gehenna: the biblical hell of fire"
+  ],
+  [
+   "Atlantis",
+   "Atlantis, the legendary sunken continent"
+  ],
+  [
+   "Bureau of Guardians",
+   "the Bureau of Guardians, the secret police"
+  ],
+  [
+   "peristalsis",
+   "peristalsis: the gut's wave-like movement, in D-503's absurd \"disinfection\" nonsense"
+  ],
+  [
+   "incubation period",
+   "incubation period: the medical image of the Mephi rash as the visible symptom of a hidden disease"
+  ],
+  [
+   "little hunchback",
+   "\"a sort of little hunchback\": the messenger's description of S, who is S-curved and stooped"
+  ],
+  [
+   "aero",
+   "aero: an aircraft"
+  ],
+  [
+   "a term in a sum",
+   "\"a term in a sum\" versus \"a unit\": D-503 feels himself an individual, not part of the mass"
+  ],
+  [
+   "Atlas",
+   "the Titan of Greek myth who holds up the sky; D-503 feels he would strike the glass ceiling"
+  ],
+  [
+   "Joshuas",
+   "Joshua, who made the sun stand still at Gibeon; the numbers \"chained\" the sun to the zenith"
+  ],
+  [
+   "Pons Varolii",
+   "the pons, a part of the brainstem; the \"centre of imagination\" to be burned out"
+  ],
+  [
+   "X-rays",
+   "the Operation cauterises with X-rays; X is also the book's unknown quantity"
+  ],
+  [
+   "Taylor’s system",
+   "F. W. Taylor's scientific management of labour, the basis of the One State's Table of Hours"
+  ],
+  [
+   "Minus 273",
+   "absolute zero, the coldest possible temperature; I-330's joke: absolute happiness = absolute minus"
+  ],
+  [
+   "logarithmic dial",
+   "slide-rule type scale on D-503's fuel counter"
+  ],
+  [
+   "Three Releasees",
+   "an invented State legend: three numbers freed from work who drown themselves to the March"
+  ],
+  [
+   "the March",
+   "the One State's march music (the Musical Factory's March)"
+  ],
+  [
+   "Valkyries",
+   "warrior maidens of Norse myth in winged helmets, riding through the sky"
+  ],
+  [
+   "tachometer",
+   "an instrument measuring engine revolutions"
+  ],
+  [
+   "wardroom",
+   "the officers' common room of the Integral"
+  ],
+  [
+   "Science Bureau",
+   "the State's body delegating observers to the test flight"
+  ],
+  [
+   "3rd century after the Table",
+   "dating by the Table of Hours; the era of the One State"
+  ],
+  [
+   "faience",
+   "glazed white pottery; the Second Builder's face"
+  ],
+  [
+   "conquistador",
+   "the Spanish conquerors of the Americas; here the Benefactor’s title for the Builder of the INTEGRAL"
+  ],
+  [
+   "the blue hill, the cross",
+   "Golgotha and the crucifixion of Christ, used by the Benefactor as an argument"
+  ],
+  [
+   "hangman",
+   "the Benefactor argues that God burning the disobedient in hell is a hangman, yet was praised as love"
+  ],
+  [
+   "Socratically bald",
+   "bald like Socrates (the sage); here the Benefactor"
+  ],
+  [
+   "Abraham and Isaac",
+   "biblical story (Genesis 22): Abraham is stopped by a voice from heaven as he raises the knife over his son"
+  ],
+  [
+   "the Wall — they have blown up the Wall",
+   "the Green Wall that shuts the One State off from the wild world; its blowing-up begins the uprising"
+  ],
+  [
+   "carrot",
+   "an ancient way of making a donkey go on: a carrot tied before its muzzle on a pole"
+  ],
+  [
+   "infusoria",
+   "microscopic ciliates in a drop of water; image of the panicking crowd"
+  ],
+  [
+   "electrocutor",
+   "a Guardian’s electric weapon; here carried by the rebels"
+  ],
+  [
+   "pink tickets",
+   "the pink sex-hour tickets; those on U’s floor bear D-503’s number"
+  ],
+  [
+   "F",
+   "the letter of an unknown number whose name is on the tickets in I-330’s room"
+  ],
+  [
+   "the Operation",
+   "the removal of imagination"
+  ],
+  [
+   "under the Bell",
+   "glass bell from which air is pumped to torture and execute"
+  ],
+  [
+   "y² = the mean density multiplied by…",
+   "the closed-universe argument: infinity cannot exist if density is not zero"
+  ],
+  [
+   "48th Avenue",
+   "numbered avenues, as in the Russian"
+  ],
+  [
+   "the Hymn",
+   "the One State’s Hymn sung at meals"
+  ],
+  [
+   "barometer 760",
+   "millimetres of mercury, normal pressure"
+  ]
+ ],
+ "thumb_art": "101_state_gazette",
+ "thumb_position": "50% 45%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#0b2252",
+  "#6aa8dc"
+ ],
+ "summary": "Zamyatin's 1920 novel of the One State: D-503, builder of the spaceship INTEGRAL, keeps a diary in a glass city where everyone is a number, until a woman, I-330, shows him that he has a soul.",
+ "site_description": "In the glass city of the One State, six centuries after the Two Hundred Years' War, nobody has a name. Everyone is a number, wears the same unif, walks in rows of four, and lives by the Table of Hours: even sex is booked by pink tickets. D-503, a mathematician, is building the INTEGRAL, a spaceship meant to carry the State's perfect happiness to other planets, and has begun a diary for its unknown inhabitants. Then he meets I-330, who laughs at the wrong places, and the sealed arithmetic of his life breaks: he starts to dream, to lie, to love, to suffer. Yevgeny Zamyatin's We (written 1920-21) is the first great anti-utopia, the book behind Brave New World and Nineteen Eighty-Four, and a masterpiece of Russian modernist prose: broken, rhythmic, geometric, feverish. Forty records in seven episodes, an English translation made for this edition, a full cast of voices and a picture for every scene.",
+ "tags": [
+  "Zamyatin",
+  "Yevgeny Zamyatin",
+  "We",
+  "audiobook",
+  "full cast audiobook",
+  "dystopia",
+  "science fiction",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "public domain",
+  "English audiobook",
+  "anti-utopia"
+ ],
+ "hashtags": "#Zamyatin #We #audiobook #dystopia #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Wisest of Lines",
+   "from_part": "1",
+   "to_part": "6",
+   "thumb_art": "101_state_gazette",
+   "blurb": "The One State, six hundred years after the Two Hundred Years' War. D-503, builder of the spaceship INTEGRAL, begins a diary for the unknown beings of other planets: a glass city, the Table of Hours, numbers in rows of four. Then a walk with O-90 and the sharp-browed I-330 starts to unsettle his perfect arithmetic.",
+   "title_ru": "Мудрейшая из линий",
+   "blurb_ru": "Единое Государство, спустя века после Двухсотлетней войны. Д-503, строитель космического корабля «Интеграл», начинает дневник для неведомых существ с других планет: стеклянный город, Часовая Скрижаль, нумера рядами по четыре. Но прогулка с О-90 и остробровой I-330 уже расшатывает его безупречную арифметику.",
+   "chapters": [
+    [
+     "1",
+     1,
+     "Record 1 · Announcement. The Wisest of Lines. A Poem"
+    ],
+    [
+     "2",
+     1,
+     "Record 2 · Ballet. Square Harmony. X"
+    ],
+    [
+     "3",
+     1,
+     "Record 3 · The Jacket. The Wall. The Table"
+    ],
+    [
+     "4",
+     1,
+     "Record 4 · The Savage with the Barometer. Epilepsy. If Only"
+    ],
+    [
+     "5",
+     1,
+     "Record 5 · A Square. Rulers of the World. A Pleasant-and-useful Function"
+    ],
+    [
+     "6",
+     1,
+     "Record 6 · An Accident. The Damned “Clear”. 24 Hours"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "1",
+     1,
+     "Запись 1 · Объявление. Мудрейшая из линий. Поэма"
+    ],
+    [
+     "2",
+     1,
+     "Запись 2 · Балет. Квадратная гармония. Икс"
+    ],
+    [
+     "3",
+     1,
+     "Запись 3 · Пиджак. Стена. Скрижаль"
+    ],
+    [
+     "4",
+     1,
+     "Запись 4 · Дикарь с барометром. Эпилепсия. Если бы"
+    ],
+    [
+     "5",
+     1,
+     "Запись 5 · Квадрат. Владыки мира. Приятно-полезная функция"
+    ],
+    [
+     "6",
+     1,
+     "Запись 6 · Случай. Проклятое «ясно». 24 часа"
+    ]
+   ]
+  },
+  {
+   "title": "The Irrational Root",
+   "from_part": "7",
+   "to_part": "11",
+   "thumb_art": "201_dream_juice",
+   "blurb": "A Guardian follows D-503 in the train; a childhood memory of the root of minus one returns; the poet R-13 sprays his verses; the Day of the Benefactor's Machine on Cube Square. And a pink ticket, a letter, and an invitation to the Ancient House.",
+   "title_ru": "Иррациональный корень",
+   "blurb_ru": "В подземке за Д-503 следует Хранитель; возвращается детская память о корне из минус единицы; поэт R-13 брызжет стихами; на Площади Куба действует Машина Благодетеля. И розовый талон, письмо и приглашение в Древний Дом.",
+   "chapters": [
+    [
+     "7",
+     1,
+     "Record 7 · Eyelash. Taylor. Henbane and Lily of the Valley"
+    ],
+    [
+     "8",
+     1,
+     "Record 8 · Irrational Root. R-13. Triangle"
+    ],
+    [
+     "9",
+     1,
+     "Record 9 · Liturgy. Iambs and Trochees. Cast-Iron Hand"
+    ],
+    [
+     "10",
+     1,
+     "Record 10 · Letter. Membrane. Shaggy Me"
+    ],
+    [
+     "11",
+     1,
+     "Record 11 · …No, I Can’t, Let It Be So, Without a Summary"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "7",
+     1,
+     "Запись 7 · Ресничный волосок. Тэйлор. Белена и ландыш"
+    ],
+    [
+     "8",
+     1,
+     "Запись 8 · Иррациональный корень. R-13. Треугольник"
+    ],
+    [
+     "9",
+     1,
+     "Запись 9 · Литургия. Ямбы и хорей. Чугунная рука"
+    ],
+    [
+     "10",
+     1,
+     "Запись 10 · Письмо. Мембрана. Лохматый я"
+    ],
+    [
+     "11",
+     1,
+     "Запись 11 · …Нет, не могу, пусть так, без конспекта"
+    ]
+   ]
+  },
+  {
+   "title": "Fog and Shadow",
+   "from_part": "12",
+   "to_part": "17",
+   "thumb_art": "301_train_guardian",
+   "blurb": "The poet's lines and the poet's laughter, a perfectly absurd occurrence in the fog, the doctor's verdict, the INTEGRAL at its dock, and a two-dimensional shadow that will not leave D-503 alone. Then a door in the Ancient House that opens onto the wild.",
+   "title_ru": "Туман и тень",
+   "blurb_ru": "Стихи поэта и смех поэта, совершенно нелепое происшествие в тумане, диагноз врача, «Интеграл» на стапеле и двухмерная тень, которая не отстаёт от Д-503. А затем дверь в Древнем Доме, за которой начинается дикое.",
+   "chapters": [
+    [
+     "12",
+     1,
+     "Record 12 · Limiting Infinity. An Angel. Thoughts on Poetry"
+    ],
+    [
+     "13",
+     1,
+     "Record 13 · Fog. You. A Perfectly Absurd Occurrence"
+    ],
+    [
+     "14",
+     1,
+     "Record 14 · “Mine.” Impossible. A Cold Floor"
+    ],
+    [
+     "15",
+     1,
+     "Record 15 · The Bell. A Mirror Sea. Doomed to Burn Forever"
+    ],
+    [
+     "16",
+     1,
+     "Record 16 · Yellow. A Two-Dimensional Shadow. An Incurable Soul"
+    ],
+    [
+     "17",
+     1,
+     "Record 17 · Through Glass. I Died. Corridors"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "12",
+     1,
+     "Запись 12 · Ограничение бесконечности. Ангел. Размышления о поэзии"
+    ],
+    [
+     "13",
+     1,
+     "Запись 13 · Туман. Ты. Совершенно нелепое происшествие"
+    ],
+    [
+     "14",
+     1,
+     "Запись 14 · «Мой». Нельзя. Холодный пол"
+    ],
+    [
+     "15",
+     1,
+     "Запись 15 · Колокол. Зеркальное море. Мне вечно гореть"
+    ],
+    [
+     "16",
+     1,
+     "Запись 16 · Желтое. Двухмерная тень. Неизлечимая душа"
+    ],
+    [
+     "17",
+     1,
+     "Запись 17 · Сквозь стекло. Я умер. Коридоры"
+    ]
+   ]
+  },
+  {
+   "title": "Wounds and Plaster",
+   "from_part": "18",
+   "to_part": "23",
+   "thumb_art": "410_controller_letter",
+   "blurb": "D-503 tries to cure himself with logic. O-90 writes a letter; the INTEGRAL's engine is tested; a lecture on the Green Wall; the hardest love. He is learning that he has something the doctors call a soul.",
+   "title_ru": "Раны и пластырь",
+   "blurb_ru": "Д-503 пытается вылечиться логикой. О-90 пишет письмо; испытывают двигатель «Интеграла»; лекция о Зелёной Стене; самая трудная любовь. Он узнаёт, что у него есть то, что врачи называют душой.",
+   "chapters": [
+    [
+     "18",
+     1,
+     "Record 18 · Logical Thickets. Wounds and Plaster. Never Again"
+    ],
+    [
+     "19",
+     1,
+     "Record 19 · An Infinitesimal of the Third Order. From Under the Brows. Over the Parapet"
+    ],
+    [
+     "20",
+     1,
+     "Record 20 · Discharge. Material of Ideas. The Zero Cliff"
+    ],
+    [
+     "21",
+     1,
+     "Record 21 · An Author's Duty. The Ice Swells. The Hardest Love"
+    ],
+    [
+     "22",
+     1,
+     "Record 22 · Numbed Waves. Everything is Perfected. I Am a Microbe"
+    ],
+    [
+     "23",
+     1,
+     "Record 23 · Flowers. The Crystal Dissolves. If Only"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "18",
+     1,
+     "Запись 18 · Логические дебри. Раны и пластырь. Больше никогда"
+    ],
+    [
+     "19",
+     1,
+     "Запись 19 · Бесконечно малая третьего порядка. Исподлобный. Через парапет"
+    ],
+    [
+     "20",
+     1,
+     "Запись 20 · Разряд. Материал идей. Нулевой утес"
+    ],
+    [
+     "21",
+     1,
+     "Запись 21 · Авторский долг. Лед набухает. Самая трудная любовь"
+    ],
+    [
+     "22",
+     1,
+     "Запись 22 · Оцепеневшие волны. Всё совершенствуется. Я — микроб"
+    ],
+    [
+     "23",
+     1,
+     "Запись 23 · Цветы. Растворение кристалла. Если только"
+    ]
+   ]
+  },
+  {
+   "title": "The Day of Unanimity",
+   "from_part": "24",
+   "to_part": "28",
+   "thumb_art": "513_desk_sunset_unif",
+   "blurb": "Yearly the numbers vote for the Benefactor, all hands up. This year something happens in the square. After it comes a night of disorder, a mysterious inscription, and a world that has begun to exist outside the glass.",
+   "title_ru": "День Единогласия",
+   "blurb_ru": "Ежегодно нумера единогласно избирают Благодетеля, все руки вверх. В этот раз на площади что-то происходит. А после этого ночь, таинственная надпись и мир, который начал существовать за пределами стекла.",
+   "chapters": [
+    [
+     "24",
+     1,
+     "Record 24 · The Limit of a Function. Easter. Cross Out Everything"
+    ],
+    [
+     "25",
+     1,
+     "Record 25 · The Descent from the Heavens. The Greatest Catastrophe in History. The Known is Over"
+    ],
+    [
+     "26",
+     1,
+     "Record 26 · The World Exists. A Rash. 41°"
+    ],
+    [
+     "27",
+     1,
+     "Record 27 · No Summary — Impossible"
+    ],
+    [
+     "28",
+     1,
+     "Record 28 · Both. Entropy and Energy. The Opaque Part of the Body"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "24",
+     1,
+     "Запись 24 · Предел функции. Пасха. Все зачеркнуть"
+    ],
+    [
+     "25",
+     1,
+     "Запись 25 · Сошествие с небес. Величайшая в истории катастрофа. Известное кончилось"
+    ],
+    [
+     "26",
+     1,
+     "Запись 26 · Мир существует. Сыпь. 41°"
+    ],
+    [
+     "27",
+     1,
+     "Запись 27 · Никакого конспекта — нельзя"
+    ],
+    [
+     "28",
+     1,
+     "Запись 28 · Обе. Энтропия и энергия. Непрозрачная часть тела"
+    ]
+   ]
+  },
+  {
+   "title": "The Last Number",
+   "from_part": "29",
+   "to_part": "34",
+   "thumb_art": "616_o90_at_wall",
+   "blurb": "Beyond the Wall, the Mephi, and a stone with a face. D-503 is pulled between two women, the INTEGRAL's trial flight is near, and the State announces its answer to the disease of imagination: the Great Operation.",
+   "title_ru": "Последнее число",
+   "blurb_ru": "За Стеной, мефи и камень с лицом. Д-503 разрывается между двумя женщинами, приближается пробный полёт «Интеграла», а Государство объявляет свой ответ болезни воображения: Великую Операцию.",
+   "chapters": [
+    [
+     "29",
+     1,
+     "Record 29 · Threads on the Face. Shoots. Unnatural Compression"
+    ],
+    [
+     "30",
+     1,
+     "Record 30 · The Last Number. Galileo’s Error. Would It not Be Better?"
+    ],
+    [
+     "31",
+     1,
+     "Record 31 · The Great Operation. I Forgave Everything. A Collision of Trains"
+    ],
+    [
+     "32",
+     1,
+     "Record 32 · I do not Believe. Tractors. A Human Sliver"
+    ],
+    [
+     "33",
+     1,
+     "Record 33 · (This is Without a Summary, in Haste, the Last.)"
+    ],
+    [
+     "34",
+     1,
+     "Record 34 · The Releasees. A Sunny Night. A Radio Valkyrie"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "29",
+     1,
+     "Запись 29 · Нити на лице. Ростки. Противоестественная компрессия"
+    ],
+    [
+     "30",
+     1,
+     "Запись 30 · Последнее число. Ошибка Галилея. Не лучше ли?"
+    ],
+    [
+     "31",
+     1,
+     "Запись 31 · Великая операция. Я простил все. Столкновение поездов"
+    ],
+    [
+     "32",
+     1,
+     "Запись 32 · Я не верю. Тракторы. Человеческая щепочка"
+    ],
+    [
+     "33",
+     1,
+     "Запись 33 · (Это без конспекта, наспех, последнее.)"
+    ],
+    [
+     "34",
+     1,
+     "Запись 34 · Отпущенники. Солнечная ночь. Радио-валькирия"
+    ]
+   ]
+  },
+  {
+   "title": "Reason Must Win",
+   "from_part": "35",
+   "to_part": "40",
+   "thumb_art": "803_platform_voice",
+   "blurb": "The last records of the diary: the hoop on the head, the empty pages, a visit to the Benefactor, and the final facts. We return to the beginning, but the voice has changed.",
+   "title_ru": "Разум должен победить",
+   "blurb_ru": "Последние записи дневника: обруч на голове, пустые страницы, визит к Благодетелю и последние факты. Мы возвращаемся к началу, но голос уже иной.",
+   "chapters": [
+    [
+     "35",
+     1,
+     "Record 35 · In the Hoop. The Carrot. Murder"
+    ],
+    [
+     "36",
+     1,
+     "Record 36 · Empty Pages. The Christian God. About My Mother"
+    ],
+    [
+     "37",
+     1,
+     "Record 37 · The Infusorian. The End of the World. Her Room"
+    ],
+    [
+     "38",
+     1,
+     "Record 38 · (I Don’t Know Which. Perhaps the Whole Summary is One Thing: a Dropped Cigarette.)"
+    ],
+    [
+     "39",
+     1,
+     "Record 39 · The End"
+    ],
+    [
+     "40",
+     1,
+     "Record 40 · Facts. The Bell. I Am Certain"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "35",
+     1,
+     "Запись 35 · В обруче. Морковка. Убийство"
+    ],
+    [
+     "36",
+     1,
+     "Запись 36 · Пустые страницы. Христианский бог. О моей матери"
+    ],
+    [
+     "37",
+     1,
+     "Запись 37 · Инфузория. Светопреставление. Ее комната"
+    ],
+    [
+     "38",
+     1,
+     "Запись 38 · (Не знаю, какой. Может быть, весь конспект — одно: брошенная папироска.)"
+    ],
+    [
+     "39",
+     1,
+     "Запись 39 · Конец"
+    ],
+    [
+     "40",
+     1,
+     "Запись 40 · Факты. Колокол. Я уверен"
+    ]
+   ]
+  }
+ ],
+ "ru": {
+  "title": "Мы",
+  "author": "Евгений Замятин",
+  "names": {
+   "1": "Объявление. Мудрейшая из линий. Поэма",
+   "2": "Балет. Квадратная гармония. Икс",
+   "3": "Пиджак. Стена. Скрижаль",
+   "4": "Дикарь с барометром. Эпилепсия. Если бы",
+   "5": "Квадрат. Владыки мира. Приятно-полезная функция",
+   "6": "Случай. Проклятое «ясно». 24 часа",
+   "7": "Ресничный волосок. Тэйлор. Белена и ландыш",
+   "8": "Иррациональный корень. R-13. Треугольник",
+   "9": "Литургия. Ямбы и хорей. Чугунная рука",
+   "10": "Письмо. Мембрана. Лохматый я",
+   "11": "…Нет, не могу, пусть так, без конспекта",
+   "12": "Ограничение бесконечности. Ангел. Размышления о поэзии",
+   "13": "Туман. Ты. Совершенно нелепое происшествие",
+   "14": "«Мой». Нельзя. Холодный пол",
+   "15": "Колокол. Зеркальное море. Мне вечно гореть",
+   "16": "Желтое. Двухмерная тень. Неизлечимая душа",
+   "17": "Сквозь стекло. Я умер. Коридоры",
+   "18": "Логические дебри. Раны и пластырь. Больше никогда",
+   "19": "Бесконечно малая третьего порядка. Исподлобный. Через парапет",
+   "20": "Разряд. Материал идей. Нулевой утес",
+   "21": "Авторский долг. Лед набухает. Самая трудная любовь",
+   "22": "Оцепеневшие волны. Всё совершенствуется. Я — микроб",
+   "23": "Цветы. Растворение кристалла. Если только",
+   "24": "Предел функции. Пасха. Все зачеркнуть",
+   "25": "Сошествие с небес. Величайшая в истории катастрофа. Известное кончилось",
+   "26": "Мир существует. Сыпь. 41°",
+   "27": "Никакого конспекта — нельзя",
+   "28": "Обе. Энтропия и энергия. Непрозрачная часть тела",
+   "29": "Нити на лице. Ростки. Противоестественная компрессия",
+   "30": "Последнее число. Ошибка Галилея. Не лучше ли?",
+   "31": "Великая операция. Я простил все. Столкновение поездов",
+   "32": "Я не верю. Тракторы. Человеческая щепочка",
+   "33": "(Это без конспекта, наспех, последнее.)",
+   "34": "Отпущенники. Солнечная ночь. Радио-валькирия",
+   "35": "В обруче. Морковка. Убийство",
+   "36": "Пустые страницы. Христианский бог. О моей матери",
+   "37": "Инфузория. Светопреставление. Ее комната",
+   "38": "(Не знаю, какой. Может быть, весь конспект — одно: брошенная папироска.)",
+   "39": "Конец",
+   "40": "Факты. Колокол. Я уверен"
+  },
+  "note": "Роман 1920 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст по русской Викитеке (Е. И. Замятин, Собрание сочинений в 5 т., М.: Русская книга, 2003, т. 2, современная орфография, вычитан сообществом Викитеки), сверенный слово в слово с az.lib.ru; расхождения между двумя копиями оставлены как опубликованы, исправлены только явные ошибки распознавания, всего шесть, и каждая восстанавливает слово, ни одно не удалено. В романе сорок записей, здесь они обозначены цифрами 1-40; авторские сноски сохранены, каждая отдельным коротким абзацем после того абзаца, к которому относится. Английский перевод сделан для этого издания, абзац за абзацем; латинские выражения оставлены как в оригинале и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия записей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "В стеклянном городе Единого Государства, спустя шесть веков после Двухсотлетней войны, ни у кого нет имени. Все нумера, все в одинаковых юнифах, ходят рядами по четыре и живут по Часовой Скрижали: даже любовь расписана по розовым талонам. Математик Д-503 строит «Интеграл», космический корабль, который понесёт совершенное счастье Государства на другие планеты, и начинает дневник для его неведомых жителей. Потом он встречает I-330, которая смеётся не там, где надо, и запечатанная арифметика его жизни ломается: он начинает видеть сны, лгать, любить, страдать. «Мы» Евгения Замятина (1920-21) - первая великая антиутопия, книга, из которой выросли «О дивный новый мир» и «1984», шедевр русской модернистской прозы: рваной, ритмичной, геометрической, лихорадочной. Сорок записей в семи эпизодах, английский перевод для этого издания, полный состав голосов и картина к каждой сцене.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Замятин #Мы #аудиокнига #антиутопия #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Замятин",
+   "Евгений Замятин",
+   "Мы",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "антиутопия",
+   "русская классика",
+   "роман",
+   "слушать книгу"
+  ]
+ }
+}

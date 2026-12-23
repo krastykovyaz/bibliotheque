@@ -1,0 +1,1362 @@
+{
+ "slug": "oblomovs-dream",
+ "prefix": "Oblomovs_Dream",
+ "lang": "en",
+ "title": "Oblomov's Dream",
+ "subtitle": "Chapter IX of Part One of the novel Oblomov",
+ "author": "Ivan Goncharov",
+ "author_ru": "Иван Гончаров",
+ "year": 1849,
+ "title_original": "Сон Обломова",
+ "publication_note": "first printed separately in 1849 in the Sovremennik literary miscellany; the text here is chapter IX of Part One of the novel Oblomov (1859)",
+ "source_note": "Text from ilibrary.ru, after I. A. Goncharov, Oblomov, Part One, chapter IX (the novel text); checked against the copy on ru.wikisource. The chapter is divided here into fourteen numbered sections for reading and listening; the division is ours.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV"
+ ],
+ "names": {
+  "I": "The Blessed Corner",
+  "II": "Hanging Huts and a Stranger in the Ditch",
+  "III": "Ilyusha's Morning",
+  "IV": "The Busy House",
+  "V": "The Noon Sleep",
+  "VI": "The Boy Alone",
+  "VII": "Nanny's Tales",
+  "VIII": "The Oblomov Way",
+  "IX": "Rites and Repairs",
+  "X": "The Sofa and the Candle",
+  "XI": "A Winter Evening",
+  "XII": "Visitors, Fears and a Letter",
+  "XIII": "Mondays at the German's",
+  "XIV": "The Hothouse Boy"
+ },
+ "art": {
+  "I": "01_dream_corner",
+  "II": "06_hanging_hut",
+  "III": "11_mother_prayer",
+  "IV": "15_old_man_window",
+  "V": "19_house_asleep",
+  "VI": "21_ravine_edge",
+  "VII": "28_bogatyrs",
+  "VIII": "31_german_school",
+  "IX": "35_gallery_collapse",
+  "X": "38_drawing_room",
+  "XI": "40_laughter",
+  "XII": "44_letter_arrives",
+  "XIII": "48_mother_eyes",
+  "XIV": "52_snowballs"
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_dream_corner"
+  },
+  {
+   "id": 9,
+   "art": "02_low_sky_hills"
+  },
+  {
+   "id": 16,
+   "art": "03_spring_peasant"
+  },
+  {
+   "id": 20,
+   "art": "04_summer_rain"
+  },
+  {
+   "id": 28,
+   "art": "05_moon_basin"
+  },
+  {
+   "id": 35,
+   "art": "06_hanging_hut"
+  },
+  {
+   "id": 41,
+   "art": "07_empty_village"
+  },
+  {
+   "id": 46,
+   "art": "07b_volga_landing"
+  },
+  {
+   "id": 56,
+   "art": "08_ditch_stranger"
+  },
+  {
+   "id": 81,
+   "art": "09_map_manor"
+  },
+  {
+   "id": 87,
+   "art": "11_mother_prayer"
+  },
+  {
+   "id": 104,
+   "art": "13_yard_chase"
+  },
+  {
+   "id": 115,
+   "art": "14_long_shadows"
+  },
+  {
+   "id": 127,
+   "art": "15_old_man_window"
+  },
+  {
+   "id": 150,
+   "art": "16_kitchen_council"
+  },
+  {
+   "id": 155,
+   "art": "17_giant_pie"
+  },
+  {
+   "id": 157,
+   "art": "18_noon_heat"
+  },
+  {
+   "id": 160,
+   "art": "19_house_asleep"
+  },
+  {
+   "id": 167,
+   "art": "20_nanny_asleep"
+  },
+  {
+   "id": 174,
+   "art": "21_ravine_edge"
+  },
+  {
+   "id": 180,
+   "art": "22_samovar_thirst"
+  },
+  {
+   "id": 188,
+   "art": "24_dusk_games"
+  },
+  {
+   "id": 191,
+   "art": "25_sunset_forest"
+  },
+  {
+   "id": 194,
+   "art": "26_first_star"
+  },
+  {
+   "id": 208,
+   "art": "27_nanny_tales"
+  },
+  {
+   "id": 215,
+   "art": "28_bogatyrs"
+  },
+  {
+   "id": 224,
+   "art": "28b_howling_dog"
+  },
+  {
+   "id": 226,
+   "art": "29_wooden_leg_bear"
+  },
+  {
+   "id": 233,
+   "art": "30_dark_fears"
+  },
+  {
+   "id": 239,
+   "art": "31_german_school"
+  },
+  {
+   "id": 245,
+   "art": "32_father_pacing"
+  },
+  {
+   "id": 249,
+   "art": "33_calm_river"
+  },
+  {
+   "id": 260,
+   "art": "34_christening_feast"
+  },
+  {
+   "id": 273,
+   "art": "35_gallery_collapse"
+  },
+  {
+   "id": 279,
+   "art": "36_porch_carpenter"
+  },
+  {
+   "id": 298,
+   "art": "37_bridge_fall"
+  },
+  {
+   "id": 304,
+   "art": "38_drawing_room"
+  },
+  {
+   "id": 314,
+   "art": "38b_candle_chest"
+  },
+  {
+   "id": 320,
+   "art": "39_guests_yawning"
+  },
+  {
+   "id": 333,
+   "art": "39b_dates_argument"
+  },
+  {
+   "id": 363,
+   "art": "39c_human_life"
+  },
+  {
+   "id": 376,
+   "art": "40_laughter"
+  },
+  {
+   "id": 409,
+   "art": "41_itchy_nose"
+  },
+  {
+   "id": 440,
+   "art": "42_cards_weeping"
+  },
+  {
+   "id": 464,
+   "art": "43_stove_fumes"
+  },
+  {
+   "id": 469,
+   "art": "44_letter_arrives"
+  },
+  {
+   "id": 491,
+   "art": "45_letter_writing"
+  },
+  {
+   "id": 537,
+   "art": "46_gazette_reading"
+  },
+  {
+   "id": 557,
+   "art": "47_monday_departure"
+  },
+  {
+   "id": 564,
+   "art": "48_mother_eyes"
+  },
+  {
+   "id": 582,
+   "art": "49_german_gate"
+  },
+  {
+   "id": 591,
+   "art": "49b_old_clerks"
+  },
+  {
+   "id": 598,
+   "art": "50_zakharka_stockings"
+  },
+  {
+   "id": 606,
+   "art": "51_hothouse_flower"
+  },
+  {
+   "id": 614,
+   "art": "52_snowballs"
+  },
+  {
+   "id": 618,
+   "art": "53_chase_home"
+  }
+ ],
+ "art_alt": {
+  "01_dream_corner": "A gentle country of low hills, a bright little river, a birch grove, a hamlet and a church under a golden morning sky",
+  "02_low_sky_hills": "A low warm sky over rounded hills, children rolling down a slope, a peasant looking on",
+  "03_spring_peasant": "A March thaw: a peasant in his shirt shading his eyes at the sun beside a cart and a plough",
+  "04_summer_rain": "A summer shower with the sun out and a rainbow, a peasant turning his face up to the warm rain",
+  "05_moon_basin": "A moon like a scoured copper basin over the village, a poet staring up at it",
+  "06_hanging_hut": "A log hut propped on poles at the edge of a ravine, a tall peasant by its hanging porch",
+  "07_empty_village": "A village at noon with open doors, a child in a shirt, a dog, flies and not a soul about",
+  "07b_volga_landing": "Carts of grain at the landing-stage on the Volga, a barge and peasants loading it",
+  "08_ditch_stranger": "Peasants with pitchforks and old men on a bank, and a stranger lying quiet in the ditch",
+  "09_map_manor": "The manor house, the two villages by the river and the road, seen from a hill",
+  "11_mother_prayer": "A mother kneeling with little Ilyusha before the icons, lilac outside the window",
+  "13_yard_chase": "The yard of the manor with its crooked gate, Nanny catching a running boy, hens, a dovecote and a well",
+  "14_long_shadows": "Morning shadows stretching across the meadow, Antip with his barrel, the boy and Nanny watching",
+  "15_old_man_window": "Old Oblomov at his window watching the yard: Ignashka with the knives, a woman with a pail, a dog",
+  "16_kitchen_council": "The kitchen: the mistress, the old aunt and the cook taking counsel over dinner, a white stove",
+  "17_giant_pie": "The household round the table with the gigantic Sunday pie, Antip waiting for the stale end",
+  "18_noon_heat": "The manor in the white heat of noon, an empty yard, shimmering air and a panting dog",
+  "19_house_asleep": "The whole household asleep after dinner under a tree, on the grass, in the hayloft; children digging in the sand",
+  "20_nanny_asleep": "Nanny dozing on the porch over her stocking while the boy tiptoes away",
+  "21_ravine_edge": "Ilyusha at the edge of the dreaded ravine with his eyes tight shut",
+  "22_samovar_thirst": "Tea after the nap: a golden samovar and sleepy, thirsty faces round the table",
+  "24_dusk_games": "Dusk at the gate: servants playing tag, a balalaika, the lit manor",
+  "25_sunset_forest": "The last ray of the sun over the pine forest, mist rising from the meadow and river",
+  "26_first_star": "Night falling: the first star, lit windows in the manor and trees like monsters",
+  "27_nanny_tales": "Nanny telling a winter fairy tale by the stove, a pike in a blue pond in the picture above",
+  "28_bogatyrs": "Nanny and the boy, and above them the vision of three bogatyrs riding over a misty field",
+  "28b_howling_dog": "A dog howling at the moon beside a hut, a peasant with a stick, an old woman at the window",
+  "29_wooden_leg_bear": "The bear with the wooden leg walking through the village by moonlight, Nanny and the boy in a bubble",
+  "30_dark_fears": "A dusk of fears: bushes with eyes, a giant tree, pale faces at the manor door",
+  "31_german_school": "The German steward's tidy house in Verkhlyovo, boys with books, a cart arriving with Ilyusha",
+  "32_father_pacing": "Father pacing the parlour with his hands behind him, Mother by the samovar, small Ilyusha watching",
+  "33_calm_river": "Four villagers sitting on a river bank at sunset, watching life float by",
+  "34_christening_feast": "A christening feast in the yard: a long table, pies, a samovar, the priest and the guests",
+  "35_gallery_collapse": "The hanging gallery fallen in a cloud of dust, the hen with her chicks, the household running",
+  "36_porch_carpenter": "Old Oblomov and the carpenter before the porch; the gallery propped on old logs",
+  "37_bridge_fall": "Antip tumbling off the little bridge with his horse and barrel; cows loose in the garden",
+  "38_drawing_room": "The dim drawing room: covered armchairs, a stained sofa, one tallow candle, Mother knitting, Father pacing",
+  "38b_candle_chest": "The mistress locking away the candle-ends, her husband looking on",
+  "39_guests_yawning": "Guests round a candle yawning one after another, the clock ticking",
+  "39b_dates_argument": "Mother and Father arguing about when the aunt left, Ilyusha asleep behind Mother's back",
+  "39c_human_life": "Father philosophizing about human life, a picture of christening, wedding and funeral above",
+  "40_laughter": "The whole company roaring with laughter at Luka Savich and his sledge",
+  "41_itchy_nose": "Father holding the tip of his nose, Mother scolding, the clock striking nine and the table laid for supper",
+  "42_cards_weeping": "Two old women over tea and cards, one weeping into a handkerchief",
+  "43_stove_fumes": "The household laid low by stove fumes, cucumbers on a head, cranberries in the ears",
+  "44_letter_arrives": "A peasant pulling a crumpled letter from his coat while everyone stretches out their noses",
+  "45_letter_writing": "Father in spectacles writing 'Dear Sir' at his desk, the household tiptoeing",
+  "46_gazette_reading": "Father reading the old gazette aloud over his spectacles to dozing listeners",
+  "47_monday_departure": "Monday morning: the piebald horse, a hamper of sweetmeats and a sad boy",
+  "48_mother_eyes": "Mother peering into her son's eyes at the table, the sly boy perfectly well",
+  "49_german_gate": "The German at the Oblomovs' gate and the parents making excuses",
+  "49b_old_clerks": "An old clerk leaving with his bundle, a gulf between two ranks with a diploma for a bridge, a dream of a uniform",
+  "50_zakharka_stockings": "Ilyusha lying in bed holding out his foot for Zakharka, the servants lined up",
+  "51_hothouse_flower": "Ilyusha as an exotic flower in a glass hothouse, his family fussing outside",
+  "52_snowballs": "Ilyusha running capless through the snow to the village boys",
+  "53_chase_home": "The household and the dogs rushing through the snow, and the boy carried home wrapped in a sheepskin"
+ },
+ "focus": {
+  "01_dream_corner": [
+   [
+    0.55,
+    0.62
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.82,
+    0.55
+   ]
+  ],
+  "02_low_sky_hills": [
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.55,
+    0.72
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "03_spring_peasant": [
+   [
+    0.62,
+    0.78
+   ],
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.82,
+    0.3
+   ]
+  ],
+  "04_summer_rain": [
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.72,
+    0.58
+   ]
+  ],
+  "05_moon_basin": [
+   [
+    0.62,
+    0.32
+   ],
+   [
+    0.2,
+    0.78
+   ],
+   [
+    0.4,
+    0.65
+   ]
+  ],
+  "06_hanging_hut": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.72,
+    0.7
+   ],
+   [
+    0.3,
+    0.6
+   ]
+  ],
+  "07_empty_village": [
+   [
+    0.28,
+    0.9
+   ],
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07b_volga_landing": [
+   [
+    0.55,
+    0.55
+   ],
+   [
+    0.3,
+    0.8
+   ],
+   [
+    0.9,
+    0.85
+   ]
+  ],
+  "08_ditch_stranger": [
+   [
+    0.33,
+    0.85
+   ],
+   [
+    0.15,
+    0.7
+   ],
+   [
+    0.82,
+    0.62
+   ]
+  ],
+  "09_map_manor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.18,
+    0.65
+   ],
+   [
+    0.9,
+    0.6
+   ]
+  ],
+  "11_mother_prayer": [
+   [
+    0.55,
+    0.78
+   ],
+   [
+    0.12,
+    0.28
+   ],
+   [
+    0.78,
+    0.4
+   ]
+  ],
+  "13_yard_chase": [
+   [
+    0.25,
+    0.82
+   ],
+   [
+    0.55,
+    0.45
+   ],
+   [
+    0.78,
+    0.9
+   ]
+  ],
+  "14_long_shadows": [
+   [
+    0.35,
+    0.85
+   ],
+   [
+    0.8,
+    0.9
+   ],
+   [
+    0.1,
+    0.45
+   ]
+  ],
+  "15_old_man_window": [
+   [
+    0.25,
+    0.3
+   ],
+   [
+    0.65,
+    0.88
+   ],
+   [
+    0.9,
+    0.9
+   ]
+  ],
+  "16_kitchen_council": [
+   [
+    0.18,
+    0.7
+   ],
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.78,
+    0.75
+   ]
+  ],
+  "17_giant_pie": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.2,
+    0.72
+   ],
+   [
+    0.9,
+    0.88
+   ]
+  ],
+  "18_noon_heat": [
+   [
+    0.5,
+    0.2
+   ],
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.15,
+    0.92
+   ]
+  ],
+  "19_house_asleep": [
+   [
+    0.2,
+    0.9
+   ],
+   [
+    0.65,
+    0.9
+   ],
+   [
+    0.9,
+    0.8
+   ]
+  ],
+  "20_nanny_asleep": [
+   [
+    0.57,
+    0.75
+   ],
+   [
+    0.17,
+    0.92
+   ],
+   [
+    0.8,
+    0.3
+   ]
+  ],
+  "21_ravine_edge": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.5,
+    0.9
+   ],
+   [
+    0.9,
+    0.55
+   ]
+  ],
+  "22_samovar_thirst": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.78
+   ],
+   [
+    0.72,
+    0.75
+   ]
+  ],
+  "24_dusk_games": [
+   [
+    0.82,
+    0.9
+   ],
+   [
+    0.38,
+    0.88
+   ],
+   [
+    0.15,
+    0.6
+   ]
+  ],
+  "25_sunset_forest": [
+   [
+    0.33,
+    0.5
+   ],
+   [
+    0.75,
+    0.4
+   ],
+   [
+    0.5,
+    0.82
+   ]
+  ],
+  "26_first_star": [
+   [
+    0.4,
+    0.2
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.15,
+    0.7
+   ]
+  ],
+  "27_nanny_tales": [
+   [
+    0.45,
+    0.75
+   ],
+   [
+    0.69,
+    0.25
+   ],
+   [
+    0.85,
+    0.6
+   ]
+  ],
+  "28_bogatyrs": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.28,
+    0.4
+   ],
+   [
+    0.45,
+    0.97
+   ]
+  ],
+  "28b_howling_dog": [
+   [
+    0.62,
+    0.9
+   ],
+   [
+    0.27,
+    0.62
+   ],
+   [
+    0.82,
+    0.95
+   ]
+  ],
+  "29_wooden_leg_bear": [
+   [
+    0.33,
+    0.92
+   ],
+   [
+    0.67,
+    0.78
+   ],
+   [
+    0.86,
+    0.42
+   ]
+  ],
+  "30_dark_fears": [
+   [
+    0.72,
+    0.95
+   ],
+   [
+    0.14,
+    0.7
+   ],
+   [
+    0.55,
+    0.65
+   ]
+  ],
+  "31_german_school": [
+   [
+    0.55,
+    0.9
+   ],
+   [
+    0.65,
+    0.78
+   ],
+   [
+    0.2,
+    0.9
+   ]
+  ],
+  "32_father_pacing": [
+   [
+    0.55,
+    0.8
+   ],
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "33_calm_river": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.92
+   ],
+   [
+    0.2,
+    0.85
+   ]
+  ],
+  "34_christening_feast": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.75,
+    0.75
+   ]
+  ],
+  "35_gallery_collapse": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.9,
+    0.93
+   ],
+   [
+    0.15,
+    0.75
+   ]
+  ],
+  "36_porch_carpenter": [
+   [
+    0.45,
+    0.85
+   ],
+   [
+    0.65,
+    0.88
+   ],
+   [
+    0.2,
+    0.5
+   ]
+  ],
+  "37_bridge_fall": [
+   [
+    0.4,
+    0.88
+   ],
+   [
+    0.85,
+    0.7
+   ],
+   [
+    0.12,
+    0.8
+   ]
+  ],
+  "38_drawing_room": [
+   [
+    0.4,
+    0.82
+   ],
+   [
+    0.85,
+    0.88
+   ],
+   [
+    0.15,
+    0.3
+   ]
+  ],
+  "38b_candle_chest": [
+   [
+    0.56,
+    0.85
+   ],
+   [
+    0.25,
+    0.85
+   ],
+   [
+    0.8,
+    0.87
+   ]
+  ],
+  "39_guests_yawning": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.65,
+    0.88
+   ],
+   [
+    0.78,
+    0.82
+   ]
+  ],
+  "39b_dates_argument": [
+   [
+    0.32,
+    0.7
+   ],
+   [
+    0.63,
+    0.78
+   ],
+   [
+    0.2,
+    0.83
+   ]
+  ],
+  "39c_human_life": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.2,
+    0.28
+   ],
+   [
+    0.78,
+    0.82
+   ]
+  ],
+  "40_laughter": [
+   [
+    0.55,
+    0.78
+   ],
+   [
+    0.3,
+    0.8
+   ],
+   [
+    0.78,
+    0.8
+   ]
+  ],
+  "41_itchy_nose": [
+   [
+    0.43,
+    0.65
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.25,
+    0.82
+   ]
+  ],
+  "42_cards_weeping": [
+   [
+    0.32,
+    0.78
+   ],
+   [
+    0.62,
+    0.74
+   ],
+   [
+    0.5,
+    0.68
+   ]
+  ],
+  "43_stove_fumes": [
+   [
+    0.23,
+    0.9
+   ],
+   [
+    0.5,
+    0.9
+   ],
+   [
+    0.14,
+    0.6
+   ]
+  ],
+  "44_letter_arrives": [
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.4,
+    0.82
+   ],
+   [
+    0.8,
+    0.88
+   ]
+  ],
+  "45_letter_writing": [
+   [
+    0.4,
+    0.65
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.78,
+    0.82
+   ]
+  ],
+  "46_gazette_reading": [
+   [
+    0.33,
+    0.7
+   ],
+   [
+    0.55,
+    0.85
+   ],
+   [
+    0.8,
+    0.88
+   ]
+  ],
+  "47_monday_departure": [
+   [
+    0.43,
+    0.85
+   ],
+   [
+    0.7,
+    0.88
+   ],
+   [
+    0.58,
+    0.82
+   ]
+  ],
+  "48_mother_eyes": [
+   [
+    0.45,
+    0.78
+   ],
+   [
+    0.53,
+    0.78
+   ],
+   [
+    0.78,
+    0.8
+   ]
+  ],
+  "49_german_gate": [
+   [
+    0.15,
+    0.85
+   ],
+   [
+    0.35,
+    0.88
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "49b_old_clerks": [
+   [
+    0.22,
+    0.2
+   ],
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.22,
+    0.9
+   ]
+  ],
+  "50_zakharka_stockings": [
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.78,
+    0.9
+   ]
+  ],
+  "51_hothouse_flower": [
+   [
+    0.68,
+    0.75
+   ],
+   [
+    0.25,
+    0.85
+   ],
+   [
+    0.68,
+    0.55
+   ]
+  ],
+  "52_snowballs": [
+   [
+    0.32,
+    0.88
+   ],
+   [
+    0.8,
+    0.85
+   ],
+   [
+    0.1,
+    0.6
+   ]
+  ],
+  "53_chase_home": [
+   [
+    0.75,
+    0.92
+   ],
+   [
+    0.2,
+    0.9
+   ],
+   [
+    0.55,
+    0.9
+   ]
+  ]
+ },
+ "fx": {
+  "04_summer_rain": "rain",
+  "52_snowballs": "snow",
+  "53_chase_home": "snow",
+  "22_samovar_thirst": "flicker",
+  "26_first_star": "flicker",
+  "32_father_pacing": "flicker",
+  "38_drawing_room": "flicker",
+  "38b_candle_chest": "flicker",
+  "39_guests_yawning": "flicker",
+  "39b_dates_argument": "flicker",
+  "39c_human_life": "flicker",
+  "40_laughter": "flicker",
+  "41_itchy_nose": "flicker",
+  "45_letter_writing": "flicker",
+  "46_gazette_reading": "flicker",
+  "24_dusk_games": "flicker",
+  "28b_howling_dog": "flicker",
+  "29_wooden_leg_bear": "flicker"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 20,
+   "art": "05_moon_basin",
+   "caption": "The moon as the villagers knew it: a copper basin.",
+   "caption_ru": "Луна, какой знали ее в Обломовке: медный вычищенный таз."
+  },
+  {
+   "part": "VII",
+   "after": 19,
+   "art": "29_wooden_leg_bear",
+   "caption": "“Creak, creak, linden leg...”",
+   "caption_ru": "«Скрипи, скрипи, нога липовая...»"
+  },
+  {
+   "part": "XI",
+   "after": 33,
+   "art": "39b_dates_argument",
+   "caption": "Whether the aunt left before or after Elijah's Day.",
+   "caption_ru": "Когда же уехала тетушка: до ильина дня или после?"
+  },
+  {
+   "part": "XII",
+   "after": 23,
+   "art": "47_monday_departure",
+   "caption": "Monday morning at Oblomovka.",
+   "caption_ru": "Понедельник в Обломовке."
+  }
+ ],
+ "episodes": [
+  {
+   "title": "The Blessed Corner",
+   "from_part": "I",
+   "to_part": "V",
+   "thumb_art": "01_dream_corner",
+   "blurb": "Where are we? Oblomov's dream carries him to a country without sea, mountains or storms, where nothing ever happens, and to a morning, a busy house and a long noon sleep.",
+   "title_ru": "Благословенный уголок",
+   "blurb_ru": "Где мы? Сон переносит Обломова в край без моря, гор и бурь, где ничего не случается, в утро мальчика, хлопотливый дом и долгий послеобеденный сон."
+  },
+  {
+   "title": "Nanny's Tales",
+   "from_part": "VI",
+   "to_part": "X",
+   "thumb_art": "28_bogatyrs",
+   "blurb": "A boy alone in the sleeping afternoon, a night full of Nanny's tales and terrors, a school that cannot compete with Oblomovka, and the proud old customs of a house where nothing is mended.",
+   "title_ru": "Нянины сказки",
+   "blurb_ru": "Мальчик один в сонный день, вечер нянины сказок и страхов, школа, которая не справляется с Обломовкой, и обычаи дома, где ничего не чинят."
+  },
+  {
+   "title": "The Letter and the Hothouse Boy",
+   "from_part": "XI",
+   "to_part": "XIV",
+   "thumb_art": "51_hothouse_flower",
+   "blurb": "Yawns, laughter and an itching nose on a winter evening, the one letter that ever came to Oblomovka, Mondays at the German's, and a boy raised like a flower in a hothouse who one day runs out into the snow.",
+   "title_ru": "Письмо и оранжерейный цветок",
+   "blurb_ru": "Зевки, смех и зудящий нос в зимний вечер, единственное письмо, пришедшее в Обломовку, понедельники у немца и мальчик, выращенный как цветок в оранжерее, который однажды выбегает на снег."
+  }
+ ],
+ "glossary": [
+  [
+   "verst",
+   "верста: about 1.07 kilometres."
+  ],
+  [
+   "fathom",
+   "сажень: a Russian fathom, about 2.1 metres."
+  ],
+  [
+   "Oblomovka",
+   "Обломовка: the family estate, Sosnovka and Vavilovka together."
+  ],
+  [
+   "Oblomovites",
+   "обломовцы: the people of Oblomovka, masters and peasants alike."
+  ],
+  [
+   "souls",
+   "души: serfs; an estate was counted by its souls."
+  ],
+  [
+   "kvass",
+   "квас: a thin, sour, fizzy drink of fermented bread."
+  ],
+  [
+   "bast shoes",
+   "лапти: peasant shoes woven of lime bast."
+  ],
+  [
+   "stove-bench",
+   "лежанка: the warm ledge of a Russian stove, where one lies."
+  ],
+  [
+   "Epiphany",
+   "крещенье: 19 January in the old calendar, in the hardest frosts."
+  ],
+  [
+   "Elijah's Day",
+   "ильин день: 20 July (old style); thunderstorms were expected then."
+  ],
+  [
+   "name-day",
+   "именины: the feast day of one's patron saint, kept like a birthday."
+  ],
+  [
+   "wood-sprite",
+   "леший: the spirit of the forest."
+  ],
+  [
+   "werewolf",
+   "оборотень: a creature that changes shape."
+  ],
+  [
+   "house-goblin",
+   "домовой: the spirit of the house, thought to live in the stable and the stove."
+  ],
+  [
+   "Militrisa Kirbityevna",
+   "Милитриса Кирбитьевна: a beautiful princess of the folk tales."
+  ],
+  [
+   "Emelya the Fool",
+   "Емеля-дурачок: the lazy hero of a tale who gets everything from a magic pike."
+  ],
+  [
+   "Ilya Muromets, Dobrynya Nikitich, Alyosha Popovich",
+   "the three best-loved bogatyrs, heroes of the Russian epic songs."
+  ],
+  [
+   "tag",
+   "горелки: a village running game for pairs."
+  ],
+  [
+   "boston, fools, trumps",
+   "бостон, дураки, свои козыри: card games."
+  ],
+  [
+   "titular councillor, collegiate assessor",
+   "титулярный советник, коллежский асессор: ranks of the civil service, one grade above the other in the Table of Ranks."
+  ],
+  [
+   "Prostakovs and Skotinins",
+   "Простаковы и Скотинины: the ignorant gentry of Fonvizin's comedy The Minor (1782)."
+  ],
+  [
+   "Verkhlyovo",
+   "Верхлёво: a village five versts from Oblomovka."
+  ]
+ ],
+ "thumb_art": "01_dream_corner",
+ "thumb_position": "50% 50%",
+ "cover_bg": [
+  "#f3c07e",
+  "#3a4a22"
+ ],
+ "summary": "Oblomov, asleep on his sofa, dreams of the country of his childhood: a sleepy estate where nothing happens, where the old nurse's tales and the afternoon nap rule everyone, and where a boy is guarded from every draught. Goncharov's famous chapter, complete.",
+ "site_description": "Where are we? Into what blessed corner of the earth has Oblomov's dream carried us? There is no sea there, no mountains, no storms; the sky presses close like a parent's roof, the days run in the order the calendar sets, and the whole household sleeps after dinner as if death had passed through. Little Ilyusha is seven, he runs out into the sun, hears Nanny's tales of the bear with the wooden leg, learns that work is a punishment, and is wrapped up warm against every draught. This is the famous chapter IX of Goncharov's Oblomov, first printed on its own in 1849, here in a new English translation of the complete text, with a Russian edition alongside.",
+ "tags": [
+  "Goncharov",
+  "Ivan Goncharov",
+  "Oblomov",
+  "Oblomov's Dream",
+  "Dream of Oblomov",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Goncharov #Oblomov #audiobook #classicliterature #russianliterature",
+ "ru": {
+  "title": "Сон Обломова",
+  "author": "Иван Гончаров",
+  "names": {
+   "I": "Благословенный уголок",
+   "II": "Висячие избы и прохожий в канаве",
+   "III": "Утро Илюши",
+   "IV": "Хлопотливый дом",
+   "V": "Послеобеденный сон",
+   "VI": "Мальчик один",
+   "VII": "Нянины сказки",
+   "VIII": "Обломовский уклад",
+   "IX": "Обряды и починки",
+   "X": "Диван и свеча",
+   "XI": "Зимний вечер",
+   "XII": "Гости, страхи и письмо",
+   "XIII": "Понедельники у немца",
+   "XIV": "Оранжерейный мальчик"
+  },
+  "note": "Девятая глава первой части романа «Обломов», впервые напечатанная отдельно в 1849 году. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с ilibrary.ru, по изданию романа «Обломов», часть первая, глава IX; сверено с ru.wikisource. Деление главы на четырнадцать нумерованных частей сделано для этого издания.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Где мы? В какой благословенный уголок земли перенес нас сон Обломова? Там нет ни моря, ни гор, ни бурь; небо жмется к земле, как родительская кровля, год идет по календарю, а после обеда весь дом засыпает, будто вымер. Илюше семь лет, он выбегает на солнышко, слушает нянины сказки о медведе с деревянной ногой, узнает, что труд есть наказание, и растет, укутанный от всякого сквозняка. Знаменитая девятая глава «Обломова», впервые напечатанная отдельно в 1849 году. Полный текст.",
+  "thumb_sub": "ГЛАВА РОМАНА<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Гончаров #Обломов #СонОбломова #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Гончаров",
+   "Иван Гончаров",
+   "Обломов",
+   "Сон Обломова",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "слушать книгу"
+  ]
+ }
+}

@@ -1,0 +1,309 @@
+{
+ "splits": [
+  {
+   "chapter": "2.XI",
+   "sentence": 45,
+   "cut_before": "You can hear"
+  },
+  {
+   "chapter": "2.XI",
+   "sentence": 45,
+   "cut_before": "My mother"
+  },
+  {
+   "chapter": "2.XI",
+   "sentence": 45,
+   "cut_before": "My waitin"
+  },
+  {
+   "chapter": "2.XI",
+   "sentence": 69,
+   "cut_before": "You have soiled"
+  },
+  {
+   "chapter": "2.XI",
+   "sentence": 70,
+   "cut_before": "Wipe it off"
+  },
+  {
+   "chapter": "2.XI",
+   "sentence": 72,
+   "cut_before": "That a Kossack"
+  },
+  {
+   "chapter": "2.XI",
+   "sentence": 72,
+   "cut_before": "You feel all"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "2.XI",
+   "ru_from": 9,
+   "ru_to": 13,
+   "spans": [
+    [
+     "36",
+     "37",
+     "38",
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44"
+    ],
+    [
+     "45"
+    ],
+    [
+     "45b"
+    ],
+    [
+     "45c"
+    ],
+    [
+     "45d"
+    ]
+   ],
+   "why": "song of four lines: sentence 45 holds all four verse lines; give one line to each Russian line"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_from": 19,
+   "ru_to": 30,
+   "spans": [
+    [
+     "67"
+    ],
+    [
+     "68"
+    ],
+    [
+     "69"
+    ],
+    [
+     "69b"
+    ],
+    [
+     "70"
+    ],
+    [
+     "70b"
+    ],
+    [
+     "71"
+    ],
+    [
+     "72"
+    ],
+    [
+     "72b"
+    ],
+    [
+     "72c"
+    ],
+    [
+     "73"
+    ],
+    [
+     "74"
+    ]
+   ],
+   "why": "gopak couplets were shifted by two lines (Tralala landed on RU 27); lines re-paired with their English"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.XI",
+   "ru_index": 14,
+   "kind": "other",
+   "ru": "Грипа / тетя Грипа",
+   "en": "Glycera / Lukeriya / Luckeriya",
+   "note": "Guerney renders the name Грипа inconsistently (Aunt Glycera, Lukeriya, Luckeriya)"
+  },
+  {
+   "chapter": "2.XIII",
+   "ru_index": 20,
+   "kind": "mistranslated",
+   "ru": "чурчхелой, мушмалой",
+   "en": "goat-flesh; dried hawthorn berries",
+   "note": "churchkhela (a Georgian sweet) became goat-flesh; medlar became hawthorn berries"
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_index": 62,
+   "kind": "mistranslated",
+   "ru": "на гитаре, мандолине и зурне",
+   "en": "guitar, mandolin, and the bagpipes",
+   "note": "zurna (a reed pipe) rendered as bagpipes"
+  },
+  {
+   "chapter": "2.XV",
+   "ru_index": 40,
+   "kind": "mistranslated",
+   "ru": "три или четыре параграфа",
+   "en": "four or five paragraphs",
+   "note": "number of paragraphs of printed rules changed"
+  },
+  {
+   "chapter": "2.XV",
+   "ru_index": 58,
+   "kind": "mistranslated",
+   "ru": "15-го февраля",
+   "en": "15th of April",
+   "note": "month of the account book entry changed"
+  },
+  {
+   "chapter": "2.XV",
+   "ru_index": 98,
+   "kind": "mistranslated",
+   "ru": "а четвертную",
+   "en": "a quarter of a century",
+   "note": "четвертная = 25-rouble note; the English joke does not match (next line gives twenty-five roubles)"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.XI",
+   "ru_index": 5,
+   "old": "самом Месте",
+   "new": "самом месте"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 9,
+   "old": "искусство се танца",
+   "new": "искусство ее танца"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 31,
+   "old": "заскакаал",
+   "new": "заскакал"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 31,
+   "old": "Однако она. крепко",
+   "new": "Однако она крепко"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 46,
+   "old": "зажмурила и с на минуту",
+   "new": "зажмурила их на минуту"
+  },
+  {
+   "chapter": "2.XII",
+   "ru_index": 23,
+   "old": "в Коридоре",
+   "new": "в коридоре"
+  },
+  {
+   "chapter": "2.XIII",
+   "ru_index": 14,
+   "old": "из кухни. передней",
+   "new": "из кухни, передней"
+  },
+  {
+   "chapter": "2.XIII",
+   "ru_index": 14,
+   "old": "небезопасного свойства. смысл",
+   "new": "небезопасного свойства, смысл"
+  },
+  {
+   "chapter": "2.XIII",
+   "ru_index": 14,
+   "old": "в сутки. — между",
+   "new": "в сутки, — между"
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_index": 10,
+   "old": "над росшими",
+   "new": "над робкими"
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_index": 11,
+   "old": "скрыть Под заботливыми",
+   "new": "скрыть под заботливыми"
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_index": 34,
+   "old": "ремесла. на которое",
+   "new": "ремесла, на которое"
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_index": 46,
+   "old": "в конце Концов",
+   "new": "в конце концов"
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_index": 63,
+   "old": "Симаневский",
+   "new": "Симановский"
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_index": 64,
+   "old": "А кроме того. проходить",
+   "new": "А кроме того, проходить"
+  },
+  {
+   "chapter": "2.XV",
+   "ru_index": 40,
+   "old": "месяца, И наконец",
+   "new": "месяца, и наконец"
+  },
+  {
+   "chapter": "2.XV",
+   "ru_index": 98,
+   "old": "Барбарисов Он мне",
+   "new": "Барбарисов. Он мне"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.XI",
+   "sentence": 52,
+   "old": "gone op a spree",
+   "new": "gone on a spree"
+  },
+  {
+   "chapter": "2.XI",
+   "sentence": 59,
+   "old": "Linchonin",
+   "new": "Lichonin"
+  },
+  {
+   "chapter": "2.XIII",
+   "sentence": 84,
+   "old": "in the work For that",
+   "new": "in the work. For that"
+  },
+  {
+   "chapter": "2.XV",
+   "sentence": 233,
+   "old": "Edwarodvna",
+   "new": "Edwardovna"
+  },
+  {
+   "chapter": "2.XV",
+   "sentence": 256,
+   "old": "Every visitor.” he",
+   "new": "Every visitor,” he"
+  },
+  {
+   "chapter": "2.XV",
+   "sentence": 355,
+   "old": "any more.’",
+   "new": "any more.”"
+  }
+ ],
+ "summary": "Chunk 04 (2.XI-2.XV) is very well aligned: the only real errors are in the two song passages of 2.XI (the four-line song sits in one sentence, the gopak couplets were shifted by two lines), fixed with splits and realigns (note: 45 is cut into 45, 45b, 45c, 45d). Guerney is faithful and complete here, with almost no omissions; the few differences are small mistranslations (churchkhela, zurna, 'four or five' paragraphs, April for February, 'quarter of a century') and inconsistent names (Grypa as Glycera/Lukeriya). Several Russian scan errors (stray capitals, periods for commas, 'Симаневский', 'росшими') and a few English typos are listed."
+}

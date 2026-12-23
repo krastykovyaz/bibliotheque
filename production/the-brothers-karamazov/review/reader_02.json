@@ -1,0 +1,121 @@
+{
+ "splits": [
+  {
+   "chapter": "2.IV",
+   "sentence": 220,
+   "cut_before": "“Why do you make fun of him like that"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "2.II",
+   "ru_from": 36,
+   "ru_to": 37,
+   "spans": [
+    [
+     "229",
+     "230",
+     "231"
+    ],
+    [
+     "232",
+     "233",
+     "234",
+     "235",
+     "236"
+    ]
+   ],
+   "why": "'He went out of the cell' translates the first sentence of RU 37"
+  },
+  {
+   "chapter": "2.IV",
+   "ru_from": 44,
+   "ru_to": 46,
+   "spans": [
+    [
+     "213",
+     "214",
+     "215",
+     "216",
+     "217",
+     "218",
+     "219",
+     "220"
+    ],
+    [
+     "220b"
+    ],
+    [
+     "221",
+     "222",
+     "223"
+    ]
+   ],
+   "why": "sentence 220 merges the end of RU 44 with the elder's line RU 45; 'Lise blushed' belongs to RU 46"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.IV",
+   "ru_index": 17,
+   "kind": "mistranslated",
+   "ru": "всего в девять монахов",
+   "en": "only ten monks",
+   "note": "number changed from nine to ten"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 47,
+   "kind": "added",
+   "ru": "Простите! Простите все!",
+   "en": "Good-by!",
+   "note": "Garnett adds 'Good-by!' before the forgiveness"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 57,
+   "kind": "other",
+   "ru": "собачки Фидельки",
+   "en": "little dog Fido",
+   "note": "dog's name Fidelka rendered as Fido"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 57,
+   "kind": "omitted",
+   "ru": "Обробел!",
+   "en": "",
+   "note": "'I have lost my nerve' not rendered"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 1,
+   "kind": "compressed",
+   "ru": "несмотря ни на какие идеи",
+   "en": "since it was the custom here",
+   "note": "Miusov's reflection slightly shortened"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.II",
+   "ru_index": 24,
+   "old": "ero, a что",
+   "new": "его, а что"
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": 44,
+   "old": "A Lise и вправду",
+   "new": "А Lise и вправду"
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": 25,
+   "old": "все ленскую",
+   "new": "вселенскую"
+  }
+ ],
+ "en_fixes": [],
+ "summary": "Chunk 2 (2.II-2.VI) aligns very well: only two real boundary errors (2.II RU 36/37 and a merged sentence 220 in 2.IV that needs a split between RU 44 and RU 45). Garnett is faithful and complete here, with almost no omissions; only small slips (nine monks became ten, an added 'Good-by!', Fidelka became Fido). Three source typos in the Russian (Latin letters in 2.II and 2.IV, a split word in 2.V)."
+}

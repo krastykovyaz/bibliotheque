@@ -1,0 +1,221 @@
+[
+ {
+  "name": "s10_dining_hall",
+  "part": "X",
+  "para": 1,
+  "alt": "In a bright dining room the landowner and the hunter breakfast at a table; a pale valet stands waiting, a heavy steward waits at the door.",
+  "focus": [
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.33,
+    0.62
+   ],
+   [
+    0.15,
+    0.62
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "s10_antip_kneeling",
+  "part": "X",
+  "para": 50,
+  "alt": "Two peasants kneel in the mud before the barn; the landowner, the stout grey bailiff and the hunter stand over them.",
+  "focus": [
+   [
+    0.35,
+    0.88
+   ],
+   [
+    0.62,
+    0.85
+   ],
+   [
+    0.74,
+    0.65
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "Antip and his son kneel",
+   "caption_ru": "Антип с сыном на коленях"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s11_pea_watchman",
+  "part": "XI",
+  "para": 1,
+  "alt": "In autumn rain, a hunter with a dog bends over a very old, deaf watchman sitting in a pea field with his bread.",
+  "focus": [
+   [
+    0.57,
+    0.88
+   ],
+   [
+    0.35,
+    0.88
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "fx": "rain",
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "s11_bargaining",
+  "part": "XI",
+  "para": 112,
+  "alt": "Through a crack in the partition: a thin merchant in a long coat bargains across a desk with the fat head clerk, who holds an abacus.",
+  "focus": [
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.6,
+    0.62
+   ],
+   [
+    0.8,
+    0.25
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "Bargaining in the office",
+   "caption_ru": "Торг в конторе"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s12_storm_forest",
+  "part": "XII",
+  "para": 1,
+  "alt": "Night storm in a dark forest; in a flash of lightning a tall forester with a gun stands on the road before a hunter huddled in his droshky.",
+  "focus": [
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.64,
+    0.15
+   ],
+   [
+    0.25,
+    0.85
+   ]
+  ],
+  "fx": "rain",
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "s13_two_landowners",
+  "part": "XIII",
+  "para": 1,
+  "alt": "On a summer lawn before a manor stand the tall stooped general with his ribbon and cane and the small, round, bald old landowner.",
+  "focus": [
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.62,
+    0.78
+   ],
+   [
+    0.68,
+    0.4
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "s13_balcony_tea",
+  "part": "XIII",
+  "para": 16,
+  "alt": "At sunset on a balcony over an orchard, the round old landowner points angrily at hens and a scolded girl below, while the hunter has tea.",
+  "focus": [
+   [
+    0.45,
+    0.8
+   ],
+   [
+    0.8,
+    0.78
+   ],
+   [
+    0.18,
+    0.45
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "Tea on the balcony",
+   "caption_ru": "Чай на балконе"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s14_horse_fair",
+  "part": "XIV",
+  "para": 1,
+  "alt": "The great horse fair at Lebedyan: rows of carts, horses of every kind, stalls and crowds in the dust before a church with a green dome.",
+  "focus": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.48,
+    0.4
+   ],
+   [
+    0.2,
+    0.78
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "s14_dealer_yard",
+  "part": "XIV",
+  "para": 65,
+  "alt": "In the dealer's sandy yard a boy leads out a black stallion; the bearded dealer and the hunter watch, white lap dogs and a goat nearby.",
+  "focus": [
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.82,
+    0.5
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "The dealer shows his horses",
+   "caption_ru": "Барышник показывает лошадей"
+  },
+  "art_part": false
+ }
+]

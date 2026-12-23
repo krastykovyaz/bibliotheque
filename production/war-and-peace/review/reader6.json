@@ -1,0 +1,22 @@
+{
+"alignment_fixes":[
+{"chapter":"1.1.XXI","replace_groups_from_index":13,"replace_groups_to_index":13,"new_groups":[{"ru":[14],"en":[14,15]},{"ru":[15],"en":[16]}],"why":"EN[15] (Anna Mikhaylovna goes a step forward and changes her grip) is the end of RU[14]; EN[16] (Prince Vasili rose, 'Oh!') is RU[15]. Maude's paragraph break falls in a different place."},
+{"chapter":"1.1.XXI","replace_groups_from_index":36,"replace_groups_to_index":37,"new_groups":[{"ru":[39],"en":[39]},{"ru":[40],"en":[40]},{"ru":[41],"en":[41]},{"ru":[42],"en":[42,43]}],"why":"Machine put EN[40]/EN[41] (Pierre was silent / 'Perhaps later on...') with RU[39] and RU[40],[41] with EN[42]; each RU paragraph has its own EN paragraph. EN[43] (Bald Hills, start of the next Russian chapter) is attached to the last group only because it cannot be moved out of this chapter."}
+],
+"differences":[],
+"ru_fixes":[
+{"chapter":"1.1.XX","old":"были вы простаны","new":"были выпростаны","why":"stray space splits the word"}
+],
+"en_fixes":[],
+"ru_source_decisions":[],
+"captions":{
+"1.1.XX":{"en":"At Count Bezúkhov's deathbed","ru":"У постели умирающего графа Безухова"},
+"1.1.XXI":{"en":"Struggle over the portfolio; the count dies","ru":"Борьба за портфель; смерть графа"}
+},
+"uncertain":[
+"1.1.XXI EN[43] (Bald Hills, Prince Nicholas Andreevich) belongs to the next Russian chapter 1.1.XXII (RU opening 'В Лысых Горах...'); it has been left attached to the last group of XXI and should be moved to XXII by the editor.",
+"1.1.XXI EN[5], EN[9]: Maude calls the speaker 'the younger of the two speakers/ladies' for the eldest princess (RU 'княжна'); relative to Anna Mikhaylovna this is possible, so not reported as an error."
+],
+"source_notes":"No Russian source disagreements in chapters XX and XXI. Both English chapters are complete and faithful; the Russian bracketed translations match Maude's English.",
+"coverage":"Read every group of 1.1.XX and 1.1.XXI in both languages in full; nothing skimmed."
+}

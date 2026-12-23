@@ -1,0 +1,90 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "2.2.XIII",
+   "ru_par": 45,
+   "en_par": 42,
+   "kind": "addition",
+   "ru": "Ты не думай, я пошутил",
+   "en": "“It was all my fault, and Andrew was only joking.”",
+   "note": "Maude adds a closing sentence absent from the Russian."
+  },
+  {
+   "chapter": "2.2.XVI",
+   "ru_par": 30,
+   "en_par": 33,
+   "kind": "addition",
+   "ru": "Хорошо, выходит этот обер-вор ... «Разбой, говорю, не тот делает...» Хорошо.",
+   "en": "‘Will you please be silent?’ ‘Vewy good!’",
+   "note": "English has an extra exchange between Denisov's retort and the commissioner's note; Russian has only «Хорошо»."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.2.XIII",
+   "old": "установившиеся между ними отношения. —",
+   "new": "установившиеся между ними отношения.",
+   "why": "stray dash at paragraph end"
+  },
+  {
+   "chapter": "2.2.XIV",
+   "old": "m-lle Bourіenne",
+   "new": "m-lle Bourienne",
+   "why": "Cyrillic і (U+0456) inside a Latin word"
+  },
+  {
+   "chapter": "2.2.XVI",
+   "old": "прямо от полкового командира поохал в штаб",
+   "new": "прямо от полкового командира поехал в штаб",
+   "why": "typo поохал for поехал"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.2.XIII",
+   "old": "c’est une femme,” * said Prince Andrew",
+   "new": "c’est une femme,” [“You must know that this is a woman.”] said Prince Andrew",
+   "why": "footnote marker * left; its translation was displaced to the next paragraph"
+  },
+  {
+   "chapter": "2.2.XIII",
+   "old": "au nom de Dieu!” [“You must know that this is a woman.”](2) Princess Mary",
+   "new": "au nom de Dieu!” [“Andrew, for God’s sake!”] Princess Mary",
+   "why": "misplaced footnote text and stray (2) marker; correct translation of the phrase given (matches Russian bracket)"
+  }
+ ],
+ "ru_source_decisions": [],
+ "captions": {
+  "2.2.XII": {
+   "en": "Pierre and Andrew talk on the ferry",
+   "ru": "Разговор Пьера и Андрея на пароме"
+  },
+  "2.2.XIII": {
+   "en": "Princess Mary's pilgrims at Bald Hills",
+   "ru": "Божьи люди княжны Марьи в Лысых Горах"
+  },
+  "2.2.XIV": {
+   "en": "Pierre's visit with the old prince",
+   "ru": "Пьер в гостях у старого князя"
+  },
+  "2.2.XV": {
+   "en": "Rostóv back with the starving regiment",
+   "ru": "Ростов в полку, голодающем в походе"
+  },
+  "2.2.XVI": {
+   "en": "Denísov seizes a transport and is charged",
+   "ru": "Денисов отбивает транспорт и попадает под суд"
+  },
+  "2.2.XVII": {
+   "en": "Rostóv visits Denísov's hospital",
+   "ru": "Ростов в госпитале у Денисова"
+  }
+ },
+ "uncertain": [
+  "2.2.XVII caption: the town is not named in the chapter, so the caption says only 'hospital'",
+  "2.2.XVI EN[1]: Maude 'roan horses' (XV) for рыжих лошадей (chestnut/red); minor, left alone"
+ ],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS in my files. Alignment of all six chapters correct as given. Footnote handling in 2.2.XIII: English paragraphs 13-14 carry a leftover * and a footnote text shifted one place (the translation belongs to the previous French phrase).",
+ "coverage": "All six chapters (2.2.XII-XVII) read in full, every group, both languages; plus a scripted scan for mixed-script words, doubled words and stray markers."
+}

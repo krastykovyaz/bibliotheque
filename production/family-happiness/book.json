@@ -1,0 +1,1724 @@
+{
+ "slug": "family-happiness",
+ "prefix": "Family_Happiness",
+ "lang": "en",
+ "title": "Family Happiness",
+ "author": "Leo Tolstoy",
+ "author_ru": "Лев Толстой",
+ "year": 1859,
+ "title_original": "Семейное счастие",
+ "publication_note": "first published in 1859 in «Русский вестник»; told in the first person by a young woman looking back on the first years of her marriage",
+ "source_note": "Russian text from ru.wikisource.org (the 1979 Collected Works in 22 volumes, vol. 3), compared word for word with az.lib.ru; eleven plain scanning slips were mended, spelling is modernised as in the Wikisource text, and Tolstoy’s French is kept. The novel has two parts and nine chapters numbered I-IX straight through; the chapter titles were made for this edition. The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "1.I",
+  "1.II",
+  "1.III",
+  "1.IV",
+  "1.V",
+  "2.VI",
+  "2.VII",
+  "2.VIII",
+  "2.IX"
+ ],
+ "names": {
+  "1.I": "The Black Winter",
+  "1.II": "Spring in the Garden",
+  "1.III": "Summer",
+  "1.IV": "The Declaration",
+  "1.V": "The Wedding",
+  "2.VI": "Winter at Nikolskoe",
+  "2.VII": "Petersburg",
+  "2.VIII": "Abroad",
+  "2.IX": "Home Again"
+ },
+ "art": {
+  "1.I": "01_winter_house",
+  "1.II": "05_spring_garden",
+  "1.III": "12_harvest_bench",
+  "1.IV": "23_terrace_declaration",
+  "1.V": "30_wedding_church",
+  "2.VI": "35_samovar_tea",
+  "2.VII": "43_the_ball",
+  "2.VIII": "54_castle_ruins",
+  "2.IX": "62_the_rain_on_the_terrace"
+ },
+ "figures": [
+  {
+   "part": "1.I",
+   "after": 26,
+   "art": "04_piano_adagio",
+   "caption": "The Adagio",
+   "caption_ru": "Адажио"
+  },
+  {
+   "part": "1.II",
+   "after": 37,
+   "art": "08_nightingales",
+   "caption": "Nightingales",
+   "caption_ru": "Соловьи"
+  },
+  {
+   "part": "1.III",
+   "after": 21,
+   "art": "15_cherry_tree_shed",
+   "caption": "The cherry tree",
+   "caption_ru": "Вишнёвое дерево"
+  },
+  {
+   "part": "1.III",
+   "after": 51,
+   "art": "18_moonlit_garden",
+   "caption": "The moonlit garden",
+   "caption_ru": "Лунный сад"
+  },
+  {
+   "part": "1.IV",
+   "after": 1,
+   "art": "20_country_church",
+   "caption": "The village church",
+   "caption_ru": "Сельская церковь"
+  },
+  {
+   "part": "1.V",
+   "after": 29,
+   "art": "27_frost_morning",
+   "caption": "A frosty morning",
+   "caption_ru": "Морозное утро"
+  },
+  {
+   "part": "2.VI",
+   "after": 15,
+   "art": "37_snowed_in",
+   "caption": "Snowed in",
+   "caption_ru": "Заметено снегом"
+  },
+  {
+   "part": "2.VII",
+   "after": 1,
+   "art": "41_petersburg_street",
+   "caption": "Petersburg",
+   "caption_ru": "Петербург"
+  },
+  {
+   "part": "2.VII",
+   "after": 40,
+   "art": "47_the_quarrel",
+   "caption": "The quarrel",
+   "caption_ru": "Ссора"
+  },
+  {
+   "part": "2.VIII",
+   "after": 4,
+   "art": "53_baden_promenade",
+   "caption": "Baden",
+   "caption_ru": "Баден"
+  },
+  {
+   "part": "2.IX",
+   "after": 1,
+   "art": "59_pokrovskoe_two_cots",
+   "caption": "Two cots",
+   "caption_ru": "Две постели"
+  },
+  {
+   "part": "2.IX",
+   "after": 76,
+   "art": "66_baby_vanya_smiles",
+   "caption": "Little Vanya",
+   "caption_ru": "Маленький Ваня"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_winter_house"
+  },
+  {
+   "id": 3,
+   "art": "01b_masha_alone_room"
+  },
+  {
+   "id": 12,
+   "art": "02_sergei_arrives"
+  },
+  {
+   "id": 20,
+   "art": "03_evening_tea"
+  },
+  {
+   "id": 46,
+   "art": "04_piano_adagio"
+  },
+  {
+   "id": 56,
+   "art": "04b_talk_by_the_lamp"
+  },
+  {
+   "id": 76,
+   "art": "04c_hall_farewell"
+  },
+  {
+   "id": 93,
+   "art": "05_spring_garden"
+  },
+  {
+   "id": 96,
+   "art": "06_terrace_tea"
+  },
+  {
+   "id": 121,
+   "art": "07_bat_dusk"
+  },
+  {
+   "id": 165,
+   "art": "08_nightingales"
+  },
+  {
+   "id": 180,
+   "art": "09_summer_talks"
+  },
+  {
+   "id": 181,
+   "art": "09b_simple_coquetry"
+  },
+  {
+   "id": 183,
+   "art": "10_practising_music"
+  },
+  {
+   "id": 184,
+   "art": "11_masha_bed_night"
+  },
+  {
+   "id": 186,
+   "art": "12_harvest_bench"
+  },
+  {
+   "id": 189,
+   "art": "13_wild_delight"
+  },
+  {
+   "id": 201,
+   "art": "14_fruit_garden_wall"
+  },
+  {
+   "id": 219,
+   "art": "15_cherry_tree_shed"
+  },
+  {
+   "id": 229,
+   "art": "16_terrace_love_talk"
+  },
+  {
+   "id": 252,
+   "art": "17_mozart_by_candlelight"
+  },
+  {
+   "id": 269,
+   "art": "18_moonlit_garden"
+  },
+  {
+   "id": 285,
+   "art": "19_dawn_after_moonlight"
+  },
+  {
+   "id": 289,
+   "art": "20_country_church"
+  },
+  {
+   "id": 294,
+   "art": "21_masha_at_the_window"
+  },
+  {
+   "id": 295,
+   "art": "22_birthday_morning"
+  },
+  {
+   "id": 300,
+   "art": "23_terrace_declaration"
+  },
+  {
+   "id": 320,
+   "art": "23b_a_and_b_story"
+  },
+  {
+   "id": 350,
+   "art": "24_tears_on_the_terrace"
+  },
+  {
+   "id": 361,
+   "art": "25_wedding_linen"
+  },
+  {
+   "id": 363,
+   "art": "26_rainy_window_corner"
+  },
+  {
+   "id": 378,
+   "art": "26b_confession_corner"
+  },
+  {
+   "id": 406,
+   "art": "27_frost_morning"
+  },
+  {
+   "id": 411,
+   "art": "29_cobwebs_field_path"
+  },
+  {
+   "id": 426,
+   "art": "30_wedding_church"
+  },
+  {
+   "id": 436,
+   "art": "32_nikolskoe_winter"
+  },
+  {
+   "id": 447,
+   "art": "34_old_house_rooms"
+  },
+  {
+   "id": 448,
+   "art": "35_samovar_tea"
+  },
+  {
+   "id": 454,
+   "art": "36_midnight_supper"
+  },
+  {
+   "id": 459,
+   "art": "37_snowed_in"
+  },
+  {
+   "id": 460,
+   "art": "38_sulking_on_the_sofa"
+  },
+  {
+   "id": 461,
+   "art": "39_quarrel_in_the_study"
+  },
+  {
+   "id": 488,
+   "art": "39b_but_in_what_way"
+  },
+  {
+   "id": 522,
+   "art": "40_walking_in_step"
+  },
+  {
+   "id": 532,
+   "art": "41_petersburg_street"
+  },
+  {
+   "id": 538,
+   "art": "42_masha_in_society"
+  },
+  {
+   "id": 553,
+   "art": "43_the_ball"
+  },
+  {
+   "id": 556,
+   "art": "44_sleigh_home_from_ball"
+  },
+  {
+   "id": 568,
+   "art": "45_packed_trunks"
+  },
+  {
+   "id": 584,
+   "art": "46_husband_pacing"
+  },
+  {
+   "id": 596,
+   "art": "47_the_quarrel"
+  },
+  {
+   "id": 607,
+   "art": "47b_loathsome"
+  },
+  {
+   "id": 623,
+   "art": "48_masha_weeps"
+  },
+  {
+   "id": 642,
+   "art": "49_the_rout"
+  },
+  {
+   "id": 644,
+   "art": "50_cousin_carriage_home"
+  },
+  {
+   "id": 646,
+   "art": "51_two_separate_worlds"
+  },
+  {
+   "id": 648,
+   "art": "51b_alone_with_husband"
+  },
+  {
+   "id": 649,
+   "art": "52_nursery_in_ballgown"
+  },
+  {
+   "id": 650,
+   "art": "53_baden_promenade"
+  },
+  {
+   "id": 652,
+   "art": "54_castle_ruins"
+  },
+  {
+   "id": 665,
+   "art": "55_castle_path"
+  },
+  {
+   "id": 666,
+   "art": "55b_the_button"
+  },
+  {
+   "id": 671,
+   "art": "56_night_train"
+  },
+  {
+   "id": 673,
+   "art": "57_heidelberg_hotel"
+  },
+  {
+   "id": 691,
+   "art": "58_cold_house_nikolskoe"
+  },
+  {
+   "id": 692,
+   "art": "59_pokrovskoe_two_cots"
+  },
+  {
+   "id": 693,
+   "art": "60_masha_at_the_piano"
+  },
+  {
+   "id": 702,
+   "art": "61_terrace_before_the_rain"
+  },
+  {
+   "id": 708,
+   "art": "62_the_rain_on_the_terrace"
+  },
+  {
+   "id": 748,
+   "art": "63_tears_on_the_bench"
+  },
+  {
+   "id": 764,
+   "art": "63b_covering_her_face"
+  },
+  {
+   "id": 778,
+   "art": "64_after_the_storm_talk"
+  },
+  {
+   "id": 806,
+   "art": "65_nurse_with_vanya"
+  },
+  {
+   "id": 813,
+   "art": "66_baby_vanya_smiles"
+  }
+ ],
+ "art_alt": {
+  "01_winter_house": "A snowy winter evening at the old country house: Masha in black walks across the snow towards a lit window",
+  "01b_masha_alone_room": "In the dim drawing-room Masha in mourning sits near the piano while Katya and little Sonya stay close",
+  "02_sergei_arrives": "Sergei Mikhailych arrives by sleigh through the snow and greets Masha and old Katya before the house",
+  "03_evening_tea": "Evening tea round the samovar: Katya, Masha and Sonya at the table, Sergei standing with his pipe, old Grigory by the door",
+  "04_piano_adagio": "Masha plays the piano by candlelight while Sergei listens standing near the window",
+  "04b_talk_by_the_lamp": "By the lamp at the round table Masha and Sergei talk, Katya waits at the edge of the light",
+  "04c_hall_farewell": "In the hall at night old Grigory holds a candle as Sergei says good-night to Masha and Katya",
+  "05_spring_garden": "A spring night in the garden: Masha in a pale dress stands by the lilac under a full moon",
+  "06_terrace_tea": "Tea on the terrace at evening: Katya and Masha at the samovar, Sergei a small figure far down the garden",
+  "07_bat_dusk": "Dusk on the terrace: Katya, Masha and Sergei sit by the samovar while a bat flits across the sky",
+  "08_nightingales": "A moonlit terrace: Sergei and Masha sit silent while a nightingale sings in the lilac",
+  "09_summer_talks": "Summer day among the birches: Sergei and Masha talk on the garden path, books at her feet",
+  "09b_simple_coquetry": "In the drawing-room Masha in a rose dress turns before the pier-glass while Katya laughs and Sergei looks on",
+  "10_practising_music": "Masha practises at the piano, sheet music before her, while Katya dozes in her chair",
+  "11_masha_bed_night": "Night in Masha's bedroom: she sits by a candle at the bed, the clock showing the small hours",
+  "12_harvest_bench": "A bench at the edge of the ripe fields: Katya with her knitting, Masha with a basket, little Sonya beside them",
+  "13_wild_delight": "In a summer meadow Masha runs ahead laughing, Sergei gestures, Katya sits on a bench with her sewing",
+  "14_fruit_garden_wall": "In the fruit garden Sergei reaches up into the cherry trees while Masha and Sonya wait below",
+  "15_cherry_tree_shed": "Under a cherry tree by the shed Sergei sits with his hand outstretched while Masha stands among the leaves",
+  "16_terrace_love_talk": "On the sunlit terrace Katya, Masha and Sergei sit round a table with cups and books, talking of love",
+  "17_mozart_by_candlelight": "Masha plays Mozart by two candles while Sergei, deep in thought, sits back in the dark",
+  "18_moonlit_garden": "A moonlit garden walk: Sergei and Masha with Katya stroll under birches towards the pond",
+  "19_dawn_after_moonlight": "Dawn after the moonlit night: Masha stands on the terrace as the sun rises over the garden",
+  "20_country_church": "The village church: Masha and Katya pray before the icons while the old priest stands at the altar doors",
+  "21_masha_at_the_window": "Dusk in the village: Masha stands before a peasant hut with a lit window and a bunch of yellow flowers",
+  "22_birthday_morning": "Morning of Masha's birthday: Sergei, Masha and Katya before the house, a cabriolet and horse waiting",
+  "23_terrace_declaration": "On the terrace Sergei sits with a sprig of lilac while Masha listens opposite",
+  "23b_a_and_b_story": "Sergei stands on the terrace telling the story of A and B while Masha sits and listens",
+  "24_tears_on_the_terrace": "On the evening terrace Masha weeps and Sergei bends towards her, while Sonya watches from the window",
+  "25_wedding_linen": "The wedding linen: the women of the house sit over a trunk of white cloth in the drawing-room",
+  "26_rainy_window_corner": "Rain at the window: Masha and Sergei sit by the piano and candles in the corner of the room",
+  "26b_confession_corner": "Masha and Sergei at the piano in the rainy dusk, speaking close and low",
+  "27_frost_morning": "A frosty autumn morning: Masha in a shawl walks the white grass among yellow birches",
+  "29_cobwebs_field_path": "A field path in late summer, cobwebs floating in the air: Sergei and Masha walk side by side",
+  "30_wedding_church": "The wedding: Masha in white and veil and Sergei in black before the priest, Katya and Tatyana Semyonovna looking on",
+  "32_nikolskoe_winter": "The newly married pair arrive at Nikolskoe in winter, the old house lit behind them",
+  "34_old_house_rooms": "Masha shows the old rooms of the house: Grigory with a bow and Tatyana Semyonovna in grey",
+  "35_samovar_tea": "Tea in the evening: Masha and Sergei at the samovar, the tall clock ticking in the corner",
+  "36_midnight_supper": "A late supper by candlelight: Masha and Sergei at table, the clock showing past midnight",
+  "37_snowed_in": "Snowed in: Masha and Sergei sit in the drawing-room while snow piles up in the window",
+  "38_sulking_on_the_sofa": "Masha sulks on the sofa while Sergei sits apart with his papers and books",
+  "39_quarrel_in_the_study": "In the study Sergei sits at his papers while Masha stands and speaks sharply to him",
+  "39b_but_in_what_way": "By lamplight in the study: Masha asks 'but in what way?' and Sergei, seated, tries to explain",
+  "40_walking_in_step": "Spring walk: Sergei and Masha stroll in step on a path between birches",
+  "41_petersburg_street": "A snowy Petersburg street with lit windows: Masha and Sergei and a sleigh at the kerb",
+  "42_masha_in_society": "A Petersburg drawing-room: Masha in white among ladies and gentlemen of society",
+  "43_the_ball": "The ball: Masha in white dances among couples in coloured gowns under chandeliers",
+  "44_sleigh_home_from_ball": "A moonlit winter night: Masha and Sergei ride home from the ball in an open sleigh",
+  "45_packed_trunks": "Trunks stand packed in the room as Masha and her maid make ready to leave",
+  "46_husband_pacing": "At night in the study Sergei paces the floor, the lamp burning",
+  "47_the_quarrel": "The quarrel: Masha and Sergei face each other in the dim room, voices raised",
+  "47b_loathsome": "After the quarrel Sergei sits bowed in the study, Masha standing near",
+  "48_masha_weeps": "Masha weeps in her room, her face in her hands, a night window behind",
+  "49_the_rout": "The rout: guests in evening dress crowd the room around Masha",
+  "50_cousin_carriage_home": "Princess D. in her dark carriage rolls through the lamp-lit winter street at night",
+  "51_two_separate_worlds": "Two worlds: Masha stands alone in the lamp's glow on one side, Sergei sits apart on the other",
+  "51b_alone_with_husband": "Masha and Sergei sit alone at the lamp-lit table, speaking quietly",
+  "52_nursery_in_ballgown": "In her ballgown Masha bends over the baby's cot in the nursery, the nurse behind her",
+  "53_baden_promenade": "The promenade at Baden: Masha with a fan, a lady in blue and a gentleman in pale clothes",
+  "54_castle_ruins": "Masha and Sergei walk below a ruined castle on a green hill",
+  "55_castle_path": "A path up to the castle: Masha and Sergei walk side by side in the sun",
+  "55b_the_button": "On the path Sergei bends towards Masha while a small gold button lies on the ground",
+  "56_night_train": "A night train: Masha and Sergei sit by the window of a carriage under the moon",
+  "57_heidelberg_hotel": "A hotel room at Heidelberg: Masha at the table with a yellow flower, Sergei by the window",
+  "58_cold_house_nikolskoe": "Return to Nikolskoe in autumn: the cold house, Masha, Sergei, old Grigory and Katya on the drive",
+  "59_pokrovskoe_two_cots": "Two small cots stand in the room as Masha and Sergei stand together",
+  "60_masha_at_the_piano": "Masha at the piano with Sergei listening, the room warm and lit",
+  "61_terrace_before_the_rain": "The terrace under heavy clouds before the rain, Masha and Sergei sitting together",
+  "62_the_rain_on_the_terrace": "Rain falling on the terrace: Masha and Sergei stand facing each other, a puddle at their feet",
+  "63_tears_on_the_bench": "On a garden bench in the rain Masha weeps and Sergei sits beside her",
+  "63b_covering_her_face": "Masha covers her face on the bench in the grey light as Sergei bends near",
+  "64_after_the_storm_talk": "After the storm: Masha and Sergei sit and talk on the bench under a golden sky",
+  "65_nurse_with_vanya": "On the terrace the nurse brings little Vanya, Masha and Sergei beside them",
+  "66_baby_vanya_smiles": "In the nursery little Vanya smiles in his cot, Masha, Sergei and the nurse around him"
+ },
+ "focus": {
+  "01_winter_house": [
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.75,
+    0.5
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "01b_masha_alone_room": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "02_sergei_arrives": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.7,
+    0.7
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "03_evening_tea": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "04_piano_adagio": [
+   [
+    0.3,
+    0.68
+   ],
+   [
+    0.45,
+    0.45
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "04b_talk_by_the_lamp": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "04c_hall_farewell": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "05_spring_garden": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.15,
+    0.4
+   ],
+   [
+    0.7,
+    0.5
+   ]
+  ],
+  "06_terrace_tea": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "07_bat_dusk": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "08_nightingales": [
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.88,
+    0.6
+   ],
+   [
+    0.8,
+    0.15
+   ]
+  ],
+  "09_summer_talks": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "09b_simple_coquetry": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "10_practising_music": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "11_masha_bed_night": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "12_harvest_bench": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "13_wild_delight": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "14_fruit_garden_wall": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.86,
+    0.8
+   ],
+   [
+    0.3,
+    0.55
+   ]
+  ],
+  "15_cherry_tree_shed": [
+   [
+    0.38,
+    0.62
+   ],
+   [
+    0.78,
+    0.75
+   ],
+   [
+    0.6,
+    0.2
+   ]
+  ],
+  "16_terrace_love_talk": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "17_mozart_by_candlelight": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "18_moonlit_garden": [
+   [
+    0.55,
+    0.85
+   ],
+   [
+    0.56,
+    0.1
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "19_dawn_after_moonlight": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "20_country_church": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "21_masha_at_the_window": [
+   [
+    0.36,
+    0.65
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.5,
+    0.2
+   ]
+  ],
+  "22_birthday_morning": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "23_terrace_declaration": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "23b_a_and_b_story": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "24_tears_on_the_terrace": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "25_wedding_linen": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "26_rainy_window_corner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "26b_confession_corner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "27_frost_morning": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "29_cobwebs_field_path": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "30_wedding_church": [
+   [
+    0.38,
+    0.65
+   ],
+   [
+    0.62,
+    0.65
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "32_nikolskoe_winter": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.75,
+    0.72
+   ],
+   [
+    0.2,
+    0.9
+   ]
+  ],
+  "34_old_house_rooms": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "35_samovar_tea": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "36_midnight_supper": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "37_snowed_in": [
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.74,
+    0.65
+   ],
+   [
+    0.5,
+    0.25
+   ]
+  ],
+  "38_sulking_on_the_sofa": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "39_quarrel_in_the_study": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "39b_but_in_what_way": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "40_walking_in_step": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "41_petersburg_street": [
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.75,
+    0.8
+   ]
+  ],
+  "42_masha_in_society": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "43_the_ball": [
+   [
+    0.55,
+    0.7
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.88,
+    0.75
+   ]
+  ],
+  "44_sleigh_home_from_ball": [
+   [
+    0.42,
+    0.75
+   ],
+   [
+    0.78,
+    0.2
+   ],
+   [
+    0.65,
+    0.8
+   ]
+  ],
+  "45_packed_trunks": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "46_husband_pacing": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "47_the_quarrel": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "47b_loathsome": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "48_masha_weeps": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "49_the_rout": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "50_cousin_carriage_home": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "51_two_separate_worlds": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "51b_alone_with_husband": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "52_nursery_in_ballgown": [
+   [
+    0.7,
+    0.88
+   ],
+   [
+    0.35,
+    0.6
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "53_baden_promenade": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "54_castle_ruins": [
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.55,
+    0.7
+   ],
+   [
+    0.75,
+    0.4
+   ]
+  ],
+  "55_castle_path": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "55b_the_button": [
+   [
+    0.52,
+    0.68
+   ],
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "56_night_train": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.8,
+    0.12
+   ],
+   [
+    0.3,
+    0.5
+   ]
+  ],
+  "57_heidelberg_hotel": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "58_cold_house_nikolskoe": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "59_pokrovskoe_two_cots": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "60_masha_at_the_piano": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "61_terrace_before_the_rain": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "62_the_rain_on_the_terrace": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.65,
+    0.7
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "63_tears_on_the_bench": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "63b_covering_her_face": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "64_after_the_storm_talk": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "65_nurse_with_vanya": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "66_baby_vanya_smiles": [
+   [
+    0.44,
+    0.78
+   ],
+   [
+    0.62,
+    0.62
+   ],
+   [
+    0.25,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "01_winter_house": "snow",
+  "02_sergei_arrives": "snow",
+  "32_nikolskoe_winter": "snow",
+  "41_petersburg_street": "snow",
+  "44_sleigh_home_from_ball": "snow",
+  "50_cousin_carriage_home": "snow",
+  "37_snowed_in": "snow",
+  "62_the_rain_on_the_terrace": "rain",
+  "63_tears_on_the_bench": "rain",
+  "63b_covering_her_face": "rain",
+  "26_rainy_window_corner": "rain",
+  "04_piano_adagio": "flicker",
+  "17_mozart_by_candlelight": "flicker",
+  "36_midnight_supper": "flicker",
+  "04b_talk_by_the_lamp": "flicker",
+  "39b_but_in_what_way": "flicker",
+  "46_husband_pacing": "flicker",
+  "47b_loathsome": "flicker",
+  "20_country_church": "flicker",
+  "30_wedding_church": "flicker",
+  "11_masha_bed_night": "flicker",
+  "35_samovar_tea": "flicker"
+ },
+ "glossary": [
+  [
+   "Pokrovskoe, Nikolskoe",
+   "two country estates: Masha’s family home, and the old house of her husband, where the newly married couple spend their first winter."
+  ],
+  [
+   "Sergei Mikhailych",
+   "the form of address by first name and patronymic, Sergei son of Mikhail; Masha calls him so, with the polite ‘you’, until their closeness breaks the habit."
+  ],
+  [
+   "Marya Alexandrovna, Masha",
+   "the narrator: Marya, daughter of Alexander. Masha is her familiar name, Mashenka the fond one."
+  ],
+  [
+   "Katya",
+   "Katerina Karlovna, the old governess, who has raised Masha and her sister Sonya."
+  ],
+  [
+   "guardian",
+   "after the death of her father Sergei Mikhailych, an old friend of the family, looks after the orphans’ estate."
+  ],
+  [
+   "samovar",
+   "the Russian tea urn, round which the family gathers at evening."
+  ],
+  [
+   "Adagio, Mozart, Beethoven",
+   "the music played at the piano: the ‘Moonlight’ Sonata’s slow movement and Mozart’s pieces are the language of the couple’s feelings."
+  ],
+  [
+   "A and B",
+   "the story Sergei tells of an old man and a young girl, to say indirectly what he feels for Masha."
+  ],
+  [
+   "Nikolskoe, estate manager",
+   "the old house keeps a steward, Grigory, and Sergei’s mother Tatyana Semyonovna, the old lady in the house."
+  ],
+  [
+   "Petersburg society, a rout",
+   "the world of balls and big evening parties, where a young wife of Masha’s looks is courted; ‘rout’ is a large crowded party."
+  ],
+  [
+   "Baden, Heidelberg",
+   "the German spa and university town, where the couple travel after Petersburg."
+  ],
+  [
+   "verst",
+   "an old Russian measure of distance, about a kilometre."
+  ]
+ ],
+ "thumb_art": "30_wedding_church",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#3a2a22",
+  "#1c1a12"
+ ],
+ "summary": "A young woman tells how she was loved and loved in return, how a happy marriage began, how it nearly broke on Petersburg balls and idle pride, and how a quieter happiness was found. Tolstoy’s early novel of the first years of a marriage.",
+ "site_description": "Seventeen-year-old Masha, left an orphan at a country estate, is helped through her grief by her father’s old friend Sergei Mikhailych, nearly twice her age. Spring brings music, moonlight and a love neither can name, then a wedding. But a season in Petersburg society, jealousy, wounded pride and a journey abroad drive the young couple apart, until they return to the quiet country house and learn what family happiness really is. Tolstoy wrote it at thirty-one; it is told by Masha herself.",
+ "tags": [
+  "Tolstoy",
+  "Leo Tolstoy",
+  "Family Happiness",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "love story",
+  "marriage",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Tolstoy #audiobook #classicliterature #russianliterature #lovestory #publicdomain",
+ "episodes": [
+  {
+   "title": "Winter and Spring",
+   "from_part": "1.I",
+   "to_part": "1.II",
+   "thumb_art": "05_spring_garden",
+   "blurb": "After her father’s death Masha, in mourning, is visited by Sergei Mikhailych, and with the spring music and moonlit gardens begin to change everything.",
+   "title_ru": "Зима и весна",
+   "blurb_ru": "После смерти отца Маша в трауре, и к ней приезжает Сергей Михайлыч; с весной музыка и лунные сады начинают всё менять."
+  },
+  {
+   "title": "Summer and Declaration",
+   "from_part": "1.III",
+   "to_part": "1.IV",
+   "thumb_art": "23_terrace_declaration",
+   "blurb": "Harvest days, cherries, Mozart by candlelight: the summer of a love that neither will name, until on Masha’s birthday it is said.",
+   "title_ru": "Лето и объяснение",
+   "blurb_ru": "Дни сенокоса, вишни, Моцарт при свечах: лето любви, которую никто не называет, пока в день рождения Маши слово не сказано."
+  },
+  {
+   "title": "Wedding and Winter",
+   "from_part": "1.V",
+   "to_part": "2.VI",
+   "thumb_art": "30_wedding_church",
+   "blurb": "The wedding, the first winter at Nikolskoe, snowed-in evenings, first small quarrels and the first doubts.",
+   "title_ru": "Свадьба и зима",
+   "blurb_ru": "Свадьба, первая зима в Никольском, вечера в снегу, первые небольшие ссоры и первые сомнения."
+  },
+  {
+   "title": "Petersburg",
+   "from_part": "2.VII",
+   "to_part": "2.VIII",
+   "thumb_art": "43_the_ball",
+   "blurb": "Balls, society and a bitter quarrel, then a journey abroad to Baden and Heidelberg, where the couple grow further apart.",
+   "title_ru": "Петербург",
+   "blurb_ru": "Балы, свет и горькая ссора, затем поездка за границу, в Баден и Гейдельберг, где супруги отдаляются всё больше."
+  },
+  {
+   "title": "Home Again",
+   "from_part": "2.IX",
+   "to_part": "2.IX",
+   "thumb_art": "62_the_rain_on_the_terrace",
+   "blurb": "Back in the country house: the cold rooms, the rain, tears on a bench and a baby’s smile teach what family happiness is.",
+   "title_ru": "Снова дома",
+   "blurb_ru": "Возвращение в деревенский дом: холодные комнаты, дождь, слёзы на скамье и улыбка ребёнка открывают, что такое семейное счастье."
+  }
+ ],
+ "ru": {
+  "title": "Семейное счастие",
+  "author": "Лев Толстой",
+  "names": {
+   "1.I": "Чёрная зима",
+   "1.II": "Весна в саду",
+   "1.III": "Лето",
+   "1.IV": "Объяснение",
+   "1.V": "Свадьба",
+   "2.VI": "Зима в Никольском",
+   "2.VII": "Петербург",
+   "2.VIII": "За границей",
+   "2.IX": "Снова дома"
+  },
+  "note": "Роман 1859 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (Собрание сочинений в 22 томах, т. 3, 1979), сверенный слово в слово с az.lib.ru; исправлено одиннадцать явных опечаток распознавания, орфография современная, как в Викитеке, французские фразы Толстого сохранены. В романе две части и девять глав с общей нумерацией I-IX; названия глав сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Семнадцатилетняя Маша, оставшись сиротой в деревенском имении, находит поддержку в старом друге отца Сергее Михайлыче, почти вдвое старше неё. Весна приносит музыку, лунные ночи и любовь, которую оба не решаются назвать, затем свадьбу. Но петербургский свет, ревность, уязвлённая гордость и поездка за границу разводят молодых супругов, пока они не возвращаются в тихий деревенский дом и не узнают, что такое семейное счастие. Рассказ ведёт сама Маша.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Толстой #аудиокнига #русскаяклассика #любовь #общественноедостояние",
+  "tags": [
+   "Толстой",
+   "Лев Толстой",
+   "Семейное счастие",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "роман",
+   "о любви",
+   "слушать книгу"
+  ]
+ }
+}

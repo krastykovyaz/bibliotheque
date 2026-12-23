@@ -1,0 +1,27 @@
+{"alignment_fixes":[{"chapter":"6.XVI","replace_groups_from_index":4,"replace_groups_to_index":4,"new_groups":[{"ru":[5],"en":[4]},{"ru":[6],"en":[5,6]}],"why":"R5 ends with 'но мальчики?' which is the end of E4; R6 begins 'Хорошо, я занимаюсь с Гришей' = E5 and continues into the young-woman-at-the-inn passage = E6."}],
+"differences":[
+{"chapter":"6.XII","ru_par":6,"en_par":5,"kind":"mistranslation","ru":"осмотрел пистоны","en":"examined his pistols","note":"пистоны are percussion caps of the gun, not pistols."},
+{"chapter":"6.XII","ru_par":9,"en_par":8,"kind":"addition","ru":"В проулочке между кочками на одной виднелся дупель","en":"In a space between two little thickets, at a couple of yards' distance, he could see a grouse","note":"Distance and 'two thickets' are not in the Russian."},
+{"chapter":"6.XII","ru_par":16,"en_par":14,"kind":"mistranslation","ru":"Мочежинки, прежде серебрившиеся росой, теперь золотились. Ржавчина была вся янтарная.","en":"The sedge, silvery with dew before, now shone like gold. The stagnant pools were all like amber.","note":"мочежинки (wet hollows) became 'sedge'; ржавчина (rusty water/slime) became 'pools'; the two images are shifted."},
+{"chapter":"6.XIII","ru_par":9,"en_par":7,"kind":"omission","ru":"— Mais c'était délicieux, — похвалил Весловский съеденную им говядину.","en":"","note":"Veslovsky's line praising the beef he ate is left out."},
+{"chapter":"6.XIV","ru_par":3,"en_par":3,"kind":"mistranslation","ru":"А день какой нынче для охоты!","en":"What sort of day is it for shooting?","note":"An exclamation (what a day for shooting) became a question."},
+{"chapter":"6.XIV","ru_par":9,"en_par":9,"kind":"softened","ru":"казалось ему возмутительно и унизительно","en":"jarred on him as confusing and humiliating","note":"возмутительно (outrageous) softened to 'confusing'."},
+{"chapter":"6.XV","ru_par":14,"en_par":14,"kind":"mistranslation","ru":"Он прямо после чая мне сказал","en":"Just after breakfast he said to me","note":"после чая (after tea) rendered as breakfast."},
+{"chapter":"6.XV","ru_par":31,"en_par":31,"kind":"omission","ru":"которую они нынче утром вместе сломали на гимнастике, пробуя поднять забухшие барры","en":"which they had broken together that morning, trying their strength","note":"The swollen parallel bars and the gymnastics are dropped."},
+{"chapter":"6.XV","ru_par":54,"en_par":55,"kind":"mistranslation","ru":"надеть новые бантики для гостя","en":"put on her new shoes for the benefit of the visitor","note":"бантики (bows) rendered as shoes."},
+{"chapter":"6.XV","ru_par":55,"en_par":56,"kind":"mistranslation","ru":"И бантики мои пропали!..","en":"And my new shoes all for nothing!...","note":"Same: bows rendered as shoes."},
+{"chapter":"6.XVIII","ru_par":31,"en_par":31,"kind":"mistranslation","ru":"Да, очень большая","en":"Yes, she's very tall","note":"большая (big, grown) rendered as tall."},
+{"chapter":"6.XIX","ru_par":5,"en_par":5,"kind":"mistranslation","ru":"отдай вымыть, если можно","en":"pour out the water for me to wash now","note":"Dolly asks Annushka to give the (dirty) linen to be washed; the English invents pouring water, and the maid's answer about laundry women then makes no sense."},
+{"chapter":"6.XIX","ru_par":24,"en_par":26,"kind":"addition","ru":"я как голодный, которому вдруг поставили полный обед","en":"I'm like a hungry beggar woman when a full dinner is set before her","note":"'beggar woman' is added."},
+{"chapter":"6.XX","ru_par":33,"en_par":34,"kind":"mistranslation","ru":"Здесь будет пюпитр, стол, шкаф и больше ничего.","en":"Here there will be a desk, tables, and benches, and nothing more.","note":"шкаф (cupboard) became 'benches'; one table became 'tables'."}
+],
+"ru_fixes":[
+{"chapter":"6.XII","old":"от нею","new":"от него","why":"typo, 'от нею' is ungrammatical (Васенька, от него)"},
+{"chapter":"6.XVII","old":"Должно, дома. — повторил","new":"Должно, дома, — повторил","why":"a period before the dash and speech tag is broken punctuation, should be a comma"},
+{"chapter":"6.XX","old":"удобства; которыми","new":"удобства, которыми","why":"semicolon inside a relative clause is a scan/punctuation error"}
+],
+"en_fixes":[
+{"chapter":"6.XX","old":"river banks.” Vronsky proposed","new":"river banks,” Vronsky proposed","why":"period before a speech tag should be a comma"},
+{"chapter":"6.XV","old":"in his finger, broke","new":"in his fingers, broke","why":"number slip, 'fingers' (RU: пальцами)"}
+],
+"coverage":"I read every group of all nine chapters (6.XII-6.XX) in full, RU against EN paragraph by paragraph, from show.py output. Alignment: only one real error found (6.XVI group 4, shifted split of R5/R6 against E4-E6); all other 2:1 and 1:2 groups were checked and are correct (the EN paragraph numbering shifts after 6.XIV group 22 and 6.XV group 43 by design). Differences list only substantive items I am confident about; Garnett's frequent small paraphrases, unit conversions (versts to miles, roubles to shillings) and slight rewordings were not listed, and I may have missed small single-word mistranslations in the long monologue paragraphs (6.XVI R5-R13, 6.XIX R24). Typo fixes are limited to the few I was sure about; I did not compare against the source site, so subtler scan errors may remain."}

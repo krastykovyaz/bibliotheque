@@ -1,0 +1,183 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.3.VII",
+   "replace_groups_from_index": 6,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      13
+     ]
+    }
+   ],
+   "why": "Machine groups were shifted by one: Hélène's 'Listen, Bilibin' (RU[9]) is EN[8], Bilibin's pondering (RU[10]) is EN[9], and his shrug (RU[13]) is EN[12], not the thought RU[14]/EN[13]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.3.IX",
+   "ru_par": 13,
+   "en_par": 13,
+   "kind": "addition",
+   "ru": "про смерть своего шурина и про смерть князя Андрея",
+   "en": "the death of his brother-in-law Anatole and of that of Prince Andrew",
+   "note": "Maude adds the name Anatole; the Russian only says 'шурина'. Maude's own clarification."
+  },
+  {
+   "chapter": "3.3.IX",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "запах сена, навоза и дегтя",
+   "en": "smell of stable yards",
+   "note": "Minor: hay, dung and tar condensed to 'stable yards'."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.3.VII",
+   "old": "Вот чтназывается твердо",
+   "new": "Вот что называется твердо",
+   "why": "Broken word in WS (missing space/letters); AZ has 'что называется'."
+  },
+  {
+   "chapter": "3.3.VII",
+   "old": "(священнику ò казалось)",
+   "new": "(священнику казалось)",
+   "why": "Stray character ò in WS; AZ reads 'священнику казалось'."
+  },
+  {
+   "chapter": "3.3.XII",
+   "old": "братскую неясность",
+   "new": "братскую нежность",
+   "why": "Typo: 'неясность' for 'нежность' (English: brotherly tenderness)."
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [
+  {
+   "chapter": "3.3.VII",
+   "ru_par": 14,
+   "decision": "az",
+   "note": "WS has the broken 'чтназывается'; AZ 'чтò называется' is right (the grave accent is Tolstoy's emphasis; fix gives plain 'что называется' keeping WS punctuation)."
+  },
+  {
+   "chapter": "3.3.VII",
+   "ru_par": 19,
+   "decision": "az",
+   "note": "WS has a stray 'ò' after 'священнику'; AZ is clean."
+  },
+  {
+   "chapter": "3.3.XI",
+   "ru_par": 8,
+   "decision": "ws",
+   "note": "AZ has Cyrillic 'у' in 'Nous у voilà'; WS Latin 'y' is right. Apostrophe style differs only."
+  }
+ ],
+ "captions": {
+  "3.3.VII": {
+   "en": "Hélène prepares her divorce and remarriage",
+   "ru": "Элен готовит развод и новый брак"
+  },
+  "3.3.VIII": {
+   "en": "Pierre leaves Borodino and reaches Mozháysk",
+   "ru": "Пьер уходит с Бородина в Можайск"
+  },
+  "3.3.IX": {
+   "en": "Pierre's dream; return to Moscow",
+   "ru": "Сон Пьера и возвращение в Москву"
+  },
+  "3.3.X": {
+   "en": "Rostopchín's reception room and the proclamation",
+   "ru": "Приёмная Растопчина, прокламация"
+  },
+  "3.3.XI": {
+   "en": "Rostopchín warns Pierre to leave",
+   "ru": "Растопчин советует Пьеру уехать"
+  },
+  "3.3.XII": {
+   "en": "The Rostóvs delay leaving Moscow",
+   "ru": "Ростовы медлят с отъездом из Москвы"
+  },
+  "3.3.XIII": {
+   "en": "Wounded are taken into the Rostóvs' house",
+   "ru": "Раненые в доме Ростовых"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "3.3.XII",
+   "note": "EN[1] 'when her youngest: the scapegrace who had been bad at lessons' has an odd colon (likely comma/dash in original); left untouched."
+  },
+  {
+   "chapter": "3.3.VIII",
+   "note": "G24: EN[24] already contains the translation of 'Ну, прощавай! Петр Кирилович, кажись?' (RU[25] first sentence); pairing RU[24,25]/EN[24,25] acceptable, left as is."
+  },
+  {
+   "chapter": "3.3.XIII",
+   "note": "RU[6] 'белый носовой платок' vs EN 'clean pocket handkerchief': free rendering, not reported."
+  }
+ ],
+ "source_notes": "Chapters 3.3.VII-XIII are clean apart from the noted items; the only systematic issue is the WS machine pairing shift in 3.3.VII G6-G8. The XI disagreement is only a Cyrillic letter in AZ.",
+ "coverage": "Read every group of all seven chapters (VII-XIII) in both languages, fully; no skimming."
+}

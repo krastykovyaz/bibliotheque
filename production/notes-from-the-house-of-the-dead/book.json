@@ -1,0 +1,8337 @@
+{
+ "slug": "notes-from-the-house-of-the-dead",
+ "prefix": "Notes_from_the_House_of_the_Dead",
+ "lang": "en",
+ "title": "Notes from the House of the Dead",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1862,
+ "title_original": "Записки из Мёртвого дома",
+ "publication_note": "written 1860-1862; first published in the newspaper «Русский мир» (1860-61) and in the magazine «Время» (1861-62)",
+ "source_note": "Russian text from ru.wikisource.org (the ten-volume Collected Works, Moscow 1957, which follows the last lifetime edition of 1875), compared word for word with the az.lib.ru copy of the same edition; the two copies agree, and only plain scanning and printing faults are corrected, four in all, each restoring a word or a sign and none removing a real word. The author's footnotes on words of prison slang are given in the glossary, except the note on punishments, which stands at the head of Part Two, chapter III. Chapters are marked by their numbers within the Part (Part One: Introduction and I-XI; Part Two: I-X). The English translation was made for this edition, paragraph for paragraph; French, Latin and Polish phrases are kept as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I.0",
+  "I.1",
+  "I.2",
+  "I.3",
+  "I.4",
+  "I.5",
+  "I.6",
+  "I.7",
+  "I.8",
+  "I.9",
+  "I.10",
+  "I.11",
+  "II.1",
+  "II.2",
+  "II.3",
+  "II.4",
+  "II.5",
+  "II.6",
+  "II.7",
+  "II.8",
+  "II.9",
+  "II.10"
+ ],
+ "names": {
+  "I.0": "Introduction",
+  "I.1": "The House of the Dead",
+  "I.2": "First Impressions (I)",
+  "I.3": "First Impressions (II)",
+  "I.4": "First Impressions (III)",
+  "I.5": "The First Month (I)",
+  "I.6": "The First Month (II)",
+  "I.7": "New Acquaintances: Petrov",
+  "I.8": "Men of Resolve: Lucka",
+  "I.9": "Isai Fomich, the Bath, Baklushin's Tale",
+  "I.10": "The Feast of the Nativity",
+  "I.11": "The Performance",
+  "II.1": "The Hospital",
+  "II.2": "The Hospital Continued (I)",
+  "II.3": "The Hospital Continued (II)",
+  "II.4": "Akulka's Husband",
+  "II.5": "The Summer Season",
+  "II.6": "The Convicts' Animals",
+  "II.7": "The Claim",
+  "II.8": "Comrades",
+  "II.9": "The Escape",
+  "II.10": "Out of Penal Servitude"
+ },
+ "art": {
+  "I.0": "101_siberian_town",
+  "I.1": "107_yard_hexagon",
+  "I.2": "201_gate_december",
+  "I.3": "311_gazin_portrait",
+  "I.4": "406_maidan",
+  "I.5": "507_sushilov_weeps_palisade",
+  "I.6": "602_column_at_gate",
+  "I.7": "615_yard_after_snow",
+  "I.8": "702_lucka_sewing",
+  "I.9": "707_christmas_eve_yard",
+  "I.10": "807_holiday_dinner",
+  "I.11": "907_painted_curtain",
+  "II.1": "1003_ward_green_beds",
+  "II.2": "1107_alexandra_tale",
+  "II.3": "1201_ward_newcomer",
+  "II.4": "1302_narrator_listens",
+  "II.5": "1313_spring_yard",
+  "II.6": "1403_bread_and_salt",
+  "II.7": "1510_ranks_in_yard",
+  "II.8": "1601_akim_snug_corner",
+  "II.9": "1708_kitchen_debate",
+  "II.10": "1717_dawn_of_freedom"
+ },
+ "figures": [
+  {
+   "part": "I.0",
+   "after": 1,
+   "art": "101_siberian_town",
+   "caption": "A small Siberian town of wooden houses and two churches",
+   "caption_ru": "Маленький сибирский городок с двумя церквами"
+  },
+  {
+   "part": "I.0",
+   "after": 3,
+   "art": "103_katya_reading",
+   "caption": "Goryanchikov teaching little Katya to read",
+   "caption_ru": "Горянчиков учит маленькую Катю читать"
+  },
+  {
+   "part": "I.0",
+   "after": 5,
+   "art": "105_notebook_night",
+   "caption": "The dead man's notebook, \"Scenes from the House of the Dead\"",
+   "caption_ru": "Тетрадь покойного: «Сцены из Мёртвого дома»"
+  },
+  {
+   "part": "I.1",
+   "after": 2,
+   "art": "107_yard_hexagon",
+   "caption": "The prison yard in winter",
+   "caption_ru": "Двор острога зимой"
+  },
+  {
+   "part": "I.1",
+   "after": 5,
+   "art": "109_entering_prison",
+   "caption": "December dusk: the door of the prison opens",
+   "caption_ru": "Декабрьские сумерки: дверь острога отворяется"
+  },
+  {
+   "part": "I.1",
+   "after": 8,
+   "art": "112_gossip_barrack",
+   "caption": "Gossip in the barrack",
+   "caption_ru": "Сплетни в казарме"
+  },
+  {
+   "part": "I.1",
+   "after": 11,
+   "art": "115_night_ravings",
+   "caption": "Night in the barrack",
+   "caption_ru": "Ночь в казарме"
+  },
+  {
+   "part": "I.1",
+   "after": 15,
+   "art": "118_stolen_bible",
+   "caption": "The chest, and the stolen Bible",
+   "caption_ru": "Сундук и украденное Евангелие"
+  },
+  {
+   "part": "I.2",
+   "after": 3,
+   "art": "201_gate_december",
+   "caption": "The prison gate in December",
+   "caption_ru": "Острожные ворота в декабре"
+  },
+  {
+   "part": "I.2",
+   "after": 9,
+   "art": "203_morning_barrack",
+   "caption": "The first morning in the barrack",
+   "caption_ru": "Первое утро в казарме"
+  },
+  {
+   "part": "I.2",
+   "after": 31,
+   "art": "204_kagan_quarrel",
+   "caption": "“A kagan!”",
+   "caption_ru": "«Каган!»"
+  },
+  {
+   "part": "I.2",
+   "after": 66,
+   "art": "208_akim_akimych",
+   "caption": "Akim Akimych tells his story",
+   "caption_ru": "Аким Акимыч рассказывает свою историю"
+  },
+  {
+   "part": "I.2",
+   "after": 75,
+   "art": "210_major_trezorka",
+   "caption": "The Major and his poodle Trezorka",
+   "caption_ru": "Майор и его пудель Трезорка"
+  },
+  {
+   "part": "I.2",
+   "after": 100,
+   "art": "212_kalach_women",
+   "caption": "The kalach-women in the workshop",
+   "caption_ru": "Калачницы в мастерской"
+  },
+  {
+   "part": "I.2",
+   "after": 115,
+   "art": "214_tea_table",
+   "caption": "Tea in the convict kitchen",
+   "caption_ru": "Чай в острожной кухне"
+  },
+  {
+   "part": "I.3",
+   "after": 4,
+   "art": "303_old_believer",
+   "caption": "The old Old Believer who kept the convicts' money",
+   "caption_ru": "Старик-раскольник, хранивший деньги арестантов"
+  },
+  {
+   "part": "I.3",
+   "after": 8,
+   "art": "307_watering_vodka",
+   "caption": "The vodka-seller waters his wares",
+   "caption_ru": "Целовальник разбавляет вино водой"
+  },
+  {
+   "part": "I.3",
+   "after": 11,
+   "art": "310_sirotkin_confession",
+   "caption": "Sirotkin: 'It had got very hard for me'",
+   "caption_ru": "Сироткин: «Уж очень мне тяжело стало»"
+  },
+  {
+   "part": "I.3",
+   "after": 23,
+   "art": "313_gazin_tray",
+   "caption": "Gazin in the kitchen",
+   "caption_ru": "Газин на кухне"
+  },
+  {
+   "part": "I.4",
+   "after": 6,
+   "art": "404_hospital_condemned",
+   "caption": "In the hospital ward, a doctor with a man who awaits his punishment",
+   "caption_ru": "В госпитале: доктор у арестанта накануне наказания"
+  },
+  {
+   "part": "I.4",
+   "after": 10,
+   "art": "408_highlanders",
+   "caption": "The highlanders on the plank-beds, with Nurra and Aley",
+   "caption_ru": "Горцы на нарах: Нурра и Алей"
+  },
+  {
+   "part": "I.4",
+   "after": 27,
+   "art": "410_aley_talk",
+   "caption": "Aley thinks of Dagestan on the festival day",
+   "caption_ru": "Алей думает о Дагестане в праздник"
+  },
+  {
+   "part": "I.4",
+   "after": 44,
+   "art": "415_poles_and_isai",
+   "caption": "The Poles in their corner, and little Isai Fomich",
+   "caption_ru": "Поляки в своём углу и Исай Фомич"
+  },
+  {
+   "part": "I.5",
+   "after": 3,
+   "art": "502_kitchen_osip_beef",
+   "caption": "Osip, the cook, and the separate dish for thirty kopeks a month",
+   "caption_ru": "Осип, повар, и отдельное кушанье за тридцать копеек в месяц"
+  },
+  {
+   "part": "I.5",
+   "after": 7,
+   "art": "507_sushilov_weeps_palisade",
+   "caption": "Sushilov at the palisade: the first man I saw weep in penal servitude",
+   "caption_ru": "Сушилов у палей: первый плачущий человек, которого я увидел на каторге"
+  },
+  {
+   "part": "I.5",
+   "after": 10,
+   "art": "510_akim_sews_blanket",
+   "caption": "Akim Akimych sews a blanket from scraps of old cloth",
+   "caption_ru": "Аким Акимыч шьёт одеяло из лоскутов старого сукна"
+  },
+  {
+   "part": "I.6",
+   "after": 8,
+   "art": "604_skuratov_sings",
+   "caption": "Skuratov sings and dances along the road to work, jangling his fetters.",
+   "caption_ru": "Скуратов поёт и приплясывает по дороге на работу, гремя кандалами."
+  },
+  {
+   "part": "I.6",
+   "after": 55,
+   "art": "610_kalach_woman",
+   "caption": "The kalach-woman and the convicts haggle over the five kopeks.",
+   "caption_ru": "Калашница и арестанты торгуются из-за подаянного пятака."
+  },
+  {
+   "part": "I.6",
+   "after": 89,
+   "art": "614_sharik",
+   "caption": "At dusk behind the barracks: Sharik, the prison dog, runs to me.",
+   "caption_ru": "В сумерках за казармами: Шарик, острожная собака, бежит ко мне."
+  },
+  {
+   "part": "I.7",
+   "after": 7,
+   "art": "619_shovelling_snow",
+   "caption": "Shovelling the drifts after a blizzard.",
+   "caption_ru": "Разгребаем снег после бурана."
+  },
+  {
+   "part": "I.7",
+   "after": 28,
+   "art": "621_apes_antipodes",
+   "caption": "Petrov asks about apes and the antipodes.",
+   "caption_ru": "Петров расспрашивает про обезьян и антиподов."
+  },
+  {
+   "part": "I.7",
+   "after": 37,
+   "art": "624_petrov_major",
+   "caption": "Petrov, who once wanted to kill the Major.",
+   "caption_ru": "Петров, который хотел убить плац-майора."
+  },
+  {
+   "part": "I.8",
+   "after": 5,
+   "art": "702_lucka_sewing",
+   "caption": "Lucka sews a shirt on the plank-bed and tells his tale",
+   "caption_ru": "Лучка шьёт рубашку на нарах и рассказывает"
+  },
+  {
+   "part": "I.9",
+   "after": 3,
+   "art": "708_pledger_and_isai",
+   "caption": "Isai Fomich takes a pledge",
+   "caption_ru": "Исай Фомич принимает заклад"
+  },
+  {
+   "part": "I.9",
+   "after": 34,
+   "art": "711_isais_sabbath",
+   "caption": "Isai Fomich keeps his Sabbath",
+   "caption_ru": "Исай Фомич встречает субботу"
+  },
+  {
+   "part": "I.9",
+   "after": 43,
+   "art": "714_the_bath_hell",
+   "caption": "The convicts' bath",
+   "caption_ru": "Арестантская баня"
+  },
+  {
+   "part": "I.9",
+   "after": 76,
+   "art": "720_pistol_at_the_german",
+   "caption": "Baklushin and the German",
+   "caption_ru": "Баклушин и немец"
+  },
+  {
+   "part": "I.10",
+   "after": 4,
+   "art": "804_dawn_kitchen_run",
+   "caption": "Christmas morning: before daylight the convicts hurry to the kitchens",
+   "caption_ru": "Рождественское утро: еще до свету арестанты спешат на кухню"
+  },
+  {
+   "part": "I.10",
+   "after": 22,
+   "art": "809_lone_singer_porch",
+   "caption": "A lone singer on the barrack porch in the twilight",
+   "caption_ru": "Одинокий певец на крыльце казармы в сумерках"
+  },
+  {
+   "part": "I.10",
+   "after": 52,
+   "art": "813_varlamov_balalaika",
+   "caption": "Varlamov with his balalaika",
+   "caption_ru": "Варламов с балалайкой"
+  },
+  {
+   "part": "I.11",
+   "after": 3,
+   "art": "903_playbill_table",
+   "caption": "The playbill, written by Baklushin",
+   "caption_ru": "Афиша, написанная Баклушиным"
+  },
+  {
+   "part": "I.11",
+   "after": 7,
+   "art": "907_painted_curtain",
+   "caption": "The home-made curtain of the convicts' theatre",
+   "caption_ru": "Самодельный занавес арестантского театра"
+  },
+  {
+   "part": "I.11",
+   "after": 10,
+   "art": "910_filatka_miroshka",
+   "caption": "Baklushin as Filatka",
+   "caption_ru": "Баклушин в роли Филатки"
+  },
+  {
+   "part": "I.11",
+   "after": 15,
+   "art": "915_devils_seize_kedril",
+   "caption": "The devils carry off Kedril",
+   "caption_ru": "Черти уносят Кедрила"
+  },
+  {
+   "part": "I.11",
+   "after": 17,
+   "art": "917_sirotkin_neighbour_table",
+   "caption": "The pantomime of the miller's wife",
+   "caption_ru": "Пантомима о мельничихе"
+  },
+  {
+   "part": "I.11",
+   "after": 19,
+   "art": "919_night_barrack_prayer",
+   "caption": "Night in the barrack after the play",
+   "caption_ru": "Ночь в казарме после представления"
+  },
+  {
+   "part": "II.1",
+   "after": 3,
+   "art": "1003_ward_green_beds",
+   "caption": "The convict ward of the hospital",
+   "caption_ru": "Арестантская палата госпиталя"
+  },
+  {
+   "part": "II.1",
+   "after": 18,
+   "art": "1005_lackey_quarrel",
+   "caption": "Ustyantsev and Chekunov quarrel",
+   "caption_ru": "Ссора Устьянцева с Чекуновым"
+  },
+  {
+   "part": "II.1",
+   "after": 22,
+   "art": "1009_punished_soldier_tea",
+   "caption": "The punished soldier drinks the tea",
+   "caption_ru": "Наказанный солдатик пьёт чай"
+  },
+  {
+   "part": "II.1",
+   "after": 25,
+   "art": "1012_mikhailov_dying",
+   "caption": "Mikhailov dying in the winter sun",
+   "caption_ru": "Умирающий Михайлов в зимнем солнце"
+  },
+  {
+   "part": "II.2",
+   "after": 1,
+   "art": "1101_doctor_rounds",
+   "caption": "The young house-doctor on his morning round of the ward",
+   "caption_ru": "Молодой ординатор на утреннем обходе палаты"
+  },
+  {
+   "part": "II.2",
+   "after": 2,
+   "art": "1105_lime_at_night",
+   "caption": "At night he rubbed his eyes with lime",
+   "caption_ru": "Ночью он тер глаза известкой"
+  },
+  {
+   "part": "II.2",
+   "after": 3,
+   "art": "1107_alexandra_tale",
+   "caption": "Alexander tells of his four thousand sticks",
+   "caption_ru": "Александр рассказывает о своих четырех тысячах"
+  },
+  {
+   "part": "II.2",
+   "after": 5,
+   "art": "1110_have_mercy",
+   "caption": "“Your honour, be a father to me!”",
+   "caption_ru": "«Ваше благородие, будьте отцом родным!»"
+  },
+  {
+   "part": "II.2",
+   "after": 27,
+   "art": "1112_smekalov_window",
+   "caption": "The kind Lieutenant Smekalov at his window",
+   "caption_ru": "Добрейший поручик Смекалов у своего окна"
+  },
+  {
+   "part": "II.3",
+   "after": 4,
+   "art": "1202_burns_like_fire",
+   "caption": "“It burns, as if one's back were roasted over a fire.”",
+   "caption_ru": "«Жжёт, как огнём; точно спину жарят на самом сильном огне»."
+  },
+  {
+   "part": "II.3",
+   "after": 6,
+   "art": "1204_executioner_dogs",
+   "caption": "The executioner on his walk through the town with the pole for the dogs.",
+   "caption_ru": "Палач идёт по городу с длинным шестом бить собак."
+  },
+  {
+   "part": "II.3",
+   "after": 9,
+   "art": "1209_colonels_daughter",
+   "caption": "“The colonel's daughter is working on my behalf.”",
+   "caption_ru": "«Полковникова дочь хлопочет за меня»."
+  },
+  {
+   "part": "II.3",
+   "after": 28,
+   "art": "1215_police_chief_questions",
+   "caption": "“Take-to-your-heels, your Honour.”",
+   "caption_ru": "«Бери-ноги-в-руки, ваше высокоблагородие»."
+  },
+  {
+   "part": "II.4",
+   "after": 3,
+   "art": "1302_narrator_listens",
+   "caption": "Shishkov tells his story in the night ward",
+   "caption_ru": "Шишков рассказывает свою историю в ночной палате"
+  },
+  {
+   "part": "II.4",
+   "after": 9,
+   "art": "1304_filka_demands",
+   "caption": "Filka Morozov and old Ankudim",
+   "caption_ru": "Филька Морозов и старик Анкудим"
+  },
+  {
+   "part": "II.4",
+   "after": 17,
+   "art": "1305_tarred_gate",
+   "caption": "The tarred gate",
+   "caption_ru": "Вымазанные дёгтем ворота"
+  },
+  {
+   "part": "II.4",
+   "after": 25,
+   "art": "1307_storeroom_bride",
+   "caption": "The wedding night in the store-room",
+   "caption_ru": "Брачная ночь в клети"
+  },
+  {
+   "part": "II.4",
+   "after": 38,
+   "art": "1311_forest_cart",
+   "caption": "The cart in the pine forest",
+   "caption_ru": "Телега в сосновом лесу"
+  },
+  {
+   "part": "II.5",
+   "after": 2,
+   "art": "1314_palisade_chink",
+   "caption": "Through a chink in the palisade",
+   "caption_ru": "В щель острожного частокола"
+  },
+  {
+   "part": "II.5",
+   "after": 8,
+   "art": "1317_irtysh_bricks",
+   "caption": "Carrying bricks on the Irtysh bank",
+   "caption_ru": "С кирпичами на берегу Иртыша"
+  },
+  {
+   "part": "II.5",
+   "after": 32,
+   "art": "1321_baklushin_kvasov",
+   "caption": "Talk of the inspector in the yard",
+   "caption_ru": "Толки о ревизоре во дворе"
+  },
+  {
+   "part": "II.5",
+   "after": 56,
+   "art": "1325_major_gallops",
+   "caption": "The Major gallops up",
+   "caption_ru": "Майор прискакал"
+  },
+  {
+   "part": "II.5",
+   "after": 63,
+   "art": "1327_general_visit",
+   "caption": "The inspector general in the prison",
+   "caption_ru": "Генерал-ревизор в остроге"
+  },
+  {
+   "part": "II.6",
+   "after": 12,
+   "art": "1403_bread_and_salt",
+   "caption": "The new Gnedko is led into the prison with bread and salt.",
+   "caption_ru": "Нового Гнедка вводят в острог с хлебом-солью."
+  },
+  {
+   "part": "II.6",
+   "after": 19,
+   "art": "1405_sharik_at_the_gate",
+   "caption": "Sharik greets the gang returning from work.",
+   "caption_ru": "Шарик встречает партию, вернувшуюся с работы."
+  },
+  {
+   "part": "II.6",
+   "after": 23,
+   "art": "1409_vaska_the_goat",
+   "caption": "Vaska the goat and the Lezgin Babai on the porch steps.",
+   "caption_ru": "Козёл Васька и лезгин Бабай на ступенях крыльца."
+  },
+  {
+   "part": "II.6",
+   "after": 32,
+   "art": "1412_eagle_on_the_steppe",
+   "caption": "The eagle on the steppe, not once looking back.",
+   "caption_ru": "Орёл в степи: ни разу не оглянулся."
+  },
+  {
+   "part": "II.7",
+   "after": 13,
+   "art": "1505_alone_in_summer_yard",
+   "caption": "In that first summer I wandered about the prison almost entirely alone.",
+   "caption_ru": "В то первое лето я бродил по острогу почти совсем один."
+  },
+  {
+   "part": "II.7",
+   "after": 29,
+   "art": "1507_barrack_claim_talk",
+   "caption": "If we all went together and put in a claim, there would be some result.",
+   "caption_ru": "Если б мы все пошли вместе и подали жалобу, что-нибудь вышло бы."
+  },
+  {
+   "part": "II.7",
+   "after": 60,
+   "art": "1511_kulikov_leads_out",
+   "caption": "Kulikov led me out of the ranks.",
+   "caption_ru": "Куликов вывел меня из рядов."
+  },
+  {
+   "part": "II.7",
+   "after": 80,
+   "art": "1513_major_arrives",
+   "caption": "The Major flew in, angry, furious, red, in spectacles.",
+   "caption_ru": "Майор влетел сердитый, взбешённый, красный, в очках."
+  },
+  {
+   "part": "II.7",
+   "after": 112,
+   "art": "1516_petrov_behind_barracks",
+   "caption": "What sort of comrade are you to us?",
+   "caption_ru": "Какой же ты нам товарищ?"
+  },
+  {
+   "part": "II.8",
+   "after": 2,
+   "art": "1602_tsky_carries_bsky",
+   "caption": "T-sky carries the sick B-sky in his arms along the winter road",
+   "caption_ru": "Т-кий несёт на руках больного Б-кого по зимней дороге"
+  },
+  {
+   "part": "II.8",
+   "after": 9,
+   "art": "1608_major_antechamber",
+   "caption": "The Major looks over the new arrivals in his antechamber",
+   "caption_ru": "Майор осматривает новоприбывших в передней"
+  },
+  {
+   "part": "II.8",
+   "after": 18,
+   "art": "1610_gkov_eagle",
+   "caption": "G-kov, the convicts' “eagle”, among a work gang",
+   "caption_ru": "Г-ков, «орёл» каторжных, среди рабочей партии"
+  },
+  {
+   "part": "II.9",
+   "after": 1,
+   "art": "1701_gate_new_company",
+   "caption": "The gate: the penal servitude becomes a convict company",
+   "caption_ru": "Ворота острога: каторгу заменяют арестантской ротой"
+  },
+  {
+   "part": "II.9",
+   "after": 7,
+   "art": "1705_koller_rampart",
+   "caption": "The Pole Koller, the escort who agrees to run",
+   "caption_ru": "Поляк Коллер, конвойный, согласившийся бежать"
+  },
+  {
+   "part": "II.9",
+   "after": 12,
+   "art": "1708_kitchen_debate",
+   "caption": "In the kitchen: where have they got to?",
+   "caption_ru": "В кухне: далеко ли они ушли?"
+  },
+  {
+   "part": "II.9",
+   "after": 46,
+   "art": "1709_skuratov_mametka",
+   "caption": "Skuratov and Mametka",
+   "caption_ru": "Скуратов и Маметка"
+  },
+  {
+   "part": "II.9",
+   "after": 63,
+   "art": "1711_brought_back_palisade",
+   "caption": "The fugitives are brought back",
+   "caption_ru": "Беглецов привели обратно"
+  },
+  {
+   "part": "II.10",
+   "after": 8,
+   "art": "1714_last_walk_palisade",
+   "caption": "The last walk along the palisade",
+   "caption_ru": "Последний обход вдоль частокола"
+  },
+  {
+   "part": "II.10",
+   "after": 16,
+   "art": "1717_dawn_of_freedom",
+   "caption": "Freedom: the irons struck off",
+   "caption_ru": "Свобода: оковы сбиты"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "101_siberian_town"
+  },
+  {
+   "id": 2,
+   "art": "102_gvozdikov_lessons"
+  },
+  {
+   "id": 3,
+   "art": "103_katya_reading"
+  },
+  {
+   "id": 4,
+   "art": "104_landlady_basket"
+  },
+  {
+   "id": 5,
+   "art": "105_notebook_night"
+  },
+  {
+   "id": 6,
+   "art": "106_rampart_chinks"
+  },
+  {
+   "id": 7,
+   "art": "107_yard_hexagon"
+  },
+  {
+   "id": 8,
+   "art": "108_barrack_locked"
+  },
+  {
+   "id": 10,
+   "art": "109_entering_prison"
+  },
+  {
+   "id": 11,
+   "art": "110_kinds_of_convicts"
+  },
+  {
+   "id": 18,
+   "art": "111_vanity_formalists"
+  },
+  {
+   "id": 23,
+   "art": "112_gossip_barrack"
+  },
+  {
+   "id": 25,
+   "art": "113_rods_walk"
+  },
+  {
+   "id": 28,
+   "art": "114_no_repentance"
+  },
+  {
+   "id": 31,
+   "art": "115_night_ravings"
+  },
+  {
+   "id": 37,
+   "art": "116_labour_hated"
+  },
+  {
+   "id": 38,
+   "art": "117_prison_trades"
+  },
+  {
+   "id": 39,
+   "art": "118_stolen_bible"
+  },
+  {
+   "id": 40,
+   "art": "119_alms_kalaches"
+  },
+  {
+   "id": 43,
+   "art": "201_gate_december"
+  },
+  {
+   "id": 47,
+   "art": "202_irtysh_barges"
+  },
+  {
+   "id": 50,
+   "art": "203_morning_barrack"
+  },
+  {
+   "id": 51,
+   "art": "204_kagan_quarrel"
+  },
+  {
+   "id": 88,
+   "art": "205_kitchen_bread"
+  },
+  {
+   "id": 96,
+   "art": "206_abuse_in_kitchen"
+  },
+  {
+   "id": 117,
+   "art": "207_askance_chest"
+  },
+  {
+   "id": 126,
+   "art": "208_akim_akimych"
+  },
+  {
+   "id": 131,
+   "art": "209_workshop_fetters"
+  },
+  {
+   "id": 138,
+   "art": "210_major_trezorka"
+  },
+  {
+   "id": 148,
+   "art": "211_bible_night"
+  },
+  {
+   "id": 149,
+   "art": "212_kalach_women"
+  },
+  {
+   "id": 161,
+   "art": "213_irtysh_shed"
+  },
+  {
+   "id": 176,
+   "art": "214_tea_table"
+  },
+  {
+   "id": 206,
+   "art": "215_gazin_talk"
+  },
+  {
+   "id": 228,
+   "art": "301_gazin_staggers"
+  },
+  {
+   "id": 230,
+   "art": "302_money_box"
+  },
+  {
+   "id": 231,
+   "art": "303_old_believer"
+  },
+  {
+   "id": 234,
+   "art": "304_dressed_up"
+  },
+  {
+   "id": 237,
+   "art": "305_hiding_place"
+  },
+  {
+   "id": 238,
+   "art": "306_guts_carrier"
+  },
+  {
+   "id": 239,
+   "art": "307_watering_vodka"
+  },
+  {
+   "id": 240,
+   "art": "308_revel"
+  },
+  {
+   "id": 241,
+   "art": "309_sirotkin_portrait"
+  },
+  {
+   "id": 247,
+   "art": "310_sirotkin_confession"
+  },
+  {
+   "id": 253,
+   "art": "311_gazin_portrait"
+  },
+  {
+   "id": 258,
+   "art": "312_gazin_in_kitchen"
+  },
+  {
+   "id": 266,
+   "art": "313_gazin_tray"
+  },
+  {
+   "id": 268,
+   "art": "314_tray_on_floor"
+  },
+  {
+   "id": 272,
+   "art": "315_palisade_dusk"
+  },
+  {
+   "id": 275,
+   "art": "401_roll_call"
+  },
+  {
+   "id": 278,
+   "art": "402_locked_barrack_dusk"
+  },
+  {
+   "id": 279,
+   "art": "403_dutov_knife"
+  },
+  {
+   "id": 280,
+   "art": "404_hospital_condemned"
+  },
+  {
+   "id": 281,
+   "art": "405_orlov_brought_in"
+  },
+  {
+   "id": 286,
+   "art": "406_maidan"
+  },
+  {
+   "id": 289,
+   "art": "407_akim_lantern"
+  },
+  {
+   "id": 290,
+   "art": "408_highlanders"
+  },
+  {
+   "id": 293,
+   "art": "409_dagestan_road"
+  },
+  {
+   "id": 294,
+   "art": "410_aley_talk"
+  },
+  {
+   "id": 313,
+   "art": "411_aley_helps"
+  },
+  {
+   "id": 319,
+   "art": "412_reading_lesson"
+  },
+  {
+   "id": 328,
+   "art": "413_aley_tells_brothers"
+  },
+  {
+   "id": 329,
+   "art": "414_paper_and_testament"
+  },
+  {
+   "id": 334,
+   "art": "415_poles_and_isai"
+  },
+  {
+   "id": 340,
+   "art": "416_first_night"
+  },
+  {
+   "id": 341,
+   "art": "501_first_morning_muster"
+  },
+  {
+   "id": 342,
+   "art": "502_kitchen_osip_beef"
+  },
+  {
+   "id": 343,
+   "art": "503_slop_pit_washing"
+  },
+  {
+   "id": 344,
+   "art": "504_halting_place_vodka"
+  },
+  {
+   "id": 347,
+   "art": "505_special_category_law"
+  },
+  {
+   "id": 352,
+   "art": "506_roll_call_swap"
+  },
+  {
+   "id": 353,
+   "art": "507_sushilov_weeps_palisade"
+  },
+  {
+   "id": 358,
+   "art": "508_petersburg_pastry_street"
+  },
+  {
+   "id": 359,
+   "art": "509_av_the_informer"
+  },
+  {
+   "id": 362,
+   "art": "510_akim_sews_blanket"
+  },
+  {
+   "id": 363,
+   "art": "511_convict_kopeks"
+  },
+  {
+   "id": 366,
+   "art": "512_the_outburst"
+  },
+  {
+   "id": 367,
+   "art": "513_night_over_palisade"
+  },
+  {
+   "id": 368,
+   "art": "601_gospel_money"
+  },
+  {
+   "id": 371,
+   "art": "602_column_at_gate"
+  },
+  {
+   "id": 372,
+   "art": "603_townsman_alms"
+  },
+  {
+   "id": 373,
+   "art": "604_skuratov_sings"
+  },
+  {
+   "id": 381,
+   "art": "605_luka_kuzmich"
+  },
+  {
+   "id": 406,
+   "art": "606_patched_sheepskin"
+  },
+  {
+   "id": 434,
+   "art": "607_useless_man"
+  },
+  {
+   "id": 440,
+   "art": "608_frozen_barge"
+  },
+  {
+   "id": 446,
+   "art": "609_peasants_far_bank"
+  },
+  {
+   "id": 453,
+   "art": "610_kalach_woman"
+  },
+  {
+   "id": 461,
+   "art": "611_overseer_ivan"
+  },
+  {
+   "id": 466,
+   "art": "612_dragging_log"
+  },
+  {
+   "id": 491,
+   "art": "613_standing_apart"
+  },
+  {
+   "id": 502,
+   "art": "614_sharik"
+  },
+  {
+   "id": 503,
+   "art": "615_yard_after_snow"
+  },
+  {
+   "id": 508,
+   "art": "616_dreaming_freedom"
+  },
+  {
+   "id": 511,
+   "art": "617_chained_to_wall"
+  },
+  {
+   "id": 513,
+   "art": "618_grindstone"
+  },
+  {
+   "id": 514,
+   "art": "619_shovelling_snow"
+  },
+  {
+   "id": 516,
+   "art": "620_petrov_napoleon"
+  },
+  {
+   "id": 529,
+   "art": "621_apes_antipodes"
+  },
+  {
+   "id": 538,
+   "art": "622_lavalliere_book"
+  },
+  {
+   "id": 542,
+   "art": "623_m_warns"
+  },
+  {
+   "id": 547,
+   "art": "624_petrov_major"
+  },
+  {
+   "id": 558,
+   "art": "625_night_palisade"
+  },
+  {
+   "id": 559,
+   "art": "701_knife_in_the_beam"
+  },
+  {
+   "id": 562,
+   "art": "702_lucka_sewing"
+  },
+  {
+   "id": 581,
+   "art": "703_lucka_and_the_major"
+  },
+  {
+   "id": 591,
+   "art": "704_majors_empty_study"
+  },
+  {
+   "id": 595,
+   "art": "705_roasted_barrack"
+  },
+  {
+   "id": 603,
+   "art": "706_hundred_and_five"
+  },
+  {
+   "id": 615,
+   "art": "707_christmas_eve_yard"
+  },
+  {
+   "id": 616,
+   "art": "708_pledger_and_isai"
+  },
+  {
+   "id": 632,
+   "art": "709_isais_corner"
+  },
+  {
+   "id": 633,
+   "art": "710_but_im_in_siberia"
+  },
+  {
+   "id": 654,
+   "art": "711_isais_sabbath"
+  },
+  {
+   "id": 663,
+   "art": "712_gate_in_frost"
+  },
+  {
+   "id": 664,
+   "art": "713_march_to_the_bath"
+  },
+  {
+   "id": 669,
+   "art": "714_the_bath_hell"
+  },
+  {
+   "id": 674,
+   "art": "715_petrov_washes"
+  },
+  {
+   "id": 680,
+   "art": "716_tea_for_petrov"
+  },
+  {
+   "id": 681,
+   "art": "717_baklushin_the_jester"
+  },
+  {
+   "id": 695,
+   "art": "718_german_town_street"
+  },
+  {
+   "id": 699,
+   "art": "719_the_door_kicked_in"
+  },
+  {
+   "id": 715,
+   "art": "720_pistol_at_the_german"
+  },
+  {
+   "id": 729,
+   "art": "721_louisa_at_dusk"
+  },
+  {
+   "id": 731,
+   "art": "722_the_green_street"
+  },
+  {
+   "id": 734,
+   "art": "801_provisions_at_gate"
+  },
+  {
+   "id": 735,
+   "art": "802_barrack_eve_waiting"
+  },
+  {
+   "id": 736,
+   "art": "803_akim_prepares"
+  },
+  {
+   "id": 737,
+   "art": "804_dawn_kitchen_run"
+  },
+  {
+   "id": 738,
+   "art": "805_young_convict_greets"
+  },
+  {
+   "id": 745,
+   "art": "806_gifts_of_kalachi"
+  },
+  {
+   "id": 748,
+   "art": "807_holiday_dinner"
+  },
+  {
+   "id": 753,
+   "art": "808_songs_chorus"
+  },
+  {
+   "id": 764,
+   "art": "809_lone_singer_porch"
+  },
+  {
+   "id": 765,
+   "art": "810_twilight_yard"
+  },
+  {
+   "id": 766,
+   "art": "811_stepka_and_vodka_seller"
+  },
+  {
+   "id": 799,
+   "art": "812_friends_plank_beds"
+  },
+  {
+   "id": 811,
+   "art": "813_varlamov_balalaika"
+  },
+  {
+   "id": 827,
+   "art": "814_bulkin_cries_he_lies"
+  },
+  {
+   "id": 868,
+   "art": "815_night_after_feast"
+  },
+  {
+   "id": 869,
+   "art": "901_costumes_yard"
+  },
+  {
+   "id": 872,
+   "art": "902_holiday_yard_calm"
+  },
+  {
+   "id": 873,
+   "art": "903_playbill_table"
+  },
+  {
+   "id": 880,
+   "art": "904_gate_evening_glow"
+  },
+  {
+   "id": 885,
+   "art": "905_guardhouse_officer"
+  },
+  {
+   "id": 888,
+   "art": "906_walk_to_theatre"
+  },
+  {
+   "id": 889,
+   "art": "907_painted_curtain"
+  },
+  {
+   "id": 890,
+   "art": "908_packed_hall"
+  },
+  {
+   "id": 893,
+   "art": "909_orchestra_plankbeds"
+  },
+  {
+   "id": 894,
+   "art": "910_filatka_miroshka"
+  },
+  {
+   "id": 901,
+   "art": "911_kedril_master_supper"
+  },
+  {
+   "id": 914,
+   "art": "912_kedril_alone_bottle"
+  },
+  {
+   "id": 915,
+   "art": "913_audience_laughs_aley"
+  },
+  {
+   "id": 916,
+   "art": "914_kedril_props_still"
+  },
+  {
+   "id": 917,
+   "art": "915_devils_seize_kedril"
+  },
+  {
+   "id": 918,
+   "art": "916_kamarinskaya_miller"
+  },
+  {
+   "id": 919,
+   "art": "917_sirotkin_neighbour_table"
+  },
+  {
+   "id": 926,
+   "art": "918_brahmin_finale"
+  },
+  {
+   "id": 928,
+   "art": "919_night_barrack_prayer"
+  },
+  {
+   "id": 930,
+   "art": "1001_hospital_yellow"
+  },
+  {
+   "id": 931,
+   "art": "1002_reception_baths"
+  },
+  {
+   "id": 934,
+   "art": "1003_ward_green_beds"
+  },
+  {
+   "id": 935,
+   "art": "1004_chekunov_tea"
+  },
+  {
+   "id": 936,
+   "art": "1005_lackey_quarrel"
+  },
+  {
+   "id": 953,
+   "art": "1006_ustyantsev_cough"
+  },
+  {
+   "id": 954,
+   "art": "1007_tea_table"
+  },
+  {
+   "id": 955,
+   "art": "1008_sneezing_old_soldier"
+  },
+  {
+   "id": 958,
+   "art": "1009_punished_soldier_tea"
+  },
+  {
+   "id": 959,
+   "art": "1010_night_ward_locked"
+  },
+  {
+   "id": 960,
+   "art": "1011_fetters_on_floor"
+  },
+  {
+   "id": 961,
+   "art": "1012_mikhailov_dying"
+  },
+  {
+   "id": 962,
+   "art": "1013_sergeant_helmet_off"
+  },
+  {
+   "id": 964,
+   "art": "1014_empty_cot_straw"
+  },
+  {
+   "id": 966,
+   "art": "1101_doctor_rounds"
+  },
+  {
+   "id": 969,
+   "art": "1103_spare_stitches"
+  },
+  {
+   "id": 976,
+   "art": "1107_alexandra_tale"
+  },
+  {
+   "id": 991,
+   "art": "1108_mtsky_hatred"
+  },
+  {
+   "id": 996,
+   "art": "1110_have_mercy"
+  },
+  {
+   "id": 1022,
+   "art": "1111_green_street"
+  },
+  {
+   "id": 1035,
+   "art": "1112_smekalov_window"
+  },
+  {
+   "id": 1052,
+   "art": "1113_good_old_lieutenant"
+  },
+  {
+   "id": 1059,
+   "art": "1114_ward_evening"
+  },
+  {
+   "id": 1063,
+   "art": "1201_ward_newcomer"
+  },
+  {
+   "id": 1072,
+   "art": "1202_burns_like_fire"
+  },
+  {
+   "id": 1073,
+   "art": "1203_gauntlet_far"
+  },
+  {
+   "id": 1080,
+   "art": "1204_executioner_dogs"
+  },
+  {
+   "id": 1083,
+   "art": "1207_portions_trade"
+  },
+  {
+   "id": 1084,
+   "art": "1208_madman_dances"
+  },
+  {
+   "id": 1087,
+   "art": "1209_colonels_daughter"
+  },
+  {
+   "id": 1088,
+   "art": "1210_cupping_still_life"
+  },
+  {
+   "id": 1090,
+   "art": "1211_ustyantsev_lectures"
+  },
+  {
+   "id": 1101,
+   "art": "1212_shapkin_ears"
+  },
+  {
+   "id": 1106,
+   "art": "1213_tavern_in_K"
+  },
+  {
+   "id": 1110,
+   "art": "1214_house_edge_of_town"
+  },
+  {
+   "id": 1111,
+   "art": "1215_police_chief_questions"
+  },
+  {
+   "id": 1142,
+   "art": "1216_ear_pulling"
+  },
+  {
+   "id": 1152,
+   "art": "1217_night_lamp_ward"
+  },
+  {
+   "id": 1156,
+   "art": "1301_ward_night"
+  },
+  {
+   "id": 1157,
+   "art": "1302_narrator_listens"
+  },
+  {
+   "id": 1163,
+   "art": "1303_ankudim_bazaar"
+  },
+  {
+   "id": 1165,
+   "art": "1304_filka_demands"
+  },
+  {
+   "id": 1172,
+   "art": "1305_tarred_gate"
+  },
+  {
+   "id": 1174,
+   "art": "1306_mother_urges"
+  },
+  {
+   "id": 1178,
+   "art": "1307_storeroom_bride"
+  },
+  {
+   "id": 1184,
+   "art": "1308_bazaar_run"
+  },
+  {
+   "id": 1193,
+   "art": "1309_window_tears"
+  },
+  {
+   "id": 1197,
+   "art": "1310_filka_substitute"
+  },
+  {
+   "id": 1199,
+   "art": "1311_forest_cart"
+  },
+  {
+   "id": 1208,
+   "art": "1312_bathhouse_night"
+  },
+  {
+   "id": 1215,
+   "art": "1313_spring_yard"
+  },
+  {
+   "id": 1220,
+   "art": "1314_palisade_chink"
+  },
+  {
+   "id": 1230,
+   "art": "1315_easter_priest"
+  },
+  {
+   "id": 1231,
+   "art": "1316_clay_pit"
+  },
+  {
+   "id": 1233,
+   "art": "1317_irtysh_bricks"
+  },
+  {
+   "id": 1234,
+   "art": "1318_dispute_steps"
+  },
+  {
+   "id": 1255,
+   "art": "1319_clerk_inspector"
+  },
+  {
+   "id": 1263,
+   "art": "1320_kvasov_major"
+  },
+  {
+   "id": 1283,
+   "art": "1321_baklushin_kvasov"
+  },
+  {
+   "id": 1303,
+   "art": "1322_kulikov_dogmatic"
+  },
+  {
+   "id": 1314,
+   "art": "1323_night_barrack"
+  },
+  {
+   "id": 1317,
+   "art": "1324_lomov_family"
+  },
+  {
+   "id": 1320,
+   "art": "1325_major_gallops"
+  },
+  {
+   "id": 1327,
+   "art": "1326_yard_aftermath"
+  },
+  {
+   "id": 1329,
+   "art": "1327_general_visit"
+  },
+  {
+   "id": 1336,
+   "art": "1401_gnedko_dead"
+  },
+  {
+   "id": 1339,
+   "art": "1402_horse_trade"
+  },
+  {
+   "id": 1352,
+   "art": "1403_bread_and_salt"
+  },
+  {
+   "id": 1360,
+   "art": "1404_gnedko_alone_with_barrel"
+  },
+  {
+   "id": 1364,
+   "art": "1405_sharik_at_the_gate"
+  },
+  {
+   "id": 1367,
+   "art": "1406_kultyapka"
+  },
+  {
+   "id": 1368,
+   "art": "1407_dog_behind_the_kitchens"
+  },
+  {
+   "id": 1369,
+   "art": "1408_geese_go_to_work"
+  },
+  {
+   "id": 1374,
+   "art": "1409_vaska_the_goat"
+  },
+  {
+   "id": 1387,
+   "art": "1410_eagle_in_the_corner"
+  },
+  {
+   "id": 1399,
+   "art": "1411_eagle_carried_out"
+  },
+  {
+   "id": 1405,
+   "art": "1412_eagle_on_the_steppe"
+  },
+  {
+   "id": 1418,
+   "art": "1501_publishers_desk"
+  },
+  {
+   "id": 1419,
+   "art": "1502_grown_used_barrack"
+  },
+  {
+   "id": 1427,
+   "art": "1503_cabbage_bowl"
+  },
+  {
+   "id": 1429,
+   "art": "1504_newcomer_at_home"
+  },
+  {
+   "id": 1430,
+   "art": "1505_alone_in_summer_yard"
+  },
+  {
+   "id": 1431,
+   "art": "1506_kitchen_grumble"
+  },
+  {
+   "id": 1454,
+   "art": "1507_barrack_claim_talk"
+  },
+  {
+   "id": 1471,
+   "art": "1508_hot_yard_anguish"
+  },
+  {
+   "id": 1472,
+   "art": "1509_ringleaders_listen"
+  },
+  {
+   "id": 1473,
+   "art": "1510_ranks_in_yard"
+  },
+  {
+   "id": 1492,
+   "art": "1511_kulikov_leads_out"
+  },
+  {
+   "id": 1510,
+   "art": "1512_nobles_in_kitchen"
+  },
+  {
+   "id": 1520,
+   "art": "1513_major_arrives"
+  },
+  {
+   "id": 1548,
+   "art": "1514_to_the_guardhouse"
+  },
+  {
+   "id": 1559,
+   "art": "1515_yard_after_the_drum"
+  },
+  {
+   "id": 1577,
+   "art": "1516_petrov_behind_barracks"
+  },
+  {
+   "id": 1592,
+   "art": "1601_akim_snug_corner"
+  },
+  {
+   "id": 1597,
+   "art": "1602_tsky_carries_bsky"
+  },
+  {
+   "id": 1598,
+   "art": "1603_zhsky_prays"
+  },
+  {
+   "id": 1599,
+   "art": "1604_major_roars_at_gate"
+  },
+  {
+   "id": 1607,
+   "art": "1605_gate_embrace"
+  },
+  {
+   "id": 1614,
+   "art": "1606_fortress_ramparts"
+  },
+  {
+   "id": 1615,
+   "art": "1608_major_antechamber"
+  },
+  {
+   "id": 1633,
+   "art": "1609_engineers_office"
+  },
+  {
+   "id": 1648,
+   "art": "1611_palisade_footprints"
+  },
+  {
+   "id": 1657,
+   "art": "1612_commandant_dream"
+  },
+  {
+   "id": 1669,
+   "art": "1613_painted_rooms"
+  },
+  {
+   "id": 1672,
+   "art": "1614_major_apologises"
+  },
+  {
+   "id": 1681,
+   "art": "1701_gate_new_company"
+  },
+  {
+   "id": 1682,
+   "art": "1702_snow_work_party"
+  },
+  {
+   "id": 1684,
+   "art": "1703_steppe_beyond_palisade"
+  },
+  {
+   "id": 1686,
+   "art": "1704_kulikov_av_whisper"
+  },
+  {
+   "id": 1687,
+   "art": "1705_koller_rampart"
+  },
+  {
+   "id": 1688,
+   "art": "1706_shilkin_morning"
+  },
+  {
+   "id": 1694,
+   "art": "1707_major_sergeant_major"
+  },
+  {
+   "id": 1700,
+   "art": "1708_kitchen_debate"
+  },
+  {
+   "id": 1740,
+   "art": "1709_skuratov_mametka"
+  },
+  {
+   "id": 1770,
+   "art": "1710_search_ravine"
+  },
+  {
+   "id": 1785,
+   "art": "1711_brought_back_palisade"
+  },
+  {
+   "id": 1792,
+   "art": "1712_first_book_night"
+  },
+  {
+   "id": 1793,
+   "art": "1713_prison_first_snow"
+  },
+  {
+   "id": 1802,
+   "art": "1714_last_walk_palisade"
+  },
+  {
+   "id": 1804,
+   "art": "1715_sushilov_farewell"
+  },
+  {
+   "id": 1813,
+   "art": "1716_smithy_fetters"
+  },
+  {
+   "id": 1817,
+   "art": "1717_dawn_of_freedom"
+  }
+ ],
+ "art_alt": {
+  "101_siberian_town": "Illustration: siberian town",
+  "102_gvozdikov_lessons": "Illustration: gvozdikov lessons",
+  "103_katya_reading": "Illustration: katya reading",
+  "104_landlady_basket": "Illustration: landlady basket",
+  "105_notebook_night": "Illustration: notebook night",
+  "106_rampart_chinks": "Illustration: rampart chinks",
+  "107_yard_hexagon": "Illustration: yard hexagon",
+  "108_barrack_locked": "Illustration: barrack locked",
+  "109_entering_prison": "Illustration: entering prison",
+  "110_kinds_of_convicts": "Illustration: kinds of convicts",
+  "111_vanity_formalists": "Illustration: vanity formalists",
+  "112_gossip_barrack": "Illustration: gossip barrack",
+  "113_rods_walk": "Illustration: rods walk",
+  "114_no_repentance": "Illustration: no repentance",
+  "115_night_ravings": "Illustration: night ravings",
+  "116_labour_hated": "Illustration: labour hated",
+  "117_prison_trades": "Illustration: prison trades",
+  "118_stolen_bible": "Illustration: stolen bible",
+  "119_alms_kalaches": "Illustration: alms kalaches",
+  "201_gate_december": "Illustration: gate december",
+  "202_irtysh_barges": "Illustration: irtysh barges",
+  "203_morning_barrack": "Illustration: morning barrack",
+  "204_kagan_quarrel": "Illustration: kagan quarrel",
+  "205_kitchen_bread": "Illustration: kitchen bread",
+  "206_abuse_in_kitchen": "Illustration: abuse in kitchen",
+  "207_askance_chest": "Illustration: askance chest",
+  "208_akim_akimych": "Illustration: akim akimych",
+  "209_workshop_fetters": "Illustration: workshop fetters",
+  "210_major_trezorka": "Illustration: major trezorka",
+  "211_bible_night": "Illustration: bible night",
+  "212_kalach_women": "Illustration: kalach women",
+  "213_irtysh_shed": "Illustration: irtysh shed",
+  "214_tea_table": "Illustration: tea table",
+  "215_gazin_talk": "Illustration: gazin talk",
+  "301_gazin_staggers": "Illustration: gazin staggers",
+  "302_money_box": "Illustration: money box",
+  "303_old_believer": "Illustration: old believer",
+  "304_dressed_up": "Illustration: dressed up",
+  "305_hiding_place": "Illustration: hiding place",
+  "306_guts_carrier": "Illustration: guts carrier",
+  "307_watering_vodka": "Illustration: watering vodka",
+  "308_revel": "Illustration: revel",
+  "309_sirotkin_portrait": "Illustration: sirotkin portrait",
+  "310_sirotkin_confession": "Illustration: sirotkin confession",
+  "311_gazin_portrait": "Illustration: gazin portrait",
+  "312_gazin_in_kitchen": "Illustration: gazin in kitchen",
+  "313_gazin_tray": "Illustration: gazin tray",
+  "314_tray_on_floor": "Illustration: tray on floor",
+  "315_palisade_dusk": "Illustration: palisade dusk",
+  "401_roll_call": "Illustration: roll call",
+  "402_locked_barrack_dusk": "Illustration: locked barrack dusk",
+  "403_dutov_knife": "Illustration: dutov knife",
+  "404_hospital_condemned": "Illustration: hospital condemned",
+  "405_orlov_brought_in": "Illustration: orlov brought in",
+  "406_maidan": "Illustration: maidan",
+  "407_akim_lantern": "Illustration: akim lantern",
+  "408_highlanders": "Illustration: highlanders",
+  "409_dagestan_road": "Illustration: dagestan road",
+  "410_aley_talk": "Illustration: aley talk",
+  "411_aley_helps": "Illustration: aley helps",
+  "412_reading_lesson": "Illustration: reading lesson",
+  "413_aley_tells_brothers": "Illustration: aley tells brothers",
+  "414_paper_and_testament": "Illustration: paper and testament",
+  "415_poles_and_isai": "Illustration: poles and isai",
+  "416_first_night": "Illustration: first night",
+  "501_first_morning_muster": "Illustration: first morning muster",
+  "502_kitchen_osip_beef": "Illustration: kitchen osip beef",
+  "503_slop_pit_washing": "Illustration: slop pit washing",
+  "504_halting_place_vodka": "Illustration: halting place vodka",
+  "505_special_category_law": "Illustration: special category law",
+  "506_roll_call_swap": "Illustration: roll call swap",
+  "507_sushilov_weeps_palisade": "Illustration: sushilov weeps palisade",
+  "508_petersburg_pastry_street": "Illustration: petersburg pastry street",
+  "509_av_the_informer": "Illustration: av the informer",
+  "510_akim_sews_blanket": "Illustration: akim sews blanket",
+  "511_convict_kopeks": "Illustration: convict kopeks",
+  "512_the_outburst": "Illustration: the outburst",
+  "513_night_over_palisade": "Illustration: night over palisade",
+  "601_gospel_money": "Illustration: gospel money",
+  "602_column_at_gate": "Illustration: column at gate",
+  "603_townsman_alms": "Illustration: townsman alms",
+  "604_skuratov_sings": "Illustration: skuratov sings",
+  "605_luka_kuzmich": "Illustration: luka kuzmich",
+  "606_patched_sheepskin": "Illustration: patched sheepskin",
+  "607_useless_man": "Illustration: useless man",
+  "608_frozen_barge": "Illustration: frozen barge",
+  "609_peasants_far_bank": "Illustration: peasants far bank",
+  "610_kalach_woman": "Illustration: kalach woman",
+  "611_overseer_ivan": "Illustration: overseer ivan",
+  "612_dragging_log": "Illustration: dragging log",
+  "613_standing_apart": "Illustration: standing apart",
+  "614_sharik": "Illustration: sharik",
+  "615_yard_after_snow": "Illustration: yard after snow",
+  "616_dreaming_freedom": "Illustration: dreaming freedom",
+  "617_chained_to_wall": "Illustration: chained to wall",
+  "618_grindstone": "Illustration: grindstone",
+  "619_shovelling_snow": "Illustration: shovelling snow",
+  "620_petrov_napoleon": "Illustration: petrov napoleon",
+  "621_apes_antipodes": "Illustration: apes antipodes",
+  "622_lavalliere_book": "Illustration: lavalliere book",
+  "623_m_warns": "Illustration: m warns",
+  "624_petrov_major": "Illustration: petrov major",
+  "625_night_palisade": "Illustration: night palisade",
+  "701_knife_in_the_beam": "Illustration: knife in the beam",
+  "702_lucka_sewing": "Illustration: lucka sewing",
+  "703_lucka_and_the_major": "Illustration: lucka and the major",
+  "704_majors_empty_study": "Illustration: majors empty study",
+  "705_roasted_barrack": "Illustration: roasted barrack",
+  "706_hundred_and_five": "Illustration: hundred and five",
+  "707_christmas_eve_yard": "Illustration: christmas eve yard",
+  "708_pledger_and_isai": "Illustration: pledger and isai",
+  "709_isais_corner": "Illustration: isais corner",
+  "710_but_im_in_siberia": "Illustration: but im in siberia",
+  "711_isais_sabbath": "Illustration: isais sabbath",
+  "712_gate_in_frost": "Illustration: gate in frost",
+  "713_march_to_the_bath": "Illustration: march to the bath",
+  "714_the_bath_hell": "Illustration: the bath hell",
+  "715_petrov_washes": "Illustration: petrov washes",
+  "716_tea_for_petrov": "Illustration: tea for petrov",
+  "717_baklushin_the_jester": "Illustration: baklushin the jester",
+  "718_german_town_street": "Illustration: german town street",
+  "719_the_door_kicked_in": "Illustration: the door kicked in",
+  "720_pistol_at_the_german": "Illustration: pistol at the german",
+  "721_louisa_at_dusk": "Illustration: louisa at dusk",
+  "722_the_green_street": "Illustration: the green street",
+  "801_provisions_at_gate": "Illustration: provisions at gate",
+  "802_barrack_eve_waiting": "Illustration: barrack eve waiting",
+  "803_akim_prepares": "Illustration: akim prepares",
+  "804_dawn_kitchen_run": "Illustration: dawn kitchen run",
+  "805_young_convict_greets": "Illustration: young convict greets",
+  "806_gifts_of_kalachi": "Illustration: gifts of kalachi",
+  "807_holiday_dinner": "Illustration: holiday dinner",
+  "808_songs_chorus": "Illustration: songs chorus",
+  "809_lone_singer_porch": "Illustration: lone singer porch",
+  "810_twilight_yard": "Illustration: twilight yard",
+  "811_stepka_and_vodka_seller": "Illustration: stepka and vodka seller",
+  "812_friends_plank_beds": "Illustration: friends plank beds",
+  "813_varlamov_balalaika": "Illustration: varlamov balalaika",
+  "814_bulkin_cries_he_lies": "Illustration: bulkin cries he lies",
+  "815_night_after_feast": "Illustration: night after feast",
+  "901_costumes_yard": "Illustration: costumes yard",
+  "902_holiday_yard_calm": "Illustration: holiday yard calm",
+  "903_playbill_table": "Illustration: playbill table",
+  "904_gate_evening_glow": "Illustration: gate evening glow",
+  "905_guardhouse_officer": "Illustration: guardhouse officer",
+  "906_walk_to_theatre": "Illustration: walk to theatre",
+  "907_painted_curtain": "Illustration: painted curtain",
+  "908_packed_hall": "Illustration: packed hall",
+  "909_orchestra_plankbeds": "Illustration: orchestra plankbeds",
+  "910_filatka_miroshka": "Illustration: filatka miroshka",
+  "911_kedril_master_supper": "Illustration: kedril master supper",
+  "912_kedril_alone_bottle": "Illustration: kedril alone bottle",
+  "913_audience_laughs_aley": "Illustration: audience laughs aley",
+  "914_kedril_props_still": "Illustration: kedril props still",
+  "915_devils_seize_kedril": "Illustration: devils seize kedril",
+  "916_kamarinskaya_miller": "Illustration: kamarinskaya miller",
+  "917_sirotkin_neighbour_table": "Illustration: sirotkin neighbour table",
+  "918_brahmin_finale": "Illustration: brahmin finale",
+  "919_night_barrack_prayer": "Illustration: night barrack prayer",
+  "1001_hospital_yellow": "Illustration: hospital yellow",
+  "1002_reception_baths": "Illustration: reception baths",
+  "1003_ward_green_beds": "Illustration: ward green beds",
+  "1004_chekunov_tea": "Illustration: chekunov tea",
+  "1005_lackey_quarrel": "Illustration: lackey quarrel",
+  "1006_ustyantsev_cough": "Illustration: ustyantsev cough",
+  "1007_tea_table": "Illustration: tea table",
+  "1008_sneezing_old_soldier": "Illustration: sneezing old soldier",
+  "1009_punished_soldier_tea": "Illustration: punished soldier tea",
+  "1010_night_ward_locked": "Illustration: night ward locked",
+  "1011_fetters_on_floor": "Illustration: fetters on floor",
+  "1012_mikhailov_dying": "Illustration: mikhailov dying",
+  "1013_sergeant_helmet_off": "Illustration: sergeant helmet off",
+  "1014_empty_cot_straw": "Illustration: empty cot straw",
+  "1101_doctor_rounds": "Illustration: doctor rounds",
+  "1103_spare_stitches": "Illustration: spare stitches",
+  "1107_alexandra_tale": "Illustration: alexandra tale",
+  "1108_mtsky_hatred": "Illustration: mtsky hatred",
+  "1110_have_mercy": "Illustration: have mercy",
+  "1111_green_street": "Illustration: green street",
+  "1112_smekalov_window": "Illustration: smekalov window",
+  "1113_good_old_lieutenant": "Illustration: good old lieutenant",
+  "1114_ward_evening": "Illustration: ward evening",
+  "1201_ward_newcomer": "Illustration: ward newcomer",
+  "1202_burns_like_fire": "Illustration: burns like fire",
+  "1203_gauntlet_far": "Illustration: gauntlet far",
+  "1204_executioner_dogs": "Illustration: executioner dogs",
+  "1207_portions_trade": "Illustration: portions trade",
+  "1208_madman_dances": "Illustration: madman dances",
+  "1209_colonels_daughter": "Illustration: colonels daughter",
+  "1210_cupping_still_life": "Illustration: cupping still life",
+  "1211_ustyantsev_lectures": "Illustration: ustyantsev lectures",
+  "1212_shapkin_ears": "Illustration: shapkin ears",
+  "1213_tavern_in_K": "Illustration: tavern in K",
+  "1214_house_edge_of_town": "Illustration: house edge of town",
+  "1215_police_chief_questions": "Illustration: police chief questions",
+  "1216_ear_pulling": "Illustration: ear pulling",
+  "1217_night_lamp_ward": "Illustration: night lamp ward",
+  "1301_ward_night": "Illustration: ward night",
+  "1302_narrator_listens": "Illustration: narrator listens",
+  "1303_ankudim_bazaar": "Illustration: ankudim bazaar",
+  "1304_filka_demands": "Illustration: filka demands",
+  "1305_tarred_gate": "Illustration: tarred gate",
+  "1306_mother_urges": "Illustration: mother urges",
+  "1307_storeroom_bride": "Illustration: storeroom bride",
+  "1308_bazaar_run": "Illustration: bazaar run",
+  "1309_window_tears": "Illustration: window tears",
+  "1310_filka_substitute": "Illustration: filka substitute",
+  "1311_forest_cart": "Illustration: forest cart",
+  "1312_bathhouse_night": "Illustration: bathhouse night",
+  "1313_spring_yard": "Illustration: spring yard",
+  "1314_palisade_chink": "Illustration: palisade chink",
+  "1315_easter_priest": "Illustration: easter priest",
+  "1316_clay_pit": "Illustration: clay pit",
+  "1317_irtysh_bricks": "Illustration: irtysh bricks",
+  "1318_dispute_steps": "Illustration: dispute steps",
+  "1319_clerk_inspector": "Illustration: clerk inspector",
+  "1320_kvasov_major": "Illustration: kvasov major",
+  "1321_baklushin_kvasov": "Illustration: baklushin kvasov",
+  "1322_kulikov_dogmatic": "Illustration: kulikov dogmatic",
+  "1323_night_barrack": "Illustration: night barrack",
+  "1324_lomov_family": "Illustration: lomov family",
+  "1325_major_gallops": "Illustration: major gallops",
+  "1326_yard_aftermath": "Illustration: yard aftermath",
+  "1327_general_visit": "Illustration: general visit",
+  "1401_gnedko_dead": "Illustration: gnedko dead",
+  "1402_horse_trade": "Illustration: horse trade",
+  "1403_bread_and_salt": "Illustration: bread and salt",
+  "1404_gnedko_alone_with_barrel": "Illustration: gnedko alone with barrel",
+  "1405_sharik_at_the_gate": "Illustration: sharik at the gate",
+  "1406_kultyapka": "Illustration: kultyapka",
+  "1407_dog_behind_the_kitchens": "Illustration: dog behind the kitchens",
+  "1408_geese_go_to_work": "Illustration: geese go to work",
+  "1409_vaska_the_goat": "Illustration: vaska the goat",
+  "1410_eagle_in_the_corner": "Illustration: eagle in the corner",
+  "1411_eagle_carried_out": "Illustration: eagle carried out",
+  "1412_eagle_on_the_steppe": "Illustration: eagle on the steppe",
+  "1501_publishers_desk": "Illustration: publishers desk",
+  "1502_grown_used_barrack": "Illustration: grown used barrack",
+  "1503_cabbage_bowl": "Illustration: cabbage bowl",
+  "1504_newcomer_at_home": "Illustration: newcomer at home",
+  "1505_alone_in_summer_yard": "Illustration: alone in summer yard",
+  "1506_kitchen_grumble": "Illustration: kitchen grumble",
+  "1507_barrack_claim_talk": "Illustration: barrack claim talk",
+  "1508_hot_yard_anguish": "Illustration: hot yard anguish",
+  "1509_ringleaders_listen": "Illustration: ringleaders listen",
+  "1510_ranks_in_yard": "Illustration: ranks in yard",
+  "1511_kulikov_leads_out": "Illustration: kulikov leads out",
+  "1512_nobles_in_kitchen": "Illustration: nobles in kitchen",
+  "1513_major_arrives": "Illustration: major arrives",
+  "1514_to_the_guardhouse": "Illustration: to the guardhouse",
+  "1515_yard_after_the_drum": "Illustration: yard after the drum",
+  "1516_petrov_behind_barracks": "Illustration: petrov behind barracks",
+  "1601_akim_snug_corner": "Illustration: akim snug corner",
+  "1602_tsky_carries_bsky": "Illustration: tsky carries bsky",
+  "1603_zhsky_prays": "Illustration: zhsky prays",
+  "1604_major_roars_at_gate": "Illustration: major roars at gate",
+  "1605_gate_embrace": "Illustration: gate embrace",
+  "1606_fortress_ramparts": "Illustration: fortress ramparts",
+  "1608_major_antechamber": "Illustration: major antechamber",
+  "1609_engineers_office": "Illustration: engineers office",
+  "1611_palisade_footprints": "Illustration: palisade footprints",
+  "1612_commandant_dream": "Illustration: commandant dream",
+  "1613_painted_rooms": "Illustration: painted rooms",
+  "1614_major_apologises": "Illustration: major apologises",
+  "1701_gate_new_company": "Illustration: gate new company",
+  "1702_snow_work_party": "Illustration: snow work party",
+  "1703_steppe_beyond_palisade": "Illustration: steppe beyond palisade",
+  "1704_kulikov_av_whisper": "Illustration: kulikov av whisper",
+  "1705_koller_rampart": "Illustration: koller rampart",
+  "1706_shilkin_morning": "Illustration: shilkin morning",
+  "1707_major_sergeant_major": "Illustration: major sergeant major",
+  "1708_kitchen_debate": "Illustration: kitchen debate",
+  "1709_skuratov_mametka": "Illustration: skuratov mametka",
+  "1710_search_ravine": "Illustration: search ravine",
+  "1711_brought_back_palisade": "Illustration: brought back palisade",
+  "1712_first_book_night": "Illustration: first book night",
+  "1713_prison_first_snow": "Illustration: prison first snow",
+  "1714_last_walk_palisade": "Illustration: last walk palisade",
+  "1715_sushilov_farewell": "Illustration: sushilov farewell",
+  "1716_smithy_fetters": "Illustration: smithy fetters",
+  "1717_dawn_of_freedom": "Illustration: dawn of freedom",
+  "1105_lime_at_night": "Illustration: lime at night",
+  "1610_gkov_eagle": "Illustration: gkov eagle"
+ },
+ "focus": {
+  "101_siberian_town": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "102_gvozdikov_lessons": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "103_katya_reading": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "104_landlady_basket": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "105_notebook_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "106_rampart_chinks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "107_yard_hexagon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "108_barrack_locked": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "109_entering_prison": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "110_kinds_of_convicts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "111_vanity_formalists": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "112_gossip_barrack": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "113_rods_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "114_no_repentance": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "115_night_ravings": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "116_labour_hated": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "117_prison_trades": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "118_stolen_bible": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "119_alms_kalaches": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "201_gate_december": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "202_irtysh_barges": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "203_morning_barrack": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "204_kagan_quarrel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "205_kitchen_bread": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "206_abuse_in_kitchen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "207_askance_chest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "208_akim_akimych": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "209_workshop_fetters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "210_major_trezorka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "211_bible_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "212_kalach_women": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "213_irtysh_shed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "214_tea_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "215_gazin_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "301_gazin_staggers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "302_money_box": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "303_old_believer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "304_dressed_up": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "305_hiding_place": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "306_guts_carrier": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "307_watering_vodka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "308_revel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "309_sirotkin_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "310_sirotkin_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "311_gazin_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "312_gazin_in_kitchen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "313_gazin_tray": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "314_tray_on_floor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "315_palisade_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "401_roll_call": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "402_locked_barrack_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "403_dutov_knife": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "404_hospital_condemned": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "405_orlov_brought_in": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "406_maidan": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "407_akim_lantern": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "408_highlanders": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "409_dagestan_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "410_aley_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "411_aley_helps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "412_reading_lesson": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "413_aley_tells_brothers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "414_paper_and_testament": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "415_poles_and_isai": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "416_first_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "501_first_morning_muster": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "502_kitchen_osip_beef": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "503_slop_pit_washing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "504_halting_place_vodka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "505_special_category_law": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "506_roll_call_swap": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "507_sushilov_weeps_palisade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "508_petersburg_pastry_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "509_av_the_informer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "510_akim_sews_blanket": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "511_convict_kopeks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "512_the_outburst": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "513_night_over_palisade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "601_gospel_money": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "602_column_at_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "603_townsman_alms": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "604_skuratov_sings": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "605_luka_kuzmich": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "606_patched_sheepskin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "607_useless_man": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "608_frozen_barge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "609_peasants_far_bank": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "610_kalach_woman": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "611_overseer_ivan": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "612_dragging_log": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "613_standing_apart": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "614_sharik": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "615_yard_after_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "616_dreaming_freedom": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "617_chained_to_wall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "618_grindstone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "619_shovelling_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "620_petrov_napoleon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "621_apes_antipodes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "622_lavalliere_book": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "623_m_warns": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "624_petrov_major": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "625_night_palisade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "701_knife_in_the_beam": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "702_lucka_sewing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "703_lucka_and_the_major": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "704_majors_empty_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "705_roasted_barrack": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "706_hundred_and_five": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "707_christmas_eve_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "708_pledger_and_isai": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "709_isais_corner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "710_but_im_in_siberia": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "711_isais_sabbath": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "712_gate_in_frost": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "713_march_to_the_bath": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "714_the_bath_hell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "715_petrov_washes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "716_tea_for_petrov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "717_baklushin_the_jester": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "718_german_town_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "719_the_door_kicked_in": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "720_pistol_at_the_german": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "721_louisa_at_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "722_the_green_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "801_provisions_at_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "802_barrack_eve_waiting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "803_akim_prepares": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "804_dawn_kitchen_run": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "805_young_convict_greets": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "806_gifts_of_kalachi": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "807_holiday_dinner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "808_songs_chorus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "809_lone_singer_porch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "810_twilight_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "811_stepka_and_vodka_seller": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "812_friends_plank_beds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "813_varlamov_balalaika": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "814_bulkin_cries_he_lies": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "815_night_after_feast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "901_costumes_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "902_holiday_yard_calm": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "903_playbill_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "904_gate_evening_glow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "905_guardhouse_officer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "906_walk_to_theatre": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "907_painted_curtain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "908_packed_hall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "909_orchestra_plankbeds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "910_filatka_miroshka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "911_kedril_master_supper": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "912_kedril_alone_bottle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "913_audience_laughs_aley": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "914_kedril_props_still": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "915_devils_seize_kedril": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "916_kamarinskaya_miller": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "917_sirotkin_neighbour_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "918_brahmin_finale": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "919_night_barrack_prayer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1001_hospital_yellow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1002_reception_baths": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1003_ward_green_beds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1004_chekunov_tea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1005_lackey_quarrel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1006_ustyantsev_cough": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1007_tea_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1008_sneezing_old_soldier": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1009_punished_soldier_tea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1010_night_ward_locked": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1011_fetters_on_floor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1012_mikhailov_dying": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1013_sergeant_helmet_off": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1014_empty_cot_straw": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1101_doctor_rounds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1103_spare_stitches": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1107_alexandra_tale": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1108_mtsky_hatred": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1110_have_mercy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1111_green_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1112_smekalov_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1113_good_old_lieutenant": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1114_ward_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1201_ward_newcomer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1202_burns_like_fire": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1203_gauntlet_far": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1204_executioner_dogs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1207_portions_trade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1208_madman_dances": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1209_colonels_daughter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1210_cupping_still_life": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1211_ustyantsev_lectures": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1212_shapkin_ears": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1213_tavern_in_K": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1214_house_edge_of_town": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1215_police_chief_questions": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1216_ear_pulling": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1217_night_lamp_ward": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1301_ward_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1302_narrator_listens": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1303_ankudim_bazaar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1304_filka_demands": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1305_tarred_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1306_mother_urges": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1307_storeroom_bride": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1308_bazaar_run": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1309_window_tears": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1310_filka_substitute": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1311_forest_cart": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1312_bathhouse_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1313_spring_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1314_palisade_chink": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1315_easter_priest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1316_clay_pit": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1317_irtysh_bricks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1318_dispute_steps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1319_clerk_inspector": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1320_kvasov_major": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1321_baklushin_kvasov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1322_kulikov_dogmatic": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1323_night_barrack": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1324_lomov_family": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1325_major_gallops": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1326_yard_aftermath": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1327_general_visit": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1401_gnedko_dead": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1402_horse_trade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1403_bread_and_salt": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1404_gnedko_alone_with_barrel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1405_sharik_at_the_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1406_kultyapka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1407_dog_behind_the_kitchens": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1408_geese_go_to_work": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1409_vaska_the_goat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1410_eagle_in_the_corner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1411_eagle_carried_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1412_eagle_on_the_steppe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1501_publishers_desk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1502_grown_used_barrack": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1503_cabbage_bowl": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1504_newcomer_at_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1505_alone_in_summer_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1506_kitchen_grumble": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1507_barrack_claim_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1508_hot_yard_anguish": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1509_ringleaders_listen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1510_ranks_in_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1511_kulikov_leads_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1512_nobles_in_kitchen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1513_major_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1514_to_the_guardhouse": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1515_yard_after_the_drum": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1516_petrov_behind_barracks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1601_akim_snug_corner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1602_tsky_carries_bsky": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1603_zhsky_prays": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1604_major_roars_at_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1605_gate_embrace": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1606_fortress_ramparts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1608_major_antechamber": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1609_engineers_office": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1611_palisade_footprints": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1612_commandant_dream": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1613_painted_rooms": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1614_major_apologises": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1701_gate_new_company": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1702_snow_work_party": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1703_steppe_beyond_palisade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1704_kulikov_av_whisper": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1705_koller_rampart": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1706_shilkin_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1707_major_sergeant_major": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1708_kitchen_debate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1709_skuratov_mametka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1710_search_ravine": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1711_brought_back_palisade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1712_first_book_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1713_prison_first_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1714_last_walk_palisade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1715_sushilov_farewell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1716_smithy_fetters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1717_dawn_of_freedom": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1105_lime_at_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1610_gkov_eagle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "105_notebook_night": "flicker",
+  "115_night_ravings": "flicker",
+  "211_bible_night": "flicker",
+  "416_first_night": "flicker",
+  "513_night_over_palisade": "flicker",
+  "615_yard_after_snow": "snow",
+  "619_shovelling_snow": "snow",
+  "625_night_palisade": "flicker",
+  "712_gate_in_frost": "snow",
+  "815_night_after_feast": "flicker",
+  "904_gate_evening_glow": "flicker",
+  "919_night_barrack_prayer": "flicker",
+  "1010_night_ward_locked": "flicker",
+  "1114_ward_evening": "flicker",
+  "1202_burns_like_fire": "flicker",
+  "1217_night_lamp_ward": "flicker",
+  "1301_ward_night": "flicker",
+  "1312_bathhouse_night": "flicker",
+  "1323_night_barrack": "flicker",
+  "1702_snow_work_party": "snow",
+  "1712_first_book_night": "flicker",
+  "1713_prison_first_snow": "snow",
+  "1105_lime_at_night": "flicker"
+ },
+ "glossary": [
+  [
+   "K.",
+   "the unnamed Siberian town where the editor and Goryanchikov lived; the original gives only the initial"
+  ],
+  [
+   "second category",
+   "the convict categories (разряды): the \"second category\" was a heavy-labour class of penal servitude, in fortress prisons"
+  ],
+  [
+   "settler",
+   "exile who has served his term of penal servitude and must live in a Siberian settlement under supervision"
+  ],
+  [
+   "district police captain, assessor",
+   "minor provincial officials of the Russian administration (исправник, заседатель)"
+  ],
+  [
+   "fifteenfold",
+   "a harvest of \"сам-пятнадцать\": fifteen grains reaped for every grain sown, an exceptional yield"
+  ],
+  [
+   "Saint Catherine's day",
+   "Katya's name day, 24 November (Old Style); Goryanchikov had a requiem sung for someone of that name"
+  ],
+  [
+   "requiem",
+   "панихида, the Orthodox memorial service for the dead"
+  ],
+  [
+   "the pales",
+   "паль / palisade posts of the prison fence, which one convict counted as days of his term"
+  ],
+  [
+   "barracks",
+   "казармы, the log-built convict dormitories, each holding a category of prisoners"
+  ],
+  [
+   "plank-beds",
+   "нары, the sleeping platforms of boards on which the convicts lay side by side"
+  ],
+  [
+   "kitchen divided between two messes",
+   "the convicts ate in two артели (artels), cooperative groups"
+  ],
+  [
+   "rampart",
+   "the earthen wall of the fortress beside which the prison stood"
+  ],
+  [
+   "roll-call",
+   "поверка и перекличка, the counting and calling of the convicts several times a day"
+  ],
+  [
+   "strong-labour men",
+   "\"сильнокаторжные\", the convicts' pronunciation of \"ссыльнокаторжные\" (exiled to penal servitude)"
+  ],
+  [
+   "civil category",
+   "convicts of the civil category (гражданский разряд): stripped of all civil rights, branded, serving eight to twelve years, then settlers"
+  ],
+  [
+   "military category",
+   "convicts of the military category: kept some rights, short terms, returned to the army afterwards"
+  ],
+  [
+   "military prisoners' company",
+   "военно-арестантская рота, a military penal unit that replaced the civil category at the fortress"
+  ],
+  [
+   "the perpetual",
+   "\"всегдашние\", repeat offenders sentenced to twenty years; the term is a euphemism, not literal perpetuity"
+  ],
+  [
+   "the special section",
+   "особое отделение, the category of the worst criminals, with doubled and trebled tasks, kept until harder mines should open in Siberia"
+  ],
+  [
+   "You are in for a term, but we are in for the whole length of penal servitude",
+   "\"Вам на срок, а нам вдоль по каторге\": the special-section men boast that their term is endless"
+  ],
+  [
+   "Rus",
+   "Русь, the old poetic name for Russia"
+  ],
+  [
+   "stolevsky line",
+   "\"по столевской части\": thieves' slang of obscure sense, probably the 'capital' or big-city line of thievery"
+  ],
+  [
+   "We are a literate people",
+   "the convicts' boast, \"Мы — народ грамотный\", said with ironic self-satisfaction"
+  ],
+  [
+   "kalach",
+   "a white wheaten roll or ring-shaped loaf sold by girls at the work-sites"
+  ],
+  [
+   "dark brown and grey clothes",
+   "the convict dress was parti-coloured and half of the head was shaved so that runaways could be recognised"
+  ],
+  [
+   "We are a lost people",
+   "\"Мы погибший народ\": the convicts' standard moralising, followed by proverbs"
+  ],
+  [
+   "break the green street",
+   "\"ломать зеленую улицу\" means to run the gauntlet between two lines of soldiers with rods (\"green street\")"
+  ],
+  [
+   "count the ranks",
+   "\"поверять ряды\": to be driven down the ranks of the gauntlet and count them with one's back"
+  ],
+  [
+   "You did not obey father and mother, now obey the drum's hide",
+   "proverb: the drum-skin is the drum beaten during a flogging"
+  ],
+  [
+   "You would not sew with gold, now break stones with a hammer",
+   "rhyming proverb: \"Не хотел шить золотом, теперь бей камни молотом\""
+  ],
+  [
+   "The devil wore out three pairs of bast shoes",
+   "proverb-like saying: the devil had to wander far to collect such a company"
+  ],
+  [
+   "the Major",
+   "the prison commandant in the narrator's time, nicknamed \"the eight-eyed\"; he was later tried but retired in good health"
+  ],
+  [
+   "the Commandant",
+   "the commandant of the fortress, a person above the Major"
+  ],
+  [
+   "rods",
+   "розги, birch rods; a punishment given by lying down under them"
+  ],
+  [
+   "droshky",
+   "a light open horse carriage"
+  ],
+  [
+   "Petrov",
+   "one of the convicts, the \"fearless and resolute\" man who hid a knife to kill the Major"
+  ],
+  [
+   "English shoemaker's knife",
+   "a sharp cobbler's knife, concealed in the sleeve"
+  ],
+  [
+   "cell system",
+   "the \"келейная система\" of solitary confinement in cells, then fashionable in Western penology"
+  ],
+  [
+   "parricide",
+   "the nobleman who killed his father; the text says the prisoners despised him for his foolishness, not for the crime"
+  ],
+  [
+   "Bible",
+   "the only book permitted to the convicts"
+  ],
+  [
+   "Isai Bumstein",
+   "Isai Fomich Bumstein, the Jewish jeweller and moneylender, later a main figure"
+  ],
+  [
+   "vodka-seller",
+   "\"целовальник\": the convict who sells vodka inside the prison"
+  ],
+  [
+   "Mount Vesuvius",
+   "image of living under constant danger, as settlers on a volcano"
+  ],
+  [
+   "quarter-kopek",
+   "\"четверть копейки\": a coin worth a quarter kopek, the smallest alms"
+  ],
+  [
+   "unfortunate",
+   "\"несчастный\", the common people's name for convicts and prisoners"
+  ],
+  [
+   "чистяк",
+   "bread of pure flour (the author's footnote: white bread, as against the ordinary rye ration)"
+  ],
+  [
+   "фортикультяпность",
+   "a made-up comic word of the fat jester (\"fortikultiapness\": swagger, bearing), kept as a nonsense word"
+  ],
+  [
+   "Бирюлина корова",
+   "\"Biryula's cow\": an insulting nickname, meaning a fat, stupid beast"
+  ],
+  [
+   "каган",
+   "kagan, a mock-grand \"bird\" (the tall convict's boastful answer; a Tatar title for a ruler)"
+  ],
+  [
+   "крыночная блудница",
+   "\"jug-whore\": a coarse jibe at a man who stole curds from a woman's jug"
+  ],
+  [
+   "невалид Петрович",
+   "\"Invalid Petrovich\": the convicts' teasing patronymic for the old soldier-invalid"
+  ],
+  [
+   "инвалид",
+   "an invalid: an old soldier unfit for field service, who guards the prison"
+  ],
+  [
+   "мелкозвон",
+   "\"small-chime\": convict slang for light ringed fetters worn outside the trousers"
+  ],
+  [
+   "кордегардия",
+   "the guardhouse at the prison gate"
+  ],
+  [
+   "парашник",
+   "the latrine-man: the convict who tends the barrack and the night tub"
+  ],
+  [
+   "артель",
+   "artel: a convicts' co-operative group that chooses its own officials"
+  ],
+  [
+   "шестериковая свеча",
+   "a tallow candle, six to the pound"
+  ],
+  [
+   "щи",
+   "shchi: cabbage soup"
+  ],
+  [
+   "квас",
+   "kvass: a sour fermented bread drink"
+  ],
+  [
+   "калач",
+   "kalach: a small white wheaten loaf"
+  ],
+  [
+   "калашница",
+   "kalach-woman: a girl or woman selling loaves"
+  ],
+  [
+   "грош",
+   "grosh: a half-kopek coin, \"a grosh\" meaning a trifle"
+  ],
+  [
+   "варнак",
+   "felon: Siberian word for a hardened convict"
+  ],
+  [
+   "Иван Таскун да Марья Икотишна",
+   "\"Ivan the Dragger and Marya the Hiccuper\": comic names for hunger pangs and hiccups"
+  ],
+  [
+   "темный кабак",
+   "\"Dark Tavern\": nickname of a vodka-seller"
+  ],
+  [
+   "чума бендерская",
+   "\"Bender plague\": a stock curse (the plague at Bender, in the Russo-Turkish wars)"
+  ],
+  [
+   "язва сибирская",
+   "\"Siberian sore\": anthrax, used as a curse"
+  ],
+  [
+   "турецкая сабля",
+   "\"Turkish sabre\": a curse in the same vein"
+  ],
+  [
+   "осмиглазый",
+   "\"Eight-Eyes\": convict nickname for the Major (spectacles on his face, so four eyes doubled)"
+  ],
+  [
+   "Петр через Москву прет",
+   "\"Peter drove through Moscow, now Peter twists ropes\": a mocking rhyme on the nobles' fall"
+  ],
+  [
+   "в разряде",
+   "category: the three classes of convicts; the narrator's Akim Akimych was in the second"
+  ],
+  [
+   "кантонист",
+   "cantonist: a soldier's son raised in a military school"
+  ],
+  [
+   "суфлеры",
+   "\"prompters\": convict slang for the women who come to the convicts for love"
+  ],
+  [
+   "Чекунда, Двугрошовая, Марьяшка, Хаврошка",
+   "nicknames of the kalach-women (\"Two-Grosh\" for Dvugroshovaya)"
+  ],
+  [
+   "Хоть без ребрушка ходить, да солдатика любить",
+   "\"Better go without a rib than not love a soldier\": a girl's saying"
+  ],
+  [
+   "Трезорка",
+   "Trezorka, the Major's poodle"
+  ],
+  [
+   "Федька",
+   "Fedka, the Major's orderly"
+  ],
+  [
+   "чай",
+   "tea: expensive, a luxury of the better-off convicts"
+  ],
+  [
+   "на воле",
+   "\"in freedom\": convict phrase for life outside"
+  ],
+  [
+   "из-под палки",
+   "\"under the stick\": forced by blows"
+  ],
+  [
+   "Иртыш",
+   "Irtysh river on which the fortress stands"
+  ],
+  [
+   "fortikultiapness",
+   "a made-up comic word of the fat jester (Russian фортикультяпность): swagger, fine bearing; kept as a nonsense word"
+  ],
+  [
+   "Biryula's cow",
+   "Russian \"Бирюлина корова\": an insulting nickname for a fat, stupid beast"
+  ],
+  [
+   "prompters",
+   "Russian \"суфлеры\": convict slang for the women who come to the convicts for love"
+  ],
+  [
+   "Starodub / Vetka Old Believers",
+   "schismatics of the old rite from the Starodub settlements (Vetka), persecuted and exiled under the Tsars"
+  ],
+  [
+   "the Common Faith (единоверие)",
+   "church that let Old Believers keep old rites under the official Orthodox Church"
+  ],
+  [
+   "Old Believer (старовер)",
+   "follower of the pre-Nikon liturgical rite who rejected the official Church reforms"
+  ],
+  [
+   "pelmeni",
+   "Siberian meat dumplings"
+  ],
+  [
+   "name-day (именины)",
+   "feast of the saint after whom one is named, celebrated like a birthday"
+  ],
+  [
+   "the special category (особое отделение)",
+   "the harshest class of convicts, held for life"
+  ],
+  [
+   "sirota kazanskaya (сирота казанская)",
+   "\"Kazan orphan\": idiom for a man who pretends to be helpless to win pity"
+  ],
+  [
+   "Four thousand (четыре тысячи)",
+   "four thousand blows of the gauntlet (spitzruten), survived by Sirotkin"
+  ],
+  [
+   "chief round (главный рунд)",
+   "the officer's inspection of sentries at night"
+  ],
+  [
+   "company commander (ротный командир)",
+   "captain commanding a company of the battalion"
+  ],
+  [
+   "Tobolsk",
+   "Siberian town with a major prison and transit centre"
+  ],
+  [
+   "Nerchinsk",
+   "district of the harshest mine labour in eastern Siberia"
+  ],
+  [
+   "cordon ox (кордонный вол)",
+   "ox used on the frontier-guard line: proverbially hard-worked"
+  ],
+  [
+   "drunk as a cobbler (пьян как стелька)",
+   "Russian idiom for dead drunk"
+  ],
+  [
+   "invalid",
+   "old soldier unfit for field service, used as prison guard"
+  ],
+  [
+   "the Treasury (в казну)",
+   "state property: confiscated goods go to the state"
+  ],
+  [
+   "the guardhouse (кордегардия)",
+   "the guard-room where offenders were held"
+  ],
+  [
+   "the squaring of the circle",
+   "proverbial impossible problem"
+  ],
+  [
+   "the onion legend",
+   "prison anecdote on the cheapness of a murder: a hundred onions make a rouble, a kopek an onion"
+  ],
+  [
+   "the drum is beating",
+   "the drum signal to return to the barracks for locking-up"
+  ],
+  [
+   "maidan",
+   "the illegal gambling den kept inside the prison barrack, with a carpet, candle and cards"
+  ],
+  [
+   "three-leaf",
+   "a card game of chance (trislistnik), played at the maidan"
+  ],
+  [
+   "gorka",
+   "a card game of chance, played for a heap (pile) of coins"
+  ],
+  [
+   "baigushi",
+   "beggars, wretches (Russian байгуши): the penniless hangers-on of the barrack"
+  ],
+  [
+   "Korenev",
+   "name of a brigand-chief the narrator saw at Tobolsk"
+  ],
+  [
+   "the sticks",
+   "military punishment of beating with sticks (палки), run through the ranks"
+  ],
+  [
+   "driven through the ranks",
+   "the gauntlet: the condemned man marched between two lines of soldiers who strike him with rods"
+  ],
+  [
+   "category",
+   "the three classes of convicts (military, civil, special); the \"perpetual\" category was for life or very long terms"
+  ],
+  [
+   "line battalion",
+   "a garrison/line unit of the army to which convicts-soldiers returned"
+  ],
+  [
+   "shtof",
+   "a vodka measure of about 1.2 litres; a quarter-shtof is a small drinking measure"
+  ],
+  [
+   "arshin",
+   "a measure of about 71 centimetres"
+  ],
+  [
+   "mephitic",
+   "foul, poisonous (of the air of the barrack)"
+  ],
+  [
+   "Lezgin",
+   "a highland people of southern Dagestan"
+  ],
+  [
+   "Chechen",
+   "a highland people of the Caucasus"
+  ],
+  [
+   "Dagestan Tatars",
+   "Muslim highlanders of Dagestan"
+  ],
+  [
+   "Isa",
+   "Jesus, in the Muslim form of the name"
+  ],
+  [
+   "Sermon on the Mount",
+   "Matthew 5-7"
+  ],
+  [
+   "Yankel",
+   "the Jewish tavern-keeper in Gogol's story \"Taras Bulba\""
+  ],
+  [
+   "Starodub settlements",
+   "villages of Old Believers in the Starodub region"
+  ],
+  [
+   "Old Believers",
+   "Russians who rejected the 17th-century church reforms"
+  ],
+  [
+   "coiners",
+   "makers of counterfeit coin (фальшивые монетчики)"
+  ],
+  [
+   "settlement",
+   "forced residence in Siberia after the term of penal servitude"
+  ],
+  [
+   "scripture-readers",
+   "Old Believer elders learned in the old books (начетчики)"
+  ],
+  [
+   "Finnish woman",
+   "\"chukhonka\": a woman of Finnish or Estonian stock around Petersburg"
+  ],
+  [
+   "стряпка",
+   "the convicts' joking feminine name for the kitchen cooks (\"cook-wife\")"
+  ],
+  [
+   "shchi",
+   "cabbage soup"
+  ],
+  [
+   "brick tea",
+   "tea pressed into hard bricks"
+  ],
+  [
+   "grosh",
+   "a tiny coin, half a kopek; \"a few groshes\" means pennies"
+  ],
+  [
+   "town-major",
+   "the Major's superior in the town (плац-майор)"
+  ],
+  [
+   "artel",
+   "the convicts' self-governing association of mutual responsibility"
+  ],
+  [
+   "сменяться",
+   "\"to change places\" - to exchange name and sentence with another exile"
+  ],
+  [
+   "особое отделение",
+   "the \"special category\", the harshest section of penal servitude"
+  ],
+  [
+   "Свод законов",
+   "the Digest of Laws, the Russian legal code"
+  ],
+  [
+   "версты",
+   "a verst is about a kilometre (1.07 km)"
+  ],
+  [
+   "Мещанские",
+   "streets in Petersburg known for brothels"
+  ],
+  [
+   "Quasimodo",
+   "the hunchback in Hugo's Notre-Dame de Paris"
+  ],
+  [
+   "Bryullov",
+   "Karl Bryullov, famous Russian painter"
+  ],
+  [
+   "Guards",
+   "the elite regiments of the Russian army"
+  ],
+  [
+   "десяточный",
+   "the \"ten-man\", a convict foreman over ten"
+  ],
+  [
+   "grivna",
+   "a coin of ten kopeks"
+  ],
+  [
+   "silver rouble",
+   "rouble in silver, worth more than the paper assignat rouble"
+  ],
+  [
+   "пали",
+   "the palings of the palisade round the prison"
+  ],
+  [
+   "\"переменить участь\"",
+   "prison phrase: to change one's fate, i.e. to get a heavier sentence or be executed"
+  ],
+  [
+   "sheepskin coat",
+   "the convict's winter coat, issued for three years"
+  ],
+  [
+   "strawberry (клубничка)",
+   "the convicts' word for lewd pleasure"
+  ],
+  [
+   "M.",
+   "the noble convict M—tsky or another noble companion, initial only in the source"
+  ],
+  [
+   "A—v",
+   "the informer-noble, initial as in the source"
+  ],
+  [
+   "шпунтов, белендрясе",
+   "shpunts, belendrias: Skuratov's nonsense words in a jingle, \"don't go into quarantine, don't drink shpunts, don't play the belendrias\""
+  ],
+  [
+   "Одна была песня у волка, и ту перенял",
+   "proverb-taunt: the wolf had only one song and even that he stole"
+  ],
+  [
+   "туляк",
+   "a man of Tula (here an insult-by-origin)"
+  ],
+  [
+   "в Полтаве галушкой подавились",
+   "Poltava is famed for dumplings (galushki); taunt to a Ukrainian"
+  ],
+  [
+   "лаптем щи хлебал",
+   "supped cabbage soup with a bast shoe: a peasant-poverty jibe"
+  ],
+  [
+   "пампрусские булки",
+   "Skuratov's mangled \"Prussian rolls\"; \"испытан\" mangled for \"воспитан\" (reared)"
+  ],
+  [
+   "в прохожем ряду ветром торгуют",
+   "to trade in wind: to have no real business; \"Passers-by Row\" a Moscow market row"
+  ],
+  [
+   "первые двести",
+   "the first two hundred (sticks): the punishment of sticks"
+  ],
+  [
+   "пятнадцать кнутиков",
+   "fifteen strokes of the knout"
+  ],
+  [
+   "вместо соболя бить",
+   "to be hunted for fur like a sable: a jibe at his poor coat"
+  ],
+  [
+   "поводырь, гаргосы, голыши",
+   "slang: Skuratov a guide/leader of \"gargoses\" (probably blind beggars); the meaning of \"голыши\" is uncertain"
+  ],
+  [
+   "Ак-кулинин муж на двор",
+   "fragment of a comic folk song (\"Akulya's husband came into the yard\")"
+  ],
+  [
+   "Тюмень",
+   "Tyumen, the Siberian town where convoys passed"
+  ],
+  [
+   "Христа ради",
+   "\"for Christ's sake\": begging formula for alms"
+  ],
+  [
+   "пионер",
+   "pioneer: soldier of the sapper corps"
+  ],
+  [
+   "цейхауз",
+   "the store for tools and equipment"
+  ],
+  [
+   "кокоры",
+   "cross-knees: curved timbers in the barge's bottom"
+  ],
+  [
+   "деревянные гвозди",
+   "wooden pegs"
+  ],
+  [
+   "Ну, от вас работа не заплачет",
+   "idiom: work won't weep over you, i.e. you do not overwork yourselves"
+  ],
+  [
+   "на каменное построение да на табашное разорение",
+   "formula of church collectors with a mug: for the building of a stone church; the convict adds \"for the ruin of tobacco\""
+  ],
+  [
+   "белоручка",
+   "white-handed one: a gentleman who avoids manual work"
+  ],
+  [
+   "Нерчинск",
+   "Nerchinsk, silver-mining penal district in Eastern Siberia"
+  ],
+  [
+   "сажень",
+   "sazhen, about two metres"
+  ],
+  [
+   "алебастр",
+   "alabaster (gypsum), burned and pounded for plaster"
+  ],
+  [
+   "графиня Лавальер",
+   "Countess (Duchess) de La Vallière, a mistress of Louis XIV, heroine of a novel by Dumas"
+  ],
+  [
+   "антиподы",
+   "antipodes"
+  ],
+  [
+   "плац-майор",
+   "the town-major"
+  ],
+  [
+   "розги",
+   "rods"
+  ],
+  [
+   "косушка",
+   "a kosushka, a small measure of vodka"
+  ],
+  [
+   "Библия",
+   "Bible (the Gospels given at Tobolsk)"
+  ],
+  [
+   "kagan / bird Kagan",
+   "the tall convict's mock-grand boast: \"kagan\" is an old Tatar title of a ruler, here with a \"bird\" for comic effect"
+  ],
+  [
+   "Lucka",
+   "Лучка, the diminutive of Luka (Luka Kuzmich), the young Ukrainian-born convict"
+  ],
+  [
+   "balyasina",
+   "a blockhead, a dolt (literally a baluster or turned post)"
+  ],
+  [
+   "bachu",
+   "Ukrainian \"I see/I think\""
+  ],
+  [
+   "nekhay bude takochki",
+   "Ukrainian \"let it be so\""
+  ],
+  [
+   "hroshi ma",
+   "Ukrainian \"has money\""
+  ],
+  [
+   "parkh",
+   "a mangy person; a contemptuous Russian insult for Jews"
+  ],
+  [
+   "cantonists",
+   "sons of soldiers enrolled in military schools from birth and bound to military service"
+  ],
+  [
+   "pioneer",
+   "sapper (military engineer); also Baklushin's nickname in the prison"
+  ],
+  [
+   "special category",
+   "the category of the heaviest-sentenced convicts held in a separate section (особое отделение)"
+  ],
+  [
+   "green street",
+   "the gauntlet, soldiers lined up with rods (\"running the green street\")"
+  ],
+  [
+   "the mirror of justice",
+   "the zertsalo, a three-sided prism with the Tsar's decrees that stood on court tables"
+  ],
+  [
+   "kosushka",
+   "a small measure of vodka (about a quarter of a bottle)"
+  ],
+  [
+   "sbiten",
+   "a hot spiced honey drink"
+  ],
+  [
+   "vershok",
+   "about 4.4 cm"
+  ],
+  [
+   "leg-pads",
+   "подкандальники, leather pads worn under the fetter-rings"
+  ],
+  [
+   "tefillin",
+   "the leather arm-straps and the small box worn on the forehead at Jewish morning prayer (Isai Fomich's \"horn\")"
+  ],
+  [
+   "mala ptichka, da nogotok vostyor",
+   "proverb: \"small the bird, but sharp the claw\" (a small man, but dangerous)"
+  ],
+  [
+   "cheesecakes (ватрушки)",
+   "round pastries with a curd-cheese filling"
+  ],
+  [
+   "honey-cakes (пряженики)",
+   "fried or spiced sweet cakes"
+  ],
+  [
+   "shanega",
+   "a flat round cake of rye or wheat dough, often spread with sour cream"
+  ],
+  [
+   "kasha",
+   "porridge, here of millet"
+  ],
+  [
+   "Starodub Old Believers",
+   "schismatic sect settled around Starodub, strict in prayer and hostile to worldly merriment"
+  ],
+  [
+   "Yaman, yaman",
+   "Tatar/Turkic \"bad, bad\", used by the Caucasian convicts"
+  ],
+  [
+   "Circassians",
+   "the Caucasian highlanders among the convicts, Muslim and disapproving of drunkenness"
+  ],
+  [
+   "Shrovetide",
+   "Maslenitsa, the week of feasting before Lent"
+  ],
+  [
+   "varnak",
+   "Siberian slang for a hardened convict, a scoundrel"
+  ],
+  [
+   "dared (дерзнул)",
+   "the drunken sergeant's grand word for \"struck\"; both drunks parade a bookish style"
+  ],
+  [
+   "Count Bottleton",
+   "joking title (граф Бутылкин) of a drunken gentleman, made from бутылка, \"bottle\": \"Count Bottle-ton\""
+  ],
+  [
+   "drunk as a Swede",
+   "Russian saying \"пьян как швед\", very drunk"
+  ],
+  [
+   "money is pigeons",
+   "proverb: money flies in and flies out again"
+  ],
+  [
+   "whoever is glad of a feast is drunk from early morning",
+   "Russian saying, \"кто празднику рад, тот до свету пьян\""
+  ],
+  [
+   "To old So-and-so (Старичку)",
+   "Siberian greeting of respect, \"my respects to So-and-so\", used even of a young man"
+  ],
+  [
+   "no business of his wits",
+   "convict saying: reasoning is not for the likes of him"
+  ],
+  [
+   "Once… (Бывало)",
+   "humorous convict song of a man who lived as a gentleman and now eats cabbage in prison"
+  ],
+  [
+   "blancmange with champagne",
+   "the gentleman's dainty dish in the convict song"
+  ],
+  [
+   "kopital (копитал)",
+   "convicts' folk etymology of \"capital\" from копить, to hoard"
+  ],
+  [
+   "Филатка и Мирошка соперники",
+   "\"Filatka and Miroshka the Rivals\", a popular farce about two peasants who court the same girl"
+  ],
+  [
+   "Кедрил-обжора",
+   "\"Kedril the Glutton\", folk play from hand-written copies; a servant carried off to hell with his master, akin to the Don Juan legend"
+  ],
+  [
+   "Лепорелло",
+   "Leporello, the servant of Don Juan in Mozart's opera"
+  ],
+  [
+   "a parte",
+   "aside, spoken to the audience"
+  ],
+  [
+   "Сени, мои сени",
+   "\"Oh, my passage, my passage\": a well-known Russian folk song"
+  ],
+  [
+   "камаринская",
+   "kamarinskaya: a fast Russian folk dance tune"
+  ],
+  [
+   "Глинка",
+   "Glinka, Russian composer who wrote the orchestral fantasia \"Kamarinskaya\""
+  ],
+  [
+   "Солнце на закате",
+   "\"The Sun Is Setting\": a folk song"
+  ],
+  [
+   "Брюллов",
+   "Briullov, famous Russian painter; the convicts' nickname for the painter A—v"
+  ],
+  [
+   "православные христиане",
+   "православные христиане: the old man's formula of prayer"
+  ],
+  [
+   "балалайка",
+   "balalaika: Russian three-stringed folk instrument"
+  ],
+  [
+   "гармония",
+   "accordion"
+  ],
+  [
+   "онучки",
+   "foot-cloths wound under boots instead of socks"
+  ],
+  [
+   "эксельбанты",
+   "aiguillettes, ornamental cords on an officer's uniform"
+  ],
+  [
+   "фальбала",
+   "flounce on a lady's dress"
+  ],
+  [
+   "пелеринка",
+   "pelerine, a short cape"
+  ],
+  [
+   "чепчик",
+   "night-cap"
+  ],
+  [
+   "Рус",
+   "Rus: old poetic name for Russia"
+  ],
+  [
+   "мещане",
+   "burghers, the town lower-middle class"
+  ],
+  [
+   "дворня",
+   "house-serfs of a landowner's household"
+  ],
+  [
+   "кондуктор",
+   "conductor: a junior engineer-corps rank"
+  ],
+  [
+   "инженерные писари",
+   "engineers' clerks"
+  ],
+  [
+   "дежурный по караулам",
+   "duty officer of the guards"
+  ],
+  [
+   "запрошлый год",
+   "the year before last"
+  ],
+  [
+   "\"Господи Иисусе Христе, помилуй нас\"",
+   "Lord Jesus Christ, have mercy on us: the Jesus Prayer"
+  ],
+  [
+   "верста (verst)",
+   "a Russian measure of about 1.07 km"
+  ],
+  [
+   "вохра (ochre)",
+   "yellow ochre pigment used for painting the hospital"
+  ],
+  [
+   "абвахта",
+   "the military guardhouse where soldiers under arrest were kept"
+  ],
+  [
+   "исправительная рота",
+   "the disciplinary company: a punitive unit for soldiers of poor conduct"
+  ],
+  [
+   "скорбный лист",
+   "sick-sheet: the paper recording a patient's name, illness and treatment"
+  ],
+  [
+   "ординатор",
+   "house-doctor in charge of a ward"
+  ],
+  [
+   "шпицрутены",
+   "spitzrutens: the rods of the gauntlet punishment, running between ranks of soldiers"
+  ],
+  [
+   "feldsher",
+   "medical assistant ranking below a doctor"
+  ],
+  [
+   "Т-к",
+   "a town (T—k) to which the clerk was sent, as named by the author"
+  ],
+  [
+   "лапоть (bast shoe)",
+   "peasant footwear; \"bow to a boot, not a bast shoe\" means a gentleman, not a peasant"
+  ],
+  [
+   "мохнорылый",
+   "shaggy-snouted: a coarse insult"
+  ],
+  [
+   "лицо, как воронье яйцо",
+   "face like a crow's egg: a mocking proverbial insult for an ugly face"
+  ],
+  [
+   "отцов не надо",
+   "convicts' praise of their doctors: \"we need no better fathers\""
+  ],
+  [
+   "пятьсот (five hundred)",
+   "five hundred strokes of spitzruten, a light punishment"
+  ],
+  [
+   "ночной ушат",
+   "the night tub used in the ward instead of the latrine"
+  ],
+  [
+   "ладонка",
+   "small bag with a relic or prayer worn on the chest"
+  ],
+  [
+   "febris catarhalis",
+   "Latin: catarrhal fever; the doctors' stock diagnosis for feigned illness"
+  ],
+  [
+   "sanat est",
+   "Latin: \"he is healthy\", the doctor's discharge note in the sick-sheet"
+  ],
+  [
+   "запасные колотья",
+   "the convicts' pun on febris catarhalis: literally \"spare stitches\", stitches (pains) kept in reserve"
+  ],
+  [
+   "seton (заволока)",
+   "a tape drawn through a cut in the skin of the neck as a counter-irritant for stubborn eye disease"
+  ],
+  [
+   "sticks (палки)",
+   "the military punishment of beating with sticks; \"a thousand sticks\" means a thousand blows while running the gauntlet"
+  ],
+  [
+   "the green street (зеленая улица)",
+   "slang for the gauntlet: the double row of soldiers with rods or sticks"
+  ],
+  [
+   "the convict companies (арестантские роты)",
+   "military penal labour units to which disgraced soldiers were sent"
+  ],
+  [
+   "Nozdryov laugh",
+   "the booming laugh of Nozdryov, the boisterous landowner in Gogol's Dead Souls"
+  ],
+  [
+   "«свежо предание, а верится с трудом»",
+   "the tale is fresh, yet hard to believe: a line from Griboyedov's play Woe from Wit"
+  ],
+  [
+   "executor (экзекутор)",
+   "the officer in charge of carrying out a corporal punishment"
+  ],
+  [
+   "Manilovism (маниловщина)",
+   "sugary, idle, good-natured dreaminess, after Manilov in Gogol's Dead Souls"
+  ],
+  [
+   "Kalmyk",
+   "a Buddhist Mongol people of the steppe; baptised ones took Russian Christian names"
+  ],
+  [
+   "the special category",
+   "the \"special section\" of the prison, for the most serious offenders"
+  ],
+  [
+   "house-doctor (ординатор)",
+   "the resident hospital doctor who made the daily rounds"
+  ],
+  [
+   "town-major (плац-майор)",
+   "the officer commanding the town garrison, here the prison's present commander"
+  ],
+  [
+   "\"in heaven\" / \"give it to him\"",
+   "Smekalov's joke: in Russian \"на небеси\" and \"поднеси\" rhyme (the first from the Lord's Prayer); the English cannot keep the rhyme"
+  ],
+  [
+   "\"We'd want no better father\"",
+   "convicts' praise of the old lieutenant Smekalov (Russian \"отца не надо\": no better father was wanted)"
+  ],
+  [
+   "spitzruten",
+   "rods of the gauntlet: the convict runs between two ranks of soldiers who strike him on the bare back"
+  ],
+  [
+   "confirmation (конфирмация)",
+   "the official confirmation of a court-martial sentence by the commander"
+  ],
+  [
+   "Marquis de Sade",
+   "French writer (1740-1814), known for the sexual cruelty of his works and life"
+  ],
+  [
+   "Brinvilliers",
+   "the Marquise de Brinvilliers (1630-1676), French poisoner executed for murder"
+  ],
+  [
+   "Rods sting worse (розги садче)",
+   "colloquial: rods bite and sting more sharply than sticks"
+  ],
+  [
+   "the executioner renounces father and mother",
+   "popular saying about the executioner as an outcast cut off from all kin"
+  ],
+  [
+   "Hold on, I'll scorch you (Поддержись, ожгу)",
+   "the executioner's customary call before the first blow"
+  ],
+  [
+   "dog days (каникулярное время)",
+   "the hottest summer weeks, when dogs were thought to go mad"
+  ],
+  [
+   "the bull (бык)",
+   "convict slang for the piece of boiled beef given to convalescents"
+  ],
+  [
+   "the free ones (вольные)",
+   "hospital slang for the soldiers' wards, whose patients were not prisoners"
+  ],
+  [
+   "assignats",
+   "paper money of the time, worth less than silver"
+  ],
+  [
+   "transit prisons (пересылки)",
+   "prisons where convicts stopped on their way to Siberia"
+  ],
+  [
+   "sanat.",
+   "sanat. est, Latin abbreviation in the doctor's chart: he is healthy"
+  ],
+  [
+   "kamarinsky",
+   "after \"Kamarinskaya\", a lively Russian folk dance; here an indecent dance"
+  ],
+  [
+   "strait-jacket (горячешная рубашка)",
+   "a canvas jacket with long sleeves tied behind, used in hospitals to restrain the violent"
+  ],
+  [
+   "cupping-glass (банка)",
+   "glass cup applied to incisions in the skin to draw blood, a common folk cure"
+  ],
+  [
+   "Love the honey, love the cold (Любил медок, люби и холодок)",
+   "proverb: if you took the pleasure, bear the consequence"
+  ],
+  [
+   "Three carts couldn't haul it away (На трех возах не вывезешь)",
+   "colloquial: so much of it that three carts could not carry it off"
+  ],
+  [
+   "nobody takes his cap off to a fool",
+   "proverb: a fool is not shown respect"
+  ],
+  [
+   "In the open field there are four ways to run (В поле четыре воли)",
+   "saying of vagrants: free in the open country, uneasy in town"
+  ],
+  [
+   "slip away (драло)",
+   "slang for running away, \"to take to one's heels\""
+  ],
+  [
+   "without papers (без документа)",
+   "the vagrant has no passport; vagrants called themselves by invented names"
+  ],
+  [
+   "serve under General Kukushkin",
+   "joking slang: to be a vagrant (the cuckoo has no nest)"
+  ],
+  [
+   "of the Stolev sort (по столевской)",
+   "an obscure thieves' joke in the original, taken as \"our own line of business\""
+  ],
+  [
+   "a vagrant (бродяга)",
+   "a convict or runaway without papers, who gave no name or an invented one"
+  ],
+  [
+   "Take-to-your-heels (Махни-драло)",
+   "an invented vagrant's name, \"bolt away\""
+  ],
+  [
+   "And-I'm-after-him (А я за ним)",
+   "a joking vagrant's name"
+  ],
+  [
+   "Axe, Sharpen-and-don't-gape, Keep-on-whetting-it (Топор, Точи не зевай, Потачивай небось)",
+   "joking vagrant names"
+  ],
+  [
+   "since they've started writing with pens",
+   "Shapkin's joke: he denies skill by blaming the new writing instruments"
+  ],
+  [
+   "Ostrozhsky",
+   "a Polish non-commissioned officer, overseer of the brickworks"
+  ],
+  [
+   "the army of the year thirty",
+   "the Polish army of the 1830-31 uprising"
+  ],
+  [
+   "good people (добрые люди)",
+   "a vagrant's evasive answer about who gave him his name"
+  ],
+  [
+   "Colonel G.'s daughter",
+   "an imagined sweetheart in the madman's delusion"
+  ],
+  [
+   "disciplinary company (исправительный солдат)",
+   "a soldier serving in a punitive military unit, kept in the prison hospital alongside convicts"
+  ],
+  [
+   "Ankudim Trofimych",
+   "Akulka's father, a rich old townsman and Bible reader; Kudimovna is her patronymic"
+  ],
+  [
+   "Filka Morozov",
+   "Shishkov's rival, a reckless spendthrift who first slanders Akulka"
+  ],
+  [
+   "smearing the gate with tar",
+   "a village punishment publicly branding a girl as unchaste"
+  ],
+  [
+   "hired substitute (наемщик)",
+   "a man paid to serve in the army in place of another family's son"
+  ],
+  [
+   "wedding crown (венец)",
+   "the church wedding service, in which crowns are held over bride and groom"
+  ],
+  [
+   "to eat milk with an awl",
+   "proverbial: to be taught miserly shifts, to do something absurdly hard"
+  ],
+  [
+   "ten years / field-marshal",
+   "Filka's boast that a soldier may rise to the highest rank"
+  ],
+  [
+   "torban",
+   "a Ukrainian many-stringed lute-like instrument"
+  ],
+  [
+   "store-room (клеть)",
+   "an unheated outbuilding where the newly wed couple were sent for the night"
+  ],
+  [
+   "Mikita Grigorich",
+   "the old widower trader first meant to marry Akulka"
+  ],
+  [
+   "a hundred crayfish",
+   "proverbial way of refusing: not for a hundred crayfish, i.e. not for anything"
+  ],
+  [
+   "sell your wife, you'll be drunk",
+   "Filka's mocking advice to profit from a marriage"
+  ],
+  [
+   "in ancient years, under the honest patriarchs",
+   "Ankudim's pious exaggeration; burning a dishonoured daughter on a pyre"
+  ],
+  [
+   "'a snake's fat, a pike's blood'",
+   "Ankudim's strange curse (змеиное сало, шучья кровь)"
+  ],
+  [
+   "General Kukushkin",
+   "convict slang for the free vagrant life (the cuckoo, wandering without a roof)"
+  ],
+  [
+   "Holy Week / Easter",
+   "the week before and the feast itself"
+  ],
+  [
+   "iron noses (железные носы)",
+   "the convicts' taunt to nobles: stuck-up men who peck"
+  ],
+  [
+   "noble confession and communion",
+   "in Lent the prison was divided into seven shifts for fasting and communion"
+  ],
+  [
+   "settler is like an infant",
+   "proverb: a settler grabs whatever catches his eye"
+  ],
+  [
+   "Robinson Crusoe",
+   "the hero of Defoe's novel, here the image of a born traveller"
+  ],
+  [
+   "Kirghiz",
+   "the nomad steppe peoples of Kazakhstan across the Irtysh"
+  ],
+  [
+   "baigush (байгуш)",
+   "a poor Kirghiz, a pauper"
+  ],
+  [
+   "sazhen",
+   "about two metres"
+  ],
+  [
+   "verst",
+   "about 1.07 km"
+  ],
+  [
+   "crow won't peck out crow's eye",
+   "proverb: officials do not inform on one another"
+  ],
+  [
+   "eight-eyes (восьмиглазый)",
+   "convicts' nickname for the Major, who wore spectacles"
+  ],
+  [
+   "you can't wash a black dog white",
+   "proverb: a born rogue stays a rogue"
+  ],
+  [
+   "artel man (артельщик)",
+   "the convict who manages the prison's common funds and food"
+  ],
+  [
+   "levizor (левизор)",
+   "convict corruption of \"revizor\" (inspector)"
+  ],
+  [
+   "The Duchess de La Vallière",
+   "a popular romantic novel of the time"
+  ],
+  [
+   "Zibert",
+   "the convicts' garbled name for a German-named general"
+  ],
+  [
+   "Dormition fast",
+   "the August fast before the feast of the Dormition"
+  ],
+  [
+   "Moskva-river water",
+   "water drunk as a cure"
+  ],
+  [
+   "protopope",
+   "senior priest"
+  ],
+  [
+   "zaimka",
+   "a distant farmstead in Siberian usage"
+  ],
+  [
+   "driven through the thousand",
+   "a thousand blows of sticks"
+  ],
+  [
+   "black circle on the back",
+   "the sign sewn on convicts' clothes"
+  ],
+  [
+   "stryapka (стряпка)",
+   "the convicts' joking feminine word for the kitchen cook (\"cook-wife\")"
+  ],
+  [
+   "Saint Peter's Day",
+   "29 June (Old Style), a major summer feast"
+  ],
+  [
+   "Gnedko",
+   "\"Bay\" (the colour of the horse), the traditional name of the prison horse"
+  ],
+  [
+   "bread and salt",
+   "traditional Russian greeting of a welcome guest or a new arrival"
+  ],
+  [
+   "Treasury",
+   "\"казна\", the state purse"
+  ],
+  [
+   "karagush",
+   "Kirghiz-derived name for a small steppe eagle"
+  ],
+  [
+   "\"Corporal!\"",
+   "the cry at the guardhouse summoning the corporal to count a returning working party"
+  ],
+  [
+   "Zhuchka",
+   "a common Russian dog-name (\"Blackie\"), here a female dog"
+  ],
+  [
+   "auditor",
+   "a military judge; his wife ordered the half-boots"
+  ],
+  [
+   "belly-meat (брюшина)",
+   "cheap, coarse belly-cut of beef (offal-like), the Crown prison fare the convicts grumble about"
+  ],
+  [
+   "zeal (усердие)",
+   "kitchen joke: the cooks' \"zeal\" stands for the beating or empty trouble served instead of proper food"
+  ],
+  [
+   "blancmange (бламанже)",
+   "a French milk-pudding, a sarcastic dish for convicts to \"order\""
+  ],
+  [
+   "the meat season (мясная пора)",
+   "the stretch between fasts when meat is permitted"
+  ],
+  [
+   "the works (завод)",
+   "the factory or brickworks where convicts were sent to labour"
+  ],
+  [
+   "the task (урок)",
+   "the daily quota of work set for the convict"
+  ],
+  [
+   "head with a nape (голова с затылком)",
+   "mocking address to a thick-headed fellow"
+  ],
+  [
+   "Rich is Yeroshka, he has a dog and a cat",
+   "proverb mocking a man boasting of his poverty-level riches"
+  ],
+  [
+   "Don't gape at another man's morsel; get up earlier and start your own",
+   "proverb: do not envy others, work for yourself"
+  ],
+  [
+   "God set the people at odds, to feed the governors",
+   "proverb: when the common folk quarrel, the authorities profit"
+  ],
+  [
+   "eight-eyed (восьмиглазый)",
+   "nickname of the Major, who wears spectacles"
+  ],
+  [
+   "quick doesn't mean good speed",
+   "proverb: haste achieves nothing"
+  ],
+  [
+   "What you laugh at, you'll work for",
+   "proverb: you end up serving what you scoff at"
+  ],
+  [
+   "Where's the mouse to hang a bell on the cat?",
+   "proverb: who will dare the dangerous deed"
+  ],
+  [
+   "Fly-squashers (муходавы)",
+   "contemptuous nickname for the noble prisoners, meaning fussy, squeamish idlers"
+  ],
+  [
+   "Iron nose (железный нос)",
+   "convict taunt for the nobles, meaning one who pecks and presumes, as a bird pecks with its beak"
+  ],
+  [
+   "To the ninth pile, where heel-less Antipka lives",
+   "convict phrase meaning \"go to the devil, to nowhere\"; Antipka heel-less is a folk name for the devil"
+  ],
+  [
+   "tyu-tyu-tyu (тюканье)",
+   "convict hooting used in place of whistling"
+  ],
+  [
+   "claim (претензия)",
+   "a formal complaint of the convicts, here to their immediate superior"
+  ],
+  [
+   "Je haïs ces brigands",
+   "French: \"I hate these brigands\""
+  ],
+  [
+   "the old man from the Starodub settlements",
+   "an Old Believer convict from the Starodub settlements, described in an earlier chapter"
+  ],
+  [
+   "the town-major (плац-майор)",
+   "the officer in command of the garrison of the town"
+  ],
+  [
+   "Taganrog, Petropavlovsk",
+   "Taganrog on the Sea of Azov in the south, Petropavlovsk on Kamchatka in the far east: opposite ends of Russia"
+  ],
+  [
+   "the ranks (фрунт)",
+   "the military drawn-up line"
+  ],
+  [
+   "the invalids (инвалиды)",
+   "old soldiers unfit for field service who guarded the prison"
+  ],
+  [
+   "sergeant who acted as sergeant-major",
+   "the prison sergeant who performed the duties of sergeant-major (фельдфебель)"
+  ],
+  [
+   "Saint Anne",
+   "the Order of St Anne, a decoration awarded to officers, worn on the sword for gallantry"
+  ],
+  [
+   "Eight-Eyed",
+   "the convicts' nickname for the Major, who wore spectacles (four eyes doubled)"
+  ],
+  [
+   "twenty-five-year exiles",
+   "old exiled noblemen (Decembrists) who had served a twenty-five-year term"
+  ],
+  [
+   "civil fashion shaving",
+   "convicts had half the head shaved lengthwise; here done by the guardhouse barber"
+  ],
+  [
+   "convict companies",
+   "arestantskie roty, military-style penal companies in Russian fortresses"
+  ],
+  [
+   "feldshers",
+   "Dranishnikov's joke nickname: medical orderlies, a bookish-sounding term for men speaking foreign talk"
+  ],
+  [
+   "convict company",
+   "a Russian military punishment unit (арестантская рота) where soldiers served short terms of confinement and then returned to the ranks"
+  ],
+  [
+   "invalids",
+   "old soldiers unfit for field service who served as prison guards"
+  ],
+  [
+   "kalachi",
+   "white wheaten rolls shaped like a padlock (plural of kalach)"
+  ],
+  [
+   "bladders",
+   "animal bladders in which convicts smuggled vodka into the prison"
+  ],
+  [
+   "Vanka-Tanka",
+   "a nickname (Vanya-Tanya) of a young woman of the suburb, said to be 'fire' (a fiery girl)"
+  ],
+  [
+   "the suburb",
+   "the forstadt (форштадт): the settlement outside the fortress walls"
+  ],
+  [
+   "fire",
+   "slang for a spirited, hot-blooded girl"
+  ],
+  [
+   "gone through fire and water",
+   "literally 'through the copper pipes': idiom for a man who has seen everything and is hard to fool"
+  ],
+  [
+   "like a cobbler",
+   "'drunk as a cobbler': Russian saying for a heavy drinker"
+  ],
+  [
+   "whipped with a thousand",
+   "a sentence of a thousand strokes of the sticks (spitzruten), often fatal"
+  ],
+  [
+   "bore a thousand into them",
+   "convict slang for driving them through a thousand strokes"
+  ],
+  [
+   "killed off a plague-struck cow",
+   "'коровью смерть убили': a joke at Skuratov's expense about killing cattle that had the murrain (cattle-plague), perhaps to sell the meat"
+  ],
+  [
+   "A ring, and no finding its end",
+   "'Кольцов не найти концов': a rhyming gibe that a man like A—v, like a ring, has no end to be found"
+  ],
+  [
+   "Siberian with salted ears",
+   "'соленые уши': a hardy, hard-bitten Siberian"
+  ],
+  [
+   "farewell, don't fear, I'll soon be here",
+   "a convict rhyme sung by the runaway, 'Прощайте, не стращайте, скоро ворочусь'"
+  ],
+  [
+   "Have mercy on me, O God",
+   "opening of Psalm 51, taught to children by the church reader; Skuratov puns on 'помилуй мя' / 'помели меня' (take me to the police)"
+  ],
+  [
+   "yakshi",
+   "Tatar 'good'"
+  ],
+  [
+   "yok",
+   "Tatar 'no'"
+  ],
+  [
+   "the engineers' workshop",
+   "the military engineers' workshop where the convicts worked"
+  ],
+  [
+   "Governor-General",
+   "head of the whole West Siberian province, above the Commandant"
+  ],
+  [
+   "corporal",
+   "ефрейтор: lowest non-commissioned rank, here also given to convicts as heads of tens"
+  ],
+  [
+   "shabash",
+   "the hour of rest after work, 'шабашное время'"
+  ],
+  [
+   "a slice cut off the loaf",
+   "idiom 'отрезанный ломоть': one who has left and cannot return"
+  ],
+  [
+   "fetter-pads",
+   "'подкандальники': the cloth or leather wrappings worn under the leg-irons"
+  ],
+  [
+   "the eagle",
+   "the captive eagle of Part Two, chapter 2 (II.2)"
+  ],
+  [
+   "the Moscow burgher class",
+   "'московские мещане': the town tradesmen's class"
+  ]
+ ],
+ "thumb_art": "107_yard_hexagon",
+ "thumb_position": "50% 45%",
+ "thumb_sub": "FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#1f2a44",
+  "#8a7a9a"
+ ],
+ "summary": "Dostoevsky's memoir-novel of four years in a Siberian convict prison: the barracks, the fetters, the men, the hospital, the tales and the dream of freedom.",
+ "site_description": "Notes from the House of the Dead (1860-62) is Fyodor Dostoevsky's account of his own years in the Omsk fortress prison, told through a fictional narrator, the nobleman Alexander Petrovich Goryanchikov, who has served ten years for killing his wife. Behind the stockade two hundred and fifty men live in two wooden barracks, shaven, branded, in irons: murderers by chance and by trade, brigands, vagrants, soldiers, Poles, Tatars, a Jewish jeweller, a boy who killed for love, a Major who beats for sport. Dostoevsky shows what penal servitude does to men and what it cannot do: the money, the vodka and the gambling, the Christmas feast and the theatre, the baths, the hospital with its flogged and dying, the animals, the tales told in the night, the friendship of the convict Petrov, the hatred of the nobleman and the strange tenderness. A book of cruelty, humour, human variety and, at the end, freedom. In two parts: Introduction, eleven chapters and ten chapters, with the English translation made for this edition, a full cast of voices and a picture for every scene. Mature themes: corporal punishment, accounts of murder, hospital and death scenes, prison violence.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "Notes from the House of the Dead",
+  "The House of the Dead",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "public domain",
+  "English audiobook",
+  "Siberia",
+  "prison"
+ ],
+ "hashtags": "#Dostoevsky #HouseOfTheDead #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The House of the Dead",
+   "from_part": "I.0",
+   "to_part": "I.1",
+   "thumb_art": "107_yard_hexagon",
+   "blurb": "A dry editor's introduction to the papers of the exile Alexander Goryanchikov, a nobleman who killed his wife and lived out his days in a small Siberian town; then his own memoir opens: the stockade, the barracks, the two hundred and fifty men, the vanity, the idleness, the labour that is hated because it is forced.",
+   "title_ru": "Мёртвый дом",
+   "blurb_ru": "Сухое предисловие издателя к бумагам ссыльного дворянина Александра Горянчикова, убившего жену и доживавшего век в сибирском городке; затем начинаются его собственные записки: острог, казармы, двести пятьдесят человек, тщеславие, праздность и работа, ненавистная оттого, что она принудительная.",
+   "chapters": [
+    [
+     "I.0",
+     1,
+     "I.0 Introduction"
+    ],
+    [
+     "I.1",
+     1,
+     "I.1 The House of the Dead"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.0",
+     1,
+     "I.0 Введение"
+    ],
+    [
+     "I.1",
+     1,
+     "I.1 Мёртвый дом"
+    ]
+   ]
+  },
+  {
+   "title": "First Impressions: The Barrack",
+   "from_part": "I.2",
+   "to_part": "I.2",
+   "thumb_art": "201_gate_december",
+   "blurb": "The first days in the barrack: the fetters changed, the reveille, the cabbage soup, the quarrels, the Major the convicts call by a nickname, the kind Akim Akimych, who teaches the newcomer the ways of the prison, and the hostility that a nobleman meets from the men.",
+   "title_ru": "Первые впечатления: казарма",
+   "blurb_ru": "Первые дни в казарме: перековка кандалов, побудка, щи, ссоры, майор, которого арестанты зовут по прозвищу, добрый Аким Акимыч, обучающий новичка острожным порядкам, и враждебность, с которой встречают дворянина.",
+   "chapters": [
+    [
+     "I.2",
+     1,
+     "I.2 First Impressions (I)"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.2",
+     1,
+     "I.2 Первые впечатления (I)"
+    ]
+   ]
+  },
+  {
+   "title": "The Drunken Night",
+   "from_part": "I.3",
+   "to_part": "I.3",
+   "thumb_art": "311_gazin_portrait",
+   "blurb": "The money that never stays in a convict's pocket, the smuggled vodka and the vodka-sellers, the boy Sirotkin, and the terrifying drunken Gazin who rolls into the kitchen looking for a quarrel.",
+   "title_ru": "Пьяная ночь",
+   "blurb_ru": "Деньги, которые не держатся в кармане арестанта, тайная водка и целовальники, юный Сироткин и страшный пьяный Газин, который вваливается в кухню искать ссоры.",
+   "chapters": [
+    [
+     "I.3",
+     1,
+     "I.3 First Impressions (II)"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.3",
+     1,
+     "I.3 Первые впечатления (II)"
+    ]
+   ]
+  },
+  {
+   "title": "The Locked Barrack: Orlov and Aley",
+   "from_part": "I.4",
+   "to_part": "I.4",
+   "thumb_art": "406_maidan",
+   "blurb": "The soldier Dutov, who loses heart before the sticks he has earned; the brigand Orlov, carried back to the ward after his punishment; the locked barrack at dusk, the gambling den and the barrack's people: the young Dagestani Aley, whom the narrator urges to learn to read, the Circassians, the Poles, the Old Believers and Isai Fomich.",
+   "title_ru": "Запертая казарма: Орлов и Алей",
+   "blurb_ru": "Солдат Дутов, теряющий мужество перед заслуженными палками; разбойник Орлов, которого приносят в палату после наказания; запертая на ночь казарма, майдан и её обитатели: юный дагестанец Алей, которого рассказчик уговаривает учиться грамоте, черкесы, поляки, старообрядцы и Исай Фомич.",
+   "chapters": [
+    [
+     "I.4",
+     1,
+     "I.4 First Impressions (III)"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.4",
+     1,
+     "I.4 Первые впечатления (III)"
+    ]
+   ]
+  },
+  {
+   "title": "The First Month",
+   "from_part": "I.5",
+   "to_part": "I.5",
+   "thumb_art": "507_sushilov_weeps_palisade",
+   "blurb": "The first day of work and the first friends of the prison: Osip who cooks for him, Sushilov who changes his name for a few roubles, the exchange of identities at the transit points, and the informers among the nobles; the convict's passion for money and the barrack's outbursts.",
+   "title_ru": "Первый месяц",
+   "blurb_ru": "Первый рабочий день и первые друзья в остроге: Осип, стряпающий для него, Сушилов, меняющий имя за несколько рублей, обмены судьбами на этапах и доносчики из дворян; арестантская страсть к деньгам и острожные вспышки.",
+   "chapters": [
+    [
+     "I.5",
+     1,
+     "I.5 The First Month (I)"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.5",
+     1,
+     "I.5 Первый месяц (I)"
+    ]
+   ]
+  },
+  {
+   "title": "The Gospel, Alms and the Dream of Freedom",
+   "from_part": "I.6",
+   "to_part": "I.7",
+   "to_paragraph": 3,
+   "thumb_art": "602_column_at_gate",
+   "blurb": "The money hidden in the Gospel, the first column marched out to work, the townsfolk's alms and the kalach-woman, the jester Skuratov, the touchy Luka Kuzmich, the overseer Ivan Matveich, the work that is hard because it is forced, the dog Sharik; then the dream of freedom that begins on the very first day.",
+   "title_ru": "Евангелие, милостыня и мечта о воле",
+   "blurb_ru": "Деньги, спрятанные в Евангелии, первый выход на работу, милостыня горожан и калашница, шут Скуратов, обидчивый Лука Кузьмич, надсмотрщик Иван Матвеич, работа, тяжёлая оттого, что она принудительная, собака Шарик; затем мечта о воле, которая начинается с первого же дня.",
+   "chapters": [
+    [
+     "I.6",
+     1,
+     "I.6 The First Month (II)"
+    ],
+    [
+     "I.7",
+     1,
+     "I.7 New Acquaintances: Petrov"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.6",
+     1,
+     "I.6 Первый месяц (II)"
+    ],
+    [
+     "I.7",
+     1,
+     "I.7 Новые знакомства. Петров"
+    ]
+   ]
+  },
+  {
+   "title": "Work, Petrov and Lucka",
+   "from_part": "I.7",
+   "to_part": "I.8",
+   "from_paragraph": 4,
+   "thumb_art": "615_yard_after_snow",
+   "blurb": "The work that saves the narrator: the shovelled snow, the grindstone, the alabaster; the strange Petrov, who asks about Napoleon and the antipodes; then the 'men of resolve' and the tale of Lucka, who laid out a major for his own pleasure.",
+   "title_ru": "Работа, Петров и Лучка",
+   "blurb_ru": "Работа, которая спасает рассказчика: расчистка снега, точильное колесо, алебастр; странный Петров, расспрашивающий о Наполеоне и об антиподах; затем «решительные люди» и рассказ Лучки, который ради собственного удовольствия положил на месте майора.",
+   "chapters": [
+    [
+     "I.7",
+     4,
+     "I.7 New Acquaintances: Petrov (continued)"
+    ],
+    [
+     "I.8",
+     1,
+     "I.8 Men of Resolve: Lucka"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.7",
+     4,
+     "I.7 Новые знакомства. Петров (продолжение)"
+    ],
+    [
+     "I.8",
+     1,
+     "I.8 Решительные люди. Лучка"
+    ]
+   ]
+  },
+  {
+   "title": "Isai Fomich, the Bath and Baklushin's Tale",
+   "from_part": "I.9",
+   "to_part": "I.9",
+   "thumb_art": "707_christmas_eve_yard",
+   "blurb": "The jeweller Isai Fomich in his corner and at his Sabbath; the great bath-house before Christmas, the steam, the shackles and Petrov who serves the narrator there; and Baklushin's tale of the German girl Louisa and the man who killed for love.",
+   "title_ru": "Исай Фомич, баня и рассказ Баклушина",
+   "blurb_ru": "Ювелир Исай Фомич в своём углу и за субботой; большая баня перед Рождеством, пар, кандалы и Петров, прислуживающий рассказчику; и рассказ Баклушина о немке Луизе и о человеке, который убил из любви.",
+   "chapters": [
+    [
+     "I.9",
+     1,
+     "I.9 Isai Fomich, the Bath, Baklushin's Tale"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.9",
+     1,
+     "I.9 Исай Фомич. Баня. Рассказ Баклушина"
+    ]
+   ]
+  },
+  {
+   "title": "The Feast of the Nativity",
+   "from_part": "I.10",
+   "to_part": "I.10",
+   "thumb_art": "807_holiday_dinner",
+   "blurb": "Christmas in the prison: no work, Akim Akimych's sucking-pig, the reveille and the unlocked barracks, the crush in the kitchen, the feast, the vodka and the songs, and by evening the drunken Varlamov and little Bulkin, who cries that the singer lies; the day that ends in sleep and ravings.",
+   "title_ru": "Праздник Рождества",
+   "blurb_ru": "Рождество в остроге: арестанты не выходят на работу, поросёнок Акима Акимыча, побудка и отпертые казармы, толкотня на кухне, праздничный обед, водка и песни, а к вечеру пьяный Варламов и маленький Булкин, который кричит, что певец врёт; день, что кончается сном и бредом.",
+   "chapters": [
+    [
+     "I.10",
+     1,
+     "I.10 The Feast of the Nativity"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.10",
+     1,
+     "I.10 Праздник Рождества Христова"
+    ]
+   ]
+  },
+  {
+   "title": "The Performance",
+   "from_part": "I.11",
+   "to_part": "I.11",
+   "thumb_art": "907_painted_curtain",
+   "blurb": "The convicts' Christmas theatre: the Major's blind eye and the sergeant's leave, the handwritten playbill, the packed barrack, the orchestra of balalaikas, the farce of Filatka and Miroshka, the play of Kedril and the devils, Aley among the Circassians, and the night prayer of the poor.",
+   "title_ru": "Представление",
+   "blurb_ru": "Рождественский театр арестантов: майор, не заметивший затеи, и разрешение унтер-офицера, афиша от руки, набитая казарма, оркестр балалаек, фарс о Филатке и Мирошке, пьеса о Кедриле и чертях, Алей среди черкесов и ночная молитва бедных.",
+   "chapters": [
+    [
+     "I.11",
+     1,
+     "I.11 The Performance"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.11",
+     1,
+     "I.11 Представление"
+    ]
+   ]
+  },
+  {
+   "title": "The Hospital",
+   "from_part": "II.1",
+   "to_part": "II.1",
+   "thumb_art": "1003_ward_green_beds",
+   "blurb": "The convict hospital after the holidays: the yellow walls, the baths, the green beds, the soldier Chekunov's tea, the consumptive Ustyantsev, and a death in the night ward that the narrator remembers for ever.",
+   "title_ru": "Госпиталь",
+   "blurb_ru": "Острожный госпиталь после праздников: жёлтые стены, баня, зелёные кровати, чай солдата Чекунова, чахоточный Устьянцев и смерть в ночной палате, которую рассказчик помнит навсегда.",
+   "chapters": [
+    [
+     "II.1",
+     1,
+     "II.1 The Hospital"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.1",
+     1,
+     "II.1 Госпиталь"
+    ]
+   ]
+  },
+  {
+   "title": "The Doctors and the Lieutenants",
+   "from_part": "II.2",
+   "to_part": "II.3",
+   "to_paragraph": 2,
+   "thumb_art": "1107_alexandra_tale",
+   "blurb": "Doctors, house-doctors and the sick-sheet; the baptised Kalmyk Alexander and his story of his four thousand; M—tsky's silence about his own punishment; the lieutenants Zherebyatnikov and Smekalov, who flog and spare; and the first words of the author's account of punishments and the executioner.",
+   "title_ru": "Врачи и поручики",
+   "blurb_ru": "Врачи, ординаторы и больничный листок; крещёный калмык Александр и его рассказ о четырёх тысячах; молчание М-кого о собственном наказании; поручики Жеребятников и Смекалов, которые и секут, и милуют; и первые слова авторского рассказа о наказаниях и палаче.",
+   "chapters": [
+    [
+     "II.2",
+     1,
+     "II.2 The Hospital Continued (I)"
+    ],
+    [
+     "II.3",
+     1,
+     "II.3 The Hospital Continued (II)"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.2",
+     1,
+     "II.2 Продолжение (I)"
+    ],
+    [
+     "II.3",
+     1,
+     "II.3 Продолжение (II)"
+    ]
+   ]
+  },
+  {
+   "title": "Punishments and Shapkin's Tale",
+   "from_part": "II.3",
+   "to_part": "II.3",
+   "from_paragraph": 3,
+   "thumb_art": "1201_ward_newcomer",
+   "blurb": "The author's account of corporal punishment as the convicts bore it: the rods and the sticks, the executioner and his art, the madmen brought to the ward to be tested, and the vagrant Shapkin's comic tale of how a police chief pulled his ears over a name. Contains descriptions of corporal punishment.",
+   "title_ru": "Наказания и рассказ Шапкина",
+   "blurb_ru": "Рассказ автора о телесных наказаниях и о том, как арестанты их переносили: розги и палки, палач и его искусство, сумасшедшие, которых привозят в палату на испытание, и смешной рассказ бродяги Шапкина о том, как исправник таскал его за уши из-за имени. Содержит описания телесных наказаний.",
+   "chapters": [
+    [
+     "II.3",
+     3,
+     "II.3 The Hospital Continued (II) (continued)"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.3",
+     3,
+     "II.3 Продолжение (II) (продолжение)"
+    ]
+   ]
+  },
+  {
+   "title": "Akulka's Husband and the Spring",
+   "from_part": "II.4",
+   "to_part": "II.5",
+   "to_paragraph": 7,
+   "thumb_art": "1302_narrator_listens",
+   "blurb": "A night in the hospital ward and Shishkov's confession: Akulka, the village beauty, Filka Morozov, the gate smeared with tar, the drunken marriage and the knife; then spring, Holy Week and Easter in the prison, and the summer work at the brick-kilns. Contains an account of murder.",
+   "title_ru": "Акулькин муж и весна",
+   "blurb_ru": "Ночь в больничной палате и исповедь Шишкова: Акулька, деревенская красавица, Филька Морозов, вымазанные дёгтем ворота, пьяная женитьба и нож; затем весна, Страстная неделя и Пасха в остроге и летняя работа на кирпичных заводах. Содержит рассказ об убийстве.",
+   "chapters": [
+    [
+     "II.4",
+     1,
+     "II.4 Akulka's Husband"
+    ],
+    [
+     "II.5",
+     1,
+     "II.5 The Summer Season"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.4",
+     1,
+     "II.4 Акулькин муж"
+    ],
+    [
+     "II.5",
+     1,
+     "II.5 Летняя пора"
+    ]
+   ]
+  },
+  {
+   "title": "The Inspector and the Convicts' Animals",
+   "from_part": "II.5",
+   "to_part": "II.6",
+   "from_paragraph": 8,
+   "thumb_art": "1403_bread_and_salt",
+   "blurb": "The rumour of an inspecting general and the talk of the barrack, Kvasov the liar and Kulikov the dogmatist; the Lomov family and the wounded Gavrilka; the Major's gallop and the general's visit; then Gnedko the horse, Sharik and Kultyapka, the geese, the goat Vaska and the eagle that the convicts carry out onto the steppe.",
+   "title_ru": "Ревизор и каторжные животные",
+   "blurb_ru": "Слух о приезде ревизора и разговоры казармы, враль Квасов и догматик Куликов; семья Ломовых и раненый Гаврилка; галоп майора и визит генерала; затем конь Гнедко, Шарик и Култяпка, гуси, козёл Васька и орёл, которого арестанты выносят на степь.",
+   "chapters": [
+    [
+     "II.5",
+     8,
+     "II.5 The Summer Season (continued)"
+    ],
+    [
+     "II.6",
+     1,
+     "II.6 The Convicts' Animals"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.5",
+     8,
+     "II.5 Летняя пора (продолжение)"
+    ],
+    [
+     "II.6",
+     1,
+     "II.6 Каторжные животные"
+    ]
+   ]
+  },
+  {
+   "title": "The Claim",
+   "from_part": "II.7",
+   "to_part": "II.7",
+   "thumb_art": "1510_ranks_in_yard",
+   "blurb": "The convicts' protest about the food: the grumbling in the barrack, the ranks in the yard, Kulikov leading the narrator out of them, the Major's fury, the scorn of the Poles in the kitchen, and the talk with Petrov that shows the narrator why the convicts never count a gentleman as a comrade.",
+   "title_ru": "Претензия",
+   "blurb_ru": "Протест арестантов из-за пищи: ропот в казарме, строй во дворе, Куликов, выводящий рассказчика из рядов, ярость майора, презрение поляков на кухне и разговор с Петровым, из которого рассказчик понимает, почему арестанты никогда не считают барина товарищем.",
+   "chapters": [
+    [
+     "II.7",
+     1,
+     "II.7 The Claim"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.7",
+     1,
+     "II.7 Претензия"
+    ]
+   ]
+  },
+  {
+   "title": "Comrades",
+   "from_part": "II.8",
+   "to_part": "II.9",
+   "to_paragraph": 1,
+   "thumb_art": "1601_akim_snug_corner",
+   "blurb": "The nobles in prison: Akim Akimych, Zh—sky who prays on his knees and is flogged, the gloomy M—tsky, T—vsky who carries the sick B—sky in his arms, the Major's roars and his fall; and the new order that follows his removal.",
+   "title_ru": "Товарищи",
+   "blurb_ru": "Дворяне в остроге: Аким Акимыч, Ж-кий, который молится на коленях и которого секут, угрюмый М-кий, Т-вский, несущий на руках больного Б-кого, рёв майора и его падение; и новые порядки после его отставки.",
+   "chapters": [
+    [
+     "II.8",
+     1,
+     "II.8 Comrades"
+    ],
+    [
+     "II.9",
+     1,
+     "II.9 The Escape"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.8",
+     1,
+     "II.8 Товарищи"
+    ],
+    [
+     "II.9",
+     1,
+     "II.9 Побег"
+    ]
+   ]
+  },
+  {
+   "title": "The Escape and the Road to Freedom",
+   "from_part": "II.9",
+   "to_part": "II.10",
+   "from_paragraph": 2,
+   "thumb_art": "1708_kitchen_debate",
+   "blurb": "Why the narrator will not tell all his years; Kulikov and A—v prepare an escape, the search, and the fugitives brought back and sentenced; then the last year: the first book, the farewells to Sushilov and Petrov, the smithy where the irons are struck off, and freedom.",
+   "title_ru": "Побег и дорога к свободе",
+   "blurb_ru": "Почему рассказчик не станет писать все свои годы; Куликов и А-в готовят побег, поиски, беглецов возвращают и судят; затем последний год: первая книга, прощание с Сушиловым и Петровым, кузница, где снимают кандалы, и свобода.",
+   "chapters": [
+    [
+     "II.9",
+     2,
+     "II.9 The Escape (continued)"
+    ],
+    [
+     "II.10",
+     1,
+     "II.10 Out of Penal Servitude"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.9",
+     2,
+     "II.9 Побег (продолжение)"
+    ],
+    [
+     "II.10",
+     1,
+     "II.10 Выход из каторги"
+    ]
+   ]
+  }
+ ],
+ "ru": {
+  "title": "Записки из Мёртвого дома",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "I.0": "Введение",
+   "I.1": "Мёртвый дом",
+   "I.2": "Первые впечатления (I)",
+   "I.3": "Первые впечатления (II)",
+   "I.4": "Первые впечатления (III)",
+   "I.5": "Первый месяц (I)",
+   "I.6": "Первый месяц (II)",
+   "I.7": "Новые знакомства. Петров",
+   "I.8": "Решительные люди. Лучка",
+   "I.9": "Исай Фомич. Баня. Рассказ Баклушина",
+   "I.10": "Праздник Рождества Христова",
+   "I.11": "Представление",
+   "II.1": "Госпиталь",
+   "II.2": "Продолжение (I)",
+   "II.3": "Продолжение (II)",
+   "II.4": "Акулькин муж",
+   "II.5": "Летняя пора",
+   "II.6": "Каторжные животные",
+   "II.7": "Претензия",
+   "II.8": "Товарищи",
+   "II.9": "Побег",
+   "II.10": "Выход из каторги"
+  },
+  "note": "1860-1862. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст по русской Викитеке (Собрание сочинений в десяти томах, Москва, 1957, по последнему прижизненному изданию 1875 года), сверенный слово в слово с копией того же издания на az.lib.ru; копии совпадают, исправлены только явные ошибки распознавания и набора, всего четыре, и каждая восстанавливает слово или знак, ни одно настоящее слово не удалено. Авторские сноски к острожным словам даны в словаре, кроме примечания о наказаниях, которое стоит в начале главы III части второй. Главы отмечены номерами внутри части (часть первая: введение и I-XI; часть вторая: I-X). Английский перевод сделан для этого издания, абзац за абзацем; французские, латинские и польские фразы оставлены как написаны и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "«Записки из Мёртвого дома» (1860-1862) - рассказ Фёдора Достоевского о годах, проведённых им в омском остроге, от лица вымышленного героя, дворянина Александра Петровича Горянчикова, отбывшего десять лет за убийство жены. За палисадом в двух деревянных казармах живут двести пятьдесят человек: бритые, клеймёные, в кандалах; убийцы невзначай и по ремеслу, разбойники, бродяги, солдаты, поляки, татары, еврей-ювелир, юноша, убивший из любви, майор, который бьёт для потехи. Достоевский показывает, что делает с человеком каторга и чего она сделать не может: деньги, водка и майдан, рождественский пир и театр, баня, госпиталь с наказанными и умирающими, животные, рассказы по ночам, дружба арестанта Петрова, ненависть к дворянину и странная нежность. Книга о жестокости, юморе, человеческом разнообразии и, в конце, о свободе. Две части: введение, одиннадцать и десять глав; английский перевод, сделанный для этого издания, полный состав голосов и картина к каждой сцене. Тема для взрослых: телесные наказания, рассказы об убийствах, больница и смерть, насилие в тюрьме.",
+  "thumb_sub": "АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Достоевский #ЗапискиИзМёртвогоДома #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Записки из Мёртвого дома",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "слушать книгу",
+   "каторга"
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+[
+ {
+  "name": "s05_edge_flat",
+  "part": "2.XVI",
+  "para": 1,
+  "alt": "At the sunny edge of town Lichonin strides off along a dirt road from a small cottage where Lyuba stands by the fence.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.65,
+    0.8
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "The little flat on the edge",
+   "caption_ru": "Квартирка на окраине"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s05_chemistry",
+  "part": "2.XVII",
+  "para": 5,
+  "alt": "By a lamp on a table of flasks and bottles, a serious young man lectures while Lyuba watches, puzzled, from the other side.",
+  "focus": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.27,
+    0.9
+   ],
+   [
+    0.74,
+    0.9
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "Lessons in chemistry",
+   "caption_ru": "Уроки химии"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s05_weeping",
+  "part": "3.I",
+  "para": 1,
+  "alt": "In a small room lit by a lamp, Lyuba sits on a bed and weeps on Zhenka's shoulder.",
+  "focus": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.38,
+    0.8
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "fx": "flicker",
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "s05_vanka_hall",
+  "part": "3.III",
+  "para": 36,
+  "alt": "In the dance hall on a rainy evening, a little buffoon bows to two cadets while girls sit along the wall and the pianist waits.",
+  "focus": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.85
+   ],
+   [
+    0.2,
+    0.8
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "The dance hall, a rainy evening",
+   "caption_ru": "Зала в дождливый вечер"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s05_back_door",
+  "part": "3.III",
+  "para": 232,
+  "alt": "At night in the rain the doorman Simeon stands with a lantern at the lit back door; two men wait by a cart at the gate.",
+  "focus": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.85,
+    0.85
+   ]
+  ],
+  "fx": "rain",
+  "fig": {
+   "caption": "The back door at night",
+   "caption_ru": "Чёрный ход ночью"
+  },
+  "art_part": false
+ }
+]

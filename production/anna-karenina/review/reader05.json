@@ -1,0 +1,147 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.VIII",
+   "replace_groups_from_index": 8,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11,
+      12
+     ],
+     "en": [
+      9,
+      10,
+      11
+     ]
+    }
+   ],
+   "why": "Garnett's E9 contains the end of R10 plus the first half of R11 (the plan of the speech), E10 the quoted four points of R11 plus the start of R12, E11 the carriage sound from R12; paragraph boundaries cut across R11/R12, so R10-R12 must be one group with E9-E11 (R9/E8 is a clean pair)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.VI",
+   "ru_par": 25,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "— Она единственна! — сказала жена посланника.",
+   "en": "“She’s unique!” said the lady of the house.",
+   "note": "Speaker is the ambassador's wife, not the hostess (Betsy)."
+  },
+  {
+   "chapter": "2.VI",
+   "ru_par": 27,
+   "en_par": 27,
+   "kind": "mistranslation",
+   "ru": "всегда был одинаков",
+   "en": "was always unique",
+   "note": "RU: the effect was always the same; EN says unique."
+  },
+  {
+   "chapter": "2.VII",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "про индейскую жизнь",
+   "en": "about the life in India",
+   "note": "RU says Indian (native American) life, the missionary's subject; EN makes it India."
+  },
+  {
+   "chapter": "2.VII",
+   "ru_par": 33,
+   "en_par": 33,
+   "kind": "mistranslation",
+   "ru": "не понимают того, что благородно и неблагородно",
+   "en": "have no understanding of what’s not honorable",
+   "note": "RU: do not understand what is noble and ignoble; EN keeps only the negative half."
+  },
+  {
+   "chapter": "2.VII",
+   "ru_par": 46,
+   "en_par": 46,
+   "kind": "omission",
+   "ru": "и огонек замигал в ее глазах",
+   "en": "",
+   "note": "The flicker of a spark in her eyes is dropped."
+  },
+  {
+   "chapter": "2.XII",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "на самую Красную Горку, с вечера",
+   "en": "on the following Monday, in the evening",
+   "note": "Krasnaya Gorka is the Sunday after Easter; EN gives Monday."
+  },
+  {
+   "chapter": "2.XIII",
+   "ru_par": 8,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "Приказал снести на места",
+   "en": "I ordered them to be got ready",
+   "note": "RU: ordered them carried to their places."
+  },
+  {
+   "chapter": "2.XIII",
+   "ru_par": 14,
+   "en_par": 14,
+   "kind": "mistranslation",
+   "ru": "На шесть.",
+   "en": "About fifteen.",
+   "note": "Dessiatines converted to acres, so all figures differ (also R16: шесть/двадцать vs fifteen/forty-five; R44: триста/сто/сто пятьдесят vs eight hundred/three hundred/four hundred). Translator's unit conversion, not a text error."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.VII",
+   "old": "друзьями, сказала она словами",
+   "new": "друзьями, — сказала она словами",
+   "why": "missing dash before the author's words"
+  },
+  {
+   "chapter": "2.VIII",
+   "old": "в третьих, если нужно",
+   "new": "в-третьих, если нужно",
+   "why": "missing hyphen, like во-первых / в-четвертых"
+  },
+  {
+   "chapter": "2.IX",
+   "old": "Она чувствовала, себя",
+   "new": "Она чувствовала себя",
+   "why": "stray comma"
+  },
+  {
+   "chapter": "2.XIV",
+   "old": "как нынче — И твоя",
+   "new": "как нынче. — И твоя",
+   "why": "missing full stop before the dash"
+  },
+  {
+   "chapter": "2.XV",
+   "old": "вот-пред ним",
+   "new": "вот пред ним",
+   "why": "stray hyphen between words"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.XV",
+   "old": "the ear of the Great Bear",
+   "new": "the car of the Great Bear",
+   "why": "scan error; RU has колесница (the Plough/Wain), Garnett: car"
+  }
+ ],
+ "coverage": "I read all ten chapters (2.VI to 2.XV) in full, every machine group, RU against EN, paragraph by paragraph. Alignment is correct everywhere except 2.VIII groups 8 (merged R10-R12 / E9-E11); other many-to-one groups (2.VIII g4, 2.IX g3, 2.X g0, 2.XI none, 2.XIII g31, g44, g65, 2.XIV g3, 2.XV g4, g17, g30) are fine. 2.X: the two dotted RU lines R1/R2 sit in the single group with E0. I listed only substantive differences; I did not list localisations of money (rubles/pounds, 2.VI), minor word choices, or small softenings. Reading was by eye, so small omissions inside long paragraphs (2.VIII, 2.XII, 2.XIII) may have been missed; no network or source comparison, so ru/en typo fixes are only those visible in the text, and the en_fix on 'ear/car' relies on the RU word колесница."
+}

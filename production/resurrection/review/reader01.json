@@ -1,0 +1,1155 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.I",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 11,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4,
+      5
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      7,
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      11,
+      12
+     ],
+     "en": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "ru": [
+      13,
+      14
+     ],
+     "en": [
+      15,
+      16
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      16,
+      17
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      18,
+      19
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      20
+     ]
+    }
+   ],
+   "why": "Machine groups from 4 on are shifted: Maude's E4+E5 are the whole RU nature paragraph R4; E6 is R5; the warder's question/jailer call (R6-R8) are E7-E8; the description of Maslova R12 runs through E11-E14 (E11 begins with R11); the old woman's advice R13-R14 is E15-E16, R15 is E17, R16-R17 is E18, R18-R19 is E19, R20-R21 is E20."
+  },
+  {
+   "chapter": "1.II",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "en": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      11,
+      12,
+      13
+     ],
+     "en": [
+      10,
+      11
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": []
+    }
+   ],
+   "why": "Maude's E6/E7/E8 cut across RU paragraph borders (E7 holds the end of R8 and the start of R9; E8 the rest of R9). R10 is E9. R11-R13 are E10-E11 (E11 is the end of R13). R14 (the brothel routine) is omitted in English."
+  },
+  {
+   "chapter": "1.III",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 10,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1,
+      2
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      2,
+      3
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      11,
+      12
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      18,
+      19
+     ],
+     "en": [
+      18,
+      19
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      21,
+      22
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      23
+     ]
+    },
+    {
+     "ru": [
+      23,
+      24,
+      25
+     ],
+     "en": [
+      24
+     ]
+    }
+   ],
+   "why": "Maude merged R1-R2 differently and moved the greeting dialogue: E2 is the first half of R3, E3 mixes the end of R3 with R4; then R5-R10 are E4-E9 in order (machine had R5-R7 paired with E9-E11 and R8-R10 with the letter text). The letter R12 is E11+E12; R13-R16 are E13-E16; R17 is E17; R18-R19 are E18-E19; R21 is E21-E22; R22 is E23; R23-R25 are E24."
+  },
+  {
+   "chapter": "1.IV",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1,
+      2
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      9,
+      10
+     ]
+    }
+   ],
+   "why": "E0 ends with the first half of R2 (finding the summons); E1 is the rest of R2. R8-R9 are one English paragraph E7; R10 is E8; R11 splits into E9 (for) and E10 (against)."
+  },
+  {
+   "chapter": "1.V",
+   "replace_groups_from_index": 12,
+   "replace_groups_to_index": 13,
+   "new_groups": [
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      16,
+      17
+     ],
+     "en": [
+      18
+     ]
+    }
+   ],
+   "why": "Machine paired R13-R14 with E15 only; E16 is R14, E17 is R15, E18 is R16+R17."
+  },
+  {
+   "chapter": "1.VI",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      1
+     ]
+    }
+   ],
+   "why": "E0 ends with the dumb-bell exercise (R1); E1 starts with the quotation R2 and holds the 'I beg your pardon' (R3)."
+  },
+  {
+   "chapter": "1.VII",
+   "replace_groups_from_index": 17,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      17,
+      18
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20,
+      21
+     ],
+     "en": [
+      19
+     ]
+    }
+   ],
+   "why": "E17+E18 are the room description R18; E19 is R19-R21 (usher, 'The Court is coming', the judges)."
+  },
+  {
+   "chapter": "1.VIII",
+   "replace_groups_from_index": 4,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      5,
+      6
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      10,
+      11
+     ]
+    }
+   ],
+   "why": "R4 is E5+E6; R5 is E7; R6 is E8; E9 contains R7, R9, R10 (R8, the priest's biography, is omitted by Maude); R11 is E10+E11."
+  },
+  {
+   "chapter": "1.IX",
+   "replace_groups_from_index": 56,
+   "replace_groups_to_index": 56,
+   "new_groups": [
+    {
+     "ru": [
+      59,
+      60
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      61,
+      62
+     ],
+     "en": [
+      60,
+      61
+     ]
+    }
+   ],
+   "why": "R59-R60 ('В заведении была' / 'В каком заведении?') are omitted in English; E60 starts at R61."
+  },
+  {
+   "chapter": "1.X",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "en": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": []
+    }
+   ],
+   "why": "Maude merged the end of the indictment narrative: E1 contains R2, R3 and the first sentence of R4, E2-E5 are the numbered points of R4, E6 is point 5 plus R5. R6 is E7-E8; R7 is E9-E11. R8 omitted; R9 is E12; R10+R11 are E13; R12 (end of reading, Nekhludoff's horror) is not in the English chapter."
+  },
+  {
+   "chapter": "1.XII",
+   "replace_groups_from_index": 4,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4,
+      5
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6,
+      7
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11,
+      12
+     ],
+     "en": [
+      10
+     ]
+    }
+   ],
+   "why": "R4 is E4 (day) + E5 (nights); E6 holds R5 and most of R6, E7 starts with the end of R6 (Ascension visit) and holds R7; R8 is E8; R9 is E9; R10-R12 are E10."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.II",
+   "ru_par": 14,
+   "en_par": 11,
+   "kind": "omission",
+   "ru": "Утром и днем тяжелый сон после оргии ночи. В третьем, четвертом часу усталое вставанье…",
+   "en": "",
+   "note": "The whole paragraph describing the daily routine of the brothel and the weekly medical inspection (R14) is absent from the English; E11 ends with R13."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 13,
+   "en_par": 10,
+   "kind": "softened",
+   "ru": "или унизительное положение прислуги… или обеспеченное, спокойное, узаконенное положение и явное… постоянное прелюбодеяние",
+   "en": "Katusha had the choice before her of either going into service or accepting this offer",
+   "note": "The two-sided choice (servant harassed by men vs. legalised, paid, open prostitution) is reduced to a neutral sentence."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 13,
+   "en_par": 10,
+   "kind": "omission",
+   "ru": "Сыщица сделала угощение для тетки и, напоив Маслову, предложила ей",
+   "en": "Just at this time a woman came along who offered",
+   "note": "Treating the aunt and making Maslova drunk before the offer is omitted."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 10,
+   "en_par": 9,
+   "kind": "softened",
+   "ru": "она может жить так, только получив желтый билет и подчинившись осмотру",
+   "en": "she would have to get a license",
+   "note": "The yellow ticket and the medical inspection are reduced to 'a license'."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 15,
+   "en_par": 12,
+   "kind": "mistranslation",
+   "ru": "после шести месяцев пребывания в тюрьме",
+   "en": "after more than three months of confinement",
+   "note": "Six months in the Russian, 'more than three' in English; also 'на восьмом году после первого падения' is omitted."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 3,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "Выбрав из десятка галстуков и брошек те, какие первые попались под руку, — когда-то это было ново и забавно, теперь было совершенно все равно",
+   "en": "Nekhludoff dressed leisurely, and went into the dining-room",
+   "note": "The detail of choosing ties indifferently (once novel, now all the same) is dropped."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 18,
+   "en_par": 18,
+   "kind": "addition",
+   "ru": "Женщина эта была жена предводителя того уезда",
+   "en": "the unprincipled wife of the marechal de noblesse",
+   "note": "'unprincipled' is Maude's addition."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 20,
+   "en_par": 20,
+   "kind": "omission",
+   "ru": "боролся против наступившей при Александре III реакции",
+   "en": "was quite engrossed in this fight",
+   "note": "The mention of the reaction under Alexander III is missing (political)."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 22,
+   "en_par": 23,
+   "kind": "addition",
+   "ru": "был восторженным последователем Герберта Спенсера",
+   "en": "Nekhludoff had been an enthusiastic admirer of Henry George and Herbert Spencer",
+   "note": "Henry George is added in this sentence; in the Russian he is named only later (R23)."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 24,
+   "en_par": 24,
+   "kind": "omission",
+   "ru": "И от этого письмо управляющего было неприятно ему.",
+   "en": "",
+   "note": "The closing sentence of the section is not translated."
+  },
+  {
+   "chapter": "1.IV",
+   "ru_par": 9,
+   "en_par": 7,
+   "kind": "addition",
+   "ru": "",
+   "en": "The isvostchik knew that Nekhludoff visited at the Korchagins, and called there on the chance of being engaged by him.",
+   "note": "Explanatory sentence not in the Russian."
+  },
+  {
+   "chapter": "1.IV",
+   "ru_par": 11,
+   "en_par": 9,
+   "kind": "softened",
+   "ru": "устраняя неправильность половой жизни, давала возможность нравственной жизни",
+   "en": "it made a moral life possible",
+   "note": "The reference to the irregularity of sexual life is dropped."
+  },
+  {
+   "chapter": "1.V",
+   "ru_par": 7,
+   "en_par": 6,
+   "kind": "addition",
+   "ru": "",
+   "en": "Meanwhile some of the Criminal Court jurymen who were late had hurriedly passed into a separate room.",
+   "note": "Sentence not in the Russian."
+  },
+  {
+   "chapter": "1.V",
+   "ru_par": 3,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "Есть гражданское отделение, есть судебная палата.",
+   "en": "There is the Civil Court and the Criminal Court.",
+   "note": "'Судебная палата' (court of appeal) is rendered 'Criminal Court'."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "что она будет в городе между тремя и шестью часами",
+   "en": "between five and six p.m.",
+   "note": "Three to six in the Russian."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 22,
+   "en_par": 18,
+   "kind": "softened",
+   "ru": "они провожали товарища, много пили и играли до двух часов, а потом поехали к женщинам в тот самый дом, в котором шесть месяцев тому назад еще была Маслова",
+   "en": "He had spent the night in a hotel playing cards with a friend who was giving a farewell party. Up to five in the morning they played and drank",
+   "note": "The visit to the brothel (the very house where Maslova had been) is removed, and the hour changed from two to five."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 22,
+   "en_par": 19,
+   "kind": "omission",
+   "ru": "как все служащие в России немцы, особенно предан православию",
+   "en": "Breve was a Conservative",
+   "note": "Breve's particular devotion to Orthodoxy is omitted."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 29,
+   "en_par": 30,
+   "kind": "omission",
+   "ru": "делец, давший ему десять тысяч рублей",
+   "en": "",
+   "note": "The advocate's fee of 10,000 roubles (mentioned again in 1.VIII) is omitted."
+  },
+  {
+   "chapter": "1.VII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "",
+   "en": "which made him resemble a turkey",
+   "note": "Not in the Russian."
+  },
+  {
+   "chapter": "1.VII",
+   "ru_par": 18,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "портрет во весь рост генерала в мундире и ленте",
+   "en": "a full-length… portrait of the Emperor in uniform and ribbon",
+   "note": "General in the Russian, Emperor in English (possibly another edition)."
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_par": 4,
+   "en_par": 6,
+   "kind": "addition",
+   "ru": "",
+   "en": "Nekhludoff was among the jurymen thus drawn.",
+   "note": "Sentence not in the Russian."
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_par": 4,
+   "en_par": 6,
+   "kind": "omission",
+   "ru": "с жестами фокусника, обнажив сильно поросшие волосами руки",
+   "en": "",
+   "note": "Conjuror's gestures and hairy arms are omitted."
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_par": 5,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "с опухшим желто-бледным лицом",
+   "en": "his puffy, red face",
+   "note": "Yellow-pale in the Russian."
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_par": 8,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "Священник этот священствовал сорок шесть лет… труд его в суде, состоящий в том, чтобы приводить людей к присяге над Евангелием, в котором прямо запрещена присяга, был труд нехороший… за одно только дело старушки… он получил десять тысяч рублей",
+   "en": "",
+   "note": "The whole paragraph on the priest, including Tolstoy's point that the Gospel forbids oaths, is omitted (religious criticism cut)."
+  },
+  {
+   "chapter": "1.IX",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "Тридцать четвертый",
+   "en": "Thirty-three",
+   "note": "34 in the Russian (the indictment says 33)."
+  },
+  {
+   "chapter": "1.IX",
+   "ru_par": 32,
+   "en_par": 33,
+   "kind": "omission",
+   "ru": "женолюбивый председатель",
+   "en": "turning abruptly to the third prisoner",
+   "note": "The characterisation of the president as a lover of women is dropped."
+  },
+  {
+   "chapter": "1.IX",
+   "ru_par": 59,
+   "en_par": 60,
+   "kind": "omission",
+   "ru": "— В заведении была, — сказала она. — В каком заведении? — строго спросил член в очках.",
+   "en": "",
+   "note": "Maslova's answer that she was 'in an establishment' and the member's question are omitted; E60 begins with 'You know yourself'."
+  },
+  {
+   "chapter": "1.IX",
+   "ru_par": 68,
+   "en_par": 67,
+   "kind": "addition",
+   "ru": "",
+   "en": "Her face was calm again.",
+   "note": "Not in the Russian."
+  },
+  {
+   "chapter": "1.IX",
+   "ru_par": 72,
+   "en_par": 73,
+   "kind": "mistranslation",
+   "ru": "снимая pince-nez",
+   "en": "without removing his pince-nez",
+   "note": "Opposite meaning."
+  },
+  {
+   "chapter": "1.X",
+   "ru_par": 4,
+   "en_par": 3,
+   "kind": "softened",
+   "ru": "Смельков провел с проституткой Любкой (Екатериной Масловой) в доме терпимости и в гостинице",
+   "en": "spent with Lubka (alias Katerina Maslova) at her home",
+   "note": "'Prostitute' and 'brothel' replaced by 'at her home'."
+  },
+  {
+   "chapter": "1.X",
+   "ru_par": 8,
+   "en_par": 12,
+   "kind": "omission",
+   "ru": "Затем следовало в обвинительном акте описание очных ставок, показания свидетелей, мнение экспертов и т. д.",
+   "en": "",
+   "note": "Omitted."
+  },
+  {
+   "chapter": "1.X",
+   "ru_par": 11,
+   "en_par": 13,
+   "kind": "omission",
+   "ru": "Посему и на основании статьи 201 Устава уголовного судопроизводства… подлежат суду окружного суда с участием присяжных заседателей",
+   "en": "",
+   "note": "Closing formula of the indictment omitted."
+  },
+  {
+   "chapter": "1.X",
+   "ru_par": 11,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "1453 статьи",
+   "en": "clause 1,455",
+   "note": "Article number differs (possibly another edition)."
+  },
+  {
+   "chapter": "1.X",
+   "ru_par": 12,
+   "en_par": 13,
+   "kind": "omission",
+   "ru": "Так закончил свое чтение… Один Нехлюдов не испытывал этого чувства: он весь был поглощен ужасом",
+   "en": "",
+   "note": "The last paragraph of the chapter (relief of the court, Nekhludoff's horror) is not in the English at all."
+  },
+  {
+   "chapter": "1.XI",
+   "ru_par": 48,
+   "en_par": 46,
+   "kind": "omission",
+   "ru": "Я не хотела выходить, но мадам велела… Хозяйка ему не поверила.",
+   "en": "",
+   "note": "Maslova's being forced by the madam and the madam's distrust of Smelkoff are omitted; also 'отдала хозяйке деньги'."
+  },
+  {
+   "chapter": "1.XI",
+   "ru_par": 78,
+   "en_par": 73,
+   "kind": "softened",
+   "ru": "Зашла оправиться",
+   "en": "I went in to rest a bit",
+   "note": "'Оправиться' (relieve herself / tidy up) turned into 'rest'."
+  },
+  {
+   "chapter": "1.XII",
+   "ru_par": 21,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "с которой вместе жила Катюша",
+   "en": "where Katusha used to work",
+   "note": "Katusha lived with Matrena Pavlovna."
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_par": 3,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "то родные его боялись за его здоровье",
+   "en": "his friends prayed for his health",
+   "note": "Relatives feared for his health."
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_par": 1,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "можно было отказаться от имения отца и отдать его крестьянам",
+   "en": "",
+   "note": "The clause about giving the father's estate to the peasants is missing."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.III",
+   "old": "«Social statics» 4 о том",
+   "new": "«Social statics» о том",
+   "why": "stray footnote number from the source"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.II",
+   "old": "by a life of case.",
+   "new": "by a life of ease.",
+   "why": "scan error"
+  },
+  {
+   "chapter": "1.III",
+   "old": "votre convert vous attendra",
+   "new": "votre couvert vous attendra",
+   "why": "scan error (French couvert; RU text has couvert)"
+  },
+  {
+   "chapter": "1.III",
+   "old": "The marechal do noblesse",
+   "new": "The marechal de noblesse",
+   "why": "scan error (de, as in E18)"
+  },
+  {
+   "chapter": "1.XII",
+   "old": "stinging his bands",
+   "new": "stinging his hands",
+   "why": "scan error"
+  }
+ ],
+ "coverage": "Read every machine group of 1.I-1.XIII, RU against EN in full (about 290 KB). Alignment verified by script. Differences: found by reading, not by software, so subtle small omissions may be missed; list is substantive only. RU: checked cmp_lib_diffs (all other differences are edition variants or lib.ru OCR) and ran regex scans for doubled words, mixed alphabets, missing spaces; found only the footnote digit. EN: manual reading plus regex scans. Chapters 1.XI and 1.XIII needed no alignment changes; 1.I epigraphs not reported."
+}

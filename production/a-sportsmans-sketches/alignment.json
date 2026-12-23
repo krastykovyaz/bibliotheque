@@ -1,0 +1,40 @@
+{
+ "note": "Paragraph n of translation_en.json is paragraph n of source_clean.json in every story ('§' rows are section marks copied unchanged). Garnett's own paragraphing differs from the Russian: her sentences were assigned to the Russian paragraphs by a sentence aligner and checked by second readers (boundary moves only; empty string = Garnett has no English for that paragraph). 'empty' lists the Russian paragraphs (numbered 1.. without section marks) with no English.",
+ "stories": {
+  "I": [],
+  "II": [],
+  "III": [],
+  "IV": [],
+  "V": [],
+  "VI": [],
+  "VII": [],
+  "VIII": [],
+  "IX": [],
+  "X": [
+   97
+  ],
+  "XI": [
+   17,
+   18
+  ],
+  "XII": [],
+  "XIII": [],
+  "XIV": [
+   32
+  ],
+  "XV": [],
+  "XVI": [],
+  "XVII": [],
+  "XVIII": [],
+  "XIX": [],
+  "XX": [],
+  "XXI": [],
+  "XXII": [
+   83,
+   86
+  ],
+  "XXIII": [],
+  "XXIV": [],
+  "XXV": []
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "7.X",
+   "old": "счастье крута выражений",
+   "new": "счастье круга выражений",
+   "why": "'крута' is a scan error (non-agreeing form); lib.ru and sense give 'круга выражений'"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "200 entries for part 7 reviewed. Counted by hand: (a) 1 (7.X 'крута' -> 'круга'), (b) about 46 lib.ru OCR errors (split words like 'от это го', 'пе реглянувшись', Latin/digit lookalikes 'cпросила', '6лизкий', Cyrillic э in 'религиоэную'/'привеэи', 'жалосгь', 'алой', 'степап', plus lib.ru French words with lost accents or apostrophes: 'je nai', 'cest'), (c) about 153 real edition variants (word choice, endings, word order, ь/и spelling, чтоб/чтобы, ё-like). Borderline left unchanged as variants: 'признака/призрака основания' (7.XXIV), 'состроенный/построенный', 'стклянку/склянку', 'безнаградная/безнадежная', 'гляда', 'мороженика', 'подлог/подлый донос' (7.III). Counts are approximate for French-accent and stray-space entries. No other plain Wikisource errors found.",
+ "variants": {
+  "kinds_count": {
+   "a": 1,
+   "b": 46,
+   "c": 153
+  },
+  "examples": [
+   "пьесу/пиесу",
+   "с которою/с которой",
+   "покурить: мытищенские/мытищинские",
+   "дожидался/дожида лся (b)",
+   "министров/министерств",
+   "пошла/прошла",
+   "безнаградная/безнадежная",
+   "чтоб/чтобы, от того/оттого"
+  ],
+  "passages": [
+   "7.XIII: Wikisource has extra 'Хоть и нет виновника, то нельзя ли просто помочь ей, избавить ее, но и этого нельзя было, не нужно было.' missing in lib.ru",
+   "7.XXV: Wikisource has 'Все равно как на войне не спрашиваешь, жалко или не жалко.' missing in lib.ru",
+   "7.XXVI: Wikisource has repeated 'что-то страшное делает над ней' missing in lib.ru"
+  ]
+ }
+}

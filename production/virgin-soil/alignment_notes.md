@@ -1,0 +1,277 @@
+# Virgin Soil: alignment, source fixes and differences
+
+## Sources
+- Russian: ru.wikisource.org «Новь (Тургенев)», chapters 1-38 (text from az.lib.ru, licence PD-old-70), compared word for word with az.lib.ru (text_0300-1) and azbyka.ru/fiction/nov (modernised spelling, itself an independent typesetting with its own scan errors). Wikisource and az.lib.ru are the same text lineage, so only azbyka.ru is a partly independent check; no printed edition was consulted.
+- English: R. S. Townsend, Everyman's Library 1911, Project Gutenberg #2466 (translator named in the file; year 1911 from catalogues). Left out: Ernest Rhys's introduction, the list of Turgenev's translations, the epigraph (kept in book.json). Translator's bracketed notes (4) kept in the English.
+
+## Source fixes (Russian): 52, list in source_fixes.json [chapter, paragraph index (0-based), before, after]
+French phrases with wrong accents (ế ề ấ ệ) corrected to normal French, three stray commas (III.10, XXV.102, XXVIII.62), a capital letter (XXVIII.0), a hyphen for a dash (XXXVI.82), a broken ellipsis (XXXI.9), a missing comma and space (IX.15), «индивидуум» -> «индивидуй» (II.65: az.lib.ru and azbyka.ru read so; XXXIII.7 has the same word), double space. Not touched (doubtful, listed by the readers in review/differences_all.json under uncertain): other punctuation glitches, «высоко-образованного», «Спасибо-недорого», «Фимушка» (az.lib.ru reads «Фомушка» in XIX).
+
+## Alignment
+Same number of paragraphs in every chapter of source_clean.json and translation_en.json. Townsend's paragraphing differs from the Russian in many places: his sentences were cut and moved to follow the Russian boundaries by an automatic sentence aligner (tools/salign.py, assign.py), then twelve second-reader subagents corrected every chapter (review/out/g01..g12.json), moving text only; a script checked that the English text of every chapter is identical to Townsend's (apart from 25 scan fixes in review/differences_all.json en_fixes). 23 English paragraphs are empty where Townsend did not translate a Russian paragraph or merged it into a neighbour (listed below). alignment.json gives, per chapter, the groups of Russian paragraphs against the original Townsend paragraphs (indexes in raw/en_paras.json).
+
+## Differences found by the second readers (258): full list with quotations in review/differences_all.json
+
+### mistranslation (130)
+- I.6: Russian says the room is low (low-ceilinged), not narrow.
+- II.43: Russian: I can give it myself; English: I could get it.
+- IV.4: Russian: 'that is just our trouble'; English says 'mistaken'.
+- IV.14: Russian: spread his arms; English: folded.
+- IV.15: Paklin is quoting clichés of fashionable novels; Townsend turns the second quote into Nejdanov's own reply and interrupts Paklin's speech.
+- IV.28: Russian: the governess of the general's daughters; English makes the mother a governess's daughter.
+- IV.28: Free and changed: Russian says he was ashamed of his timidity and chastity as of a shameful vice.
+- IV.53: In the Russian it is Nejdanov who sits before the bureau (the participle goes with 'он'); English gives the seat to Sipiagin.
+- V.0: Russian: agronomist and 'dentist' (jocular: one who knocks out teeth); English turns it into landowner with a paraphrase.
+- V.19: Russian: partly through the nose, partly sugary.
+- V.19: Russian: small eyes; English: large (and later 'soft eyes' for 'нежные глазки').
+- V.19: Russian: thin, concave (snub) nose.
+- V.22: Russian: narrowed her eyes slightly; no grimace.
+- VI.9: Russian: looked sullen, scowling.
+- VI.29: Russian: hungry scribblers (hack writers).
+- VI.54: Russian: clipped firs (spruces); English yews (and 'chipped' for 'clipped').
+- VI.57: Russian: she looked especially brightly and tenderly at her husband.
+- VII.0: Russian: weeping birches.
+- VII.4: Russian: not going as well as it should.
+- VII.27: Russian: many night moths poured in, circling and jostling; English has a single moth.
+- VIII.0: Russian: the mist still smoked here and there in the shady bends of the shores.
+- VIII.8: Russian: given his ribbon and dignity it made a pleasant impression; not 'in spite of'.
+- VIII.8: Russian: 'Of course I know it!'.
+- VIII.11: Russian: well-off relative, not old.
+- VIII.13: Russian: all faces very decorous/respectable.
+- VIII.14: Russian: a man transformed/reformed (ironic).
+- VIII.15: Russian: she is dislocated (warped) just as I am.
+- IX.15: Townsend replaces Turgenev's two nonsense/animal words (strofokamil = ostrich, pifik = ape) with 'babugnia' and 'pithecus'; the poet Хемницер becomes 'Himnitz'.
+- IX.15: Russian: sunken belly.
+- IX.24: 'Issue' does not render 'выходка' (outburst, sally).
+- X.31: 'Bridge' has no basis in the Russian: the carriage reaches the paved town streets.
+- X.31: Plural churches reduced to one; 'трактирные заведения' (taverns/eating houses) rendered 'shops'.
+- X.34: 'Частный дом' is the police-district house; 'гостиный двор' is the merchants' arcade, not a hotel. Also 'башня' is a single tower.
+- X.35: Russian: in the (cadet) corps, not in his regiment.
+- X.35: Russian says he was a mediocre farmer; the English softens it to 'fairly well'.
+- X.35: The Russian says he never saw his father until the father's death (i.e. never again); 'just before' is added.
+- XI.1: Russian: biting his moustache.
+- XI.1: 'Former attempts' is not in the Russian, which speaks of the harm of haste in general.
+- XI.6: Seminary students (семинаристы) rendered as 'public-school boys'.
+- XI.20: 'На юру' means on an exposed open spot; 'in a hollow' is the opposite.
+- XI.26: Mukhoyar is a half-silk or cotton-and-silk cloth, not linen.
+- XI.26: Russian: curled up on a small chest.
+- XI.27: Kilka are sprats; okroshka is a cold kvass soup, not hash.
+- XI.27: Russian: mustard, not pepper.
+- XI.27: Russian: the third horse had been shod (shoeing hurt it) and went lame; the English nearly agrees but 'newly' and the causal link are weaker.
+- XI.31: Mukhoyar (the cloth) is turned into 'mustiness'.
+- XI.31: Russian: 'a servant of servants' (a quotation), not 'model servant'.
+- XII.5: In Russian the Little Russian woman is the mother; in English 'She' after 'general' reads as Valentina (or the general).
+- XII.6: 'Жутко' is 'eerie, a little scary', not 'pathetic'.
+- XIII.16: Russian: he was exiled, later returned (see par 47) and then died; Townsend says he died in Siberia.
+- XIII.47: "заискивать" is currying favour; "trying to work" has no Russian counterpart.
+- XIII.56: "обремизить" means to make the partner lose a trick (take a remise); sense reversed.
+- XIV.1: Russian: could not work (he sobs "Не могу"); "would not" changes the sense.
+- XIV.8: "публицисты" are journalists/writers, not publishers.
+- XV.37: Russian: family, sisterly, womanly love; "mother" is not in the Russian.
+- XV.49: "плечо" is shoulder, not breast.
+- XVI.0: She addressed him with the familiar "ты" (thou), not "dear".
+- XVI.21: The speaker is Markelov in the Russian.
+- XVI.28: дьячок is a parish clerk/sexton; the sisters' husbands are "попы и дьяконы" (priests and deacons); "deacon" blurs the difference.
+- XVI.35: Russian: guileless but not unconscious; the English sense is different.
+- XVII.0: Key word of the novel: «почву» is soil (Virgin Soil); English loses it.
+- XVII.3: Long-skirted coat, not a dressing-gown.
+- XVII.7: Jug-snouted face rendered as long neck; 'like a bird' is added.
+- XVIII.7: Салопницы are women in loose cloaks (shawl-wearers), not beggars.
+- XVIII.21: Where people had lived (human dwelling), not handiwork.
+- XIX.0: Hazel-grouse, not woodcocks.
+- XIX.0: Front garden (palisade), not hedge.
+- XIX.0: The dwarf-woman Pufka; 'dwarf' appears only later in the English.
+- XIX.1: Small of the back, not stomach.
+- XIX.6: Cowberry water, not wine (same error in par 9).
+- XIX.9: Water, not wine.
+- XIX.28: Treasured, secret drawer; 'bible box' is not in the Russian.
+- XIX.59: The Russian answer 'for spite' is rendered by repeating the question.
+- XIX.61: Fimishka (she) repeats it, not 'he'.
+- XIX.69: Cockroach, not beetle.
+- XXI.17: The coachman checks the horse with 'whoa'; he does not loosen it. Also 'she' for the horse.
+- XXI.23: 'Understand what they want' became 'achieve what she may desire'.
+- XXI.28: Russian: a whiff of smoke drifted over (smell); not seen from a chimney.
+- XXI.60: Ракита is the osier/willow, not laburnum.
+- XXI.61: 'Estate' (имение) rendered as 'village'.
+- XXII.30: Answer to 'wait for what?': 'for the final instructions', not 'those were the last instructions'.
+- XXII.45: Семинаристы are seminary students, not schoolboys.
+- XXII.46: 'In detail' became 'accurately'.
+- XXII.59: 'Impetuously, quickly', not 'with difficulty'.
+- XXIII.0: Chained sheepdogs rendered as house-dogs.
+- XXIII.6: Livery colour is white-and-pea (yellowish-grey), not pale green.
+- XXIII.65: Tucked-up cassock, not woven.
+- XXIII.78: Russian asks for steadiness or staying power, not technical training.
+- XXIII.78: Russian says the merchant is just as much a leech, not worse.
+- XXIII.96: Russian: looking upward for someone, as if for help from above.
+- XXIV.30: Should be concern for the people, not on their part.
+- XXIV.36: Predator and robbing are softened and paraphrased.
+- XXIV.43: 'Отдохнул' means rested, not sighed.
+- XXV.4: Drill term: the toe-point of the marching step, not a sock.
+- XXV.14: Unhurriedly, not hastily.
+- XXV.21: Russian is 'Well then, God speed'; the English changes the sense.
+- XXV.45: Different proverb: the apple falls near the tree, i.e. like father like daughter.
+- XXV.11: A bath cabinet or tub closet, not a bathroom.
+- XXVI.58: Russian: the feeling Mariana feels towards Valentina is left unnamed because it is too obvious; English loses the point about her feeling.
+- XXVII.69: Russian says he did NOT wonder at her interest (it was new to Mariana, he had seen hundreds of such Tatianas); English reverses it.
+- XXIX.31: Proverb means an agreement (clear terms) is better than money; "good counsel" changes the point (Solomin sets terms for Nejdanov).
+- XXIX.60: Russian: Lukeria is slow to understand and is shy of/avoids you.
+- XXIX.101: "Вальяжно" (with a grand, leisurely air) is rendered "sticking"; sense differs slightly.
+- XXX.4: Russian: nothing sillier than this whole going-to-the-people business; Townsend makes "the people" stupid.
+- XXX.4: "Slavophile" is lost.
+- XXX.7: Garbled: Russian means "even if uneducated/dark".
+- XXX.10: Russian: his character is so firm that not a needle gets through; so he is right.
+- XXX.14: Russian: we have outstripped them, not equalled.
+- XXX.40: медленно = slowly.
+- XXX.41: Russian: let him sniff the air a little, and only a little; the return-soon idea is not there.
+- XXX.54: Statement (Pavel was to drive Nejdanov) turned into a question.
+- XXX.62: Russian: does not hide behind others.
+- XXXI.52: уходят = escape/walk away, not "come back".
+- XXXI.74: Subject changed: Russian "she" (Mariana), English "he".
+- XXXII.1: Russian: open granary; English: closed doors.
+- XXXII.2: Proverb means a dry spoon scratches the mouth, i.e. you need a drink first; English changes the sense.
+- XXXIII.7: Paklin states it; English turns it into a question.
+- XXXIII.28: Idiom: to hurry ahead and secure himself a favour; English reads as fleeing.
+- XXXIII.57: Russian: why so; English: why not. Paragraph was empty in draft, now filled.
+- XXXIV.66: Russian says the prince saw it and did buy one; English makes it hypothetical.
+- XXXV.27: Russian says an official/functionary of the secret police; 'landowner' is wrong.
+- XXXV.59: Countess rendered as princess.
+- XXXVIII.6: 'low voice' rendered as 'softly'
+- XXXVIII.9: Meaning shifted: kind of you to stop being secretive with me
+- XXXVIII.22: 'romantic' rendered as 'idealist'
+- XXXVIII.24: Russian: his things were sealed and there were no papers; English says they searched everything
+- XXXVIII.36: 'attentive and compassionate look' becomes 'sad reproachful eyes'
+- XXXVIII.39: Russian joke about bream with porridge given a voice replaced by a different remark
+- XXXVIII.50: 'at the frontier' rendered as 'abroad'
+- XXXVIII.56: 'Slavophiles' is rendered as 'fanatics'
+### name (26)
+- I.67: Russian: she came to St. Petersburg; Townsend has Moscow. Also 'полтора года' (a year and a half) became 'about two years'.
+- I.70: Number changed: 1500 vs 500.
+- II.66: Speaker changed: in the Russian it is Ostrodumov who remarks.
+- III.15: Age changed: nine vs eight.
+- VIII.4: Village name changed (Аржаное).
+- X.31: A desyatina is about 2.7 acres, so the figure is not equivalent.
+- XIV.11: Russian gives the title as count (граф).
+- XVI.4: Falyeva is a feminine form; the Russian owner is Фалеев (male); same in par 7.
+- XVII.0: Russian: eleven districts (уезды), eight factories; English says provinces and seven.
+- XVII.0: Age 22 in Russian, 24 in English.
+- XVII.0: Sverlitsky is rendered Sverlitskov; order also changed.
+- XIX.0: Samuel in Russian, Samson in English.
+- XIX.6: Eight in Russian, seven in English.
+- XIX.28: Russian has Laurent (Лорран), not Lorraine.
+- XX.59: A verst is not a mile (about two-thirds); Townsend's usual simplification.
+- XXI.46: A chetvert is rendered 'eight bushels' (approximation); Russian also says he gets back a whole chetvert of good rye.
+- XXI.49: 'Brother' (twice) replaced by the name Alexai.
+- XXII.1: 'A hundred' became 'some hundreds'.
+- XXII.18: Mariana says 'friend'; she only proposes calling him Alexai later in this chapter (par 53).
+- XXVII.11: Russian: letter left for Mr. Sipiagin (Boris Andreich), not Madame.
+- XXVIII.94: Number: 137 in Russian, 130 in the English (possibly a scan loss of "-seven" but the text reads as above).
+- XXXII.1: Townsend omits the village name Babyi Klyuchi.
+- XXXIV.0: Arzhanoye is a village; English makes it a house.
+- XXXV.66: Russian text here has Фадеева, elsewhere Фалеева; Townsend uses one form (Falyaeva) throughout.
+- XXXVIII.28: Arkhip is a first name (a character); Townsend took it as 'Archbishop'
+- XXXVIII.56: name changed (Khavronya Pryshchova)
+### other (22)
+- I.66: Comparison reversed or blurred: Russian says 'a little bigger than you'.
+- III.13: Townsend merges three short lines into one speaker's speech; the line 'Неглупый небось малый, а?' has no separate English, 'A rather clever chap' stands for the 'very clever' line.
+- VII.4: Russian: climbed with her boots on a low Turkish couch.
+- VII.28: Russian repeats the court titles (kammerherr, kammer-junker); English substitutes the name.
+- VIII.15: Russian: proud/touchy self-esteem.
+- IX.15: Free expansion of Kollomietzev's sarcastic remark.
+- X.15: Free but acceptable.
+- XII.0: The Russian text has a broken sentence here (see uncertain); English completes it.
+- XII.1: Townsend's verse is a free rendering, not a close translation: the lines 'Перейду я в мир иной' and 'Не смутив напрасным стоном' have no match, and 'Muted string or muffled drum' is added.
+- XIV.0: Church Slavonic phrase ("dark is the water in the clouds") rendered freely.
+- XVI.12: The spoken "Прошу!" is folded into the narration at the end of par 11; EN of par 12 left empty.
+- XVIII.1: Form of address changed (Aleksis, friend).
+- XX.23: 'Ate zakuski heartily first'; 'salt fish' is Townsend's own specification.
+- XXI.37: Loose paraphrase: 'my hands are set the wrong way; I am meant to do other things'.
+- XXIII.65: Idiom means to put him down or humiliate him; English is much weaker.
+- XXIII.80: Shops that trade by barter or goods in kind; 'grocers'' is a loose rendering.
+- XXIII.3: Intensified: the Russian is good though not quite ordinary relations.
+- XXVII.22: "Good-bye" meant; the English greeting does not fit (minor).
+- XXVIII.97: Russian "Farewell" rendered as "Goodnight" (free).
+- XXXIII.44: Russian: to rouse/raise; English: to better (their lot).
+- XXXIV.34: Roaring lion (biblical) rendered as hungry lion.
+- XXXVIII.0: Russian: letter was found at the factory and Pavel delivered it to the owner; English recasts the sentence
+### omission (62)
+- III.9: Rank 'тайный советник' (privy councillor) not rendered.
+- III.22: The sentence about Nejdanov's appearance and personality arousing Sipiagin's sympathy is missing; 'I, like you' is added.
+- V.20: 'trop' dropped in the French.
+- V.21: Russian: imitating a certain very important person.
+- V.43: Raznochintsy (men of mixed rank) as the characters of current literature is lost.
+- VI.12: Townsend left out this stage direction (Kollomietzev raises his clenched hand twice to show the boiling in his chest). EN[12] left empty.
+- VI.52: 'girls' lost.
+- VI.54: The simile of ringing a bell (and 'в раскачку') is not translated.
+- VIII.7: The tenor's name Klim is dropped.
+- VIII.18: 'keeps you on dry rations' is replaced by 'bore you to death'.
+- IX.17: 'Petersburg' dropped; minor.
+- XIII.29: Mariana's nod is not translated; EN left empty.
+- XIII.40: Her consent ("well, let us go") is not rendered.
+- XIV.5: Clause about awaiting further instructions is not translated.
+- XIV.21: The Russian translation of the tag in brackets is not given.
+- XV.0: The detail that they went on playing cards with Kollomietzev is dropped.
+- XV.32: Sentence is not translated; EN left empty.
+- XVI.13: The remark that all this pleased Nejdanov, and that Solomin smiled at him, is not translated.
+- XVI.28: Father's description (staid, sober) omitted.
+- XVII.2: He associated with rich people: not translated.
+- XVII.10: Markelov's second clause (otherwise what is this comedy?) omitted.
+- XIX.0: Sentence that they never left the house nor changed habits is not translated.
+- XIX.60: Snandulia played the trill: sentence not translated (EN[60] kept empty).
+- XIX.63: Sentence not translated (EN[63] kept empty).
+- XIX.64: They even clapped their hands: omitted.
+- XIX.84: Nejdanov gave a start: sentence not translated (EN[84] kept empty).
+- XX.2: Paklin's reply that he means to go along with them is left out; EN[2] is empty.
+- XX.3: Nejdanov's objection is not translated; EN[3] is empty.
+- XX.50: 'Classicism' is left out of the list of words.
+- XX.51: Paklin's repeated quoting of the word is shortened.
+- XXI.46: The three finger-bending gestures while he counts the moneylender's gains are omitted.
+- XXI.60: The high swift clouds in the blue sky are left out.
+- XXII.17: Sentence of Mariana's tender look is left out before her question.
+- XXIII.21: The point that they used formal 'vous' with each other is lost.
+- XXIII.65: The so-called priests' settlement is omitted.
+- XXV.6: The two misapplied proverbs are not quoted; only the fact of mistakes is kept.
+- XXV.58: The old blessing 'love and counsel' is missing; English only has congratulate.
+- XXV.91: The endearment is dropped.
+- XXV.10: Friendly sniffs through the nose are not translated.
+- XXVI.33: Townsend omits this stage direction; EN[33] left empty.
+- XXVII.44: Townsend omits this line; EN[44] left empty.
+- XXVII.45: Nejdanov's repeated words omitted by Townsend; EN[45] left empty.
+- XXVIII.77: Whole paragraph (Mariana tells Tatiana she gave up tobacco, asks again about the dress and cooking) is not in Townsend; EN[77] left empty.
+- XXIX.23: Nejdanov's mumbled mock peasant-town speech is replaced by a one-clause description.
+- XXIX.52: Tatiana's whole remark about the taverns on the high roads (Balmasovo) is not in Townsend; EN left empty.
+- XXX.4: Examples of the prophet's Byelorussian speech and his refrain "Накатыл дух" omitted.
+- XXX.5: Short exclamation at the start of the paragraph not translated.
+- XXX.7: Nejdanov's own aside "Christ be with you" is dropped and "Bless you!" is turned into the peasant's exclamation.
+- XXX.13: "черномазом" (swarthy) omitted.
+- XXX.77: Parenthetical about Solomin using "ty" only to Pavel is omitted.
+- XXXI.24: "half" of the cardboard and "in silver" omitted.
+- XXXI.50: Mashurina's first name Fekla omitted.
+- XXXI.74: The clause that the gesture was only inward is omitted.
+- XXXII.1: The sentence 'No time to analyse this' is dropped.
+- XXXII.8: Pavel's plea that the lad is very young is missing.
+- XXXIV.89: 'with red-hot five-kopeck coins' is missing.
+- XXXIV.117: Final sentence (carriages stop at governor's house within a quarter hour) omitted; EN[117] keeps only the first two sentences.
+- XXXV.24: Townsend leaves out Markelov's posture (hands pushed deep into his sleeves, stopping near the door) and his even breathing.
+- XXXV.38: Whole short paragraph untranslated; EN[38] left empty.
+- XXXVII.4: The words he wanted to say ('Ah, don't!') are left out.
+- XXXVIII.36: Russian says one must talk to her seriously and truthfully; English omits this
+- XXXVIII.39: 'hunger' is rendered as 'poverty' (hunger also mentioned earlier in the paragraph)
+### addition (18)
+- VI.24: No Russian equivalent.
+- VIII.2: Russian: first lesson in the Russian language (no 'grammar'). Also the date 'девятого мая' is dropped.
+- XI.0: Small addition after 'meet someone'.
+- XI.1: 'Whom he had not seen for some time' is not in the Russian; 'newly arrived emissaries' became 'comrades'.
+- XI.20: Small addition.
+- XII.3: 'White' is not in the Russian.
+- XIII.7: "tiresome" is not in the Russian.
+- XIII.56: The Russian glance goes sideways and upward over the cheek; "from top to toe" is Townsend's.
+- XXII.53: Russian has only that she calls him Alexai in return; the 'glad' is Townsend's.
+- XXV.61: Townsend adds a question by Solomin; Russian has only Mariana's reply 'В народ…'.
+- XXV.100: English signs the note 'V.'; the Russian text of the note has no signature (see uncertain).
+- XXVI.69: "loneliness" has no counterpart in the Russian list.
+- XXIX.64: "gutter" has no Russian counterpart.
+- XXXI.74: "alone" is not in Russian.
+- XXXIV.19: Added spoken line with no Russian counterpart.
+- XXXV.19: Townsend adds the governor's 'Well?' between Kollomietzev's two lines; moved to par 20.
+- XXXVII.3: 'lay down' has no Russian counterpart; Russian has him standing, pressing the revolver to his chest.
+- XXXVIII.1: 'for a time' has no Russian basis

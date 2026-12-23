@@ -1,0 +1,351 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.VI",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "RU[2] (Lyamshin in bed) is EN[2]. RU[3] (Virginsky returns home) and RU[4] (the gloomy place in the park) are one English paragraph, EN[3] (Garnett merged them). The machine attached RU[4] to the Lyamshin group."
+  },
+  {
+   "chapter": "3.VI",
+   "replace_groups_from_index": 43,
+   "replace_groups_to_index": 44,
+   "new_groups": [
+    {
+     "ru": [
+      46,
+      47
+     ],
+     "en": [
+      45
+     ]
+    },
+    {
+     "ru": [
+      48,
+      49,
+      50
+     ],
+     "en": [
+      46
+     ]
+    },
+    {
+     "ru": [
+      51
+     ],
+     "en": [
+      47
+     ]
+    }
+   ],
+   "why": "EN[45] contains Virginsky's cry (RU[46]) and the whole Lyamshin-shrieking paragraph (RU[47]). EN[46] begins with Pyotr's 'It's very strange' (RU[48]) and continues with 'He was evidently struck' (RU[49]) and 'I expected something very different from him' (RU[50]). EN[47] is only the carrying of the body (RU[51]). The machine grouping put RU[48-50] against EN[45-46] and RU[49-51] against EN[47], so the groups overlapped inconsistently."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.VI",
+   "ru_par": 54,
+   "en_par": null,
+   "kind": "omission",
+   "ru": "— Господа, — обратился ко всем Петр Степанович, — теперь мы разойдемся. Без сомнения, вы должны ощущать ту свободную гордость... Останемся только мы, заранее предназначившие себя для приема власти: умных приобщим к себе, а на глупцах поедем верхом... Еще много тысяч предстоит Шатовых... Сейчас я отправлюсь к Кириллову, и к утру получится тот документ... Вас, Толкаченко, я прошу заняться Лямшиным... В вашем родственнике Шигалеве, господин Виргинский, я... не хочу сомневаться: он не донесет.",
+   "en": "(nothing: after 'It was over.' the English goes straight to 'Virginsky went off with Erkel'; checked against the Gutenberg text raw/pg8117.txt)",
+   "note": "Garnett omits the whole long speech of Pyotr Stepanovitch to the quintet after the murder (about 450 words): free pride of duty, the plan that Kirillov will take everything on himself in a suicide note, assignments (Tolkatchenko takes Lyamshin home, Shigalov is not to be doubted), his departure the next day. The English paragraph for this group does not exist (EN[] in the machine file), so the group has no English side."
+  },
+  {
+   "chapter": "3.VI",
+   "ru_par": 45,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "Слышал, разумеется, Шигалев, вряд ли успевший отойти шагов триста",
+   "en": "Shigalov, who was scarcely three paces away, of course heard it",
+   "note": "Russian: Shigalov had hardly managed to get about three hundred paces away. English says three paces (the sense is reversed: he was close, not far)."
+  },
+  {
+   "chapter": "3.VI",
+   "ru_par": 45,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "стали привязывать к нему эти камни, к ногам и к шее",
+   "en": "they proceeded to tie the stones to the head and feet respectively",
+   "note": "Russian: to the feet and the neck. English says head and feet. Minor."
+  },
+  {
+   "chapter": "3.VI",
+   "ru_par": 159,
+   "en_par": 154,
+   "kind": "mistranslation",
+   "ru": "Ну, у Ставрогина есть и другое, поумнее этого...",
+   "en": "Well, Stavrogin has got something else worse than that in his head",
+   "note": "'поумнее' is 'smarter / more sensible', not 'worse'. Pyotr brushes off Kirillov's idea as less clever than what Stavrogin has."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 243,
+   "en_par": 238,
+   "kind": "softening",
+   "ru": "но ты известный жиденок",
+   "en": "but every one knows you are a skinflint",
+   "note": "Shatov's insult to Lyamshin is an ethnic slur ('жиденок', little Yid); Garnett turns it into 'skinflint'."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 190,
+   "en_par": 186,
+   "kind": "softening",
+   "ru": "— Мерзавка!",
+   "en": "\"A horrid woman!\"",
+   "note": "Kirillov calls Madame Virginsky a 'мерзавка' (scoundrel, feminine); English is much milder. Minor."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 167,
+   "en_par": 164,
+   "kind": "mistranslation",
+   "ru": "О, проклятие! О, будь проклято всё заране!",
+   "en": "I curse myself! Oh, curse it all from the beginning!",
+   "note": "'О, проклятие!' is a plain exclamation ('Damn it!'); 'I curse myself' adds a wrong object. Minor."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 196,
+   "en_par": 192,
+   "kind": "omission",
+   "ru": "Как вихрь бежал Шатов в Муравьиную улицу",
+   "en": "Shatov ran like a hurricane to Virginsky's house",
+   "note": "The street name (Ant Street) is replaced by 'Virginsky's house'. Very minor."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 343,
+   "en_par": 336,
+   "kind": "softening",
+   "ru": "— Ну... черт! Всё равно, только бы кончить, кончить!",
+   "en": "\"Well... bother! I don't care, only to make an end of it.\"",
+   "note": "'черт' becomes 'bother'. Trivial; similar toning down of 'черт' elsewhere (3.VI G245 'черт бы их драл' -> 'bother them all'). Listed only as a systematic trait."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 267,
+   "en_par": 261,
+   "kind": "mistranslation",
+   "ru": "на нем лица нет, он только вас пугает; побледнел как мертвец!",
+   "en": "I don't know what he looks like, he is simply frightening you; he is as white as a corpse!",
+   "note": "'на нем лица нет' means he looks dreadful (drained of colour); 'I don't know what he looks like' is a literal misreading. The sentence after it keeps the sense, so minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.V",
+   "old": "засверкали Должно",
+   "new": "засверкали. Должно",
+   "why": "missing full stop between sentences"
+  },
+  {
+   "chapter": "3.V",
+   "old": "Marie' Я было",
+   "new": "Marie! Я было",
+   "why": "apostrophe instead of exclamation mark"
+  },
+  {
+   "chapter": "3.V",
+   "old": "\"\"Ох, устала",
+   "new": "\"Ох, устала",
+   "why": "doubled opening quotation mark"
+  },
+  {
+   "chapter": "3.V",
+   "old": "Marie, y нас",
+   "new": "Marie, у нас",
+   "why": "Latin 'y' instead of Cyrillic 'у'"
+  },
+  {
+   "chapter": "3.V",
+   "old": "теперь до стать",
+   "new": "теперь достать",
+   "why": "word split by a space"
+  },
+  {
+   "chapter": "3.V",
+   "old": "Пожалуйста, по скорей",
+   "new": "Пожалуйста, поскорей",
+   "why": "word split by a space"
+  },
+  {
+   "chapter": "3.V",
+   "old": "давайте де нег",
+   "new": "давайте денег",
+   "why": "word split by a space"
+  },
+  {
+   "chapter": "3.V",
+   "old": "Постой те, бывают",
+   "new": "Постойте, бывают",
+   "why": "word split by a space"
+  },
+  {
+   "chapter": "3.V",
+   "old": "довольная По виду",
+   "new": "довольная. По виду",
+   "why": "missing full stop between sentences"
+  },
+  {
+   "chapter": "3.V",
+   "old": "с жадность\"",
+   "new": "с жадностью",
+   "why": "last letter replaced by a quotation mark (the word is 'жадностью')"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "откликнулся Лямщин",
+   "new": "откликнулся Лямшин",
+   "why": "name misspelled (elsewhere always Лямшин)"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "в пер вый раз",
+   "new": "в первый раз",
+   "why": "word split by a space"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "замысли ли",
+   "new": "замыслили",
+   "why": "word split by a space"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "в последнюю ми нуту",
+   "new": "в последнюю минуту",
+   "why": "word split by a space"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "Виргинский- сзади",
+   "new": "Виргинский — сзади",
+   "why": "hyphen without spaces instead of the dash used elsewhere in the sentence"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "— прибавнл он в задумчивости",
+   "new": "— прибавил он в задумчивости",
+   "why": "typo: н for и"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "Напишу О прокламациях",
+   "new": "Напишу. О прокламациях",
+   "why": "missing full stop between sentences"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "К. нему жена пришла",
+   "new": "К нему жена пришла",
+   "why": "stray full stop after the preposition"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "неслыхал его замечания",
+   "new": "не слыхал его замечания",
+   "why": "missing space in 'не слыхал'"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "одна ко взял перо",
+   "new": "однако взял перо",
+   "why": "word split by a space"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "ни одним твоим членом",
+   "new": "ни одним своим членом",
+   "why": "OCR/typo: 'твоим' makes no sense in narration, 'своим' intended"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "вернулся спять в комнаты",
+   "new": "вернулся опять в комнаты",
+   "why": "typo: 'спять' for 'опять'"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "вымол вил Эркель",
+   "new": "вымолвил Эркель",
+   "why": "word split by a space"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.V",
+   "old": "I don't want it I'll be here",
+   "new": "I don't want it. I'll be here",
+   "why": "missing punctuation between two sentences"
+  },
+  {
+   "chapter": "3.V",
+   "old": "simply oil the floor",
+   "new": "simply on the floor",
+   "why": "scan error: 'oil' for 'on' (Russian: просто на полу)"
+  },
+  {
+   "chapter": "3.V",
+   "old": "I may mention that Anna Prohorovna",
+   "new": "I may mention that Arina Prohorovna",
+   "why": "name error: 'Anna' for 'Arina' (every other occurrence is Arina)"
+  },
+  {
+   "chapter": "3.VI",
+   "old": "If you stopped yourself",
+   "new": "If you shot yourself",
+   "why": "wrong word: Russian 'Если вы застрелитесь'; 'stopped' makes no sense here"
+  }
+ ],
+ "uncertain": [
+  {
+   "chapter": "3.VI",
+   "where": "RU[94] 'Она проснулась и присылала у меня: где он?'",
+   "note": "'присылала у меня' reads oddly (expected 'присылала спросить у меня'), possibly a lost word in the text site copy. Not changed."
+  },
+  {
+   "chapter": "3.V",
+   "where": "EN[168] 'why didn't you tell me before.'",
+   "note": "full stop where the sense needs a question mark; trivial, not changed."
+  },
+  {
+   "chapter": "3.VI",
+   "where": "EN[124] 'only some are stupider, than others'",
+   "note": "stray comma, trivial, not changed."
+  },
+  {
+   "chapter": "3.VI",
+   "where": "EN[217] \"they'll guess its Skvoreshniki\"",
+   "note": "probably 'it's' in the printed text; left alone."
+  },
+  {
+   "chapter": "3.VI",
+   "where": "EN[43] 'Erkel was foremost, and while...'",
+   "note": "RU says 'Эркель подал первый' (Erkel handed over the first stone); the English is loose but acceptable."
+  }
+ ],
+ "source_notes": "Both chapters are generally clean. Systematic RU scan error: words broken by a stray space in the middle (do стать, по скорей, де нег, пер вый, замысли ли, ми нуту, вымол вил, одна ко, Постой те); several places where a full stop between two sentences was lost (засверкали Должно, довольная По виду, Напишу О прокламациях). One Latin 'y' in Cyrillic text (Marie, y нас). One doubled opening quotation mark. No footnote markers seen. EN: Gutenberg text has very few scan errors here ('oil' for 'on', 'Anna' for 'Arina'). Biggest issue is not a scan error: Garnett leaves out the long speech of Pyotr Stepanovitch after the body is dropped in the pond (3.VI RU[54]), so G47 has no English side. Garnett also tones down 'черт' to 'bother/damn' and an ethnic slur in 3.V.",
+ "coverage": "Read every group of 3.V (336 groups) and 3.VI (258 groups) in both languages, in full; the long paragraphs (3.V Kirillov's moments of harmony, 3.VI murder scene and Kirillov's suicide) were compared sentence by sentence, the shorter dialogue was compared more quickly, so tiny word-level slips in the dialogue may remain unlisted. The missing speech was confirmed against raw/pg8117.txt."
+}

@@ -1,0 +1,644 @@
+{
+ "part_art": {
+  "I.0": "101_siberian_town",
+  "I.1": "107_yard_hexagon",
+  "I.2": "201_gate_december",
+  "I.3": "311_gazin_portrait",
+  "I.4": "406_maidan",
+  "I.5": "507_sushilov_weeps_palisade",
+  "I.6": "602_column_at_gate",
+  "I.7": "615_yard_after_snow",
+  "I.8": "702_lucka_sewing",
+  "I.9": "707_christmas_eve_yard",
+  "I.10": "807_holiday_dinner",
+  "I.11": "907_painted_curtain",
+  "II.1": "1003_ward_green_beds",
+  "II.2": "1107_alexandra_tale",
+  "II.3": "1201_ward_newcomer",
+  "II.4": "1302_narrator_listens",
+  "II.5": "1313_spring_yard",
+  "II.6": "1403_bread_and_salt",
+  "II.7": "1510_ranks_in_yard",
+  "II.8": "1601_akim_snug_corner",
+  "II.9": "1708_kitchen_debate",
+  "II.10": "1717_dawn_of_freedom"
+ },
+ "figures": [
+  {
+   "part": "I.0",
+   "after": 1,
+   "art": "101_siberian_town",
+   "caption": "A small Siberian town of wooden houses and two churches",
+   "caption_ru": "Маленький сибирский городок с двумя церквами"
+  },
+  {
+   "part": "I.0",
+   "after": 3,
+   "art": "103_katya_reading",
+   "caption": "Goryanchikov teaching little Katya to read",
+   "caption_ru": "Горянчиков учит маленькую Катю читать"
+  },
+  {
+   "part": "I.0",
+   "after": 5,
+   "art": "105_notebook_night",
+   "caption": "The dead man's notebook, \"Scenes from the House of the Dead\"",
+   "caption_ru": "Тетрадь покойного: «Сцены из Мёртвого дома»"
+  },
+  {
+   "part": "I.1",
+   "after": 2,
+   "art": "107_yard_hexagon",
+   "caption": "The prison yard in winter",
+   "caption_ru": "Двор острога зимой"
+  },
+  {
+   "part": "I.1",
+   "after": 5,
+   "art": "109_entering_prison",
+   "caption": "December dusk: the door of the prison opens",
+   "caption_ru": "Декабрьские сумерки: дверь острога отворяется"
+  },
+  {
+   "part": "I.1",
+   "after": 8,
+   "art": "112_gossip_barrack",
+   "caption": "Gossip in the barrack",
+   "caption_ru": "Сплетни в казарме"
+  },
+  {
+   "part": "I.1",
+   "after": 11,
+   "art": "115_night_ravings",
+   "caption": "Night in the barrack",
+   "caption_ru": "Ночь в казарме"
+  },
+  {
+   "part": "I.1",
+   "after": 15,
+   "art": "118_stolen_bible",
+   "caption": "The chest, and the stolen Bible",
+   "caption_ru": "Сундук и украденное Евангелие"
+  },
+  {
+   "part": "I.2",
+   "after": 3,
+   "art": "201_gate_december",
+   "caption": "The prison gate in December",
+   "caption_ru": "Острожные ворота в декабре"
+  },
+  {
+   "part": "I.2",
+   "after": 9,
+   "art": "203_morning_barrack",
+   "caption": "The first morning in the barrack",
+   "caption_ru": "Первое утро в казарме"
+  },
+  {
+   "part": "I.2",
+   "after": 31,
+   "art": "204_kagan_quarrel",
+   "caption": "“A kagan!”",
+   "caption_ru": "«Каган!»"
+  },
+  {
+   "part": "I.2",
+   "after": 66,
+   "art": "208_akim_akimych",
+   "caption": "Akim Akimych tells his story",
+   "caption_ru": "Аким Акимыч рассказывает свою историю"
+  },
+  {
+   "part": "I.2",
+   "after": 75,
+   "art": "210_major_trezorka",
+   "caption": "The Major and his poodle Trezorka",
+   "caption_ru": "Майор и его пудель Трезорка"
+  },
+  {
+   "part": "I.2",
+   "after": 100,
+   "art": "212_kalach_women",
+   "caption": "The kalach-women in the workshop",
+   "caption_ru": "Калачницы в мастерской"
+  },
+  {
+   "part": "I.2",
+   "after": 115,
+   "art": "214_tea_table",
+   "caption": "Tea in the convict kitchen",
+   "caption_ru": "Чай в острожной кухне"
+  },
+  {
+   "part": "I.3",
+   "after": 4,
+   "art": "303_old_believer",
+   "caption": "The old Old Believer who kept the convicts' money",
+   "caption_ru": "Старик-раскольник, хранивший деньги арестантов"
+  },
+  {
+   "part": "I.3",
+   "after": 8,
+   "art": "307_watering_vodka",
+   "caption": "The vodka-seller waters his wares",
+   "caption_ru": "Целовальник разбавляет вино водой"
+  },
+  {
+   "part": "I.3",
+   "after": 11,
+   "art": "310_sirotkin_confession",
+   "caption": "Sirotkin: 'It had got very hard for me'",
+   "caption_ru": "Сироткин: «Уж очень мне тяжело стало»"
+  },
+  {
+   "part": "I.3",
+   "after": 23,
+   "art": "313_gazin_tray",
+   "caption": "Gazin in the kitchen",
+   "caption_ru": "Газин на кухне"
+  },
+  {
+   "part": "I.4",
+   "after": 6,
+   "art": "404_hospital_condemned",
+   "caption": "In the hospital ward, a doctor with a man who awaits his punishment",
+   "caption_ru": "В госпитале: доктор у арестанта накануне наказания"
+  },
+  {
+   "part": "I.4",
+   "after": 10,
+   "art": "408_highlanders",
+   "caption": "The highlanders on the plank-beds, with Nurra and Aley",
+   "caption_ru": "Горцы на нарах: Нурра и Алей"
+  },
+  {
+   "part": "I.4",
+   "after": 27,
+   "art": "410_aley_talk",
+   "caption": "Aley thinks of Dagestan on the festival day",
+   "caption_ru": "Алей думает о Дагестане в праздник"
+  },
+  {
+   "part": "I.4",
+   "after": 44,
+   "art": "415_poles_and_isai",
+   "caption": "The Poles in their corner, and little Isai Fomich",
+   "caption_ru": "Поляки в своём углу и Исай Фомич"
+  },
+  {
+   "part": "I.5",
+   "after": 3,
+   "art": "502_kitchen_osip_beef",
+   "caption": "Osip, the cook, and the separate dish for thirty kopeks a month",
+   "caption_ru": "Осип, повар, и отдельное кушанье за тридцать копеек в месяц"
+  },
+  {
+   "part": "I.5",
+   "after": 7,
+   "art": "507_sushilov_weeps_palisade",
+   "caption": "Sushilov at the palisade: the first man I saw weep in penal servitude",
+   "caption_ru": "Сушилов у палей: первый плачущий человек, которого я увидел на каторге"
+  },
+  {
+   "part": "I.5",
+   "after": 10,
+   "art": "510_akim_sews_blanket",
+   "caption": "Akim Akimych sews a blanket from scraps of old cloth",
+   "caption_ru": "Аким Акимыч шьёт одеяло из лоскутов старого сукна"
+  },
+  {
+   "part": "I.6",
+   "after": 8,
+   "art": "604_skuratov_sings",
+   "caption": "Skuratov sings and dances along the road to work, jangling his fetters.",
+   "caption_ru": "Скуратов поёт и приплясывает по дороге на работу, гремя кандалами."
+  },
+  {
+   "part": "I.6",
+   "after": 55,
+   "art": "610_kalach_woman",
+   "caption": "The kalach-woman and the convicts haggle over the five kopeks.",
+   "caption_ru": "Калашница и арестанты торгуются из-за подаянного пятака."
+  },
+  {
+   "part": "I.6",
+   "after": 89,
+   "art": "614_sharik",
+   "caption": "At dusk behind the barracks: Sharik, the prison dog, runs to me.",
+   "caption_ru": "В сумерках за казармами: Шарик, острожная собака, бежит ко мне."
+  },
+  {
+   "part": "I.7",
+   "after": 7,
+   "art": "619_shovelling_snow",
+   "caption": "Shovelling the drifts after a blizzard.",
+   "caption_ru": "Разгребаем снег после бурана."
+  },
+  {
+   "part": "I.7",
+   "after": 28,
+   "art": "621_apes_antipodes",
+   "caption": "Petrov asks about apes and the antipodes.",
+   "caption_ru": "Петров расспрашивает про обезьян и антиподов."
+  },
+  {
+   "part": "I.7",
+   "after": 37,
+   "art": "624_petrov_major",
+   "caption": "Petrov, who once wanted to kill the Major.",
+   "caption_ru": "Петров, который хотел убить плац-майора."
+  },
+  {
+   "part": "I.8",
+   "after": 5,
+   "art": "702_lucka_sewing",
+   "caption": "Lucka sews a shirt on the plank-bed and tells his tale",
+   "caption_ru": "Лучка шьёт рубашку на нарах и рассказывает"
+  },
+  {
+   "part": "I.9",
+   "after": 3,
+   "art": "708_pledger_and_isai",
+   "caption": "Isai Fomich takes a pledge",
+   "caption_ru": "Исай Фомич принимает заклад"
+  },
+  {
+   "part": "I.9",
+   "after": 34,
+   "art": "711_isais_sabbath",
+   "caption": "Isai Fomich keeps his Sabbath",
+   "caption_ru": "Исай Фомич встречает субботу"
+  },
+  {
+   "part": "I.9",
+   "after": 43,
+   "art": "714_the_bath_hell",
+   "caption": "The convicts' bath",
+   "caption_ru": "Арестантская баня"
+  },
+  {
+   "part": "I.9",
+   "after": 76,
+   "art": "720_pistol_at_the_german",
+   "caption": "Baklushin and the German",
+   "caption_ru": "Баклушин и немец"
+  },
+  {
+   "part": "I.10",
+   "after": 4,
+   "art": "804_dawn_kitchen_run",
+   "caption": "Christmas morning: before daylight the convicts hurry to the kitchens",
+   "caption_ru": "Рождественское утро: еще до свету арестанты спешат на кухню"
+  },
+  {
+   "part": "I.10",
+   "after": 22,
+   "art": "809_lone_singer_porch",
+   "caption": "A lone singer on the barrack porch in the twilight",
+   "caption_ru": "Одинокий певец на крыльце казармы в сумерках"
+  },
+  {
+   "part": "I.10",
+   "after": 52,
+   "art": "813_varlamov_balalaika",
+   "caption": "Varlamov with his balalaika",
+   "caption_ru": "Варламов с балалайкой"
+  },
+  {
+   "part": "I.11",
+   "after": 3,
+   "art": "903_playbill_table",
+   "caption": "The playbill, written by Baklushin",
+   "caption_ru": "Афиша, написанная Баклушиным"
+  },
+  {
+   "part": "I.11",
+   "after": 7,
+   "art": "907_painted_curtain",
+   "caption": "The home-made curtain of the convicts' theatre",
+   "caption_ru": "Самодельный занавес арестантского театра"
+  },
+  {
+   "part": "I.11",
+   "after": 10,
+   "art": "910_filatka_miroshka",
+   "caption": "Baklushin as Filatka",
+   "caption_ru": "Баклушин в роли Филатки"
+  },
+  {
+   "part": "I.11",
+   "after": 15,
+   "art": "915_devils_seize_kedril",
+   "caption": "The devils carry off Kedril",
+   "caption_ru": "Черти уносят Кедрила"
+  },
+  {
+   "part": "I.11",
+   "after": 17,
+   "art": "917_sirotkin_neighbour_table",
+   "caption": "The pantomime of the miller's wife",
+   "caption_ru": "Пантомима о мельничихе"
+  },
+  {
+   "part": "I.11",
+   "after": 19,
+   "art": "919_night_barrack_prayer",
+   "caption": "Night in the barrack after the play",
+   "caption_ru": "Ночь в казарме после представления"
+  },
+  {
+   "part": "II.1",
+   "after": 3,
+   "art": "1003_ward_green_beds",
+   "caption": "The convict ward of the hospital",
+   "caption_ru": "Арестантская палата госпиталя"
+  },
+  {
+   "part": "II.1",
+   "after": 18,
+   "art": "1005_lackey_quarrel",
+   "caption": "Ustyantsev and Chekunov quarrel",
+   "caption_ru": "Ссора Устьянцева с Чекуновым"
+  },
+  {
+   "part": "II.1",
+   "after": 22,
+   "art": "1009_punished_soldier_tea",
+   "caption": "The punished soldier drinks the tea",
+   "caption_ru": "Наказанный солдатик пьёт чай"
+  },
+  {
+   "part": "II.1",
+   "after": 25,
+   "art": "1012_mikhailov_dying",
+   "caption": "Mikhailov dying in the winter sun",
+   "caption_ru": "Умирающий Михайлов в зимнем солнце"
+  },
+  {
+   "part": "II.2",
+   "after": 1,
+   "art": "1101_doctor_rounds",
+   "caption": "The young house-doctor on his morning round of the ward",
+   "caption_ru": "Молодой ординатор на утреннем обходе палаты"
+  },
+  {
+   "part": "II.2",
+   "after": 2,
+   "art": "1105_lime_at_night",
+   "caption": "At night he rubbed his eyes with lime",
+   "caption_ru": "Ночью он тер глаза известкой"
+  },
+  {
+   "part": "II.2",
+   "after": 3,
+   "art": "1107_alexandra_tale",
+   "caption": "Alexander tells of his four thousand sticks",
+   "caption_ru": "Александр рассказывает о своих четырех тысячах"
+  },
+  {
+   "part": "II.2",
+   "after": 5,
+   "art": "1110_have_mercy",
+   "caption": "“Your honour, be a father to me!”",
+   "caption_ru": "«Ваше благородие, будьте отцом родным!»"
+  },
+  {
+   "part": "II.2",
+   "after": 27,
+   "art": "1112_smekalov_window",
+   "caption": "The kind Lieutenant Smekalov at his window",
+   "caption_ru": "Добрейший поручик Смекалов у своего окна"
+  },
+  {
+   "part": "II.3",
+   "after": 4,
+   "art": "1202_burns_like_fire",
+   "caption": "“It burns, as if one's back were roasted over a fire.”",
+   "caption_ru": "«Жжёт, как огнём; точно спину жарят на самом сильном огне»."
+  },
+  {
+   "part": "II.3",
+   "after": 6,
+   "art": "1204_executioner_dogs",
+   "caption": "The executioner on his walk through the town with the pole for the dogs.",
+   "caption_ru": "Палач идёт по городу с длинным шестом бить собак."
+  },
+  {
+   "part": "II.3",
+   "after": 9,
+   "art": "1209_colonels_daughter",
+   "caption": "“The colonel's daughter is working on my behalf.”",
+   "caption_ru": "«Полковникова дочь хлопочет за меня»."
+  },
+  {
+   "part": "II.3",
+   "after": 28,
+   "art": "1215_police_chief_questions",
+   "caption": "“Take-to-your-heels, your Honour.”",
+   "caption_ru": "«Бери-ноги-в-руки, ваше высокоблагородие»."
+  },
+  {
+   "part": "II.4",
+   "after": 3,
+   "art": "1302_narrator_listens",
+   "caption": "Shishkov tells his story in the night ward",
+   "caption_ru": "Шишков рассказывает свою историю в ночной палате"
+  },
+  {
+   "part": "II.4",
+   "after": 9,
+   "art": "1304_filka_demands",
+   "caption": "Filka Morozov and old Ankudim",
+   "caption_ru": "Филька Морозов и старик Анкудим"
+  },
+  {
+   "part": "II.4",
+   "after": 17,
+   "art": "1305_tarred_gate",
+   "caption": "The tarred gate",
+   "caption_ru": "Вымазанные дёгтем ворота"
+  },
+  {
+   "part": "II.4",
+   "after": 25,
+   "art": "1307_storeroom_bride",
+   "caption": "The wedding night in the store-room",
+   "caption_ru": "Брачная ночь в клети"
+  },
+  {
+   "part": "II.4",
+   "after": 38,
+   "art": "1311_forest_cart",
+   "caption": "The cart in the pine forest",
+   "caption_ru": "Телега в сосновом лесу"
+  },
+  {
+   "part": "II.5",
+   "after": 2,
+   "art": "1314_palisade_chink",
+   "caption": "Through a chink in the palisade",
+   "caption_ru": "В щель острожного частокола"
+  },
+  {
+   "part": "II.5",
+   "after": 8,
+   "art": "1317_irtysh_bricks",
+   "caption": "Carrying bricks on the Irtysh bank",
+   "caption_ru": "С кирпичами на берегу Иртыша"
+  },
+  {
+   "part": "II.5",
+   "after": 32,
+   "art": "1321_baklushin_kvasov",
+   "caption": "Talk of the inspector in the yard",
+   "caption_ru": "Толки о ревизоре во дворе"
+  },
+  {
+   "part": "II.5",
+   "after": 56,
+   "art": "1325_major_gallops",
+   "caption": "The Major gallops up",
+   "caption_ru": "Майор прискакал"
+  },
+  {
+   "part": "II.5",
+   "after": 63,
+   "art": "1327_general_visit",
+   "caption": "The inspector general in the prison",
+   "caption_ru": "Генерал-ревизор в остроге"
+  },
+  {
+   "part": "II.6",
+   "after": 12,
+   "art": "1403_bread_and_salt",
+   "caption": "The new Gnedko is led into the prison with bread and salt.",
+   "caption_ru": "Нового Гнедка вводят в острог с хлебом-солью."
+  },
+  {
+   "part": "II.6",
+   "after": 19,
+   "art": "1405_sharik_at_the_gate",
+   "caption": "Sharik greets the gang returning from work.",
+   "caption_ru": "Шарик встречает партию, вернувшуюся с работы."
+  },
+  {
+   "part": "II.6",
+   "after": 23,
+   "art": "1409_vaska_the_goat",
+   "caption": "Vaska the goat and the Lezgin Babai on the porch steps.",
+   "caption_ru": "Козёл Васька и лезгин Бабай на ступенях крыльца."
+  },
+  {
+   "part": "II.6",
+   "after": 32,
+   "art": "1412_eagle_on_the_steppe",
+   "caption": "The eagle on the steppe, not once looking back.",
+   "caption_ru": "Орёл в степи: ни разу не оглянулся."
+  },
+  {
+   "part": "II.7",
+   "after": 13,
+   "art": "1505_alone_in_summer_yard",
+   "caption": "In that first summer I wandered about the prison almost entirely alone.",
+   "caption_ru": "В то первое лето я бродил по острогу почти совсем один."
+  },
+  {
+   "part": "II.7",
+   "after": 29,
+   "art": "1507_barrack_claim_talk",
+   "caption": "If we all went together and put in a claim, there would be some result.",
+   "caption_ru": "Если б мы все пошли вместе и подали жалобу, что-нибудь вышло бы."
+  },
+  {
+   "part": "II.7",
+   "after": 60,
+   "art": "1511_kulikov_leads_out",
+   "caption": "Kulikov led me out of the ranks.",
+   "caption_ru": "Куликов вывел меня из рядов."
+  },
+  {
+   "part": "II.7",
+   "after": 80,
+   "art": "1513_major_arrives",
+   "caption": "The Major flew in, angry, furious, red, in spectacles.",
+   "caption_ru": "Майор влетел сердитый, взбешённый, красный, в очках."
+  },
+  {
+   "part": "II.7",
+   "after": 112,
+   "art": "1516_petrov_behind_barracks",
+   "caption": "What sort of comrade are you to us?",
+   "caption_ru": "Какой же ты нам товарищ?"
+  },
+  {
+   "part": "II.8",
+   "after": 2,
+   "art": "1602_tsky_carries_bsky",
+   "caption": "T-sky carries the sick B-sky in his arms along the winter road",
+   "caption_ru": "Т-кий несёт на руках больного Б-кого по зимней дороге"
+  },
+  {
+   "part": "II.8",
+   "after": 9,
+   "art": "1608_major_antechamber",
+   "caption": "The Major looks over the new arrivals in his antechamber",
+   "caption_ru": "Майор осматривает новоприбывших в передней"
+  },
+  {
+   "part": "II.8",
+   "after": 18,
+   "art": "1610_gkov_eagle",
+   "caption": "G-kov, the convicts' “eagle”, among a work gang",
+   "caption_ru": "Г-ков, «орёл» каторжных, среди рабочей партии"
+  },
+  {
+   "part": "II.9",
+   "after": 1,
+   "art": "1701_gate_new_company",
+   "caption": "The gate: the penal servitude becomes a convict company",
+   "caption_ru": "Ворота острога: каторгу заменяют арестантской ротой"
+  },
+  {
+   "part": "II.9",
+   "after": 7,
+   "art": "1705_koller_rampart",
+   "caption": "The Pole Koller, the escort who agrees to run",
+   "caption_ru": "Поляк Коллер, конвойный, согласившийся бежать"
+  },
+  {
+   "part": "II.9",
+   "after": 12,
+   "art": "1708_kitchen_debate",
+   "caption": "In the kitchen: where have they got to?",
+   "caption_ru": "В кухне: далеко ли они ушли?"
+  },
+  {
+   "part": "II.9",
+   "after": 46,
+   "art": "1709_skuratov_mametka",
+   "caption": "Skuratov and Mametka",
+   "caption_ru": "Скуратов и Маметка"
+  },
+  {
+   "part": "II.9",
+   "after": 63,
+   "art": "1711_brought_back_palisade",
+   "caption": "The fugitives are brought back",
+   "caption_ru": "Беглецов привели обратно"
+  },
+  {
+   "part": "II.10",
+   "after": 8,
+   "art": "1714_last_walk_palisade",
+   "caption": "The last walk along the palisade",
+   "caption_ru": "Последний обход вдоль частокола"
+  },
+  {
+   "part": "II.10",
+   "after": 16,
+   "art": "1717_dawn_of_freedom",
+   "caption": "Freedom: the irons struck off",
+   "caption_ru": "Свобода: оковы сбиты"
+  }
+ ]
+}

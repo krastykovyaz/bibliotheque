@@ -1,0 +1,3757 @@
+{
+ "slug": "the-cossacks",
+ "prefix": "The_Cossacks",
+ "lang": "en",
+ "title": "The Cossacks",
+ "subtitle": "A Caucasian Tale of 1852",
+ "author": "Leo Tolstoy",
+ "author_ru": "Лев Толстой",
+ "year": 1863,
+ "title_original": "Казаки. Кавказская повесть 1852 года",
+ "publication_note": "begun in 1852, finished in 1862 and first published in 1863 in «Русский вестник»",
+ "source_note": "Russian text from ru.wikisource.org (L. N. Tolstoy, Complete Works in 90 volumes, vol. 6, Moscow, 1936), compared word for word with az.lib.ru; the two copies differ in spelling and a few words, the Wikisource text is kept as published, and a few plain scan errors were corrected from lib.ru. The author’s own notes are kept in square brackets. The English translation was made for this edition, paragraph for paragraph. The chapter titles were made for this edition (Tolstoy numbers the chapters 1-42).",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII",
+  "XXIV",
+  "XXV",
+  "XXVI",
+  "XXVII",
+  "XXVIII",
+  "XXIX",
+  "XXX",
+  "XXXI",
+  "XXXII",
+  "XXXIII",
+  "XXXIV",
+  "XXXV",
+  "XXXVI",
+  "XXXVII",
+  "XXXVIII",
+  "XXXIX",
+  "XL",
+  "XLI",
+  "XLII"
+ ],
+ "names": {
+  "I": "A Night in Moscow",
+  "II": "The Road South",
+  "III": "The Mountains",
+  "IV": "The Greben Line",
+  "V": "The Cornet’s Household",
+  "VI": "The Cordon",
+  "VII": "Dusk on the Terek",
+  "VIII": "The Hidden Watch",
+  "IX": "The Abrek",
+  "X": "The Soldiers Come",
+  "XI": "The Lodger",
+  "XII": "Fetching the Chikhir",
+  "XIII": "The Square at Evening",
+  "XIV": "Eroshka’s Tales",
+  "XV": "Olenin Alone",
+  "XVI": "Uncle Eroshka",
+  "XVII": "Lukashka and His Mother",
+  "XVIII": "The Hunt Begins",
+  "XIX": "The Stag’s Lair",
+  "XX": "Alone in the Forest",
+  "XXI": "The Scout",
+  "XXII": "The Grey Horse",
+  "XXIII": "A Quiet Life",
+  "XXIV": "Beletsky",
+  "XXV": "The Party",
+  "XXVI": "A Sleepless Night",
+  "XXVII": "Before the Harvest",
+  "XXVIII": "The Betrothal Party",
+  "XXIX": "The Grape Harvest",
+  "XXX": "In the Vineyard",
+  "XXXI": "Under the Pear Tree",
+  "XXXII": "The Raid",
+  "XXXIII": "The Letter",
+  "XXXIV": "An Evening with the Landlords",
+  "XXXV": "The Holiday",
+  "XXXVI": "Lukashka Returns",
+  "XXXVII": "The Cup of Chikhir",
+  "XXXVIII": "The Round Dance",
+  "XXXIX": "A Late Night",
+  "XL": "The Alarm",
+  "XLI": "Lukashka’s Wound",
+  "XLII": "The Parting"
+ },
+ "art": {
+  "I": "01_moscow_night_street",
+  "II": "05_troika_leaves_moscow_snow",
+  "III": "11_steppe_road_cart_sunny",
+  "IV": "14_greben_terek_landscape",
+  "V": "17_evening_cattle_street_stanitsa",
+  "VI": "21_cordon_tower_terek_wide",
+  "VII": "26_cordon_dusk_nazarka_pheasant",
+  "VIII": "29_night_bank_patrol",
+  "IX": "36_dawn_mist_bank_cossacks_haul",
+  "X": "40_infantry_enters_stanitsa",
+  "XI": "44_cornet_back_from_fishing",
+  "XII": "48_vanyusha_unpacks_room",
+  "XIII": "51_tattoo_square_dusk",
+  "XIV": "56_olenin_yard_maryanka_enters_hut",
+  "XV": "58_eroshka_olenin_bottle_lantern",
+  "XVI": "61_eroshka_hut_yard_gear",
+  "XVII": "66_misty_night_street_lukashka",
+  "XVIII": "70_eroshka_calls_dogs_dawn",
+  "XIX": "76_mist_lifting_gate_forest",
+  "XX": "79_olenin_climbs_thorn_hedge",
+  "XXI": "83_terek_bank_cordon_gate",
+  "XXII": "87_olenin_lukashka_forest_road_dusk",
+  "XXIII": "92_olenin_daily_life_porch",
+  "XXIV": "96_olenin_porch_samovar_morning",
+  "XXV": "104_party_beletsky_maryanka",
+  "XXVI": "107_olenin_walk_home_night",
+  "XXVII": "109_lukashka_rides_to_olenin",
+  "XXVIII": "112_olenin_sad_betrothal_lights",
+  "XXIX": "116_august_gardens_heat_wide",
+  "XXX": "119_girls_asleep_under_arba",
+  "XXXI": "122_olenin_gun_arba_girls",
+  "XXXII": "125_olenin_hunting_dusk_returns",
+  "XXXIII": "128_olenin_restless_porch_day",
+  "XXXIV": "130_landlords_hut_candle_sewing",
+  "XXXV": "133_holiday_square_sunset",
+  "XXXVI": "137_lukashka_nazarka_ride_into_square",
+  "XXXVII": "140_lukashka_toast_mother",
+  "XXXVIII": "142_autumn_night_square_dance",
+  "XXXIX": "146_three_walk_dark_street_moon",
+  "XL": "148_olenin_morning_cossacks_ride_past",
+  "XLI": "152_sand_mound_gurka",
+  "XLII": "156_eroshka_farewell_drinks"
+ },
+ "figures": [
+  {
+   "part": "II",
+   "after": 5,
+   "art": "08_olenin_sleigh_moonlit_thoughts",
+   "caption": "The sleigh by moonlight",
+   "caption_ru": "Сани при луне"
+  },
+  {
+   "part": "VI",
+   "after": 2,
+   "art": "23_lukashka_on_tower",
+   "caption": "On the cordon tower",
+   "caption_ru": "На вышке кордона"
+  },
+  {
+   "part": "VIII",
+   "after": 15,
+   "art": "31_starry_night_terek_watch",
+   "caption": "The hidden watch",
+   "caption_ru": "Секрет на Тереке"
+  },
+  {
+   "part": "XIII",
+   "after": 58,
+   "art": "54_lukashka_maryanka_porch",
+   "caption": "Lukashka and Maryanka",
+   "caption_ru": "Лукашка и Марьяна"
+  },
+  {
+   "part": "XVI",
+   "after": 17,
+   "art": "64_eroshka_reminisces_firelight",
+   "caption": "Eroshka remembers",
+   "caption_ru": "Ерошка вспоминает"
+  },
+  {
+   "part": "XVIII",
+   "after": 57,
+   "art": "75_eroshka_tells_story_path",
+   "caption": "On the forest path",
+   "caption_ru": "На лесной тропе"
+  },
+  {
+   "part": "XX",
+   "after": 2,
+   "art": "81_olenin_in_deer_lair",
+   "caption": "In the stag’s lair",
+   "caption_ru": "В зверином логове"
+  },
+  {
+   "part": "XXII",
+   "after": 34,
+   "art": "89_olenin_gives_grey_horse_yard",
+   "caption": "The grey horse",
+   "caption_ru": "Серая лошадь"
+  },
+  {
+   "part": "XXIV",
+   "after": 33,
+   "art": "101_beletsky_hut_interior_rugs",
+   "caption": "Beletsky’s hut",
+   "caption_ru": "Хата Белецкого"
+  },
+  {
+   "part": "XXVIII",
+   "after": 14,
+   "art": "114_eroshka_dances_laughing",
+   "caption": "Eroshka dances",
+   "caption_ru": "Ерошка пляшет"
+  },
+  {
+   "part": "XXXIII",
+   "after": 2,
+   "art": "129_olenin_letter_lamp_close",
+   "caption": "The letter",
+   "caption_ru": "Письмо"
+  },
+  {
+   "part": "XXXVIII",
+   "after": 4,
+   "art": "143_round_dance_circle_song",
+   "caption": "The round dance",
+   "caption_ru": "Хоровод"
+  },
+  {
+   "part": "XLI",
+   "after": 13,
+   "art": "154_aftermath_sandhills_covered",
+   "caption": "The sand hills",
+   "caption_ru": "Песчаные холмы"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_moscow_night_street"
+  },
+  {
+   "id": 8,
+   "art": "02_chevalier_farewell_table"
+  },
+  {
+   "id": 24,
+   "art": "03_olenin_rooms_friends_cigar"
+  },
+  {
+   "id": 63,
+   "art": "04_farewell_porch_troika"
+  },
+  {
+   "id": 84,
+   "art": "05_troika_leaves_moscow_snow"
+  },
+  {
+   "id": 90,
+   "art": "06_olenin_moscow_ballroom_memory"
+  },
+  {
+   "id": 92,
+   "art": "07_post_station_night_horses"
+  },
+  {
+   "id": 94,
+   "art": "08_olenin_sleigh_moonlit_thoughts"
+  },
+  {
+   "id": 121,
+   "art": "09_station_room_morning_tea"
+  },
+  {
+   "id": 122,
+   "art": "10_olenin_sleigh_counting_money"
+  },
+  {
+   "id": 128,
+   "art": "11_steppe_road_cart_sunny"
+  },
+  {
+   "id": 135,
+   "art": "12_nogai_steppe_cart_evening"
+  },
+  {
+   "id": 138,
+   "art": "13_first_sight_snow_mountains"
+  },
+  {
+   "id": 146,
+   "art": "14_greben_terek_landscape"
+  },
+  {
+   "id": 147,
+   "art": "15_cossack_family_old_believers_hut"
+  },
+  {
+   "id": 148,
+   "art": "16_novomlinskaya_stanitsa_wide"
+  },
+  {
+   "id": 149,
+   "art": "17_evening_cattle_street_stanitsa"
+  },
+  {
+   "id": 150,
+   "art": "18_ulita_yard_dusk_milking"
+  },
+  {
+   "id": 157,
+   "art": "19_women_gossip_bench_dusk"
+  },
+  {
+   "id": 177,
+   "art": "20_ulita_neighbour_close_talk"
+  },
+  {
+   "id": 202,
+   "art": "21_cordon_tower_terek_wide"
+  },
+  {
+   "id": 203,
+   "art": "22_cossacks_cordon_yard_horses"
+  },
+  {
+   "id": 204,
+   "art": "23_lukashka_on_tower"
+  },
+  {
+   "id": 217,
+   "art": "24_eroshka_arrives_with_dog"
+  },
+  {
+   "id": 228,
+   "art": "25_eroshka_lukashka_cordon_talk"
+  },
+  {
+   "id": 273,
+   "art": "26_cordon_dusk_nazarka_pheasant"
+  },
+  {
+   "id": 286,
+   "art": "27_pilaf_fire_cordon"
+  },
+  {
+   "id": 314,
+   "art": "28_lukashka_nazarka_banter_walk"
+  },
+  {
+   "id": 358,
+   "art": "29_night_bank_patrol"
+  },
+  {
+   "id": 366,
+   "art": "30_reeds_ambush_burkas"
+  },
+  {
+   "id": 397,
+   "art": "31_starry_night_terek_watch"
+  },
+  {
+   "id": 398,
+   "art": "32_black_cloud_dark_river"
+  },
+  {
+   "id": 399,
+   "art": "33_lukashka_wakes_friends"
+  },
+  {
+   "id": 404,
+   "art": "34_shots_over_dark_river"
+  },
+  {
+   "id": 437,
+   "art": "35_lukashka_wades_in_silhouette"
+  },
+  {
+   "id": 456,
+   "art": "36_dawn_mist_bank_cossacks_haul"
+  },
+  {
+   "id": 474,
+   "art": "37_circle_round_covered_body"
+  },
+  {
+   "id": 501,
+   "art": "38_body_carried_on_burka"
+  },
+  {
+   "id": 549,
+   "art": "39_sunrise_terek_eroshka_lukashka"
+  },
+  {
+   "id": 563,
+   "art": "40_infantry_enters_stanitsa"
+  },
+  {
+   "id": 564,
+   "art": "41_olenin_vanyusha_cart_street"
+  },
+  {
+   "id": 570,
+   "art": "42_vanyusha_grumbling"
+  },
+  {
+   "id": 601,
+   "art": "43_hut_passage_ulita"
+  },
+  {
+   "id": 620,
+   "art": "44_cornet_back_from_fishing"
+  },
+  {
+   "id": 622,
+   "art": "45_olenin_room_night_candle"
+  },
+  {
+   "id": 636,
+   "art": "46_eroshka_at_window"
+  },
+  {
+   "id": 671,
+   "art": "47_eroshka_bows_to_icons"
+  },
+  {
+   "id": 698,
+   "art": "48_vanyusha_unpacks_room"
+  },
+  {
+   "id": 724,
+   "art": "49_maryanka_water_yoke_gate"
+  },
+  {
+   "id": 746,
+   "art": "50_maryanka_angry_yard"
+  },
+  {
+   "id": 773,
+   "art": "51_tattoo_square_dusk"
+  },
+  {
+   "id": 806,
+   "art": "52_lukashka_girls_circle"
+  },
+  {
+   "id": 842,
+   "art": "53_ulita_old_women_bench_night"
+  },
+  {
+   "id": 897,
+   "art": "54_lukashka_maryanka_porch"
+  },
+  {
+   "id": 924,
+   "art": "55_lukashka_under_window_night"
+  },
+  {
+   "id": 961,
+   "art": "56_olenin_yard_maryanka_enters_hut"
+  },
+  {
+   "id": 964,
+   "art": "57_eroshka_olenin_porch_chikhir"
+  },
+  {
+   "id": 992,
+   "art": "58_eroshka_olenin_bottle_lantern"
+  },
+  {
+   "id": 997,
+   "art": "59_boar_tale_thicket_silhouette"
+  },
+  {
+   "id": 1011,
+   "art": "60_sleeping_stanitsa_moon_song"
+  },
+  {
+   "id": 1030,
+   "art": "61_eroshka_hut_yard_gear"
+  },
+  {
+   "id": 1031,
+   "art": "62_lukashka_enters_eroshka_hut"
+  },
+  {
+   "id": 1052,
+   "art": "63_eroshka_lukashka_wine_table"
+  },
+  {
+   "id": 1070,
+   "art": "64_eroshka_reminisces_firelight"
+  },
+  {
+   "id": 1095,
+   "art": "65_eroshka_lukashka_close_talk"
+  },
+  {
+   "id": 1128,
+   "art": "66_misty_night_street_lukashka"
+  },
+  {
+   "id": 1134,
+   "art": "67_lukashka_hut_interior_mother"
+  },
+  {
+   "id": 1147,
+   "art": "68_mother_and_lukashka_table"
+  },
+  {
+   "id": 1168,
+   "art": "69_lukashka_cleans_gun_yard"
+  },
+  {
+   "id": 1187,
+   "art": "70_eroshka_calls_dogs_dawn"
+  },
+  {
+   "id": 1210,
+   "art": "71_olenin_window_mountains_morning"
+  },
+  {
+   "id": 1228,
+   "art": "72_cornet_tea_table_three"
+  },
+  {
+   "id": 1261,
+   "art": "73_eroshka_teases_girl_yard"
+  },
+  {
+   "id": 1285,
+   "art": "74_eroshka_olenin_walk_fence"
+  },
+  {
+   "id": 1307,
+   "art": "75_eroshka_tells_story_path"
+  },
+  {
+   "id": 1330,
+   "art": "76_mist_lifting_gate_forest"
+  },
+  {
+   "id": 1332,
+   "art": "77_pheasant_in_forest"
+  },
+  {
+   "id": 1346,
+   "art": "78_deer_lair_hollow"
+  },
+  {
+   "id": 1365,
+   "art": "79_olenin_climbs_thorn_hedge"
+  },
+  {
+   "id": 1366,
+   "art": "80_forest_noon_mosquitoes"
+  },
+  {
+   "id": 1372,
+   "art": "81_olenin_in_deer_lair"
+  },
+  {
+   "id": 1392,
+   "art": "82_forest_darkens_wind"
+  },
+  {
+   "id": 1393,
+   "art": "83_terek_bank_cordon_gate"
+  },
+  {
+   "id": 1395,
+   "art": "84_scout_tells_brothers"
+  },
+  {
+   "id": 1414,
+   "art": "85_sotnik_lukashka_cap_off"
+  },
+  {
+   "id": 1432,
+   "art": "86_sotnik_rides_away"
+  },
+  {
+   "id": 1462,
+   "art": "87_olenin_lukashka_forest_road_dusk"
+  },
+  {
+   "id": 1496,
+   "art": "88_olenin_lukashka_dark_forest_edge"
+  },
+  {
+   "id": 1531,
+   "art": "89_olenin_gives_grey_horse_yard"
+  },
+  {
+   "id": 1546,
+   "art": "90_olenin_lukashka_wine_room"
+  },
+  {
+   "id": 1559,
+   "art": "91_lukashka_gallops_home"
+  },
+  {
+   "id": 1574,
+   "art": "92_olenin_daily_life_porch"
+  },
+  {
+   "id": 1575,
+   "art": "93_hunting_dawn_forest_olenin_dog"
+  },
+  {
+   "id": 1577,
+   "art": "94_beletsky_arrives_porch"
+  },
+  {
+   "id": 1585,
+   "art": "95_beletsky_olenin_room_talk"
+  },
+  {
+   "id": 1587,
+   "art": "96_olenin_porch_samovar_morning"
+  },
+  {
+   "id": 1594,
+   "art": "97_olenin_reads_porch_tea"
+  },
+  {
+   "id": 1595,
+   "art": "98_beletsky_olenin_porch_talk"
+  },
+  {
+   "id": 1626,
+   "art": "99_olenin_beletsky_laughing_yard"
+  },
+  {
+   "id": 1646,
+   "art": "100_street_noon_olenin_beletsky"
+  },
+  {
+   "id": 1657,
+   "art": "101_beletsky_hut_interior_rugs"
+  },
+  {
+   "id": 1671,
+   "art": "102_girls_climb_ladder_beletsky_hut"
+  },
+  {
+   "id": 1696,
+   "art": "103_ustenka_prayer_honey_chikhir"
+  },
+  {
+   "id": 1706,
+   "art": "104_party_beletsky_maryanka"
+  },
+  {
+   "id": 1716,
+   "art": "105_beletsky_chatter_ustenka"
+  },
+  {
+   "id": 1749,
+   "art": "106_olenin_maryanka_corner_close"
+  },
+  {
+   "id": 1775,
+   "art": "107_olenin_walk_home_night"
+  },
+  {
+   "id": 1782,
+   "art": "108_olenin_rooted_stanitsa_life_day"
+  },
+  {
+   "id": 1791,
+   "art": "109_lukashka_rides_to_olenin"
+  },
+  {
+   "id": 1816,
+   "art": "110_lukashka_olenin_talk_gate"
+  },
+  {
+   "id": 1853,
+   "art": "111_lukashka_at_window_old_woman"
+  },
+  {
+   "id": 1875,
+   "art": "112_olenin_sad_betrothal_lights"
+  },
+  {
+   "id": 1881,
+   "art": "113_eroshka_drunk_staggers_in"
+  },
+  {
+   "id": 1898,
+   "art": "114_eroshka_dances_laughing"
+  },
+  {
+   "id": 1920,
+   "art": "115_eroshka_snatches_gun_night"
+  },
+  {
+   "id": 1939,
+   "art": "116_august_gardens_heat_wide"
+  },
+  {
+   "id": 1942,
+   "art": "117_cornet_family_dinner_arba"
+  },
+  {
+   "id": 1968,
+   "art": "118_grape_harvest_vineyard_work"
+  },
+  {
+   "id": 1977,
+   "art": "119_girls_asleep_under_arba"
+  },
+  {
+   "id": 2007,
+   "art": "120_ustenka_teases_maryanka"
+  },
+  {
+   "id": 2032,
+   "art": "121_maryanka_pensive_smile"
+  },
+  {
+   "id": 2060,
+   "art": "122_olenin_gun_arba_girls"
+  },
+  {
+   "id": 2082,
+   "art": "123_olenin_vine_rows_sunset"
+  },
+  {
+   "id": 2101,
+   "art": "124_olenin_ashamed_vineyard"
+  },
+  {
+   "id": 2119,
+   "art": "125_olenin_hunting_dusk_returns"
+  },
+  {
+   "id": 2124,
+   "art": "126_nazarka_blackmail_yard"
+  },
+  {
+   "id": 2143,
+   "art": "127_cossacks_raid_column_rides_out"
+  },
+  {
+   "id": 2145,
+   "art": "128_olenin_restless_porch_day"
+  },
+  {
+   "id": 2147,
+   "art": "45_olenin_room_night_candle"
+  },
+  {
+   "id": 2148,
+   "art": "129_olenin_letter_lamp_close"
+  },
+  {
+   "id": 2149,
+   "art": "130_landlords_hut_candle_sewing"
+  },
+  {
+   "id": 2172,
+   "art": "131_olenin_alone_dark_yard"
+  },
+  {
+   "id": 2180,
+   "art": "132_olenin_maryanka_dark_porch"
+  },
+  {
+   "id": 2201,
+   "art": "133_holiday_square_sunset"
+  },
+  {
+   "id": 2203,
+   "art": "134_cossack_women_circles_lapta"
+  },
+  {
+   "id": 2205,
+   "art": "135_beletsky_window_square"
+  },
+  {
+   "id": 2235,
+   "art": "136_beletsky_hut_wine_eroshka"
+  },
+  {
+   "id": 2243,
+   "art": "137_lukashka_nazarka_ride_into_square"
+  },
+  {
+   "id": 2259,
+   "art": "138_lukashka_greets_maryanka_square"
+  },
+  {
+   "id": 2283,
+   "art": "139_lukashka_horse_home_stepka"
+  },
+  {
+   "id": 2300,
+   "art": "140_lukashka_toast_mother"
+  },
+  {
+   "id": 2344,
+   "art": "141_ergushov_nazarka_lukashka_tale"
+  },
+  {
+   "id": 2366,
+   "art": "142_autumn_night_square_dance"
+  },
+  {
+   "id": 2370,
+   "art": "143_round_dance_circle_song"
+  },
+  {
+   "id": 2394,
+   "art": "144_lukashka_whispers_maryanka"
+  },
+  {
+   "id": 2427,
+   "art": "145_maryanka_leaves_dance"
+  },
+  {
+   "id": 2469,
+   "art": "146_three_walk_dark_street_moon"
+  },
+  {
+   "id": 2491,
+   "art": "147_olenin_proposes_gate_night"
+  },
+  {
+   "id": 2504,
+   "art": "148_olenin_morning_cossacks_ride_past"
+  },
+  {
+   "id": 2521,
+   "art": "149_steppe_sunrise_riders"
+  },
+  {
+   "id": 2522,
+   "art": "150_cossacks_ride_silent_cornet"
+  },
+  {
+   "id": 2534,
+   "art": "151_shot_far_riders_halt"
+  },
+  {
+   "id": 2546,
+   "art": "152_sand_mound_gurka"
+  },
+  {
+   "id": 2562,
+   "art": "153_hay_load_abreks_song_wide"
+  },
+  {
+   "id": 2567,
+   "art": "154_aftermath_sandhills_covered"
+  },
+  {
+   "id": 2577,
+   "art": "155_maryanka_rejects_olenin_gate"
+  },
+  {
+   "id": 2597,
+   "art": "156_eroshka_farewell_drinks"
+  },
+  {
+   "id": 2607,
+   "art": "157_eroshka_bullet_story_close"
+  },
+  {
+   "id": 2642,
+   "art": "158_olenin_asks_about_lukashka"
+  },
+  {
+   "id": 2651,
+   "art": "159_eroshka_sits_floor_farewell"
+  },
+  {
+   "id": 2665,
+   "art": "160_troika_departs_yard_maryanka_bows"
+  }
+ ],
+ "art_alt": {
+  "01_moscow_night_street": "Moscow, deep winter night, 1850s. A wide empty snowy street between low stone houses, closed shutters, street lamps burned out, church domes with a cross against a dark blue sky, thin snow falling. Far right a lone sleigh with one small dim lamp. Quiet, sleeping city, a little sad and expectant.",
+  "02_chevalier_farewell_table": "Private room of a Moscow restaurant at night, candlelight. A table with bottles and glasses; Olenin (centre, army-green coat, glass raised) and several young gentlemen in dark tail-coats around him, laughing, cigars, a champagne bottle. Warm yellow light on dark red walls. Mood of a lively last supper before a long departure.",
+  "03_olenin_rooms_friends_cigar": "Olenin's Moscow flat late at night: a lamp-lit study with open trunks, a travelling coat on a chair. Friend in a dark coat lies on a sofa at left smoking a cigar; Olenin stands at centre packing a small case. Heavy curtains, carpet, a table with papers. Tired, quiet, tender mood of parting.",
+  "04_farewell_porch_troika": "Morning at the front door of a Moscow house, snow on the street. A post troika with bells stands at right, Vanyusha already on the box seat. Olenin in a fur-collared army coat at centre embraces a friend; two other young gentlemen wave from the steps at left. A coachman holds the reins. Cold bright breath in the air, warm friendship.",
+  "05_troika_leaves_moscow_snow": "A troika racing along a snowy road leaving Moscow: three horses with a bow-shaped yoke, the driver on the box, Olenin seated in the open sleigh at centre wiping his eyes, Vanyusha beside him. Behind, left, small domes and city gates; ahead open white fields. Low morning sun, blowing snow, a feeling of rushing away.",
+  "06_olenin_moscow_ballroom_memory": "A memory of Olenin's Moscow youth: a brightly lit ballroom with chandeliers, dancing couples in 1840s gowns and tail-coats, a gaming table with cards at right where young Olenin (slim, dark moustache, evening coat) sits among friends. Warm, wasteful, glittering; slightly hazy dreamlike edges.",
+  "07_post_station_night_horses": "A post station yard at dusk on the Russian highway. A low wooden station house with one lit window at left, a striped milepost, fresh horses led out by a driver in a sheepskin coat at right, the troika at centre with Olenin and Vanyusha getting back in. Falling snow, blue evening, lantern glow.",
+  "08_olenin_sleigh_moonlit_thoughts": "Night on a snowy road: the troika, small, crossing a vast white plain under a full moon, long blue shadows. Olenin in the sleigh at centre-left, head bowed in a fur collar, lost in thought of the girl he left. Telegraph-free empty horizon, dark fir line far right. Still, melancholy and dreamy.",
+  "09_station_room_morning_tea": "Inside a post station room, morning: a bare wooden table with a copper samovar, glasses and bundles; Olenin in army coat sits at the table drinking tea at centre, Vanyusha at left tying parcels, a sullen station-keeper in the doorway at right. Frosted window, pale light, icons in the corner. Ordinary journey tiredness.",
+  "10_olenin_sleigh_counting_money": "Daytime on a flat snowy highway: Olenin sits in the sleigh at centre with a small notebook and pencil, counting his expenses and future plans, Vanyusha dozing next to him against the luggage; the driver's back at left, three horses' rumps ahead. Pale grey sky, endless road, monotonous mood.",
+  "11_steppe_road_cart_sunny": "Southern Russia, snow gone: a dusty cart road crossing a wide Don steppe with yellow grass, a distant windmill, a few cattle. Olenin and Vanyusha ride in a covered cart at centre, travelling coat open, a Cossack driver in front. Bright thin sky, warm light, feeling of a new, freer land opening.",
+  "12_nogai_steppe_cart_evening": "Evening on the Nogai steppe beyond Stavropol: the cart and three riders in the distance on a flat plain of tall dry grass, a Nogai camp with round yurts and smoke on the horizon left, a camel at right. The sun low and orange, long shadows, vast dry sky.",
+  "13_first_sight_snow_mountains": "Clear late-afternoon on the steppe road. Olenin stands up in the cart at left, hand pointing, Vanyusha beside him; in front across the whole horizon a long chain of white snow-capped Caucasus peaks floating above blue haze and cloud, pink at the tops. Driver looking back indifferently. Awe and delight.",
+  "14_greben_terek_landscape": "The Greben line of the Terek, wide landscape: the brown wide Terek river with sandbanks at the bottom, a forest ridge and a row of stanitsa roofs with poplars on the middle bank, far behind on the horizon the blue-white snow mountains. Warm hazy light, reeds, a lone watch tower on a bend. Wide empty view, no people.",
+  "15_cossack_family_old_believers_hut": "Interior of a Greben Cossack hut, evening: a clean room with icons in the corner, a bench, a loom, a big stove. Cossack mother (Ulita type, grey kerchief) at left spinning, a strong young Cossack woman in a pink dress and white kerchief (Maryanka) in the middle weaving, an old bearded Cossack in a dark zipun by the window at right mending a rifle. Warm quiet family pride.",
+  "16_novomlinskaya_stanitsa_wide": "The stanitsa Novomlinskaya seen from the road: a wide sandy street, huts on high wooden posts with reed roofs, wattle fences, tall poplars and fruit gardens, a church with a small bell tower at centre, beyond, a green belt of forest and far white mountains. Late afternoon, cattle dust, small figures. Peaceful, strong, exotic.",
+  "17_evening_cattle_street_stanitsa": "Sunset in the stanitsa: dust gold in the air, herds of buffalo and cows driven down the wide street between huts on posts, Cossack women in bright dresses at the gates calling them, a boy with a whip, a girl with a yoke. Mountains pink at the end of the street. Rich colour, evening bustle.",
+  "18_ulita_yard_dusk_milking": "Mother Ulita's yard at dusk: a wattle-fenced courtyard with the cornet's raised hut at left, a milk-cow at centre, Mother Ulita (old, broad, grey kerchief, grey-dark dress) milking and talking over her shoulder, a young girl Maryanka in the right doorway. Chickens, a haystack, warm last light.",
+  "19_women_gossip_bench_dusk": "Evening on the street in front of a hut: five Cossack women sit and stand by the earth bench at the wall, in bright dresses and kerchiefs, one tall mannish old woman at left talking with big gestures, Mother Ulita seated at right, listening. Pink dusk sky, a puppy asleep. Gossip, gentle warmth.",
+  "20_ulita_neighbour_close_talk": "Close composition at the doorstep: Mother Ulita seated on the threshold at left with arms folded, the tall old neighbour woman at right leaning on the fence post, deep in talk about their sons; the first star in a deep blue sky, a lit window behind. Quiet maternal worry.",
+  "21_cordon_tower_terek_wide": "A Cossack cordon post on the Terek: a tall wooden watch-tower with a platform at centre, low reed-roofed huts, a hay-stack and horses, a high bank above the broad brown river with reed beds; across the river a grey plain and blue foothills. Bright late afternoon, armed Cossacks small in the yard. Watchful, frontier mood.",
+  "22_cossacks_cordon_yard_horses": "The yard of the cordon: four Cossacks in dark cherkeskas and papakhas, with rifles and sabres, resting by hobbled saddle horses, one cleaning a gun, another smoking on a log, a samovar. Huts at left, tower at right, dry earth. Relaxed, ready; sun low and warm.",
+  "23_lukashka_on_tower": "Lukashka on the watch tower, seen from below and slightly right: a tall handsome young Cossack in dark brown cherkeska, black papakha with red crown, silver cartridge-cases and dagger, leaning on the railing and looking across the Terek at a far aul with smoke and tiny figures. Sky pale gold. Proud, alert.",
+  "24_eroshka_arrives_with_dog": "Uncle Eroshka strides in from the right along the river path: a huge old hunter with a wide white beard, patched dark-red beshmet over an open shirt, bare grey chest, long gun on his shoulder; his big dog Lyam bounds beside him. The cordon tower and Cossacks stand at left, turning to greet him. Bright sunny evening, merry.",
+  "25_eroshka_lukashka_cordon_talk": "At the cordon: Uncle Eroshka sits on a log at left, huge and cheerful, holding his gun, laughing; Lukashka stands at right, arms folded, listening and talking back; a sleepy Cossack sits behind. Evening gold on the huts, the Terek behind. Old man's boasts and a young man's pride.",
+  "26_cordon_dusk_nazarka_pheasant": "Dusk at the cordon: Nazarka (young lad, plain brown coat, papakha) pushes through a group of Cossacks holding a live pheasant under his arm and grinning, the others laughing around him. Huts with reed roofs behind, a faint first star, orange sky fading to blue. Playful camp scene.",
+  "27_pilaf_fire_cordon": "Night fire at the cordon: a big iron pot on a camp fire in the yard, two Cossacks plucking a pheasant and stirring pilaf at left, others sitting around in firelight in cherkeskas and papakhas, sparks rising. Huts dark behind, tower silhouette at right. Warm orange glow, supper mood.",
+  "28_lukashka_nazarka_banter_walk": "Lukashka walks along the cordon fence at night, whistling, teeth flashing, with Nazarka at right laughing and gesturing; a lantern on a post throws a yellow patch; the dark Terek reeds behind. Black sky with soft stars. Teasing talk about girls.",
+  "29_night_bank_patrol": "Dark night on the Terek bank: Uncle Eroshka and three Cossacks in dark burkas walk in single file at left along the high bank above the river, rifles slung, barely visible against black reeds; a thin pale glimmer of water at right, huge dark sky. Silent, tense.",
+  "30_reeds_ambush_burkas": "A hide in the reeds on the bank: two Cossacks, Nazarka and Ergushov, spread their burkas and lie behind a heap of driftwood and tall reeds, rifles ready, only dark shapes against the faint river glow; the Terek is a wide dark plain beyond. Deep blue night, motionless, whispers.",
+  "31_starry_night_terek_watch": "Lukashka alone on watch: a dark night warm and windless, stars shining only on the left half of the sky; he sits small at centre-right on the high bank in a burka with his rifle across his knees, the black wide Terek and reed beds spreading out below; two sleeping friends as lumps at left. Vast silent night.",
+  "32_black_cloud_dark_river": "The same river night later: a huge black cloud covers the sky from left to right, stars gone; the Terek is a pale uneasy strip, a dark log-shaped patch drifts slowly far out on the water; Lukashka's tiny silhouette stands rigid on the bank at left. Heavy, ominous but quiet.",
+  "33_lukashka_wakes_friends": "Pre-dawn, dim blue: on the bank Lukashka crouches at centre with his gun and touches Ergushov's shoulder; Nazarka lies waking at left, Ergushov sits up at right gripping his rifle. Dark river with a barely visible drifting log in the background. Whispered urgency.",
+  "34_shots_over_dark_river": "A wide, distant night view: the dark Terek with a drifting log far out and small shapes in the water, a faint bright flash and a thread of smoke from the bank; on the bank three Cossack silhouettes stand with rifles at left, one pointing. No faces, no wounds, only silhouettes, smoke and the black water. Taut.",
+  "35_lukashka_wades_in_silhouette": "Grey pre-dawn: Lukashka, in white shirt, has thrown his cherkeska on the sand and wades into the shallow brown river from the left bank, small and seen from behind, towards a dark shape lying on a sandbar far out; Ergushov and Nazarka watch from the reeds at right. Misty, calm, grave.",
+  "36_dawn_mist_bank_cossacks_haul": "Dawn on the Terek: pale mist on the water, reeds in cold pink light. Far at centre two Cossack silhouettes in the water pull a dark long shape wrapped in cloth toward the bank, others holding ropes on the sand; Uncle Eroshka coming along the bank path at right with his dog. Quiet, solemn, no details.",
+  "37_circle_round_covered_body": "Morning on the sandy bank: a ring of Cossacks and a few cordon men seen from behind and from the side around a shape on the sand covered fully with a grey burka; only boots of the dead man hint. Lukashka stands at left with his arms hanging, Eroshka at right shaking his head. Sober, neutral light, no blood.",
+  "38_body_carried_on_burka": "A small procession in the early sun: four Cossacks carry a long burka-wrapped bundle on a stretcher made of two rifles and a horse-cloth along a sandy path through the reeds toward the stanitsa, seen from the side at a distance; one Cossack leads a horse with its saddle. Quiet, heavy walking rhythm.",
+  "39_sunrise_terek_eroshka_lukashka": "Sunrise on the Terek: Eroshka (huge, white beard) and Lukashka stand together on the sandy bank at centre-left, looking at the brilliant river and the great ridge of snow mountains pink and gold beyond; the dewy green reeds sparkle. Peaceful, wide, human thoughtfulness after the night.",
+  "40_infantry_enters_stanitsa": "Two companies of Russian infantry in grey-green coats and white-topped caps enter the stanitsa along the dusty main street, a drummer at front, rifles on shoulders, officers on horses at the head; Cossack women and children at gates watch; huts on posts, poplars. Late afternoon dust and gold.",
+  "41_olenin_vanyusha_cart_street": "Olenin (green army coat, cap) rides on a baggage cart with Vanyusha past huts on high posts down the stanitsa street, Vanyusha looks anxiously around, Olenin looks curious and happy; a Cossack girl in the distance carries water. Hot, dusty, strange new world.",
+  "42_vanyusha_grumbling": "Standing in the street at the edge of the yard: Vanyusha (round face, brown livery coat) with arms full of bundles speaks reproachfully to Olenin, who laughs at him with amusement; an unharnessed cart behind them, a Cossack hut with reed roof right, a pig near the fence. Humorous, hot noon.",
+  "43_hut_passage_ulita": "Inside the dark hut passage: Olenin at left, polite, cap in hand, asking about lodgings; Mother Ulita at right, broad, grey kerchief, arms crossed, looking at him coldly; behind her in the shadow the wild young Maryanka peeps in white kerchief and pink dress. Bright door light behind Olenin.",
+  "44_cornet_back_from_fishing": "Evening in the cornet's courtyard: the stout grey Cornet Ilya Vasilyevich (blue-grey Cossack coat, round moustache) returns from fishing through the gate at right, carrying a net and a bucket of fish, Mother Ulita at left meeting him and pointing at the new lodgers; Vanyusha unloading trunks near the cart at centre. Soft gold light.",
+  "45_olenin_room_night_candle": "Olenin's room in the cornet's hut at night: a bare wooden room with a Cossack bed with pillows, a table with a candle and a book, rifle on the wall, an open window with a dark sky. Olenin (shirt, no hat) sits at the table thinking; Vanyusha sleeps on a bench in the corner. Warm candle light, still.",
+  "46_eroshka_at_window": "Night: Uncle Eroshka, huge, bare grey chest under the red beshmet, drunk, his white beard glowing in candle light, leans in at the open window outside left, grinning, holding a jug; Olenin inside at right looks up, amazed. Dark yard with a dog at his feet. Comic and warm.",
+  "47_eroshka_bows_to_icons": "Inside Olenin's room by candle: Uncle Eroshka makes the sign of the cross before the icon in the corner at left, then turns his arms wide to Olenin at right, who smiles. The jug stands on the table, a pail of wine; wide wooden walls, long shadows. Intimacy between a gruff old man and a young stranger.",
+  "48_vanyusha_unpacks_room": "Morning in Olenin's room: Vanyusha, freshly shaved, unpacks trunks and arranges boots and a cavalry coat on wall pegs and the table, pleased with himself; Olenin in the doorway at right, in cap. A shaft of sun, rugs, linen, a samovar on the floor. Busy domestic comedy.",
+  "49_maryanka_water_yoke_gate": "Maryanka (tall, strong, white kerchief, pink dress, blue vest) comes in through the wattle gate at centre carrying two full buckets on a yoke, back straight, not turning her head; Uncle Eroshka at left leans on the fence staring admiringly, Olenin at right on the porch staring too. Bright sunny noon.",
+  "50_maryanka_angry_yard": "Maryanka in the yard, brow knitted, hands on hips, scolding at the right; Eroshka at left laughing with his head thrown back, hiding behind the woodpile; Olenin on the porch at centre looking flustered. Hens scatter, bright afternoon, flat colour.",
+  "51_tattoo_square_dusk": "The stanitsa square at dusk: the drummer sounds the tattoo near the stanitsa office; Cossacks returning from work with scythes and carts, women with bundles on heads, soldiers lined up at the right, a few lights in huts. Soft purple sky, gentle commotion; the big white mountains faint over the roofs.",
+  "52_lukashka_girls_circle": "Dusk on the street: a circle of Cossack girls and women in kerchiefs on the earth bench at the right (including Maryanka in pink dress and Ustenka in yellow), Lukashka at left lifts his black papakha and stands before them; Nazarka behind him smiling. A hush; stars come out.",
+  "53_ulita_old_women_bench_night": "The earth bench by Ulita's hut at night: Mother Ulita and two old women sitting in a row at right, shawls round them, gossiping, one points at drunk Ergushov stumbling at left, held by Nazarka. Moonlit dust, wattle fence. Village humour.",
+  "54_lukashka_maryanka_porch": "Night at the cornet's hut: Maryanka sits on the top step of the porch at right, smiling slightly with calm face; Lukashka stands at the bottom left, papakha in hand, speaking to her; a candle gleams in the window behind. Moonlight, quiet young love and teasing.",
+  "55_lukashka_under_window_night": "Deep night: Maryanka stands inside at the dark open window of the hut at right, only her white kerchief visible; outside at left Lukashka leans against the wattle fence in the shadows with his arm up on the sill; a wide dark yard, lonely stars, crescent moon. Secret romance.",
+  "56_olenin_yard_maryanka_enters_hut": "Evening in the cornet's yard: Olenin stands at left looking after Maryanka (pink dress, white kerchief), who is just entering the hut door at the right with a pail; Eroshka sits on a log nearby with a bottle. Golden low sun, tall sunflowers, ladder to the porch.",
+  "57_eroshka_olenin_porch_chikhir": "Evening on the hut porch: Uncle Eroshka sits at left on the step with a bottle and cup, talking with grand gestures; Olenin sits opposite at right, leaning on the rail, smiling; a lamp on the step, jug and bread, dark yard and fruit trees behind. Warm, talkative night.",
+  "58_eroshka_olenin_bottle_lantern": "Late night in the yard: the old man sits cross-legged on the ground with a bottle between his knees and a lantern beside him, drunk and philosophical, hands apart; Olenin sits on a stool listening, chin on his hand. Dark fence, apple tree, far barking dog. Lantern pool of light.",
+  "59_boar_tale_thicket_silhouette": "The story of the old man's hunt, shown as a scene: a dense dark thicket at dusk at left, Eroshka (young, with gun) crouching still behind a log, the shadowy shape of a sow and piglets in the reeds at right, a pale moon through branches. Hush of the hunt.",
+  "60_sleeping_stanitsa_moon_song": "Night in the stanitsa: the last lights are out in the huts on posts, the street is empty silver sand; on the cornet's porch Eroshka and Olenin sit very still at left listening to a far singing voice; a half moon over the roofs, mountains pale in the distance. Hushed, romantic.",
+  "61_eroshka_hut_yard_gear": "Uncle Eroshka's poor hut and yard on the edge of the stanitsa: a half-ruined wattle hut, hunting nets, decoy cages, a hanging rifle on a nail, a drying hide, a pack of dogs by the door; Eroshka himself sitting on the doorstep with a pipe, big and grey, hands on knees. Warm afternoon, lonely free old man.",
+  "62_lukashka_enters_eroshka_hut": "At night Lukashka (papakha tilted, carrying his gun) pushes the low door of Eroshka's hut open and steps in from the left, calling out in Tatar; Eroshka sits at centre by the table startled and pleased, a lamp on the table, dogs at his feet; walls hung with rifles. Lamp-lit hut.",
+  "63_eroshka_lukashka_wine_table": "The two sit at Eroshka's table, the old man pouring wine from a chapura into small cups; Lukashka sits opposite with his papakha pushed back, leaning on one elbow; a smoky oil lamp, bread and a dried fish on the table, a rifle on the wall. Warm yellow flicker.",
+  "64_eroshka_reminisces_firelight": "Eroshka tells of his own youth: a big shadow of the old man cast on the wall by firelight, he gestures with both hands, white beard lit gold; Lukashka at right listens, serious. The stove glow, the low hut. Sense of a vanished glorious time.",
+  "65_eroshka_lukashka_close_talk": "A closer pair view: Eroshka sits forward at left, touching Lukashka's knee while advising him; Lukashka at right looks down, thoughtful, cup in hand; the lamp flame between them lighting both faces from below. Deep brown wall behind.",
+  "66_misty_night_street_lukashka": "Damp dewy mist rising in the stanitsa at night: Lukashka walks alone down the empty sandy street at left, gun on his shoulder, past huts and wattle fences wreathed in white mist; a single lit window in the distance. Moon through haze, still.",
+  "67_lukashka_hut_interior_mother": "Interior of Lukashka's hut at night: a plain room with a big whitewashed stove at left where his old mother (stout, grey kerchief, brown dress) stands shaking her head, a bench, a table with a candle, a young mute sister Stepka at right; Lukashka stands at centre with his gun, wolfing food. Domestic, warm, dim.",
+  "68_mother_and_lukashka_table": "Close at the table: Lukashka, tall, eats and speaks, with a spoon; his old mother seated opposite listens with her hand on her cheek, Stepka at the stove nodding and smiling; a candle. They speak about matchmaking and a coming marriage. Cosy, brown tones.",
+  "69_lukashka_cleans_gun_yard": "Lukashka in his own yard at night preparing to leave: sitting on a stump at centre, oiling his long gun and checking the cartridge cases; a saddled horse behind him; the mother at the hut door at right with a lantern, anxious. Soft moonlit mist, stars.",
+  "70_eroshka_calls_dogs_dawn": "Dawn at the cornet's yard: Uncle Eroshka at the gate at left whistling up his dogs, gun on shoulder, two lean hounds bounding; Vanyusha in the window yawning at right; pearly morning mist, rooster, sun just touching the roofs. Fresh hunting day.",
+  "71_olenin_window_mountains_morning": "Olenin leans from the open window of his room at right in shirt-sleeves, delighted: between the huts and gardens in the fresh morning the whole white range of the snow mountains blazes pink-gold; Eroshka's dog at the fence below. The sky clear, dew sparkling. Joy.",
+  "72_cornet_tea_table_three": "In the cornet's best room, morning: the stout grey Cornet Ilya Vasilyevich (blue-grey coat, round moustache) at the head of a table with a samovar and a glass of tea, speaking politely; Olenin at right listening; Uncle Eroshka at left, huge, his hat in his lap, scoffing. Icons, a clock on the wall. Comic social contrast.",
+  "73_eroshka_teases_girl_yard": "In the yard: Uncle Eroshka at left spreads his arms playfully as if to seize Maryanka, who ducks past him at centre with a basket, scornful, in her pink dress and kerchief; Olenin at right on the step watches, amused and smitten. Bright morning, chickens.",
+  "74_eroshka_olenin_walk_fence": "Eroshka and Olenin walk down a village lane at left to right between wattle fences and gardens, the old man talking and waving, Olenin with a rifle on his shoulder; a calf, vines overhead; the snow mountains above the roofs. Fresh morning, lively talk.",
+  "75_eroshka_tells_story_path": "At the edge of the stanitsa on a path leading to the forest: the old man stops short and turns, hands up, to tell something; Olenin listens at right with the gun; field with wild plums and tall dry grass, a dark green forest line ahead, blue sky.",
+  "76_mist_lifting_gate_forest": "Morning mist lifting off the wet reed roofs of the stanitsa; at centre the two hunters with gun and dog pass the wattle gate and walk out along the path toward the dark forest; the haze turning into dew on the grass; rosy light. Fresh, quiet.",
+  "77_pheasant_in_forest": "In the forest: Olenin aims upward at a pheasant perched on a branch at centre; Uncle Eroshka at left whispers, finger on lips; old tall trees with grape vines, soft green light, dog crouching. Hunter's tension.",
+  "78_deer_lair_hollow": "A forest hollow with a stag's trampled lair at centre (flattened grass, broken twigs); Eroshka at left pointing at tracks on the ground; Olenin at right looking curiously; thick wild vines hang from big trees, dappled sun, mosquitoes in the light. Hunter's lesson.",
+  "79_olenin_climbs_thorn_hedge": "Next day: Olenin alone, in cherkeska and papakha, climbs over a hedge of thorns at the left edge of the stanitsa, tearing his sleeve; his black dog already running ahead into a meadow where two pheasants fly up; forest wall beyond. Sunny, free.",
+  "80_forest_noon_mosquitoes": "Deep forest in hot noon: Olenin small at centre-left pushes through tall grass and brambles under huge old trees hung with wild vines; myriads of mosquitoes shown as a haze of dots in sunbeams; his dog grizzled with them. A clear still day, humid green heat.",
+  "81_olenin_in_deer_lair": "Olenin lies at rest in the stag's lair in the thicket at centre-right, hands behind his head, looking up at the patch of sky between the leaves; the dog beside him; a thick wall of leaves and a ray of light; a quiet philosophical hour of happiness. Soft green light.",
+  "82_forest_darkens_wind": "Late in the day the forest darkens: the wind bends the tops of old broken trees, big birds wheel and shriek around nests; Olenin at centre-left, with his dog pulling ahead, looks around, a little lost; stormy grey-green light, slightly gloomy.",
+  "83_terek_bank_cordon_gate": "Olenin steps out of the forest onto the open bank of the Terek at the Nizhneprotochny cordon: the brown moving river with sandbars, the watch-tower, a saddled hobbled horse, Cossacks near the huts at right; far across, a small peaceful aul. Sudden sunny relief, wide.",
+  "84_scout_tells_brothers": "Cossacks sit in a circle in the cordon yard: a scout interpreter in Tatar coat and fur cap (centre) tells a story with hands, pointing across the river at the bluish mountain gorge; Lukashka sits close at right, intent; Olenin standing at left outside the circle. Shadow of the tower, afternoon light.",
+  "85_sotnik_lukashka_cap_off": "Mounted officer (the sotnik) in a plain army coat with his stanitsa chief and two Cossacks arrives at the cordon; Lukashka at centre takes off his cap and steps forward, serious and proud, before the horses; the other Cossacks stand in a line at right looking down. Dust, evening sun.",
+  "86_sotnik_rides_away": "The sotnik, a lean officer in an army cap, speaking in kind official tone from his horse at left toward the Cossacks; the stanitsa chief behind; Olenin stands apart at right holding a cigarette and watching; low sun and long shadows on the cordon yard. Authority and quiet awe.",
+  "87_olenin_lukashka_forest_road_dusk": "Olenin and Lukashka walk side by side down a sandy forest road at dusk, Olenin in cherkeska and papakha, rifle slung; Lukashka beside him, dark and slim, with his gun; big trees at both sides with vines; far glow behind trees. Friendly talk, soft golden-green light.",
+  "88_olenin_lukashka_dark_forest_edge": "Close view, deeper into the dusk: Olenin and Lukashka stop side by side by an old plane tree at the forest edge, talking earnestly; the wind stirs the huge trees; warm last light in the distance; a marsh with reeds at the left. Evening, two figures, solid conversation.",
+  "89_olenin_gives_grey_horse_yard": "Dark yard of the cornet's hut at night, a lantern on a post: Vanyusha leads out a grey horse at left; Lukashka stands at centre confused, holding the bridle; Olenin on the porch step at right, insisting with open hands. Wattle fence, night sky.",
+  "90_olenin_lukashka_wine_room": "In Olenin's room at night: Lukashka sits at the table at left with a wine chapura in hand, drinking; Olenin sits opposite at right, pouring; a candle, two cups; Vanyusha's silhouette at the door. Warm and a little awkward kunak friendship begins.",
+  "91_lukashka_gallops_home": "Moonlit street: Lukashka leaps up on the grey horse like a cat in front of the gate and rides off at a trot down the sand street; Olenin watching from his window at left; his old mother at her gate far right with a lantern. Night, silver shadows, stars.",
+  "92_olenin_daily_life_porch": "The porch of Olenin's hut in the quiet early hours: Olenin in shirt-sleeves sits on the step cleaning his rifle; the hunting dog, a kettle; the stanitsa waking in the background, women with buckets, snow mountains pale blue. Peaceful routine, fresh air.",
+  "93_hunting_dawn_forest_olenin_dog": "Olenin hunting alone at dawn: he walks with his dog at centre along a sandy forest path between huge trees dripping dew; shafts of sunrise light fall through, a pheasant flies up; mist on a meadow at right. Calm happy solitude.",
+  "94_beletsky_arrives_porch": "Beletsky, a slim worldly officer with light-brown curls, dark blue-grey coat with red collar and cap, arrives in the yard at right; Olenin recognises him on the porch at left and opens his arms; Vanyusha stands staring; a cart with his trunks at the gate. Bright afternoon.",
+  "95_beletsky_olenin_room_talk": "In Olenin's room in the evening: Beletsky sits on the bed at left in his open coat, talking animatedly, a cigar; Olenin at the table at right listens a bit wearily; a candle, books and rifle on the wall; the window dark. A different world of Petersburg talk enters.",
+  "96_olenin_porch_samovar_morning": "Early morning on the porch: Vanyusha at left blows the samovar with an old boot-top; Olenin in white shirt gets his horse back from the river, his wet horse at right; the old landlady's smoke from the little hut, Maryanka milking a cow at centre-back. Soft slanting sun, rich colours.",
+  "97_olenin_reads_porch_tea": "Olenin sits on the porch step in a patch of shade with a book, a pipe and a glass of tea, at left; he looks up toward the yard where Maryanka passes carrying a pail, at right; sunlight flooding the yard, sparrows. Quiet, contented.",
+  "98_beletsky_olenin_porch_talk": "Beletsky in a Caucasian officer's frock coat arrives in the yard at right and greets Olenin on the porch; they talk and laugh over tea at the small table; Vanyusha serving. Morning light, geraniums, a Cossack dog. Friendly irony.",
+  "99_olenin_beletsky_laughing_yard": "In the yard: Beletsky points up laughing, with comic exaggeration, at Olenin who shakes his head; the two stand at centre near the well; hens, fence, sunny noon. Beletsky is teasing about the girls and the invitation to the party.",
+  "100_street_noon_olenin_beletsky": "Walking in the stanitsa at midday: Olenin and Beletsky stroll side by side along the hot sandy street at centre, past huts on posts, vines and a woman at a gate; a Cossack riding by; the snow mountains shining clear. Casual conversation.",
+  "101_beletsky_hut_interior_rugs": "Interior of Beletsky's hut (also on posts): the front room with feather beds, rugs and cushions piled along the wall, a rich carpet with weapons, a silver-mounted gun, a table with bottles and sweets; Beletsky at left directs Vanyusha-type servant arranging things; Olenin at right at the top of a short ladder. Evening prep.",
+  "102_girls_climb_ladder_beletsky_hut": "At dusk: Maryanka (pink dress, white kerchief) and Ustenka (yellow dress, red kerchief), an old woman with them, climb the steep little ladder to Beletsky's hut door at left; Beletsky bows at the top; Olenin watches at the right below. Warm lit doorway, blue dusk.",
+  "103_ustenka_prayer_honey_chikhir": "Inside, candles: Ustenka (small, red kerchief, yellow dress) holds up a glass at centre, laughing and inviting a prayer for her angel; Beletsky stirring honey into glasses at left; Maryanka seated apart at right with lowered eyes; table with sweets. Warm intimate glow, rugs.",
+  "104_party_beletsky_maryanka": "The evening party: girls in kerchiefs seated on the rug at left, Beletsky standing and talking with an arm out toward Maryanka; Olenin sits at right; sweets and bottles on the low table; candles. Friendly stiffness and curiosity between two worlds.",
+  "105_beletsky_chatter_ustenka": "Beletsky laughingly tries to hold a polite party at centre, a hand on his chest, chattering, while Ustenka beside him giggles and teases; Maryanka and Olenin are seated at the far right in shadow, whispering in French and in shy glances; lamps and candles flicker.",
+  "106_olenin_maryanka_corner_close": "The corner of the room: Maryanka stands at left, beautiful and calm, an arm folded, her face turned aside; Olenin before her at right, leaning down, asking something earnestly; the dim candle; the others a blur of laughing guests behind. Soft longing; no kiss shown.",
+  "107_olenin_walk_home_night": "Olenin walking home alone at night along the sandy street at centre-left, hands in pockets, head up; the night sky star-sprinkled, moon behind a poplar; dark huts, a late light in one window; far soft dog bark. Happiness mixed with confusion.",
+  "108_olenin_rooted_stanitsa_life_day": "Olenin in full Cossack dress (brown cherkeska, papakha) in the afternoon stanitsa street at centre, relaxed, smiling, greeting a Cossack woman at a gate at right; a cart of grapes passes; mountains beyond; he looks like one of them. Golden warm afternoon, belonging.",
+  "109_lukashka_rides_to_olenin": "Lukashka on the beautiful grey horse rides into the yard at left; he looks finer than ever, in black papakha with red crown, silver cartridge-cases; Olenin stands near the porch at right with a hand on the neck of the horse, admiring. Sunny, bright festive colour.",
+  "110_lukashka_olenin_talk_gate": "At the wattle gate: Lukashka, still on his horse at left, leans down to speak with Olenin standing at right, who smiles but looks slightly constrained; the gate, a small orchard, long shadows. Their kunak friendship and unspoken rivalry. Warm evening.",
+  "111_lukashka_at_window_old_woman": "Night: Lukashka, a dark shape in the shadows, stands pressed against the cornet's hut wall under a window at left; inside, a lit window with Maryanka's silhouette at right and the old woman's voice calling; Olenin's window dark above. Quiet moonlit yard. Tension.",
+  "112_olenin_sad_betrothal_lights": "Evening: Olenin sits alone on his porch at left with paper and pen across his knee, looking across the yard at the lit windows of the cornet's hut at right where the betrothal party sounds, silhouettes in the light; Lukashka and his mother cross the yard far right in their best clothes. Dusk and loneliness.",
+  "113_eroshka_drunk_staggers_in": "Uncle Eroshka, very drunk, face red, white beard dishevelled, staggers into Olenin's room from the right, arms wide, an empty cup in hand; Olenin at left, laughing and holding him up; the candle flickers; Vanyusha frowning in the corner. Comic late night.",
+  "114_eroshka_dances_laughing": "Eroshka dances a rough old Cossack dance in the middle of the room, hands at his belt, white beard flying, bare grey chest; Olenin on the bench at right laughing helplessly; a lamp swings, shadows on wall. Wild humorous energy.",
+  "115_eroshka_snatches_gun_night": "Eroshka suddenly snatches his gun from the wall at left and cries out his song in a ringing voice, stern and mad with joy; Olenin at right, half rising; Vanyusha in the doorway scared; the candle flame bending. Dark window, lively wild mood.",
+  "116_august_gardens_heat_wide": "August in the stanitsa: white-hot noon sky without a cloud, endless green vineyards and fruit gardens beyond the huts, a lane between wattle fences, arbas (high two-wheeled carts) loaded with grapes; shimmering heat; no people in the near ground. Bright yellow and green, abundance.",
+  "117_cornet_family_dinner_arba": "At noon in the garden: Maryanka sits under a peach tree at left taking dinner out from under an unhitched arba; her father the cornet washes his hands from a jug opposite on a spread horse-cloth; the old mother and a small boy beside; a basket of grapes. Shade, dappled sun, rural peace.",
+  "118_grape_harvest_vineyard_work": "Vineyard in full harvest: women and girls in bright dresses and white kerchiefs (Maryanka among them, pink dress, a basket) cut bunches among the green vines; men carry baskets to a cart; Ustenka laughing at right. Blue sky, rows of vines, ripe purple bunches. Merry labour.",
+  "119_girls_asleep_under_arba": "Under a tall arba cart in the garden shade: Maryanka lies on a mat with a kerchief over her eyes at left, a little boy beside her; Ustenka just dives in beside her at right, grinning; mosquitoes and bright sun beyond the shade. Warm afternoon, giggling.",
+  "120_ustenka_teases_maryanka": "Close: Ustenka (red kerchief, yellow dress) props on one elbow at left whispering into Maryanka's ear, Maryanka, face half hidden, blushes at right; under the arba the shade is green; light dapples. Girlish secrets.",
+  "121_maryanka_pensive_smile": "Maryanka sits up under the arba at centre with her kerchief off her hair, thoughtful, smiling to herself; Ustenka beside her at right with arms around her knees; leaves of a pear tree overhead. Soft rose light. Her heart waking.",
+  "122_olenin_gun_arba_girls": "In the garden: Olenin with a gun on his shoulder stands at the pear tree at left, talking to the two girls who sit under the arba at right with their kerchiefs tidied; low slanting sun scorches the scene; green boughs woven by Ustenka. Gentle flirting, hot light.",
+  "123_olenin_vine_rows_sunset": "Evening in the vineyard rows: Olenin at left plucks a bunch of grapes, looking at distant Maryanka in her blue shift among the vines at right; the sun low behind the garden fence, coolness; a bunch of purple grapes in front. Golden transparent leaves.",
+  "124_olenin_ashamed_vineyard": "Olenin and Maryanka stand awkwardly face to face between rows of vines at dusk, he at left with a lowered head and a hand at his cap, ashamed of his clumsy words; she at right with folded arms and quiet reserve; Ustenka hidden laughing behind a vine at far right.",
+  "125_olenin_hunting_dusk_returns": "At dusk Olenin walks home from hunting at left with a dog and an empty game bag, crossing the yard; the cornet's hut door stands open; a glimpse of a blue shirt inside; Vanyusha at right watching. The garden shadow, far laughter. Slight anticipation.",
+  "126_nazarka_blackmail_yard": "Night yard: a short young Cossack in a white papakha, Nazarka, stands at centre and speaks loudly and mockingly at Olenin; Olenin, pale, grips his arm at left; a candle in the hut window casts a yellow light; the dark orchard behind. Tense, comic and menacing.",
+  "127_cossacks_raid_column_rides_out": "The raid: a long column of Russian infantry and Cossack horsemen marches out across the plain at dawn from the left to the right, the commander on horse in front; Olenin among horsemen at centre in army coat; the dust, a wide grey-gold steppe; far snow mountains. Small figures, no violence.",
+  "128_olenin_restless_porch_day": "The next day: Olenin sits on the porch step at centre-left, a book unread on his knee, stares at the yard; Vanyusha peeks anxiously at him from the doorway at right thinking he is ill; the cornet's hut quiet and empty. Hot hazy day, restless mood.",
+  "129_olenin_letter_lamp_close": "Close night scene: Olenin writes at a small table by the window, the lamp casting a gold pool on his hand and a letter covered with lines; moths around the flame; outside, deep blue night; the rifle on the wall; a book. He is working out a letter that nobody will receive.",
+  "130_landlords_hut_candle_sewing": "Interior of the cornet's hut, night: the old mother on a bench behind the big stove at left winds silk cocoons; Maryanka, bare-headed with dark hair, sews at a table by a candle at centre, then rises to take her kerchief as Olenin enters at the right. Cosy, shy, flickering.",
+  "131_olenin_alone_dark_yard": "Olenin stands alone in the dark yard at centre-left in a cherkeska, looking back at the dimly lit window of the hut where Maryanka's shadow moves, a big night sky with the Pleiades; the ladder and porch, a sleeping dog. Longing, restraint.",
+  "132_olenin_maryanka_dark_porch": "On the dark porch of the cornet's hut under the stars: Olenin at left, bareheaded, pleading with open hands; Maryanka at right, a white shape in her kerchief, her face turned away toward the dark garden. Pale moon, silence. No embrace; distance between them.",
+  "133_holiday_square_sunset": "A festival evening: the square of the stanitsa in sunset light, crowds of Cossacks and women in festive clothes (bright beshmets, silk kerchiefs), kids playing lapta, old men on the earth bench by the stanitsa office; wine barrels, a shop with colourful calico; the mountains rosy beyond the roofs. Gleaming colours.",
+  "134_cossack_women_circles_lapta": "The square in front of the stanitsa office in the warm slanting light: Cossack women in bright beshmets and white kerchiefs sit in little circles on the earth benches and the ground, chattering and laughing; at right boys and girls play lapta with a ball and stick; at left a few old men in grey zipuns on the bench. Carefree festive mood.",
+  "135_beletsky_window_square": "Olenin passes Beletsky's hut at the corner of the square; Beletsky calls him from the open window above at right; Olenin looks up and hesitates at left; behind him the square with distant festive crowds. Afternoon sun, the hut on posts with the steep ladder.",
+  "136_beletsky_hut_wine_eroshka": "Inside Beletsky's hut: Eroshka sits at centre on the floor on a rug in a ragged red beshmet with a cup, saying \"Sau bul\" with a grin; Beletsky at left pours chikhir; Olenin at right with a glass; candles; carpets and weapons on the wall. Boisterous friendship.",
+  "137_lukashka_nazarka_ride_into_square": "Two horsemen ride out into the square from a side street: Lukashka on a well-fed bay Kabardian sits a little sideways at centre, in dark cherkeska and black papakha; Nazarka beside him in a white papakha; crowds turn and fall silent; sun low. Dust, swagger, surprise.",
+  "138_lukashka_greets_maryanka_square": "On the square: Lukashka dismounted at left leads his horse by the bridle toward the circle of girls; Maryanka at right, in pink dress, white kerchief, meets his eyes and blushes, stepping back; Ustenka nudging her; thin old man in a zipun gaping at left. Festive light.",
+  "139_lukashka_horse_home_stepka": "Lukashka leads his horse carefully through the wattle gate of his own yard at left; his mute sister Stepka hums and kisses the horse on its nose at right, delighted; his old mother opens the hut door at the porch behind. Sunset, simple joy.",
+  "140_lukashka_toast_mother": "Inside Lukashka's crowded hut at night: Lukashka stands at centre with a full cup of red wine raised carefully to his bowed head, saluting his old mother at left who holds the jug; Nazarka and Ergushov at the table at right calling for vodka, a boy running out of the door with coins; candle, smoke, icons. Homecoming party.",
+  "141_ergushov_nazarka_lukashka_tale": "Close at the table: Lukashka at left tells of the stolen Nogai horses with a wide hand gesture; Nazarka grinning and pointing to himself; Ergushov at right shaking his head in approval; a lantern light; mugs and a jug. Boasting camaraderie.",
+  "142_autumn_night_square_dance": "Autumn night on the street: Lukashka walks out of his yard at left into the cool dark; ahead in the square at right a ring of dancing Cossack girls in bright dress with a fire-like glow of lanterns; stars sharp, the crisp air. Excitement before the round dance.",
+  "143_round_dance_circle_song": "The khorovod in the dark square: a ring of girls in kerchiefs and bright dresses holding hands, singing, stepping in a circle at centre; Maryanka and Ustenka among them; Beletsky and Olenin at left watching; a fire and torches light the faces. Autumn night, rhythm, song.",
+  "144_lukashka_whispers_maryanka": "Lukashka bends toward Maryanka at centre-right, speaking low, his hand extended; she, tall in pink dress, stands straight with half-turned head; behind, the ring of girls; torchlight softly lighting their faces. Close composition, tension between love and pride.",
+  "145_maryanka_leaves_dance": "Maryanka, frightened and angry, steps back out of the ring at right and walks off into the dark with Ustenka; Lukashka stands at left with open arms, startled, the girls staring; torchlight wavering, the square dark behind. Disturbed finish.",
+  "146_three_walk_dark_street_moon": "Very late at night: Maryanka and Ustenka walking away down the dark sandy street at centre, white kerchiefs glowing; Olenin walks a few steps behind them at left; a golden moon sinking toward the steppe, silvery mist over the fields; huts dark. Romantic, hushed.",
+  "147_olenin_proposes_gate_night": "At the wattle gate in the moonlight: Olenin stands at left, bareheaded, speaking to Maryanka at right, who stands very straight, calmly listening, her white kerchief shining; the hut dark behind, the moon over a field; Ustenka's silhouette far down the street. Declaration, still.",
+  "148_olenin_morning_cossacks_ride_past": "Early next morning: Olenin looks out the front door of his hut at left; in the street Cossacks ride past in a hurry, shouting, the cornet in blue-grey coat at their head; Lukashka, red-faced from yesterday's drinking, his papakha pushed back, at centre; dusty light before the sun. Hasty alarm, men shouting.",
+  "149_steppe_sunrise_riders": "Sunrise on the open steppe three versts from the stanitsa: a monotonous dry plain, grass faded, low reeds in hollows, Nogai camps at the far horizon; a group of Cossacks and Olenin on horses in a loose line at centre, tiny; a long pink sky. Wide and sad.",
+  "150_cossacks_ride_silent_cornet": "The Cossack riders move in silence across the steppe: seen from the side, five horsemen at centre with weapons wrapped so they don't jingle; the cornet at left admiring Olenin's horse, Olenin on a fine bay; Lukashka behind at right; the dust and sand dunes. Low sun, tense silence.",
+  "151_shot_far_riders_halt": "A single far shot: the riders stop on the sand plain, heads up; a small puff of smoke far at the horizon among dunes; the cornet agitated at left, Cossacks calmly looking at right; Olenin straining to see; a blue-grey sky. Tiny figures, wide empty landscape.",
+  "152_sand_mound_gurka": "Behind a sand mound: Cossack Gurka loads his rifle, lying at left; Lukashka and Olenin approach crouched at right; the sergeant at centre smiling slightly with a pointing arm; the sand plain, tufts of grass; across the plain a distant second mound with a small puff of smoke. Careful, taut.",
+  "153_hay_load_abreks_song_wide": "A very wide view of the dunes: a cart load of hay being pushed slowly forward by Cossacks sheltering behind it at left; at the far right a bog and a low hill where tiny figures of the abreks sit, lashing themselves together for the last stand; a haze of heat. Still, ominous, no detail.",
+  "154_aftermath_sandhills_covered": "The aftermath on the sand plain at a long distance: Cossacks stand about low grey mounds covered with burkas at the right; a Cossack arba with hay stands at centre with Lukashka lying on it, covered, tended by two comrades; Olenin on horseback far left staring, pale. Pale evening light; sombre, no wounds shown.",
+  "155_maryanka_rejects_olenin_gate": "Dusk at the cornet's gate: Maryanka at right in pink dress and white kerchief, turned toward Olenin with tears and dignity, her hand lifted as if to push him away; Olenin at left bareheaded, begging with open hands; the hut's lit window above; first stars. Final refusal. Poignant.",
+  "156_eroshka_farewell_drinks": "Olenin's emptied room by lamplight: Eroshka sits on the floor at centre with a big cup, flushed, the old man's farewell drink; Olenin standing at right in travelling coat; Vanyusha packing bundles at left; the trunks and a lamp. Heavy, silent goodbye, mixed sentiment.",
+  "157_eroshka_bullet_story_close": "Close: Eroshka sits on the floor, patting his back and telling a story of an old bullet and Cossack friends; Olenin sits on a trunk close by, hardly listening, hands on knees, looking at the floor; Vanyusha in the shadow with a cup. Smoky lamp, warm and sad.",
+  "158_olenin_asks_about_lukashka": "Olenin standing at the door at right in travelling coat, asking about Lukashka; Eroshka sits on the floor at left, shaking his head sadly in lamp light, a half-empty bottle at his side; open door shows a pale dawn. Grave quiet.",
+  "159_eroshka_sits_floor_farewell": "Morning in the hut passage: the old man sits on the floor and will not stand up, hands on his knees, his big white beard lowered, scolding Olenin (\"Is that how people part?\"); Olenin at right in coat and cap, hand on the door; the door light. Painful tenderness.",
+  "160_troika_departs_yard_maryanka_bows": "Morning: the troika stands at the cornet's gate at left; Olenin sits in the cart already, Vanyusha at the reins; Eroshka at right in the red beshmet embraces the departing horse and shouts a last greeting; at the hut door in the distance Maryanka bows indifferently and goes in; snow mountains above the roofs, clear cold dawn. Parting."
+ },
+ "focus": {
+  "01_moscow_night_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_chevalier_farewell_table": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_olenin_rooms_friends_cigar": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_farewell_porch_troika": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_troika_leaves_moscow_snow": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_olenin_moscow_ballroom_memory": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_post_station_night_horses": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_olenin_sleigh_moonlit_thoughts": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_station_room_morning_tea": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_olenin_sleigh_counting_money": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_steppe_road_cart_sunny": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_nogai_steppe_cart_evening": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_first_sight_snow_mountains": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_greben_terek_landscape": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_cossack_family_old_believers_hut": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_novomlinskaya_stanitsa_wide": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_evening_cattle_street_stanitsa": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_ulita_yard_dusk_milking": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_women_gossip_bench_dusk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_ulita_neighbour_close_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21_cordon_tower_terek_wide": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_cossacks_cordon_yard_horses": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_lukashka_on_tower": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_eroshka_arrives_with_dog": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_eroshka_lukashka_cordon_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_cordon_dusk_nazarka_pheasant": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27_pilaf_fire_cordon": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_lukashka_nazarka_banter_walk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_night_bank_patrol": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_reeds_ambush_burkas": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_starry_night_terek_watch": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_black_cloud_dark_river": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_lukashka_wakes_friends": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_shots_over_dark_river": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35_lukashka_wades_in_silhouette": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36_dawn_mist_bank_cossacks_haul": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_circle_round_covered_body": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "38_body_carried_on_burka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_sunrise_terek_eroshka_lukashka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40_infantry_enters_stanitsa": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_olenin_vanyusha_cart_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "42_vanyusha_grumbling": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_hut_passage_ulita": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_cornet_back_from_fishing": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "45_olenin_room_night_candle": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "46_eroshka_at_window": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_eroshka_bows_to_icons": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "48_vanyusha_unpacks_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "49_maryanka_water_yoke_gate": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "50_maryanka_angry_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "51_tattoo_square_dusk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "52_lukashka_girls_circle": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "53_ulita_old_women_bench_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "54_lukashka_maryanka_porch": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "55_lukashka_under_window_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "56_olenin_yard_maryanka_enters_hut": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "57_eroshka_olenin_porch_chikhir": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "58_eroshka_olenin_bottle_lantern": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "59_boar_tale_thicket_silhouette": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "60_sleeping_stanitsa_moon_song": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "61_eroshka_hut_yard_gear": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "62_lukashka_enters_eroshka_hut": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "63_eroshka_lukashka_wine_table": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "64_eroshka_reminisces_firelight": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "65_eroshka_lukashka_close_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "66_misty_night_street_lukashka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "67_lukashka_hut_interior_mother": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "68_mother_and_lukashka_table": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "69_lukashka_cleans_gun_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "70_eroshka_calls_dogs_dawn": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "71_olenin_window_mountains_morning": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "72_cornet_tea_table_three": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "73_eroshka_teases_girl_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "74_eroshka_olenin_walk_fence": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "75_eroshka_tells_story_path": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "76_mist_lifting_gate_forest": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "77_pheasant_in_forest": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "78_deer_lair_hollow": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "79_olenin_climbs_thorn_hedge": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "80_forest_noon_mosquitoes": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "81_olenin_in_deer_lair": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "82_forest_darkens_wind": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "83_terek_bank_cordon_gate": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "84_scout_tells_brothers": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "85_sotnik_lukashka_cap_off": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "86_sotnik_rides_away": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "87_olenin_lukashka_forest_road_dusk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "88_olenin_lukashka_dark_forest_edge": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "89_olenin_gives_grey_horse_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "90_olenin_lukashka_wine_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "91_lukashka_gallops_home": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "92_olenin_daily_life_porch": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "93_hunting_dawn_forest_olenin_dog": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "94_beletsky_arrives_porch": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "95_beletsky_olenin_room_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "96_olenin_porch_samovar_morning": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "97_olenin_reads_porch_tea": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "98_beletsky_olenin_porch_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "99_olenin_beletsky_laughing_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "100_street_noon_olenin_beletsky": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "101_beletsky_hut_interior_rugs": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "102_girls_climb_ladder_beletsky_hut": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "103_ustenka_prayer_honey_chikhir": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "104_party_beletsky_maryanka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "105_beletsky_chatter_ustenka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "106_olenin_maryanka_corner_close": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "107_olenin_walk_home_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "108_olenin_rooted_stanitsa_life_day": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "109_lukashka_rides_to_olenin": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "110_lukashka_olenin_talk_gate": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "111_lukashka_at_window_old_woman": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "112_olenin_sad_betrothal_lights": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "113_eroshka_drunk_staggers_in": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "114_eroshka_dances_laughing": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "115_eroshka_snatches_gun_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "116_august_gardens_heat_wide": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "117_cornet_family_dinner_arba": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "118_grape_harvest_vineyard_work": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "119_girls_asleep_under_arba": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "120_ustenka_teases_maryanka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "121_maryanka_pensive_smile": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "122_olenin_gun_arba_girls": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "123_olenin_vine_rows_sunset": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "124_olenin_ashamed_vineyard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "125_olenin_hunting_dusk_returns": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "126_nazarka_blackmail_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "127_cossacks_raid_column_rides_out": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "128_olenin_restless_porch_day": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "129_olenin_letter_lamp_close": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "130_landlords_hut_candle_sewing": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "131_olenin_alone_dark_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "132_olenin_maryanka_dark_porch": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "133_holiday_square_sunset": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "134_cossack_women_circles_lapta": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "135_beletsky_window_square": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "136_beletsky_hut_wine_eroshka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "137_lukashka_nazarka_ride_into_square": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "138_lukashka_greets_maryanka_square": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "139_lukashka_horse_home_stepka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "140_lukashka_toast_mother": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "141_ergushov_nazarka_lukashka_tale": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "142_autumn_night_square_dance": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "143_round_dance_circle_song": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "144_lukashka_whispers_maryanka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "145_maryanka_leaves_dance": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "146_three_walk_dark_street_moon": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "147_olenin_proposes_gate_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "148_olenin_morning_cossacks_ride_past": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "149_steppe_sunrise_riders": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "150_cossacks_ride_silent_cornet": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "151_shot_far_riders_halt": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "152_sand_mound_gurka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "153_hay_load_abreks_song_wide": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "154_aftermath_sandhills_covered": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "155_maryanka_rejects_olenin_gate": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "156_eroshka_farewell_drinks": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "157_eroshka_bullet_story_close": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "158_olenin_asks_about_lukashka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "159_eroshka_sits_floor_farewell": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "160_troika_departs_yard_maryanka_bows": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "01_moscow_night_street": "snow",
+  "02_chevalier_farewell_table": "flicker",
+  "04_farewell_porch_troika": "snow",
+  "05_troika_leaves_moscow_snow": "snow",
+  "07_post_station_night_horses": "snow",
+  "08_olenin_sleigh_moonlit_thoughts": "snow",
+  "27_pilaf_fire_cordon": "flicker",
+  "45_olenin_room_night_candle": "flicker",
+  "46_eroshka_at_window": "flicker",
+  "47_eroshka_bows_to_icons": "flicker",
+  "57_eroshka_olenin_porch_chikhir": "flicker",
+  "58_eroshka_olenin_bottle_lantern": "flicker",
+  "63_eroshka_lukashka_wine_table": "flicker",
+  "64_eroshka_reminisces_firelight": "flicker",
+  "65_eroshka_lukashka_close_talk": "flicker",
+  "68_mother_and_lukashka_table": "flicker",
+  "90_olenin_lukashka_wine_room": "flicker",
+  "95_beletsky_olenin_room_talk": "flicker",
+  "103_ustenka_prayer_honey_chikhir": "flicker",
+  "104_party_beletsky_maryanka": "flicker",
+  "105_beletsky_chatter_ustenka": "flicker",
+  "106_olenin_maryanka_corner_close": "flicker",
+  "113_eroshka_drunk_staggers_in": "flicker",
+  "114_eroshka_dances_laughing": "flicker",
+  "115_eroshka_snatches_gun_night": "flicker",
+  "126_nazarka_blackmail_yard": "flicker",
+  "129_olenin_letter_lamp_close": "flicker",
+  "130_landlords_hut_candle_sewing": "flicker",
+  "136_beletsky_hut_wine_eroshka": "flicker",
+  "140_lukashka_toast_mother": "flicker",
+  "141_ergushov_nazarka_lukashka_tale": "flicker",
+  "143_round_dance_circle_song": "flicker",
+  "144_lukashka_whispers_maryanka": "flicker",
+  "145_maryanka_leaves_dance": "flicker",
+  "156_eroshka_farewell_drinks": "flicker",
+  "157_eroshka_bullet_story_close": "flicker",
+  "158_olenin_asks_about_lukashka": "flicker"
+ },
+ "glossary": [
+  [
+   "stanitsa",
+   "a large Cossack village, the Cossack settlement along the river"
+  ],
+  [
+   "cordon",
+   "a Cossack frontier post on the river, manned by a small guard"
+  ],
+  [
+   "abrek",
+   "a mountain raider or outlaw who fights the Russians"
+  ],
+  [
+   "djigit",
+   "a skilled and fearless mountain horseman and warrior"
+  ],
+  [
+   "aul",
+   "a fortified mountain village"
+  ],
+  [
+   "arba",
+   "a tall two-wheeled cart of the Caucasus, drawn by oxen"
+  ],
+  [
+   "beshmet",
+   "a quilted coat worn under or without the cherkeska"
+  ],
+  [
+   "cherkeska",
+   "the long Caucasian coat with cartridge pockets on the chest"
+  ],
+  [
+   "burka",
+   "a heavy felt cloak"
+  ],
+  [
+   "papakha",
+   "a tall sheepskin cap"
+  ],
+  [
+   "shashka",
+   "a Caucasian sabre without a guard"
+  ],
+  [
+   "kinzhal",
+   "a long Caucasian dagger"
+  ],
+  [
+   "gazyr",
+   "a cartridge case sewn on the breast of the cherkeska"
+  ],
+  [
+   "kunak",
+   "a sworn friend, often of another people"
+  ],
+  [
+   "chikhir",
+   "new red wine of the Terek Cossacks"
+  ],
+  [
+   "chapura",
+   "a Cossack wooden drinking vessel"
+  ],
+  [
+   "kaymak",
+   "thick clotted cream"
+  ],
+  [
+   "pilaf",
+   "a rice dish, here made with pheasant"
+  ],
+  [
+   "saklya",
+   "a mountain dwelling, a hut"
+  ],
+  [
+   "cornet",
+   "a junior Cossack officer"
+  ],
+  [
+   "sotnik",
+   "the officer commanding a hundred Cossacks"
+  ],
+  [
+   "uryadnik (sergeant)",
+   "the Cossack non-commissioned officer who commands a post"
+  ],
+  [
+   "ataman",
+   "the elected Cossack chief"
+  ],
+  [
+   "hidden watch",
+   "a night post of two or three men hidden near the river to catch crossers (Russian: sekret)"
+  ],
+  [
+   "Greben Cossacks",
+   "the Cossacks of the Greben ridge, settled along the Terek"
+  ],
+  [
+   "Terek",
+   "the river that divides the Cossacks from the mountain peoples"
+  ],
+  [
+   "Chechens",
+   "a mountain people of the northern Caucasus"
+  ],
+  [
+   "Nogai",
+   "a Turkic steppe people; Nogai farmhands work for the Cossacks"
+  ],
+  [
+   "Kabardian",
+   "a breed of mountain horse"
+  ],
+  [
+   "Old Believers",
+   "Russians who kept the old rites after the church reform"
+  ],
+  [
+   "Circassian",
+   "of the mountain peoples of the western and northern Caucasus"
+  ],
+  [
+   "Tatar",
+   "a Turkic language and people; the Cossacks' speech of fashion"
+  ],
+  [
+   "chuvyaki",
+   "soft light shoes of the mountain peoples"
+  ],
+  [
+   "sarafan",
+   "a long sleeveless Russian women’s dress worn over a blouse"
+  ],
+  [
+   "kokoshnik",
+   "a tall, decorated women’s headdress"
+  ],
+  [
+   "zipun",
+   "a coarse homespun coat"
+  ],
+  [
+   "lapta",
+   "a Russian bat-and-ball game, something like rounders"
+  ],
+  [
+   "monisto",
+   "a necklace of coins and beads worn by women"
+  ],
+  [
+   "mamuk",
+   "(plural mamuks) a hired field-hand or ox-driver of the stanitsa; not to be confused with the Cossack girls’ “мамука” in chapters XII–XIII, which means ‘mother’ and is rendered Mother"
+  ],
+  [
+   "shamaika",
+   "a small silvery river fish"
+  ],
+  [
+   "biryuk",
+   "a wolf (Cossack dialect word)"
+  ],
+  [
+   "kobylka",
+   "a device used to stalk up to pheasants"
+  ],
+  [
+   "pomolit",
+   "Cossack slang for toasting someone with wine, to drink to his luck"
+  ],
+  [
+   "peshkesh",
+   "a gift brought by a guest to his kunak"
+  ],
+  [
+   "giaour",
+   "a Muslim word of abuse for an unbeliever"
+  ],
+  [
+   "mullah",
+   "a Muslim religious teacher"
+  ],
+  [
+   "murid",
+   "a devoted follower, literally a disciple"
+  ],
+  [
+   "verst",
+   "a Russian measure, about a kilometre"
+  ],
+  [
+   "sazhen",
+   "a Russian measure, about two metres"
+  ],
+  [
+   "arshin",
+   "a Russian measure, about seventy centimetres"
+  ],
+  [
+   "pood",
+   "a Russian weight of about sixteen kilograms"
+  ],
+  [
+   "rouble",
+   "the Russian unit of money"
+  ],
+  [
+   "kopeck",
+   "a hundredth of a rouble"
+  ],
+  [
+   "mazurka",
+   "a Polish dance, the ball’s chief dance"
+  ],
+  [
+   "troika",
+   "a team of three horses abreast"
+  ],
+  [
+   "esaul",
+   "a Cossack captain"
+  ],
+  [
+   "kayuk",
+   "a small boat"
+  ],
+  [
+   "kizyak",
+   "dried dung cakes used as fuel"
+  ],
+  [
+   "Yermolov",
+   "General Alexei Yermolov, the famous Russian commander in the Caucasus"
+  ],
+  [
+   "Shrovetide",
+   "the week before Lent, the Russian maslenitsa festival"
+  ],
+  [
+   "balalaika",
+   "a Russian stringed instrument with a triangular body"
+  ],
+  [
+   "kibitka",
+   "a felt tent or covered wagon of the Nogai nomads; here set upon an arba"
+  ],
+  [
+   "chapra",
+   "the pressed husks of grapes left after the wine is made; their smell hangs over the village at vintage time"
+  ],
+  [
+   "Stavropol",
+   "the chief town of the Caucasus line"
+  ],
+  [
+   "Kizlyar",
+   "a Russian fortress town on the Terek"
+  ]
+ ],
+ "thumb_art": "14_greben_terek_landscape",
+ "thumb_position": "50% 55%",
+ "thumb_sub": "A NOVELLA<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#27365a",
+  "#3a2a22"
+ ],
+ "summary": "A young Moscow nobleman, tired of his own life, goes to the Caucasus and lodges in a Cossack village on the Terek, where an old hunter, a proud girl and a young djigit show him what a simple life could be.",
+ "site_description": "Dmitry Olenin, a rich young Muscovite who has wasted his youth, leaves for the Caucasus as a cadet. In a Cossack village on the Terek he is lodged with a cornet’s family. He meets Uncle Eroshka, a huge old hunter who has lived through everything, the lovely Maryanka, who is promised to the brave young Lukashka, and the soldiers’ world of the cordons and the raids of Chechen abreks across the river. In the forest, among the mountains and the vineyards, Olenin dreams of happiness through self-sacrifice and of becoming one of them; but the Cossacks see only a gentleman, and the village goes its own way, with its songs, its wine, its feuds and its deaths. Tolstoy’s first great novel of nature, love and the gulf between two ways of life, in a new English translation made for this edition, with a full cast of voices.",
+ "tags": [
+  "Tolstoy",
+  "Leo Tolstoy",
+  "The Cossacks",
+  "Kazaki",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novella",
+  "Caucasus",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Tolstoy #TheCossacks #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Caucasus",
+   "from_part": "I",
+   "to_part": "V",
+   "thumb_art": "14_greben_terek_landscape",
+   "blurb": "Olenin leaves Moscow, drives south through the snow and the steppe, and sees the mountains; we meet the Greben Cossacks, Maryanka and her mother.",
+   "title_ru": "Кавказ",
+   "blurb_ru": "Оленин уезжает из Москвы, едет на юг через снега и степь и видит горы; мы знакомимся с гребенскими казаками, Марьяной и её матерью."
+  },
+  {
+   "title": "The Abrek",
+   "from_part": "VI",
+   "to_part": "X",
+   "thumb_art": "22_cossacks_cordon_yard_horses",
+   "blurb": "On the cordon, in the reeds of the Terek, Lukashka and the Cossacks lie in wait for the Chechens; Lukashka shoots a Chechen as he swims the river, and three days later soldiers are quartered in the stanitsa.",
+   "title_ru": "Абрек",
+   "blurb_ru": "На кордоне, в камышах Терека, Лукашка и казаки подстерегают чеченцев; Лукашка убивает чеченца, переплывающего реку, а через три дня в станицу становятся постоем солдаты."
+  },
+  {
+   "title": "The Lodger",
+   "from_part": "XI",
+   "to_part": "XV",
+   "thumb_art": "47_eroshka_bows_to_icons",
+   "blurb": "Olenin takes lodgings at the cornet’s, Vanyusha grumbles, Uncle Eroshka drinks Olenin’s chikhir and talks of the old days and of hunting, and an evening at the street corner brings Maryanka and Lukashka together.",
+   "title_ru": "Постоялец",
+   "blurb_ru": "Оленин поселяется у хорунжего, Ванюша ворчит, дядя Ерошка пьёт чихирь Оленина и рассказывает о старых временах и об охоте, а вечер на углу улицы сводит Марьяну и Лукашку."
+  },
+  {
+   "title": "Uncle Eroshka’s Forest",
+   "from_part": "XVI",
+   "to_part": "XX",
+   "thumb_art": "70_eroshka_calls_dogs_dawn",
+   "blurb": "The old hunter takes Olenin into the forest; the dogs, the pheasants, the stag’s lair, and Olenin alone among the mosquitoes with the thought of happiness.",
+   "title_ru": "Лес дяди Ерошки",
+   "blurb_ru": "Старый охотник ведёт Оленина в лес: собаки, фазаны, звериное логово и Оленин один среди комаров с мыслью о счастье."
+  },
+  {
+   "title": "The Grey Horse",
+   "from_part": "XXI",
+   "to_part": "XXIV",
+   "thumb_art": "87_olenin_lukashka_forest_road_dusk",
+   "blurb": "Chechens come to the cordon to ransom their dead, Lukashka is given a horse, a quiet life in the stanitsa goes on, and Beletsky arrives from the regiment.",
+   "title_ru": "Серая лошадь",
+   "blurb_ru": "На кордон приходят чеченцы выкупать убитого, Лукашка получает лошадь, в станице идёт тихая жизнь, и из полка приезжает Белецкий."
+  },
+  {
+   "title": "The Party and the Harvest",
+   "from_part": "XXV",
+   "to_part": "XXX",
+   "thumb_art": "104_party_beletsky_maryanka",
+   "blurb": "Beletsky’s party, Olenin’s sleepless nights, Lukashka’s courting at the window, the betrothal feast and the heat of the grape harvest.",
+   "title_ru": "Вечеринка и сбор винограда",
+   "blurb_ru": "Вечеринка у Белецкого, бессонные ночи Оленина, ухаживания Лукашки у окна, сговор и жаркий сбор винограда."
+  },
+  {
+   "title": "The Letter",
+   "from_part": "XXXI",
+   "to_part": "XXXVI",
+   "thumb_art": "129_olenin_letter_lamp_close",
+   "blurb": "In the vineyard Olenin cannot say his word; a raid, a letter to a friend, a holiday on the square, and Lukashka comes back.",
+   "title_ru": "Письмо",
+   "blurb_ru": "В винограднике Оленин не может сказать своего слова; набег, письмо к другу, праздник на площади и возвращение Лукашки."
+  },
+  {
+   "title": "The Parting",
+   "from_part": "XXXVII",
+   "to_part": "XLII",
+   "thumb_art": "160_troika_departs_yard_maryanka_bows",
+   "blurb": "A cup of chikhir, the round dance on the square, Olenin’s offer and the alarm of the abreks, Lukashka’s wound, and the last farewell.",
+   "title_ru": "Прощание",
+   "blurb_ru": "Чаша чихиря, хоровод на площади, предложение Оленина и тревога из-за абреков, рана Лукашки и последнее прощание."
+  }
+ ],
+ "ru": {
+  "title": "Казаки",
+  "subtitle": "Кавказская повесть 1852 года",
+  "author": "Лев Толстой",
+  "names": {
+   "I": "Ночь в Москве",
+   "II": "Дорога на юг",
+   "III": "Горы",
+   "IV": "Гребенская линия",
+   "V": "Дом хорунжего",
+   "VI": "Кордон",
+   "VII": "Сумерки на Тереке",
+   "VIII": "Секрет",
+   "IX": "Абрек",
+   "X": "В станицу приходят солдаты",
+   "XI": "Постоялец",
+   "XII": "За чихирем",
+   "XIII": "Вечер на площади",
+   "XIV": "Рассказы дяди Ерошки",
+   "XV": "Оленин один",
+   "XVI": "Дядя Ерошка",
+   "XVII": "Лукашка и мать",
+   "XVIII": "Начало охоты",
+   "XIX": "Звериное логово",
+   "XX": "Один в лесу",
+   "XXI": "Лазутчик",
+   "XXII": "Серая лошадь",
+   "XXIII": "Тихая жизнь",
+   "XXIV": "Белецкий",
+   "XXV": "Вечеринка",
+   "XXVI": "Бессонная ночь",
+   "XXVII": "Перед сбором винограда",
+   "XXVIII": "Сговор",
+   "XXIX": "Сбор винограда",
+   "XXX": "В винограднике",
+   "XXXI": "Под грушей",
+   "XXXII": "Набег",
+   "XXXIII": "Письмо",
+   "XXXIV": "Вечер у хозяев",
+   "XXXV": "Праздник",
+   "XXXVI": "Возвращение Лукашки",
+   "XXXVII": "Чапура чихиря",
+   "XXXVIII": "Хоровод",
+   "XXXIX": "Поздний час",
+   "XL": "Тревога",
+   "XLI": "Рана Лукашки",
+   "XLII": "Прощание"
+  },
+  "note": "Кавказская повесть, начатая в 1852 году и опубликованная в 1863-м. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (Л. Н. Толстой, Полное собрание сочинений в 90 томах, т. 6, М., 1936), сверенный слово в слово с az.lib.ru; в орфографии и нескольких словах копии расходятся, текст Викитеки сохранён как издан, несколько явных ошибок распознавания исправлено по lib.ru. Примечания автора оставлены в квадратных скобках. Перевод на английский сделан для этого издания, абзац за абзацем. Названия глав сделаны для этого издания (Толстой нумерует главы 1-42).",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Дмитрий Оленин, богатый московский молодой человек, прожигавший жизнь, уезжает на Кавказ юнкером. В казачьей станице на Тереке он живёт в доме хорунжего. Здесь он встречает дядю Ерошку, огромного старого охотника, прекрасную Марьяну, обещанную храброму Лукашке, и мир кордонов и набегов чеченских абреков за рекой. В лесу, среди гор и виноградников, Оленин мечтает о счастье в самоотречении и о том, чтобы стать своим, но казаки видят в нём только барина, а станица живёт своей жизнью с песнями, вином, ссорами и смертями. Первая большая повесть Толстого о природе, любви и пропасти между двумя укладами, в исполнении полного состава голосов.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Толстой #Казаки #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Толстой",
+   "Лев Толстой",
+   "Казаки",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "Кавказ",
+   "слушать книгу"
+  ]
+ }
+}

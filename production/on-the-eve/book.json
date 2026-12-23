@@ -1,0 +1,5204 @@
+{
+ "slug": "on-the-eve",
+ "prefix": "On_the_Eve",
+ "lang": "en",
+ "title": "On the Eve",
+ "author": "Ivan Turgenev",
+ "author_ru": "Иван Тургенев",
+ "year": 1860,
+ "title_original": "Накануне",
+ "publication_note": "written in 1859 and first published in 1860 in the magazine «Русский вестник»",
+ "source_note": "Russian text from ru.wikisource.org («Накануне», chapters I-XXXV, the novel as first published in 1860), compared word for word with az.lib.ru; eight scan errors of the Wikisource copy were restored from the other copy and the context (each restores a word; none removes one), and the signature and closing quotation mark of Elena’s last letter, which Wikisource sets in a separate aligned block, were put back. The novel has thirty-five chapters, the last of which serves as its epilogue. The English translation was made for this edition, paragraph for paragraph; French, German, Italian and Latin phrases are left as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII",
+  "XXIV",
+  "XXV",
+  "XXVI",
+  "XXVII",
+  "XXVIII",
+  "XXIX",
+  "XXX",
+  "XXXI",
+  "XXXII",
+  "XXXIII",
+  "XXXIV",
+  "XXXV"
+ ],
+ "names": {
+  "I": "Under the Lime Tree",
+  "II": "Zoya",
+  "III": "The Stakhov Household",
+  "IV": "A Quarrel in the Arbour",
+  "V": "A Night Walk and a Confession",
+  "VI": "Elena at the Window",
+  "VII": "A Room for Insarov",
+  "VIII": "A Family Scene",
+  "IX": "Peace to My Ashes",
+  "X": "The Story of a Bulgarian",
+  "XI": "A Walk of Three",
+  "XII": "Sand at the Window",
+  "XIII": "Insarov Goes Missing",
+  "XIV": "Frankness in the Garden",
+  "XV": "The Outing to Tsaritsyno",
+  "XVI": "The Diary",
+  "XVII": "The Waiting",
+  "XVIII": "In the Chapel",
+  "XIX": "A Sleep of Happiness",
+  "XX": "Shubin's Vengeance",
+  "XXI": "Out of the Old Rut",
+  "XXII": "The Suitor",
+  "XXIII": "Elena in His Room",
+  "XXIV": "The Old Prosecutor",
+  "XXV": "At the Sickbed",
+  "XXVI": "The Crisis Passes",
+  "XXVII": "A Note by the City Post",
+  "XXVIII": "Take Me",
+  "XXIX": "The Footman’s Secret",
+  "XXX": "The Truth Told",
+  "XXXI": "The Price of Peace",
+  "XXXII": "The Parting",
+  "XXXIII": "Venice in April",
+  "XXXIV": "Death in Venice",
+  "XXXV": "The Last Letter"
+ },
+ "art": {
+  "I": "101_lime_tree",
+  "II": "113_pink_dacha",
+  "III": "114_ball",
+  "IV": "119_arbour",
+  "V": "124_night_road",
+  "VI": "201_elena_window",
+  "VII": "207_insarov_room",
+  "VIII": "211_drawing_room_tears",
+  "IX": "218_handshake",
+  "X": "221_drawing_room_talk",
+  "XI": "305_moskva_walk",
+  "XII": "307_first_visit",
+  "XIII": "312_vanished",
+  "XIV": "316_bench_talk",
+  "XV": "323_boat_pond",
+  "XVI": "402_window_birds",
+  "XVII": "410_terrace_talk",
+  "XVIII": "415_storm_road",
+  "XIX": "420_elena_happy",
+  "XX": "423_studio_enter",
+  "XXI": "501_elena_window",
+  "XXII": "502_nikolai_mirror",
+  "XXIII": "512_embrace_take_me",
+  "XXIV": "518_piano_signal",
+  "XXV": "523_doorway_elena",
+  "XXVI": "603_elena_prays",
+  "XXVII": "604_garden_talk",
+  "XXVIII": "609_on_the_sofa",
+  "XXIX": "615_shubin_jests",
+  "XXX": "621_one_word",
+  "XXXI": "626_anna_in_bed",
+  "XXXII": "702_anna_embraces_them",
+  "XXXIII": "706_gondola_on_the_lagoon",
+  "XXXIV": "722_i_am_dying",
+  "XXXV": "724_rendich_at_the_window"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 15,
+   "art": "103_child_goat",
+   "caption": "The child with the goat",
+   "caption_ru": "Ребёнок с козой"
+  },
+  {
+   "part": "I",
+   "after": 43,
+   "art": "108_shubin_sky",
+   "caption": "Shubin and the thirst for happiness",
+   "caption_ru": "Шубин и жажда счастья"
+  },
+  {
+   "part": "II",
+   "after": 23,
+   "art": "112_zoya_path",
+   "caption": "Zoya with her pink parasol",
+   "caption_ru": "Зоя с розовым зонтиком"
+  },
+  {
+   "part": "III",
+   "after": 3,
+   "art": "116_anna_alone",
+   "caption": "Anna Vasilyevna and her daughter",
+   "caption_ru": "Анна Васильевна и её дочь"
+  },
+  {
+   "part": "IV",
+   "after": 19,
+   "art": "118_dinner_table",
+   "caption": "The Stakhovs' dinner at Kuntsevo",
+   "caption_ru": "Обед у Стаховых в Кунцеве"
+  },
+  {
+   "part": "IV",
+   "after": 45,
+   "art": "121_quarrel",
+   "caption": "Shubin loses his temper",
+   "caption_ru": "Шубин вспылил"
+  },
+  {
+   "part": "V",
+   "after": 20,
+   "art": "125_in_love",
+   "caption": "“With you!”",
+   "caption_ru": "«В вас!»"
+  },
+  {
+   "part": "V",
+   "after": 44,
+   "art": "127_shop_light",
+   "caption": "Anushka at the little shop",
+   "caption_ru": "Анушка у лавочки"
+  },
+  {
+   "part": "VI",
+   "after": 2,
+   "art": "202_fly_and_spider",
+   "caption": "Lenochka frees the fly from the spider",
+   "caption_ru": "Леночка спасает муху от паука"
+  },
+  {
+   "part": "VII",
+   "after": 12,
+   "art": "208_pipe_and_dacha",
+   "caption": "Bersenev offers Insarov a room at his dacha",
+   "caption_ru": "Берсенев предлагает Инсарову комнату на даче"
+  },
+  {
+   "part": "VIII",
+   "after": 52,
+   "art": "214_uvar_and_shubin",
+   "caption": "Shubin teases Uvar Ivanovich",
+   "caption_ru": "Шубин дразнит Увара Ивановича"
+  },
+  {
+   "part": "IX",
+   "after": 28,
+   "art": "219_incurable_case",
+   "caption": "“An incurable case,” says Shubin",
+   "caption_ru": "«Неизлечимый случай», — говорит Шубин"
+  },
+  {
+   "part": "X",
+   "after": 20,
+   "art": "223_bulgarian_village",
+   "caption": "Insarov's country",
+   "caption_ru": "Родина Инсарова"
+  },
+  {
+   "part": "X",
+   "after": 48,
+   "art": "224_elena_listens",
+   "caption": "“To free one's country!”",
+   "caption_ru": "«Освободить свою землю!»"
+  },
+  {
+   "part": "XI",
+   "after": 6,
+   "art": "303_dawn_river",
+   "caption": "Insarov by the river at dawn",
+   "caption_ru": "Инсаров на рассвете у реки"
+  },
+  {
+   "part": "XII",
+   "after": 17,
+   "art": "309_sand_window",
+   "caption": "Shubin at Bersenev's window by night",
+   "caption_ru": "Шубин ночью под окном Берсенева"
+  },
+  {
+   "part": "XIII",
+   "after": 14,
+   "art": "313_porridge_guests",
+   "caption": "The two countrymen and the pot of porridge",
+   "caption_ru": "Двое земляков и горшок каши"
+  },
+  {
+   "part": "XIV",
+   "after": 17,
+   "art": "317_troitsky_road",
+   "caption": "The road to Troitsky Posad",
+   "caption_ru": "Дорога в Троицкий посад"
+  },
+  {
+   "part": "XIV",
+   "after": 47,
+   "art": "319_bulgaria",
+   "caption": "Bulgaria, as Insarov tells of it",
+   "caption_ru": "Болгария в рассказе Инсарова"
+  },
+  {
+   "part": "XV",
+   "after": 4,
+   "art": "322_ruins_arrival",
+   "caption": "The party reaches the castle of Tsaritsyno",
+   "caption_ru": "Компания у замка в Царицыне"
+  },
+  {
+   "part": "XV",
+   "after": 12,
+   "art": "325_picnic",
+   "caption": "Dinner on the grass under the old limes",
+   "caption_ru": "Обед на траве под старыми липами"
+  },
+  {
+   "part": "XV",
+   "after": 37,
+   "art": "329_splash",
+   "caption": "Insarov and the German by the pond",
+   "caption_ru": "Инсаров и немец у пруда"
+  },
+  {
+   "part": "XV",
+   "after": 47,
+   "art": "331_night_ride",
+   "caption": "The drive home by moonlight",
+   "caption_ru": "Возвращение домой при луне"
+  },
+  {
+   "part": "XVI",
+   "after": 6,
+   "art": "404_beggar_lane",
+   "caption": "Elena gives a copper to a beggar woman, who asks why she is so sad.",
+   "caption_ru": "Елена подаёт нищей, и та спрашивает, отчего она так печальна."
+  },
+  {
+   "part": "XVI",
+   "after": 24,
+   "art": "407_river_dusk",
+   "caption": "Insarov by the water, stern after the quarrel on the outing.",
+   "caption_ru": "Инсаров у воды, суровый после ссоры на прогулке."
+  },
+  {
+   "part": "XVII",
+   "after": 8,
+   "art": "409_bersenev_room",
+   "caption": "Insarov tells Bersenev that he is leaving for Moscow.",
+   "caption_ru": "Инсаров сообщает Берсеневу, что уезжает в Москву."
+  },
+  {
+   "part": "XVII",
+   "after": 40,
+   "art": "414_dressing_mirror",
+   "caption": "Elena waits, half-dressed before her mirror, for eleven o'clock.",
+   "caption_ru": "Елена, не одевшись, ждёт перед зеркалом одиннадцати часов."
+  },
+  {
+   "part": "XVIII",
+   "after": 11,
+   "art": "416_chapel_beggar",
+   "caption": "In the ruined chapel the old beggar woman guesses Elena's secret.",
+   "caption_ru": "В ветхой часовне старая нищая угадывает тайну Елены."
+  },
+  {
+   "part": "XVIII",
+   "after": 55,
+   "art": "418_chapel_embrace",
+   "caption": "Elena and Insarov, in the chapel after the storm.",
+   "caption_ru": "Елена и Инсаров в часовне после грозы."
+  },
+  {
+   "part": "XIX",
+   "after": 9,
+   "art": "421_tea_evening",
+   "caption": "Evening tea at the Stakhovs'; Shubin watches Elena.",
+   "caption_ru": "Вечерний чай у Стаховых; Шубин наблюдает за Еленой."
+  },
+  {
+   "part": "XX",
+   "after": 12,
+   "art": "425_studio_ram",
+   "caption": "Shubin's caricature of Insarov as a ram.",
+   "caption_ru": "Карикатура Шубина: Инсаров в виде барана."
+  },
+  {
+   "part": "XXII",
+   "after": 33,
+   "art": "506_letter_grove",
+   "caption": "Elena writes to Insarov of her suitor",
+   "caption_ru": "Елена пишет Инсарову о своём женихе"
+  },
+  {
+   "part": "XXIII",
+   "after": 8,
+   "art": "510_elena_enters",
+   "caption": "Elena comes to Insarov's room",
+   "caption_ru": "Елена приходит в комнату Инсарова"
+  },
+  {
+   "part": "XXIII",
+   "after": 40,
+   "art": "513_passport_talk",
+   "caption": "The passport and the money",
+   "caption_ru": "Паспорт и деньги"
+  },
+  {
+   "part": "XXIV",
+   "after": 3,
+   "art": "517_tea_evening",
+   "caption": "Tea at the Stakhovs'",
+   "caption_ru": "Чай у Стаховых"
+  },
+  {
+   "part": "XXV",
+   "after": 14,
+   "art": "522_vigil_night",
+   "caption": "Bersenev keeps watch",
+   "caption_ru": "Берсенев у постели больного"
+  },
+  {
+   "part": "XXV",
+   "after": 33,
+   "art": "524_sofa_weeping",
+   "caption": "Elena at the sick man's door",
+   "caption_ru": "Елена у постели Инсарова"
+  },
+  {
+   "part": "XXVI",
+   "after": 3,
+   "art": "601_sickroom_vigil",
+   "caption": "Bersenev keeps the night watch at Insarov's bedside",
+   "caption_ru": "Берсенев у постели больного Инсарова"
+  },
+  {
+   "part": "XXVIII",
+   "after": 22,
+   "art": "610_duty",
+   "caption": "Elena by the window: \"I know no other duty\"",
+   "caption_ru": "Елена у окна: «Я не знаю другого долга»"
+  },
+  {
+   "part": "XXIX",
+   "after": 24,
+   "art": "616_coffee_and_rusks",
+   "caption": "Coffee and rusks in Nikolai Artemyevich's study",
+   "caption_ru": "Кофе и сухарики в кабинете Николая Артемьевича"
+  },
+  {
+   "part": "XXX",
+   "after": 8,
+   "art": "620_nikolai_speech",
+   "caption": "Nikolai Artemyevich begins his sermon",
+   "caption_ru": "Николай Артемьевич читает наставление"
+  },
+  {
+   "part": "XXX",
+   "after": 50,
+   "art": "624_shubin_pacing",
+   "caption": "Shubin and Uvar Ivanovich in the night",
+   "caption_ru": "Шубин и Увар Иванович ночью"
+  },
+  {
+   "part": "XXXI",
+   "after": 10,
+   "art": "627_elena_kisses_hands",
+   "caption": "Elena beside her mother's bed",
+   "caption_ru": "Елена у постели матери"
+  },
+  {
+   "part": "XXXII",
+   "after": 19,
+   "art": "705_icon_and_champagne",
+   "caption": "The last parental blessing in the snowy yard",
+   "caption_ru": "Последнее родительское благословение во дворе, в снегу"
+  },
+  {
+   "part": "XXXIII",
+   "after": 9,
+   "art": "707_lido_shore",
+   "caption": "On the Lido: the wind blows from the east",
+   "caption_ru": "На Лидо: ветер дует с востока"
+  },
+  {
+   "part": "XXXIII",
+   "after": 21,
+   "art": "710_grand_canal",
+   "caption": "Down the Grand Canal in April",
+   "caption_ru": "По Большому каналу в апреле"
+  },
+  {
+   "part": "XXXIII",
+   "after": 30,
+   "art": "713_moonlit_palaces",
+   "caption": "Home again by moonlight",
+   "caption_ru": "Домой при луне"
+  },
+  {
+   "part": "XXXIV",
+   "after": 25,
+   "art": "720_dream_boat",
+   "caption": "Elena's dream: the boat that moves of itself",
+   "caption_ru": "Сон Елены: лодка, плывущая сама"
+  },
+  {
+   "part": "XXXV",
+   "after": 19,
+   "art": "725_elena_kneels",
+   "caption": "Elena beside the coffin",
+   "caption_ru": "Елена у гроба"
+  },
+  {
+   "part": "XXXV",
+   "after": 22,
+   "art": "727_anna_reads_the_letter",
+   "caption": "Anna Vasilyevna receives the letter",
+   "caption_ru": "Анна Васильевна получает письмо"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "101_lime_tree"
+  },
+  {
+   "id": 3,
+   "art": "102_shubin_talks"
+  },
+  {
+   "id": 28,
+   "art": "103_child_goat"
+  },
+  {
+   "id": 42,
+   "art": "104_studio_bust"
+  },
+  {
+   "id": 55,
+   "art": "105_lime_bees"
+  },
+  {
+   "id": 57,
+   "art": "106_love_talk"
+  },
+  {
+   "id": 75,
+   "art": "107_shubin_pacing"
+  },
+  {
+   "id": 89,
+   "art": "108_shubin_sky"
+  },
+  {
+   "id": 117,
+   "art": "109_insarov_room"
+  },
+  {
+   "id": 127,
+   "art": "110_leaving_lime"
+  },
+  {
+   "id": 130,
+   "art": "111_river_walk"
+  },
+  {
+   "id": 148,
+   "art": "112_zoya_path"
+  },
+  {
+   "id": 170,
+   "art": "113_pink_dacha"
+  },
+  {
+   "id": 173,
+   "art": "114_ball"
+  },
+  {
+   "id": 176,
+   "art": "115_cards_widow"
+  },
+  {
+   "id": 187,
+   "art": "116_anna_alone"
+  },
+  {
+   "id": 188,
+   "art": "117_shubin_youth"
+  },
+  {
+   "id": 189,
+   "art": "118_dinner_table"
+  },
+  {
+   "id": 203,
+   "art": "119_arbour"
+  },
+  {
+   "id": 237,
+   "art": "120_father_schelling"
+  },
+  {
+   "id": 272,
+   "art": "121_quarrel"
+  },
+  {
+   "id": 297,
+   "art": "122_garden_walk"
+  },
+  {
+   "id": 298,
+   "art": "123_locked_door"
+  },
+  {
+   "id": 310,
+   "art": "124_night_road"
+  },
+  {
+   "id": 321,
+   "art": "125_in_love"
+  },
+  {
+   "id": 349,
+   "art": "126_shubin_weeps"
+  },
+  {
+   "id": 366,
+   "art": "127_shop_light"
+  },
+  {
+   "id": 378,
+   "art": "128_bersenev_piano"
+  },
+  {
+   "id": 383,
+   "art": "201_elena_window"
+  },
+  {
+   "id": 384,
+   "art": "202_fly_and_spider"
+  },
+  {
+   "id": 391,
+   "art": "203_beggar_girl"
+  },
+  {
+   "id": 395,
+   "art": "204_empty_cage"
+  },
+  {
+   "id": 398,
+   "art": "205_night_tears"
+  },
+  {
+   "id": 399,
+   "art": "206_moscow_courtyard"
+  },
+  {
+   "id": 406,
+   "art": "207_insarov_room"
+  },
+  {
+   "id": 424,
+   "art": "208_pipe_and_dacha"
+  },
+  {
+   "id": 445,
+   "art": "209_twenty_roubles"
+  },
+  {
+   "id": 460,
+   "art": "210_landlord"
+  },
+  {
+   "id": 468,
+   "art": "211_drawing_room_tears"
+  },
+  {
+   "id": 481,
+   "art": "212_page_boy_summoned"
+  },
+  {
+   "id": 503,
+   "art": "213_shubin_apologises"
+  },
+  {
+   "id": 542,
+   "art": "214_uvar_and_shubin"
+  },
+  {
+   "id": 568,
+   "art": "215_uvar_vodka"
+  },
+  {
+   "id": 572,
+   "art": "216_the_note"
+  },
+  {
+   "id": 581,
+   "art": "217_garden_walk"
+  },
+  {
+   "id": 605,
+   "art": "218_handshake"
+  },
+  {
+   "id": 621,
+   "art": "219_incurable_case"
+  },
+  {
+   "id": 631,
+   "art": "220_road_to_dacha"
+  },
+  {
+   "id": 639,
+   "art": "221_drawing_room_talk"
+  },
+  {
+   "id": 640,
+   "art": "222_bersenev_father"
+  },
+  {
+   "id": 646,
+   "art": "221_drawing_room_talk"
+  },
+  {
+   "id": 664,
+   "art": "223_bulgarian_village"
+  },
+  {
+   "id": 673,
+   "art": "224_elena_listens"
+  },
+  {
+   "id": 711,
+   "art": "225_hohenstaufen"
+  },
+  {
+   "id": 712,
+   "art": "301_unpacking"
+  },
+  {
+   "id": 716,
+   "art": "302_dinner_talk"
+  },
+  {
+   "id": 720,
+   "art": "303_dawn_river"
+  },
+  {
+   "id": 724,
+   "art": "304_shubin_arrives"
+  },
+  {
+   "id": 762,
+   "art": "305_moskva_walk"
+  },
+  {
+   "id": 769,
+   "art": "306_shubin_announces"
+  },
+  {
+   "id": 789,
+   "art": "307_first_visit"
+  },
+  {
+   "id": 799,
+   "art": "308_night_road_home"
+  },
+  {
+   "id": 808,
+   "art": "309_sand_window"
+  },
+  {
+   "id": 834,
+   "art": "310_shubin_leaves"
+  },
+  {
+   "id": 838,
+   "art": "311_bersenev_visits"
+  },
+  {
+   "id": 839,
+   "art": "312_vanished"
+  },
+  {
+   "id": 855,
+   "art": "313_porridge_guests"
+  },
+  {
+   "id": 876,
+   "art": "314_evening_note"
+  },
+  {
+   "id": 883,
+   "art": "315_puppies"
+  },
+  {
+   "id": 887,
+   "art": "316_bench_talk"
+  },
+  {
+   "id": 912,
+   "art": "317_troitsky_road"
+  },
+  {
+   "id": 936,
+   "art": "318_elena_asks"
+  },
+  {
+   "id": 957,
+   "art": "319_bulgaria"
+  },
+  {
+   "id": 967,
+   "art": "320_insarov_leaves"
+  },
+  {
+   "id": 971,
+   "art": "321_departure"
+  },
+  {
+   "id": 976,
+   "art": "322_ruins_arrival"
+  },
+  {
+   "id": 1004,
+   "art": "323_boat_pond"
+  },
+  {
+   "id": 1024,
+   "art": "324_shore_germans"
+  },
+  {
+   "id": 1025,
+   "art": "325_picnic"
+  },
+  {
+   "id": 1034,
+   "art": "326_evening_view"
+  },
+  {
+   "id": 1041,
+   "art": "327_giant_approaches"
+  },
+  {
+   "id": 1052,
+   "art": "328_shubin_steps_in"
+  },
+  {
+   "id": 1084,
+   "art": "329_splash"
+  },
+  {
+   "id": 1102,
+   "art": "330_laughter"
+  },
+  {
+   "id": 1119,
+   "art": "331_night_ride"
+  },
+  {
+   "id": 1126,
+   "art": "401_diary_desk"
+  },
+  {
+   "id": 1128,
+   "art": "402_window_birds"
+  },
+  {
+   "id": 1130,
+   "art": "403_night_prayer"
+  },
+  {
+   "id": 1131,
+   "art": "404_beggar_lane"
+  },
+  {
+   "id": 1137,
+   "art": "405_garden_talk"
+  },
+  {
+   "id": 1138,
+   "art": "406_terrace_dusk"
+  },
+  {
+   "id": 1149,
+   "art": "407_river_dusk"
+  },
+  {
+   "id": 1151,
+   "art": "408_night_window"
+  },
+  {
+   "id": 1154,
+   "art": "409_bersenev_room"
+  },
+  {
+   "id": 1172,
+   "art": "410_terrace_talk"
+  },
+  {
+   "id": 1205,
+   "art": "411_bersenev_walk"
+  },
+  {
+   "id": 1211,
+   "art": "412_visitor_room"
+  },
+  {
+   "id": 1227,
+   "art": "413_night_bed"
+  },
+  {
+   "id": 1234,
+   "art": "414_dressing_mirror"
+  },
+  {
+   "id": 1245,
+   "art": "413_night_bed"
+  },
+  {
+   "id": 1246,
+   "art": "415_storm_road"
+  },
+  {
+   "id": 1251,
+   "art": "416_chapel_beggar"
+  },
+  {
+   "id": 1278,
+   "art": "417_chapel_talk"
+  },
+  {
+   "id": 1340,
+   "art": "418_chapel_embrace"
+  },
+  {
+   "id": 1369,
+   "art": "419_dacha_uvar"
+  },
+  {
+   "id": 1383,
+   "art": "420_elena_happy"
+  },
+  {
+   "id": 1394,
+   "art": "421_tea_evening"
+  },
+  {
+   "id": 1400,
+   "art": "422_threshold"
+  },
+  {
+   "id": 1416,
+   "art": "423_studio_enter"
+  },
+  {
+   "id": 1428,
+   "art": "424_studio_bust"
+  },
+  {
+   "id": 1437,
+   "art": "425_studio_ram"
+  },
+  {
+   "id": 1448,
+   "art": "426_studio_pair"
+  },
+  {
+   "id": 1480,
+   "art": "501_elena_window"
+  },
+  {
+   "id": 1492,
+   "art": "502_nikolai_mirror"
+  },
+  {
+   "id": 1498,
+   "art": "503_anna_nikolai_alone"
+  },
+  {
+   "id": 1515,
+   "art": "504_nikolai_speech"
+  },
+  {
+   "id": 1540,
+   "art": "503_anna_nikolai_alone"
+  },
+  {
+   "id": 1554,
+   "art": "505_chaise_porch"
+  },
+  {
+   "id": 1555,
+   "art": "506_letter_grove"
+  },
+  {
+   "id": 1557,
+   "art": "507_dinner_kurnatovsky"
+  },
+  {
+   "id": 1567,
+   "art": "508_moscow_house"
+  },
+  {
+   "id": 1574,
+   "art": "509_insarov_letters"
+  },
+  {
+   "id": 1578,
+   "art": "510_elena_enters"
+  },
+  {
+   "id": 1597,
+   "art": "511_letters_table"
+  },
+  {
+   "id": 1614,
+   "art": "512_embrace_take_me"
+  },
+  {
+   "id": 1633,
+   "art": "513_passport_talk"
+  },
+  {
+   "id": 1651,
+   "art": "514_hair_gay"
+  },
+  {
+   "id": 1678,
+   "art": "515_mignonette_alone"
+  },
+  {
+   "id": 1683,
+   "art": "516_prosecutor"
+  },
+  {
+   "id": 1700,
+   "art": "517_tea_evening"
+  },
+  {
+   "id": 1712,
+   "art": "518_piano_signal"
+  },
+  {
+   "id": 1713,
+   "art": "519_fever_night"
+  },
+  {
+   "id": 1720,
+   "art": "520_tailor_visits"
+  },
+  {
+   "id": 1734,
+   "art": "521_doctor_bed"
+  },
+  {
+   "id": 1742,
+   "art": "522_vigil_night"
+  },
+  {
+   "id": 1765,
+   "art": "523_doorway_elena"
+  },
+  {
+   "id": 1774,
+   "art": "524_sofa_weeping"
+  },
+  {
+   "id": 1802,
+   "art": "524_sofa_weeping"
+  },
+  {
+   "id": 1828,
+   "art": "525_elena_screen"
+  },
+  {
+   "id": 1845,
+   "art": "526_bedside_mignonette"
+  },
+  {
+   "id": 1858,
+   "art": "601_sickroom_vigil"
+  },
+  {
+   "id": 1872,
+   "art": "602_whisper_in_drawing_room"
+  },
+  {
+   "id": 1875,
+   "art": "603_elena_prays"
+  },
+  {
+   "id": 1878,
+   "art": "604_garden_talk"
+  },
+  {
+   "id": 1904,
+   "art": "605_bersenev_workbench"
+  },
+  {
+   "id": 1907,
+   "art": "606_morning_note"
+  },
+  {
+   "id": 1911,
+   "art": "607_waiting_for_twelve"
+  },
+  {
+   "id": 1915,
+   "art": "608_she_comes_in"
+  },
+  {
+   "id": 1930,
+   "art": "609_on_the_sofa"
+  },
+  {
+   "id": 1947,
+   "art": "610_duty"
+  },
+  {
+   "id": 1972,
+   "art": "611_bowed_head"
+  },
+  {
+   "id": 1997,
+   "art": "612_raised_finger"
+  },
+  {
+   "id": 2014,
+   "art": "613_leave_me"
+  },
+  {
+   "id": 2026,
+   "art": "614_study_pacing"
+  },
+  {
+   "id": 2051,
+   "art": "615_shubin_jests"
+  },
+  {
+   "id": 2062,
+   "art": "616_coffee_and_rusks"
+  },
+  {
+   "id": 2096,
+   "art": "617_mirror_and_footman"
+  },
+  {
+   "id": 2130,
+   "art": "618_elena_hemming"
+  },
+  {
+   "id": 2134,
+   "art": "619_parents_bedroom"
+  },
+  {
+   "id": 2148,
+   "art": "620_nikolai_speech"
+  },
+  {
+   "id": 2173,
+   "art": "621_one_word"
+  },
+  {
+   "id": 2186,
+   "art": "619_parents_bedroom"
+  },
+  {
+   "id": 2202,
+   "art": "622_anna_faints"
+  },
+  {
+   "id": 2214,
+   "art": "623_uvar_in_bed"
+  },
+  {
+   "id": 2227,
+   "art": "624_shubin_pacing"
+  },
+  {
+   "id": 2237,
+   "art": "625_copper_groat"
+  },
+  {
+   "id": 2252,
+   "art": "626_anna_in_bed"
+  },
+  {
+   "id": 2257,
+   "art": "627_elena_kisses_hands"
+  },
+  {
+   "id": 2274,
+   "art": "628_house_hushed"
+  },
+  {
+   "id": 2281,
+   "art": "629_at_the_club"
+  },
+  {
+   "id": 2288,
+   "art": "701_doctor_and_trunks"
+  },
+  {
+   "id": 2298,
+   "art": "702_anna_embraces_them"
+  },
+  {
+   "id": 2313,
+   "art": "703_bersenev_waits"
+  },
+  {
+   "id": 2326,
+   "art": "704_sitting_down_to_part"
+  },
+  {
+   "id": 2331,
+   "art": "705_icon_and_champagne"
+  },
+  {
+   "id": 2347,
+   "art": "706_gondola_on_the_lagoon"
+  },
+  {
+   "id": 2349,
+   "art": "707_lido_shore"
+  },
+  {
+   "id": 2368,
+   "art": "708_austrian_officer"
+  },
+  {
+   "id": 2388,
+   "art": "709_riva_dei_schiavoni"
+  },
+  {
+   "id": 2390,
+   "art": "710_grand_canal"
+  },
+  {
+   "id": 2391,
+   "art": "711_the_opera_box"
+  },
+  {
+   "id": 2400,
+   "art": "712_third_act"
+  },
+  {
+   "id": 2407,
+   "art": "713_moonlit_palaces"
+  },
+  {
+   "id": 2408,
+   "art": "714_lagoon_at_night"
+  },
+  {
+   "id": 2420,
+   "art": "715_elena_at_the_window"
+  },
+  {
+   "id": 2427,
+   "art": "716_insarov_asleep"
+  },
+  {
+   "id": 2438,
+   "art": "717_lupoyarov_arrives"
+  },
+  {
+   "id": 2453,
+   "art": "718_lupoyarov_chatters"
+  },
+  {
+   "id": 2458,
+   "art": "719_sofa_vigil"
+  },
+  {
+   "id": 2483,
+   "art": "720_dream_boat"
+  },
+  {
+   "id": 2484,
+   "art": "721_dream_snow"
+  },
+  {
+   "id": 2491,
+   "art": "722_i_am_dying"
+  },
+  {
+   "id": 2502,
+   "art": "723_rendich_and_the_doctor"
+  },
+  {
+   "id": 2510,
+   "art": "724_rendich_at_the_window"
+  },
+  {
+   "id": 2533,
+   "art": "725_elena_kneels"
+  },
+  {
+   "id": 2534,
+   "art": "726_night_boat"
+  },
+  {
+   "id": 2535,
+   "art": "727_anna_reads_the_letter"
+  },
+  {
+   "id": 2538,
+   "art": "728_nikolai_at_zara"
+  },
+  {
+   "id": 2539,
+   "art": "729_the_others_aged"
+  },
+  {
+   "id": 2544,
+   "art": "730_uvar_gazes_afar"
+  }
+ ],
+ "art_alt": {
+  "101_lime_tree": "Illustration: lime tree",
+  "102_shubin_talks": "Illustration: shubin talks",
+  "103_child_goat": "Illustration: child goat",
+  "104_studio_bust": "Illustration: studio bust",
+  "105_lime_bees": "Illustration: lime bees",
+  "106_love_talk": "Illustration: love talk",
+  "107_shubin_pacing": "Illustration: shubin pacing",
+  "108_shubin_sky": "Illustration: shubin sky",
+  "109_insarov_room": "Illustration: insarov room",
+  "110_leaving_lime": "Illustration: leaving lime",
+  "111_river_walk": "Illustration: river walk",
+  "112_zoya_path": "Illustration: zoya path",
+  "113_pink_dacha": "Illustration: pink dacha",
+  "114_ball": "Illustration: ball",
+  "115_cards_widow": "Illustration: cards widow",
+  "116_anna_alone": "Illustration: anna alone",
+  "117_shubin_youth": "Illustration: shubin youth",
+  "118_dinner_table": "Illustration: dinner table",
+  "119_arbour": "Illustration: arbour",
+  "120_father_schelling": "Illustration: father schelling",
+  "121_quarrel": "Illustration: quarrel",
+  "122_garden_walk": "Illustration: garden walk",
+  "123_locked_door": "Illustration: locked door",
+  "124_night_road": "Illustration: night road",
+  "125_in_love": "Illustration: in love",
+  "126_shubin_weeps": "Illustration: shubin weeps",
+  "127_shop_light": "Illustration: shop light",
+  "128_bersenev_piano": "Illustration: bersenev piano",
+  "201_elena_window": "Illustration: elena window",
+  "202_fly_and_spider": "Illustration: fly and spider",
+  "203_beggar_girl": "Illustration: beggar girl",
+  "204_empty_cage": "Illustration: empty cage",
+  "205_night_tears": "Illustration: night tears",
+  "206_moscow_courtyard": "Illustration: moscow courtyard",
+  "207_insarov_room": "Illustration: insarov room",
+  "208_pipe_and_dacha": "Illustration: pipe and dacha",
+  "209_twenty_roubles": "Illustration: twenty roubles",
+  "210_landlord": "Illustration: landlord",
+  "211_drawing_room_tears": "Illustration: drawing room tears",
+  "212_page_boy_summoned": "Illustration: page boy summoned",
+  "213_shubin_apologises": "Illustration: shubin apologises",
+  "214_uvar_and_shubin": "Illustration: uvar and shubin",
+  "215_uvar_vodka": "Illustration: uvar vodka",
+  "216_the_note": "Illustration: the note",
+  "217_garden_walk": "Illustration: garden walk",
+  "218_handshake": "Illustration: handshake",
+  "219_incurable_case": "Illustration: incurable case",
+  "220_road_to_dacha": "Illustration: road to dacha",
+  "221_drawing_room_talk": "Illustration: drawing room talk",
+  "222_bersenev_father": "Illustration: bersenev father",
+  "223_bulgarian_village": "Illustration: bulgarian village",
+  "224_elena_listens": "Illustration: elena listens",
+  "225_hohenstaufen": "Illustration: hohenstaufen",
+  "301_unpacking": "Illustration: unpacking",
+  "302_dinner_talk": "Illustration: dinner talk",
+  "303_dawn_river": "Illustration: dawn river",
+  "304_shubin_arrives": "Illustration: shubin arrives",
+  "305_moskva_walk": "Illustration: moskva walk",
+  "306_shubin_announces": "Illustration: shubin announces",
+  "307_first_visit": "Illustration: first visit",
+  "308_night_road_home": "Illustration: night road home",
+  "309_sand_window": "Illustration: sand window",
+  "310_shubin_leaves": "Illustration: shubin leaves",
+  "311_bersenev_visits": "Illustration: bersenev visits",
+  "312_vanished": "Illustration: vanished",
+  "313_porridge_guests": "Illustration: porridge guests",
+  "314_evening_note": "Illustration: evening note",
+  "315_puppies": "Illustration: puppies",
+  "316_bench_talk": "Illustration: bench talk",
+  "317_troitsky_road": "Illustration: troitsky road",
+  "318_elena_asks": "Illustration: elena asks",
+  "319_bulgaria": "Illustration: bulgaria",
+  "320_insarov_leaves": "Illustration: insarov leaves",
+  "321_departure": "Illustration: departure",
+  "322_ruins_arrival": "Illustration: ruins arrival",
+  "323_boat_pond": "Illustration: boat pond",
+  "324_shore_germans": "Illustration: shore germans",
+  "325_picnic": "Illustration: picnic",
+  "326_evening_view": "Illustration: evening view",
+  "327_giant_approaches": "Illustration: giant approaches",
+  "328_shubin_steps_in": "Illustration: shubin steps in",
+  "329_splash": "Illustration: splash",
+  "330_laughter": "Illustration: laughter",
+  "331_night_ride": "Illustration: night ride",
+  "401_diary_desk": "Illustration: diary desk",
+  "402_window_birds": "Illustration: window birds",
+  "403_night_prayer": "Illustration: night prayer",
+  "404_beggar_lane": "Illustration: beggar lane",
+  "405_garden_talk": "Illustration: garden talk",
+  "406_terrace_dusk": "Illustration: terrace dusk",
+  "407_river_dusk": "Illustration: river dusk",
+  "408_night_window": "Illustration: night window",
+  "409_bersenev_room": "Illustration: bersenev room",
+  "410_terrace_talk": "Illustration: terrace talk",
+  "411_bersenev_walk": "Illustration: bersenev walk",
+  "412_visitor_room": "Illustration: visitor room",
+  "413_night_bed": "Illustration: night bed",
+  "414_dressing_mirror": "Illustration: dressing mirror",
+  "415_storm_road": "Illustration: storm road",
+  "416_chapel_beggar": "Illustration: chapel beggar",
+  "417_chapel_talk": "Illustration: chapel talk",
+  "418_chapel_embrace": "Illustration: chapel embrace",
+  "419_dacha_uvar": "Illustration: dacha uvar",
+  "420_elena_happy": "Illustration: elena happy",
+  "421_tea_evening": "Illustration: tea evening",
+  "422_threshold": "Illustration: threshold",
+  "423_studio_enter": "Illustration: studio enter",
+  "424_studio_bust": "Illustration: studio bust",
+  "425_studio_ram": "Illustration: studio ram",
+  "426_studio_pair": "Illustration: studio pair",
+  "501_elena_window": "Illustration: elena window",
+  "502_nikolai_mirror": "Illustration: nikolai mirror",
+  "503_anna_nikolai_alone": "Illustration: anna nikolai alone",
+  "504_nikolai_speech": "Illustration: nikolai speech",
+  "505_chaise_porch": "Illustration: chaise porch",
+  "506_letter_grove": "Illustration: letter grove",
+  "507_dinner_kurnatovsky": "Illustration: dinner kurnatovsky",
+  "508_moscow_house": "Illustration: moscow house",
+  "509_insarov_letters": "Illustration: insarov letters",
+  "510_elena_enters": "Illustration: elena enters",
+  "511_letters_table": "Illustration: letters table",
+  "512_embrace_take_me": "Illustration: embrace take me",
+  "513_passport_talk": "Illustration: passport talk",
+  "514_hair_gay": "Illustration: hair gay",
+  "515_mignonette_alone": "Illustration: mignonette alone",
+  "516_prosecutor": "Illustration: prosecutor",
+  "517_tea_evening": "Illustration: tea evening",
+  "518_piano_signal": "Illustration: piano signal",
+  "519_fever_night": "Illustration: fever night",
+  "520_tailor_visits": "Illustration: tailor visits",
+  "521_doctor_bed": "Illustration: doctor bed",
+  "522_vigil_night": "Illustration: vigil night",
+  "523_doorway_elena": "Illustration: doorway elena",
+  "524_sofa_weeping": "Illustration: sofa weeping",
+  "525_elena_screen": "Illustration: elena screen",
+  "526_bedside_mignonette": "Illustration: bedside mignonette",
+  "601_sickroom_vigil": "Illustration: sickroom vigil",
+  "602_whisper_in_drawing_room": "Illustration: whisper in drawing room",
+  "603_elena_prays": "Illustration: elena prays",
+  "604_garden_talk": "Illustration: garden talk",
+  "605_bersenev_workbench": "Illustration: bersenev workbench",
+  "606_morning_note": "Illustration: morning note",
+  "607_waiting_for_twelve": "Illustration: waiting for twelve",
+  "608_she_comes_in": "Illustration: she comes in",
+  "609_on_the_sofa": "Illustration: on the sofa",
+  "610_duty": "Illustration: duty",
+  "611_bowed_head": "Illustration: bowed head",
+  "612_raised_finger": "Illustration: raised finger",
+  "613_leave_me": "Illustration: leave me",
+  "614_study_pacing": "Illustration: study pacing",
+  "615_shubin_jests": "Illustration: shubin jests",
+  "616_coffee_and_rusks": "Illustration: coffee and rusks",
+  "617_mirror_and_footman": "Illustration: mirror and footman",
+  "618_elena_hemming": "Illustration: elena hemming",
+  "619_parents_bedroom": "Illustration: parents bedroom",
+  "620_nikolai_speech": "Illustration: nikolai speech",
+  "621_one_word": "Illustration: one word",
+  "622_anna_faints": "Illustration: anna faints",
+  "623_uvar_in_bed": "Illustration: uvar in bed",
+  "624_shubin_pacing": "Illustration: shubin pacing",
+  "625_copper_groat": "Illustration: copper groat",
+  "626_anna_in_bed": "Illustration: anna in bed",
+  "627_elena_kisses_hands": "Illustration: elena kisses hands",
+  "628_house_hushed": "Illustration: house hushed",
+  "629_at_the_club": "Illustration: at the club",
+  "701_doctor_and_trunks": "Illustration: doctor and trunks",
+  "702_anna_embraces_them": "Illustration: anna embraces them",
+  "703_bersenev_waits": "Illustration: bersenev waits",
+  "704_sitting_down_to_part": "Illustration: sitting down to part",
+  "705_icon_and_champagne": "Illustration: icon and champagne",
+  "706_gondola_on_the_lagoon": "Illustration: gondola on the lagoon",
+  "707_lido_shore": "Illustration: lido shore",
+  "708_austrian_officer": "Illustration: austrian officer",
+  "709_riva_dei_schiavoni": "Illustration: riva dei schiavoni",
+  "710_grand_canal": "Illustration: grand canal",
+  "711_the_opera_box": "Illustration: the opera box",
+  "712_third_act": "Illustration: third act",
+  "713_moonlit_palaces": "Illustration: moonlit palaces",
+  "714_lagoon_at_night": "Illustration: lagoon at night",
+  "715_elena_at_the_window": "Illustration: elena at the window",
+  "716_insarov_asleep": "Illustration: insarov asleep",
+  "717_lupoyarov_arrives": "Illustration: lupoyarov arrives",
+  "718_lupoyarov_chatters": "Illustration: lupoyarov chatters",
+  "719_sofa_vigil": "Illustration: sofa vigil",
+  "720_dream_boat": "Illustration: dream boat",
+  "721_dream_snow": "Illustration: dream snow",
+  "722_i_am_dying": "Illustration: i am dying",
+  "723_rendich_and_the_doctor": "Illustration: rendich and the doctor",
+  "724_rendich_at_the_window": "Illustration: rendich at the window",
+  "725_elena_kneels": "Illustration: elena kneels",
+  "726_night_boat": "Illustration: night boat",
+  "727_anna_reads_the_letter": "Illustration: anna reads the letter",
+  "728_nikolai_at_zara": "Illustration: nikolai at zara",
+  "729_the_others_aged": "Illustration: the others aged",
+  "730_uvar_gazes_afar": "Illustration: uvar gazes afar"
+ },
+ "focus": {
+  "101_lime_tree": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "102_shubin_talks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "103_child_goat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "104_studio_bust": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "105_lime_bees": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "106_love_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "107_shubin_pacing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "108_shubin_sky": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "109_insarov_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "110_leaving_lime": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "111_river_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "112_zoya_path": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "113_pink_dacha": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "114_ball": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "115_cards_widow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "116_anna_alone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "117_shubin_youth": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "118_dinner_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "119_arbour": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "120_father_schelling": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "121_quarrel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "122_garden_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "123_locked_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "124_night_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "125_in_love": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "126_shubin_weeps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "127_shop_light": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "128_bersenev_piano": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "201_elena_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "202_fly_and_spider": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "203_beggar_girl": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "204_empty_cage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "205_night_tears": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "206_moscow_courtyard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "207_insarov_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "208_pipe_and_dacha": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "209_twenty_roubles": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "210_landlord": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "211_drawing_room_tears": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "212_page_boy_summoned": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "213_shubin_apologises": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "214_uvar_and_shubin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "215_uvar_vodka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "216_the_note": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "217_garden_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "218_handshake": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "219_incurable_case": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "220_road_to_dacha": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "221_drawing_room_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "222_bersenev_father": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "223_bulgarian_village": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "224_elena_listens": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "225_hohenstaufen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "301_unpacking": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "302_dinner_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "303_dawn_river": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "304_shubin_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "305_moskva_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "306_shubin_announces": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "307_first_visit": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "308_night_road_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "309_sand_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "310_shubin_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "311_bersenev_visits": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "312_vanished": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "313_porridge_guests": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "314_evening_note": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "315_puppies": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "316_bench_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "317_troitsky_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "318_elena_asks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "319_bulgaria": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "320_insarov_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "321_departure": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "322_ruins_arrival": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "323_boat_pond": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "324_shore_germans": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "325_picnic": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "326_evening_view": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "327_giant_approaches": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "328_shubin_steps_in": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "329_splash": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "330_laughter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "331_night_ride": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "401_diary_desk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "402_window_birds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "403_night_prayer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "404_beggar_lane": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "405_garden_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "406_terrace_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "407_river_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "408_night_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "409_bersenev_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "410_terrace_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "411_bersenev_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "412_visitor_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "413_night_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "414_dressing_mirror": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "415_storm_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "416_chapel_beggar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "417_chapel_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "418_chapel_embrace": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "419_dacha_uvar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "420_elena_happy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "421_tea_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "422_threshold": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "423_studio_enter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "424_studio_bust": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "425_studio_ram": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "426_studio_pair": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "501_elena_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "502_nikolai_mirror": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "503_anna_nikolai_alone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "504_nikolai_speech": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "505_chaise_porch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "506_letter_grove": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "507_dinner_kurnatovsky": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "508_moscow_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "509_insarov_letters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "510_elena_enters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "511_letters_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "512_embrace_take_me": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "513_passport_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "514_hair_gay": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "515_mignonette_alone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "516_prosecutor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "517_tea_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "518_piano_signal": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "519_fever_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "520_tailor_visits": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "521_doctor_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "522_vigil_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "523_doorway_elena": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "524_sofa_weeping": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "525_elena_screen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "526_bedside_mignonette": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "601_sickroom_vigil": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "602_whisper_in_drawing_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "603_elena_prays": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "604_garden_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "605_bersenev_workbench": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "606_morning_note": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "607_waiting_for_twelve": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "608_she_comes_in": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "609_on_the_sofa": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "610_duty": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "611_bowed_head": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "612_raised_finger": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "613_leave_me": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "614_study_pacing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "615_shubin_jests": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "616_coffee_and_rusks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "617_mirror_and_footman": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "618_elena_hemming": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "619_parents_bedroom": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "620_nikolai_speech": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "621_one_word": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "622_anna_faints": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "623_uvar_in_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "624_shubin_pacing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "625_copper_groat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "626_anna_in_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "627_elena_kisses_hands": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "628_house_hushed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "629_at_the_club": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "701_doctor_and_trunks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "702_anna_embraces_them": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "703_bersenev_waits": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "704_sitting_down_to_part": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "705_icon_and_champagne": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "706_gondola_on_the_lagoon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "707_lido_shore": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "708_austrian_officer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "709_riva_dei_schiavoni": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "710_grand_canal": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "711_the_opera_box": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "712_third_act": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "713_moonlit_palaces": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "714_lagoon_at_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "715_elena_at_the_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "716_insarov_asleep": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "717_lupoyarov_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "718_lupoyarov_chatters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "719_sofa_vigil": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "720_dream_boat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "721_dream_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "722_i_am_dying": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "723_rendich_and_the_doctor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "724_rendich_at_the_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "725_elena_kneels": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "726_night_boat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "727_anna_reads_the_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "728_nikolai_at_zara": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "729_the_others_aged": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "730_uvar_gazes_afar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "124_night_road": "flicker",
+  "201_elena_window": "flicker",
+  "205_night_tears": "flicker",
+  "308_night_road_home": "flicker",
+  "309_sand_window": "flicker",
+  "314_evening_note": "flicker",
+  "326_evening_view": "flicker",
+  "331_night_ride": "flicker",
+  "402_window_birds": "flicker",
+  "403_night_prayer": "flicker",
+  "408_night_window": "flicker",
+  "413_night_bed": "flicker",
+  "415_storm_road": "rain",
+  "421_tea_evening": "flicker",
+  "501_elena_window": "flicker",
+  "517_tea_evening": "flicker",
+  "519_fever_night": "flicker",
+  "522_vigil_night": "flicker",
+  "713_moonlit_palaces": "flicker",
+  "714_lagoon_at_night": "flicker",
+  "715_elena_at_the_window": "flicker",
+  "721_dream_snow": "snow",
+  "724_rendich_at_the_window": "flicker",
+  "726_night_boat": "flicker"
+ },
+ "glossary": [
+  [
+   "La dernière pensée de Weber",
+   "\"Weber's Last Thought\", a popular piano piece of the day (then attributed to Weber)"
+  ],
+  [
+   "frondeur",
+   "a grumbler and contrarian, one who opposes everything (French)"
+  ],
+  [
+   "mein Pinselchen",
+   "my little simpleton, my little paintbrush (German pet name, affectionate and mocking)"
+  ],
+  [
+   "Zoé",
+   "the French form of Zoya's name, used by Anna Vasilyevna"
+  ],
+  [
+   "Hélène",
+   "the French form of Elena's name, used by Anna Vasilyevna"
+  ],
+  [
+   "Paul",
+   "the French form of Pavel's name, used by Anna Vasilyevna"
+  ],
+  [
+   "Helene",
+   "the German form of Elena's name, as Zoya says it"
+  ],
+  [
+   "Zoe",
+   "the German/French form of Zoya's name, as Shubin says it"
+  ],
+  [
+   "Kuntsevo",
+   "a village and summer-house district on the Moskva, west of Moscow"
+  ],
+  [
+   "rusalka",
+   "a female water spirit of Slavic folklore, a drowned girl who lures men"
+  ],
+  [
+   "Oberon's horn",
+   "the magic horn of the fairy king Oberon, in medieval romance and in Weber's opera \"Oberon\""
+  ],
+  [
+   "Dantan",
+   "Jean-Pierre Dantan, French sculptor famous for comic caricature statuettes"
+  ],
+  [
+   "Stavasser",
+   "name of a man known to have flown (an aeronaut or showman of the day), as the Russian gives it"
+  ],
+  [
+   "Little Russia",
+   "the Russian name for the Ukraine"
+  ],
+  [
+   "galushki",
+   "Ukrainian dumplings"
+  ],
+  [
+   "the Ukrainians",
+   "in the Russian \"khokhly\", a mildly teasing name for Ukrainians"
+  ],
+  [
+   "Schelling",
+   "Friedrich Schelling, German idealist philosopher, very influential in Moscow in the 1830s-40s"
+  ],
+  [
+   "Schellingian",
+   "a follower of Schelling's philosophy"
+  ],
+  [
+   "Timofei Nikolayevich",
+   "Timofei Nikolayevich Granovsky, the celebrated Moscow professor of history (1813-55)"
+  ],
+  [
+   "Raumer",
+   "Friedrich von Raumer, German historian, author of a history of the Hohenstaufen emperors"
+  ],
+  [
+   "Hohenstaufen",
+   "the medieval German imperial dynasty (12th-13th centuries)"
+  ],
+  [
+   "Senator Volgin",
+   "a senator, Anna Vasilyevna's rich relation"
+  ],
+  [
+   "Princes Chikurasov",
+   "rich relations of Anna Vasilyevna on her mother's side"
+  ],
+  [
+   "the year twelve",
+   "1812, the year of Napoleon's invasion of Russia"
+  ],
+  [
+   "imperial aide-de-camp",
+   "\"flügel-adjutant\", a prized court post for a young officer"
+  ],
+  [
+   "yeralash",
+   "a Russian card game, a kind of loose \"mixture\" of games"
+  ],
+  [
+   "lotto",
+   "a gambling game, forbidden at the time for its use in betting"
+  ],
+  [
+   "quit-rent",
+   "the form of estate in which serfs paid money (obrok) to the landowner instead of working her land"
+  ],
+  [
+   "cadet school",
+   "school for young men preparing for the officer's commission in the Guards"
+  ],
+  [
+   "dacha",
+   "a summer cottage in the country"
+  ],
+  [
+   "Moskva",
+   "the river of Moscow"
+  ],
+  [
+   "the University",
+   "Moscow University"
+  ],
+  [
+   "Anushka",
+   "the maid (Anna Vasilyevna's household); the diminutive of Anna"
+  ],
+  [
+   "manquer",
+   "French: to fail in due respect to someone, to slight; Nikolai Artemyevich uses it (Russian \"манкировать\") with a nasal French pronunciation"
+  ],
+  [
+   "dans mon gros bon sens",
+   "French: in my plain common sense"
+  ],
+  [
+   "devant les domestiques",
+   "French: in front of the servants"
+  ],
+  [
+   "interieur",
+   "French: home life, domestic interior (Nikolai Artemyevich's catchword for the family circle)"
+  ],
+  [
+   "êtres sans coeur",
+   "French: heartless beings"
+  ],
+  [
+   "casus incurabilis",
+   "Latin: an incurable case"
+  ],
+  [
+   "Addio",
+   "Italian: goodbye"
+  ],
+  [
+   "R.S.V.P.",
+   "French (répondez, s'il vous plaît): please reply, as on an invitation"
+  ],
+  [
+   "contrabombardone",
+   "A very large, deep bass wind instrument (a contrabass bombardon) shown at the London Great Exhibition; Uvar Ivanovich's one moment of enterprise"
+  ],
+  [
+   "Samoson",
+   "A nickname for a sofa, from Russian \"sam\" (self) and \"son\" (sleep): \"the self-sleeper\", a sofa on which one sleeps by oneself"
+  ],
+  [
+   "cornet",
+   "The lowest commissioned cavalry rank in the old Russian army; \"retired cornet\" means a retired junior officer"
+  ],
+  [
+   "representative of the choral principle",
+   "Shubin's mock-learned phrase: the Slavophiles praised the Russian peasant commune and its \"choral\" collective spirit"
+  ],
+  [
+   "force of the black earth",
+   "The black-earth (chernozem) region is the rich farming heart of Russia; Shubin means that Uvar Ivanovich is native, elemental Russian stuff"
+  ],
+  [
+   "Maecenas",
+   "A rich patron of the arts (after Maecenas, Augustus' minister); here the nobleman Prince Chikurasov"
+  ],
+  [
+   "Kazan Tatars",
+   "The Muslim Tatar people of the Kazan region on the Volga; Prince Chikurasov is of Tatar descent"
+  ],
+  [
+   "Do Not Leave Me",
+   "A well-known Russian sentimental romance, which Shubin, Nikolai Artemyevich and Augustina Khristianovna sang together"
+  ],
+  [
+   "Peace to my ashes",
+   "A mock-solemn epitaph; the drunkard in Shubin's anecdote calls it out as if already dead"
+  ],
+  [
+   "Nevsky",
+   "The Nevsky Prospect, the principal street of Petersburg"
+  ],
+  [
+   "illuminate",
+   "A member or follower of the mystical and secret societies of the later eighteenth century (the Illuminati)"
+  ],
+  [
+   "Göttingen",
+   "The German university town; a Göttingen student was a mark of enlightened, foreign-trained learning"
+  ],
+  [
+   "Schellingism",
+   "The philosophy of Friedrich Schelling, German idealist philosopher, popular among Russian thinkers"
+  ],
+  [
+   "Swedenborgianism",
+   "The mystical teaching of Emanuel Swedenborg, Swedish visionary"
+  ],
+  [
+   "Tyrnov",
+   "Tarnovo, the medieval capital of the Bulgarian kingdom"
+  ],
+  [
+   "aga",
+   "A Turkish title for a military officer or local landowner; in the story, a Turkish official of the Ottoman rule in Bulgaria"
+  ],
+  [
+   "silver roubles",
+   "Roubles reckoned in silver, the sound money, as opposed to the paper (assignat) roubles"
+  ],
+  [
+   "Wer?",
+   "German: Who?"
+  ],
+  [
+   "partie de plaisir",
+   "French: a pleasure party, an outing for amusement"
+  ],
+  [
+   "Quelle bourde!",
+   "French: What a blunder! What nonsense!"
+  ],
+  [
+   "Ihre Hand, Madame",
+   "German: Your hand, Madame"
+  ],
+  [
+   "Le lac",
+   "French: \"The Lake\", Lamartine's poem set to music by Louis Niedermeyer, a favourite drawing-room song"
+  ],
+  [
+   "Oh lac! l'année à peine a fini sa carrière…",
+   "French: O lake! the year has scarcely finished its course… (the opening of Lamartine's \"Le lac\")"
+  ],
+  [
+   "Allons!",
+   "French: Come on! Let us go!"
+  ],
+  [
+   "bis",
+   "Latin/French: again, encore"
+  ],
+  [
+   "bravo",
+   "Italian: well done"
+  ],
+  [
+   "biceps, triceps and deltoideus",
+   "Latin anatomical names of arm and shoulder muscles"
+  ],
+  [
+   "einen Kuss",
+   "German: a kiss"
+  ],
+  [
+   "Fräulein",
+   "German: young lady, miss"
+  ],
+  [
+   "Ih! der Sakramenter!",
+   "German: Ugh! the rascal! (a mild oath)"
+  ],
+  [
+   "Hören Sie das, Herr Provisor?",
+   "German: Do you hear that, Mr Apothecary? (addressed to a companion)"
+  ],
+  [
+   "Satisfaction",
+   "German/French: satisfaction, the redress of honour (a duel or apology)"
+  ],
+  [
+   "Einen Kuss will ich!",
+   "German: I want a kiss!"
+  ],
+  [
+   "Herr Je!",
+   "German: Good Lord! (Herr Jesus)"
+  ],
+  [
+   "Mein Gott!",
+   "German: My God!"
+  ],
+  [
+   "Count von Kiesewitz",
+   "An invented German nobleman, the drunken German's supposed patron"
+  ],
+  [
+   "Max to Agathe",
+   "In Weber's opera Der Freischütz, the hunter Max steals secretly to his betrothed Agathe"
+  ],
+  [
+   "The Steppe of Mozdok",
+   "A popular Russian folk song (\"Step' Mozdokskaya\") sung by travellers"
+  ],
+  [
+   "Down along Mother…",
+   "The first words of the Russian folk song \"Down along Mother Volga\", a favourite boat song"
+  ],
+  [
+   "Horatio",
+   "Hamlet's friend in Shakespeare's tragedy; Shubin addresses Bersenev in jest"
+  ],
+  [
+   "Venelin",
+   "Yuri Venelin (1802-39), Russian scholar of Bulgarian origin, pioneer of Bulgarian history and philology"
+  ],
+  [
+   "Krum",
+   "Khan Krum, a ruler of the First Bulgarian Empire in the early ninth century"
+  ],
+  [
+   "Feuerbach",
+   "Ludwig Feuerbach (1804-72), German philosopher much read by Russian students of the 1840s"
+  ],
+  [
+   "Themistocles",
+   "Athenian general who won the battle of Salamis (480 BC) against the Persians"
+  ],
+  [
+   "Salamis",
+   "The sea battle of 480 BC in which the Greeks defeated the Persian fleet"
+  ],
+  [
+   "Troitsky Posad",
+   "The town of Sergiev Posad with the Trinity-St Sergius monastery, about sixty versts north of Moscow"
+  ],
+  [
+   "Tsaritsyno",
+   "An estate south of Moscow with an unfinished palace of Catherine the Great, then a ruin, and ponds and pavilions"
+  ],
+  [
+   "Milovidova's arbour",
+   "A pavilion in the park at Tsaritsyno (the Milovida pavilion)"
+  ],
+  [
+   "Alexandrian shirt",
+   "A shirt of coarse red or coloured cotton (Alexandrian cloth), worn by Russian peasants"
+  ],
+  [
+   "black-earth power",
+   "A joke on Uvar Ivanovich's heavy, earthy strength (chernozem, the rich black soil of central Russia)"
+  ],
+  [
+   "barège",
+   "A light, gauzy silk-and-wool dress fabric"
+  ],
+  [
+   "pectoral tea",
+   "A herbal tea drunk for coughs and chest complaints"
+  ],
+  [
+   "verst",
+   "A Russian measure of distance, about two thirds of a mile (1.07 km)"
+  ],
+  [
+   "rouble",
+   "The Russian unit of money, one hundred kopecks"
+  ],
+  [
+   "quarter-rouble",
+   "A silver coin worth twenty-five kopecks"
+  ],
+  [
+   "the Moskva",
+   "The river on which Moscow stands"
+  ],
+  [
+   "Great Russian",
+   "A Russian proper, as distinct from other Slavs"
+  ],
+  [
+   "Trema, Bisanzia!",
+   "Italian: \"Tremble, Byzantium!\", the cry of a Corsican swearing vendetta, here Shubin's mock-heroic boast."
+  ],
+  [
+   "en canaille",
+   "French: \"like a scoundrel\", in a low, rascally manner."
+  ],
+  [
+   "vendetta",
+   "The Corsican custom of blood-revenge between families."
+  ],
+  [
+   "archpriest's wife",
+   "The wife of a senior parish priest; a respected figure in a country neighbourhood."
+  ],
+  [
+   "Grand Duke Konstantin Pavlovich",
+   "Brother of Tsar Alexander I and Nicholas I (1779-1831); his portrait hung in many old Russian houses."
+  ],
+  [
+   "Kharlampy Lushchikhin",
+   "A famous Moscow drinker, Shubin's acquaintance; the name is a joke on his \"funnel\" capacity."
+  ],
+  [
+   "funnel",
+   "Russian slang (voronka) for a heavy drinker, who pours drink down as through a funnel."
+  ],
+  [
+   "name-day",
+   "The feast day of the saint whose name a person bears, celebrated like a birthday."
+  ],
+  [
+   "patience",
+   "The card game of solitaire (British \"patience\"), laid out by Anna Vasilyevna."
+  ],
+  [
+   "reticule",
+   "A small ladies' handbag, here embroidered by hand."
+  ],
+  [
+   "Sortez, s’il vous plait",
+   "Leave us, if you please (French)"
+  ],
+  [
+   "Et vous, madame, restez, je vous prie",
+   "And you, madam, stay, I beg you (French)"
+  ],
+  [
+   "C’est possible",
+   "It is possible (French)"
+  ],
+  [
+   "pères de comédie",
+   "the stock \"fathers\" of comedy, a theatrical type (French)"
+  ],
+  [
+   "un vrai stoïcien",
+   "a true Stoic (French)"
+  ],
+  [
+   "à bras ouverts",
+   "with open arms (French)"
+  ],
+  [
+   "des poses plastiques",
+   "\"plastic poses\", living-picture performances in imitation of statues (French)"
+  ],
+  [
+   "Das ist ein Mann!",
+   "That is a man! (German)"
+  ],
+  [
+   "comme il faut",
+   "proper, correct in good society (French)"
+  ],
+  [
+   "aut Caesar, aut nihil",
+   "either Caesar or nothing (Latin)"
+  ],
+  [
+   "the grey horses",
+   "an allusion to Nikolai Artemyevich's past extravagance, which Anna Vasilyevna recalls with resentment"
+  ],
+  [
+   "the English Club",
+   "the fashionable gentlemen's club of Moscow"
+  ],
+  [
+   "the Stanislas",
+   "the Order of St Stanislaus, a Russian decoration worn on a ribbon at the neck"
+  ],
+  [
+   "School of Jurisprudence",
+   "the Petersburg school that trained young men for the higher civil service"
+  ],
+  [
+   "senior secretary",
+   "the senior clerk of a department, a rank in the civil service"
+  ],
+  [
+   "collegiate councillor",
+   "a civil-service rank of the middle grades (the sixth of fourteen)"
+  ],
+  [
+   "the Moscow Gazette",
+   "Moskovskie vedomosti, the Moscow newspaper"
+  ],
+  [
+   "the principalities",
+   "Moldavia and Wallachia, occupied by Russian troops in 1853 before the Crimean War"
+  ],
+  [
+   "the Prechistenka",
+   "a street in old Moscow, lined with noble town houses"
+  ],
+  [
+   "the Kuznetsky Bridge",
+   "Kuznetsky Most, a fashionable shopping street in Moscow"
+  ],
+  [
+   "Tatyana the runaway",
+   "the household nickname of a serf maid who had once run away and been forgiven"
+  ],
+  [
+   "passport",
+   "in Russia of that time an internal document without which no one might travel; a young lady could not obtain one without her parents"
+  ],
+  [
+   "tarmalama",
+   "a light silk or half-silk cloth used for dressing-gowns"
+  ],
+  [
+   "foulard",
+   "a light silk cord or scarf (French)"
+  ],
+  [
+   "peripneumonia",
+   "inflammation of the lungs, pneumonia (medical term)"
+  ],
+  [
+   "calomel",
+   "mercurous chloride, a purgative much used in medicine of the period"
+  ],
+  [
+   "blistering plasters",
+   "plasters that raise a blister on the skin, a standard remedy of the time"
+  ],
+  [
+   "Grote",
+   "George Grote, English historian of Greece"
+  ],
+  [
+   "mignonette",
+   "a small plant with a sweet scent, in Russian reseda"
+  ],
+  [
+   "ces femmes — qu’on me les montre",
+   "these women: let them be shown to me"
+  ],
+  [
+   "Vous rêvez, mon cher",
+   "You are dreaming, my dear fellow"
+  ],
+  [
+   "Nous avons changé tout ça",
+   "We have changed all that"
+  ],
+  [
+   "Un laquais! Quelle humiliation!",
+   "A lackey! What humiliation!"
+  ],
+  [
+   "que nous vous avons inculqués",
+   "which we have instilled in you"
+  ],
+  [
+   "vous me faites mourir",
+   "you are killing me"
+  ],
+  [
+   "que je vous fais mourir",
+   "that I am killing you"
+  ],
+  [
+   "des vils laquais",
+   "base lackeys"
+  ],
+  [
+   "Diesen Insaroff vorziehen — und wem?",
+   "To prefer this Insaroff, and to whom?"
+  ],
+  [
+   "Moscow Gazette",
+   "Moskovskie vedomosti, the principal Moscow newspaper of the day."
+  ],
+  [
+   "Werther",
+   "Goethe’s novel The Sorrows of Young Werther (1774), the favourite book of the melancholy and lovelorn."
+  ],
+  [
+   "gumboils",
+   "painful abscesses of the gums (flux), which swell the cheek."
+  ],
+  [
+   "Sinope",
+   "the Black Sea port where the Russian fleet destroyed a Turkish squadron in November 1853."
+  ],
+  [
+   "commerce",
+   "an old card game, here played for money."
+  ],
+  [
+   "Reval",
+   "the German name of Tallinn, then a Baltic port of the Russian Empire."
+  ],
+  [
+   "promissory note",
+   "a written promise to pay a debt, which a creditor may present for collection."
+  ],
+  [
+   "Pythagoras",
+   "the Greek philosopher, proverbial for solemn learning."
+  ],
+  [
+   "Rosenstrauch’s",
+   "a fashionable Moscow jeweller’s."
+  ],
+  [
+   "clasp",
+   "an ornamental jewelled fastening for a necklace or bracelet (Russian fermuar)."
+  ],
+  [
+   "the porter",
+   "the yard-keeper (dvornik), who also acted as the police’s eye on a house’s tenants."
+  ],
+  [
+   "Montenegrin",
+   "Nikolai Artemyevich’s contemptuous name for Insarov, whom he takes for a Balkan Slav of any sort."
+  ],
+  [
+   "commoner of no rank",
+   "a raznochinets, a man outside the noble and merchant estates, such as a student of humble birth."
+  ],
+  [
+   "convict companies",
+   "the arestantskie roty, military-style labour battalions of convicts."
+  ],
+  [
+   "Metropolitan",
+   "the head of the Orthodox Church in Moscow."
+  ],
+  [
+   "Brutus",
+   "the Roman conspirator against Caesar; Shubin quotes Antony’s tribute in Shakespeare’s Julius Caesar, “This was a man!”"
+  ],
+  [
+   "cypress-wood cross and amulet-bag",
+   "a pectoral cross of cypress wood and a ladanka, a small bag of incense or relics worn on the breast."
+  ],
+  [
+   "kvass",
+   "a mildly fermented Russian drink made from rye bread."
+  ],
+  [
+   "eau-de-Cologne",
+   "scented water used as a restorative against faintness."
+  ],
+  [
+   "Aufgepasst!",
+   "German: Look out! Take care!"
+  ],
+  [
+   "Osservatore Triestino",
+   "The Trieste newspaper (an Italian-language official gazette of Austrian Trieste)."
+  ],
+  [
+   "Decapitati pro criminibus",
+   "Latin: Beheaded for his crimes (the inscription beside the blank portrait of the doge Marino Faliero in the Doge's Palace)."
+  ],
+  [
+   "Marino Faliero",
+   "The doge of Venice beheaded in 1355 for conspiracy; his portrait is replaced by a black veil in the Doge's Palace."
+  ],
+  [
+   "I stood in Venice on the bridge of sighs",
+   "English: the opening line of Byron's Childe Harold, Canto IV."
+  ],
+  [
+   "Les Châtiments",
+   "French: \"The Punishments\", Victor Hugo's volume of satirical verse against Napoleon III."
+  ],
+  [
+   "L'avenir — le gendarme de Dieu",
+   "French: The future is God's gendarme (a line from Victor Hugo)."
+  ],
+  [
+   "Bash-Kadyk-Lar",
+   "A Turkish village where Russian troops defeated the Turks in 1854; Vyazemsky's verse mocks Europe's alarm at Russian victories."
+  ],
+  [
+   "Bustrapa",
+   "A nickname of Napoleon III (said to come from Boulogne, Strasbourg, Paris: Bou-Stra-Pa)."
+  ],
+  [
+   "Palmerston",
+   "Lord Palmerston, British statesman, prime minister from 1855, hostile to Russia in the Crimean War."
+  ],
+  [
+   "Proudhon",
+   "Pierre-Joseph Proudhon, French socialist writer."
+  ],
+  [
+   "Silistria",
+   "A Danubian fortress besieged by Russian troops in 1854 (Lupoyarov's report is false)."
+  ],
+  [
+   "Solovetsky Monastery",
+   "A monastery on an island in the White Sea, used as a prison for state offenders."
+  ],
+  [
+   "Canal Grande",
+   "Italian: the Grand Canal of Venice."
+  ],
+  [
+   "Riva dei Schiavoni",
+   "The broad quay along the lagoon in Venice, east of the Doge's Palace."
+  ],
+  [
+   "delle Belle arti",
+   "Italian: of the Fine Arts (the Academy of Fine Arts gallery in Venice)."
+  ],
+  [
+   "frutti di mare",
+   "Italian: seafood, \"fruits of the sea\"."
+  ],
+  [
+   "poveretti",
+   "Italian: poor things."
+  ],
+  [
+   "fanatismo",
+   "Italian: frenzied enthusiasm."
+  ],
+  [
+   "Lascia mi vivere… morir si giovane",
+   "Italian: Let me live… to die so young (Violetta's cry in La Traviata)."
+  ],
+  [
+   "Morir si giovane",
+   "Italian: To die so young."
+  ],
+  [
+   "La Traviata",
+   "Verdi's opera (1853) about the consumptive courtesan Violetta; the father is Germont, the lover Alfredo."
+  ],
+  [
+   "Tintoretto's Saint Mark",
+   "Tintoretto's painting of Saint Mark rescuing a slave, in the Venice Academy."
+  ],
+  [
+   "Titian's Assumption",
+   "Titian's altarpiece of the Virgin's Assumption, in the Venice Academy."
+  ],
+  [
+   "Cima da Conegliano",
+   "A Venetian painter of the early Renaissance."
+  ],
+  [
+   "Canaletto, Guardi",
+   "Venetian painters of views of Venice."
+  ],
+  [
+   "Rialto",
+   "The old bridge over the Grand Canal in Venice."
+  ],
+  [
+   "Redentore",
+   "Palladio's church of the Redeemer on the Giudecca."
+  ],
+  [
+   "Dogana",
+   "The old Customs House of Venice, topped by a golden ball."
+  ],
+  [
+   "San Giorgio",
+   "The island church of San Giorgio Maggiore in Venice."
+  ],
+  [
+   "Giudecca",
+   "An island and its broad canal across the lagoon from the Riva dei Schiavoni."
+  ],
+  [
+   "Lido",
+   "The sand-bar island between the Venetian lagoon and the Adriatic."
+  ],
+  [
+   "il signore forestiere è morto",
+   "Italian: the foreign gentleman is dead."
+  ],
+  [
+   "Signora",
+   "Italian: Madam."
+  ],
+  [
+   "Zara",
+   "The Dalmatian port (now Zadar), then Austrian."
+  ],
+  [
+   "Lloyd's",
+   "The Austrian Lloyd, the shipping company of Trieste, and the marine insurers."
+  ],
+  [
+   "pur sang",
+   "French: thoroughbred, through and through."
+  ],
+  [
+   "scudi",
+   "Italian: the Roman silver coins (scudo)."
+  ],
+  [
+   "Bacchante",
+   "A female follower of Bacchus (Dionysus), a favourite subject of sculptors."
+  ],
+  [
+   "the black-earth strength",
+   "A phrase for the rich Russian soil and, figuratively, the latent strength of the Russian people."
+  ]
+ ],
+ "thumb_art": "706_gondola_on_the_lagoon",
+ "thumb_position": "50% 45%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#141a28",
+  "#3a3a5a"
+ ],
+ "summary": "A Russian girl who longs for something great chooses a Bulgarian patriot over a sculptor and a future professor, and follows him to Venice and the war for his country. Turgenev’s 1860 novel of love on the eve of change.",
+ "site_description": "Moscow, summer 1853. Two friends lie in the shade of a lime tree: Bersenev, who studies history and philosophy, and Shubin, who sculpts and jokes. Both are a little in love with Elena Stakhova, the serious, ardent daughter of a pompous retired Guards lieutenant and a timid, tearful mother, who wants one thing above all: to love someone who will give her life a purpose. Bersenev brings a friend, Dmitri Insarov, a Bulgarian whose parents were killed by the Turks and who has sworn to free his country. He is plain, stern and entirely sure of what he must do; and Elena, who has been looking for a hero all her life, finds him. Their love grows against her parents’ plans for a smooth official called Kurnatovsky, against illness and a family storm, to a secret marriage and a journey to Venice, on the way to Bulgaria and the war that is about to begin. Ivan Turgenev’s fourth novel (1860) is the story of a woman who chose, in the old Russia, to act; its title is its question: what comes after the eve? In thirty-five chapters, with the English translation made for this edition, a full cast of voices and a picture for every scene.",
+ "tags": [
+  "Turgenev",
+  "Ivan Turgenev",
+  "On the Eve",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "public domain",
+  "English audiobook",
+  "Venice",
+  "Bulgaria"
+ ],
+ "hashtags": "#Turgenev #OnTheEve #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "Under the Lime Tree",
+   "from_part": "I",
+   "to_part": "V",
+   "thumb_art": "101_lime_tree",
+   "blurb": "Two friends lie under a lime tree by the Moskva in the summer of 1853: Bersenev the scholar and Shubin the sculptor. We meet the Stakhov household at Kuntsevo, a quarrel in the arbour, and Shubin’s night confession that he loves Elena. Bersenev mentions a Bulgarian friend called Insarov.",
+   "title_ru": "Под липой",
+   "blurb_ru": "Летом 1853 года под липой на берегу Москвы-реки лежат два друга: учёный Берсенев и скульптор Шубин. Мы знакомимся с семьёй Стаховых в Кунцеве, видим ссору в беседке и слышим ночное признание Шубина, что он любит Елену. Берсенев упоминает болгарского друга Инсарова."
+  },
+  {
+   "title": "Insarov Comes",
+   "from_part": "VI",
+   "to_part": "X",
+   "thumb_art": "201_elena_window",
+   "blurb": "Elena’s loneliness, Bersenev’s invitation to Insarov to lodge with him, the quarrels at home and the story of Insarov’s family and his single aim, to free Bulgaria, which Bersenev tells her.",
+   "title_ru": "Приходит Инсаров",
+   "blurb_ru": "Одиночество Елены, приглашение Берсенева Инсарову поселиться у него, домашние ссоры и история семьи Инсарова и его единой цели, освободить Болгарию, которую Берсенев рассказывает Елене."
+  },
+  {
+   "title": "The Outing to Tsaritsyno",
+   "from_part": "XI",
+   "to_part": "XV",
+   "thumb_art": "305_moskva_walk",
+   "blurb": "Insarov meets the Stakhovs; Elena’s questions to him, Insarov’s mysterious absence, Elena’s frank talk with Insarov in the garden, and the great outing to Tsaritsyno, where Insarov faces a band of drunken Germans.",
+   "title_ru": "Поездка в Царицыно",
+   "blurb_ru": "Инсаров знакомится со Стаховыми; расспросы Елены, загадочное отсутствие Инсарова, первый откровенный разговор Елены с Инсаровым в саду и большая поездка в Царицыно, где Инсаров встречает толпу пьяных немцев."
+  },
+  {
+   "title": "The Diary",
+   "from_part": "XVI",
+   "to_part": "XX",
+   "thumb_art": "402_window_birds",
+   "blurb": "Elena’s diary, her certainty that she loves, the meeting in the chapel where she tells Insarov so, and Shubin’s bitter, comic revenge.",
+   "title_ru": "Дневник",
+   "blurb_ru": "Дневник Елены, её уверенность в любви, встреча в часовне, где она говорит об этом Инсарову, и горькая, комическая месть Шубина."
+  },
+  {
+   "title": "The Suitor",
+   "from_part": "XXI",
+   "to_part": "XXV",
+   "thumb_art": "501_elena_window",
+   "blurb": "Kurnatovsky, the correct young official, is brought to the Stakhov house as a suitor. Elena goes to Insarov’s room; he falls gravely ill, and while Bersenev keeps watch at his bed, Elena, who has found him, is forced to go home.",
+   "title_ru": "Жених",
+   "blurb_ru": "Курнатовского, безупречного молодого чиновника, привозят к Стаховым женихом. Елена приходит в комнату Инсарова; он тяжело заболевает, и пока Берсенев не отходит от его постели, Елену, нашедшую его, заставляют уйти домой."
+  },
+  {
+   "title": "The Truth Told",
+   "from_part": "XXVI",
+   "to_part": "XXXI",
+   "thumb_art": "603_elena_prays",
+   "blurb": "Insarov recovers; Elena gives herself to him; the secret reaches her parents, and Nikolai Artemyevich and Anna Vasilyevna must bear the truth.",
+   "title_ru": "Признание",
+   "blurb_ru": "Инсаров выздоравливает; Елена отдаётся ему; тайна доходит до родителей, и Николаю Артемьевичу и Анне Васильевне приходится принять правду."
+  },
+  {
+   "title": "Venice",
+   "from_part": "XXXII",
+   "to_part": "XXXV",
+   "thumb_art": "702_anna_embraces_them",
+   "blurb": "The departure from Moscow in the snow, the road, Venice in April, the opera, and the last day of Insarov, with Elena’s last letter and the voyage with the coffin; then the fate of all the others.",
+   "title_ru": "Венеция",
+   "blurb_ru": "Отъезд из Москвы в снегу, дорога, Венеция в апреле, опера и последний день Инсарова, последнее письмо Елены и плавание с гробом; затем судьба всех остальных."
+  }
+ ],
+ "ru": {
+  "title": "Накануне",
+  "author": "Иван Тургенев",
+  "names": {
+   "I": "Под липой",
+   "II": "Зоя",
+   "III": "Дом Стаховых",
+   "IV": "Ссора в беседке",
+   "V": "Ночная прогулка и признание",
+   "VI": "Елена у окна",
+   "VII": "Квартира Инсарова",
+   "VIII": "Семейная сцена",
+   "IX": "Мир моему праху",
+   "X": "Рассказ о болгарине",
+   "XI": "Прогулка втроем",
+   "XII": "Песок в окно",
+   "XIII": "Исчезновение Инсарова",
+   "XIV": "Откровенность в саду",
+   "XV": "Поездка в Царицыно",
+   "XVI": "Дневник Елены",
+   "XVII": "Ожидание",
+   "XVIII": "В часовенке",
+   "XIX": "Счастливый сон",
+   "XX": "Месть Шубина",
+   "XXI": "Вне старой колеи",
+   "XXII": "Жених",
+   "XXIII": "Елена у Инсарова",
+   "XXIV": "Отставной прокурор",
+   "XXV": "У постели больного",
+   "XXVI": "Перелом",
+   "XXVII": "Записка",
+   "XXVIII": "Так возьми ж меня",
+   "XXIX": "Тайна лакея",
+   "XXX": "Признание",
+   "XXXI": "Цена мира",
+   "XXXII": "Расставание",
+   "XXXIII": "Венеция в апреле",
+   "XXXIV": "Смерть в Венеции",
+   "XXXV": "Последнее письмо"
+  },
+  "note": "Роман 1860 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки («Накануне», главы I-XXXV, роман в первой публикации 1860 года), сверенный слово в слово с az.lib.ru; восемь ошибок распознавания викитечного текста исправлены по второй копии и по смыслу (каждая правка восстанавливает слово, ни одно не удалено), а подпись и закрывающая кавычка последнего письма Елены, которые в Викитеке набраны отдельным блоком, возвращены на место. В романе тридцать пять глав, последняя из которых служит эпилогом. Английский перевод сделан для этого издания, абзац за абзацем; французские, немецкие, итальянские и латинские фразы оставлены как в оригинале и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Москва, лето 1853 года. В тени липы лежат два друга: Берсенев, который занимается историей и философией, и Шубин, который лепит и шутит. Оба немного влюблены в Елену Стахову, серьёзную, порывистую дочь важного отставного гвардии поручика и робкой, слезливой матери, которая хочет одного: полюбить того, кто придаст смысл её жизни. Берсенев приводит друга, Дмитрия Инсарова, болгарина, чьих родителей убили турки и который поклялся освободить свою страну. Он прост, суров и твёрдо знает, что должен делать, а Елена, всю жизнь искавшая героя, находит его. Их любовь растёт наперекор планам родителей, прочащих ей гладкого чиновника Курнатовского, наперекор болезни и семейной грозе, до тайного брака и поездки в Венецию, по пути в Болгарию, где вот-вот начнётся война. «Накануне» (1860): история женщины, которая в старой России решилась действовать; название романа есть его вопрос: что наступит после кануна? Тридцать пять глав, английский перевод, сделанный для этого издания, полный состав голосов и картина к каждой сцене.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Тургенев #Накануне #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Тургенев",
+   "Иван Тургенев",
+   "Накануне",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "роман",
+   "слушать книгу"
+  ]
+ }
+}

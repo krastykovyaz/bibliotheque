@@ -1,0 +1,585 @@
+{
+ "alignment_notes": [
+  "XXIII n1/2: the signature 'F. TYUTCHEV.' moved from row 1 en to row 2 (ru 'Ф. Тютчев.'); trailing ' /' dropped from row 1 en.",
+  "XXIV n129/130/131: 'It's all the same...' moved from row 130 to the end of row 129 (ru 'Всё едино...'); 'And he urged his horses into a trot' moved from the start of row 131 to row 130 (ru 'И он пустил свою тройку рысцой.'), full stop added.",
+  "XXIV n51/52: Garnett joins the thought and the question into one quote; 'Filofey, do you know the road well?' now sits in row 52 (opening quote mark added in 52, closing added in 51).",
+  "XXV n9/10: 'And then the evening comes on.' moved from end of row 9 to start of row 10 (ru 'Но вот наступает вечер.').",
+  "No English left empty except XXIII n2 case above (filled). Garnett text with no Russian counterpart: none found. Garnett has no Russian 'Господи! бо-слови!' (XXIV n129) and no bustards (XXV n15), listed as omissions."
+ ],
+ "en_fixes": [
+  {
+   "story": "XXIII",
+   "n": 39,
+   "old": "that’s no great sin.”",
+   "new": "that’s no great sin.”’"
+  },
+  {
+   "story": "XXIII",
+   "n": 45,
+   "old": "‘And once, Lukerya began again,",
+   "new": "‘And once,’ Lukerya began again,"
+  },
+  {
+   "story": "XXIII",
+   "n": 48,
+   "old": "—-the prayers",
+   "new": "—the prayers"
+  },
+  {
+   "story": "XXIII",
+   "n": 68,
+   "old": "Vassya-Polyakov",
+   "new": "Vassya Polyakov"
+  },
+  {
+   "story": "XXIII",
+   "n": 83,
+   "old": "wanted?’",
+   "new": "wanted?"
+  },
+  {
+   "story": "XXIV",
+   "n": 31,
+   "old": "‘ull",
+   "new": "’ull"
+  },
+  {
+   "story": "XXIV",
+   "n": 42,
+   "old": "demanded, of me",
+   "new": "demanded of me"
+  },
+  {
+   "story": "XXIV",
+   "n": 67,
+   "old": "Filofey,’ ‘he’s",
+   "new": "Filofey, ‘he’s"
+  },
+  {
+   "story": "XXIV",
+   "n": 112,
+   "old": "as’ though",
+   "new": "as though"
+  },
+  {
+   "story": "XXIV",
+   "n": 119,
+   "old": "whispered,’just",
+   "new": "whispered, ‘just"
+  },
+  {
+   "story": "XXIV",
+   "n": 51,
+   "old": "meanwhile.",
+   "new": "meanwhile.’"
+  },
+  {
+   "story": "XXIV",
+   "n": 52,
+   "old": "Filofey, do you know",
+   "new": "‘Filofey, do you know"
+  },
+  {
+   "story": "XXV",
+   "n": 3,
+   "old": "sportman’s",
+   "new": "sportsman’s"
+  },
+  {
+   "story": "XXV",
+   "n": 6,
+   "old": "One hour passes another",
+   "new": "One hour passes, another"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "story": "XXIV",
+   "n": 115,
+   "old": ": Топор разбойника презренный...",
+   "new": "Топор разбойника презренный...",
+   "why": "stray leading colon"
+  },
+  {
+   "story": "XXV",
+   "n": 5,
+   "old": "воротником шипели",
+   "new": "воротником шинели",
+   "why": "scan error (шипели is not the word; greatcoat collar)"
+  }
+ ],
+ "differences": [
+  {
+   "story": "XXIII",
+   "n": 3,
+   "type": "other",
+   "ru": "Белевский уезд / «последнее дело»",
+   "en": "Byelevsky district / ‘quite unpleasant’",
+   "note": "Ermolai's idiom \"а уж это последнее дело\" (that is the limit) softened to \"quite unpleasant\"."
+  },
+  {
+   "story": "XXIII",
+   "n": 6,
+   "type": "number",
+   "ru": "верст восемь",
+   "en": "seven miles",
+   "note": "Eight versts become seven miles."
+  },
+  {
+   "story": "XXIII",
+   "n": 6,
+   "type": "other",
+   "ru": "хуторок",
+   "en": "settlement",
+   "note": "Khutor (farmstead) glossed as \"settlement\"."
+  },
+  {
+   "story": "XXIII",
+   "n": 10,
+   "type": "mistranslation",
+   "ru": "пасека",
+   "en": "beehive",
+   "note": "Apiary rendered as one beehive; \"амшаник\" (winter bee-house) rendered \"wattled shanty\" without the term."
+  },
+  {
+   "story": "XXIII",
+   "n": 16,
+   "type": "addition",
+   "ru": "икона старинного письма",
+   "en": "like some very ancient holy picture, yellow with age",
+   "note": "\"yellow with age\" added."
+  },
+  {
+   "story": "XXIII",
+   "n": 35,
+   "type": "mistranslation",
+   "ru": "Садовых у нас нет, — были, да перевелись",
+   "en": "We’ve some in the garden—there were some—but they’ve all disappeared",
+   "note": "Russian says there are no garden flowers here; English says there are some in the garden."
+  },
+  {
+   "story": "XXIII",
+   "n": 39,
+   "type": "mistranslation",
+   "ru": "Нет, что бога гневить? — многим хуже моего бывает",
+   "en": "No, he who stirs God’s wrath is far worse off than me",
+   "note": "Meaning shifted: \"why anger God? many are worse off than I\" becomes a different statement."
+  },
+  {
+   "story": "XXIII",
+   "n": 39,
+   "type": "other",
+   "ru": "Гречиха в поле",
+   "en": "buckwheat comes into flower in the meadow",
+   "note": "\"поле\" (field) as \"meadow\"."
+  },
+  {
+   "story": "XXIII",
+   "n": 43,
+   "type": "number",
+   "ru": "В позапрошлом году",
+   "en": "Last year",
+   "note": "\"Year before last\" becomes \"last year\"."
+  },
+  {
+   "story": "XXIII",
+   "n": 45,
+   "type": "mistranslation",
+   "ru": "да и был таков!",
+   "en": "and what did it look like? Such a funny fellow it was!",
+   "note": "\"and was gone!\" becomes a garbled question."
+  },
+  {
+   "story": "XXIII",
+   "n": 52,
+   "type": "mistranslation",
+   "ru": "мне за мои труды орден на шею дан",
+   "en": "I’ve a medal given me for my labours",
+   "note": "Order worn at the neck rendered as medal."
+  },
+  {
+   "story": "XXIII",
+   "n": 54,
+   "type": "mistranslation",
+   "ru": "Возьмет меня размышление",
+   "en": "I’m carried away by dreams",
+   "note": "\"reflection/musing\" rendered as \"dreams\" (also n55 \"размышляешь\" -> \"dream of\")."
+  },
+  {
+   "story": "XXIII",
+   "n": 70,
+   "type": "other",
+   "ru": "кокошник",
+   "en": "tiara",
+   "note": "Kokoshnik glossed as tiara."
+  },
+  {
+   "story": "XXIII",
+   "n": 72,
+   "type": "other",
+   "ru": "духовному чину",
+   "en": "the clerical gentry",
+   "note": "\"clergy\" rendered as \"clerical gentry\"."
+  },
+  {
+   "story": "XXIII",
+   "n": 73,
+   "type": "other",
+   "ru": "после петровок",
+   "en": "After St. Peter’s day",
+   "note": "Petrovki (Peter's fast) glossed as St. Peter's day (same in n88)."
+  },
+  {
+   "story": "XXIII",
+   "n": 77,
+   "type": "number",
+   "ru": "двухпудовые",
+   "en": "weighing eighty pounds",
+   "note": "Two poods (about 72 lb) given as eighty pounds."
+  },
+  {
+   "story": "XXIII",
+   "n": 77,
+   "type": "name",
+   "ru": "агаряне / начетчик",
+   "en": "Ishmaelites / a good scholar",
+   "note": "Agarians as Ishmaelites; \"начетчик\" (well-read lay reader) as \"good scholar\"."
+  },
+  {
+   "story": "XXIII",
+   "n": 88,
+   "type": "number",
+   "ru": "пять верст с лишком",
+   "en": "over five miles",
+   "note": "Versts changed to miles."
+  },
+  {
+   "story": "XXIV",
+   "n": 6,
+   "type": "number",
+   "ru": "сорок пять верст ... целый пуд",
+   "en": "forty miles ... forty pounds",
+   "note": "Versts to miles; a pood (36 lb) given as forty pounds."
+  },
+  {
+   "story": "XXIV",
+   "n": 18,
+   "type": "other",
+   "ru": "не то что белую",
+   "en": "even that one had no chimney",
+   "note": "\"white\" (chimney-ed) hut explained as having no chimney; gloss."
+  },
+  {
+   "story": "XXIV",
+   "n": 23,
+   "type": "name",
+   "ru": "тарантас",
+   "en": "coach",
+   "note": "Tarantas rendered as \"coach\" throughout."
+  },
+  {
+   "story": "XXIV",
+   "n": 33,
+   "type": "number",
+   "ru": "верст двадцать",
+   "en": "sixteen miles",
+   "note": "Twenty versts as sixteen miles."
+  },
+  {
+   "story": "XXIV",
+   "n": 42,
+   "type": "omission",
+   "ru": "пятьдесят рублей ассигнациями",
+   "en": "fifty roubles",
+   "note": "\"ассигнациями\" (paper money) omitted; \"серебряный четвертак за шесть медных пятаков\" generalised to \"silver coins in change for copper\"."
+  },
+  {
+   "story": "XXIV",
+   "n": 47,
+   "type": "other",
+   "ru": "гречневике",
+   "en": "sugar-loaf cap",
+   "note": "Buckwheat-bread-shaped hat glossed."
+  },
+  {
+   "story": "XXIV",
+   "n": 50,
+   "type": "number",
+   "ru": "Верст восемь",
+   "en": "seven miles",
+   "note": "Eight versts as seven miles (also n51 \"Seven miles!\")."
+  },
+  {
+   "story": "XXIV",
+   "n": 56,
+   "type": "number",
+   "ru": "пол-аршина",
+   "en": "half a foot",
+   "note": "Half an arshin (about 14 in) as half a foot."
+  },
+  {
+   "story": "XXIV",
+   "n": 73,
+   "type": "mistranslation",
+   "ru": "глянцевитыми мокрыми ногами",
+   "en": "their shining white legs",
+   "note": "\"wet\" lost, \"white\" added."
+  },
+  {
+   "story": "XXIV",
+   "n": 75,
+   "type": "mistranslation",
+   "ru": "раздольные, ... поемные",
+   "en": "liberal, wide-stretching, ... riverside",
+   "note": "\"раздольные\" (spacious) rendered \"liberal\"."
+  },
+  {
+   "story": "XXIV",
+   "n": 78,
+   "type": "mistranslation",
+   "ru": "чапля",
+   "en": "crane",
+   "note": "Heron rendered as crane."
+  },
+  {
+   "story": "XXIV",
+   "n": 79,
+   "type": "number",
+   "ru": "верст пять",
+   "en": "four miles",
+   "note": "Five versts as four miles."
+  },
+  {
+   "story": "XXIV",
+   "n": 83,
+   "type": "addition",
+   "ru": "Стучит!",
+   "en": "A rattle!... a rattle of wheels!",
+   "note": "\"of wheels\" added; same pattern n101, n165."
+  },
+  {
+   "story": "XXIV",
+   "n": 89,
+   "type": "mistranslation",
+   "ru": "бубенцы / чу!",
+   "en": "tambourines / shoo!",
+   "note": "Bells rendered tambourines (also n95, n102, n142); \"чу!\" (hark!) rendered \"shoo!\"."
+  },
+  {
+   "story": "XXIV",
+   "n": 97,
+   "type": "number",
+   "ru": "пятнадцать верст",
+   "en": "twelve miles",
+   "note": "Fifteen versts as twelve miles."
+  },
+  {
+   "story": "XXIV",
+   "n": 99,
+   "type": "mistranslation",
+   "ru": "редкой сорной травою",
+   "en": "scanty, dusty grass",
+   "note": "\"weedy\" became \"dusty\"."
+  },
+  {
+   "story": "XXIV",
+   "n": 112,
+   "type": "mistranslation",
+   "ru": "в полушубке",
+   "en": "in a cape",
+   "note": "Sheepskin coat as \"cape\" (also n131, n161)."
+  },
+  {
+   "story": "XXIV",
+   "n": 114,
+   "type": "number",
+   "ru": "С четверть версты",
+   "en": "a quarter of a mile",
+   "note": "Verst to mile."
+  },
+  {
+   "story": "XXIV",
+   "n": 129,
+   "type": "omission",
+   "ru": "Господи! бо-слови!",
+   "en": "",
+   "note": "Filofey's \"Lord, bless!\" is cut."
+  },
+  {
+   "story": "XXIV",
+   "n": 134,
+   "type": "other",
+   "ru": "по косушке на брата",
+   "en": "a dram of brandy for our mate",
+   "note": "Kosushka (quarter-bottle each) rendered as a single dram for \"our mate\"."
+  },
+  {
+   "story": "XXIV",
+   "n": 139,
+   "type": "mistranslation",
+   "ru": "как загогочут",
+   "en": "began, as it were, gabbling",
+   "note": "Guffawed with laughter rendered as \"gabbling\"."
+  },
+  {
+   "story": "XXIV",
+   "n": 140,
+   "type": "addition",
+   "ru": "Счастливо оставаться!",
+   "en": "Good luck to you, master!",
+   "note": "\"master\" added."
+  },
+  {
+   "story": "XXIV",
+   "n": 162,
+   "type": "mistranslation",
+   "ru": "ваши денежки пропиваем!",
+   "en": "we’re drinking your health!",
+   "note": "\"we are drinking away your money\" becomes \"drinking your health\"."
+  },
+  {
+   "story": "XXIV",
+   "n": 163,
+   "type": "number",
+   "ru": "сажен на двадцать",
+   "en": "nearly fifty yards",
+   "note": "Twenty sazhen as about fifty yards."
+  },
+  {
+   "story": "XXIV",
+   "n": 168,
+   "type": "other",
+   "ru": "Бывало, как только встречу его",
+   "en": "Whenever I meet him",
+   "note": "Past habitual tense turned into present; \"становой\" glossed as \"police captain\"."
+  },
+  {
+   "story": "XXV",
+   "n": 5,
+   "type": "mistranslation",
+   "ru": "кладут ковер на телегу",
+   "en": "pull the hood over the cart",
+   "note": "A rug laid on the cart becomes a hood."
+  },
+  {
+   "story": "XXV",
+   "n": 5,
+   "type": "mistranslation",
+   "ru": "воротником шинели",
+   "en": "collar of your fur cloak",
+   "note": "Greatcoat rendered as fur cloak."
+  },
+  {
+   "story": "XXV",
+   "n": 5,
+   "type": "number",
+   "ru": "версты четыре / версты три / верст на десять",
+   "en": "over three miles / three miles / ten miles",
+   "note": "Versts rendered loosely as miles."
+  },
+  {
+   "story": "XXV",
+   "n": 5,
+   "type": "mistranslation",
+   "ru": "сдержанный, неясный шёпот ночи",
+   "en": "secret, vague whispering",
+   "note": "\"сдержанный\" (restrained) as \"secret\"."
+  },
+  {
+   "story": "XXV",
+   "n": 9,
+   "type": "mistranslation",
+   "ru": "земляникой",
+   "en": "raspberries",
+   "note": "Wild strawberries rendered as raspberries."
+  },
+  {
+   "story": "XXV",
+   "n": 10,
+   "type": "omission",
+   "ru": "Заря запылала пожаром",
+   "en": "There is the blaze of fire glowing",
+   "note": "\"Заря\" (the sunset glow) dropped as subject; \"окошко\" given as \"tiny window\"."
+  },
+  {
+   "story": "XXV",
+   "n": 11,
+   "type": "mistranslation",
+   "ru": "рябчиков",
+   "en": "woodcock",
+   "note": "Hazel grouse rendered as woodcock."
+  },
+  {
+   "story": "XXV",
+   "n": 11,
+   "type": "mistranslation",
+   "ru": "малиновки",
+   "en": "warbler",
+   "note": "Robin rendered as warbler."
+  },
+  {
+   "story": "XXV",
+   "n": 12,
+   "type": "mistranslation",
+   "ru": "вальдшнепы",
+   "en": "snipe",
+   "note": "Woodcock rendered as snipe."
+  },
+  {
+   "story": "XXV",
+   "n": 12,
+   "type": "addition",
+   "ru": "на побледневшей траве",
+   "en": "on the blanched turf, white with dew",
+   "note": "\"white with dew\" added."
+  },
+  {
+   "story": "XXV",
+   "n": 13,
+   "type": "mistranslation",
+   "ru": "мельница стучит",
+   "en": "the mill creaks",
+   "note": "Mill \"knocks/clatters\" as \"creaks\"."
+  },
+  {
+   "story": "XXV",
+   "n": 14,
+   "type": "mistranslation",
+   "ru": "летние туманные дни",
+   "en": "dull days in summer",
+   "note": "\"foggy\" lost in the opening; \"межа\" (boundary strip) as \"boundary-ditch\"."
+  },
+  {
+   "story": "XXV",
+   "n": 15,
+   "type": "omission",
+   "ru": "далеко в поле гуськом торчат драхвы",
+   "en": "far off, in a field, in a line, an old manor-house",
+   "note": "Bustards are dropped; the sentence is merged with the manor-house."
+  },
+  {
+   "story": "XXV",
+   "n": 15,
+   "type": "mistranslation",
+   "ru": "котомкой / шинели / необозримая степь",
+   "en": "wicker pannier / fur-cloak / untrodden steppe",
+   "note": "Knapsack as wicker pannier; groom's greatcoat as fur-cloak; \"limitless\" as \"untrodden\"."
+  },
+  {
+   "story": "XXV",
+   "n": 15,
+   "type": "number",
+   "ru": "Верст десять",
+   "en": "ten miles",
+   "note": "Versts to miles."
+  },
+  {
+   "story": "XXV",
+   "n": 16,
+   "type": "mistranslation",
+   "ru": "сквозь тяжелый пар талого снега уже пахнет согретой землей",
+   "en": "across the heavy streams, from the melting snow, there is already the scent of the thawing earth",
+   "note": "\"vapour\" turned into \"streams\"; sense muddled."
+  }
+ ]
+}

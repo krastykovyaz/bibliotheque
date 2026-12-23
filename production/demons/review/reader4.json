@@ -1,0 +1,53 @@
+{
+  "alignment_fixes": [],
+  "differences": [
+    {"chapter": "2.II", "ru_par": 85, "en_par": 86, "kind": "other", "ru": "все искатели на попятный, все женихи прочь, морген фри, нос утри", "en": "All her followers turn away, all her suitors are gone. A pretty kettle of fish.", "note": "Lebyadkin's rhymed jingle with the German 'morgen fruh' is replaced by an English idiom; the sense is kept, the wordplay is lost."},
+    {"chapter": "2.II", "ru_par": 91, "en_par": 92, "kind": "softening", "ru": "Краса красот сломала член", "en": "With broken limbs my beauteous queen", "note": "'член' is a deliberately ambiguous word (limb / male organ) in the captain's comic poem; Garnett gives a plain 'limbs' and the double meaning is lost."},
+    {"chapter": "2.II", "ru_par": 129, "en_par": 132, "kind": "mistranslation", "ru": "Здесь у Виргинского провозглашал свободу социальной жены", "en": "Here, at Virginsky's, I proclaimed the freedom of the communistic life.", "note": "The Russian is about freeing the 'social wife' (free love, women's emancipation in the Fourierist sense), not 'the communistic life'."},
+    {"chapter": "2.III", "ru_par": 77, "en_par": 79, "kind": "mistranslation", "ru": "отказались по нездоровью сопутствовать и находятся теперь в своих комнатах", "en": "had declined to go abroad on account of indisposition and was in her rooms", "note": "Darya Pavlovna declined to ACCOMPANY Varvara Petrovna on the drive; there is no talk of going abroad."},
+    {"chapter": "2.IV", "ru_par": 118, "en_par": 123, "kind": "addition", "ru": "чрезвычайное влияние на столичную молодежь", "en": "extraordinary influence over the younger generation in Petersburg and Moscow", "note": "The Russian says only 'the capital's youth'; 'and Moscow' is Garnett's addition."},
+    {"chapter": "2.V", "ru_par": 19, "en_par": 25, "kind": "other", "ru": "выражение было спокойное, почти счастливое, только бы жить", "en": "the expression was serene, almost happy, as though there were no cares in his life", "note": "The Russian says the face was so happy that he looked as though he might only have gone on living; Garnett's clause turns it into something different and flatter."},
+    {"chapter": "2.V", "ru_par": 74, "en_par": 82, "kind": "softening", "ru": "— В... тебя, в... тебя!.. — произнес ... крайне нецензурное словцо", "en": "\"Out with the ——, out with the ——,\" ... with an extremely indecent word", "note": "Semyon Yakovlevitch utters an obscene phrase ('v... tebya'); Garnett invents an unrelated phrase 'Out with the' and then blanks it, so the obscenity and the real wording are lost."},
+    {"chapter": "2.V", "ru_par": 97, "en_par": 105, "kind": "addition", "ru": "Помните, потом в феврале, когда пронеслась весть", "en": "that in February, too, when the news of the emancipation came", "note": "The Russian only says 'when a rumour spread'; 'of the emancipation' is Garnett's gloss."},
+    {"chapter": "2.V", "ru_par": 105, "en_par": 113, "kind": "mistranslation", "ru": "Лентяи, не желающие работать, толпятся около дающих", "en": "Fathers who don't want to work crowd round the charitable", "note": "'Лентяи' means idlers / loafers, not 'fathers'; the English word looks like a misreading or a scan error for 'Idlers'/'Loafers'."}
+  ],
+  "ru_fixes": [
+    {"chapter": "2.II", "old": "напоминая природу А что", "new": "напоминая природу. А что", "why": "missing full stop between sentences"},
+    {"chapter": "2.II", "old": "Последнюю по весть", "new": "Последнюю повесть", "why": "word broken by a stray space (Gogol's 'Последняя повесть')"},
+    {"chapter": "2.II", "old": "кое- что слышал", "new": "кое-что слышал", "why": "stray space after hyphen"},
+    {"chapter": "2.II", "old": "фотографий Марья Тимофеевна", "new": "фотографий. Марья Тимофеевна", "why": "missing full stop between sentences"},
+    {"chapter": "2.II", "old": "после пяти лет путешествия Я хочу", "new": "после пяти лет путешествия. Я хочу", "why": "missing full stop between sentences"},
+    {"chapter": "2.II", "old": "в нетерпении — Завтра я объявляю", "new": "в нетерпении. — Завтра я объявляю", "why": "missing full stop before the dash"},
+    {"chapter": "2.III", "old": "нужды и экипаже на случай", "new": "нужды в экипаже на случай", "why": "wrong letter: 'и' for 'в'"},
+    {"chapter": "2.III", "old": "слюня брызгала", "new": "слюна брызгала", "why": "wrong ending (слюна)"},
+    {"chapter": "2.III", "old": "в последний коней", "new": "в последний конец", "why": "typo: коней for конец"},
+    {"chapter": "2.III", "old": "ходить за больны ми", "new": "ходить за больными", "why": "word broken by a stray space"},
+    {"chapter": "2.III", "old": "как- то особенно в него", "new": "как-то особенно в него", "why": "stray space after hyphen"},
+    {"chapter": "2.III", "old": "позови те, позовите", "new": "позовите, позовите", "why": "word broken by a stray space"},
+    {"chapter": "2.IV", "old": "про одно это А я и сам", "new": "про одно это. А я и сам", "why": "missing full stop between sentences"},
+    {"chapter": "2.IV", "old": "Так сообщило ему?", "new": "Так сообщить ему?", "why": "typo: сообщило for сообщить"},
+    {"chapter": "2.IV", "old": "Да же я краснел", "new": "Даже я краснел", "why": "word broken by a stray space"},
+    {"chapter": "2.IV", "old": "подвернутся Петр Степанович", "new": "подвернулся Петр Степанович", "why": "typo in verb ending (past tense)"},
+    {"chapter": "2.IV", "old": "молодой чело век", "new": "молодой человек", "why": "word broken by a stray space"},
+    {"chapter": "2.IV", "old": "о небходимости особого", "new": "о необходимости особого", "why": "dropped letter"},
+    {"chapter": "2.IV", "old": "вскочил да же с места", "new": "вскочил даже с места", "why": "word broken by a stray space"},
+    {"chapter": "2.V", "old": "с улыб кой и прищуриваясь", "new": "с улыбкой и прищуриваясь", "why": "word broken by a stray space"},
+    {"chapter": "2.V", "old": "ко мне пере пуганный", "new": "ко мне перепуганный", "why": "word broken by a stray space"},
+    {"chapter": "2.V", "old": "закоренелых стариков Это доказано", "new": "закоренелых стариков. Это доказано", "why": "missing full stop between sentences"},
+    {"chapter": "2.V", "old": "мёрзлыйстарческий иней", "new": "мёрзлый старческий иней", "why": "two words run together (missing space)"}
+  ],
+  "en_fixes": [
+    {"chapter": "2.II", "old": "its all from your liberality", "new": "it's all from your liberality", "why": "missing apostrophe in it's"},
+    {"chapter": "2.V", "old": "something historical?'\" said", "new": "something historical?\" said", "why": "stray single quote before the closing double quote"}
+  ],
+  "uncertain": [
+    {"chapter": "2.II", "note": "RU par 146 'всё сде-ется' (Lebyadkin's monologue): looks like a hyphen inside the word, but may be an intentional rendering of his speech; left alone."},
+    {"chapter": "2.II", "note": "RU par 91 the pun in the poem ('член') could also be taken as intended obscenity; Garnett's 'limbs' is listed as a mild softening only."},
+    {"chapter": "2.III", "note": "EN par 1: 'humble apology offered by Nikolay Stavrogin twice already' uses an odd name form (the Russian has Nikolay Vsyevolodovitch); may be the translator's slip, not changed."},
+    {"chapter": "2.V", "note": "EN par 1: 'She had invariably bustling round her Pyotr Stepanovitch' lacks a verb (probably 'She had invariably bustling round her ... '); could be Garnett's own slip or a scan gap, not changed."},
+    {"chapter": "2.V", "note": "EN par 12: 'pas une de nos forteresses' drops 'pierre' from the French of the Russian text; Garnett's wording, not changed."},
+    {"chapter": "2.V", "note": "EN par 113: 'Fathers who don't want to work' is listed as a mistranslation, but the English word may also be a scan error for 'Idlers'; no fix given."}
+  ],
+  "source_notes": "No alignment errors found in 2.II-2.V; the machine groups are correct (verse lines in 2.II, 2.V paired one to one; merged narration plus dialogue paragraphs in 2.II G142 and 2.V G11 are grouped correctly). Systematic scan problem in the Russian: many words are broken by a stray space in the middle (больны ми, чело век, да же, пере пуганный, улыб кой, позови те, как- то, кое- что, по весть), and several sentence-ending full stops are missing before a capital letter (природу А, путешествия Я, фотографий Марья, это А я, стариков Это); both kinds are fixed in ru_fixes. In the English of 2.II par 133 there is a footnote line ('* The reference is to a poem of Derzhavin's.') and a footnote marker in EN par 132 ('Derzhavin.*') that have no Russian counterpart; it should probably be treated as a footnote, not story text. Russian spellings with 'ё' appear in a few places in 2.V (раздерёт, моё, мёрзлый) and were left as they are. Garnett omits very little in these chapters; the differences found are small.",
+  "coverage": "All four chapters (2.II, 2.III, 2.IV, 2.V) were read in full, every group in both languages; the long monologues (Lebyadkin's, the paper-theatre section of Lembke, Semyon Yakovlevitch scene) were compared sentence by sentence, but the smaller free-phrasing differences were not individually listed."
+}

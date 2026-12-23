@@ -1,0 +1,59 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "flung Syomka from the belfry",
+   "new": "flung Syomka from the rampart",
+   "why": "RU 'с раската' is the rampart, not the belfry",
+   "severity": "minor"
+  },
+  {
+   "old": "was not greatly more afraid of him than before",
+   "new": "was not nearly so afraid of him as before",
+   "why": "'против прежнего не гораздо': much less afraid, not slightly more",
+   "severity": "serious"
+  },
+  {
+   "old": "and murmured against Providence.",
+   "new": "and grumbled.",
+   "why": "'against Providence' is invented; RU only 'роптал'",
+   "severity": "minor"
+  },
+  {
+   "old": "Martha the Governess of Novgorod",
+   "new": "Marfa the Mayoress of Novgorod",
+   "why": "Марфа Посадница; 'Governess' reads as a children's tutor",
+   "severity": "serious"
+  },
+  {
+   "old": "or, if you like, a governess of the free city,",
+   "new": "or, if you like, a mayoress of a free city,",
+   "why": "посадница is a woman mayor of a free city, not a governess",
+   "severity": "serious"
+  },
+  {
+   "old": "and that the triumph would be all but more complete if",
+   "new": "and that the triumph would perhaps be even more complete if",
+   "why": "broken English; 'едва ли не будет полнее'",
+   "severity": "minor"
+  },
+  {
+   "old": "The whole holy synod of 'em, sir!",
+   "new": "A whole assemblage of 'em, sir!",
+   "why": "синклит is an assembly; 'holy synod' is invented",
+   "severity": "minor"
+  },
+  {
+   "old": "of Amalka, of Anelka, and, lastly",
+   "new": "of Amalka, of Nelka, and, lastly",
+   "why": "RU 'Нельки'; same heroine is 'Nelka' for this form in part VI",
+   "severity": "minor"
+  },
+  {
+   "old": "since for Amalka, Anelka and the rest",
+   "new": "since for Amalka, Nelka and the rest",
+   "why": "same as above",
+   "severity": "minor"
+  }
+ ]
+}

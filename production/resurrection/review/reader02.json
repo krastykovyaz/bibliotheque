@@ -1,0 +1,813 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.XIV",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1,
+      2
+     ]
+    }
+   ],
+   "why": "R0 is E0 alone; R1 (arrival, rain, bare-footed women, Tikhon, Sophia Ivanovna) is E1+E2."
+  },
+  {
+   "chapter": "1.XIV",
+   "replace_groups_from_index": 13,
+   "replace_groups_to_index": 13,
+   "new_groups": [
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      17,
+      18
+     ]
+    },
+    {
+     "ru": [
+      22,
+      23
+     ],
+     "en": [
+      19
+     ]
+    }
+   ],
+   "why": "E19 starts with R22 (he knew he ought to go) and ends with R23 (Easter eve priest); R20-R21 are E17+E18."
+  },
+  {
+   "chapter": "1.XV",
+   "replace_groups_from_index": 12,
+   "replace_groups_to_index": 14,
+   "new_groups": [
+    {
+     "ru": [
+      17,
+      18
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20
+     ],
+     "en": [
+      17,
+      18
+     ]
+    }
+   ],
+   "why": "R18 (the inner reply 'Yes, dear, yes') is inside E16; E17 translates the first sentence of R19, so R19-R20 belong with E17-E18."
+  },
+  {
+   "chapter": "1.XVI",
+   "replace_groups_from_index": 11,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      16,
+      17,
+      18
+     ],
+     "en": [
+      11,
+      12
+     ]
+    }
+   ],
+   "why": "The last sentence of E11 ('He caught her up and kissed her on the neck') translates the first sentence of R18."
+  },
+  {
+   "chapter": "1.XVII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1,
+      2
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      6,
+      7
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      8
+     ]
+    }
+   ],
+   "why": "E0 holds R0-R2; E1 is R3 (R4 is reduced to a clause); E2=R5; E3=R6+R7; E4=R8+R9; R10-R11 and R13-R17 (the seduction itself) are missing in English; E5 is R12; E6=R18, E7=R19, E8=R20."
+  },
+  {
+   "chapter": "1.XVIII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6,
+      7
+     ],
+     "en": [
+      4,
+      5
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      15,
+      16
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "The machine shifted everything by one. E0+E1 = R0+R1 (Schonbock, aunts, handkerchief, departure); R2 (two feelings, sensual memories) has no English; E2=R3; E3=R4; E4/E5 = R5+R6+R7; E6=R8; E7=R9; E8 = R10-R14; E9 = R15-R16."
+  },
+  {
+   "chapter": "1.XX",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      1,
+      2
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      13
+     ]
+    }
+   ],
+   "why": "Autopsy list is offset by one in the machine: E3 'The external examination proved that' is R3, E4 '1. Height' is R4, E5 the merchant's whisper is R5, E6 '2. About 40 years' is R6, and so on 1:1."
+  },
+  {
+   "chapter": "1.XX",
+   "replace_groups_from_index": 8,
+   "replace_groups_to_index": 9,
+   "new_groups": [
+    {
+     "ru": [
+      15,
+      16
+     ],
+     "en": [
+      15,
+      16
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      20
+     ]
+    }
+   ],
+   "why": "R17 'По внутреннему осмотру' is E17 'The internal examination showed that:'; items 1,2,3 are 1:1; E20 holds R20+R21."
+  },
+  {
+   "chapter": "1.XXI",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      2
+     ]
+    }
+   ],
+   "why": "E0+E1 translate R0 (prosecutor's character, rising to speak); R1 is the speech opening E2."
+  },
+  {
+   "chapter": "1.XXI",
+   "replace_groups_from_index": 11,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      13,
+      14,
+      15
+     ],
+     "en": [
+      14,
+      15
+     ]
+    }
+   ],
+   "why": "E15 ('The poisoning was committed by Maslova alone; therefore he begged...') translates the end of R14 plus R15; one English paragraph spans R14-R15."
+  },
+  {
+   "chapter": "1.XXIII",
+   "replace_groups_from_index": 15,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "en": [
+      19
+     ]
+    }
+   ],
+   "why": "E17=R17 and E18=R18 (machine had them one group late); E19 compresses R19-R23 (random talk, anecdotes, foreman calls for order) into one paragraph."
+  },
+  {
+   "chapter": "1.XXVI",
+   "replace_groups_from_index": 30,
+   "replace_groups_to_index": 32,
+   "new_groups": [
+    {
+     "ru": [
+      37
+     ],
+     "en": [
+      34
+     ]
+    },
+    {
+     "ru": [
+      38
+     ],
+     "en": [
+      35
+     ]
+    },
+    {
+     "ru": [
+      39,
+      40,
+      41,
+      42
+     ],
+     "en": [
+      36
+     ]
+    }
+   ],
+   "why": "E34 = R37 (plus a displaced sentence from R33), E35 = R38, E36 = R39 + R41 + R42 (R40 omitted)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.XIV",
+   "ru_par": 1,
+   "en_par": 2,
+   "kind": "addition",
+   "ru": "",
+   "en": "Both aunts had been to church and had received communion.",
+   "note": "Sentence not in the Russian here (it is only implied by R2 'Мы причащались')."
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_par": 28,
+   "en_par": 23,
+   "kind": "omission",
+   "ru": "Он знал теперь, что надо делать для удовлетворения чувства, и отыскивал средство сделать это.",
+   "en": "",
+   "note": "Sentence about his now knowing what to do to satisfy the desire and seeking the means is missing."
+  },
+  {
+   "chapter": "1.XVII",
+   "ru_par": 4,
+   "en_par": 1,
+   "kind": "softened",
+   "ru": "Вожделение обладало им всем.",
+   "en": "this pity only confirmed him in his evil intention",
+   "note": "R4 (lust possessed him entirely) is dropped; R3 'вожделение' becomes the vague 'evil intention'."
+  },
+  {
+   "chapter": "1.XVII",
+   "ru_par": 10,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "— На что похоже? Ну, можно ли! Услышат тетеньки, — говорили ее уста, а все существо говорило: «Я вся твоя». И это только понимал Нехлюдов.",
+   "en": "",
+   "note": "Katusha's whispered refusal and the line 'her whole being said: I am all yours' are cut."
+  },
+  {
+   "chapter": "1.XVII",
+   "ru_par": 13,
+   "en_par": 5,
+   "kind": "omission",
+   "ru": "Крючок щелкнул, и он проник в отворенную дверь. Он схватил ее, как она была в жесткой суровой рубашке с обнаженными плечами, поднял ее и понес. — Ах! Что вы? — шептала она. ... — Ах, не надо, пустите, — говорила она, а сама прижималась к нему.",
+   "en": "",
+   "note": "The seduction scene itself (R13-R17: she opens the hook, he lifts and carries her in her rough shirt with bare shoulders, her protests while she clings to him) is entirely omitted; English jumps from 'I implore you!' to 'When she left him, trembling and silent'. Looks like deliberate censorship."
+  },
+  {
+   "chapter": "1.XVII",
+   "ru_par": 20,
+   "en_par": 8,
+   "kind": "omission",
+   "ru": "«Всегда так, все так», — сказал он себе и пошел спать.",
+   "en": "",
+   "note": "His self-justification 'It is always so, everybody does it' and going to sleep are cut."
+  },
+  {
+   "chapter": "1.XVIII",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "softened",
+   "ru": "жгучие, чувственные воспоминания животной любви, хотя и далеко не давшей того, что она обещала, и некоторого самодовольства достигнутой цели; другое — сознание того, что им сделано что-то очень дурное",
+   "en": "",
+   "note": "R2 (the two feelings after the night: burning sensual memories and self-satisfaction vs. consciousness of having done something bad that must be put right for his own sake) is missing; English goes straight to R3."
+  },
+  {
+   "chapter": "1.XVIII",
+   "ru_par": 16,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "десять лет",
+   "en": "these nine years",
+   "note": "Russian says ten years (also R9 of ch. XXII says ten); English says nine."
+  },
+  {
+   "chapter": "1.XX",
+   "ru_par": 34,
+   "en_par": 31,
+   "kind": "mistranslation",
+   "ru": "в трехфунтовой стеклянной банке",
+   "en": "in a 9-lb. glass jar",
+   "note": "Weight of the jar differs (3 vs 9 lb)."
+  },
+  {
+   "chapter": "1.XX",
+   "ru_par": 35,
+   "en_par": 32,
+   "kind": "mistranslation",
+   "ru": "в шестифунтовой глиняной банке",
+   "en": "in a 9-lb. earthenware jar",
+   "note": "Weight differs (6 vs 9 lb)."
+  },
+  {
+   "chapter": "1.XXI",
+   "ru_par": 4,
+   "en_par": 6,
+   "kind": "omission",
+   "ru": "Тут была и наследственность, и прирожденная преступность, и Ломброзо, и Тард, и эволюция, и борьба за существование, и гипнотизм, и внушение, и Шарко, и декадентство.",
+   "en": "the laws of heredity and inborn criminality, evolution and the struggle for existence, hypnotism and hypnotic influence",
+   "note": "Names Lombroso, Tarde, Charcot and 'decadence' are dropped; also 'обращаясь то к зрителям, то к присяжным' becomes 'looking from the audience to the advocates'."
+  },
+  {
+   "chapter": "1.XXI",
+   "ru_par": 7,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "она, сирота, вероятно несущая в себе зародыши преступности ... — говорил товарищ прокурора, не глядя на нее",
+   "en": "she is illegitimate ... he said, looking at her",
+   "note": "'orphan' rendered as 'illegitimate'; and 'not looking at her' becomes 'looking at her'."
+  },
+  {
+   "chapter": "1.XXII",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "addition",
+   "ru": "",
+   "en": "Then he found it necessary to tell the jury what they all knew, or might have found out by reading it up—i.e., how they were to consider the case, count the votes, in case of a tie to acquit the prisoners, and so on.",
+   "note": "Sentence about counting votes and acquittal on a tie is not in our Russian text (probably a variant edition)."
+  },
+  {
+   "chapter": "1.XXIII",
+   "ru_par": 21,
+   "en_par": 19,
+   "kind": "omission",
+   "ru": "Тоже мерзавки эти девчонки ... рассказал, как одна такая украла на бульваре часы ... Полковник ... про еще более поразительный случай воровства серебряного самовара.",
+   "en": "This kind of random talk went on for a considerable time.",
+   "note": "The clerk's and colonel's anecdotes are condensed to one sentence; R23 'Господа, прошу по вопросам' merged into R20's translation."
+  },
+  {
+   "chapter": "1.XXIII",
+   "ru_par": 63,
+   "en_par": 53,
+   "kind": "mistranslation",
+   "ru": "восемьсот восемнадцатой статьи. (818 статья ...)",
+   "en": "Article 817 ... (Article 817 states ...)",
+   "note": "Article number 818 in Russian, 817 in English."
+  },
+  {
+   "chapter": "1.XXIII",
+   "ru_par": 74,
+   "en_par": 59,
+   "kind": "softened",
+   "ru": "на основании статьи 1452-й и 4 пункта 1453, Евфимию Бочкову на основании статьи 1659-й и Екатерину Маслову на основании статьи 1454-й",
+   "en": "Statute 1,452 paragraph 93. Euphemia Botchkova according to Statute . . ., etc. Katerina Maslova according to Statute . . ., etc.",
+   "note": "Article numbers are replaced by dots and 'etc.', and the first number differs."
+  },
+  {
+   "chapter": "1.XXIV",
+   "ru_par": 2,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "статьи 771, 3 пункта статьи 776 и статьи 777 ... по 28 статье Уложения ... по 49 статье",
+   "en": "Statutes 770 and 777 ... Statute 25 ... Statute 48",
+   "note": "Statute numbers in the sentence differ (776 vs 770, 28 vs 25, 49 vs 48); probably edition difference."
+  },
+  {
+   "chapter": "1.XXIV",
+   "ru_par": 2,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "",
+   "en": "Botchkova was condemned to prison, Simeon Kartinken and Katerina Maslova to the loss of all special rights and privileges and to penal servitude in Siberia, he for eight and she for four years.",
+   "note": "English repeats the sentence in narrator's voice; not in the Russian."
+  },
+  {
+   "chapter": "1.XXVI",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "Бог знает для чего, — так как он был богат и знатен и ему не нужно было выслуживаться, — сек и даже вешал людей",
+   "en": "used to have men flogged, and even hanged, without rhyme or reason, simply because he was rich and had no need to curry favour",
+   "note": "Russian: God knows why, since he was rich and noble and had no need to curry favour; English turns it into 'simply because he was rich'."
+  },
+  {
+   "chapter": "1.XXVI",
+   "ru_par": 20,
+   "en_par": 16,
+   "kind": "addition",
+   "ru": "видел, как взбиты волосы",
+   "en": "knew which of her teeth were false, saw the way her hair was crimped",
+   "note": "'knew which of her teeth were false' is not in the Russian."
+  },
+  {
+   "chapter": "1.XXVI",
+   "ru_par": 33,
+   "en_par": 30,
+   "kind": "omission",
+   "ru": "и она с бессознательной, но упорной хитростью, такою, какая бывает у душевнобольных, достигала своей цели",
+   "en": "",
+   "note": "The cunning clause is missing in E30 and appears displaced at the end of E34."
+  },
+  {
+   "chapter": "1.XXVI",
+   "ru_par": 40,
+   "en_par": 36,
+   "kind": "omission",
+   "ru": "— Нет, не могу, — отвечал он, чувствуя, что, отвечая ей так, он отвечал себе, признавая, что действительно с ним случилось что-то очень важное.",
+   "en": "",
+   "note": "Nekhludoff's second refusal and the reflection that he was answering himself is omitted."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.XXII",
+   "old": "которое начинало говорить о нем",
+   "new": "которое начинало говорить в нем",
+   "why": "'говорить о нем' makes no sense for repentance; English 'began to arise within him' and lib.ru both have 'в нем'."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.XV",
+   "old": "surrounded with candies",
+   "new": "surrounded with candles",
+   "why": "scan error"
+  },
+  {
+   "chapter": "1.XVI",
+   "old": "even of that every morning",
+   "new": "even of that very morning",
+   "why": "scan error (RU: сегодня утром)"
+  },
+  {
+   "chapter": "1.XIX",
+   "old": "in the Court witnesses,",
+   "new": "in the Court—witnesses,",
+   "why": "missing dash"
+  },
+  {
+   "chapter": "1.XX",
+   "old": "the scrum oozing",
+   "new": "the serum oozing",
+   "why": "scan error"
+  },
+  {
+   "chapter": "1.XXIV",
+   "old": "Simeon Kartinken",
+   "new": "Simeon Kartinkin",
+   "why": "typo, name is Kartinkin everywhere else"
+  }
+ ],
+ "coverage": "Read every machine group of all 13 chapters in full, RU against EN, via show.py. Checked cmp_lib_diffs for my chapters (only one candidate was a real error). English fixes limited to obvious typos I could see; I did not have the Gutenberg text to confirm doubtful spellings (crumbling, semptress left alone). Statute/number differences in 1.XXIII-XXIV may be edition variants. R44 of 1.XXVI in the Russian is a stray '----' separator (left untouched, no English counterpart). Differences list is substantive only; many small free renderings skipped."
+}

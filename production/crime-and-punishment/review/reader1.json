@@ -1,0 +1,190 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.III",
+   "replace_groups_from_index": 37,
+   "replace_groups_to_index": 37,
+   "new_groups": [
+    {
+     "ru": [
+      37
+     ],
+     "en": [
+      37
+     ]
+    },
+    {
+     "ru": [
+      38
+     ],
+     "en": [
+      38
+     ]
+    },
+    {
+     "ru": [
+      39
+     ],
+     "en": [
+      39
+     ]
+    },
+    {
+     "ru": [
+      40
+     ],
+     "en": [
+      40
+     ]
+    }
+   ],
+   "why": "Group 37 lumps four 1:1 pairs: narration before the letter, first part of the letter, second part of the letter, 'Yours till death'. Each RU paragraph has exactly one EN counterpart."
+  },
+  {
+   "chapter": "1.IV",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "EN[0] merges RU[0] with RU[1] (Garnett puts the quoted monologue in the same paragraph); EN[1]+EN[2] together translate RU[2] (Garnett splits at 'His bitterness grew...'); EN[3]=RU[3]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.I",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "softening",
+   "ru": "страх встречи с своею кредиторшей даже его самого поразил",
+   "en": "he became acutely aware of his fears",
+   "note": "Garnett drops the specific fear of meeting his creditor (the landlady) and generalises it."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 15,
+   "en_par": 15,
+   "kind": "mistranslation",
+   "ru": "дочь моя по желтому билету живет-с",
+   "en": "for my daughter has a yellow passport",
+   "note": "Same phrase 'желтый билет' is 'yellow ticket' two lines earlier in EN; here 'yellow passport' (the prostitute's licence)."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 19,
+   "en_par": 19,
+   "kind": "omission",
+   "ru": "Не веселья, а единой скорби ищу...",
+   "en": "(none)",
+   "note": "One sentence of Marmeladov's confession omitted (the 'not joy but sorrow alone I seek' motif; it is picked up again in par. 36 which Garnett does translate)."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 20,
+   "en_par": 20,
+   "kind": "softening",
+   "ru": "Содом-с, безобразнейший...",
+   "en": "Dirt and disorder, a perfect Bedlam...",
+   "note": "'Sodom' (biblical, moral charge) replaced by 'Bedlam'; 'безобразнейший' reduced to 'dirt and disorder'."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 20,
+   "en_par": 20,
+   "kind": "softening",
+   "ru": "Живешь, дескать, ты, дармоедка, у нас",
+   "en": "‘Here you live with us,’ says she",
+   "note": "'дармоедка' (parasite, sponger) dropped; Katerina's insult to Sonia is blunted."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 20,
+   "en_par": 20,
+   "kind": "mistranslation",
+   "ru": "Пятнадцать копеек в день, сударь, не заработает",
+   "en": "Not fifteen farthings a day can she earn",
+   "note": "Copecks rendered as farthings; also 'голландских рубах' (Dutch linen shirts) becomes just 'linen shirts'."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 44,
+   "en_par": 42,
+   "kind": "mistranslation",
+   "ru": "Слесаря, немца, богатого",
+   "en": "The house of Kozel, the cabinet-maker... a German, well-to-do.",
+   "note": "слесарь = locksmith (as correctly given for the tenants in 1.I par. 9), not cabinet-maker."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 38,
+   "en_par": 38,
+   "kind": "mistranslation",
+   "ru": "у здешнего нашего купца Афанасия Ивановича Вахрушина",
+   "en": "from Vassily Ivanovitch Vahrushin a merchant of this town",
+   "note": "Wrong first name/patronymic: should be Afanasy Ivanovitch (EN itself says Afanasy Ivanovitch later in this same letter and in 1.IV)."
+  },
+  {
+   "chapter": "1.IV",
+   "ru_par": 49,
+   "en_par": 48,
+   "kind": "mistranslation",
+   "ru": "к черту, должно быть, чтоб остальных освежать и им не мешать",
+   "en": "to the devil, I suppose, so that the rest may remain chaste, and not be interfered with",
+   "note": "'освежать' (to refresh/keep fresh) rendered as 'remain chaste': Garnett adds a moral gloss not in the Russian."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.II",
+   "old": "За застойкой",
+   "new": "За стойкой",
+   "why": "Scan error: 'застойкой' is not a word; the bar counter is 'стойка' ('За стойкой находился мальчишка')."
+  },
+  {
+   "chapter": "1.III",
+   "old": "Р - й губернии",
+   "new": "Р—й губернии",
+   "why": "Spaced hyphen inside the abbreviated place name; all other such abbreviations in the novel are written with an unspaced dash (С—м, К—ну, В—й)."
+  },
+  {
+   "chapter": "1.IV",
+   "old": "наблюдать'' придется",
+   "new": "наблюдать\" придется",
+   "why": "Two apostrophes instead of the closing double quote mark (the opening quote is a normal double quote)."
+  }
+ ],
+ "en_fixes": [],
+ "uncertain": [
+  "1.IV EN[0]: 'That seems beats everything!' reads like a garble (probably 'That “seems” beats everything'), but this is how the Gutenberg/Garnett text stands; left unchanged.",
+  "1.III EN[37]: 'weighing over two ounces' for RU 'в два лота' (two lots, about 25 g, i.e. a little under one ounce): Garnett's figure is a loose conversion; not listed as a difference.",
+  "1.III EN[39]: 'even before the fast of Our Lady' for RU 'в теперешний же мясоед ... после госпожинок': the 'meat-eating season' wording is lost; Garnett's phrase is understandable, so not listed.",
+  "1.IV EN[17]: 'cane' for RU 'хлыст' (riding whip); minor, not listed.",
+  "1.I EN[1]/RU[1] and EN[0]/RU[0]: tiny trimmings ('от жильцов', 'в отдельной квартире') not listed as they change nothing."
+ ],
+ "coverage": "Read in full, group by group (showal.py output), both RU and EN, chapters 1.I (45 groups), 1.II (54 groups), 1.III (40 groups), 1.IV (48 groups) = 187 groups. Alignment otherwise judged correct (1:1 and n:m groups already minimal) except the two fixes listed. In addition ran scripts over RU/EN of these four chapters for Latin/Cyrillic mixes, doubled words, missing spaces, stray quote marks (only the 3 ru_fixes were real; the doubled 'had had'/'that that' in EN are correct English)."
+}

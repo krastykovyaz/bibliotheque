@@ -1,0 +1,201 @@
+[
+ {
+  "name": "k06_mokroe_feast",
+  "part": "8.VIII",
+  "para": 1,
+  "alt": "A feast in the inn at Mokroe: Grushenka raises a glass, Mitya beside her, Kalganov, old Maximov, two Poles and a chorus of peasant girls.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.35
+   ],
+   [
+    0.55,
+    0.62
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "The feast at Mokroe",
+   "caption_ru": "Пир в Мокром"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k06_mokroe_inn_night",
+  "part": "9.I",
+  "para": 1,
+  "alt": "The Mokroe inn on a rainy night: lit windows, a steaming troika in the yard, the innkeeper with a lantern on the porch and Mitya below.",
+  "focus": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.45,
+    0.75
+   ],
+   [
+    0.7,
+    0.8
+   ]
+  ],
+  "fx": "rain",
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "k06_garden_lit_window",
+  "part": "9.II",
+  "para": 4,
+  "alt": "The dark garden at night: the open wicket in the fence, the one lit window of the house, the lodge with a candle and a brass pestle on the path.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.78,
+    0.28
+   ],
+   [
+    0.15,
+    0.45
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "The lit window in the garden",
+   "caption_ru": "Освещённое окно в саду"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k06_interrogation",
+  "part": "9.IV",
+  "para": 17,
+  "alt": "Night interrogation in a room at Mokroe: the prosecutor, the examining magistrate and the police chief behind a green table with candles, Mitya on a chair.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.3,
+    0.55
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "The interrogation",
+   "caption_ru": "Допрос"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k06_night_troika",
+  "part": "9.V",
+  "para": 96,
+  "alt": "A troika racing along a dark steppe road at night, a lantern on the cart, the driver and Mitya, who sits with his head bowed.",
+  "focus": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.7,
+    0.62
+   ]
+  ],
+  "fx": "rain",
+  "fig": {
+   "caption": "The troika in the night",
+   "caption_ru": "Тройка в ночи"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k06_amulet_money",
+  "part": "9.VII",
+  "para": 37,
+  "alt": "Mitya stands with a hand on his breast beside a green table where banknotes and a worn rag amulet lie by a candle, the prosecutor opposite.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.5
+   ],
+   [
+    0.55,
+    0.68
+   ]
+  ],
+  "fx": "flicker",
+  "fig": null,
+  "art_part": false
+ },
+ {
+  "name": "k06_baby_dream",
+  "part": "9.VIII",
+  "para": 47,
+  "alt": "Mitya's dream: a cart on a bleak road past burnt-out huts and thin women, one of whom holds a crying baby with bare arms.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.72,
+    0.82
+   ],
+   [
+    0.14,
+    0.9
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "The dream of the babe",
+   "caption_ru": "Сон про дитё"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k06_snowy_square",
+  "part": "10.I",
+  "para": 1,
+  "alt": "The market square of the town in early November, frozen and swept by dry snow, the Plotnikov shop, a church and a group of schoolboys in the foreground.",
+  "focus": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.85
+   ],
+   [
+    0.8,
+    0.85
+   ]
+  ],
+  "fx": "snow",
+  "fig": null,
+  "art_part": true
+ }
+]

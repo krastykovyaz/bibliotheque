@@ -1,0 +1,26 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"2.1.IV","ru_par":29,"en_par":34,"kind":"mistranslation","ru":"до сабель Несвицкого и Денисова","en":"Nesvítski’s and Dólokhov’s sabers","note":"The barrier sabers belong to the seconds Nesvítski and Denísov; Maude has Dólokhov (a duellist) in place of Denísov."},
+{"chapter":"2.1.V","ru_par":2,"en_par":5,"kind":"addition","ru":"При слове три Пьер быстрыми шагами пошел вперед","en":"“So I can fire when I like!” said Pierre, and at the word “three,”","note":"Maude adds Pierre’s spoken remark; the Russian has no such line."},
+{"chapter":"2.1.VI","ru_par":11,"en_par":14,"kind":"omission","ru":"Он не мог оставаться с ней под одной кровлей.","en":"He could not imagine how he could speak to her now.","note":"The sentence that he could not stay under one roof with her is missing in the English."}
+],
+"ru_fixes": [
+{"chapter":"2.1.IV","old":"и he могу верить","new":"и не могу верить","why":"Latin 'he' typed instead of Cyrillic 'не'."},
+{"chapter":"2.1.VI","old":"[Я вас люблю?] которое","new":"[Я вас люблю.] которое","why":"Question mark instead of full stop in the bracketed translation (same phrase earlier ends with a full stop)."}
+],
+"en_fixes": [
+{"chapter":"2.1.V","old":"at the word thwee begin to advance.","new":"at the word thwee begin to advance.”","why":"Missing closing quotation mark of Denísov's speech."}
+],
+"ru_source_decisions": [],
+"captions": {
+"2.1.II": {"en":"Preparing the dinner for Bagratión","ru":"Приготовления к обеду для Багратиона"},
+"2.1.III": {"en":"The English Club banquet begins","ru":"Обед в Английском клубе"},
+"2.1.IV": {"en":"Pierre challenges Dólokhov","ru":"Пьер вызывает Долохова"},
+"2.1.V": {"en":"The duel in Sokólniki forest","ru":"Дуэль в Сокольницком лесу"},
+"2.1.VI": {"en":"Pierre and Hélène quarrel","ru":"Ссора Пьера с Элен"}
+},
+"uncertain": [],
+"source_notes": ["2.1.V: Maude renders Denísov's speech with his lisp (adve'sawies, wefused, thwee); the Russian has plain speech, so this is a deliberate translator's choice, not an error.","No RUSSIAN SOURCE DISAGREEMENTS sections in any of chapters 2.1.II-2.1.VI. Machine alignment was correct in every group I checked."],
+"coverage": "Read every group of 2.1.II, III, IV, V and VI in both languages in full; no skimming, though only the obvious errors listed were caught."
+}

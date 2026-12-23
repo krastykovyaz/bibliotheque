@@ -1,0 +1,41 @@
+{
+"realign": [
+{"egid":528,"ru_from":2440,"ru_to":2442,"why":"'Why should we bother about one another' renders R2442 (зачем стеснять себя), shown as omitted"},
+{"egid":550,"ru_from":2788,"ru_to":2788,"why":"English renders only the calm-days paragraph; storm (R2789-91) and novel/portrait (R2792) are not rendered"},
+{"egid":551,"ru_from":2792,"ru_to":2798,"why":"'Life at Malinovka passed just as peacefully' renders the first sentence of R2792 (жизнь в Малиновке); R2793-95 are cut inside"},
+{"egid":553,"ru_from":2801,"ru_to":2801,"why":"English renders only R2801; peasant/barge-hauler sketch (R2802-2803) is not rendered"},
+{"egid":575,"ru_from":3029,"ru_to":3031,"why":"age 27, iron build, mane of hair, beard and forehead come from the end of R3029, which E574 stops short of"},
+{"egid":615,"ru_from":3076,"ru_to":3078,"why":"last sentence 'He glanced at Mark, who was already drowsing' renders R3078, shown as omitted"}
+],
+"diff_fixes": [
+{"id":123,"action":"delete","why":"The quoted Russian (Ты не веришь в развитие, в прогресс?) is not in R2296; the paragraph is rendered fully"},
+{"id":124,"action":"delete","why":"Misplaced: the newspaper/Napoleon argument is R2312-2317, a visible omitted stretch after E443, not part of E440"},
+{"id":128,"action":"edit","kind":"condensed","note":"Close rendering; 'keep his books and lose his life' is a loose paraphrase of 'if the books vanished, life would not'"},
+{"id":137,"action":"edit","kind":"omitted","note":"Tavern/billiards/cigars exchange R2426-2438 is omitted; 'You are an exception' does render R2439 (Странный, необыкновенный человек), reworded"},
+{"id":138,"action":"delete","why":"Merely a reworded line; covered by the corrected DIFF#137"},
+{"id":143,"action":"edit","kind":"reordered","note":"English E549 (sheets smoothed, curtains drawn, feather bed tested, water jug, looked in three times) renders R2475, before Paulina's departure; the pillow/candle paragraphs R2488-2492 are mostly omitted"},
+{"id":153,"action":"delete","why":"Age and build are in R3029 (Марк был лет двадцати семи, сложенный крепко, точно из металла); not an addition"},
+{"id":152,"action":"edit","kind":"condensed","note":"Portrait combines R3029 (age, build, mane, beard) with R3030-31 (features, smile, eyes); long hands omitted"},
+{"id":156,"action":"delete","why":"Faithful rendering, no real difference"},
+{"id":157,"action":"delete","why":"Faithful rendering, no real difference"},
+{"id":158,"action":"delete","why":"Not reordered: Mark's speech is split in two English paragraphs in the same order"}
+],
+"differences_add": [
+{"egid":445,"ru":[2319,2319],"kind":"mistranslated","ru_text":"Козлов отрицательно покачал головой","en_text":"Leonti looked at him in astonishment, with wide opened eyes","note":"Leonti shakes his head 'no'; English invents an astonished stare"},
+{"egid":547,"ru":[2483,2483],"kind":"other","ru_text":"Райский обратился к Настеньке","en_text":"Raisky asked Marfinka","note":"Russian text has the name Настенька (author's leftover); English silently says Marfinka"},
+{"egid":635,"ru":[3099,3099],"kind":"added","ru_text":"подошли к плетню, чтобы перелезть","en_text":"Raisky proposed to climb it","note":"English assigns the proposal to Raisky; Russian only says they came to the hedge to climb over"},
+{"egid":642,"ru":[3107,3107],"kind":"mistranslated","ru_text":"упал наземь, прижавшись к плетню","en_text":"fell to the ground and made for the fence","note":"Man falls and presses against the hedge; English makes him head for the fence"},
+{"egid":643,"ru":[3108,3108],"kind":"mistranslated","ru_text":"кричал опять Марк","en_text":"cried Raisky","note":"Mark shouts 'Catch him, hold on'; English attributes the cry to Raisky"}
+],
+"ru_fixes": [
+{"gid":2327,"old":"ничего звать","new":"ничего знать"},
+{"gid":2385,"old":"сказал -Райский","new":"сказал Райский"},
+{"gid":3044,"old":"думаю;что","new":"думаю, что"},
+{"gid":3045,"old":"искусство:артист","new":"искусство: артист"},
+{"gid":3082,"old":"по жалуй","new":"пожалуй"}
+],
+"en_fixes": [
+{"egid":563,"old":"wine in the house?","new":"wine in the house?”"}
+],
+"summary": "Chunk 04 aligned reliably over most of its 215 paragraphs: 6 realigns (two ranges too wide at the long cuts R2788/R2801, two too narrow where a final sentence renders a shortened-omitted line, one portrait range shifted back to R3029), 11 DIFF corrections, 5 added differences (a who-says-what error at E643, an invented reaction at E445), and small source fixes. Oddity: E549 renders R2475 (bed-making) which lies before E540's range, so it cannot be realigned without breaking order; the English also jumps over about 500 Russian paragraphs (R2493-R2787, R2804-R3003) in two cuts."
+}

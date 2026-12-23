@@ -1,0 +1,21 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"2.4.XIII","ru_par":0,"en_par":0,"kind":"mistranslation","ru":"со своими непреодолимыми привычками","en":"his uncomfortable habits","note":"minor: 'непреодолимыми' means irresistible/ungovernable, not 'uncomfortable'; Maude's own wording, probably leave"}
+],
+"ru_fixes": [],
+"en_fixes": [
+{"chapter":"2.5.II","old":"gave her no pleasure was here","new":"gave her no pleasure—was here","why":"closing dash of the parenthetical missing (Russian has commas around the clause)"}
+],
+"ru_source_decisions": [],
+"captions": {
+"2.4.XI": {"en":"Mummers at the Melyukóvs'; Sónya and Nicholas","ru":"Ряженые у Мелюковых; Соня и Николай"},
+"2.4.XII":{"en":"Drive home; Natásha and Sónya scry in mirrors","ru":"Возвращение домой; гадание Наташи и Сони"},
+"2.4.XIII":{"en":"Nicholas's love for Sónya opposed","ru":"Мать против женитьбы Николая на Соне"},
+"2.5.I":{"en":"Pierre's idle, drifting life in Moscow","ru":"Пьер в Москве: бесцельная жизнь"},
+"2.5.II":{"en":"Old Prince Bolkónski's Moscow household","ru":"Дом старого князя Болконского в Москве"}
+},
+"uncertain": [],
+"source_notes": ["No RUSSIAN SOURCE DISAGREEMENTS sections in my five files. All machine groupings checked and correct (multi-paragraph groups 2.4.XI G2/G31/G36, 2.4.XII G17/G26, 2.5.II G2/G3 are sound)."],
+"coverage": "All five chapters read in full, every group in both languages; no skimming."
+}

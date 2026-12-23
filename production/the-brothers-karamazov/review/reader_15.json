@@ -1,0 +1,12 @@
+{"splits": [],
+"realign": [{"chapter": "10.III", "ru_from": 114, "ru_to": 116, "spans": [["279","280","281","282"],["283"],["284","285"]], "why": "'Well, God forgive you!' answers 'Виноват, брат, пошутил'; it belongs with 'Ты-то прощаешь ли?' (RU 116), not with RU 115's single line"}],
+"differences": [
+{"chapter":"9.VII","ru_index":52,"kind":"mistranslated","ru":"в третий раз","en":"for the second time","note":"prosecutor says the question is asked a third time"},
+{"chapter":"9.VII","ru_index":109,"kind":"compressed","ru":"Настоящий же чай и «закусочку» отложить","en":"putting off their proper breakfast","note":"sentence on real tea and snack compressed into one clause"},
+{"chapter":"10.I","ru_index":0,"kind":"mistranslated","ru":"тридцатилетняя","en":"a nice-looking woman of thirty-two","note":"age changed from thirty to thirty-two"},
+{"chapter":"10.I","ru_index":0,"kind":"mistranslated","ru":"а с ним гололедица","en":"without snow","note":"glazed ice turned into 'without snow'; also contradicts the snow that fell"},
+{"chapter":"10.II","ru_index":0,"kind":"mistranslated","ru":"в эту же самую ночь, с субботы на воскресенье","en":"moved the evening before","note":"night of Saturday to Sunday rendered as 'the evening before'"}
+],
+"ru_fixes": [{"chapter":"9.VIII","ru_index":12,"old":"деньги а городе","new":"деньги в городе"}],
+"en_fixes": [],
+"summary": "Alignment is very good across all six chapters (9.VII to 10.III); only one real error found (the three short lines around 'Well, God forgive you' in 10.III). Garnett is faithful here, with only small slips (thirty vs thirty-two, 'third time' vs 'second', 'гололедица'), a few compressions of narrator lines, and one scan error in the Russian ('а городе')."}

@@ -1,0 +1,1442 @@
+{
+ "slug": "the-idiot",
+ "prefix": "The_Idiot",
+ "lang": "en",
+ "title": "The Idiot",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1869,
+ "title_original": "Идиот",
+ "publication_note": "first published in «Русский вестник» (The Russian Messenger), January 1868 to February 1869; as a book in 1874",
+ "source_note": "Russian text from ru.wikisource.org («Идиот», the text of Dostoevsky’s Complete Works in 30 volumes), checked against the az.lib.ru copy: all four parts, 50 chapters, unabridged; only markup and the editors’ footnotes (Russian renderings of the French phrases) were left out, and 58 obvious scan errors were corrected. The author numbered parts and chapters but gave them no titles, so none are added. English translation by Eva Martin (1915), from Project Gutenberg ebook #2638; the translator’s six bracketed notes are left out and her paragraphing was adapted to the Russian, so that every English paragraph faces its Russian paragraph. Where Martin left out whole paragraphs, sentences or verses of the ballad, they were translated for this edition by Claude, an AI model made by Anthropic. Her version is free and sometimes compresses the original; her wording is not rewritten, and her mistranslations and compressions are left as they are.",
+ "translated_from": "the Russian original (existing English translation by Eva Martin, 1915; Project Gutenberg #2638)",
+ "translation_credit": {
+  "translator": "Eva Martin",
+  "gaps_translated_by": "Claude (Anthropic), an AI model",
+  "year": 1915,
+  "work": "The Idiot",
+  "source": "Project Gutenberg ebook #2638",
+  "gutenberg_id": 2638,
+  "url": "https://www.gutenberg.org/ebooks/2638",
+  "status": "public domain (published 1915, before 1929; Project Gutenberg gives the work as public domain in the USA)",
+  "year_note": "The Gutenberg file names the translator (Eva Martin) but gives no year or publisher; 1915 is the year in Wikipedia’s list of English translations of The Idiot (the 1913 often quoted belongs to Constance Garnett). The original edition and publisher are not verified.",
+  "edits": "typography only (line breaks joined, _italics_ marks dropped, the translator’s bracketed notes left out of the text); typographical slips of the Gutenberg text corrected (27, see review/applied_log.json); paragraphs re-cut to the Russian paragraphs without rewriting her words; omissions filled with a translation by Claude (AI), listed in gaps_filled.json",
+  "differences": "alignment.json and differences.json: Martin is free and often compresses; 111 Russian paragraphs that had no English of hers and about 90 omitted sentences or clauses are now supplied by Claude (gaps_filled.json); compressions and mistranslations are listed but not changed"
+ },
+ "text_note": "The English text is Eva Martin’s translation (1915, public domain). Passages she left out were translated by Claude, an AI model made by Anthropic, and added at their places; her compressions and mistranslations are left as they are.",
+ "toc_num_mm": 14,
+ "parts": [
+  "1.I",
+  "1.II",
+  "1.III",
+  "1.IV",
+  "1.V",
+  "1.VI",
+  "1.VII",
+  "1.VIII",
+  "1.IX",
+  "1.X",
+  "1.XI",
+  "1.XII",
+  "1.XIII",
+  "1.XIV",
+  "1.XV",
+  "1.XVI",
+  "2.I",
+  "2.II",
+  "2.III",
+  "2.IV",
+  "2.V",
+  "2.VI",
+  "2.VII",
+  "2.VIII",
+  "2.IX",
+  "2.X",
+  "2.XI",
+  "2.XII",
+  "3.I",
+  "3.II",
+  "3.III",
+  "3.IV",
+  "3.V",
+  "3.VI",
+  "3.VII",
+  "3.VIII",
+  "3.IX",
+  "3.X",
+  "4.I",
+  "4.II",
+  "4.III",
+  "4.IV",
+  "4.V",
+  "4.VI",
+  "4.VII",
+  "4.VIII",
+  "4.IX",
+  "4.X",
+  "4.XI",
+  "4.XII"
+ ],
+ "names": {
+  "1.I": "Part One · Chapter I",
+  "1.II": "Part One · Chapter II",
+  "1.III": "Part One · Chapter III",
+  "1.IV": "Part One · Chapter IV",
+  "1.V": "Part One · Chapter V",
+  "1.VI": "Part One · Chapter VI",
+  "1.VII": "Part One · Chapter VII",
+  "1.VIII": "Part One · Chapter VIII",
+  "1.IX": "Part One · Chapter IX",
+  "1.X": "Part One · Chapter X",
+  "1.XI": "Part One · Chapter XI",
+  "1.XII": "Part One · Chapter XII",
+  "1.XIII": "Part One · Chapter XIII",
+  "1.XIV": "Part One · Chapter XIV",
+  "1.XV": "Part One · Chapter XV",
+  "1.XVI": "Part One · Chapter XVI",
+  "2.I": "Part Two · Chapter I",
+  "2.II": "Part Two · Chapter II",
+  "2.III": "Part Two · Chapter III",
+  "2.IV": "Part Two · Chapter IV",
+  "2.V": "Part Two · Chapter V",
+  "2.VI": "Part Two · Chapter VI",
+  "2.VII": "Part Two · Chapter VII",
+  "2.VIII": "Part Two · Chapter VIII",
+  "2.IX": "Part Two · Chapter IX",
+  "2.X": "Part Two · Chapter X",
+  "2.XI": "Part Two · Chapter XI",
+  "2.XII": "Part Two · Chapter XII",
+  "3.I": "Part Three · Chapter I",
+  "3.II": "Part Three · Chapter II",
+  "3.III": "Part Three · Chapter III",
+  "3.IV": "Part Three · Chapter IV",
+  "3.V": "Part Three · Chapter V",
+  "3.VI": "Part Three · Chapter VI",
+  "3.VII": "Part Three · Chapter VII",
+  "3.VIII": "Part Three · Chapter VIII",
+  "3.IX": "Part Three · Chapter IX",
+  "3.X": "Part Three · Chapter X",
+  "4.I": "Part Four · Chapter I",
+  "4.II": "Part Four · Chapter II",
+  "4.III": "Part Four · Chapter III",
+  "4.IV": "Part Four · Chapter IV",
+  "4.V": "Part Four · Chapter V",
+  "4.VI": "Part Four · Chapter VI",
+  "4.VII": "Part Four · Chapter VII",
+  "4.VIII": "Part Four · Chapter VIII",
+  "4.IX": "Part Four · Chapter IX",
+  "4.X": "Part Four · Chapter X",
+  "4.XI": "Part Four · Chapter XI",
+  "4.XII": "Part Four · Chapter XII"
+ },
+ "art": {
+  "1.I": "s01_fog_train",
+  "2.I": "s03_part2_train",
+  "3.I": "s05_part3_dacha",
+  "4.I": "s07_part4_morning_street"
+ },
+ "figures": [
+  {
+   "part": "1.I",
+   "after": 1,
+   "art": "s01_third_class_carriage",
+   "caption": "Two travellers face to face",
+   "caption_ru": "Двое друг против друга"
+  },
+  {
+   "part": "1.II",
+   "after": 1,
+   "art": "s01_epanchin_house",
+   "caption": "The General's house",
+   "caption_ru": "Дом генерала Епанчина"
+  },
+  {
+   "part": "1.II",
+   "after": 36,
+   "art": "s01_anteroom",
+   "caption": "In the anteroom",
+   "caption_ru": "В передней"
+  },
+  {
+   "part": "1.III",
+   "after": 1,
+   "art": "s01_study",
+   "caption": "The General's study",
+   "caption_ru": "В кабинете генерала"
+  },
+  {
+   "part": "1.III",
+   "after": 62,
+   "art": "s01_portrait",
+   "caption": "The portrait",
+   "caption_ru": "Портрет"
+  },
+  {
+   "part": "1.VI",
+   "after": 1,
+   "art": "s01_swiss_village",
+   "caption": "Marie and the children",
+   "caption_ru": "Мари и дети"
+  },
+  {
+   "part": "1.VII",
+   "after": 1,
+   "art": "s02_epanchin_drawing_room",
+   "caption": "The prince among the Epanchins",
+   "caption_ru": "Князь у Епанчиных"
+  },
+  {
+   "part": "1.VIII",
+   "after": 84,
+   "art": "s02_general_tale",
+   "caption": "General Ivolgin's tall tale",
+   "caption_ru": "Рассказ генерала Иволгина"
+  },
+  {
+   "part": "1.IX",
+   "after": 1,
+   "art": "s02_nastasya_enters",
+   "caption": "Nastasya Filippovna arrives",
+   "caption_ru": "Приход Настасьи Филипповны"
+  },
+  {
+   "part": "1.X",
+   "after": 30,
+   "art": "s02_rogozhin_crowd",
+   "caption": "Rogozhin's company bursts in",
+   "caption_ru": "Ватага Рогожина"
+  },
+  {
+   "part": "1.XIII",
+   "after": 1,
+   "art": "s02_nastasya_evening",
+   "caption": "Nastasya Filippovna's evening",
+   "caption_ru": "Вечер у Настасьи Филипповны"
+  },
+  {
+   "part": "1.XIV",
+   "after": 36,
+   "art": "s03_nastasya_speaks",
+   "caption": "Nastasya Filippovna decides",
+   "caption_ru": "Настасья Филипповна решает"
+  },
+  {
+   "part": "1.XV",
+   "after": 12,
+   "art": "s03_rogozhin_enters",
+   "caption": "Rogozhin and his crowd",
+   "caption_ru": "Рогожин и его компания"
+  },
+  {
+   "part": "1.XVI",
+   "after": 51,
+   "art": "s03_banknotes_fire",
+   "caption": "The hundred thousand in the fire",
+   "caption_ru": "Сто тысяч в камине"
+  },
+  {
+   "part": "2.II",
+   "after": 3,
+   "art": "s03_lebedev_villa",
+   "caption": "Lebedev's villa in June",
+   "caption_ru": "Дача Лебедева в июне"
+  },
+  {
+   "part": "2.III",
+   "after": 38,
+   "art": "s03_holbein_room",
+   "caption": "The picture over the door",
+   "caption_ru": "Картина над дверью"
+  },
+  {
+   "part": "2.IV",
+   "after": 1,
+   "art": "s04_holbein_hall",
+   "caption": "The Holbein over the door",
+   "caption_ru": "Гольбейн над дверью"
+  },
+  {
+   "part": "2.IV",
+   "after": 30,
+   "art": "s04_crosses",
+   "caption": "The exchange of crosses",
+   "caption_ru": "Обмен крестами"
+  },
+  {
+   "part": "2.V",
+   "after": 20,
+   "art": "s04_eyes_in_niche",
+   "caption": "The eyes in the niche",
+   "caption_ru": "Глаза в нише"
+  },
+  {
+   "part": "2.VI",
+   "after": 44,
+   "art": "s04_lebedev_terrace",
+   "caption": "The Epanchins at the dacha",
+   "caption_ru": "Епанчины на даче"
+  },
+  {
+   "part": "2.VII",
+   "after": 2,
+   "art": "s04_poor_knight",
+   "caption": "The Poor Knight",
+   "caption_ru": "Бедный рыцарь"
+  },
+  {
+   "part": "2.VIII",
+   "after": 64,
+   "art": "s04_pavlishchev",
+   "caption": "The prince answers the claim",
+   "caption_ru": "Князь отвечает на претензию"
+  },
+  {
+   "part": "2.X",
+   "after": 1,
+   "art": "s05_terrace_tea",
+   "caption": "Tea on Lebedev's terrace",
+   "caption_ru": "Чай на террасе Лебедева"
+  },
+  {
+   "part": "2.X",
+   "after": 109,
+   "art": "s05_white_horses",
+   "caption": "The carriage with white horses",
+   "caption_ru": "Коляска с белыми конями"
+  },
+  {
+   "part": "2.XI",
+   "after": 28,
+   "art": "s05_keller_park",
+   "caption": "Keller confesses",
+   "caption_ru": "Исповедь Келлера"
+  },
+  {
+   "part": "2.XII",
+   "after": 1,
+   "art": "s05_lizaveta_terrace",
+   "caption": "Lizaveta Prokofievna comes calling",
+   "caption_ru": "Лизавета Прокофьевна на террасе"
+  },
+  {
+   "part": "3.I",
+   "after": 37,
+   "art": "s05_veranda_evgeny",
+   "caption": "Evgenie holds forth",
+   "caption_ru": "Спор на веранде"
+  },
+  {
+   "part": "3.II",
+   "after": 57,
+   "art": "s05_vauxhall",
+   "caption": "The vauxhall at Pavlovsk",
+   "caption_ru": "Воксал в Павловске"
+  },
+  {
+   "part": "3.III",
+   "after": 69,
+   "art": "s05_night_bench",
+   "caption": "Night on the green bench",
+   "caption_ru": "Ночью на зелёной скамье"
+  },
+  {
+   "part": "3.IV",
+   "after": 1,
+   "art": "s06_terrace_party",
+   "caption": "A birthday on the terrace",
+   "caption_ru": "Именины на террасе"
+  },
+  {
+   "part": "3.V",
+   "after": 20,
+   "art": "s06_sealed_packet",
+   "caption": "The sealed packet",
+   "caption_ru": "Запечатанный пакет"
+  },
+  {
+   "part": "3.V",
+   "after": 60,
+   "art": "s06_meyers_wall",
+   "caption": "The blind brick wall",
+   "caption_ru": "Глухая стена"
+  },
+  {
+   "part": "3.VI",
+   "after": 49,
+   "art": "s06_dark_corner",
+   "caption": "The visitor in the corner",
+   "caption_ru": "Гость в углу"
+  },
+  {
+   "part": "3.VII",
+   "after": 112,
+   "art": "s06_bench_sleep",
+   "caption": "Asleep on the green bench",
+   "caption_ru": "Сон на зелёной скамье"
+  },
+  {
+   "part": "3.IX",
+   "after": 1,
+   "art": "s07_hall_couch",
+   "caption": "Lizaveta Prokofyevna comes home",
+   "caption_ru": "Лизавета Прокофьевна дома"
+  },
+  {
+   "part": "3.X",
+   "after": 1,
+   "art": "s07_three_letters",
+   "caption": "The three letters",
+   "caption_ru": "Три письма"
+  },
+  {
+   "part": "3.X",
+   "after": 24,
+   "art": "s07_night_park_kneeling",
+   "caption": "Night meeting in the park",
+   "caption_ru": "Ночная встреча в парке"
+  },
+  {
+   "part": "4.II",
+   "after": 6,
+   "art": "s07_general_uproar",
+   "caption": "The general's uproar",
+   "caption_ru": "Генеральская ссора"
+  },
+  {
+   "part": "4.IV",
+   "after": 72,
+   "art": "s07_general_porch",
+   "caption": "The general on the porch",
+   "caption_ru": "Генерал на крыльце"
+  },
+  {
+   "part": "4.V",
+   "after": 2,
+   "art": "s08_epanchin_veranda",
+   "caption": "The family waits and worries",
+   "caption_ru": "Семья тревожно ждёт"
+  },
+  {
+   "part": "4.V",
+   "after": 15,
+   "art": "s08_hedgehog",
+   "caption": "Aglaya and the hedgehog",
+   "caption_ru": "Ёж Аглаи"
+  },
+  {
+   "part": "4.VI",
+   "after": 10,
+   "art": "s08_park_dusk",
+   "caption": "The bench at dusk",
+   "caption_ru": "Скамья на закате"
+  },
+  {
+   "part": "4.VII",
+   "after": 45,
+   "art": "s08_chinese_vase",
+   "caption": "The Chinese vase falls",
+   "caption_ru": "Падает китайская ваза"
+  },
+  {
+   "part": "4.VIII",
+   "after": 36,
+   "art": "s08_ippolit_bench",
+   "caption": "Ippolit on the green bench",
+   "caption_ru": "Ипполит на скамье"
+  },
+  {
+   "part": "4.VIII",
+   "after": 66,
+   "art": "s08_two_women",
+   "caption": "Two women face to face",
+   "caption_ru": "Две женщины лицом к лицу"
+  },
+  {
+   "part": "4.IX",
+   "after": 5,
+   "art": "s09_empty_villa",
+   "caption": "The shuttered Epanchin villa",
+   "caption_ru": "Закрытая дача Епанчиных"
+  },
+  {
+   "part": "4.X",
+   "after": 30,
+   "art": "s09_church_crowd",
+   "caption": "The bride runs from the porch",
+   "caption_ru": "Невеста бросается в толпу"
+  },
+  {
+   "part": "4.XI",
+   "after": 1,
+   "art": "s09_rogozhin_door",
+   "caption": "At Rogozhin's shut door",
+   "caption_ru": "У запертой двери Рогожина"
+  },
+  {
+   "part": "4.XI",
+   "after": 76,
+   "art": "s09_curtain_room",
+   "caption": "The night behind the curtain",
+   "caption_ru": "Ночь за занавесом"
+  }
+ ],
+ "art_alt": {
+  "s01_fog_train": "A train comes out of the November fog towards St Petersburg, its headlamp glowing, telegraph poles fading behind it.",
+  "s01_third_class_carriage": "In a third-class carriage the dark Rogozhin in a sheepskin coat sits facing the fair prince in his Swiss cloak, a misty window between them.",
+  "s01_epanchin_house": "General Epanchin's tall house on a wet misty morning; the prince with his bundle walks towards it past a cab.",
+  "s01_anteroom": "In the anteroom the footman talks with the Prince, who sits on a hall chair with his bundle, beside the General's study door.",
+  "s01_study": "General Epanchin at his desk in a book-lined study looks at the prince standing before him; Ganya waits by the wall.",
+  "s01_portrait": "Ganya holds out the photograph of Nastasya Filippovna and the prince bends to look at it, struck by her face.",
+  "s01_swiss_village": "A Swiss mountain village with a waterfall and a church; Marie sits on a stone among the children while the prince stands near.",
+  "s02_epanchin_drawing_room": "In the Epanchins' drawing room the ladies laugh warmly at the young prince who has just told his stories.",
+  "s02_general_tale": "General Ivolgin tells his tall tale in the shabby drawing room while Nina Alexandrovna and Varya listen uneasily.",
+  "s02_nastasya_enters": "Nastasya Filippovna appears in the lit doorway of the Ivolgins' drawing room and everyone freezes, Ganya most of all.",
+  "s02_rogozhin_crowd": "Rogozhin and his rowdy company crowd the hall of the flat, with Nastasya Filippovna laughing among them.",
+  "s02_nastasya_evening": "At Nastasya Filippovna's evening the guests sit in a candle-lit drawing room by the fire as the prince arrives.",
+  "s03_nastasya_speaks": "Tall pale Nastasya Filippovna stands in the middle of the room, her hand raised, while the prince, Ganya and the old gentlemen stare at her.",
+  "s03_rogozhin_enters": "Rogozhin and his noisy crowd of followers burst through a wide doorway into the drawing room while the guests watch.",
+  "s03_banknotes_fire": "Against the blaze of a fireplace, dark figures crowd round while Nastasya Filippovna holds a packet of banknotes over the fire.",
+  "s03_part2_train": "On a grey station platform Prince Myshkin stands in front of a waiting train with steam rising, about to leave Petersburg for Moscow.",
+  "s03_lebedev_villa": "In June sunshine the prince walks up to Lebedev's small wooden villa with open windows, a flower garden and children on the veranda.",
+  "s03_holbein_room": "In Rogozhin's gloomy study, Rogozhin and the prince stand beneath a long dark painting over the door; a book and a garden knife lie on a table.",
+  "s04_holbein_hall": "In Rogozhin's dim hall the prince and Rogozhin stand below a long dark picture of a dead Christ over a door.",
+  "s04_crosses": "Rogozhin bends to kiss his old mother's hand beside the icon lamp while the prince waits, after their exchange of crosses.",
+  "s04_eyes_in_niche": "On a dark stair a pair of eyes and a pale glint of a blade show in a wall niche above the prince.",
+  "s04_lebedev_terrace": "At Lebedev's dacha in Pavlovsk the Epanchin family sits with the prince on a sunny terrace with a samovar.",
+  "s04_poor_knight": "In the evening light Aglaya recites the poem of the Poor Knight on the terrace while the family listens.",
+  "s04_pavlishchev": "The prince explains the matter of the inheritance by lamplight to Burdovsky and the sick Ippolit.",
+  "s05_terrace_tea": "Dusk on Lebedev's terrace: the sick Ippolit sets down a tea cup among the Epanchins and the prince, the samovar and lamp glowing.",
+  "s05_white_horses": "At dusk a smart carriage with two white horses stops beyond the prince's villa; the Epanchins stand on the steps and stare.",
+  "s05_keller_park": "In the golden evening park the broad boxer Keller makes his candid confession to the prince beside a green bench.",
+  "s05_lizaveta_terrace": "At seven in the evening Lizaveta Prokofievna, stout and furious, confronts the prince on his terrace among lilacs.",
+  "s05_part3_dacha": "A bright summer day at the Epanchins' villa in Pavlovsk: a pale house with a veranda, flower beds, and the family on the lawn.",
+  "s05_veranda_evgeny": "Evening on the Epanchin veranda under a hanging lamp: Evgenie Pavlovich holds forth while the family listens and the prince answers.",
+  "s05_vauxhall": "At the Pavlovsk vauxhall at sunset the band plays and a bright group led by a woman in dark dress appears at the steps; the Epanchins sit before it.",
+  "s05_night_bench": "Night in the Pavlovsk park: the prince sits on a bench holding Aglaya's note while a dark figure walks toward him along the path.",
+  "s06_terrace_party": "At night the prince and Rogozhin reach the brightly lit villa terrace, where guests drink champagne around a long table.",
+  "s06_sealed_packet": "Ippolit sits on the sofa with a sealed packet, while the prince, Rogozhin and the others watch and Vera holds a coin.",
+  "s06_meyers_wall": "In a bare room Ippolit sits at the window and looks at the blind brick wall of the neighbouring house, a candle burning.",
+  "s06_dark_corner": "In a dark room Ippolit sits up in bed and stares at a dim figure seated in the corner under a red icon lamp.",
+  "s06_bench_sleep": "At sunrise in the Pavlovsk park the prince sleeps on a green bench, his head drooping, mist over the grass.",
+  "s07_hall_couch": "Lizaveta Prokofyevna collapses on a sofa in the villa hall while her daughters and Prince Myshkin stand before her.",
+  "s07_three_letters": "By a single candle at night the prince sits over three letters spread on a table.",
+  "s07_night_park_kneeling": "At night in the park Nastasya Filippovna kneels before the prince while Rogozhin waits under a lamp.",
+  "s07_part4_morning_street": "A bright summer morning on a Pavlovsk street: Varvara Ardalionovna hurries home past villas and trees.",
+  "s07_general_uproar": "General Ivolgin rages in the family room while Ganya, Nina and Kolya look on and Ippolit smirks by the door.",
+  "s07_general_porch": "On a summer street the old general sinks onto a stranger's porch step while Kolya bends over him.",
+  "s08_epanchin_veranda": "At dusk on the Epanchins' Pavlovsk veranda the family sits anxious round the samovar while Lizaveta Prokofyevna paces and frets.",
+  "s08_hedgehog": "Aglaya, standing firm before the whole family, demands that Prince Myshkin say what he made of her gift, a hedgehog on the table.",
+  "s08_park_dusk": "At sunset in the Pavlovsk park Aglaya and the prince sit close on a green bench and talk about tomorrow's party.",
+  "s08_chinese_vase": "In the Epanchins' drawing room the prince flings out his arm and the great Chinese vase tips over, while the guests stare in horror.",
+  "s08_ippolit_bench": "On a bright morning in the Pavlovsk park Ippolit talks bitterly to the prince on the green bench beneath young trees.",
+  "s08_two_women": "Aglaya and Nastasya Filippovna face each other in the room with hostile gestures, the prince between them and Rogozhin silent at the side.",
+  "s09_empty_villa": "At Pavlovsk in early July the Epanchins' dacha stands shuttered; Prince Myshkin and Evgeny Pavlovich talk on the sunlit road before it.",
+  "s09_church_crowd": "At sunset before the wedding, a crowd waits by Lebedev's dacha; the bride in white runs into the arms of Rogozhin beside the waiting carriage.",
+  "s09_rogozhin_door": "In the grey morning the prince stands before Rogozhin's dark, shut-up house in Petersburg, and rings; the windows are blind.",
+  "s09_curtain_room": "In the grey night two men sit by a candle near a heavy green curtain that hides the alcove; a glimmer of white light edges the silk."
+ },
+ "focus": {
+  "s01_fog_train": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.65,
+    0.52
+   ],
+   [
+    0.3,
+    0.4
+   ]
+  ],
+  "s01_third_class_carriage": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "s01_epanchin_house": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.78,
+    0.9
+   ],
+   [
+    0.18,
+    0.8
+   ]
+  ],
+  "s01_anteroom": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.62,
+    0.7
+   ]
+  ],
+  "s01_study": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.75
+   ]
+  ],
+  "s01_portrait": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "s01_swiss_village": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.85
+   ],
+   [
+    0.75,
+    0.5
+   ]
+  ],
+  "s02_epanchin_drawing_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.65,
+    0.65
+   ]
+  ],
+  "s02_general_tale": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.34,
+    0.6
+   ],
+   [
+    0.7,
+    0.62
+   ]
+  ],
+  "s02_nastasya_enters": [
+   [
+    0.55,
+    0.55
+   ],
+   [
+    0.8,
+    0.6
+   ],
+   [
+    0.45,
+    0.7
+   ]
+  ],
+  "s02_rogozhin_crowd": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.76,
+    0.65
+   ]
+  ],
+  "s02_nastasya_evening": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.88,
+    0.7
+   ]
+  ],
+  "s03_nastasya_speaks": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.49,
+    0.45
+   ],
+   [
+    0.69,
+    0.82
+   ]
+  ],
+  "s03_rogozhin_enters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.45,
+    0.7
+   ],
+   [
+    0.86,
+    0.75
+   ]
+  ],
+  "s03_banknotes_fire": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.6,
+    0.85
+   ]
+  ],
+  "s03_part2_train": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.47,
+    0.82
+   ],
+   [
+    0.3,
+    0.45
+   ]
+  ],
+  "s03_lebedev_villa": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.9
+   ],
+   [
+    0.56,
+    0.72
+   ]
+  ],
+  "s03_holbein_room": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.2
+   ],
+   [
+    0.72,
+    0.68
+   ]
+  ],
+  "s04_holbein_hall": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.25
+   ],
+   [
+    0.35,
+    0.8
+   ]
+  ],
+  "s04_crosses": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.37,
+    0.7
+   ],
+   [
+    0.82,
+    0.4
+   ]
+  ],
+  "s04_eyes_in_niche": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.25,
+    0.45
+   ],
+   [
+    0.32,
+    0.85
+   ]
+  ],
+  "s04_lebedev_terrace": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "s04_poor_knight": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.48,
+    0.45
+   ],
+   [
+    0.8,
+    0.75
+   ]
+  ],
+  "s04_pavlishchev": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.28,
+    0.6
+   ],
+   [
+    0.7,
+    0.62
+   ]
+  ],
+  "s05_terrace_tea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.28,
+    0.72
+   ],
+   [
+    0.72,
+    0.5
+   ]
+  ],
+  "s05_white_horses": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.7,
+    0.8
+   ],
+   [
+    0.15,
+    0.55
+   ]
+  ],
+  "s05_keller_park": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.33,
+    0.6
+   ],
+   [
+    0.58,
+    0.62
+   ]
+  ],
+  "s05_lizaveta_terrace": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.62,
+    0.6
+   ]
+  ],
+  "s05_part3_dacha": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.62,
+    0.85
+   ]
+  ],
+  "s05_veranda_evgeny": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.43,
+    0.75
+   ],
+   [
+    0.62,
+    0.72
+   ]
+  ],
+  "s05_vauxhall": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.4,
+    0.68
+   ],
+   [
+    0.78,
+    0.75
+   ]
+  ],
+  "s05_night_bench": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.33,
+    0.8
+   ],
+   [
+    0.68,
+    0.78
+   ]
+  ],
+  "s06_terrace_party": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.12,
+    0.88
+   ],
+   [
+    0.78,
+    0.72
+   ]
+  ],
+  "s06_sealed_packet": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.75,
+    0.62
+   ],
+   [
+    0.58,
+    0.8
+   ]
+  ],
+  "s06_meyers_wall": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.7,
+    0.5
+   ],
+   [
+    0.2,
+    0.8
+   ]
+  ],
+  "s06_dark_corner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.82,
+    0.55
+   ],
+   [
+    0.27,
+    0.75
+   ]
+  ],
+  "s06_bench_sleep": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.42,
+    0.78
+   ],
+   [
+    0.8,
+    0.2
+   ]
+  ],
+  "s07_hall_couch": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.78,
+    0.7
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "s07_three_letters": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.25,
+    0.6
+   ]
+  ],
+  "s07_night_park_kneeling": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.72,
+    0.7
+   ]
+  ],
+  "s07_part4_morning_street": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.52,
+    0.85
+   ],
+   [
+    0.2,
+    0.55
+   ]
+  ],
+  "s07_general_uproar": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.43,
+    0.6
+   ],
+   [
+    0.85,
+    0.6
+   ]
+  ],
+  "s07_general_porch": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.72,
+    0.7
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "s08_epanchin_veranda": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.62
+   ],
+   [
+    0.62,
+    0.45
+   ]
+  ],
+  "s08_hedgehog": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.78,
+    0.6
+   ],
+   [
+    0.42,
+    0.62
+   ]
+  ],
+  "s08_park_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.44,
+    0.8
+   ],
+   [
+    0.62,
+    0.45
+   ]
+  ],
+  "s08_chinese_vase": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.6
+   ],
+   [
+    0.6,
+    0.7
+   ]
+  ],
+  "s08_ippolit_bench": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.85
+   ],
+   [
+    0.82,
+    0.55
+   ]
+  ],
+  "s08_two_women": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.27,
+    0.58
+   ],
+   [
+    0.74,
+    0.58
+   ]
+  ],
+  "s09_empty_villa": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.28,
+    0.85
+   ],
+   [
+    0.52,
+    0.55
+   ]
+  ],
+  "s09_church_crowd": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.7,
+    0.8
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "s09_rogozhin_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.88
+   ],
+   [
+    0.55,
+    0.7
+   ]
+  ],
+  "s09_curtain_room": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.65,
+    0.5
+   ],
+   [
+    0.42,
+    0.88
+   ]
+  ]
+ },
+ "fx": {
+  "s02_nastasya_enters": "flicker",
+  "s02_rogozhin_crowd": "flicker",
+  "s02_nastasya_evening": "flicker",
+  "s03_nastasya_speaks": "flicker",
+  "s03_rogozhin_enters": "flicker",
+  "s03_banknotes_fire": "flicker",
+  "s03_holbein_room": "flicker",
+  "s04_crosses": "flicker",
+  "s04_pavlishchev": "flicker",
+  "s05_terrace_tea": "flicker",
+  "s05_keller_park": "leaves",
+  "s05_veranda_evgeny": "flicker",
+  "s06_sealed_packet": "flicker",
+  "s06_meyers_wall": "flicker",
+  "s06_dark_corner": "flicker",
+  "s06_bench_sleep": "leaves",
+  "s07_three_letters": "flicker",
+  "s08_hedgehog": "flicker",
+  "s08_ippolit_bench": "leaves",
+  "s09_curtain_room": "flicker"
+ },
+ "glossary": [
+  [
+   "Names and patronymics",
+   "Russians address one another by first name and patronymic (Lev Nikolaevich, Nastasya Filippovna), and by diminutives among intimates (Ganya, Kolya, Varya, Parfen). Martin’s English spellings of the names differ from the modern ones: Muishkin = Myshkin, Rogojin = Rogozhin, Nastasia Philipovna = Nastasya Filippovna, Gania = Ganya, Lebedeff = Lebedev, Evgenie Pavlovitch = Evgeny Pavlovich, Hippolyte = Ippolit."
+  ],
+  [
+   "rouble, kopeck",
+   "the rouble (100 kopecks) was the Russian money; a clerk lived on a few hundred roubles a year, so the hundred thousand that Rogozhin brings for Nastasya Filippovna is an enormous fortune."
+  ],
+  [
+   "verst",
+   "a Russian mile, about 1.07 km (two thirds of an English mile)."
+  ],
+  [
+   "Petersburg and Pavlovsk",
+   "St Petersburg was the capital; Pavlovsk was a fashionable summer resort a short railway journey to the south, with a great park and a concert hall (the “vauxhall”), where much of Parts Two to Four is set. A dacha is a summer house."
+  ],
+  [
+   "Holbein’s “Dead Christ”",
+   "Hans Holbein the Younger’s painting of the dead Christ in the tomb (Basel, 1521–22), which Dostoevsky saw in 1867; Rogozhin has a copy over a door of his house, and it troubles Myshkin and Ippolit."
+  ],
+  [
+   "Ranks and titles",
+   "the Table of Ranks gave every official a numbered rank; General Epanchin is a general of the civil service, Ganya is a junior clerk. “Prince”, “Count” are hereditary titles."
+  ],
+  [
+   "epilepsy (“the falling sickness”)",
+   "Prince Myshkin suffers from epilepsy, which Dostoevsky himself had; his illness sent him to a Swiss clinic, and the novel gives his fits an uncanny moment of bliss before they strike."
+  ],
+  [
+   "The Poor Knight",
+   "Pushkin’s ballad (1829) about a poor knight devoted to a vision of the Virgin, which Aglaya recites in Part Two; the letters A.M.D. on the knight’s shield stand for Ave Mater Dei, and she reads them as N.F.B."
+  ],
+  [
+   "young radicals of the 1860s",
+   "the “sons of the nihilists” who burst into Myshkin’s villa in Part Two are poor young men of the radical generation, who demand money as a right and mock the old order."
+  ]
+ ],
+ "thumb_art": "s01_fog_train",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVEL<br>IN FOUR PARTS",
+ "cover_bg": [
+  "#141a2a",
+  "#0e1220"
+ ],
+ "summary": "Prince Myshkin, a gentle young man back from a Swiss clinic, steps off a train in Petersburg into a world of money, pride and passion: the passionate Rogozhin, the tormented and magnificent Nastasya Filippovna, the proud Aglaya. Dostoevsky’s novel of a “positively good man” among people who cannot bear his goodness.",
+ "site_description": "“Towards the end of November, during a thaw, at nine o’clock one morning, a train on the Warsaw and Petersburg railway was approaching the latter city at full speed.” On that train two young men meet: Rogozhin, a merchant’s son with a fortune and a fever of love, and Prince Lev Myshkin, just returned from a Swiss sanatorium, trusting, shy and uncannily perceptive. In Petersburg and at the summer villas of Pavlovsk he is drawn into the household of General Epanchin and his three daughters, the schemes around the beautiful and wounded Nastasya Filippovna, and a world in which a hundred thousand roubles can be thrown into a fire. Dostoevsky wrote the novel in 1867–1869, while living abroad in poverty, to portray “a positively good and beautiful man”. Complete in four parts and 50 chapters, in Eva Martin’s English translation (1915), with the passages she left out translated by Claude (AI), paragraph by paragraph beside the Russian original, with illustrations.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "The Idiot",
+  "Prince Myshkin",
+  "Nastasya Filippovna",
+  "Rogozhin",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "Saint Petersburg",
+  "public domain",
+  "English translation",
+  "Eva Martin"
+ ],
+ "hashtags": "#Dostoevsky #TheIdiot #classicliterature #russianliterature #publicdomain #novel",
+ "ru": {
+  "title": "Идиот",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "1.I": "Часть первая · Глава I",
+   "1.II": "Часть первая · Глава II",
+   "1.III": "Часть первая · Глава III",
+   "1.IV": "Часть первая · Глава IV",
+   "1.V": "Часть первая · Глава V",
+   "1.VI": "Часть первая · Глава VI",
+   "1.VII": "Часть первая · Глава VII",
+   "1.VIII": "Часть первая · Глава VIII",
+   "1.IX": "Часть первая · Глава IX",
+   "1.X": "Часть первая · Глава X",
+   "1.XI": "Часть первая · Глава XI",
+   "1.XII": "Часть первая · Глава XII",
+   "1.XIII": "Часть первая · Глава XIII",
+   "1.XIV": "Часть первая · Глава XIV",
+   "1.XV": "Часть первая · Глава XV",
+   "1.XVI": "Часть первая · Глава XVI",
+   "2.I": "Часть вторая · Глава I",
+   "2.II": "Часть вторая · Глава II",
+   "2.III": "Часть вторая · Глава III",
+   "2.IV": "Часть вторая · Глава IV",
+   "2.V": "Часть вторая · Глава V",
+   "2.VI": "Часть вторая · Глава VI",
+   "2.VII": "Часть вторая · Глава VII",
+   "2.VIII": "Часть вторая · Глава VIII",
+   "2.IX": "Часть вторая · Глава IX",
+   "2.X": "Часть вторая · Глава X",
+   "2.XI": "Часть вторая · Глава XI",
+   "2.XII": "Часть вторая · Глава XII",
+   "3.I": "Часть третья · Глава I",
+   "3.II": "Часть третья · Глава II",
+   "3.III": "Часть третья · Глава III",
+   "3.IV": "Часть третья · Глава IV",
+   "3.V": "Часть третья · Глава V",
+   "3.VI": "Часть третья · Глава VI",
+   "3.VII": "Часть третья · Глава VII",
+   "3.VIII": "Часть третья · Глава VIII",
+   "3.IX": "Часть третья · Глава IX",
+   "3.X": "Часть третья · Глава X",
+   "4.I": "Часть четвёртая · Глава I",
+   "4.II": "Часть четвёртая · Глава II",
+   "4.III": "Часть четвёртая · Глава III",
+   "4.IV": "Часть четвёртая · Глава IV",
+   "4.V": "Часть четвёртая · Глава V",
+   "4.VI": "Часть четвёртая · Глава VI",
+   "4.VII": "Часть четвёртая · Глава VII",
+   "4.VIII": "Часть четвёртая · Глава VIII",
+   "4.IX": "Часть четвёртая · Глава IX",
+   "4.X": "Часть четвёртая · Глава X",
+   "4.XI": "Часть четвёртая · Глава XI",
+   "4.XII": "Часть четвёртая · Глава XII"
+  },
+  "note": "Роман в четырёх частях, 1868–1869. Полный текст для чтения с английским переводом Евы Мартин (пропуски переведены ИИ Claude) и оригинальными иллюстрациями.",
+  "source_note": "Текст с ru.wikisource.org («Идиот», по Полному собранию сочинений Достоевского в 30 томах), сверен с копией на az.lib.ru: четыре части, 50 глав, без сокращений; убраны только разметка и примечания издателей (переводы французских фраз), исправлены 58 явных ошибок распознавания. Автор нумеровал части и главы, но названий им не давал, поэтому названий здесь нет. Английский перевод Евы Мартин (1915) по изданию Project Gutenberg № 2638; абзацы приведены к русскому тексту, так что каждому английскому абзацу соответствует русский. Перевод свободный и местами короче оригинала: пропущенные переводчицей абзацы, фразы и строфы переведены для этого издания ИИ Claude (компания Anthropic); её сокращения и неточности не исправлялись.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "«В конце ноября, в оттепель, часов в девять утра, поезд Петербургско-Варшавской железной дороги на всех парах подходил к Петербургу». В вагоне третьего класса встречаются двое молодых людей: Рогожин, купеческий сын с наследством и лихорадкой любви, и князь Лев Мышкин, только что вернувшийся из швейцарской лечебницы, доверчивый, застенчивый и необыкновенно проницательный. В Петербурге и на павловских дачах он оказывается среди семьи генерала Епанчина и его трёх дочерей, в круговороте вокруг прекрасной и израненной Настасьи Филипповны, в мире, где сто тысяч рублей бросают в огонь. Достоевский писал роман в 1867–1869 годах живя за границей в нужде, чтобы изобразить «положительно прекрасного человека». Полностью, четыре части, 50 глав; английский перевод Евы Мартин (1915; пропуски переведены ИИ Claude) абзац за абзацем рядом с русским текстом.",
+  "thumb_sub": "РОМАН<br>В ЧЕТЫРЁХ ЧАСТЯХ",
+  "hashtags": "#Достоевский #Идиот #русскаяклассика #общественноедостояние #роман",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Идиот",
+   "князь Мышкин",
+   "Настасья Филипповна",
+   "русская классика",
+   "роман",
+   "читать онлайн",
+   "Петербург"
+  ]
+ }
+}

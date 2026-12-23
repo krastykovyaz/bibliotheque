@@ -1,0 +1,247 @@
+[
+ {
+  "name": "s01_khor_homestead",
+  "part": "I",
+  "para": 1,
+  "alt": "Two hunters and a dog cross a sunny forest clearing toward Khor's lone homestead of log huts joined by fences, a young man smiling at the porch.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.85
+   ],
+   [
+    0.62,
+    0.7
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "s01_khor_kalinitch_song",
+  "part": "I",
+  "para": 61,
+  "alt": "In the lamplit hut Kalinitch plays the balalaika and sings while Khor, cheek on his hand and eyes shut, joins in sadly; Fedya laughs at the door.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.62
+   ],
+   [
+    0.7,
+    0.6
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "Khor and Kalinitch sing",
+   "caption_ru": "Хорь и Калиныч поют"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s02_tyaga_dusk",
+  "part": "II",
+  "para": 1,
+  "alt": "At sunset on the edge of a birch grove the sportsman and Yermolai stand with guns ready, a woodcock flying across the glowing sky.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.75
+   ],
+   [
+    0.55,
+    0.35
+   ]
+  ],
+  "fx": null,
+  "art_part": true,
+  "fig": null
+ },
+ {
+  "name": "s02_mill_night_fire",
+  "part": "II",
+  "para": 16,
+  "alt": "Night at the mill pond: Yermolai tosses fir twigs on the fire while the miller's wife sits on a tub; the sportsman sleeps on the hay in the shed.",
+  "focus": [
+   [
+    0.4,
+    0.8
+   ],
+   [
+    0.25,
+    0.85
+   ],
+   [
+    0.7,
+    0.4
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "By the fire at the mill",
+   "caption_ru": "У костра возле мельницы"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s03_august_heat",
+  "part": "III",
+  "para": 1,
+  "alt": "A burning August noon: the sportsman rests in the bush shade with his gun leaning near, his dog lying with its tongue out, the oat fields shimmering.",
+  "focus": [
+   [
+    0.55,
+    0.65
+   ],
+   [
+    0.6,
+    0.85
+   ],
+   [
+    0.3,
+    0.45
+   ]
+  ],
+  "fx": null,
+  "art_part": true,
+  "fig": null
+ },
+ {
+  "name": "s03_riverbank_fishers",
+  "part": "III",
+  "para": 29,
+  "alt": "In the shade of a bush on a sultry day old Tuman and thin Stepushka fish beside the sportsman; across the river a yellow oat field, a horse knee-deep, and Vlas far off.",
+  "focus": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.3,
+    0.8
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "Fishing in the August heat",
+   "caption_ru": "Рыбалка в августовский зной"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s04_inn_room",
+  "part": "IV",
+  "para": 1,
+  "alt": "Autumn evening in a town inn: the feverish sportsman sits in bed under a red blanket; the thin little district doctor takes snuff by a candle and tea.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "fx": "flicker",
+  "art_part": true,
+  "fig": null
+ },
+ {
+  "name": "s04_sickroom_night",
+  "part": "IV",
+  "para": 7,
+  "alt": "By night in a dim room the doctor sits by the bed where the sick girl lies, taking her wrist; her mother stands in the shadows near a candle and the icon lamp.",
+  "focus": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.88,
+    0.7
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "A night at the sick girl's bed",
+   "caption_ru": "Ночь у постели больной"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s05_linden_garden",
+  "part": "V",
+  "para": 1,
+  "alt": "An old overgrown garden of golden lindens in autumn, a half-ruined outbuilding and a manor roof among them; the sportsman, Yermolai and the dog; a woodcock rises.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.6,
+    0.85
+   ],
+   [
+    0.42,
+    0.78
+   ]
+  ],
+  "fx": "leaves",
+  "art_part": true,
+  "fig": null
+ },
+ {
+  "name": "s05_fyodor_dance",
+  "part": "V",
+  "para": 22,
+  "alt": "In Radilov's lamplit drawing room old Fyodor Mikheich dances with his fiddle held at the chest; Radilov sits watching and the frail old mother nods on the sofa.",
+  "focus": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.58,
+    0.7
+   ],
+   [
+    0.82,
+    0.7
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "Fyodor Mikheich dances",
+   "caption_ru": "Пляска Федора Михеича"
+  },
+  "art_part": false
+ }
+]

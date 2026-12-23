@@ -1,0 +1,3141 @@
+{
+ "note": "Differences between Eva Martin's English and Dostoevsky's Russian found by 16 second readers (one per chunk of 3-4 chapters). ru_index is the 0-based Russian paragraph of the chapter. Not exhaustive: notable omissions, compressions, additions and mistranslations only. Later: the paragraphs and sentences Martin left out were translated by Claude and added to translation_en.json (see gaps_filled.json); this file describes Martin's own text.",
+ "differences": [
+  {
+   "chapter": "1.I",
+   "ru_index": 22,
+   "kind": "compressed",
+   "ru": "голландскими арабчиками",
+   "en": "friedrichs d'or and louis d'or",
+   "note": "Dutch ducats dropped; napoleondors changed to louis d'or"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 24,
+   "kind": "omitted",
+   "ru": "Другой доселе в Крыму",
+   "en": "(none)",
+   "note": "cousin-in-the-Crimea detail and 'два двоюродные брата' left out"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 26,
+   "kind": "mistranslated",
+   "ru": "генерала же Епанчина знаем-с",
+   "en": "Mrs. Epanchin—oh yes! a most eminent person",
+   "note": "the clerk knows the General, Martin turns it into his wife"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 26,
+   "kind": "compressed",
+   "ru": "с ободранными локтями... по семнадцати рублей в месяц",
+   "en": "about a hundred pounds a year",
+   "note": "salary changed; 'Я видал ученых, литераторов...' and 'наука соблазнительная' omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 31,
+   "kind": "omitted",
+   "ru": "Хе-хе-хе! Последняя в своем роде!... каламбур",
+   "en": "(none)",
+   "note": "the clerk's laugh at Myshkin's accidental pun (RU 31-34) is entirely missing"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 47,
+   "kind": "omitted",
+   "ru": "я тебе ни копейки не дам... И буду, и буду ходить",
+   "en": "(none)",
+   "note": "the short exchange with the clerk (RU 47-50) is omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 53,
+   "kind": "compressed",
+   "ru": "Четьи-Минеи... Монашенка не монашенка",
+   "en": "she's too old",
+   "note": "aunt's description, Konev's full name and some detail omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 62,
+   "kind": "omitted",
+   "ru": "чрез которую ваш родитель вам внушить пожелал калиновым посохом",
+   "en": "(none)",
+   "note": "the viburnum-stick joke is lost; Barashkova's 'княжна' compressed"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 64,
+   "kind": "omitted",
+   "ru": "и Арманс, и Коралию, и княгиню Пацкую",
+   "en": "several people",
+   "note": "the three names are dropped; 'два месяца' becomes 'a month or two'"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 66,
+   "kind": "mistranslated",
+   "ru": "в Большом али во французском театре",
+   "en": "at the opera at the French theatre",
+   "note": "two theatres (Bolshoi or French) become one"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 67,
+   "kind": "mistranslated",
+   "ru": "по пяти тысяч каждый",
+   "en": "worth nearly five thousand roubles each",
+   "note": "amount altered; 'третьягодняшней бекеше' becomes 'old coat'; 'на постных щах' omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 70,
+   "kind": "compressed",
+   "ru": "двадцать рублей... святцами зачитывать... собаки обгрызли",
+   "en": "twenty-five roubles... lectured me",
+   "note": "sum changed (20 to 25); mother's blessing and dogs gnawing him omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 83,
+   "kind": "omitted",
+   "ru": "совсем ты, князь, выходишь юродивый, и таких как ты бог любит",
+   "en": "(none)",
+   "note": "Rogozhin's 'holy fool' remark and the clerk's echo (RU 83-84) omitted"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "Иван Федорович Епанчин",
+   "en": "Fedor Ivanovitch Epanchin",
+   "note": "name and patronymic swapped (also 'из солдатских детей' became 'risen from the ranks')"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "пятидесяти шести лет",
+   "en": "about fifty-five years of age",
+   "note": "age changed"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Но всё было впереди... «без лести преданным»... «тузового»",
+   "en": "(none)",
+   "note": "several sentences about his pretended devotion and future prospects dropped; 'тузового' society reduced to 'very varied'"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 1,
+   "kind": "omitted",
+   "ru": "Некто из тогдашних влиятельных лиц... отворил калитку молодому офицеру",
+   "en": "(none)",
+   "note": "the patron who helped the young officer's marriage is left out"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 36,
+   "kind": "omitted",
+   "ru": "возбуждал в нем решительное и грубое негодование",
+   "en": "(none)",
+   "note": "the servant's contradictory indignation is omitted"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 66,
+   "kind": "compressed",
+   "ru": "с маленькою наполеоновскою бородкой",
+   "en": "a small beard",
+   "note": "'Napoleonic' lost"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 31,
+   "kind": "compressed",
+   "ru": "в кантоне Валлийском, лечит по своей методе холодною водой, гимнастикой",
+   "en": "Schneider's establishment",
+   "note": "Schneider's cure, canton and methods omitted; 'two years' of extra treatment turned into 'supported at his own expense'"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 80,
+   "kind": "compressed",
+   "ru": "(генерал значительно поднял брови)... всего только несколько часов",
+   "en": "(none)",
+   "note": "gesture and 'only a few hours left' omitted"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 86,
+   "kind": "compressed",
+   "ru": "шрифт площадной... военно-писарский... бисер, жемчуг",
+   "en": "script of the Russian War Office",
+   "note": "lengthy calligraphy lecture shortened; several remarks lost, 'военно-писарский' reworded"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 89,
+   "kind": "compressed",
+   "ru": "но с которым я... прекратил сношения, что не мешает мне... уважать его",
+   "en": "no longer acquainted",
+   "note": "'still respect him' lost; other asides dropped"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 100,
+   "kind": "added",
+   "ru": "(no equivalent)",
+   "en": "our hero",
+   "note": "Martin's narrator addition"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 5,
+   "kind": "mistranslated",
+   "ru": "шести и семи лет",
+   "en": "of seven and eight years",
+   "note": "daughters' ages changed"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 5,
+   "kind": "added",
+   "ru": "помер в горячке",
+   "en": "died shortly after in the town hospital",
+   "note": "hospital added; fever dropped"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 5,
+   "kind": "compressed",
+   "ru": "староста, верхом, с обожженною щекой ... «вотчина сгорела»",
+   "en": "the chief peasant ... followed him shortly after",
+   "note": "burnt cheek/beard and the steward's words lost"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 12,
+   "kind": "omitted",
+   "ru": "неопределенный мрак, полное неверие в обновление жизни ... романтизм",
+   "en": "(none)",
+   "note": "Totski's speech about her gloom and romanticism omitted"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 12,
+   "kind": "added",
+   "ru": "снисходительно",
+   "en": "being often lonely, and rather tired of her present life",
+   "note": "explanation added"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 13,
+   "kind": "compressed",
+   "ru": "Нина Александровна ... Варвара Ардалионовна",
+   "en": "his mother and sister",
+   "note": "names dropped"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 6,
+   "kind": "omitted",
+   "ru": "Про-эк-за-ме-но-вать?",
+   "en": "(none)",
+   "note": "Mrs Epanchin's astonished echo omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 8,
+   "kind": "omitted",
+   "ru": "Ввести к нам? Из Швейцарии?!",
+   "en": "(none)",
+   "note": "line omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 9,
+   "kind": "compressed",
+   "ru": "Швейцария тут не помешает ... не знает, где главу приклонить",
+   "en": "he is a sort of relation, remember",
+   "note": "Switzerland remark and 'nowhere to lay his head' dropped"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 14,
+   "kind": "omitted",
+   "ru": "Аделаида, смешливая, не выдержала и рассмеялась",
+   "en": "(none)",
+   "note": "narration omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 30,
+   "kind": "mistranslated",
+   "ru": "ездил в Орду",
+   "en": "He went to Oreol",
+   "note": "the Horde mistaken for a place name; 'religious world' added"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 52,
+   "kind": "mistranslated",
+   "ru": "Больше двух или трех идей последовательно я не мог связать",
+   "en": "This would continue for three or four days",
+   "note": "idea limit replaced by invented duration"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 56,
+   "kind": "mistranslated",
+   "ru": "Я осла видела — сказала Аделаида",
+   "en": "said Aglaya",
+   "note": "speakers of the two donkey lines swapped"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 60,
+   "kind": "mistranslated",
+   "ru": "А вы добрый, князь?",
+   "en": "Are you a patient man",
+   "note": "'kind' rendered as 'patient'"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 75,
+   "kind": "added",
+   "ru": "сюжета для картины два года найти не могу",
+   "en": "I've done all I know.",
+   "note": "extra sentence not in Russian"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 76,
+   "kind": "mistranslated",
+   "ru": "Восток и Юг давно описан",
+   "en": "The North and South I know by heart",
+   "note": "East and South became North and South; line changed"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 85,
+   "kind": "omitted",
+   "ru": "Ложился спать я очень довольный, а вставал еще счастливее",
+   "en": "(none)",
+   "note": "sentence omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 87,
+   "kind": "compressed",
+   "ru": "такой большой город мне всё мечтался, как Неаполь, в нем всё дворцы, шум, гром, жизнь",
+   "en": "perhaps some great city where life should be grander and richer",
+   "note": "Naples and the noise/palaces lost"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 91,
+   "kind": "compressed",
+   "ru": "Евлампии Николавны ... город Неаполь продали, и, кажется, с барышом",
+   "en": "an old woman we know, who is rich",
+   "note": "name, widow/clerk detail and Naples jibe lost"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 92,
+   "kind": "omitted",
+   "ru": "Он умирал двадцати семи лет, здоровый и сильный",
+   "en": "(none)",
+   "note": "his age and health omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 92,
+   "kind": "compressed",
+   "ru": "Жизнь его в тюрьме была очень грустная ... но уж конечно не копеечная",
+   "en": "His life in prison was sad enough",
+   "note": "'not a kopeck life' retort to Aglaya lost"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 101,
+   "kind": "mistranslated",
+   "ru": "А всё-таки, как-то не верится…",
+   "en": "And yet, why shouldn't one do it?",
+   "note": "'somehow I can't believe it' turned into a question"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 134,
+   "kind": "omitted",
+   "ru": "Это странно, — заметила генеральша.",
+   "en": "(none)",
+   "note": "Mrs Epanchin's remark omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 141,
+   "kind": "omitted",
+   "ru": "потом туалет (вы знаете, что такое туалет преступника?)",
+   "en": "Then he is dressed",
+   "note": "question about the criminal's toilette dropped"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 141,
+   "kind": "mistranslated",
+   "ru": "десять тысяч лиц, десять тысяч глаз",
+   "en": "ten thousand faces, twenty thousand eyes",
+   "note": "number of eyes changed"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "Один проезжий французский комми",
+   "en": "a commercial traveller",
+   "note": "'French' dropped"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "Я был такой большой, я всегда такой мешковатый",
+   "en": "I was such a sickly, awkward kind of a fellow",
+   "note": "'big' became 'sickly'"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Я слыхал даже, что ее хотели присудить к наказанию",
+   "en": "(none)",
+   "note": "sentence omitted"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Мари чуть с ума не сошла от такого внезапного счастия ... Мари мне кланяется",
+   "en": "(none)",
+   "note": "passage on Marie's joy and the children's messages omitted"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "compressed",
+   "ru": "их было человек сорок слишком школьников",
+   "en": "The children used to pelt her with mud",
+   "note": "number of tormentors lost"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "compressed",
+   "ru": "у одной, почти прямой, отвесной скалы был выступ",
+   "en": "She used to sit on a stone near",
+   "note": "cliff ledge scene reduced"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "В последний год я даже почти помирился с Тибо и с пастором",
+   "en": "(none)",
+   "note": "reconciliation omitted; 157 garbled"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "«Léon s’en va, Léon s’en va pour toujours!»",
+   "en": "(none)",
+   "note": "children's French farewell lost"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Вся судьба моя пошла на них.",
+   "en": "(none)",
+   "note": "sentence omitted"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 1,
+   "kind": "omitted",
+   "ru": "с оговоркой, что приходить будет только изредка",
+   "en": "",
+   "note": "the prince's reservation about visiting only rarely is left out"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 23,
+   "kind": "omitted",
+   "ru": "— Ты думаешь, он вывертывался? — спросила Аделаида.",
+   "en": "",
+   "note": "Adelaida's question not translated"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 24,
+   "kind": "omitted",
+   "ru": "— Мне кажется, он не так простоват.",
+   "en": "",
+   "note": "Aglaya's remark not translated"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 67,
+   "kind": "compressed",
+   "ru": "А что князь слушает, так мы друзья... Бог ищет людей, хороших",
+   "en": "The heart is the great thing, and the rest is all rubbish",
+   "note": "friends with the prince, God seeks good people, not capricious ones, all dropped"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 77,
+   "kind": "omitted",
+   "ru": "Это хорошо по некоторому расчету",
+   "en": "Twenty-seventh; very well.",
+   "note": "the hint at a calculation is lost"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 101,
+   "kind": "other",
+   "ru": "Г. И.",
+   "en": "G.L.",
+   "note": "signature Gavrila Ivolgin printed as G.L."
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 155,
+   "kind": "omitted",
+   "ru": "Еще немного, и он, может быть, стал бы плеваться",
+   "en": "",
+   "note": "Gania nearly spitting with rage is left out"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 21,
+   "kind": "other",
+   "ru": "Chère Babette, со мной можно обращаться и понежнее",
+   "en": "Oho! ... you can be nicer than that to me",
+   "note": "French nickname Chère Babette lost"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 23,
+   "kind": "omitted",
+   "ru": "— Пойдемте, решительный характер!",
+   "en": "",
+   "note": "Kolia's retort is not translated"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 25,
+   "kind": "mistranslated",
+   "ru": "Ганя ... пошептал ему что-то на ухо",
+   "en": "Colia whispered something in his ear and went out",
+   "note": "it is Gania who whispers to Kolia, Martin reverses the roles"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 29,
+   "kind": "mistranslated",
+   "ru": "Одним словом, я вас прошу.",
+   "en": "However, I forgive you.",
+   "note": "Gania asks again for silence, he does not forgive"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 94,
+   "kind": "mistranslated",
+   "ru": "ровно через полгода",
+   "en": "exactly three months later",
+   "note": "half a year became three months"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 101,
+   "kind": "other",
+   "ru": "«и несмотря ни на какие справки»",
+   "en": "Son of my old friend—",
+   "note": "general's muttered words in the corridor replaced"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 135,
+   "kind": "omitted",
+   "ru": "Прогнать тебя надо.",
+   "en": "",
+   "note": "Nastasia's first insult is dropped"
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": 20,
+   "kind": "omitted",
+   "ru": "Фердыщенко, вы-то как здесь, в такой час? Я думала... хоть вас не застану",
+   "en": "",
+   "note": "remark to Ferdishenko left out"
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": 37,
+   "kind": "compressed",
+   "ru": "Самолюбивый и тщеславный до мнительности, до ипохондрии...",
+   "en": "Vain and ambitious almost to morbidness ... was seeking feverishly",
+   "note": "long portrait of Gania's state of mind cut to a few sentences"
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": 56,
+   "kind": "other",
+   "ru": "князь Лев Николаевич Мышкин ... Атос, Портос и Арамис",
+   "en": "Prince Nicolai Ivanovitch Muishkin ... three inseparables",
+   "note": "name changed and the Three Musketeers comparison lost (also the later Портос Епанчин)"
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": 69,
+   "kind": "omitted",
+   "ru": "— Браво, папаша! — восторженно вскричал Коля",
+   "en": "",
+   "note": "Kolia's applause not translated"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 12,
+   "kind": "omitted",
+   "ru": "Господин с кулаками ... начал что-то ворчать.",
+   "en": "",
+   "note": "not translated"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 16,
+   "kind": "omitted",
+   "ru": "ты меня затащил, а Книф передергивал",
+   "en": "",
+   "note": "dropped; also на Васильевский becomes to the other end of the town"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 29,
+   "kind": "other",
+   "ru": "Ванька Птицын и Бискуп",
+   "en": "Ptitsin and another",
+   "note": "the name Biskup is dropped"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 7,
+   "kind": "other",
+   "ru": "драма Маскарад",
+   "en": "Lermontoff’s Bal Masque",
+   "note": "title of Lermontov's Masquerade changed to French"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 44,
+   "kind": "omitted",
+   "ru": "Ганя сильно пошевелился в сторону князя",
+   "en": "",
+   "note": "narration line omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 45,
+   "kind": "compressed",
+   "ru": "да и с чего бы я стал всю эту обузу принимать?",
+   "en": "Of course, you don’t know all",
+   "note": "Gania's retort merged into one line with RU 47 (115 is the prince's RU 46)"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 50,
+   "kind": "omitted",
+   "ru": "И с вами.",
+   "en": "",
+   "note": "prince's remark omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 51,
+   "kind": "compressed",
+   "ru": "Точно чином обойденный чиновник! ... либерально-прогрессивные вещи",
+   "en": "I’m not going to pretend anything",
+   "note": "Gania's long speech on Nastasia's vanity and the 'liberal' swindler reduced to two sentences"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 52,
+   "kind": "omitted",
+   "ru": "Неужели вы ее любили до этого?",
+   "en": "",
+   "note": "prince's question omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 53,
+   "kind": "omitted",
+   "ru": "Любил вначале ... Есть женщины, которые годятся только в любовницы",
+   "en": "",
+   "note": "Gania's 'loved her at first', 'only fit to be mistresses' omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 55,
+   "kind": "mistranslated",
+   "ru": "за валета бубнового считать",
+   "en": "make a sort of slave of me",
+   "note": "'knave of diamonds' (convict badge) lost; 'Кого люблю, того и бью' and 'чрезвычайно русская женщина' omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 60,
+   "kind": "compressed",
+   "ru": "Чуть только изменились обстоятельства ... точно порох сгорел",
+   "en": "he was a good deal worse than an innocent liar now",
+   "note": "reflection on how old respectable men decay is dropped"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 66,
+   "kind": "omitted",
+   "ru": "Смотрите же, не выдавайте.",
+   "en": "",
+   "note": "Gania's 'don't give me away' omitted; also 'У нас мало выдерживающих людей' omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 66,
+   "kind": "other",
+   "ru": "Rira bien qui rira le dernier!",
+   "en": "He laughs most, who laughs last.",
+   "note": "French proverb translated, French lost"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 72,
+   "kind": "omitted",
+   "ru": "А заметили вы, что она сама ужасно неловка ... любят властвовать",
+   "en": "",
+   "note": "Gania's observation that Nastasia is awkward and loves to dominate omitted"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 4,
+   "kind": "mistranslated",
+   "ru": "я, наконец, прекратил сам, потому что не хочу поощрять неприличный союз",
+   "en": "I only pretended I had not",
+   "note": "general's boast changed; 'камелия' reduced to 'shameless woman'"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 10,
+   "kind": "added",
+   "ru": "",
+   "en": "Tableau!",
+   "note": "Martin's additions at the end of the speech (also 'No bad thing, eh?...')"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 55,
+   "kind": "other",
+   "ru": "pour passer le temps",
+   "en": "",
+   "note": "French phrase dropped"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 57,
+   "kind": "added",
+   "ru": "Это все говорят и везде пишут. Обличают.",
+   "en": "Everything is exposed to the public gaze, veils are thrown back",
+   "note": "Martin expands into a passage on 'orgy of scandalous revelations' not in Russian"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 57,
+   "kind": "mistranslated",
+   "ru": "капитанша-то, деньги от генерала получает",
+   "en": "the general keeps his mother",
+   "note": "captain's widow receives money from the general and lends it back at interest; Martin garbles"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 66,
+   "kind": "added",
+   "ru": "",
+   "en": "although I do not understand why you are here",
+   "note": "Colia's 'because I share all your convictions' turned into a non-sequitur"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "Аглая Епанчина",
+   "en": "Aglaya Ivanovna",
+   "note": "patronymic changed"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 1,
+   "kind": "compressed",
+   "ru": "батистового белья ... варварская смесь двух вкусов",
+   "en": "",
+   "note": "long analysis of Totski's failed education of Nastasia reduced to a few sentences"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 3,
+   "kind": "other",
+   "ru": "чрезвычайно красивая ... молодая дама",
+   "en": "a very pretty, well-dressed German lady",
+   "note": "'German' is added"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 3,
+   "kind": "compressed",
+   "ru": "Киндер, Трепалов, Бискуп",
+   "en": "there were several others engaged in beating up the money",
+   "note": "names of the moneylenders omitted; Ferdishenko's jester role also dropped"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 12,
+   "kind": "mistranslated",
+   "ru": "лягаю",
+   "en": "I return the injury sevenfold",
+   "note": "'kick' replaced by a biblical phrase"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 38,
+   "kind": "omitted",
+   "ru": "Да не кричите, Фердыщенко",
+   "en": "",
+   "note": "Ptitsin's remark omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 40,
+   "kind": "omitted",
+   "ru": "она спросила себе мантилью ... прибавить еще дров",
+   "en": "",
+   "note": "mantilla and fire omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 49,
+   "kind": "compressed",
+   "ru": "такое, что однажды только и происходило на свете, да и то не удалось",
+   "en": "a new and most delightful game",
+   "note": "'happened only once and failed' omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 57,
+   "kind": "omitted",
+   "ru": "Вещь совершенно невозможная и нелепая",
+   "en": "",
+   "note": "Ptitsin's objection omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 59,
+   "kind": "omitted",
+   "ru": "вышло скверно, всяк, действительно, кое-что рассказал",
+   "en": "",
+   "note": "Ferdishenko's account of the earlier game omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 62,
+   "kind": "compressed",
+   "ru": "Иные даже уверены были, что у ней тут какой-нибудь особый расчет",
+   "en": "",
+   "note": "some narration omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 77,
+   "kind": "omitted",
+   "ru": "Вы меня убеждаете и в том, господин Фердыщенко",
+   "en": "",
+   "note": "Totski's retort omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 4,
+   "kind": "omitted",
+   "ru": "А вы сами, князь, ничего не украли?",
+   "en": "",
+   "note": "question to the prince omitted (also RU 5, general, and RU 6, Darya)"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 8,
+   "kind": "other",
+   "ru": "Марью Семеновну ... Марьи Ивановны",
+   "en": "Maria Ivanovna",
+   "note": "Russian text itself is inconsistent; Martin uses one name"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 25,
+   "kind": "omitted",
+   "ru": "осмелился заметить всё еще несколько смущенный Фердыщенко",
+   "en": "",
+   "note": "Ferdishenko's sarcastic remark omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 27,
+   "kind": "compressed",
+   "ru": "горбатая и злая ... укусила за палец",
+   "en": "",
+   "note": "several details of the widow and of the general's reflections are shortened"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 27,
+   "kind": "compressed",
+   "ru": "завел, лет пятнадцать назад, двух ... старушонок ... завещав капитал",
+   "en": "put a couple of old women into an almshouse",
+   "note": "plan to endow it by will omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 31,
+   "kind": "compressed",
+   "ru": "немного лыс ... со вставными зубами",
+   "en": "",
+   "note": "description of Totski cut down"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 32,
+   "kind": "omitted",
+   "ru": "Все мужья таковы с сотворения… законного брака!",
+   "en": "",
+   "note": "Totski's cynical remark omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 32,
+   "kind": "mistranslated",
+   "ru": "на Кавказ отпросился ... в Крыму убит",
+   "en": "he went off to the Crimea, and there he was shot",
+   "note": "the Caucasus is lost"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 34,
+   "kind": "omitted",
+   "ru": "Надули Фердыщенка!",
+   "en": "",
+   "note": "Ferdishenko's outcry and Darya's retort (RU 35) omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 57,
+   "kind": "mistranslated",
+   "ru": "Половина двенадцатого",
+   "en": "half-past twelve",
+   "note": "time wrong, 11:30"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 5,
+   "kind": "mistranslated",
+   "ru": "Один лишь генерал Епанчин... обидеться",
+   "en": "General Epanchin alone determined to depart... as though he had condescended",
+   "note": "garbled: Russian says he cannot leave out of duty/rank-pride issues, Martin invents decision to depart and misreads the sentence"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 5,
+   "kind": "compressed",
+   "ru": "старичек-учитель... Афанасий Иванович... решился досидеть до конца",
+   "en": "The old professor did not in the least understand",
+   "note": "long analysis of each guest cut down; Gania's 'позорный столб' reduced to 'chained to a pillory'"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 12,
+   "kind": "compressed",
+   "ru": "слогом Марлинского... чистейшим западником",
+   "en": "(not rendered)",
+   "note": "Marlinsky's style, 'Westernizer' joke and rival-boxer details cut; text shortened"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 13,
+   "kind": "other",
+   "ru": "Киндерами и Бискупами",
+   "en": "(not rendered)",
+   "note": "names of the money-lenders Kinder and Biskup dropped"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 14,
+   "kind": "compressed",
+   "ru": "Один только Лебедев... свода законов",
+   "en": "Lebedeff... Civil Code",
+   "note": "shortened; minor details of their fear omitted"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 15,
+   "kind": "mistranslated",
+   "ru": "Биржевые Ведомости; вершка три... вершка четыре",
+   "en": "old newspaper; six or seven inches... eight or nine",
+   "note": "newspaper title lost; vershok sizes converted too large"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 28,
+   "kind": "omitted",
+   "ru": "Сам ребенок, а уж лезет в ростовщики!",
+   "en": "(not rendered)",
+   "note": "omits the 'child turned usurer' sentence"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 30,
+   "kind": "mistranslated",
+   "ru": "мой табельный день, мой высокосный день",
+   "en": "it's my birthday!",
+   "note": "'gala day / leap day' rendered as 'birthday'"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 32,
+   "kind": "compressed",
+   "ru": "А веришь, иль нет, я, года четыре тому назад",
+   "en": "I had some thoughts of marrying Totski, four years ago",
+   "note": "long monologue cut by about a third; 'Меня и Фердыщенко не возьмет' kept"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 2,
+   "kind": "omitted",
+   "ru": "Все опять разинули рты.",
+   "en": "(none)",
+   "note": "sentence omitted"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 5,
+   "kind": "other",
+   "ru": "Ай да последний в роде князь Мышкин! — завопил Фердыщенко",
+   "en": "Hurrah for the last of the Muishkins!",
+   "note": "Ferdishenko's cry merged with Lebedeff's 'Hurrah', speaker lost"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 9,
+   "kind": "omitted",
+   "ru": "Да и с богом, матушка, пора!",
+   "en": "(not rendered)",
+   "note": "Daria Alexeyevna's line omitted"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 11,
+   "kind": "omitted",
+   "ru": "а цыганок из таборов берут",
+   "en": "(not rendered)",
+   "note": "whispered remarks of the crowd about princes marrying gypsy girls cut"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 39,
+   "kind": "other",
+   "ru": "Это Содом, Содом!",
+   "en": "This is too horrible",
+   "note": "'Sodom' lost"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 40,
+   "kind": "omitted",
+   "ru": "Неужели! — простонал князь, ломая руки.",
+   "en": "(not rendered)",
+   "note": "prince's exclamation omitted"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 43,
+   "kind": "omitted",
+   "ru": "Припасай вина, я пить буду. А музыка будет?",
+   "en": "(not rendered)",
+   "note": "Nastasia's question about music omitted"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 2,
+   "kind": "mistranslated",
+   "ru": "канканерке в Шато-де-Флёр; сжег... на семьсот тысяч билетов лотерейного займа",
+   "en": "French ballet dancer; burned seventy thousand roubles",
+   "note": "cancan dancer at Château des Fleurs becomes ballet dancer; 700,000 in lottery bonds becomes 70,000 roubles"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 7,
+   "kind": "compressed",
+   "ru": "«старуха Белоконская»... от часу до двух",
+   "en": "(not rendered)",
+   "note": "details of the princess's letter and Varvara/Ptitsin knowing more are dropped"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 11,
+   "kind": "added",
+   "ru": "Варвара Ардалионовна, впрочем, все-таки навещала девиц",
+   "en": "Varia, however, informed the girls of what had happened",
+   "note": "Martin adds that Varia brought the news from Ptitsin; also 'confirmatory news from the princess' not in Russian"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 16,
+   "kind": "compressed",
+   "ru": "ценой тысячи на две; дом Тарасова",
+   "en": "(not rendered)",
+   "note": "debt amount and prison house name dropped; Ferdishenko's fate shortened"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 18,
+   "kind": "compressed",
+   "ru": "второй раз... чижиков",
+   "en": "One day... woman question",
+   "note": "two quarrels merged into one; the siskin quarrel omitted"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 42,
+   "kind": "mistranslated",
+   "ru": "место в двадцать пять рублей",
+   "en": "twenty-four roubles a month",
+   "note": "number changed"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 42,
+   "kind": "added",
+   "ru": "Я курса не кончил",
+   "en": "I am at the University",
+   "note": "'university' added"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 57,
+   "kind": "other",
+   "ru": "«ma cousine»",
+   "en": "'Ma chère cousine'",
+   "note": "French phrase altered"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 59,
+   "kind": "other",
+   "ru": "Encore un moment, monsieur le bourreau",
+   "en": "Wait a moment! wait a moment, monsieur!",
+   "note": "French exclamation not kept; 'Ты знаешь ли, что значит слово мизер?' also cut"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 78,
+   "kind": "other",
+   "ru": "в гостинице «Весы»",
+   "en": "the hotel close by",
+   "note": "hotel name lost"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 87,
+   "kind": "mistranslated",
+   "ru": "борзою сукой",
+   "en": "a bloodhound",
+   "note": "borzoi bitch rendered as bloodhound"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 113,
+   "kind": "mistranslated",
+   "ru": "конь бледный",
+   "en": "white horse",
+   "note": "'pale horse' of the Apocalypse becomes 'white'"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 125,
+   "kind": "compressed",
+   "ru": "и бонтонно, и музыкально",
+   "en": "good music",
+   "note": "list of virtues of Pavlovsk shortened"
+  },
+  {
+   "chapter": "2.III",
+   "ru_index": 36,
+   "kind": "omitted",
+   "ru": "Этот дом еще дедушка строил... скопцы Хлудяковы",
+   "en": "“Really!” said Rogojin vaguely",
+   "note": "grandfather built the house, Khludyakov skoptsy lodgers: not translated"
+  },
+  {
+   "chapter": "2.III",
+   "ru_index": 37,
+   "kind": "omitted",
+   "ru": "Мрак-то какой. Мрачно ты сидишь",
+   "en": "",
+   "note": "prince's remark about the gloom omitted"
+  },
+  {
+   "chapter": "2.III",
+   "ru_index": 42,
+   "kind": "omitted",
+   "ru": "Скопцов тоже уважал очень",
+   "en": "he really preferred the old religion",
+   "note": "father's respect for the skoptsy omitted"
+  },
+  {
+   "chapter": "2.III",
+   "ru_index": 61,
+   "kind": "compressed",
+   "ru": "С Келлером, вот с этим офицером, что боксом дрался",
+   "en": "Her affair with Keller was simply to make a laughing-stock of me",
+   "note": "boxing officer detail lost"
+  },
+  {
+   "chapter": "2.III",
+   "ru_index": 64,
+   "kind": "omitted",
+   "ru": "А о том, когда венчаться, и заикнуться нельзя. Какой тут жених",
+   "en": "",
+   "note": "Rogojin's remark that he cannot even mention the wedding omitted"
+  },
+  {
+   "chapter": "2.III",
+   "ru_index": 90,
+   "kind": "omitted",
+   "ru": "сел бы, как отец, в этом доме с своими скопцами; пожалуй бы, и сам в их веру",
+   "en": "you'd have settled down to quiet, steady money-making",
+   "note": "skoptsy and Rogojin joining their sect omitted"
+  },
+  {
+   "chapter": "2.III",
+   "ru_index": 110,
+   "kind": "mistranslated",
+   "ru": "лезвием вершка в три с половиной",
+   "en": "a blade about eight inches long",
+   "note": "3.5 vershok is about 6 inches"
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": 1,
+   "kind": "compressed",
+   "ru": "триста пятьдесят рублей... Савельев, Иван Дмитрич... до четырехсот... пятьсот",
+   "en": "A man offered five hundred roubles for it last week",
+   "note": "offers, names and 'I kept it' summarised in one sentence"
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": 10,
+   "kind": "omitted",
+   "ru": "Нам, говорит, в этом легче, чем им, потому что мы дальше их пошли",
+   "en": "many people are unbelievers nowadays, especially Russians",
+   "note": "drunk man's remark omitted"
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": 15,
+   "kind": "compressed",
+   "ru": "он на редкость хорошо воспитанный человек... как с ровным себе",
+   "en": "I had often heard of him as a very learned man, but an atheist",
+   "note": "description of the atheist S— shortened"
+  },
+  {
+   "chapter": "2.IV",
+   "ru_index": 18,
+   "kind": "mistranslated",
+   "ru": "за двугривенный",
+   "en": "for fourpence",
+   "note": "twenty kopecks rendered as an English coin"
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": 3,
+   "kind": "compressed",
+   "ru": "Ведь он и в самом деле чувствует себя сегодня в особенно болезненном настроении",
+   "en": "He felt in a very curious condition today",
+   "note": "long inner monologue about the shop heavily shortened"
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": 4,
+   "kind": "compressed",
+   "ru": "Что же в том, что это болезнь?",
+   "en": "What’s more unanswerable than a fact?",
+   "note": "the epilepsy reflections are condensed; 'Что же делать с действительностью' becomes a new sentence"
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": 8,
+   "kind": "omitted",
+   "ru": "Лебедев, топающий на них ногами, вероятно, их всех обожает",
+   "en": "I expect Lebedeff adores her",
+   "note": "Lebedev stamping at his family omitted; daughter alone mentioned"
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": 9,
+   "kind": "omitted",
+   "ru": "и давешний Николаевский воксал",
+   "en": "the incidents at the Pavlofsk station, and at the other station",
+   "note": "list of reminders shortened"
+  },
+  {
+   "chapter": "2.V",
+   "ru_index": 17,
+   "kind": "added",
+   "ru": "",
+   "en": "Among all the incidents of the day, one recurred to his mind... the knife on Rogojin’s table",
+   "note": "Martin adds a passage about the knife and the cutler's window; Russian has none here"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "на третий день после припадка",
+   "en": "the day after his attack",
+   "note": "third day after the fit, not the day after"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 21,
+   "kind": "mistranslated",
+   "ru": "хоть сегодня",
+   "en": "I will call on her myself tomorrow",
+   "note": "today became tomorrow"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 39,
+   "kind": "compressed",
+   "ru": "Он на смертном одре... Друг он нашего дома иль нет?",
+   "en": "Aglaya, however, suggested that it was a little unceremonious",
+   "note": "Lizaveta's outburst and Aglaya's retort reduced to one summary sentence"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 44,
+   "kind": "omitted",
+   "ru": "Аглае подал стул генерал. Лебедев подставил стул и князю Щ.",
+   "en": "",
+   "note": "chair-fetching by the general and Lebedev's bow left out"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 83,
+   "kind": "compressed",
+   "ru": "Варя разговорилась с девицами и осталась. Она и Ганя были весьма рады отбытию генерала",
+   "en": "Ptitsin had tactfully retreated",
+   "note": "Varia staying and relief at the general's leaving omitted"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 83,
+   "kind": "added",
+   "ru": "",
+   "en": "since the rupture",
+   "note": "Martin adds a reference to the rupture"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 105,
+   "kind": "omitted",
+   "ru": "Аноним?",
+   "en": "",
+   "note": "the word is dropped"
+  },
+  {
+   "chapter": "2.VI",
+   "ru_index": 117,
+   "kind": "omitted",
+   "ru": "надо признаться, что способность к такому чувству много обозначает ... не говоря уже о Дон-Кихоте",
+   "en": "",
+   "note": "a sentence about the worth of such a feeling is left out"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 1,
+   "kind": "omitted",
+   "ru": "«Может быть, сам и выдумал», — подумал князь",
+   "en": "",
+   "note": "the prince's thought has no English"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 3,
+   "kind": "omitted",
+   "ru": "Жил на свете рыцарь бедный ... (первая строфа)",
+   "en": "",
+   "note": "the opening stanza of the ballad is not translated"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 15,
+   "kind": "omitted",
+   "ru": "Он себе на шею четки ... Ни пред кем не подымал",
+   "en": "",
+   "note": "the rosary and visor lines are omitted from the verse"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 23,
+   "kind": "compressed",
+   "ru": "И в пустынях Палестины ...",
+   "en": "Shouting on the foe he fell",
+   "note": "the Palestine stanza is merged into a short paraphrase with the Lumen caeli stanza"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 35,
+   "kind": "other",
+   "ru": "буквы A. M. D. в буквы Н. Ф. Б.",
+   "en": "A. N. B. into N. P. B.",
+   "note": "initials changed (A.M.D. / N.F.B.)"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 35,
+   "kind": "omitted",
+   "ru": "(впоследствии это было доказано)",
+   "en": "",
+   "note": "parenthetical remark omitted"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 38,
+   "kind": "compressed",
+   "ru": "Да с вами и не такой еще дурой сделаешься! ... Срам!",
+   "en": "As soon as we reach home give it to me to read",
+   "note": "her rebuke is dropped; only the demand remains, run into Adelaida's speech"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 47,
+   "kind": "mistranslated",
+   "ru": "не надо стулья ломать",
+   "en": "no need to break windows",
+   "note": "chairs became windows"
+  },
+  {
+   "chapter": "2.VII",
+   "ru_index": 88,
+   "kind": "compressed",
+   "ru": "Иван Федорович ... вознегодовал",
+   "en": "felt indignant",
+   "note": "some of the general's reasoning shortened"
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": 14,
+   "kind": "other",
+   "ru": "nach Russland",
+   "en": "packed him off to Russia, third class",
+   "note": "the German phrase is translated away"
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": 20,
+   "kind": "omitted",
+   "ru": "Говорят, один из известнейших юмористов наших обмолвился ... эпиграммой",
+   "en": "",
+   "note": "the sentence introducing the epigram is missing"
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": 21,
+   "kind": "omitted",
+   "ru": "Лева Шнейдера шинелью ... А студентов обокрал",
+   "en": "",
+   "note": "the whole epigram (RU 21-28) is not translated"
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": 58,
+   "kind": "omitted",
+   "ru": "Одни только стихи действительно не мои, и действительно принадлежат перу известного юмориста",
+   "en": "",
+   "note": "sentence about the verses omitted"
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": 64,
+   "kind": "omitted",
+   "ru": "явился в З.",
+   "en": "Five weeks ago I received a visit",
+   "note": "the town name Z. is dropped"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 2,
+   "kind": "mistranslated",
+   "ru": "двадцать четыре года назад",
+   "en": "twenty-five years ago",
+   "note": "number changed"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 2,
+   "kind": "compressed",
+   "ru": "Если же так, то ... всё это дело падает",
+   "en": "From that moment the question will be decided",
+   "note": "conclusion shortened"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 3,
+   "kind": "added",
+   "ru": "Опять последовало всеобщее движение",
+   "en": "a general movement of relief",
+   "note": "'of relief' added"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 5,
+   "kind": "omitted",
+   "ru": "Он взял фуражку и отодвинул стул, чтоб уйти",
+   "en": "(nothing)",
+   "note": "whole sentence left out"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 13,
+   "kind": "compressed",
+   "ru": "Далее я бы мог объяснить ... гимназию и учились под особым надзором",
+   "en": "I may add that when your mother was about ten years old...",
+   "note": "Gania's long account shortened and reordered"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 16,
+   "kind": "compressed",
+   "ru": "о которой он упоминал давеча, говоря о школах и о Павлищеве",
+   "en": "the assistance of which he spoke just now",
+   "note": "school reference lost"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 35,
+   "kind": "compressed",
+   "ru": "Это была та точка долго сдерживаемого ... гнева",
+   "en": "She had restrained herself so long",
+   "note": "psychological description shortened"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 36,
+   "kind": "compressed",
+   "ru": "вы должны были меня, дуру, за ухо вывести",
+   "en": "it was your duty to drag me away by force",
+   "note": "'by the ear' lost"
+  },
+  {
+   "chapter": "2.IX",
+   "ru_index": 63,
+   "kind": "compressed",
+   "ru": "Князь подходил с приглашением и к Бурдовскому",
+   "en": "The prince took care to offer tea to Burdovsky",
+   "note": "'Пробило одиннадцать' kept; small detail trimmed"
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": 41,
+   "kind": "other",
+   "ru": "Cher prince",
+   "en": "dear prince",
+   "note": "French phrase lost"
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": 73,
+   "kind": "other",
+   "ru": "княгиня Марья Алексевна не забранит",
+   "en": "Mrs. Grundy will not be angry",
+   "note": "Griboyedov reference replaced by English one"
+  },
+  {
+   "chapter": "2.X",
+   "ru_index": 112,
+   "kind": "compressed",
+   "ru": "Рогожин скупил за тридцать, я уговорила ... по знакомству",
+   "en": "Rogojin has bought them up. I persuaded him",
+   "note": "'for thirty' and 'по знакомству' lost"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "Н. Ф. Б.",
+   "en": "N.P.B.",
+   "note": "initials of Nastasya Filippovna Barashkova changed"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 1,
+   "kind": "compressed",
+   "ru": "Аделаида заметила ... чудесное старое дерево ... с дуплом и трещиной",
+   "en": "a certain most lovely tree in the park",
+   "note": "tree description and Adelaida's closing remark shortened"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 22,
+   "kind": "compressed",
+   "ru": "За нею последовала и сестра ее, раскрывавшая рот",
+   "en": "Then came her younger sister, and later the brother",
+   "note": "small details of the children omitted"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 26,
+   "kind": "compressed",
+   "ru": "Чтобы придраться к ней ... надо подыскаться нарочно или оклеветать",
+   "en": "of course it was pre-arranged",
+   "note": "Gania's remark about slander omitted"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 29,
+   "kind": "other",
+   "ru": "Но, князь, если бы вы знали",
+   "en": "But, excellency, if you knew",
+   "note": "Keller says 'prince', Martin writes 'excellency'"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 45,
+   "kind": "mistranslated",
+   "ru": "Бурдалу (у Лебедева до трех часов откупоривали)",
+   "en": "a discussion over him till three o'clock",
+   "note": "uncorking bottles became a discussion"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 45,
+   "kind": "compressed",
+   "ru": "«фенезерф под слезами»",
+   "en": "a kind of masterstroke",
+   "note": "phrase 'fenezerf' lost"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 69,
+   "kind": "omitted",
+   "ru": "Но Варвара Ардалионовна была у меня в семь часов?",
+   "en": "(nothing)",
+   "note": "prince's question and part of Colia's answer (at eight) omitted"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 80,
+   "kind": "compressed",
+   "ru": "белые кони, ведь это шик ... по-французски шик",
+   "en": "What a carriage that was",
+   "note": "'chic' remark lost"
+  },
+  {
+   "chapter": "2.XI",
+   "ru_index": 81,
+   "kind": "compressed",
+   "ru": "семидесяти лет, вивер, гастроном",
+   "en": "a gourmand",
+   "note": "age and 'vivant' dropped"
+  },
+  {
+   "chapter": "2.XII",
+   "ru_index": 7,
+   "kind": "compressed",
+   "ru": "я пришла к тебе справку сделать (а ты думал и бог знает что?)",
+   "en": "(nothing)",
+   "note": "Mrs Epanchin's explanation of her visit omitted"
+  },
+  {
+   "chapter": "2.XII",
+   "ru_index": 41,
+   "kind": "compressed",
+   "ru": "«уродиком» и «идиотом»",
+   "en": "an 'idiot'",
+   "note": "'уродик' omitted"
+  },
+  {
+   "chapter": "2.XII",
+   "ru_index": 18,
+   "kind": "mistranslated",
+   "ru": "я вам прочту это письмо",
+   "en": "I will repeat the substance of my letter",
+   "note": "prince reads the letter, Martin says substance"
+  },
+  {
+   "chapter": "2.XII",
+   "ru_index": 58,
+   "kind": "compressed",
+   "ru": "Целые сутки третьего дня и вчера утром ... (уж одно это подозрительно!)",
+   "en": "Up to yesterday morning ...",
+   "note": "two days of blame and the 'suspicious' aside lost"
+  },
+  {
+   "chapter": "2.XII",
+   "ru_index": 110,
+   "kind": "mistranslated",
+   "ru": "сказала вслух, что дурак, потому что не идешь",
+   "en": "I took your part and said you ought to have come",
+   "note": "'called you a fool' lost"
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Поминутно жалуются, что у нас нет людей практических...",
+   "en": "(none)",
+   "note": "Whole opening digression on 'practical people', railways, stewards omitted."
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 1,
+   "kind": "omitted",
+   "ru": "служащие-то люди и есть самые непрактические... ломбард... нянек: «Будешь в золоте ходить»",
+   "en": "The Epanchin family, or at least the more serious members...",
+   "note": "Long satirical digression on practicality, generals' rank, lombard omitted; Martin starts at the Epanchins."
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 14,
+   "kind": "added",
+   "ru": "после того, что она ему написала",
+   "en": "although she had written and forbidden him to come again",
+   "note": "'forbidden him to come' is Martin's addition."
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 25,
+   "kind": "omitted",
+   "ru": "Я не в том смысле о русском помещике говорю... Сословие почтенное",
+   "en": "(none)",
+   "note": "Evgenie's reply is not translated; the text jumps to Alexandra's literature question."
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 58,
+   "kind": "other",
+   "ru": "в этом странном деле... Бурдовского, кажется",
+   "en": "that claim upon your property, which you acknowledged a day or two since",
+   "note": "Name Burdovsky dropped, paraphrased."
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 59,
+   "kind": "compressed",
+   "ru": "от самого-то главного, угреватого, помнишь, Александра?... товарища бросил, который его поджигал",
+   "en": "that same claimant renounces his claim",
+   "note": "Details (pimply ringleader, dropped instigator) lost; 'renounces his claim' is not in the Russian."
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 72,
+   "kind": "compressed",
+   "ru": "Если вы не захотите ему простить, так он и без вас помрет",
+   "en": "Oh, you must forgive him the blank wall",
+   "note": "Prince's reply summarised, meaning shifted."
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": 68,
+   "kind": "added",
+   "ru": "(Он, кажется, был и прежде конфидентом Евгения Павловича)",
+   "en": "and had doubtless heard of the carriage episode",
+   "note": "'carriage episode' is Martin's invention."
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": 69,
+   "kind": "compressed",
+   "ru": "боксер, автор знакомой читателю статьи и действительный член прежней рогожинской компании",
+   "en": "The gentleman known as the 'boxer'",
+   "note": "Reference to the article and Rogojin's old company cut."
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 14,
+   "kind": "mistranslated",
+   "ru": "стреляют обыкновенно с двенадцати шагов?",
+   "en": "they generally shoot at twenty paces",
+   "note": "Twelve paces became twenty."
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 20,
+   "kind": "compressed",
+   "ru": "целиться... в полчеловека",
+   "en": "aim at the middle of the body",
+   "note": "The 'half-man' phrase from the drill is lost."
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 38,
+   "kind": "other",
+   "ru": "насчет Капитона Алексеича",
+   "en": "about Evgenie's uncle",
+   "note": "Name Kapiton Alexeyevitch (Radomsky) is dropped in 38-40 and replaced by 'uncle'."
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 42,
+   "kind": "omitted",
+   "ru": "на рассвете... эпикуреец",
+   "en": "A respected, eminent old man of seventy",
+   "note": "'at dawn' and 'epicurean' omitted."
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 107,
+   "kind": "added",
+   "ru": "Я без тебя не хочу мою новую жизнь встречать",
+   "en": "I don't wish to meet my new year without you",
+   "note": "'new year' is added before 'new life'."
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 3,
+   "kind": "compressed",
+   "ru": "Ипполит… расположился на диване; потом к нему сошел Лебедев… Ганя и Птицын… (происшествие в воксале)",
+   "en": "Hippolyte had arrived… Gania and Ptitsin had dropped in accidentally",
+   "note": "sofa, order of arrivals and the station incident dropped"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 4,
+   "kind": "other",
+   "ru": "господин Терентьев",
+   "en": "Mr. Hippolyte",
+   "note": "name changed (Terentyev is Hippolyte's surname)"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 19,
+   "kind": "other",
+   "ru": "Курмышевым",
+   "en": "Moloftsoff",
+   "note": "name changed (Kurmyshev)"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 20,
+   "kind": "other",
+   "ru": "С каким Курмышевым?",
+   "en": "What Moloftsoff?",
+   "note": "name changed"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 46,
+   "kind": "omitted",
+   "ru": "Ипполит спрашивал резко… точно командовал",
+   "en": "(nothing)",
+   "note": "narrator's remark on Hippolyte's commanding tone omitted"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 73,
+   "kind": "mistranslated",
+   "ru": "смотреть в потолок",
+   "en": "looked up at the sky",
+   "note": "ceiling became sky; also 'as the latter commentated on the paradox' added"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 96,
+   "kind": "mistranslated",
+   "ru": "на полверсте отвесной высоты",
+   "en": "half a mile at least above sea-level",
+   "note": "height of the cliff, not sea level"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 102,
+   "kind": "omitted",
+   "ru": "(Я беру половину на половину)",
+   "en": "(nothing)",
+   "note": "parenthesis dropped; text otherwise close"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 103,
+   "kind": "added",
+   "ru": "все встали из-за стола",
+   "en": "the committee left their seats",
+   "note": "'committee' not in the Russian"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 24,
+   "kind": "mistranslated",
+   "ru": "Лучше не читать! (Евгений Павлович) / Не читайте! (князь)",
+   "en": "said the prince / cried Evgenie",
+   "note": "speakers swapped"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 29,
+   "kind": "omitted",
+   "ru": "Да что тут такое? — осведомлялись остальные",
+   "en": "(nothing)",
+   "note": "question of the others omitted"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 54,
+   "kind": "added",
+   "ru": "(no such line)",
+   "en": "“He’s either mad or delirious,” murmured Rogojin.",
+   "note": "added remark by Rogojin"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 58,
+   "kind": "compressed",
+   "ru": "Я спросил его, что он подразумевает под своими беспрерывными «деревьями»",
+   "en": "When I asked him why he made such a point of his ‘green trees’",
+   "note": "small condensations; 'which he says' garbles the sense"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 59,
+   "kind": "compressed",
+   "ru": "Впрочем, я напрасно написал слова «правда последняя и торжественная»",
+   "en": "This is my ‘last and solemn’—but why need I call it that?",
+   "note": "argument condensed, 'a fortnight of life is not worth having' adds a thought"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 62,
+   "kind": "mistranslated",
+   "ru": "по убеждениям своим он материалист, атеист и нигилист",
+   "en": "a Nationalist, an Atheist, and a Nihilist",
+   "note": "materialist became 'Nationalist'"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 63,
+   "kind": "mistranslated",
+   "ru": "какой-то ее знакомый",
+   "en": "some friends of hers",
+   "note": "one acquaintance became several; details of the creature's feelers shortened"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 74,
+   "kind": "compressed",
+   "ru": "закройте вашу рукопись… ложитесь спать здесь, в моей комнате… никогда не развертывать",
+   "en": "give me the papers, and go to bed… you mustn’t go on with this reading",
+   "note": "'never open these pages again' softened; 'Hippolyte blushed' omitted"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 79,
+   "kind": "compressed",
+   "ru": "Зарницын… Иван Фомич Суриков… гору золотых империалов и наполеондоров",
+   "en": "that fool… some wretched fellow who has known better days",
+   "note": "names Zarnitsyn and Surikov and the gold-pile image dropped; 'sixty years' becomes 'fifty or sixty'"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 80,
+   "kind": "mistranslated",
+   "ru": "грыз по ночам мою подушку",
+   "en": "soak my pillow at night with tears",
+   "note": "gnawing the pillow became tears"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 82,
+   "kind": "added",
+   "ru": "(no such line)",
+   "en": "I have suffered already in reading so far.",
+   "note": "added sentence"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 83,
+   "kind": "omitted",
+   "ru": "я запретил Матрене ее подымать",
+   "en": "I forbade anyone to pick it up",
+   "note": "Matrena's name omitted"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Это мальчик молодой и горячий... Я его очень люблю",
+   "en": "",
+   "note": "Ippolit's remark about Kolya imitating everyone and I love him very much is left out"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 27,
+   "kind": "compressed",
+   "ru": "холостяк и не имеющий детей",
+   "en": "adored him",
+   "note": "uncle being a childless bachelor dropped"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 28,
+   "kind": "omitted",
+   "ru": "Он так и сказал «возмог»",
+   "en": "",
+   "note": "narrator's sneer at the doctor's word is cut"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 37,
+   "kind": "omitted",
+   "ru": "огромный шар солнца опускался в залив",
+   "en": "",
+   "note": "evening scene on the Nicholas bridge is cut"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 37,
+   "kind": "omitted",
+   "ru": "Кто посягает на единичную «милостыню»... Единичное добро останется всегда",
+   "en": "",
+   "note": "Ippolit's opening argument on personal charity vs organised charity is cut"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 37,
+   "kind": "other",
+   "ru": "с немецким именем",
+   "en": "old state counsellor",
+   "note": "the old general's German name omitted"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 37,
+   "kind": "compressed",
+   "ru": "Самый лучший шахматный игрок... Вы взаимно приобщаетесь",
+   "en": "I continued in that strain for a long while",
+   "note": "long closing speech (chess player, mutual communion of persons, future of mankind) reduced to one summary sentence"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 46,
+   "kind": "other",
+   "ru": "Иван Фомич, будто бы получавший миллионы",
+   "en": "Surikoff ... a million roubles",
+   "note": "patronymic dropped and millions become a million"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 47,
+   "kind": "omitted",
+   "ru": "глаза открыты, зрачки скосились; большие, открытые белки глаз блещут",
+   "en": "",
+   "note": "description of the swollen face and glassy open eyes is cut"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 47,
+   "kind": "omitted",
+   "ru": "Талифа куми — и девица встала",
+   "en": "Lazarus, come forth!",
+   "note": "raising of Jairus' daughter dropped, only Lazarus kept"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 47,
+   "kind": "omitted",
+   "ru": "в продолжение шести часов (так, по крайней мере, по моему расчету)",
+   "en": "",
+   "note": "six hours of crucifixion omitted"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 48,
+   "kind": "mistranslated",
+   "ru": "огромного и отвратительного тарантула",
+   "en": "a huge, loathsome insect",
+   "note": "tarantula becomes a vague insect (also in RU 53)"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 48,
+   "kind": "mistranslated",
+   "ru": "был уже час первый в начале",
+   "en": "about twelve or a little past",
+   "note": "just after one o'clock turned into after twelve"
+  },
+  {
+   "chapter": "3.VI",
+   "ru_index": 53,
+   "kind": "omitted",
+   "ru": "Это был только первый момент; за другим моментом я ездил в Павловск",
+   "en": "",
+   "note": "last sentence of the Explanation's narrative (second moment, trip to Pavlovsk) is cut"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Месяц тому назад я его осмотрел и приготовил",
+   "en": "",
+   "note": "he inspected and prepared the pistol a month ago: cut"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 4,
+   "kind": "other",
+   "ru": "строфу Мильвуа",
+   "en": "verse of Gilbert’s",
+   "note": "Dostoevsky's Milvoye silently corrected to Gilbert"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 12,
+   "kind": "omitted",
+   "ru": "«зазвучит на небе»",
+   "en": "",
+   "note": "the quoted phrase from Faust is dropped"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 14,
+   "kind": "omitted",
+   "ru": "бросается на людей... слететь с колокольни",
+   "en": "",
+   "note": "the bell-tower image and the sign of failing physical strength are cut"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 17,
+   "kind": "added",
+   "ru": "А вы думали, не взойдет, что ли?",
+   "en": "Well, what then?",
+   "note": "extra phrase in Ferdyshchenko's retort"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 38,
+   "kind": "omitted",
+   "ru": "Ай да генерал! — подхватил Фердыщенко",
+   "en": "",
+   "note": "Ferdyshchenko's remark is left out"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 62,
+   "kind": "omitted",
+   "ru": "Князь, слетали вы когда-нибудь с колокольни?",
+   "en": "",
+   "note": "Ippolit's whisper and the prince's naive No (RU 63) are both omitted"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 100,
+   "kind": "other",
+   "ru": "доморощенных Ласенеров",
+   "en": "this sort of gentleman",
+   "note": "Lacenaire reference lost; RU 101 Разве это Ласенер? is omitted"
+  },
+  {
+   "chapter": "3.VII",
+   "ru_index": 102,
+   "kind": "omitted",
+   "ru": "Сущность та же, хотя, может быть, и разные амплуа",
+   "en": "",
+   "note": "Evgenie's remark that the essence is the same is left out"
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_index": 59,
+   "kind": "omitted",
+   "ru": "за мной надзор",
+   "en": "",
+   "note": "she is kept under supervision, unlike her sisters: cut"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 38,
+   "kind": "compressed",
+   "ru": "Генерал всегда у Лебедева... почти даже в шесть",
+   "en": "[109] Burdovsky woke me at seven",
+   "note": "Kolya's report about the general (6 o'clock, 'при господине Фердыщенке') shortened"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 46,
+   "kind": "omitted",
+   "ru": "Контрека... как вы сказали?",
+   "en": "",
+   "note": "Question about 'contrecarrer' and Lebedeff's explanation of the French word omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 47,
+   "kind": "omitted",
+   "ru": "слово французское, как и множество других слов",
+   "en": "",
+   "note": "Lebedeff's remark on French words in Russian omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 57,
+   "kind": "compressed",
+   "ru": "Бумажник имел в кармане. Переменив вицмундир...",
+   "en": "[154]-[155]",
+   "note": "'purse' and the change of coats condensed"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 61,
+   "kind": "compressed",
+   "ru": "зашли эти гости... Келлер... шампанского",
+   "en": "[163]-[165]",
+   "note": "Keller's announcement, champagne and the missing agent shortened"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 65,
+   "kind": "omitted",
+   "ru": "Именно серьезно — еще другое отысканное вами слово",
+   "en": "",
+   "note": "Lebedeff's reply omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 70,
+   "kind": "omitted",
+   "ru": "В шкапчике смотрели? / Первым делом-с",
+   "en": "",
+   "note": "Cupboard exchange omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 71,
+   "kind": "omitted",
+   "ru": "Да и как бы мог я заложить в шкапчик",
+   "en": "",
+   "note": "omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 84,
+   "kind": "omitted",
+   "ru": "Ах, боже мой!",
+   "en": "",
+   "note": "Prince's exclamation omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 88,
+   "kind": "omitted",
+   "ru": "Из трех то есть; но кто же?",
+   "en": "",
+   "note": "Prince's correction omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 93,
+   "kind": "compressed",
+   "ru": "Носовой платок синий, клетчатый... клочки фельетона",
+   "en": "[220]",
+   "note": "Blue checked handkerchief and the feuilleton scraps dropped"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 105,
+   "kind": "compressed",
+   "ru": "Теперь следите, князь, вопрос",
+   "en": "[246]",
+   "note": "Slightly shortened"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 112,
+   "kind": "omitted",
+   "ru": "Вопрос из одной старинной комедии-с",
+   "en": "",
+   "note": "Lebedeff's reply about the old comedy omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 114,
+   "kind": "omitted",
+   "ru": "уже третья улика!",
+   "en": "[272]-[273]",
+   "note": "Lebedeff's 'third proof' argument omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 118,
+   "kind": "mistranslated",
+   "ru": "Слушай, говорю, генерал",
+   "en": "[289] 'Nonsense, general'",
+   "note": "Lebedeff's actual words changed to 'Nonsense'"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 120,
+   "kind": "compressed",
+   "ru": "куда он, туда и я, потому что с ним только чувствительностию",
+   "en": "[306]",
+   "note": "Shortened"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 128,
+   "kind": "compressed",
+   "ru": "Чрезвычайная просьба у меня к вам",
+   "en": "[329]",
+   "note": "slightly shortened; quarrel about 'физиономии' dropped"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 5,
+   "kind": "compressed",
+   "ru": "Хоть любовь и равняет людей",
+   "en": "[35]",
+   "note": "Condensed"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 7,
+   "kind": "mistranslated",
+   "ru": "ангел не может ненавидеть, не может и не любить",
+   "en": "[56] An angel cannot hate, perhaps cannot love, either.",
+   "note": "Russian: an angel can neither hate nor fail to love; Martin reverses the second half"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 10,
+   "kind": "compressed",
+   "ru": "Мне трудно было бы даже и себе сказать это ясно... не способна",
+   "en": "[80]",
+   "note": "Several sentences reduced to one"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 11,
+   "kind": "omitted",
+   "ru": "стклянками со ждановскою жидкостью",
+   "en": "[95]-[96]",
+   "note": "Detail of bottles of Zhdanov fluid omitted"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 11,
+   "kind": "added",
+   "ru": "перевязал бритву шелком",
+   "en": "[94] white silk",
+   "note": "'white' added"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 12,
+   "kind": "compressed",
+   "ru": "второе, было на двух почтовых листах, мелко исписанных",
+   "en": "[104] one of them was very long",
+   "note": "Detail of two large sheets, small hand, compressed"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 13,
+   "kind": "omitted",
+   "ru": "«Эта дверь никогда у них не затворялась»",
+   "en": "",
+   "note": "Prince's thought omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 4,
+   "kind": "omitted",
+   "ru": "Великий писатель принужден был его, наконец, высечь... слоеный пирожок",
+   "en": "[29]",
+   "note": "Gogol's flogging of Pirogov, the puff-pastry, the general-in-fancy passage omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 5,
+   "kind": "omitted",
+   "ru": "открыть порох... Америку... Колумба или Галилея",
+   "en": "[36]",
+   "note": "Whole 'discover gunpowder or America' passage omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 6,
+   "kind": "omitted",
+   "ru": "Поступив к Епанчину... «Коли уж подличать, так уж подличать»",
+   "en": "[43]-[44]",
+   "note": "Gania's 'if you must be base, go all the way' motto and several lines condensed"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 6,
+   "kind": "mistranslated",
+   "ru": "тогда как факт, что он возвратил такие деньги, «не всякий решился бы сделать»",
+   "en": "[47] though the prince told him",
+   "note": "The phrase is Gania's own thought; Martin makes the prince say it"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 6,
+   "kind": "omitted",
+   "ru": "Он действительно плакал три дня",
+   "en": "[47]",
+   "note": "Weeping for three days and the 'noble self-confession' sentence omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 7,
+   "kind": "mistranslated",
+   "ru": "гнал иногда Ганю... на службу",
+   "en": "[73] enter the army",
+   "note": "'службу' is civil service, not the army"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 7,
+   "kind": "compressed",
+   "ru": "Заметим здесь, что если бы Варвара Ардалионовна преследовала какую-нибудь необычайную мечту",
+   "en": "[79]",
+   "note": "Narrator's remark shortened"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 16,
+   "kind": "omitted",
+   "ru": "Стой, опять кричат! Этакой срам, да еще в такое время!",
+   "en": "",
+   "note": "Gania's exclamation and Varia's reply omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 77,
+   "kind": "omitted",
+   "ru": "Это поручик Пирогов, это Ноздрев в трагедии",
+   "en": "[296]",
+   "note": "Pirogov / Nozdrev comparison omitted"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 1,
+   "kind": "omitted",
+   "ru": "выдав замуж дочь и переехав к ней жить, она почти перестала вмешиваться",
+   "en": "[11]",
+   "note": "Parenthesis about Nina Alexandrovna cut"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 8,
+   "kind": "omitted",
+   "ru": "Он же еще и угрожает!",
+   "en": "",
+   "note": "Gania's aside omitted"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 25,
+   "kind": "mistranslated",
+   "ru": "восьмой день как помешанный",
+   "en": "[66]-[67] this week... a week",
+   "note": "'eighth day' becomes a week"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 30,
+   "kind": "mistranslated",
+   "ru": "подполковник в отставке",
+   "en": "[89] major retired",
+   "note": "Lieutenant-colonel rendered as 'major'; same in [104]"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 40,
+   "kind": "other",
+   "ru": "Су... Сутуговой",
+   "en": "[104] Lu—Lu—Lutugoff",
+   "note": "Name changed (Sutugova -> Lutugoff)"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 40,
+   "kind": "compressed",
+   "ru": "Я за него пролил… я заслонил… убит",
+   "en": "[105] I closed his eyes for him",
+   "note": "Fragmentary 'I shed... I shielded... killed' turned into a different statement"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 67,
+   "kind": "compressed",
+   "ru": "я не подал виду вашему братцу... Я знал, что ваш брат мне проговорится",
+   "en": "[179]",
+   "note": "Hippolyte's argument shortened and altered"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 87,
+   "kind": "added",
+   "ru": "И непременно на театральный тон!",
+   "en": "[242]",
+   "note": "Gania's remark expanded"
+  },
+  {
+   "chapter": "4.III",
+   "ru_index": 24,
+   "kind": "compressed",
+   "ru": "не стоит каблука… с ноги вашей… я не упоминал про мою ногу",
+   "en": "unworthy to tie your shoe, prince. I don't say mine",
+   "note": "Gogol-like speech about the heel and the foot shortened"
+  },
+  {
+   "chapter": "4.III",
+   "ru_index": 26,
+   "kind": "omitted",
+   "ru": "Он где-то особенно сильно запил… гремел в какой-то биллиардной",
+   "en": "(nothing)",
+   "note": "Keller's drinking and billiard-room parenthesis dropped"
+  },
+  {
+   "chapter": "4.III",
+   "ru_index": 40,
+   "kind": "omitted",
+   "ru": "ревновал к князю не только Колю и Келлера, но даже собственную дочь",
+   "en": "(nothing)",
+   "note": "Lebedeff's jealousy of Kolia, Keller and his own daughter omitted"
+  },
+  {
+   "chapter": "4.III",
+   "ru_index": 66,
+   "kind": "omitted",
+   "ru": "Я несколько раз поднимал этот стул… я дверь нарочно отпертою оставляю… Вечером только в трактире сошлись",
+   "en": "I moved the chair several times… He is very absent just now",
+   "note": "Whole story of the open door and the general leaving him in the street omitted"
+  },
+  {
+   "chapter": "4.III",
+   "ru_index": 81,
+   "kind": "mistranslated",
+   "ru": "в садике под камушком",
+   "en": "buried under a bush in the garden",
+   "note": "'under a little stone' became 'under a bush'; also 'хоть и прогнил от разных пороков' omitted"
+  },
+  {
+   "chapter": "4.III",
+   "ru_index": 3,
+   "kind": "other",
+   "ru": "(Лебедев) Фердыщенки",
+   "en": "(not named)",
+   "note": "Trip to find Ferdyshchenko reduced to 'expedition to town… for investigation'"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 13,
+   "kind": "compressed",
+   "ru": "Утонченность выражений, почтительный тон видимо польстили генералу, хотя он всё еще иногда взглядывал со внезапною недоверчивостью",
+   "en": "The prince's tone was so natural and respectful…",
+   "note": "Reduced to one sentence, general's flattery and flashes of distrust lost"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 14,
+   "kind": "other",
+   "ru": "Ваганьковом кладбище",
+   "en": "Vagarkoff cemetery",
+   "note": "Vagankovo cemetery name distorted"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 23,
+   "kind": "omitted",
+   "ru": "Черносвитов, изобретя свою ногу, первым делом тогда забежал ко мне… нога изобретена несравненно позже",
+   "en": "(nothing)",
+   "note": "General's remark that Chernosvitov's leg was invented much later is omitted"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 28,
+   "kind": "compressed",
+   "ru": "статьи в «Архиве»",
+   "en": "we were talking over this period of history",
+   "note": "The article in 'Arkhiv' and the general's wish to refute it reduced to vague 'current report'"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 32,
+   "kind": "compressed",
+   "ru": "в нашем деревянном доме, в Старой Басманной, в день вшествия Наполеона",
+   "en": "as my mother was (who had been too slow about clearing out of Moscow)",
+   "note": "House in Staraya Basmannaya and entry day dropped; the contrast fifteen vs ten shortened"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 38,
+   "kind": "compressed",
+   "ru": "Я ходил в темно-зеленом фраке, с длинными и узкими фалдами… высокие ботфорты",
+   "en": "It was a dark green dress coat with gold buttons—red facings…",
+   "note": "Costume list shortened (tails, embroidery, collar, breeches); also 'мальчика лет двенадцати' omitted"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 44,
+   "kind": "other",
+   "ru": "Шаррас",
+   "en": "Charasse",
+   "note": "Name of the historian Charras changed; also praise of the book's seriousness omitted"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 50,
+   "kind": "compressed",
+   "ru": "где люнет, где равелин, где ряд блок-гаузов, — взгляд, быстрота, удар!",
+   "en": "where they were to be patched, where built up, where pulled down",
+   "note": "Fortification details shortened; 'орлу или решетке' becomes 'a sort of toss-up'"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 58,
+   "kind": "omitted",
+   "ru": "умерла в родах",
+   "en": "till the day of her death",
+   "note": "Sister's death in childbirth omitted; 'под стеклом' also lost"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 63,
+   "kind": "omitted",
+   "ru": "Здесь мы не можем сообщить подробностей, но заметим вкратце",
+   "en": "(nothing)",
+   "note": "Narrator's refusal to give details of Lizaveta Prokofievna's scene dropped"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 73,
+   "kind": "compressed",
+   "ru": "Ему князь Выгорецкий, наш капитан, говорит за бутылкой: «Ты, Гриша, где свою Анну получил?»",
+   "en": "Eropegoff was in the place of a brother… He was married afterwards",
+   "note": "Story of the duel and of Maria Petrovna Sutugina greatly shortened"
+  },
+  {
+   "chapter": "4.IV",
+   "ru_index": 85,
+   "kind": "omitted",
+   "ru": "Куда вы? это чужое крыльцо!",
+   "en": "(nothing)",
+   "note": "Kolia's line has no English"
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": 3,
+   "kind": "omitted",
+   "ru": "демократ какой-то непозволительный, даже и чинишка-то нет",
+   "en": "(nothing)",
+   "note": "'democrat' and 'no rank at all' omitted from Lizaveta's complaint"
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": 4,
+   "kind": "added",
+   "ru": "Каменный остров",
+   "en": "Princess Bielokonski, who had just arrived from Moscow on a short visit",
+   "note": "Martin adds that she came from Moscow"
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": 5,
+   "kind": "mistranslated",
+   "ru": "Хуже всего, что он любовницу открыто содержит",
+   "en": "The worst feature was, she said, Nastasia Philipovna.",
+   "note": "'He openly keeps a mistress' replaced by naming Nastasia"
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": 6,
+   "kind": "compressed",
+   "ru": "Она вышла с заплаканными глазами… нога ее не будет в этой комнате",
+   "en": "she should not remain in the house with him",
+   "note": "Aglaya's insulting speech softened; the hedgehog/axe purchase story shortened"
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": 12,
+   "kind": "compressed",
+   "ru": "«Чтобы всё это разом и покончить, и с плеч долой, так, чтоб уж и не поминать!»",
+   "en": "determined to get a straightforward answer out of her",
+   "note": "Part of Lizaveta's demand shortened"
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": 110,
+   "kind": "omitted",
+   "ru": "если вы только знаете его дела хоть отчасти",
+   "en": "(nothing)",
+   "note": "Prince's phrase about knowing Gania's affairs omitted"
+  },
+  {
+   "chapter": "4.V",
+   "ru_index": 118,
+   "kind": "compressed",
+   "ru": "Каково! Он думает, что это мне утешение… Какова утонченность… воловья грубость",
+   "en": "He doesn't see what refinement of egotism it is on his own part",
+   "note": "Hippolyte's tirade shortened"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 0,
+   "kind": "compressed",
+   "ru": "Дружеское и откровенное мнение людей авторитетных",
+   "en": "[3]-[5]",
+   "note": "Parents' doubt 'есть ли ... странного' and wish for authoritative opinion are summarised"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 12,
+   "kind": "omitted",
+   "ru": "Это… школьное слово.",
+   "en": "(none)",
+   "note": "The prince's reply is left out"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 13,
+   "kind": "omitted",
+   "ru": "Ну да, школьное слово! Дрянное слово!",
+   "en": "[50] I suppose you intend",
+   "note": "Aglaya's repeated 'schoolboy word' is dropped"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 39,
+   "kind": "omitted",
+   "ru": "Вера приходила раз в слезах и что-то рассказывала",
+   "en": "[135]",
+   "note": "Vera's visit in tears omitted; 'it was said' added"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 44,
+   "kind": "compressed",
+   "ru": "Сначала дело шло ... о каком-то письме",
+   "en": "[146]-[148]",
+   "note": "Lebedev's long drunken speech heavily shortened (three daughters, 'камелия' etc. dropped)"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 46,
+   "kind": "compressed",
+   "ru": "в половине девятого, всего полчаса… нет-с, три четверти",
+   "en": "[154]-[155]",
+   "note": "Time details and 'с заднего крыльца' dropped"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 52,
+   "kind": "compressed",
+   "ru": "обозначаю названием «лица» ... камелией-с",
+   "en": "[167]-[170]",
+   "note": "Lebedev's 'лицо'/'персонаж' distinction and 'камелия' omitted"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 57,
+   "kind": "compressed",
+   "ru": "в восемь часов двадцать минут",
+   "en": "[185]-[186]",
+   "note": "Shortened"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 64,
+   "kind": "omitted",
+   "ru": "Казните сердце, пощадите бороду, как сказал Томас Морус",
+   "en": "[200]-[201]",
+   "note": "Thomas More joke and 'Римская папа' pun left out"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 82,
+   "kind": "compressed",
+   "ru": "Коля ... бегал в аптеку, в цырюльню",
+   "en": "[252]",
+   "note": "Minor trims; Lizaveta's inquiry visits shortened"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 84,
+   "kind": "mistranslated",
+   "ru": "как будто даже и родственник Лизаветы Прокофьевны, хотя это было решительно несправедливо",
+   "en": "[296] a distant relative",
+   "note": "Russian says he is NOT a relative"
+  },
+  {
+   "chapter": "4.VI",
+   "ru_index": 84,
+   "kind": "omitted",
+   "ru": "(И без того первым ... не поверить этому сну!)",
+   "en": "[344]",
+   "note": "Parenthesis about his wish not to believe the dream omitted"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 1,
+   "kind": "compressed",
+   "ru": "Чтоб избежать еще процесса ... три тысячи десятин",
+   "en": "[3]-[5]",
+   "note": "Details of selling the estate for half price and 3000 desyatinas dropped; 'recent legislation' simplified"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 8,
+   "kind": "omitted",
+   "ru": "Марфа Никитишна, кажется, в монастырь хотела пойти ... докторшу",
+   "en": "[26]",
+   "note": "Rumour about convent and the doctor's wife omitted; 'розги' detail dropped"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 21,
+   "kind": "mistranslated",
+   "ru": "я тотчас к графу",
+   "en": "[83] I got the Court",
+   "note": "'to the count' became 'the Court'"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 30,
+   "kind": "omitted",
+   "ru": "как великолепно выразился намедни Евгений Павлович",
+   "en": "[118]",
+   "note": "Reference to Evgeny Pavlovich dropped"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 35,
+   "kind": "omitted",
+   "ru": "Это тоже свобода чрез насилие, это тоже объединение чрез меч и кровь!",
+   "en": "[134]-[135]",
+   "note": "Sentences on freedom through violence and union by sword and blood left out"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 41,
+   "kind": "omitted",
+   "ru": "Ведь подумать только, что у нас образованнейшие люди в хлыстовщину даже пускались",
+   "en": "[177]-[178]",
+   "note": "Khlyst-sect passage omitted"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 59,
+   "kind": "other",
+   "ru": "студента Подкумова и чиновника Швабрина три месяца назад",
+   "en": "[251] Porkunoff ... Shoabrin",
+   "note": "Names altered; 'two or three months'"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 82,
+   "kind": "omitted",
+   "ru": "труднее простить тем, которые нас ничем не обидели",
+   "en": "[351]",
+   "note": "Thought that it is hardest to forgive those who did no harm is dropped"
+  },
+  {
+   "chapter": "4.VII",
+   "ru_index": 82,
+   "kind": "mistranslated",
+   "ru": "на одного передового такая бездна отсталых и недобрых",
+   "en": "[334]",
+   "note": "Rendered as fear of an 'abyss of empty selfishness'"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 0,
+   "kind": "compressed",
+   "ru": "кроме ипохондрии... не ощущал никакого другого расстройства",
+   "en": "Excepting some little heaviness in the head",
+   "note": "hypochondria and some details of the morning compressed"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 2,
+   "kind": "compressed",
+   "ru": "отец ее... побежал к «покойнику»... не помер ли он за ночь",
+   "en": "who was alive still, but very ill",
+   "note": "Lebedev's rush to see if the General died and his errand to the 'cupboard' are cut and reworded"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 6,
+   "kind": "omitted",
+   "ru": "(впрочем, я не имею права)... не расспрашиваю, не расспрашиваю",
+   "en": "I won't ask you questions, though",
+   "note": "Kolya's speech shortened and reordered"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 7,
+   "kind": "compressed",
+   "ru": "Лизавета Прокофьевна... Все понимали, в чем дело",
+   "en": "All had issued forth in obedience to the mandate",
+   "note": "walk scene condensed"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 26,
+   "kind": "compressed",
+   "ru": "Заметил это самой Аглае Ивановне... ничему не удивляетесь",
+   "en": "I remarked upon the fact to Aglaya Ivanovna",
+   "note": "mostly faithful"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 44,
+   "kind": "compressed",
+   "ru": "Для нее же я в сношения с Рогожиным вошел",
+   "en": "For her sake I entered into relations with Rogojin",
+   "note": "faithful; minor omissions"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 45,
+   "kind": "other",
+   "ru": "«И, может быть, на мой закат печальный Блеснет любовь улыбкою прощальной.»",
+   "en": "'Maybe sad Love upon his setting smiles...'",
+   "note": "Pushkin quotation rendered in English verse and set inside Hippolyte's speech"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 66,
+   "kind": "added",
+   "ru": "остановить безумную",
+   "en": "the mad child",
+   "note": "'child' added"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 116,
+   "kind": "mistranslated",
+   "ru": "ведь она… сумасшедшая!",
+   "en": "she is so unhappy",
+   "note": "Prince says she is mad; Martin softens to 'so unhappy'"
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_index": 121,
+   "kind": "compressed",
+   "ru": "Он хохотал на ее хохот...",
+   "en": "A few moments later, the prince was seated",
+   "note": "chapter ending close; minor trimming"
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": 1,
+   "kind": "mistranslated",
+   "ru": "точно ведь и не тот самый человек лежит, во гробе-то... председателем посадили",
+   "en": "The funeral service produced a great effect on the prince. He whispered... Russian funeral service",
+   "note": "Lebedev's remark about the dead General (once our chairman) is replaced by invented lines about the funeral service"
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": 10,
+   "kind": "omitted",
+   "ru": "Бурдовского... человек тихий и скромный",
+   "en": "(Burdovsky not mentioned)",
+   "note": "Kolya's recommendation of Burdovsky as best man omitted"
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": 29,
+   "kind": "omitted",
+   "ru": "«Ценою жизни ночь мою!..»",
+   "en": "I'd sell my soul for such a princess as that!",
+   "note": "quotation from Pushkin omitted"
+  },
+  {
+   "chapter": "4.X",
+   "ru_index": 39,
+   "kind": "compressed",
+   "ru": "Поутру она несколько ободрилась... машина в Петербург уйдет через четверть часа",
+   "en": "she saw him in the morning, he seemed to be quite himself again",
+   "note": "Vera's morning visit shortened"
+  },
+  {
+   "chapter": "4.IX",
+   "ru_index": 0,
+   "kind": "compressed",
+   "ru": "потому что сами, во многих случаях...",
+   "en": "we ourselves have the greatest possible difficulty",
+   "note": "narrator's apology paraphrased"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 25,
+   "kind": "compressed",
+   "ru": "Иной раз с парадного хода зайдет, и не увидишь",
+   "en": "Yes, he was.",
+   "note": "second sentence of porter's reply dropped"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 30,
+   "kind": "compressed",
+   "ru": "вдовы учительши, семейной и почтенной дамы... три недели назад",
+   "en": "a respectable widow, who had well-furnished rooms to let",
+   "note": "details of the widow and the timing trimmed"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 31,
+   "kind": "compressed",
+   "ru": "тощая, желтая тетка... бабушка в очках; в Семеновский полк",
+   "en": "The whole family, of all ages... a German lady",
+   "note": "aunt and grandmother omitted; Semenovsky regiment district not named"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 38,
+   "kind": "compressed",
+   "ru": "Странное ощущение овладело им... мучительно стремившееся осуществиться в какую-то мысль",
+   "en": "crossed the dark passage (which filled him with horrible impressions",
+   "note": "long passage on the strange sensation and dizzy departure shortened to a parenthesis; Liteinaya not named"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 41,
+   "kind": "compressed",
+   "ru": "в дураки, в преферанс, в мельники, в вист, в свои козыри",
+   "en": "either at “preference” or “little fool,” or “whist”",
+   "note": "list of card games shortened; description of the rooms omitted"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 43,
+   "kind": "compressed",
+   "ru": "может, Лебедев и знает что-нибудь... Рогожин к Ипполиту ездил",
+   "en": "of Vera Lebedeff, and of her father; of Hippolyte",
+   "note": "thoughts about Lebedev knowing something and Rogojin visiting Hippolyte lost"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 45,
+   "kind": "compressed",
+   "ru": "почему даже быть того не может, чтоб они наконец не сошлись?",
+   "en": "he could not have explained why",
+   "note": "prince's self-questioning cut"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 55,
+   "kind": "mistranslated",
+   "ru": "шагов пятьсот",
+   "en": "half a mile",
+   "note": "about 500 paces is much less than half a mile"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 68,
+   "kind": "mistranslated",
+   "ru": "с Пафнутьевной разговариваешь",
+   "en": "talking to the servant opposite",
+   "note": "Pafnutievna is the mother's servant; name lost and she is placed opposite"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 107,
+   "kind": "compressed",
+   "ru": "Потому, брат, дух... Это как там… в Москве?",
+   "en": "as they did at Moscow—you remember?",
+   "note": "prince's question merged into Rogojin's speech; RU 108 has no separate English"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 121,
+   "kind": "mistranslated",
+   "ru": "на полтора… али даже на два вершка; Он у меня всё в книге заложен лежал",
+   "en": "only went in a couple of inches; It has been inside the book ever since",
+   "note": "vershok is 4.4 cm so about 3 inches; 'always kept in a book' becomes 'ever since'"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 124,
+   "kind": "omitted",
+   "ru": "— Нет! — ... выговорил князь",
+   "en": "(nothing)",
+   "note": "prince's reply 'Нет!' left out"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 138,
+   "kind": "omitted",
+   "ru": "Еще кадет… кадет… кадет подскочил…",
+   "en": "Didn’t she whip him smartly, eh?",
+   "note": "the cadet who jumped forward is dropped"
+  },
+  {
+   "chapter": "4.XII",
+   "ru_index": 0,
+   "kind": "added",
+   "ru": "(heading)",
+   "en": "(nothing)",
+   "note": "Russian heading '§ Заключение' not translated"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 3,
+   "kind": "mistranslated",
+   "ru": "уроки, вынесенные семейством, страшно на него подействовали",
+   "en": "had given Adelaida much to think about",
+   "note": "'на него' is Prince Shch., Martin makes it Adelaida"
+  },
+  {
+   "chapter": "4.XII",
+   "ru_index": 3,
+   "kind": "added",
+   "ru": "в последнее время",
+   "en": "during the last six or seven months... as friend and confidant",
+   "note": "Martin adds a time span and 'confidant'"
+  },
+  {
+   "chapter": "4.XII",
+   "ru_index": 4,
+   "kind": "omitted",
+   "ru": "17-го января. 1869.",
+   "en": "(nothing)",
+   "note": "date line at end of the novel not translated"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 101,
+   "kind": "other",
+   "ru": "Дарье Алексеевне",
+   "en": "Dana Alexeyevna",
+   "note": "name garbled (later Daria Alexeyevna)"
+  }
+ ]
+}

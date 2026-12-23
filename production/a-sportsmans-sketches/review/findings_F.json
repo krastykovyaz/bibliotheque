@@ -1,0 +1,495 @@
+{
+ "alignment_notes": [
+  "XXII: 290 rows, aligner mostly correct.",
+  "Moved 'Lawless brutes! lawless brutes!' from row 77 to start of row 78 (Ru 78 'Само...управство').",
+  "Rows 82/83: Garnett merged two separate remarks into one sentence; placed in row 82, row 83 empty.",
+  "Rows 86/87: Russian 86 (crowd laughter) has no English; 'Alive!' moved to row 87 with 'He's a regular cat!'. Row 86 empty."
+ ],
+ "en_fixes": [
+  {
+   "story": "XXII",
+   "n": 91,
+   "old": "crowd,’ do you",
+   "new": "crowd, ‘do you"
+  },
+  {
+   "story": "XXII",
+   "n": 113,
+   "old": "twice—-perhaps",
+   "new": "twice—perhaps"
+  },
+  {
+   "story": "XXII",
+   "n": 153,
+   "old": "hurriedly.’ They",
+   "new": "hurriedly. ‘They"
+  },
+  {
+   "story": "XXII",
+   "n": 186,
+   "old": "Stay! This Cossack",
+   "new": "‘Stay! This Cossack"
+  },
+  {
+   "story": "XXII",
+   "n": 197,
+   "old": "village? Do you",
+   "new": "village! Do you"
+  },
+  {
+   "story": "XXII",
+   "n": 246,
+   "old": "best!’",
+   "new": "best!"
+  },
+  {
+   "story": "XXII",
+   "n": 264,
+   "old": "Tchertop-hanov,’ of",
+   "new": "Tchertop-hanov, ‘of"
+  }
+ ],
+ "ru_fixes": [],
+ "differences": [
+  {
+   "story": "XXII",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "«царствовал» по-прежнему",
+   "en": "had risen superior to them in former days",
+   "note": "'reigned as before' turned into 'risen superior'; 'неудачи' = 'disasters'"
+  },
+  {
+   "story": "XXII",
+   "n": 3,
+   "type": "other",
+   "ru": "окочурились",
+   "en": "had departed",
+   "note": "coarse 'croaked' softened"
+  },
+  {
+   "story": "XXII",
+   "n": 4,
+   "type": "number",
+   "ru": "в двух верстах",
+   "en": "a mile and a half",
+   "note": "2 versts is ~1.3 miles; converted measure"
+  },
+  {
+   "story": "XXII",
+   "n": 4,
+   "type": "other",
+   "ru": "всё кругом внезапно побагровело",
+   "en": "suffused with purple glow",
+   "note": "'багровый' is crimson/blood-red"
+  },
+  {
+   "story": "XXII",
+   "n": 16,
+   "type": "mistranslation",
+   "ru": "хамово ты отродье",
+   "en": "you low-born slave",
+   "note": "'Ham's spawn' (churl) rendered as 'slave'"
+  },
+  {
+   "story": "XXII",
+   "n": 17,
+   "type": "mistranslation",
+   "ru": "Он опять зашипел",
+   "en": "He began frowning again",
+   "note": "'hissed again' turned into frowning"
+  },
+  {
+   "story": "XXII",
+   "n": 26,
+   "type": "mistranslation",
+   "ru": "опоили ли ее дурманом",
+   "en": "drugged with laudanum",
+   "note": "'дурман' (datura/stupefying drug) specified as laudanum"
+  },
+  {
+   "story": "XXII",
+   "n": 39,
+   "type": "mistranslation",
+   "ru": "здорово живешь",
+   "en": "in your right senses",
+   "note": "'for no reason at all' misread"
+  },
+  {
+   "story": "XXII",
+   "n": 41,
+   "type": "mistranslation",
+   "ru": "А еще бессребреницей меня звал!",
+   "en": "And he used to say I didn't care for money",
+   "note": "speaker's address ('you called me') turned into third person"
+  },
+  {
+   "story": "XXII",
+   "n": 58,
+   "type": "other",
+   "ru": "накануне уехал",
+   "en": "the evening before",
+   "note": "'evening' added"
+  },
+  {
+   "story": "XXII",
+   "n": 64,
+   "type": "mistranslation",
+   "ru": "на своем любимом клеенчатом диванчике",
+   "en": "favourite checked sofa",
+   "note": "'oilcloth-covered' rendered as 'checked'"
+  },
+  {
+   "story": "XXII",
+   "n": 64,
+   "type": "addition",
+   "ru": "«Е...е...еич, се...да ад вас су...ша...ся»",
+   "en": "‘O—P—a—ey—E—e—yitch, I will o—bey you.’",
+   "note": "stammered speech rendered freely; extra 'O' and the gist 'obey' differ"
+  },
+  {
+   "story": "XXII",
+   "n": 64,
+   "type": "mistranslation",
+   "ru": "ударчики",
+   "en": "something rather like fits",
+   "note": "'little strokes' paraphrased; also 'жидовин'/other terms fine"
+  },
+  {
+   "story": "XXII",
+   "n": 65,
+   "type": "other",
+   "ru": "Он совсем одичал под конец",
+   "en": "He became a complete misanthrope",
+   "note": "'ran wild/grew savage' made 'misanthrope'"
+  },
+  {
+   "story": "XXII",
+   "n": 90,
+   "type": "other",
+   "ru": "скотинка помирать стала",
+   "en": "Some cow hereabouts died",
+   "note": "'cattle began to die' (plural, ongoing) reduced to one cow"
+  },
+  {
+   "story": "XXII",
+   "n": 93,
+   "type": "mistranslation",
+   "ru": "Мы его, значит, как зайца в поле...",
+   "en": "We shall be on the look-out for him.",
+   "note": "'we'll run him down like a hare in the field' softened"
+  },
+  {
+   "story": "XXII",
+   "n": 93,
+   "type": "other",
+   "ru": "нехриста",
+   "en": "(the Jew)",
+   "note": "'nekhrist' (unchristened) rendered as the Jew"
+  },
+  {
+   "story": "XXII",
+   "n": 86,
+   "type": "omission",
+   "ru": "Дружный хохот грянул среди толпы.",
+   "en": "",
+   "note": "Garnett has no equivalent of the crowd's burst of laughter; the next lines ('Alive!' 'regular cat') are moved to row 87"
+  },
+  {
+   "story": "XXII",
+   "n": 82,
+   "type": "other",
+   "ru": "Здоров драться-то! / С нагайкой-то! этак-то всякий!",
+   "en": "You're pretty free with your whip!",
+   "note": "two separate remarks by two voices merged into one; placed in row 82"
+  },
+  {
+   "story": "XXII",
+   "n": 99,
+   "type": "other",
+   "ru": "высокоблагородие / благородие",
+   "en": "your ex-shelency",
+   "note": "both titles (and 'ваше благородие' of the police officer, row 270 'your excellency') rendered with the same 'excellency' form; ranks flattened"
+  },
+  {
+   "story": "XXII",
+   "n": 102,
+   "type": "addition",
+   "ru": "сердце так и заколотилось",
+   "en": "beating like a sledge-hammer",
+   "note": "simile added"
+  },
+  {
+   "story": "XXII",
+   "n": 104,
+   "type": "mistranslation",
+   "ru": "от холки по спине",
+   "en": "from the forelock along the spine",
+   "note": "'холка' = withers, not forelock"
+  },
+  {
+   "story": "XXII",
+   "n": 104,
+   "type": "mistranslation",
+   "ru": "переступил передними ногами",
+   "en": "moved its hind legs",
+   "note": "front legs became hind legs"
+  },
+  {
+   "story": "XXII",
+   "n": 104,
+   "type": "other",
+   "ru": "искоса",
+   "en": "suspiciously",
+   "note": "'sidelong' became 'suspiciously'"
+  },
+  {
+   "story": "XXII",
+   "n": 126,
+   "type": "mistranslation",
+   "ru": "И обнял бы он этого жида",
+   "en": "he would have liked to kiss the Jew",
+   "note": "'embrace' became 'kiss'"
+  },
+  {
+   "story": "XXII",
+   "n": 127,
+   "type": "other",
+   "ru": "из полы в полу",
+   "en": "take from hand to hand",
+   "note": "traditional gesture of sealing a deal rendered by a loose gloss"
+  },
+  {
+   "story": "XXII",
+   "n": 130,
+   "type": "mistranslation",
+   "ru": "рысью — что в зыбке качает",
+   "en": "trotted, it was like rocking at sea",
+   "note": "'зыбка' = cradle, not sea"
+  },
+  {
+   "story": "XXII",
+   "n": 130,
+   "type": "other",
+   "ru": "Шагом идет — как в руках несет",
+   "en": "like being lulled to sleep in a nurse's arms",
+   "note": "'carried in arms' expanded"
+  },
+  {
+   "story": "XXII",
+   "n": 131,
+   "type": "other",
+   "ru": "мазью смазывал",
+   "en": "rubbed his hoofs with polish",
+   "note": "'ointment/grease' became 'polish'"
+  },
+  {
+   "story": "XXII",
+   "n": 137,
+   "type": "other",
+   "ru": "краснопегих",
+   "en": "spot and tan",
+   "note": "'red-pied' not exactly 'spot and tan'"
+  },
+  {
+   "story": "XXII",
+   "n": 138,
+   "type": "mistranslation",
+   "ru": "на каком-то странном животном вроде верблюда",
+   "en": "some strange beast of the nature of a unicorn; his unicorn",
+   "note": "'camel' replaced by 'unicorn' (twice)"
+  },
+  {
+   "story": "XXII",
+   "n": 138,
+   "type": "other",
+   "ru": "жандарму",
+   "en": "police-constable",
+   "note": "gendarme made constable"
+  },
+  {
+   "story": "XXII",
+   "n": 144,
+   "type": "name",
+   "ru": "Малешка! Малец!",
+   "en": "Malek! Malek!",
+   "note": "pet names of the horse replaced by 'Malek'"
+  },
+  {
+   "story": "XXII",
+   "n": 146,
+   "type": "other",
+   "ru": "казачок / чулан",
+   "en": "groom / loft",
+   "note": "'Cossack page boy' and 'closet' rendered as groom and loft (казачок is called 'groom' throughout)"
+  },
+  {
+   "story": "XXII",
+   "n": 150,
+   "type": "number",
+   "ru": "на целый аршин в ширину",
+   "en": "a good yard's width",
+   "note": "arshin (28 in) rendered as yard"
+  },
+  {
+   "story": "XXII",
+   "n": 214,
+   "type": "addition",
+   "ru": "для устроения надлежащей встречи",
+   "en": "ready for his immediate return",
+   "note": "'for a proper reception' changed; 'immediate' added"
+  },
+  {
+   "story": "XXII",
+   "n": 217,
+   "type": "name",
+   "ru": "в Ромны",
+   "en": "Romyon",
+   "note": "town Romny spelled Romyon"
+  },
+  {
+   "story": "XXII",
+   "n": 218,
+   "type": "name",
+   "ru": "Порфирий",
+   "en": "Perfishka",
+   "note": "the formal name Porfiry rendered with the pet name"
+  },
+  {
+   "story": "XXII",
+   "n": 231,
+   "type": "mistranslation",
+   "ru": "бурым треухом",
+   "en": "brown, three-cornered hat",
+   "note": "'треух' is an ear-flap cap, not three-cornered hat"
+  },
+  {
+   "story": "XXII",
+   "n": 231,
+   "type": "mistranslation",
+   "ru": "вышел свое «одоньишко» проведать",
+   "en": "come out into his back-garden",
+   "note": "'одонье' = stack of grain/hay, rendered 'back-garden'"
+  },
+  {
+   "story": "XXII",
+   "n": 231,
+   "type": "mistranslation",
+   "ru": "да кстати хоть что-нибудь у него выпросить",
+   "en": "to ask him a question about something",
+   "note": "'beg something from him' became 'ask a question'"
+  },
+  {
+   "story": "XXII",
+   "n": 235,
+   "type": "mistranslation",
+   "ru": "недельки две после покрова",
+   "en": "a fortnight before Intercession",
+   "note": "'after' became 'before'"
+  },
+  {
+   "story": "XXII",
+   "n": 224,
+   "type": "number",
+   "ru": "верстах в пяти",
+   "en": "four miles",
+   "note": "5 versts is ~3.3 miles"
+  },
+  {
+   "story": "XXII",
+   "n": 224,
+   "type": "number",
+   "ru": "шагов восемь ширины да сажени две глубины",
+   "en": "eight feet wide and fourteen feet deep",
+   "note": "paces rendered as feet; sazhen converted"
+  },
+  {
+   "story": "XXII",
+   "n": 227,
+   "type": "mistranslation",
+   "ru": "погнал коня прямо вперед, в гору",
+   "en": "down the hill",
+   "note": "uphill became downhill"
+  },
+  {
+   "story": "XXII",
+   "n": 239,
+   "type": "mistranslation",
+   "ru": "словно кто рогатиной толкнул",
+   "en": "as though someone had driven a dagger",
+   "note": "boar-spear became dagger"
+  },
+  {
+   "story": "XXII",
+   "n": 248,
+   "type": "number",
+   "ru": "полведра водки",
+   "en": "a gallon of vodka",
+   "note": "half a vedro (~6 litres) rendered as a gallon"
+  },
+  {
+   "story": "XXII",
+   "n": 252,
+   "type": "mistranslation",
+   "ru": "несколько пистонов",
+   "en": "some cartridges",
+   "note": "percussion caps became cartridges"
+  },
+  {
+   "story": "XXII",
+   "n": 253,
+   "type": "other",
+   "ru": "отвязал недоуздок от яслей",
+   "en": "unhooked a halter from a nail",
+   "note": "manger changed to nail"
+  },
+  {
+   "story": "XXII",
+   "n": 265,
+   "type": "mistranslation",
+   "ru": "взвел курок",
+   "en": "drawn the trigger",
+   "note": "'cocked' became 'drawn the trigger'"
+  },
+  {
+   "story": "XXII",
+   "n": 270,
+   "type": "other",
+   "ru": "ваше благородие / становой",
+   "en": "your excellency / commissioner of police",
+   "note": "rank title raised; also 'так вот я и боюсь' expanded to 'afraid of getting into trouble'"
+  },
+  {
+   "story": "XXII",
+   "n": 283,
+   "type": "mistranslation",
+   "ru": "под глянцевитыми веками",
+   "en": "under leaden lids",
+   "note": "'glossy' became 'leaden'"
+  },
+  {
+   "story": "XXII",
+   "n": 286,
+   "type": "name",
+   "ru": "Столбовой дворянин Пантелей Чертопханов",
+   "en": "Panteley Eremyitch of the ancient hereditary nobility",
+   "note": "surname replaced by patronymic"
+  },
+  {
+   "story": "XXII",
+   "n": 287,
+   "type": "other",
+   "ru": "вытянувшись как пласт",
+   "en": "flat as an empty sack",
+   "note": "'stretched like a slab/layer' changed"
+  },
+  {
+   "story": "XXII",
+   "n": 77,
+   "type": "other",
+   "ru": "приговаривая прерывистым голосом",
+   "en": "shouting in broken tones",
+   "note": "fine; stammered 'Само...управство' becomes 'Lawless brutes!' (meaning 'self-rule/lynching' lost)"
+  }
+ ]
+}

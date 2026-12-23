@@ -1,0 +1,117 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "4.2.XVI",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      18,
+      19
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      20,
+      21
+     ]
+    }
+   ],
+   "why": "RU[17] begins with 'Ну что такое? От кого?', which is EN[20] ('Well, what is it? From whom?'); machine put it in the previous group."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "4.2.XIV",
+   "ru_par": 18,
+   "en_par": 18,
+   "kind": "mistranslation",
+   "ru": "похлебкою из ржаной муки с лошадиным мясом",
+   "en": "supper of buckwheat soup with horseflesh",
+   "note": "Russian says rye-flour soup; Maude has buckwheat."
+  },
+  {
+   "chapter": "4.2.XIV",
+   "ru_par": 24,
+   "en_par": 24,
+   "kind": "mistranslation",
+   "ru": "И всё это мое, и всё это во мне, и всё это я!",
+   "en": "all that is me, all that is within me, and it is all I!",
+   "note": "First clause is 'all this is mine'; Maude's 'is me' shifts it (minor)."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.2.XVII",
+   "old": "мало сыпал по ночам",
+   "new": "мало спал по ночам",
+   "why": "typo: сыпал for спал"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "4.2.XVII",
+   "old": "Thou has heard our prayer",
+   "new": "Thou hast heard our prayer",
+   "why": "typo"
+  },
+  {
+   "chapter": "4.2.XVIII",
+   "old": "all his soldiers--fled",
+   "new": "all his soldiers—fled",
+   "why": "double hyphen for em dash, as elsewhere"
+  }
+ ],
+ "ru_source_decisions": [],
+ "captions": {
+  "4.2.XIV": {
+   "en": "The prisoners join the retreat",
+   "ru": "Пленные выходят на Калужскую дорогу"
+  },
+  "4.2.XV": {
+   "en": "Dokhtúrov and the Fominsk report",
+   "ru": "Дохтуров и донесение из Фоминского"
+  },
+  "4.2.XVI": {
+   "en": "Bolkhovítinov's news at headquarters",
+   "ru": "Болховитинов с вестью в штабе"
+  },
+  "4.2.XVII": {
+   "en": "Kutúzov hears of Napoleon's departure",
+   "ru": "Кутузов узнаёт о выходе Наполеона"
+  },
+  "4.2.XVIII": {
+   "en": "The French army's flight begins",
+   "ru": "Начало бегства французской армии"
+  },
+  "4.2.XIX": {
+   "en": "The French march toward Smolénsk",
+   "ru": "Французы идут к Смоленску"
+  },
+  "4.3.I": {
+   "en": "Borodinó, the cudgel, and history",
+   "ru": "Бородино, дубина и история"
+  },
+  "4.3.II": {
+   "en": "Guerrilla war and the army's spirit",
+   "ru": "Партизанская война и дух войска"
+  },
+  "4.3.III": {
+   "en": "Denísov plans to attack a convoy",
+   "ru": "Денисов готовит нападение на транспорт"
+  }
+ },
+ "uncertain": [
+  "4.2.XIX ru: 'правианту' (RU[2]) looks like an old/odd spelling of 'провианту'; left unchanged.",
+  "4.3.II en par 9: 'in two—or three-line formation' possibly Maude's 'two- or three-line'; left."
+ ],
+ "source_notes": "No Russian source disagreement section in these chapters. Maude renders Russian versts as miles and Litashëvka for Леташевка (original).",
+ "coverage": "All nine chapters read completely, every group, both languages."
+}

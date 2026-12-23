@@ -1,0 +1,868 @@
+{
+ "slug": "yama",
+ "prefix": "Yama",
+ "lang": "en",
+ "title": "Yama (The Pit)",
+ "author": "Alexander Kuprin",
+ "author_ru": "Александр Куприн",
+ "year": 1915,
+ "title_original": "Яма",
+ "publication_note": "Part One 1909 (in the miscellany «Земля»), Part Two 1914, Part Three 1915",
+ "source_note": "Russian text from ru.wikisource.org («Яма», the text of Kuprin’s Collected Works, vol. 5, Moscow 1958), checked word by word against the az.lib.ru copy: all three parts, 38 chapters, unabridged; only markup was left out, the author’s dedication (present in the lib.ru copy, absent from wikisource) was added, and obvious scan errors were corrected (129 small fixes, listed in source_fixes.json). The author numbered parts and chapters but gave them no titles, so none are added. English translation by Bernard Guilbert Guerney (1922), from Project Gutenberg ebook #4706; his introduction, translator’s note and 31 footnotes are left out, and his paragraphing was adapted to the Russian, so that every English paragraph faces its Russian paragraph. His version follows the Russian closely and is complete in prose; it is old and sometimes free, the songs are rendered loosely (28 Russian paragraphs, mostly lines of nonsense singing, have no English), and the differences found are listed in differences.json.",
+ "translated_from": "the Russian original (existing English translation by Bernard Guilbert Guerney, 1922; Project Gutenberg #4706)",
+ "translation_credit": {
+  "translator": "Bernard Guilbert Guerney",
+  "year": 1922,
+  "work": "Yama [The Pit], a Novel in Three Parts",
+  "source": "Project Gutenberg ebook #4706",
+  "gutenberg_id": 4706,
+  "url": "https://www.gutenberg.org/ebooks/4706",
+  "status": "public domain in the United States (first published 1922, before 1929); Project Gutenberg distributes it as free to use in the USA",
+  "year_note": "The Gutenberg file names the translator and carries his introduction dated New York City, January 1922, and a note that the edition was printed for private circulation (950 copies for America, 550 for Great Britain); it gives no publisher and no copyright page. 1922 as the year of publication rests on that dateline; the publisher and the exact date of issue are not verified. Guerney’s own death date was not checked.",
+  "edits": "typography only (line breaks joined, _italics_ marks dropped, the translator’s 31 footnotes and bracketed markers left out of the text); 46 typographical slips of the Gutenberg text corrected (see review/applied_log.json); paragraphs re-cut to the Russian paragraphs without changing the translator’s wording otherwise",
+  "differences": "alignment.json and differences.json: 82 differences found by seven second readers (49 mistranslations of a word or detail, 8 omissions, 6 additions, 5 compressions, 14 other); 28 of the 2,460 Russian paragraphs have no English (left empty), nearly all of them lines of nonsense or dialect singing; the English text is otherwise complete: 119,038 words against 92,445 Russian words (ratio 1.29, the same in every chapter)"
+ },
+ "text_note": "The English text is Bernard Guilbert Guerney’s translation (1922, public domain), cut to the Russian paragraphs. It follows the original closely; where he gave no English for a Russian line, the English is left empty and nothing is added. This novel is for adult readers.",
+ "toc_num_mm": 14,
+ "parts": [
+  "1.I",
+  "1.II",
+  "1.III",
+  "1.IV",
+  "1.V",
+  "1.VI",
+  "1.VII",
+  "1.VIII",
+  "1.IX",
+  "1.X",
+  "1.XI",
+  "1.XII",
+  "2.I",
+  "2.II",
+  "2.III",
+  "2.IV",
+  "2.V",
+  "2.VI",
+  "2.VII",
+  "2.VIII",
+  "2.IX",
+  "2.X",
+  "2.XI",
+  "2.XII",
+  "2.XIII",
+  "2.XIV",
+  "2.XV",
+  "2.XVI",
+  "2.XVII",
+  "3.I",
+  "3.II",
+  "3.III",
+  "3.IV",
+  "3.V",
+  "3.VI",
+  "3.VII",
+  "3.VIII",
+  "3.IX"
+ ],
+ "names": {
+  "1.I": "Part One · Chapter I",
+  "1.II": "Part One · Chapter II",
+  "1.III": "Part One · Chapter III",
+  "1.IV": "Part One · Chapter IV",
+  "1.V": "Part One · Chapter V",
+  "1.VI": "Part One · Chapter VI",
+  "1.VII": "Part One · Chapter VII",
+  "1.VIII": "Part One · Chapter VIII",
+  "1.IX": "Part One · Chapter IX",
+  "1.X": "Part One · Chapter X",
+  "1.XI": "Part One · Chapter XI",
+  "1.XII": "Part One · Chapter XII",
+  "2.I": "Part Two · Chapter I",
+  "2.II": "Part Two · Chapter II",
+  "2.III": "Part Two · Chapter III",
+  "2.IV": "Part Two · Chapter IV",
+  "2.V": "Part Two · Chapter V",
+  "2.VI": "Part Two · Chapter VI",
+  "2.VII": "Part Two · Chapter VII",
+  "2.VIII": "Part Two · Chapter VIII",
+  "2.IX": "Part Two · Chapter IX",
+  "2.X": "Part Two · Chapter X",
+  "2.XI": "Part Two · Chapter XI",
+  "2.XII": "Part Two · Chapter XII",
+  "2.XIII": "Part Two · Chapter XIII",
+  "2.XIV": "Part Two · Chapter XIV",
+  "2.XV": "Part Two · Chapter XV",
+  "2.XVI": "Part Two · Chapter XVI",
+  "2.XVII": "Part Two · Chapter XVII",
+  "3.I": "Part Three · Chapter I",
+  "3.II": "Part Three · Chapter II",
+  "3.III": "Part Three · Chapter III",
+  "3.IV": "Part Three · Chapter IV",
+  "3.V": "Part Three · Chapter V",
+  "3.VI": "Part Three · Chapter VI",
+  "3.VII": "Part Three · Chapter VII",
+  "3.VIII": "Part Three · Chapter VIII",
+  "3.IX": "Part Three · Chapter IX"
+ },
+ "art": {
+  "1.I": "s01_yama_dusk_opener",
+  "2.I": "s02_quarter_years_later",
+  "3.I": "s05_weeping"
+ },
+ "figures": [
+  {
+   "part": "1.II",
+   "after": 1,
+   "art": "s01_sleepy_salon",
+   "caption": "The hall at two in the afternoon",
+   "caption_ru": "Зала в два часа дня"
+  },
+  {
+   "part": "1.III",
+   "after": 13,
+   "art": "s01_tamara_sewing",
+   "caption": "Tamara sews, the girls talk",
+   "caption_ru": "Тамара шьет, девушки болтают"
+  },
+  {
+   "part": "1.V",
+   "after": 31,
+   "art": "s01_hall_evening",
+   "caption": "Evening in the hall",
+   "caption_ru": "Вечер в зале"
+  },
+  {
+   "part": "1.VII",
+   "after": 1,
+   "art": "s01_vanka_vstanka",
+   "caption": "Vanka-Vstanka arrives",
+   "caption_ru": "Приходит Ванька-Встанька"
+  },
+  {
+   "part": "1.IX",
+   "after": 1,
+   "art": "s02_porch_dusk",
+   "caption": "The students arrive at the house",
+   "caption_ru": "Студенты у подъезда"
+  },
+  {
+   "part": "1.IX",
+   "after": 99,
+   "art": "s02_platonov_talks",
+   "caption": "Platonov speaks at the table",
+   "caption_ru": "Платонов говорит за столом"
+  },
+  {
+   "part": "1.X",
+   "after": 60,
+   "art": "s02_after_quarrel",
+   "caption": "After the quarrel",
+   "caption_ru": "После ссоры"
+  },
+  {
+   "part": "1.XI",
+   "after": 87,
+   "art": "s02_orange_glass",
+   "caption": "Through the orange glass",
+   "caption_ru": "Сквозь оранжевое стекло"
+  },
+  {
+   "part": "2.II",
+   "after": 1,
+   "art": "s03_train_compartment",
+   "caption": "Gorizont on the southern train",
+   "caption_ru": "Горизонт в поезде"
+  },
+  {
+   "part": "2.II",
+   "after": 89,
+   "art": "s03_evening_station",
+   "caption": "Arrival at the town at sunset",
+   "caption_ru": "Приезд в город на закате"
+  },
+  {
+   "part": "2.VI",
+   "after": 3,
+   "art": "s03_cafe_chantant_room",
+   "caption": "The cafe-chantant, a bored evening",
+   "caption_ru": "Скучный вечер в кафешантане"
+  },
+  {
+   "part": "2.VII",
+   "after": 120,
+   "art": "s03_song_at_piano",
+   "caption": "The singer at the piano",
+   "caption_ru": "Артистка за пианино"
+  },
+  {
+   "part": "2.IX",
+   "after": 1,
+   "art": "s03_dawn_cab",
+   "caption": "Dawn ride with Lyubka",
+   "caption_ru": "Утренняя езда с Любкой"
+  },
+  {
+   "part": "2.XI",
+   "after": 1,
+   "art": "s04_hotel_corridor",
+   "caption": "A sleepless morning in the corridor",
+   "caption_ru": "Бессонное утро в коридоре"
+  },
+  {
+   "part": "2.XIII",
+   "after": 1,
+   "art": "s04_morning_tea",
+   "caption": "Tea with Lyubka",
+   "caption_ru": "Чай с Любкой"
+  },
+  {
+   "part": "2.XIV",
+   "after": 4,
+   "art": "s04_sparrows_cabinet",
+   "caption": "The students decide Lyubka's fate",
+   "caption_ru": "Студенты решают судьбу Любки"
+  },
+  {
+   "part": "2.XV",
+   "after": 16,
+   "art": "s04_shuttered_hall",
+   "caption": "The shuttered hall by day",
+   "caption_ru": "Дом с закрытыми ставнями"
+  },
+  {
+   "part": "2.XVI",
+   "after": 1,
+   "art": "s05_edge_flat",
+   "caption": "The little flat on the edge",
+   "caption_ru": "Квартирка на окраине"
+  },
+  {
+   "part": "2.XVII",
+   "after": 4,
+   "art": "s05_chemistry",
+   "caption": "Lessons in chemistry",
+   "caption_ru": "Уроки химии"
+  },
+  {
+   "part": "3.III",
+   "after": 35,
+   "art": "s05_vanka_hall",
+   "caption": "The dance hall, a rainy evening",
+   "caption_ru": "Зала в дождливый вечер"
+  },
+  {
+   "part": "3.III",
+   "after": 231,
+   "art": "s05_back_door",
+   "caption": "The back door at night",
+   "caption_ru": "Чёрный ход ночью"
+  },
+  {
+   "part": "3.IV",
+   "after": 1,
+   "art": "s06_melon_barge",
+   "caption": "Watermelons on the quay",
+   "caption_ru": "Арбузы на пристани"
+  },
+  {
+   "part": "3.IV",
+   "after": 57,
+   "art": "s06_tavern_zhenka",
+   "caption": "Zhenka tells her trouble",
+   "caption_ru": "Женька рассказывает"
+  },
+  {
+   "part": "3.VI",
+   "after": 8,
+   "art": "s06_hall_gathered",
+   "caption": "The hall after Zhenka",
+   "caption_ru": "Зал после Женьки"
+  },
+  {
+   "part": "3.VII",
+   "after": 12,
+   "art": "s06_singer_divan",
+   "caption": "Tamara asks the singer",
+   "caption_ru": "Тамара у певицы"
+  },
+  {
+   "part": "3.VIII",
+   "after": 68,
+   "art": "s06_funeral_road",
+   "caption": "The road to the cemetery",
+   "caption_ru": "Дорога на кладбище"
+  }
+ ],
+ "art_alt": {
+  "s01_yama_dusk_opener": "Two streets of the Yama quarter at dusk: low houses with carved porches, red lanterns over the doors, a cab and a few small figures.",
+  "s01_sleepy_salon": "The empty hall of Anna Markovna's house at two in the afternoon: drawn curtains, plush chairs along the walls, a piano, sedge strewn on the floor for Trinity.",
+  "s01_tamara_sewing": "In a plain bedroom Tamara sews by the window while two girls sit on the edge of the bed and talk in the long dull afternoon.",
+  "s01_hall_evening": "The lit hall in the evening: Zhenya in an orange dress walks past the mirrors while two girls play cards on chairs and the pianist waits.",
+  "s01_vanka_vstanka": "The hall fills with night visitors: tall old Vanka-Vstanka in a forester's uniform at the door, the doorman beside him, girls laughing on the chairs.",
+  "s02_porch_dusk": "At dusk the students arrive at the lit porch of Anna Markovna's house under red lanterns; the doorman waits in the doorway.",
+  "s02_platonov_talks": "In a small parlour the reporter Platonov talks quietly at a table with coffee and liqueur while the students and two girls listen.",
+  "s02_after_quarrel": "Late at night in the parlour Lichonin rises to go and bring back the quarrelling friends; Platonov sits dejected beside the glasses.",
+  "s02_orange_glass": "Two dark figures in the hall look through the orange stained-glass window at a small man ringing the neighbouring house's door in the dawn.",
+  "s02_quarter_years_later": "Years later the old Yamkas is a quiet outskirts: a shuttered house with an unlit lantern, kitchen gardens, a pig and a carter.",
+  "s03_train_compartment": "In a stuffy second-class compartment a talkative salesman and his wife sit facing a general, a landowner and a young second lieutenant, with ripe wheat fields passing the",
+  "s03_evening_station": "At sunset the train stands at the station of the southern town; a stout salesman, his wife and a group of travelling girls with bundles wait among porters and trunks on t",
+  "s03_cafe_chantant_room": "In a red private room of the suburban cafe-chantant, a famous singer, a baroness and two men sit at a table with bottles, bored, while coloured garden lanterns glow outsi",
+  "s03_song_at_piano": "In the lamp-lit hall of the house the famous singer plays the piano while the girls sit on chairs along the wall and Tamara stands listening in silence.",
+  "s03_dawn_cab": "In the grey-pink dawn an old cabman drives down an empty street while the student, talking eagerly, sits beside a sleepy young woman who rests her head against him.",
+  "s04_hotel_corridor": "In a dim hotel corridor lit by a dying tin lamp and two skylights, the student Lichonin leans against the wall by his door in the grey early morning.",
+  "s04_morning_tea": "In a sunny room Lichonin fusses with the samovar and rolls on the table while Lyubka sits and watches him quietly.",
+  "s04_sparrows_cabinet": "In a small private room of the restaurant lit by gas, four students and Lyubka sit round a table; the high window shows only boots and umbrellas passing.",
+  "s04_shuttered_hall": "In the dim, shuttered hall of the house on Yamskaya a lone student waits among painted furniture while dusty blue shafts of light fall through heart-shaped holes.",
+  "s05_edge_flat": "At the sunny edge of town Lichonin strides off along a dirt road from a small cottage where Lyuba stands by the fence.",
+  "s05_chemistry": "By a lamp on a table of flasks and bottles, a serious young man lectures while Lyuba watches, puzzled, from the other side.",
+  "s05_weeping": "In a small room lit by a lamp, Lyuba sits on a bed and weeps on Zhenka's shoulder.",
+  "s05_vanka_hall": "In the dance hall on a rainy evening, a little buffoon bows to two cadets while girls sit along the wall and the pianist waits.",
+  "s05_back_door": "At night in the rain the doorman Simeon stands with a lantern at the lit back door; two men wait by a cart at the gate.",
+  "s06_melon_barge": "In a grey drizzle, stevedores pass watermelons from a barge up the quay to a loaded cart; Platonov works among them as the second man.",
+  "s06_tavern_zhenka": "In a cheap tavern over kvass and plates, Platonov listens to Zhenka in a plain grey dress and straw hat as she tells him about herself.",
+  "s06_hall_gathered": "In the dim dance hall the girls sit silent on chairs along the wall while the housekeeper in black silk stands at the centre, after Zhenka's death.",
+  "s06_singer_divan": "The famous singer lies tired on an ottoman under a Tekin carpet while Tamara, in green, sits at a distance and asks for her help.",
+  "s06_funeral_road": "In cold bright sunshine a small funeral passes the mouth of the Yamskaya street toward the cemetery hill; women watch from the doorways."
+ },
+ "focus": {
+  "s01_yama_dusk_opener": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.36,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "s01_sleepy_salon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.12,
+    0.8
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "s01_tamara_sewing": [
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.55,
+    0.78
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "s01_hall_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.63,
+    0.8
+   ],
+   [
+    0.35,
+    0.8
+   ]
+  ],
+  "s01_vanka_vstanka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.68,
+    0.7
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "s02_porch_dusk": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "s02_platonov_talks": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.62,
+    0.7
+   ],
+   [
+    0.35,
+    0.78
+   ]
+  ],
+  "s02_after_quarrel": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.75
+   ],
+   [
+    0.35,
+    0.78
+   ]
+  ],
+  "s02_orange_glass": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.25,
+    0.8
+   ]
+  ],
+  "s02_quarter_years_later": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.8,
+    0.75
+   ]
+  ],
+  "s03_train_compartment": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.72
+   ],
+   [
+    0.8,
+    0.72
+   ]
+  ],
+  "s03_evening_station": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.43,
+    0.75
+   ],
+   [
+    0.82,
+    0.75
+   ]
+  ],
+  "s03_cafe_chantant_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.62,
+    0.7
+   ],
+   [
+    0.82,
+    0.35
+   ]
+  ],
+  "s03_song_at_piano": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.58,
+    0.68
+   ],
+   [
+    0.2,
+    0.7
+   ]
+  ],
+  "s03_dawn_cab": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.45,
+    0.78
+   ],
+   [
+    0.62,
+    0.65
+   ]
+  ],
+  "s04_hotel_corridor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.82,
+    0.4
+   ]
+  ],
+  "s04_morning_tea": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.8
+   ],
+   [
+    0.64,
+    0.8
+   ]
+  ],
+  "s04_sparrows_cabinet": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.15
+   ],
+   [
+    0.55,
+    0.62
+   ]
+  ],
+  "s04_shuttered_hall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.5,
+    0.88
+   ]
+  ],
+  "s05_edge_flat": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.65,
+    0.8
+   ]
+  ],
+  "s05_chemistry": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.27,
+    0.9
+   ],
+   [
+    0.74,
+    0.9
+   ]
+  ],
+  "s05_weeping": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.38,
+    0.8
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "s05_vanka_hall": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.85
+   ],
+   [
+    0.2,
+    0.8
+   ]
+  ],
+  "s05_back_door": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.85,
+    0.85
+   ]
+  ],
+  "s06_melon_barge": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.7,
+    0.8
+   ]
+  ],
+  "s06_tavern_zhenka": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.73,
+    0.55
+   ]
+  ],
+  "s06_hall_gathered": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.5,
+    0.65
+   ]
+  ],
+  "s06_singer_divan": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.58,
+    0.55
+   ],
+   [
+    0.14,
+    0.78
+   ]
+  ],
+  "s06_funeral_road": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.42,
+    0.7
+   ],
+   [
+    0.8,
+    0.62
+   ]
+  ]
+ },
+ "fx": {
+  "s01_hall_evening": "flicker",
+  "s01_vanka_vstanka": "flicker",
+  "s02_platonov_talks": "flicker",
+  "s02_after_quarrel": "flicker",
+  "s03_cafe_chantant_room": "flicker",
+  "s03_song_at_piano": "flicker",
+  "s04_hotel_corridor": "flicker",
+  "s04_sparrows_cabinet": "flicker",
+  "s05_chemistry": "flicker",
+  "s05_weeping": "flicker",
+  "s05_vanka_hall": "flicker",
+  "s05_back_door": "rain",
+  "s06_melon_barge": "rain",
+  "s06_tavern_zhenka": "flicker",
+  "s06_hall_gathered": "flicker",
+  "s06_funeral_road": "leaves"
+ },
+ "glossary": [
+  [
+   "Yama",
+   "the Russian word for a hollow or pit, and also for a post-station (yam) where stage-drivers (yamshchiks) lived; the novel’s quarter of licensed brothels grew over the old stage-drivers’ settlement and took its name, Yama, “the Pit”, as the book’s title says."
+  ],
+  [
+   "Great and Little Yamskaya",
+   "the two streets of the quarter. The houses on Great Yamskaya charge more (from one to three roubles a visit); Little Yamskaya, visited by soldiers and workmen, is much poorer."
+  ],
+  [
+   "rouble, kopeck",
+   "the rouble (100 kopecks) was the Russian money; the novel keeps accounts in them, from the three roubles a visit at the finest house to the fifty kopecks on Little Yamskaya."
+  ],
+  [
+   "verst",
+   "a Russian mile, about 1.07 km (two thirds of an English mile)."
+  ],
+  [
+   "house-keeper (economka)",
+   "in a house of this kind the economka keeps the house and the order and watches the women; the owner, often a woman, is called the madam or, in Russian, the “mistress”."
+  ],
+  [
+   "student, reporter, the intelligentsia",
+   "Lichonin and Yarchenko are university students, Platonov a newspaper reporter: the educated young men of the 1900s, liberal in talk, whom the book watches closely as visitors to the quarter."
+  ],
+  [
+   "names",
+   "Guerney’s spellings differ from the modern ones: Jennka (Zhenka, Zhenya, also Jennie), Liubka (Lyubka), Lichonin (Likhonin), Soloviev (Solovyov), Horizon (Gorizont), Emma Edwardovna (Emma Eduardovna)."
+  ]
+ ],
+ "thumb_art": "s01_yama_dusk_opener",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVEL<br>IN THREE PARTS",
+ "cover_bg": [
+  "#1a1426",
+  "#140e18"
+ ],
+ "summary": "A reporter, two students and the women of a licensed brothel in the Yamskaya quarter of a southern Russian city: Kuprin’s unsparing and compassionate novel of the daily life of prostitution, for adult readers.",
+ "site_description": "“I know that many will find this novel immoral and indecent,” Kuprin wrote in his dedication, “nevertheless, I dedicate it with all my heart to mothers and youths.” Yama, “the Pit”, is the quarter of a southern Russian city where the licensed brothels stand in two streets under red lanterns. Kuprin follows the house of Anna Markovna and its women, such as the proud and bitter Jennka, quiet Tamara and young Liubka, and the men who pass through: the reporter Platonov, who wants to write the truth about it, and the students Lichonin and Yarchenko, who discuss it as an idea until one of them tries to take a woman out of it. Published in three parts (1909, 1914, 1915), it is a serious, much debated classic, written without titillation: the horror, as Platonov says, is that there is no horror, only the everyday trade. This is a novel for adult readers, as the author knew. Complete, 38 chapters, in Bernard Guilbert Guerney’s English translation (1922), paragraph by paragraph beside the Russian original, with illustrations.",
+ "tags": [
+  "Kuprin",
+  "Alexander Kuprin",
+  "Yama",
+  "The Pit",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "social realism",
+  "public domain",
+  "English translation",
+  "Bernard Guilbert Guerney",
+  "adult readers"
+ ],
+ "hashtags": "#Kuprin #Yama #ThePit #classicliterature #russianliterature #publicdomain #novel",
+ "ru": {
+  "title": "Яма",
+  "author": "Александр Куприн",
+  "names": {
+   "1.I": "Часть первая · Глава I",
+   "1.II": "Часть первая · Глава II",
+   "1.III": "Часть первая · Глава III",
+   "1.IV": "Часть первая · Глава IV",
+   "1.V": "Часть первая · Глава V",
+   "1.VI": "Часть первая · Глава VI",
+   "1.VII": "Часть первая · Глава VII",
+   "1.VIII": "Часть первая · Глава VIII",
+   "1.IX": "Часть первая · Глава IX",
+   "1.X": "Часть первая · Глава X",
+   "1.XI": "Часть первая · Глава XI",
+   "1.XII": "Часть первая · Глава XII",
+   "2.I": "Часть вторая · Глава I",
+   "2.II": "Часть вторая · Глава II",
+   "2.III": "Часть вторая · Глава III",
+   "2.IV": "Часть вторая · Глава IV",
+   "2.V": "Часть вторая · Глава V",
+   "2.VI": "Часть вторая · Глава VI",
+   "2.VII": "Часть вторая · Глава VII",
+   "2.VIII": "Часть вторая · Глава VIII",
+   "2.IX": "Часть вторая · Глава IX",
+   "2.X": "Часть вторая · Глава X",
+   "2.XI": "Часть вторая · Глава XI",
+   "2.XII": "Часть вторая · Глава XII",
+   "2.XIII": "Часть вторая · Глава XIII",
+   "2.XIV": "Часть вторая · Глава XIV",
+   "2.XV": "Часть вторая · Глава XV",
+   "2.XVI": "Часть вторая · Глава XVI",
+   "2.XVII": "Часть вторая · Глава XVII",
+   "3.I": "Часть третья · Глава I",
+   "3.II": "Часть третья · Глава II",
+   "3.III": "Часть третья · Глава III",
+   "3.IV": "Часть третья · Глава IV",
+   "3.V": "Часть третья · Глава V",
+   "3.VI": "Часть третья · Глава VI",
+   "3.VII": "Часть третья · Глава VII",
+   "3.VIII": "Часть третья · Глава VIII",
+   "3.IX": "Часть третья · Глава IX"
+  },
+  "note": "Роман в трёх частях, 1909–1915. Для взрослых читателей. Полный текст для чтения с английским переводом Бернарда Гилберта Герни и оригинальными иллюстрациями.",
+  "source_note": "Текст с ru.wikisource.org («Яма», по Собранию сочинений Куприна, т. 5, М., 1958), сверен слово за словом с копией на az.lib.ru: три части, 38 глав, без сокращений; убрана только разметка, добавлено авторское посвящение (в копии lib.ru оно есть, на Викитеке нет), исправлены явные ошибки распознавания (129 мелких исправлений, список в source_fixes.json). Автор нумеровал части и главы, но названий им не давал, поэтому названий здесь нет. Английский перевод Бернарда Гилберта Герни (Bernard Guilbert Guerney, 1922) по изданию Project Gutenberg № 4706; введение, примечание и 31 сноска переводчика опущены, абзацы приведены к русскому тексту, так что каждому английскому абзацу соответствует русский. Перевод близок к оригиналу и в прозе полон, но он старый и местами вольный; песни переданы приблизительно (28 русских абзацев, в основном строки бессмысленного пения, остались без английского); найденные расхождения перечислены в differences.json.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "«Знаю, что многие найдут эту повесть безнравственной и неприличной, тем не менее от всего сердца посвящаю ее матерям и юношеству». Яма — слобода на окраине южного города, где в двух улицах под красными фонарями стоят дома терпимости. Куприн идёт по дому Анны Марковны и его обитательницам, гордой и озлобленной Женьке, тихой Тамаре, молодой Любке, и по мужчинам, которые приходят туда: репортёру Платонову, который хочет написать об этом правду, и студентам Лихонину и Ярченко, которые обсуждают это как идею, пока один из них не пробует увести отсюда женщину. Роман вышел тремя частями (1909, 1914, 1915); это серьёзная классика, написанная без пикантности: ужас, как говорит Платонов, в том, что никакого ужаса нет, а есть будничное ремесло. Роман для взрослых читателей. Полностью, 38 глав; английский перевод Бернарда Гилберта Герни (1922) абзац за абзацем рядом с русским текстом.",
+  "thumb_sub": "РОМАН<br>В ТРЁХ ЧАСТЯХ",
+  "hashtags": "#Куприн #Яма #русскаяклассика #общественноедостояние #роман",
+  "tags": [
+   "Куприн",
+   "Александр Куприн",
+   "Яма",
+   "русская классика",
+   "роман",
+   "читать онлайн",
+   "для взрослых"
+  ]
+ }
+}

@@ -1,0 +1,751 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "X",
+   "replace_groups_from_index": 8,
+   "replace_groups_to_index": 10,
+   "new_groups": [
+    {
+     "ru": [
+      9,
+      10,
+      11
+     ],
+     "en": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      11,
+      12
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      16
+     ]
+    }
+   ],
+   "why": "EN 11 ('The same day Nikolai Petrovitch was sitting with his brother...') translates the start of RU 12, but was attached to the previous group; and RU 14, 15 (Nikolai: 'No, brother...', Paul: 'And what a repulsive conceit') are EN 14 and 15, not merged into one group with RU 16 / EN 16. Everything shifts by the lead-in sentence."
+  },
+  {
+   "chapter": "X",
+   "replace_groups_from_index": 77,
+   "replace_groups_to_index": 78,
+   "new_groups": [
+    {
+     "ru": [
+      88,
+      89
+     ],
+     "en": [
+      95
+     ]
+    },
+    {
+     "ru": [
+      90
+     ],
+     "en": [
+      96
+     ]
+    },
+    {
+     "ru": [
+      91
+     ],
+     "en": [
+      97
+     ]
+    }
+   ],
+   "why": "RU 90 'А только ругаться?' (Paul) is EN 96 'You have decided merely to deny everything?' and RU 91 'И ругаться.' (Bazarov) is EN 97; the machine grouping glued EN 96 (Paul's question) to Bazarov's reply RU 88-89 and left RU 90+91 against one English line."
+  },
+  {
+   "chapter": "XI",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "why": "EN 2 ('Bending his head, he passed his hand over his face') is RU 1; EN 3 ('Yet to reject poetry!') is RU 2; the machine put EN 2 into the first group and shifted RU 1 and RU 2 against the wrong lines."
+  },
+  {
+   "chapter": "XII",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 30,
+   "new_groups": [
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      22,
+      23
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      24
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      25
+     ]
+    },
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      26
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      27
+     ]
+    },
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      28
+     ]
+    },
+    {
+     "ru": [
+      26
+     ],
+     "en": [
+      29
+     ]
+    },
+    {
+     "ru": [
+      27
+     ],
+     "en": [
+      30
+     ]
+    },
+    {
+     "ru": [
+      28
+     ],
+     "en": [
+      31
+     ]
+    },
+    {
+     "ru": [
+      29
+     ],
+     "en": [
+      32
+     ]
+    },
+    {
+     "ru": [
+      30
+     ],
+     "en": [
+      33
+     ]
+    },
+    {
+     "ru": [
+      31
+     ],
+     "en": [
+      34
+     ]
+    },
+    {
+     "ru": [
+      32
+     ],
+     "en": [
+      35
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      36
+     ]
+    },
+    {
+     "ru": [
+      34
+     ],
+     "en": [
+      37
+     ]
+    },
+    {
+     "ru": [
+      35
+     ],
+     "en": [
+      38
+     ]
+    },
+    {
+     "ru": [
+      36
+     ],
+     "en": [
+      39,
+      40
+     ]
+    },
+    {
+     "ru": [
+      37
+     ],
+     "en": [
+      41
+     ]
+    },
+    {
+     "ru": [
+      38
+     ],
+     "en": [
+      42,
+      43
+     ]
+    }
+   ],
+   "why": "The long RU 17 contains the whole Governor reception (EN 17-19), so RU 18-19 are EN 20-21. From there on the pairing is shifted by one or two lines for 20 groups (Sitnikov's 'hope you are not from the Governor' / 'Your hopes are vain' / 'Sitnikov, Kirsanov' / 'Good-looking?' / 'Why ask us?' etc. are against the wrong English lines). Corrected pairing verified line by line."
+  },
+  {
+   "chapter": "XIII",
+   "replace_groups_from_index": 52,
+   "replace_groups_to_index": 56,
+   "new_groups": [
+    {
+     "ru": [
+      55
+     ],
+     "en": [
+      58
+     ]
+    },
+    {
+     "ru": [
+      56
+     ],
+     "en": [
+      59
+     ]
+    },
+    {
+     "ru": [
+      57
+     ],
+     "en": [
+      60
+     ]
+    },
+    {
+     "ru": [
+      58
+     ],
+     "en": [
+      61
+     ]
+    },
+    {
+     "ru": [
+      59
+     ],
+     "en": [
+      62
+     ]
+    },
+    {
+     "ru": [
+      60
+     ],
+     "en": [
+      63
+     ]
+    },
+    {
+     "ru": [
+      61
+     ],
+     "en": [
+      64,
+      65
+     ]
+    }
+   ],
+   "why": "Slavophil/champagne exchange is shifted by one line: RU 55 (Kukshin 'you are a Slavophil') = EN 58, RU 56 (Sitnikov 'No, I am not a Slavophil') = EN 59, RU 57 (Kukshin 'Domostroi... a whip') = EN 60, RU 58 (Bazarov 'A whip is a good thing... last drop') = EN 61, RU 59 'Чего?' = EN 62, RU 60 'шампанского... не вашей крови' = EN 63."
+  },
+  {
+   "chapter": "XIV",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      21,
+      22
+     ],
+     "en": [
+      19
+     ]
+    }
+   ],
+   "why": "RU 21 ('Arkady began to talk about his friend') belongs with RU 22 = EN 19 ('And, once launched upon the subject...'); previously it sat in the group of EN 16-18, which left RU 18-21 against three English paragraphs."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "IX",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "акация да сирень — ребята добрые, ухода не требуют",
+   "en": "made up of lilacs and acacias, of which neither require much room",
+   "note": "'ухода не требуют' = need no care/tending, not 'room'; also the 'good lads' joke is dropped."
+  },
+  {
+   "chapter": "IX",
+   "ru_par": 43,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "Русский мужик бога слопает",
+   "en": "The Russian muzhik will break even the back of God",
+   "note": "'слопает' = will gobble up/swallow God; English has an invented 'break the back of'."
+  },
+  {
+   "chapter": "IX",
+   "ru_par": 19,
+   "en_par": 20,
+   "kind": "addition",
+   "ru": "Слава Богу — лучше всего. А вы?",
+   "en": "'Thank God,' say I too, for health on the part of the mother is the chief point of all. And you?",
+   "note": "English adds an explanation ('health on the part of the mother is the chief point') that is not in the Russian."
+  },
+  {
+   "chapter": "IX",
+   "ru_par": 57,
+   "en_par": 57,
+   "kind": "omission",
+   "ru": "в ...м уезде",
+   "en": "a notable in the county",
+   "note": "'in the ---- county' (name hidden) becomes 'a notable in the county'; also 'pater familias' is kept. Minor."
+  },
+  {
+   "chapter": "IX",
+   "ru_par": 6,
+   "en_par": 7,
+   "kind": "free",
+   "ru": "у твоего отца, видно, губа не дура ... Он молодец",
+   "en": "Then your father has not at all bad taste ... But what a young dog he is!",
+   "note": "'молодец' = fine fellow; 'young dog' is Hogarth's colouring. Minor."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 43,
+   "en_par": 46,
+   "kind": "omission",
+   "ru": "(Павел Петрович, когда сердился, с намерением говорил: «эфтим» и «эфто» ... мы вельможи, которым позволяется пренебрегать школьными правилами)",
+   "en": "I am seeking to prove this",
+   "note": "The whole parenthesis (Paul's deliberate 'эфтим'/'эфто' pronunciation, a relic of the Alexander era) is not translated (about 70 Russian words). Untranslatable pun, but a real omission."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 34,
+   "en_par": 35,
+   "kind": "mistranslation",
+   "ru": "И велика важность, тайный советник!",
+   "en": "But what an honour to be a Privy Councillor!",
+   "note": "Paul is being sarcastic ('big deal, a privy councillor!'); the English reads as admiration."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 34,
+   "en_par": 35,
+   "kind": "omission",
+   "ru": "будет с него губернского фимиама, обойдется без нашего",
+   "en": "He can do without us.",
+   "note": "'He has had enough provincial incense' is dropped."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 76,
+   "en_par": 89,
+   "kind": "mistranslation",
+   "ru": "А хоть бы и так? ... Что ж? Мне соглашаться с ним?",
+   "en": "Good gracious! ... You and I do not agree with that?",
+   "note": "Bazarov asks 'Am I to agree with it (the people's belief in Elijah in the chariot)?'; English muddles it into 'You and I do not agree'. Also the opening 'А хоть бы и так?' (what if so?) becomes 'Good gracious!'."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 90,
+   "en_par": 96,
+   "kind": "mistranslation",
+   "ru": "А только ругаться? — И ругаться.",
+   "en": "You have decided merely to deny everything? ... We have decided merely to deny everything.",
+   "note": "'ругаться' = to curse/abuse; Hogarth makes both lines repeat 'deny everything', losing Paul's barb and Bazarov's reply 'And to abuse'."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 105,
+   "en_par": 111,
+   "kind": "mistranslation",
+   "ru": "Вы не шутя думаете сладить ... с целым народом?",
+   "en": "you really believe that you will succeed in inoculating the nation as a whole?",
+   "note": "'сладить с целым народом' = cope with / get the better of a whole people; 'inoculating' is wrong."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 104,
+   "en_par": 110,
+   "kind": "omission",
+   "ru": "Только бабушка еще надвое сказала.",
+   "en": "We are more in number than you think.",
+   "note": "The idiom ('grandmother has said two things': it is not yet certain) is dropped."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 115,
+   "en_par": 121,
+   "kind": "omission",
+   "ru": "Вы, чай, слыхали о снохачах?",
+   "en": "(not translated)",
+   "note": "Bazarov's jab about peasant fathers-in-law who sleep with their sons' wives (снохачи) is omitted; the sentence is cut."
+  },
+  {
+   "chapter": "X",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "free",
+   "ru": "называл его «живодером» и «прощелыгой»",
+   "en": "called him a 'sharper' and a 'flaunter'",
+   "note": "'живодер' = flayer, a strong insult; Hogarth softens. Also adds 'the butler'. Minor."
+  },
+  {
+   "chapter": "XI",
+   "ru_par": 3,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "Ласточки летали высоко",
+   "en": "Overhead bats were whirling",
+   "note": "Swallows (ласточки), not bats."
+  },
+  {
+   "chapter": "XI",
+   "ru_par": 3,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "они становились похожи на стволы сосен, а листва их почти синела и над нею поднималось бледно-голубое небо, чуть обрумяненное зарей",
+   "en": "trunks and beams were one bright mass, and only the foliage ... a dusky blur against the lighter tints of the flame-coloured sky",
+   "note": "The Russian: the aspen trunks look like pine trunks, the leaves are almost blue against a pale-blue sky only slightly flushed by sunset. English changes the picture (flame-coloured sky, dusky foliage)."
+  },
+  {
+   "chapter": "XI",
+   "ru_par": 13,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "Поболтаемся дней пять-шесть, и баста!",
+   "en": "and thus, incidentally, secure a few days' uninterrupted talk together",
+   "note": "'We will knock about for five or six days, and enough!' becomes an invented purpose (uninterrupted talk together); also 'знатного родственника' becomes 'eminent relation' (fine) but the sense 'Твой отец сказывал сегодня' is kept."
+  },
+  {
+   "chapter": "XI",
+   "ru_par": 6,
+   "en_par": 9,
+   "kind": "free",
+   "ru": "Ему не стало ни больно, ни совестно",
+   "en": "a feeling that was neither vexation nor shame",
+   "note": "'больно' = pain, not 'vexation'. Minor."
+  },
+  {
+   "chapter": "XII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "отставным гвардии штабс-ротмистром, конным заводчиком и хлебосолом",
+   "en": "a retired staff officer, a horse breeder, and an agriculturist",
+   "note": "'хлебосол' = a hospitable host; 'agriculturist' is wrong. Also 'Гвардии' (guards) is lost."
+  },
+  {
+   "chapter": "XII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "побрасывая кистями своего великолепного бархатного шлафрока",
+   "en": "as he parted the tails of a velvet 'cutaway'",
+   "note": "He tosses the tassels of his velvet dressing-gown (шлафрок); not a cutaway."
+  },
+  {
+   "chapter": "XII",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "free",
+   "ru": "каждая пчелочка с каждого цветочка берет взяточку",
+   "en": "of every little flower each little bee is now taking its toll",
+   "note": "'взяточка' = a little bribe: the point is the bureaucrat's pun; 'toll' loses it. Minor."
+  },
+  {
+   "chapter": "XII",
+   "ru_par": 35,
+   "en_par": 38,
+   "kind": "omission",
+   "ru": "Кстати, ваш батюшка все по откупам? — По откупам, — торопливо проговорил Ситников",
+   "en": "The practicality of the man!",
+   "note": "The question about Sitnikov's father (a tax farmer, откупщик) and Sitnikov's answer are not translated. This matters later (XIII: the tavern joke 'your father's establishment')."
+  },
+  {
+   "chapter": "XII",
+   "ru_par": 46,
+   "en_par": 51,
+   "kind": "omission",
+   "ru": "Лучше бы мошною батюшки.",
+   "en": "Your purse would have been better",
+   "note": "'батюшки' (your father's purse) lost, which weakens the link to the tax-farmer father."
+  },
+  {
+   "chapter": "XIII",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "Я вас знаю",
+   "en": "I have met you before",
+   "note": "'I know you' (by repute); Kukshin and Bazarov have never met. English invents a meeting (also in EN 10 'Yes, I have met you before')."
+  },
+  {
+   "chapter": "XIII",
+   "ru_par": 8,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "И у ней, как у Ситникова, вечно скребло на душе",
+   "en": "she kept pawing the air as she spoke",
+   "note": "Meaning: something was always gnawing at her inside, like Sitnikov; English invents a physical gesture."
+  },
+  {
+   "chapter": "XIII",
+   "ru_par": 17,
+   "en_par": 18,
+   "kind": "mistranslation",
+   "ru": "Куклы делать, головки, чтобы не ломались",
+   "en": "It is for making unbreakable dolls and pipe-bowls",
+   "note": "'головки' = doll heads; 'pipe-bowls' is wrong."
+  },
+  {
+   "chapter": "XIII",
+   "ru_par": 66,
+   "en_par": 70,
+   "kind": "mistranslation",
+   "ru": "брак — предрассудок или преступление",
+   "en": "the nature of marriage ('the outcome of prejudice and vice')",
+   "note": "'a prejudice or a crime', turned into 'prejudice and vice'; also 'Сеймур-Шиффа' (composer) is omitted."
+  },
+  {
+   "chapter": "XIII",
+   "ru_par": 73,
+   "en_par": 76,
+   "kind": "mistranslation",
+   "ru": "неожиданного тыканья Базарова",
+   "en": "Bazarov's unexpected pleasantry",
+   "note": "'тыканье' = Bazarov's sudden use of the familiar 'ты' to him (in the previous speech 'А это заведение твоего отца'); 'pleasantry' loses it."
+  },
+  {
+   "chapter": "XIV",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "free",
+   "ru": "Это что за фигура?",
+   "en": "What a face!",
+   "note": "'What sort of a figure/person is this?' Not the face. Minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "XII",
+   "old": "штабc-ротмистром",
+   "new": "штабс-ротмистром",
+   "why": "Latin letter c in place of Cyrillic с (mixed-script word)."
+  },
+  {
+   "chapter": "XIV",
+   "old": "наcлаждение",
+   "new": "наслаждение",
+   "why": "Latin letter c in place of Cyrillic с (mixed-script word)."
+  },
+  {
+   "chapter": "IX",
+   "old": "не слишком конфузится? Иной",
+   "new": "не слишком конфузится. Иной",
+   "why": "Question mark where the sentence is a statement (Bazarov is praising her; next sentence starts with a capital). Scan or conversion error; fairly sure."
+  },
+  {
+   "chapter": "X",
+   "old": "vieilh",
+   "new": "vieilli",
+   "why": "Non-word; French 'vieilli' (old-fashioned). Medium confidence about the exact original spelling; certainly not 'vieilh'."
+  },
+  {
+   "chapter": "IX",
+   "old": "в ...м уезде",
+   "new": "в ***м уезде",
+   "why": "OPTIONAL: Turgenev's name-hiding stars appear as '***' elsewhere in the book (XI 'в ***', XII 'Город ***'); here they came out as '...'. Same in X: see next."
+  },
+  {
+   "chapter": "X",
+   "old": "жители ...й губернии",
+   "new": "жители ***й губернии",
+   "why": "OPTIONAL: same star convention as above ('***й губернии')."
+  }
+ ],
+ "en_fixes": [],
+ "title_notes": [
+  "IX 'Bazarov and Fenichka' / 'Базаров и Фенечка': fits (meeting in the arbour, the baby, his remarks about her), although the second half is the talk about Nikolai's cello and 'nature is a workshop'. Keep.",
+  "X 'The Quarrel over Tea' / 'Спор за чаем': fits (the overheard 'man on the shelf', then the quarrel with Pavel Petrovich at tea). Keep.",
+  "XI 'Nikolai in the Arbour' / 'Николай Петрович в беседке': fits (Nikolai's dreams, Maria, Fenichka's call); the short last scene (Bazarov proposes the trip to town) is not named, acceptable. Keep.",
+  "XII 'The Governor's Town' / 'Губернский город': acceptable, but the chapter is mostly Matvei Ilyich Koliazin's reception, the Governor and the meeting with Sitnikov; 'The Town' is neutral and not wrong. Optional better: 'Matvei Ilyich and Sitnikov' / 'Матвей Ильич и Ситников'. Not required.",
+  "XIII 'Madame Kukshin' / 'Кукшина': fits. Keep.",
+  "XIV 'The Governor's Ball' / 'Губернаторский бал': fits (Odintsova's first appearance, the mazurka). Keep."
+ ],
+ "glossary_notes": [
+  "No glossary entry in book.json is wrong for chapters IX-XIV. Possible additions (not errors): 'Khlebosol', 'otkup' (tax farming, relevant to XII-XIII: Sitnikov's father), 'mazurka/quadrille' and 'tchinovnik' is already there. The 'Mir' entry (village commune) is relevant to X ('община, круговая порука') and is correct.",
+  "The note on 'Hogarth writes ф as th' is correct for these chapters (Thenichka); Hogarth also writes 'Theodosia' for Fedosya in IX."
+ ],
+ "coverage": "All six chapters read side by side. IX (56 groups), XI (19), XIV (32), XII (39), XIII (66): I read every group in the machine alignment, RU and EN, short paragraphs in full or nearly so, and every long Russian paragraph (over ~380 characters) was read in full against the English. X (108 groups): read all groups; long paragraphs and all mid-length ones (150-380 chars) in full; the very short dialogue lines were checked in the dump, which I printed at 150-char width (a few of those lines truncated in my view, only the last ~60 chars shown), so a missing final clause in a mid-length line could be missed. I found real misalignments in X (2 places), XI (1), XII (one 22-group shift), XIII (1), XIV (1); other 1:1 groups checked fine. I did not diff against an independent copy of the Russian, so 'ru_fixes' come from a script check (Latin letters inside Cyrillic words, doubled words, stray characters, digits, spacing, one-off Russian words within edit distance 1 of a frequent word in the whole book, odd '?'/lowercase patterns) plus reading; EN: every word checked against a system word list (no non-words found other than proper names, British spellings, Hogarth's forms and French/German words). The 'differences' list is the notable ones, not every free rendering; I did not list ordinary paraphrase."
+}

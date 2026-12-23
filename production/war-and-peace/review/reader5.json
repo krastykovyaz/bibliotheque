@@ -1,0 +1,289 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.1.XVII",
+   "replace_groups_from_index": 24,
+   "replace_groups_to_index": 30,
+   "new_groups": [
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "ru": [
+      26
+     ],
+     "en": [
+      29
+     ]
+    },
+    {
+     "ru": [
+      27
+     ],
+     "en": [
+      30
+     ]
+    },
+    {
+     "ru": [
+      28
+     ],
+     "en": [
+      31
+     ]
+    },
+    {
+     "ru": [
+      29,
+      30
+     ],
+     "en": [
+      32
+     ]
+    },
+    {
+     "ru": [
+      31
+     ],
+     "en": [
+      33
+     ]
+    },
+    {
+     "ru": [
+      32
+     ],
+     "en": [
+      34
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      35
+     ]
+    },
+    {
+     "ru": [
+      34
+     ],
+     "en": [
+      36
+     ]
+    },
+    {
+     "ru": [
+      35
+     ],
+     "en": [
+      37
+     ]
+    }
+   ],
+   "why": "Machine pairing drifts by one from G24 on: WS RU[25] holds only the first stanza of Nicholas's song (the narrative sentence and the other stanzas are missing in WS, present in AZ and in Maude EN[25]-EN[28]), so RU[28..35] were paired with the wrong English and RU[] / EN[37] ended up alone. Correct: RU[28] Mama told me = EN[31]; RU[29]+RU[30] Pierre's answer and offered arm = EN[32]; RU[31]-RU[35] = EN[33]-EN[37]. Assumes the WS gap in RU[25] is repaired by the ru_fixes below."
+  },
+  {
+   "chapter": "1.1.XIX",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "RU[7] pairs with EN[7] only; EN[8] (Pierre did not understand a word...) is the translation of RU[8]."
+  },
+  {
+   "chapter": "1.1.XIX",
+   "replace_groups_from_index": 17,
+   "replace_groups_to_index": 18,
+   "new_groups": [
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      22,
+      23
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      23
+     ]
+    },
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      24
+     ]
+    },
+    {
+     "ru": [
+      26
+     ],
+     "en": [
+      25
+     ]
+    }
+   ],
+   "why": "Groups were lumped; each Russian paragraph has its own English paragraph (EN[22] translates RU[22]+RU[23]; EN[23]-EN[25] translate RU[24]-RU[26])."
+  }
+ ],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "1.1.XVI",
+   "old": "прекрасно то, что? вы сказали",
+   "new": "прекрасно то, что вы сказали",
+   "why": "stray question mark inside the bracketed translation"
+  },
+  {
+   "chapter": "1.1.XVII",
+   "old": "(Давило Купор была",
+   "new": "(Данила Купор была",
+   "why": "typo, the dance is Данила Купор (as in RU[36], RU[43])"
+  },
+  {
+   "chapter": "1.1.XVII",
+   "old": "В приятну ночь, при лунном свете",
+   "new": "Соня, отряхнув пух и спрятав стихи за пазуху, к шейке с выступавшими костями груди, легкими, веселыми шагами, с раскрасневшимся лицом, побежала вслед за Наташей по коридору в диванную. По просьбе гостей молодые люди спели квартет «Ключ», который всем очень понравился; потом Николай спел вновь выученную им песню: В приятну ночь, при лунном свете",
+   "why": "WS lacks this sentence (present in AZ and in Maude EN[25]); restores the AZ text"
+  },
+  {
+   "chapter": "1.1.XVII",
+   "old": "Кто думает и о тебе!",
+   "new": "Кто думает и о тебе! Что и она, рукой прекрасной, По арфе золотой бродя, Своей гармониею страстной Зовет к себе, зовет тебя! Еще день — два, и рай настанет... Но ах! твой друг не доживет!",
+   "why": "WS lacks the remaining stanzas of the song (present in AZ and in Maude EN[27]-EN[28]); restores the AZ text"
+  },
+  {
+   "chapter": "1.1.XVIII",
+   "old": "a всё-таки мне надо",
+   "new": "а всё-таки мне надо",
+   "why": "Latin a instead of Cyrillic а"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.1.XVI",
+   "old": "[(2) That suits us down to the ground.](2)",
+   "new": "[That suits us down to the ground.]",
+   "why": "footnote markers left in the text"
+  },
+  {
+   "chapter": "1.1.XVI",
+   "old": "[(3) Hollow.](3)",
+   "new": "[Hollow.]",
+   "why": "footnote markers left in the text"
+  },
+  {
+   "chapter": "1.1.XVI",
+   "old": "[(4) I just ask you that.](4)",
+   "new": "[I just ask you that.]",
+   "why": "footnote markers left in the text"
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "1.1.XVII",
+   "ru_par": 25,
+   "decision": "az",
+   "note": "AZ is complete (narrative sentence, the quartet 'Ключ' and the whole song, matching Maude EN[25]-EN[28]); WS has only the first stanza. Fixed via two ru_fixes."
+  },
+  {
+   "chapter": "1.1.XVIII",
+   "ru_par": 75,
+   "decision": "ws",
+   "note": "AZ has a Cyrillic у in 'Nous у voilà'; WS (Latin y) is right."
+  }
+ ],
+ "captions": {
+  "1.1.XVI": {
+   "en": "Dinner talk of war; Natásha's prank",
+   "ru": "Разговор о войне и шалость Наташи за обедом"
+  },
+  "1.1.XVII": {
+   "en": "Sónya's tears; dancing at the Rostóvs'",
+   "ru": "Слёзы Сони и танцы у Ростовых"
+  },
+  "1.1.XVIII": {
+   "en": "Count Bezúkhov dying; talk of the will",
+   "ru": "Умирающий граф Безухов и разговор о завещании"
+  },
+  "1.1.XIX": {
+   "en": "Pierre brought to the dying count",
+   "ru": "Пьер в доме умирающего графа"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "1.1.XIX",
+   "ru_par": 19,
+   "note": "RU 'перчатку [от] адъютанта': stray square brackets around 'от' (probably an editorial insertion in WS); left untouched, no equivalent in AZ check."
+  },
+  {
+   "chapter": "1.1.XVII",
+   "ru_par": 25,
+   "note": "After the ru_fixes, WS RU[25] becomes one paragraph holding narrative + song; the English has them as EN[25] and EN[26]-EN[28] (song in three pieces), hence the 1:4 alignment."
+  },
+  {
+   "chapter": "1.1.XIX",
+   "ru_par": 11,
+   "note": "RU 'intérèts' (accent) vs 'intérêts' in RU[12]: French spelling in Tolstoy's original, left."
+  }
+ ],
+ "source_notes": "XVI: Maude's footnote markers appear as '(2)...(2)' inside brackets in EN[7] (fixed); other French footnotes there are plain brackets, so the English footnote format is inconsistent elsewhere in the book and worth a global grep for '[(' . XVII: WS drops a sentence and three stanzas of Nicholas's song before RU[25]; AZ is complete. In XVII Maude's song is verse-paraphrased; the English song is split into EN[26]-EN[28] by the machine.",
+ "coverage": "All four chapters (1.1.XVI-XIX) read in full, every group, both languages; no skimming."
+}

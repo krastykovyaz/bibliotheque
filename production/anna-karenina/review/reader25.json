@@ -1,0 +1,136 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "8.XII",
+   "replace_groups_from_index": 8,
+   "replace_groups_to_index": 13,
+   "new_groups": [
+    {
+     "ru": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "en": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ],
+   "why": "Garnett's order differs from the Russian: E11 (I have discovered nothing) = R13, E12 = R12 + R23 (pride), E13 = R24 (deceitfulness of intellect), then E14.. = R14..R22. Because R23/R24 appear before R14 in the English, the crossing cannot be split monotonically, so R12-R24 / E11-E22 form one group; the machine groups 9-13 were each shifted by one paragraph."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "8.XII",
+   "ru_par": 8,
+   "en_par": 4,
+   "kind": "addition",
+   "ru": "",
+   "en": "A material miracle would have persuaded me.",
+   "note": "Extra sentence in Garnett; also the paragraph stands before the Fyodor/Kirillov paragraphs (E5-E7) in English, but after them (R5-R7) in the Russian."
+  },
+  {
+   "chapter": "8.XII",
+   "ru_par": 11,
+   "en_par": 10,
+   "kind": "addition",
+   "ru": "Что радует меня? Что я открыл?",
+   "en": "“What have I discovered?” he asked himself ... “What is it makes me glad? What have I discovered?",
+   "note": "The question 'What have I discovered?' is given twice in English, once in Russian."
+  },
+  {
+   "chapter": "8.XII",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "omission",
+   "ru": "А смысл моих побуждений во мне так ясен, что я постоянно живу по нем, и я удивился и обрадовался, когда мужик мне высказал его",
+   "en": "Now I say that I know the meaning of my life: ‘To live for God, for my soul.’",
+   "note": "English recasts the sentence: the clause that the meaning is so clear that he constantly lives by it, and that he was surprised and glad when the peasant said it, is not translated."
+  },
+  {
+   "chapter": "8.XII",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "addition",
+   "ru": "",
+   "en": "And this meaning, in spite of its clearness, is mysterious and marvelous. Such, indeed, is the meaning of everything existing.",
+   "note": "Sentences with no counterpart in the Russian text; 'Yes, pride' and the tying of the noose (R23) are also placed here in English instead of after R22."
+  },
+  {
+   "chapter": "8.XIII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "лить молоко фонтаном в рот",
+   "en": "squirting milk into each other’s mouths with a syringe",
+   "note": "'with a syringe' is not in the Russian."
+  },
+  {
+   "chapter": "8.XV",
+   "ru_par": 27,
+   "en_par": 27,
+   "kind": "omission",
+   "ru": "вздыхали, как при всякой проповеди",
+   "en": "",
+   "note": "The detail that the peasants sighed as at any sermon is dropped."
+  },
+  {
+   "chapter": "8.XVIII",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "omission",
+   "ru": "о различии характеров и даже физиономий самок и самцов комнатных мух",
+   "en": "on the habits and characteristics of common houseflies",
+   "note": "The difference between female and male houseflies (even their faces) is generalized away."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "8.XII",
+   "old": "не добро, Стало быть",
+   "new": "не добро. Стало быть",
+   "why": "Capital letter after comma; sentence break expected."
+  },
+  {
+   "chapter": "8.XV",
+   "old": "сказал князь. Я жил",
+   "new": "сказал князь. — Я жил",
+   "why": "Missing dash before the continuation of the prince's speech."
+  },
+  {
+   "chapter": "8.XV",
+   "old": "к разговору, — Дай",
+   "new": "к разговору. — Дай",
+   "why": "Capital after comma; should be a full stop before the dash."
+  },
+  {
+   "chapter": "8.XVI",
+   "old": "все одно говорят — сказал",
+   "new": "все одно говорят, — сказал",
+   "why": "Missing comma before the dash of the speech tag."
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "I read all eight chapters of group 24 (8.XII to 8.XIX) in full, every RU paragraph against its EN counterpart, using show.py output. Alignment: the only real misalignment is in 8.XII where Garnett's paragraph order differs (pride/deceitfulness paragraphs moved up), producing one merged group; all other machine groups in the other chapters looked correct (8.XIV 4:2 group and 8.XIX 3:1 and 1:2 groups checked). Differences list only the substantive items I noticed; subtler single-word drifts in long paragraphs (e.g. 8.XVI R25, 8.XV R17, 8.XIX R5) were compared but I may have missed small omissions. The RU fixes are four punctuation slips; I found no certain English scan errors, so en_fixes is empty. I did not check uniqueness of the old strings by script beyond reading, so run the check."
+}

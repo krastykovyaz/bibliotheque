@@ -1,0 +1,948 @@
+{
+  "slug": "the-cherry-orchard",
+  "prefix": "The_Cherry_Orchard",
+  "lang": "en",
+  "title": "The Cherry Orchard",
+  "author": "Anton Chekhov",
+  "author_ru": "Антон Чехов",
+  "year": 1904,
+  "title_original": "Вишнёвый сад",
+  "publication_note": "a comedy in four acts, written 1903, first printed in the «Znanie» miscellany, 1904, first staged by the Moscow Art Theatre on 17 January 1904",
+  "source_note": "Russian text from ru.wikisource.org (the page «Вишнёвый сад (Чехов)», after the Complete Works of Chekhov, vol. 13). English translation by Julius West, from «Plays by Anton Chekhov, Second Series» (New York: Scribner, 1916; London: Duckworth), via Project Gutenberg ebook #7986; the translator died in 1918 and the translation is in the public domain.",
+  "translated_from": "the Russian original (existing English translation by Julius West, 1916; Project Gutenberg #7986)",
+  "translation_credit": {
+    "translator": "Julius West",
+    "year": 1916,
+    "work": "Plays by Anton Chekhov, Second Series",
+    "source": "Project Gutenberg ebook #7986",
+    "status": "public domain (US publication before 1929; translator d. 1918)"
+  },
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV"
+  ],
+  "names": {
+    "I": "The Nursery",
+    "II": "The Field",
+    "III": "The Ball",
+    "IV": "The Departure"
+  },
+  "art": {
+    "I": "1_nursery",
+    "II": "2_field",
+    "III": "3_ball",
+    "IV": "4_departure"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "art": "i01"
+    },
+    {
+      "id": 18,
+      "art": "i02"
+    },
+    {
+      "id": 40,
+      "art": "i03"
+    },
+    {
+      "id": 78,
+      "art": "i04"
+    },
+    {
+      "id": 110,
+      "art": "i05"
+    },
+    {
+      "id": 153,
+      "art": "i06"
+    },
+    {
+      "id": 174,
+      "art": "i07"
+    },
+    {
+      "id": 190,
+      "art": "i08"
+    },
+    {
+      "id": 224,
+      "art": "i09"
+    },
+    {
+      "id": 252,
+      "art": "i10"
+    },
+    {
+      "id": 286,
+      "art": "i11"
+    },
+    {
+      "id": 324,
+      "art": "i12"
+    },
+    {
+      "id": 347,
+      "art": "i13"
+    },
+    {
+      "id": 351,
+      "art": "ii01"
+    },
+    {
+      "id": 370,
+      "art": "ii02"
+    },
+    {
+      "id": 402,
+      "art": "ii03"
+    },
+    {
+      "id": 437,
+      "art": "ii04"
+    },
+    {
+      "id": 471,
+      "art": "ii05"
+    },
+    {
+      "id": 494,
+      "art": "ii06"
+    },
+    {
+      "id": 530,
+      "art": "ii07"
+    },
+    {
+      "id": 551,
+      "art": "ii08"
+    },
+    {
+      "id": 566,
+      "art": "iii01"
+    },
+    {
+      "id": 585,
+      "art": "iii02"
+    },
+    {
+      "id": 638,
+      "art": "iii03"
+    },
+    {
+      "id": 656,
+      "art": "iii04"
+    },
+    {
+      "id": 674,
+      "art": "iii05"
+    },
+    {
+      "id": 714,
+      "art": "iii06"
+    },
+    {
+      "id": 748,
+      "art": "iii07"
+    },
+    {
+      "id": 785,
+      "art": "iii08"
+    },
+    {
+      "id": 799,
+      "art": "iii09"
+    },
+    {
+      "id": 804,
+      "art": "iv01"
+    },
+    {
+      "id": 825,
+      "art": "iv02"
+    },
+    {
+      "id": 849,
+      "art": "iv03"
+    },
+    {
+      "id": 874,
+      "art": "iv04"
+    },
+    {
+      "id": 900,
+      "art": "iv05"
+    },
+    {
+      "id": 932,
+      "art": "iv06"
+    },
+    {
+      "id": 965,
+      "art": "iv07"
+    },
+    {
+      "id": 1006,
+      "art": "iv08"
+    }
+  ],
+  "art_alt": {
+    "i01": "Lopakhin, Dunyasha in the old nursery",
+    "i02": "Lopakhin, Epikhodov, Dunyasha in the old nursery",
+    "i03": "Lubov Andreyevna, Varya, Anya, Dunyasha in the old nursery",
+    "i04": "Varya, Anya, Dunyasha, Yasha in the old nursery",
+    "i05": "Lubov Andreyevna, Gaev, Varya, Anya, Fiers in the old nursery",
+    "i06": "Lubov Andreyevna, Gaev, Lopakhin, Pischin in the old nursery",
+    "i07": "Lubov Andreyevna, Gaev, Lopakhin, Pischin, Fiers in the old nursery",
+    "i08": "Lubov Andreyevna, Gaev, Lopakhin, Varya, Pischin in the old nursery",
+    "i09": "Lubov Andreyevna, Gaev, Lopakhin, Varya, Pischin in the old nursery",
+    "i10": "Lubov Andreyevna, Gaev, Varya, Trofimov, Pischin in the old nursery",
+    "i11": "Gaev, Varya, Anya, Yasha in the old nursery",
+    "i12": "Gaev, Varya, Anya, Fiers in the old nursery",
+    "i13": "Varya, Anya in the old nursery",
+    "ii01": "Charlotta, Epikhodov, Dunyasha, Yasha in the field by the old shrine",
+    "ii02": "Lubov Andreyevna, Lopakhin, Epikhodov, Dunyasha, Yasha in the field by the old shrine",
+    "ii03": "Lubov Andreyevna, Gaev, Lopakhin, Yasha in the field by the old shrine",
+    "ii04": "Lubov Andreyevna, Gaev, Lopakhin, Fiers in the field by the old shrine",
+    "ii05": "Lubov Andreyevna, Gaev, Lopakhin, Trofimov in the field by the old shrine",
+    "ii06": "Lubov Andreyevna, Gaev, Lopakhin, Trofimov, the Tramp in the field by the old shrine",
+    "ii07": "Lubov Andreyevna, Lopakhin, Varya, Anya, Trofimov in the field by the old shrine",
+    "ii08": "Anya, Trofimov in the field by the old shrine",
+    "iii01": "Varya, Trofimov, Pischin in the reception-room at the ball",
+    "iii02": "Lubov Andreyevna, Varya, Trofimov, Pischin, Charlotta in the reception-room at the ball",
+    "iii03": "Lubov Andreyevna, Varya, Trofimov in the reception-room at the ball",
+    "iii04": "Lubov Andreyevna, Trofimov in the reception-room at the ball",
+    "iii05": "Lubov Andreyevna, Anya, Trofimov, Fiers, Yasha in the reception-room at the ball",
+    "iii06": "Varya, Pischin, Epikhodov, Dunyasha, Yasha in the reception-room at the ball",
+    "iii07": "Lubov Andreyevna, Gaev, Lopakhin, Varya, Pischin in the reception-room at the ball",
+    "iii08": "Lopakhin in the reception-room at the ball",
+    "iii09": "Lopakhin, Anya in the reception-room at the ball",
+    "iv01": "Lopakhin, Yasha in the bare room with the luggage",
+    "iv02": "Lopakhin, Trofimov in the bare room with the luggage",
+    "iv03": "Lopakhin, Anya, Trofimov, Epikhodov, Yasha in the bare room with the luggage",
+    "iv04": "Lubov Andreyevna, Gaev, Anya, Dunyasha, Yasha in the bare room with the luggage",
+    "iv05": "Gaev, Lopakhin, Pischin, Charlotta in the bare room with the luggage",
+    "iv06": "Lubov Andreyevna, Lopakhin, Varya in the bare room with the luggage",
+    "iv07": "Lubov Andreyevna, Gaev, Lopakhin, Varya, Trofimov in the bare room with the luggage",
+    "iv08": "Fiers in the bare room with the luggage",
+    "1_nursery": "Lubov Andreyevna, Anya, Varya, Gaev and Lopakhin in the old nursery, the orchard in bloom at the windows",
+    "2_field": "Lopakhin, Lubov Andreyevna and Gaev in the field by the old shrine at sunset",
+    "3_ball": "Lubov Andreyevna, Trofimov, Pischin and Charlotta at the ball in the reception-room",
+    "4_departure": "Lubov Andreyevna, Gaev, Lopakhin and Anya in the bare room among the luggage"
+  },
+  "focus": {
+    "i01": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.65,
+        0.55
+      ]
+    ],
+    "i02": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.5,
+        0.55
+      ]
+    ],
+    "i03": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "i04": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "i05": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "i06": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "i07": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "i08": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "i09": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "i10": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "i11": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "i12": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "i13": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.65,
+        0.55
+      ]
+    ],
+    "ii01": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "ii02": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "ii03": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "ii04": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "ii05": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "ii06": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "ii07": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "ii08": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.65,
+        0.55
+      ]
+    ],
+    "iii01": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.5,
+        0.55
+      ]
+    ],
+    "iii02": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "iii03": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.5,
+        0.55
+      ]
+    ],
+    "iii04": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.65,
+        0.55
+      ]
+    ],
+    "iii05": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "iii06": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "iii07": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "iii08": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "iii09": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.65,
+        0.55
+      ]
+    ],
+    "iv01": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.65,
+        0.55
+      ]
+    ],
+    "iv02": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.65,
+        0.55
+      ]
+    ],
+    "iv03": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "iv04": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "iv05": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "iv06": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.5,
+        0.55
+      ]
+    ],
+    "iv07": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "iv08": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "1_nursery": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ]
+    ],
+    "2_field": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.5,
+        0.55
+      ]
+    ],
+    "3_ball": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ],
+    "4_departure": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.21,
+        0.55
+      ],
+      [
+        0.4,
+        0.55
+      ]
+    ]
+  },
+  "fx": {
+    "iv01": "leaves",
+    "iv02": "leaves",
+    "iv03": "leaves",
+    "iv04": "leaves",
+    "iv05": "leaves",
+    "iv06": "leaves",
+    "iv07": "leaves",
+    "iv08": "leaves"
+  },
+  "episodes": [
+    {
+      "title": "Home Again",
+      "from_part": "I",
+      "to_part": "II",
+      "thumb_art": "1_nursery",
+      "blurb": "May, before dawn. Lubov Andreyevna Ranevsky comes home to her estate after five years in Paris, and the old nursery fills with joy and tears. But the estate is deep in debt, and the merchant Lopakhin, a peasant's son, has a plan to save it: cut up the cherry orchard for summer cottages.",
+      "title_ru": "Возвращение",
+      "blurb_ru": "Май, перед рассветом. Любовь Андреевна Раневская возвращается в имение после пяти лет в Париже, и старая детская наполняется радостью и слезами. Но имение в долгах, и купец Лопахин, сын мужика, предлагает выход: разбить вишнёвый сад на дачные участки."
+    },
+    {
+      "title": "The Auction",
+      "from_part": "III",
+      "to_part": "IV",
+      "thumb_art": "3_ball",
+      "blurb": "The evening of the sale. While a hired band plays and the guests dance, Gaev and Lopakhin are in town at the auction. Who has bought the orchard? Then autumn comes, the trunks are packed, everyone leaves, and the stage is left to the old footman Fiers and the sound of an axe.",
+      "title_ru": "Торги",
+      "blurb_ru": "Вечер торгов. Пока играет нанятый оркестр и гости танцуют, Гаев и Лопахин в городе на аукционе. Кто купил вишнёвый сад? Потом осень, чемоданы собраны, все уезжают, и на сцене остаются старый Фирс и стук топора."
+    }
+  ],
+  "glossary": [
+    [
+      "Lubov Andreyevna",
+      "Russians are addressed by first name and patronymic: Lubov, daughter of Andrey; Ermolai Alexeyevitch is Ermolai, son of Alexey. Close friends and family use short forms: Anya, Varya, Petya (here “Peter”)."
+    ],
+    [
+      "Petya",
+      "the short form of Pyotr. Julius West writes “Peter” for Petya Trofimov, the “eternal student”."
+    ],
+    [
+      "estate",
+      "a landowner’s country property with the house, the land and the peasants’ village; Ranevsky’s is mortgaged and will be sold at auction if the debt is not paid."
+    ],
+    [
+      "mortgage",
+      "a debt secured on the estate; when the interest is not paid, the property is put up for public sale."
+    ],
+    [
+      "roubles",
+      "the Russian currency; a copeck is a hundredth of a rouble."
+    ],
+    [
+      "kvass",
+      "a mildly sour drink made from fermented rye bread, a Russian summer favourite."
+    ],
+    [
+      "the Freedom",
+      "the emancipation of the serfs in 1861; Fiers, who stayed with his masters, calls it “the misfortune”."
+    ],
+    [
+      "summer cottages",
+      "Lopakhin’s plan: dachas, small country houses rented by townspeople for the summer, built on the orchard land."
+    ],
+    [
+      "footman",
+      "a manservant in a gentleman’s house; Fiers, eighty-seven, has served the family all his life."
+    ],
+    [
+      "governess",
+      "a woman employed to teach and look after the children of a household; Charlotta is a circus performer’s daughter."
+    ],
+    [
+      "goloshes",
+      "rubber overshoes worn over boots in wet weather."
+    ],
+    [
+      "billiards",
+      "Gaev’s passion: he mutters the strokes of the game (“pot the red in the corner”) whenever he is agitated."
+    ]
+  ],
+  "thumb_art": "1_nursery",
+  "thumb_position": "50% 50%",
+  "thumb_sub": "A PLAY IN FOUR ACTS<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#1f2a3a",
+    "#e8dde0"
+  ],
+  "summary": "A Russian estate and its cherry orchard are about to be sold for debt. A family that cannot give up the past, a merchant who can buy it, and a student who dreams of the future. Chekhov's last play, a comedy that makes you cry, in a full-cast English audiobook.",
+  "site_description": "Lubov Andreyevna Ranevsky comes home to her estate in May, after five years abroad, to find it mortgaged and the cherry orchard, the pride of the whole province, due to be sold at auction in August. Lopakhin, a rich merchant whose father was a serf on this land, offers a way out: cut the orchard up for summer cottages. Ranevsky and her brother Gaev cannot bring themselves to do it. Chekhov's last play, first staged in 1904 and called by its author a comedy, is about the end of an old way of life, in four acts. Full cast, English translation by Julius West (1916), Russian text from the original.",
+  "tags": [
+    "Chekhov",
+    "Anton Chekhov",
+    "The Cherry Orchard",
+    "audiobook",
+    "full cast audiobook",
+    "play",
+    "radio play",
+    "classic literature",
+    "Russian literature",
+    "drama",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Chekhov #CherryOrchard #audiobook #classicliterature #russianliterature #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "text_note": "Stage directions are shortened: cues of tone or of whom a speaker addresses are left out. The English is Julius West's 1916 translation, aligned to the Russian act by act and speech by speech.",
+  "ru": {
+    "title": "Вишнёвый сад",
+    "author": "Антон Чехов",
+    "names": {
+      "I": "Детская",
+      "II": "В поле",
+      "III": "Бал",
+      "IV": "Отъезд"
+    },
+    "note": "Пьеса в издании для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org (страница «Вишнёвый сад (Чехов)», по Полному собранию сочинений Чехова, т. 13).",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст пьесы находится в общественном достоянии. Названия действий и иллюстрации сделаны для этого издания; имя говорящего набрано заглавными. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Май. Любовь Андреевна Раневская возвращается в родное имение после пяти лет за границей, а имение заложено, и вишнёвый сад, гордость всей губернии, назначен к продаже за долги. Купец Лопахин, сын бывшего крепостного, предлагает выход: сдать землю под дачи. Раневская и её брат Гаев не могут на это решиться. Последняя пьеса Чехова, «Вишнёвый сад», 1904."
+  }
+}

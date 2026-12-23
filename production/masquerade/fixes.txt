@@ -1,0 +1,6 @@
+Source fixes (ru.wikisource.org Маскарад (Лермонтов), clean_source.py applies them; everything else is the Wikisource text):
+1. Speaker labels: «Баронееса» (x2, act II) -> «Баронесса»; «Князь Звездич» (act I, one label) -> «Князь» (the same speaker as everywhere).
+2. Act I, after «по плечу:» a stray full stop «:.)» -> «:)».
+3. Act II (the card scene): the stage direction split across two templates «(Бросает ему карты в лицо.» + «Князь так поражен, что не знает, что делать.)» is closed and made two directions.
+4. Not text fixes (structure): {{indent}} repeats of a shared verse line before the second speaker are dropped, so each speaker keeps only his own words; the numbered «Выход» (entrance) headings are not kept; «Конец ... действия» labels are dropped; footnotes (French phrases glossed in Russian) are dropped from the Russian text (the French is kept in the lines as written).
+Kept as in the source (not fixed): Act III has two consecutive speeches of «6-Й ГОСТЬ» (the second is probably the 5th guest); one row of dots «……» marks a gap in the manuscript (act I, the Mask's speech).

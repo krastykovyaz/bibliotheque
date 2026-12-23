@@ -1,0 +1,25 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"2.5.XIII","ru_par":13,"en_par":12,"kind":"omission","ru":"Наташа была в сомнении, не во сне ли она видела то, что он сказал ей во время вальса. В конце первой фигуры он опять пожал ей руку.","en":"(absent; the English goes from 'merely gazed at her' straight to 'Natásha lifted her frightened eyes')","note":"Two sentences of the Russian are missing in Maude: Natásha's doubt whether she dreamt what he said during the valse, and his pressing her hand again at the end of the first figure."},
+{"chapter":"2.5.X","ru_par":3,"en_par":4,"kind":"mistranslation","ru":"Все собираются у Архаровых.","en":"We shall all meet at the Karágins'!","note":"Russian has the Arkhárovs; Maude gives Karágins (probably her own slip or variant, original Maude text)."},
+{"chapter":"2.5.XII","ru_par":4,"en_par":4,"kind":"mistranslation","ru":"в гостиной с снятыми чехлами","en":"in the dining room where the loose covers had been removed","note":"Russian drawing room (гостиная), English dining room."},
+{"chapter":"2.5.XII","ru_par":5,"en_par":5,"kind":"other","ru":"модистка от мадам Шальме","en":"a dressmaker from Madame Suppert-Roguet","note":"Name of the dressmaker changed by Maude (Madame Chalmé in the Russian); original translation choice, no fix."}
+],
+"ru_fixes": [
+{"chapter":"2.5.XII","old":"alliez danz le monde","new":"alliez dans le monde","why":"obvious typo in the French (danz for dans)"}
+],
+"en_fixes": [],
+"ru_source_decisions": [],
+"captions": {
+"2.5.VIII": {"en":"Natásha at the opera", "ru":"Наташа в опере"},
+"2.5.IX": {"en":"The opera; Hélène and Anatole appear", "ru":"Опера; Элен и Анатоль в театре"},
+"2.5.X": {"en":"Anatole speaks with Natásha", "ru":"Анатоль заговаривает с Наташей"},
+"2.5.XI": {"en":"Anatole Kurágin and Dólokhov", "ru":"Анатоль Курагин и Долохов"},
+"2.5.XII": {"en":"Hélène visits the Rostóvs", "ru":"Элен приезжает к Ростовым"},
+"2.5.XIII": {"en":"Evening at Hélène's; Anatole's kiss", "ru":"Вечер у Элен; поцелуй Анатоля"}
+},
+"uncertain": [],
+"source_notes": "No RUSSIAN SOURCE DISAGREEMENTS blocks in any of the six files. The pairing is correct throughout; all multi-paragraph groups match their English.",
+"coverage": "All six chapters (2.5.VIII to 2.5.XIII) read completely, every group in both languages; no sections skimmed."
+}

@@ -1,0 +1,10 @@
+# We («Мы», Zamyatin, 1920-21): status = ALL LOCAL STAGES DONE (resume notes)
+Slug we, prefix We. 40 records (записи), keys "1".."40". Source: ru.wikisource.org «Мы (Замятин)/Запись N-ая» (Nikonenko 2003 text; raw/ws_NN.html) compared with az.lib.ru text_0050 (raw/lib.html): compare_source.py -> compare_report.txt (117 variants, all editions/typography; lib has lost formulas, hyphen breaks, some omissions).
+clean_source.py -> source_clean.json (6 listed fixes; author's footnotes = own paragraphs; "breaks_after" in records 17, 27; "§ " headings ВЕЧЕРОМ:/ПИСЬМО:).
+Translation: tr/ (8 blocks, style_sheet.md, gloss_NN, titles_NN, names_NN, speakers_*), check_tr.py. INTEGRAL in caps only where the Russian has caps (R1 gazette, R31 gazette).
+Pipeline: ./build_all.sh (clean_source, make_art, build_inputs, make_book_json, render, PDFs, booklets, video assets EN/RU, episode thumbs); retries built in.
+Art: we_common.py (cast+places), art_N.py (people) + art_Nh.py (no-people, Haiku), plan_N.json, make_art.py (+covers), render.py. 162 pictures, 51 figures offered (47 used).
+Episodes (7): see make_book_json.py CUTS, episodes_text.json; episodes_notes.txt = YouTube content notes.
+Voice tables voices_gemini_en.json / voices_gemini.json are written once and never overwritten.
+Not done (by order): audio, video, upload, publishing, git.
+Second read done, rebuilt (2026-12-12): two independent English readers edited tr/01..08 (about 100 small fixes); follow-ups ported: names/gloss terms (numerator, accumulator tower, electrocutor, "pink ticket (stub)"), all gloss keys re-keyed to the real wording of the text and curly apostrophes (no orphan keys; gloss_06 had Russian keys, now English), episodes_notes.txt re-derived record by record from the final text (feeds the YouTube age rating). Full ./build_all.sh run OK (EN+RU, 6 PDFs, assets, thumbs); voices_gemini*.json unchanged (md5 same). Episode cuts unchanged: by the pipeline estimate (words/150 wpm) EP1 = 51.7 min, EP2 56.5, EP3 60.0, EP4 60.5, EP5 58.6, EP6 60.1, EP7 48.9; no 7-way split keeps all episodes under 59 min.

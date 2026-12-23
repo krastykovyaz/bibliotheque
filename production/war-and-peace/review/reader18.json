@@ -1,0 +1,25 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {"chapter":"1.3.XIV","ru_par":25,"en_par":23,"kind":"mistranslation","ru":"никто не знал до девятого часа","en":"no one knew till after eight o'clock","note":"Russian says until the ninth hour (i.e. about 8-9 a.m.); Maude's 'after eight' is slightly off. Very minor."},
+  {"chapter":"1.3.XVI","ru_par":25,"en_par":23,"kind":"mistranslation","ru":"с ружьем на-перевес подбежал к борющимся","en":"trailing his musket, ran up to the struggling men","note":"'на перевес' means with the musket levelled/at the charge; 'trailing' reverses the sense."}
+ ],
+ "ru_fixes": [
+  {"chapter":"1.3.XV","old":"он обратился к Болконскому;","new":"он обратился к Болконскому:","why":"Semicolon before direct speech; the Russian line introduces Kutuzov's order, obvious punctuation slip."},
+  {"chapter":"1.3.XV","old":"ce que qui sera dans notre possibilité","new":"ce qui sera dans notre possibilité","why":"Doubled relative ('que qui'); English and the evident source have 'ce qui sera'."},
+  {"chapter":"1.3.XVI","old":"Обе дорога спускались под гору","new":"Обе дороги спускались под гору","why":"Typo: 'дорога' for 'дороги' (plural, as in English 'Both of them')."}
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "1.3.XIV": {"en":"The advance in the fog; Napoleon waits","ru":"Наступление в тумане; Наполеон ждет"},
+  "1.3.XV": {"en":"Kutúzov and the Emperors at Pratzen","ru":"Кутузов и императоры у Працена"},
+  "1.3.XVI": {"en":"Rout; Prince Andrew takes the standard","ru":"Бегство; князь Андрей со знаменем"},
+  "1.3.XVII": {"en":"Rostóv rides with Bagratión's message","ru":"Ростов скачет с поручением Багратиона"}
+ },
+ "uncertain": [
+  {"chapter":"1.3.XV","ru_par":17,"note":"Bracketed translation 'Что? делают, что? делают!' has a stray question mark after 'Что' (also 'всё, что? будет возможно' in par 40). May be a source artefact or original typography; not changed."}
+ ],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in these four files. Pairing is clean throughout; all chapter-boundary text matches. Maude's 'six miles'/'mile and a half' render versts loosely, treated as normal.",
+ "coverage": "All four chapters (1.3.XIV-XVII) read in full, every group in both languages."
+}

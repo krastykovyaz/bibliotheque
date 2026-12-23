@@ -1,0 +1,553 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.XXXI",
+   "replace_groups_from_index": 6,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      9,
+      10
+     ]
+    },
+    {
+     "ru": [
+      9,
+      10
+     ],
+     "en": [
+      11,
+      12
+     ]
+    }
+   ],
+   "why": "E9-E10 render R8; E11-E12 render R9 (E12 = the guardianship sentence); R10 is a '----' separator."
+  },
+  {
+   "chapter": "2.XXXII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      1,
+      2
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "E0-E2 render R0; E3 renders the two short lines R1-R2."
+  },
+  {
+   "chapter": "2.XXXII",
+   "replace_groups_from_index": 25,
+   "replace_groups_to_index": 25,
+   "new_groups": [
+    {
+     "ru": [
+      29,
+      30
+     ],
+     "en": [
+      28
+     ]
+    },
+    {
+     "ru": [
+      31,
+      32
+     ],
+     "en": [
+      29,
+      30
+     ]
+    }
+   ],
+   "why": "E28 = R29+R30; E29-E30 = R31+R32 (the parenthesis on 'ty/vy')."
+  },
+  {
+   "chapter": "2.XXXIII",
+   "replace_groups_from_index": 37,
+   "replace_groups_to_index": 38,
+   "new_groups": [
+    {
+     "ru": [
+      41
+     ],
+     "en": [
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "ru": [
+      42
+     ],
+     "en": [
+      44
+     ]
+    }
+   ],
+   "why": "E43 'He parted with them in confusion, and drove home' is the last sentence of R41, not of R42."
+  },
+  {
+   "chapter": "2.XXXIV",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      5,
+      6
+     ]
+    }
+   ],
+   "why": "E3-E4 = R2+R3; E5-E6 = R4 (heat, streets)."
+  },
+  {
+   "chapter": "2.XXXIV",
+   "replace_groups_from_index": 4,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      7,
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11
+     ],
+     "en": [
+      10
+     ]
+    }
+   ],
+   "why": "E8 ends with the clerk's question (R8 'Писарь справился'); E9 is R9 'Twenty-four men and the women'; E10 = R10+R11."
+  },
+  {
+   "chapter": "2.XXXV",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6,
+      7
+     ],
+     "en": [
+      10,
+      11
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      12,
+      13
+     ]
+    }
+   ],
+   "why": "Finer split: E6=R2+R3; E7-E9=R4; E10-E11=R5-R7; E12-E13=R8."
+  },
+  {
+   "chapter": "2.XXXVI",
+   "replace_groups_from_index": 24,
+   "replace_groups_to_index": 24,
+   "new_groups": [
+    {
+     "ru": [
+      32,
+      33
+     ],
+     "en": [
+      32
+     ]
+    },
+    {
+     "ru": [
+      34,
+      35
+     ],
+     "en": [
+      33,
+      34
+     ]
+    }
+   ],
+   "why": "E32 = R32+R33; E33-E34 = R34+R35."
+  },
+  {
+   "chapter": "2.XXXVII",
+   "replace_groups_from_index": 27,
+   "replace_groups_to_index": 28,
+   "new_groups": [
+    {
+     "ru": [
+      32,
+      33
+     ],
+     "en": [
+      28
+     ]
+    },
+    {
+     "ru": [
+      34
+     ],
+     "en": [
+      29
+     ]
+    }
+   ],
+   "why": "E28 'Yes. It's the second to-day' contains both R32 (Так точно) and R33 (Второй нынче); E29 is R34."
+  },
+  {
+   "chapter": "2.XXXVIII",
+   "replace_groups_from_index": 24,
+   "replace_groups_to_index": 24,
+   "new_groups": [
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      27,
+      28
+     ]
+    },
+    {
+     "ru": [
+      25,
+      26,
+      27
+     ],
+     "en": [
+      29
+     ]
+    }
+   ],
+   "why": "E27-E28 = R24; E29 = R25-R27."
+  },
+  {
+   "chapter": "2.XXXIX",
+   "replace_groups_from_index": 28,
+   "replace_groups_to_index": 28,
+   "new_groups": [
+    {
+     "ru": [
+      34,
+      35
+     ],
+     "en": [
+      32
+     ]
+    },
+    {
+     "ru": [
+      36
+     ],
+     "en": [
+      33,
+      34
+     ]
+    }
+   ],
+   "why": "E32 = R34+R35; E33-E34 = R36."
+  },
+  {
+   "chapter": "2.XXXIX",
+   "replace_groups_from_index": 39,
+   "replace_groups_to_index": 40,
+   "new_groups": [
+    {
+     "ru": [
+      48
+     ],
+     "en": [
+      47,
+      48
+     ]
+    },
+    {
+     "ru": [
+      49
+     ],
+     "en": []
+    }
+   ],
+   "why": "E48 'And this made him sad' is the last sentence of R48; R49 is only a '----' separator."
+  },
+  {
+   "chapter": "2.XL",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6,
+      7
+     ],
+     "en": [
+      6,
+      7
+     ]
+    }
+   ],
+   "why": "E5 = R3 + first part of R4 (rain), E6-E7 = R5-R7; E3 = R1; E4 = R2 only."
+  },
+  {
+   "chapter": "2.XLI",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      10
+     ]
+    }
+   ],
+   "why": "E9 = R7; E10 = R8+R9."
+  },
+  {
+   "chapter": "2.XLI",
+   "replace_groups_from_index": 20,
+   "replace_groups_to_index": 20,
+   "new_groups": [
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      24,
+      25
+     ]
+    },
+    {
+     "ru": [
+      24,
+      25,
+      26
+     ],
+     "en": [
+      26
+     ]
+    }
+   ],
+   "why": "E24-E25 = R23; E26 = R24-R26."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.XXXI",
+   "ru_par": 1,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "Он рос отчасти под ее влиянием.",
+   "en": "",
+   "note": "Sentence about her partial influence on his upbringing is missing."
+  },
+  {
+   "chapter": "2.XXXIII",
+   "ru_par": 1,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "с своими двумя куклами — с черным арапом и куклой, называвшейся француженкой",
+   "en": "with his three dolls, one of them a negro and another which he called the French lady",
+   "note": "Two dolls in Russian, three in English."
+  },
+  {
+   "chapter": "2.XXXIII",
+   "ru_par": 19,
+   "en_par": 17,
+   "kind": "omission",
+   "ru": "все сектанты — люди нравственные, твердые…",
+   "en": "all the sectarians are moral, from—",
+   "note": "'твердые' is missing and the sentence breaks off with an unexplained 'from'."
+  },
+  {
+   "chapter": "2.XXXIV",
+   "ru_par": 18,
+   "en_par": 20,
+   "kind": "mistranslation",
+   "ru": "Я тебя так произведу в дворянство, что будешь помнить!",
+   "en": "I will give you a lift such that you'll remember.",
+   "note": "The officer's sarcastic 'I'll make you a nobleman' is replaced by an unrelated idiom."
+  },
+  {
+   "chapter": "2.XXXVI",
+   "ru_par": 0,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "обсасывая роговую ложечку",
+   "en": "sucking a pink spoon",
+   "note": "Horn spoon rendered as pink spoon."
+  },
+  {
+   "chapter": "2.XXXVII",
+   "ru_par": 40,
+   "en_par": 33,
+   "kind": "omission",
+   "ru": "Выражение лица было и спокойное, и строгое, и доброе.",
+   "en": "",
+   "note": "Sentence on the calm, stern, kind expression of the dead convict's face is missing."
+  },
+  {
+   "chapter": "2.XXXVIII",
+   "ru_par": 1,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "Всех вагонов было восемнадцать",
+   "en": "There were 15 carriages in all",
+   "note": "18 carriages in Russian, 15 in English."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [
+  {
+   "chapter": "2.XXXII",
+   "old": "What of that? l am glad",
+   "new": "What of that? I am glad",
+   "why": "lowercase L for capital I"
+  },
+  {
+   "chapter": "2.XXXII",
+   "old": "to read—-?",
+   "new": "to read—?",
+   "why": "stray hyphen after dash"
+  },
+  {
+   "chapter": "2.XXXIII",
+   "old": "Irkoatsk",
+   "new": "Irkutsk",
+   "why": "garbled place name"
+  },
+  {
+   "chapter": "2.XXXIX",
+   "old": "(Philip). and the doorkeeper",
+   "new": "(Philip) and the doorkeeper",
+   "why": "stray full stop"
+  },
+  {
+   "chapter": "2.XL",
+   "old": "should he governors",
+   "new": "should be governors",
+   "why": "typo he/be"
+  }
+ ],
+ "coverage": "Read every group of all 11 chapters (2.XXXI-2.XLI), RU against EN, via show.py. Checked cmp_lib_diffs.json for these chapters: all differences are edition/lib.ru variants or lib.ru's own errors (e.g. 'но бороде'), plus a Tolstoy footnote in XXXVIII present only in lib.ru; no RU fix needed. Ran automatic scans for doubled words/mixed scripts in RU (only legit 'что что бы') and non-words in EN. Differences are those I noticed on a full read, not a word-by-word audit; no censorship/softening found in these chapters. Alignment splits are made only where an EN paragraph clearly belongs to one RU paragraph; mixed N:M groups were kept."
+}

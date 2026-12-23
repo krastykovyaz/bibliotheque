@@ -1,0 +1,378 @@
+[
+ [
+  "A",
+  "Chapter I: the machine groups (6) match the Russian paragraph structure; Hogarth merges the very long Russian paragraphs differently but every group is correct, so no alignment fix is needed. EN0 covers RU0+RU1 (G0), EN2-EN5 cover RU3 (G2), EN6-EN8 cover RU4+RU5 (G3)."
+ ],
+ [
+  "A",
+  "Chapter II: only one alignment fault found (G22-G24, shifted by one; see alignment_fixes). In the Russian dialogue of G10-G21 and G107-G125 Hogarth sometimes merges or swaps speakers (G120-G121, 'Lizanka' exchange); the pairings are still sequentially right."
+ ],
+ [
+  "A",
+  "Chapter II G0: RU0 is one huge Russian paragraph; the English splits it into EN0-EN3, and the ending 'На вопрос ... отвечал:' is carried in EN3. Hogarth inserts 'One evening, therefore' (EN1) and 'this prefatory narrative' (EN0), which have no Russian words."
+ ],
+ [
+  "A",
+  "Chapter II, EN0: 'than the motive which I have just given' is an explanatory addition; 'prefatory narrative' replaces 'повесть'."
+ ],
+ [
+  "A",
+  "Chapter II G9: Hogarth changes the grammar of the hobbies list (seven items) and adds 'recherche cookery' and 'outre peculiarities' (EN13) as his own phrasing; no Russian source."
+ ],
+ [
+  "A",
+  "Chapter I G3: several readers' interpolations by Hogarth ('In passing, I may say', 'I need hardly add') are filler not found in the Russian."
+ ],
+ [
+  "A",
+  "Chapter II EN28: 'neither of distinguished origin nor distinguished rank' adds 'origin'; the Russian says only 'name' and 'rank'."
+ ],
+ [
+  "A",
+  "No Latin/Cyrillic look-alike letters were found in RU of either chapter (checked by script); no doubled words other than a legitimate 'that that' (two places, both fine)."
+ ],
+ [
+  "A",
+  "Hogarth's 'settee' for 'кресло' in the study scene (EN75-78) is a consistent error, the English argument 'chair vs settee' makes sense but is not the Russian."
+ ],
+ [
+  "B",
+  "Chapter III: the Russian text looks clean; I ran a script for Latin letters inside Cyrillic words, doubled words and odd characters in both chapters and found nothing, and nothing in the Russian struck me as a typo on reading. Hence ru_fixes is empty."
+ ],
+ [
+  "B",
+  "Chapter III: machine alignment is good. The only real misalignment is the English sentence EN117 (belongs to the end of RU109), which shifts the dialogue RU110-112 by one: see alignment fix. RU98 (shaking hands) has no English."
+ ],
+ [
+  "B",
+  "Chapter III: EN168 (the 'Madame Manilov' digression) opens a quotation at ‘After all, did Madame Korobotchka stand...’ which is never closed; I did not fix it because the proper place is a matter of judgement (probably after ‘...radiance never before seen there?...’). Hogarth also invents the identification of Gogol's 'sister' with Madame Manilov."
+ ],
+ [
+  "B",
+  "Chapter III: possible name error in EN45: ‘Khapakin’ for Харпакин; Hogarth may read ‘Kharpakin’. Left unchanged because uncertain. Other romanisations (Plieshakov, Kanapatiev) are Hogarth's."
+ ],
+ [
+  "B",
+  "Chapter III: ‘Pelagea’ call is doubled in EN172 (‘Here, Pelagea!’ ... ‘Here, Pelagea! Come and show...’): the Russian has only one call; a harmless addition by the translator."
+ ],
+ [
+  "B",
+  "Chapter III: Hogarth keeps nearly everything but regularly softens or changes small concrete details (colours, animals, foods, house parts): see differences. The Selifan/horses and Korobochka dialogue is reliably translated."
+ ],
+ [
+  "B",
+  "Chapter X: the English is MUCH shorter than the Russian (about 35 English paragraphs for 40 Russian ones, but the English text is perhaps half the length). Three Russian blocks are entirely missing: RU16 (death of the Prosecutor), RU17 (the author's digression on why the officials were not fools), and the rest of the satirical digressions in RU0 (charitable societies) and RU15 (people who trust liars). The Kopeikin story (RU10, ~7000 characters) is turned in EN6 into a freely rewritten abridgement of about a third the length: Hogarth drops the Postmaster's verbal tics (судырь мой, в некотором роде), most of the ironic description of St Petersburg and the minister, gives Kopeikin a handout he does not get in Gogol, invents the fight with the clerks, and replaces the courier with a constable taking him to gaol. Recommend the edition marks this chapter as ‘abridged translation’."
+ ],
+ [
+  "B",
+  "Chapter X: Hogarth changes the minister/great lord (вельможа, генерал-аншеф) to ‘President of the Commission’ and the Emperor (государь) to ‘Government’ or ‘Supreme Government’ throughout EN6; the Kopeikin story's identifications therefore diverge from the Russian."
+ ],
+ [
+  "B",
+  "Chapter X: EN9 and EN27 contain Hogarth interpolations that tie the English text together after the omitted paragraphs (the aside in EN27 about the prosecutor's stroke, and EN9's closing remarks on Napoleon as Antichrist, which condense RU14)."
+ ],
+ [
+  "B",
+  "Chapter X: after EN12 the English follows the Russian order again; the door scene (RU19-24) is faithful. Nozdrev's talk (RU31-37) is faithful in outline but with several inversions (see differences: chess/draughts, ‘no malice’, ‘knock or two’, wedding cost)."
+ ],
+ [
+  "B",
+  "Chapter X: EN18 ‘whence, that every afternoon, he had set forth’ looks corrupted from the English original (should be ‘that morning/afternoon’); I left it unchanged but you may want to check against the Gutenberg text."
+ ],
+ [
+  "B",
+  "Chapter X: 'EN0' says the meeting was at ‘the residence indicated’, a reference to the end of the previous chapter in Hogarth's text; Gogol names the police chief here. Fine for the edition."
+ ],
+ [
+  "C",
+  "IV: I found no scan errors in the Russian (checked mechanically for mixed Latin/Cyrillic words and doubled words in both chapters; only 'не не' in 2.II RU3, which is Gogol's own double negative and was left)."
+ ],
+ [
+  "C",
+  "IV: the whole chapter aligns almost one-to-one; real group errors are in G37-38, G74, G79-87 (shift by one from the hare/boundary scene), G157-160 and G169-170, all given above. G125 has interleaved merging (EN146 = RU145+147, EN147 = RU146+148) which I left as is."
+ ],
+ [
+  "C",
+  "IV: Hogarth renders шашки (draughts) as chess throughout the game scene, дамки as 'queens'; Russian 'фетюк' is printed 'Thetuk' in EN116/117/123/207 (a Hogarth romanisation error, left unfixed per instructions)."
+ ],
+ [
+  "C",
+  "IV: EN108 contains Hogarth's addition 'she' for the cook and transposes some dishes; EN84 and EN83 contain a couple of Hogarth interpolations ('Persons of superficial observation') that follow the Russian closely."
+ ],
+ [
+  "C",
+  "IV: EN107 has odd quote marks around 'of them worth three hundred roubles' and 'about eight hundred'; left unchanged (probably Hogarth's own punctuation)."
+ ],
+ [
+  "C",
+  "2.II: Hogarth's text follows an older composite version; the opening description of the estate and General Betrishchev (all of RU0 after the arrival), Ulinka's description (RU27) and the whole dispute RU34-47 are missing in the English. EN68 is an editorial placeholder line."
+ ],
+ [
+  "C",
+  "2.II: Russian RU2 and RU5 contain Chichikov's flowery self-introduction; Hogarth expands this with extra rhetorical flourishes ('perfidious billows'); not logged as differences."
+ ],
+ [
+  "C",
+  "2.II: in the Russian the daughter appears from the cabinet door and the General introduces her ('Рекомендую вам мою баловницу'); in Hogarth she enters by the door of the adjoining room and Ulinka's name appears only later in EN31."
+ ],
+ [
+  "D",
+  "Chapter V: Hogarth keeps nearly the whole chapter except the closing digression on the Russian word (RU162 and most of RU161), the end of Chichikov's soliloquy on the kulak (RU127) and numerous small details; the haggling dialogue (RU90-114) is shifted by machine alignment (fixed above)."
+ ],
+ [
+  "D",
+  "Chapter V: Hogarth reorders Sobakevich's farm description: EN10 combines RU6 (house and village), and EN9 ends with the Sobakevich arrival; no content lost, but the order differs."
+ ],
+ [
+  "D",
+  "Chapter V: 'Chief of Police / Head of the Gendarmery' inconsistency for the same official (EN30 vs EN147). Also 'breaches' in EN12 looks like a typo for 'breeches' but I left it as it may be in the source text."
+ ],
+ [
+  "D",
+  "Chapter V: In EN24 Chichikov praises 'the President' where Russian says 'the Governor' (RU22); this breaks the dialogue logic, flagged in differences."
+ ],
+ [
+  "D",
+  "Chapter VI: Hogarth omits very large parts: the lyrical opening (RU0-1), the garden (RU3), the courtyard description (end of RU2/RU4), Plushkin's collecting habit (end of RU15), his entire biography (RU16), the town-evening passage and the old-age digression (RU75, RU103 second half). These are likely deliberate cuts in the translation (the Gutenberg text keeps them out), not scan losses; the lead should consider whether to show the Russian-only paragraphs as untranslated."
+ ],
+ [
+  "D",
+  "Chapter VI: Hogarth's 'sugar' for 'сухарь из кулича' recurs (EN43, EN59, EN100) and makes the scene about sugar; a note in the edition might help."
+ ],
+ [
+  "D",
+  "Chapter VI: RU75 (digression on old age) is aligned with no English paragraph in the machine alignment (en:[]), which is correct; RU103 is also omitted except its first lines."
+ ],
+ [
+  "D",
+  "Both chapters: no Latin look-alike letters or doubled words were found in the Russian by programmatic scan (Latin letters inside Cyrillic words, repeated words); stress marks (e.g. лагуны́, коробья́) and quote marks „ “ left untouched; so ru_fixes is empty."
+ ],
+ [
+  "D",
+  "Both chapters: no English paragraph without a Russian counterpart; English paragraph counts: V 155, VI 113."
+ ],
+ [
+  "D",
+  "English text has few scan errors; the six corrections listed are the only clear typos found in a full read."
+ ],
+ [
+  "E",
+  "Chapter VII: RU0-3 (the lyrical digression and 'В дорогу!') are entirely missing from Hogarth, and the Volga wharf paragraph at the end of RU4 is missing as well. The machine alignment therefore shifted the English by about 3 paragraphs at the beginning; see alignment_fixes."
+ ],
+ [
+  "E",
+  "Chapter VII, RU4/EN3: the Elizaveta Vorobei episode is cut, so the later exchange (RU101-103, EN110-112) loses its setup; English invents 'Elizabet/Elizabeta' to make the joke work."
+ ],
+ [
+  "E",
+  "Chapter VII: RU14 clerks' room description omitted; EN19 breaks off after the author's shyness of offices."
+ ],
+ [
+  "E",
+  "Chapter VII: EN19 contains 'meritricious' and 'neglige' (probably Hogarth's own spellings: meretricious, negligee); not changed. EN0 'morroco' and EN2 'window' are listed in en_fixes but may be present in the Gutenberg source."
+ ],
+ [
+  "E",
+  "Chapter VII: alignment fixed in groups 0-2, 4, 52-54, 89-92. All other groups, in particular the many one-line dialogue groups (G10-G39, G42-G51, G55-G88), are correct."
+ ],
+ [
+  "E",
+  "Chapter VIII: the machine grouping was wrong for the whole chapter (only 11 groups); the replacement groups are given as one block replacing groups 0-10. Hogarth's chapter is much shorter than the Russian: RU0 (townsfolk debate) is nearly gone, RU8 (Chichikov on women's eyes) and RU9 (digression on readers and language) are absent, and large parts of RU2, RU7, RU14, RU27, RU29 are cut."
+ ],
+ [
+  "E",
+  "Chapter VIII: EN25's last sentence (Nozdrev almost falling over) translates the first sentence of RU26; EN26 begins after that. Kept together with RU25/RU26 as separate groups since the overlap is one sentence."
+ ],
+ [
+  "E",
+  "Chapter VIII, EN4: Hogarth reverses Gogol's irony about the millionaire's 'advantage' and the ladies' not feeling this inclination (see differences); this is the most substantial mistranslation in the chapter."
+ ],
+ [
+  "E",
+  "Chapter VIII, EN9: Hogarth moves RU10 (Chichikov mincing before the ladies) into the same paragraph as the ball entrance, and then RU6-RU7 order is preserved only because he merges them; ordering is monotonic so no reordering of groups is necessary."
+ ],
+ [
+  "E",
+  "Russian text of both chapters: no Latin look-alike letters, no mixed-script words and no doubled words were found by a script scan over all RU paragraphs, and none were seen while reading; 'Иван Адрейч' (VIII) is Gogol's original contraction and was left. No ru_fixes proposed."
+ ],
+ [
+  "F",
+  "Chapter IX: the English follows the Russian in order but is a heavy abridgement. Big Russian-only stretches: RU4-RU27 (dress dialogue, summarised in EN5), RU51 (hunter simile), RU64-RU81 (statue/rouge quarrel, Manilov, narrator remarks on the ladies), RU90-RU92 (including scholar digression). RU33 French digression, RU0 naming digression also cut."
+ ],
+ [
+  "F",
+  "Chapter IX: RU93 is shortened by about two-thirds in EN47 (town awakening, 'гусар' prank, rhetorical questions, Zavalishin/Polezhaev, Sysoi Pafnutievich), and RU95 loses the two stories of 'dead bodies' (Solvychegodsk merchants, assessor Drobyazhkin) and the servants' habit paragraph; EN49 nevertheless gives Korobochka, Manilov, Sobakevich replies."
+ ],
+ [
+  "F",
+  "Chapter IX: Hogarth adds small connecting words and rearranges the dialogue (EN1 hostess says 'not at home' as an order; EN7-EN11 interrupt each other with less content than RU29-33)."
+ ],
+ [
+  "F",
+  "Chapter IX: possible English typo 'I should never had thought him capable' (EN45); left unchanged because it may be the printed text."
+ ],
+ [
+  "F",
+  "Chapter IX: RU51 contains 'собачей и иора-охотник'; this looks odd (the usual text is a hunter 'собачей'?) but I could not verify without the source, so left unchanged. No Latin look-alike letters or doubled words found in RU or EN of IX or XI by script check."
+ ],
+ [
+  "F",
+  "Chapter XI: alignment is generally good; the machine only mis-grouped RU15/16 (road passages), RU17-19, and splits could be refined for RU21-24, RU32-34, RU40/EN44."
+ ],
+ [
+  "F",
+  "Chapter XI: EN44 '§ 1841.' is an English-only line (Hogarth's closing date); the Russian file has no counterpart."
+ ],
+ [
+  "F",
+  "Chapter XI: Hogarth's biography paragraphs RU21-RU26 are faithful but with recurring mistakes: 'надул' read as 'proud', 'треух' as three-cornered cap, 'семью людей перевел в город' as 'to the capital', the Prince Khovansky banknote joke removed, Krylov's line mistranslated."
+ ],
+ [
+  "F",
+  "Chapter XI: in EN29 the phrase 'Also, without saying it goes that such phenomenally zealous' is garbled (probably 'it goes without saying that'); not changed because I cannot confirm the printed text."
+ ],
+ [
+  "F",
+  "Chapter XI: EN31/EN32 use both 'Public Trustee' and 'Council of Public Trust' for 'Опекунский совет'; EN36 uses both 'Mokievitch' and 'Moki Kifovitch'."
+ ],
+ [
+  "F",
+  "Chapter XI: the Kifa Mokievitch parable (RU34) contains two Hogarth misreadings that change meaning (father's 'am I not a father?' turned into excuse; 'Да, как бы не так!' reversed)."
+ ],
+ [
+  "G",
+  "2.I: The machine alignment is reliable up to G36 and then slips badly. Hogarth reduces RU59 (Chichikov's rooms, clothes, boots, sabre, smell) to three sentences (EN57) and pairs of later paragraphs then run one step ahead of the machine groups; my replacement for G37-G58 gives the true mapping."
+ ],
+ [
+  "G",
+  "2.I: Hogarth's text ends with EN94 (Chichikov asks for the koliaska). The Russian continues with RU106-RU107 (Tientietnikov grants the carriage, they say goodnight) and the final paragraph RU108 (next day Tientietnikov is agitated as Chichikov drives off); none of these is in the English. Also dropped: RU89 (generals say 'ty' to everyone), RU91 (Chichikov thinks Tientietnikov a fool), RU92 (Chichikov's 'everybody spits' speech) and RU95-RU99 (Chichikov's offer to mediate, 'I am not capable of grovelling', the reconciliation)."
+ ],
+ [
+  "G",
+  "2.I: Hogarth's order of the closing exchange differs from the Russian: EN88 renders the thought of RU94 and EN89 that of RU93 (reverse order); EN93/EN94 render RU103/RU104; EN90 mixes RU100 and RU105."
+ ],
+ [
+  "G",
+  "2.I: The English paragraph break EN39/EN40 falls earlier than the Russian one: the first sentence of EN40 ('But soon even this began to pall...') renders the last sentences of RU42, but EN40 is otherwise RU43 (the neighbours). I left EN40 with RU43."
+ ],
+ [
+  "G",
+  "2.I: EN51 is a parenthetical in which Hogarth interpolates ('Here the author may interpolate the fact...'); also EN51 adds that the society was 'secret' and that Tientietnikov feared being questioned about it."
+ ],
+ [
+  "G",
+  "2.I: Ages: RU6 says 33, RU20 says 32; EN says 'about thirty' (EN4) and 'thirty-three' (EN16). Names are Hogarth's romanisations: Тентетников = Tientietnikov, Онуфрий = Onifri, Леницын = Lienitsin, Улинька = Ulinka, Болдырева/Юзякина = Bordirev/Uziakin (a letter changed), Федор Иванович = Thedor Ivanovitch."
+ ],
+ [
+  "G",
+  "2.I: RU36 'воспоительницею дум' may be a scan error for 'воспитательницею'; I did not change it (unsure what Wikisource has)."
+ ],
+ [
+  "G",
+  "2.I: Editors' marks in the Russian (<...>, [...]) occur at RU20, 22, 25, 29, 33, 37, 39, 42 and others; the English never reflects them. RU46 ends with a bracketed (restored) sentence about half a million sluggards that Hogarth does not translate; EN43 has a different last sentence."
+ ],
+ [
+  "G",
+  "2.IV: The machine alignment is wrong at G0-G4 (one-paragraph lag), at G19-G22, G32, G74-G77, and G86-G96. Everything else is one to one. My replacement groups cover all these."
+ ],
+ [
+  "G",
+  "2.IV: EN116 ('§ [At this point there occurs a long hiatus.]') and EN132 ('§ [Here there occurs a hiatus in the original.]') are English-only; EN116 stands between RU119 and RU120 (Russian text there is fragmentary with bracketed/ellipsis passages). The Russian RU120 begins '… и наблюдая особенно...' (the opening is lost) and RU121 shows Lienitsin already as speaker; EN117-118 follow the hiatus."
+ ],
+ [
+  "G",
+  "2.IV: Hogarth's EN0 is a freely condensed rendering of RU0 plus the start of RU1: the whole tour of Kostanzhoglo's farm, Chichikov's wish to be a landowner and the carriage journey are replaced by a summary; EN0 also moves Khlobuev's age and appearance."
+ ],
+ [
+  "G",
+  "2.IV: EN42-EN43 are largely Hogarth's own scene: a furious woman beats a girl in the village, peasants contemplate her, and Chichikov has an unspoken thought 'I do not admire your way of doing things'; none of that is in RU44-45. Also EN63 adds an explanatory 'de rigueur' comment."
+ ],
+ [
+  "G",
+  "2.IV: Hogarth gives names romanised: Костанжогло = Kostanzhoglo (also 'Constantine'), Платонов = Platon, Василий = Vassili, Хлобуев = Khlobuev, Петух = Pietukh, Ханасарова = Khanasarov, Бетрищев = Betristchev. Khlobuev says 'Constantine Thedorovitch' for Konstantin Fedorovich."
+ ],
+ [
+  "G",
+  "2.IV: RU135: in the Russian the speaker of the last paragraph is not marked; EN131 gives it to Chichikov ('In return... I desire to mediate'). I left this as is."
+ ],
+ [
+  "G",
+  "2.IV: The English paragraph EN58 lacks its closing quotation mark (listed in en_fixes). "
+ ],
+ [
+  "H",
+  "Alignment problems were mainly one-step shifts in dialogue runs (G30-38, G90-91, G134-135, G148-151, G210-214); Group 184 mixes in Hogarth's note EN229 which has no Russian."
+ ],
+ [
+  "H",
+  "EN229 is the Hogarth gap note ('Here from the original two pages are missing') after RU226, which breaks off at 'как лучше приняться…' in both languages. RU227 starts without transition ('Именье, за которое...'); EN230 begins with '...' as well."
+ ],
+ [
+  "H",
+  "Hogarth merges and reorders freely in places (EN81 scrambles the order of RU84; EN212 reorders RU209)."
+ ],
+ [
+  "H",
+  "RU49 ('Где, где? — прокричал Петух') has no counterpart in English."
+ ],
+ [
+  "H",
+  "Names: Фома Большой/Меньшой rendered as 'Thoma Bolshoy/Menshov' (EN7, EN16 'Telepen Kuzma' vs EN7 'Kosma', EN16 'Thoma Menshov' treats 'Меньшой' as a surname); Предищев as 'Priadistchev'; Кошкарев as Koshkarev; Константин Федорович as 'Constantine Thedorovitch' (Hogarth's spelling, left alone)."
+ ],
+ [
+  "H",
+  "Hogarth consistently adds 'Monsieur Chichikov' (EN103, EN197) which has no Russian basis."
+ ],
+ [
+  "H",
+  "EN243 has 'from barn to binn' (probably 'bin'); I left it because it may be Hogarth's spelling."
+ ],
+ [
+  "H",
+  "The Russian text itself has editorial gaps (<...>, [...]) at RU7, RU16, RU198 and RU234; the English reads continuously there, which is fine."
+ ],
+ [
+  "H",
+  "No Latin look-alike letters or doubled words were found in the Russian (checked by script and by reading); no ru_fixes."
+ ],
+ [
+  "H",
+  "A few entries in 'differences' are minor (e.g. RU98); the lead may drop them if only substantive cases are wanted."
+ ],
+ [
+  "I",
+  "The machine alignment drifts by one paragraph in three stretches (G13-G21, G62-G67, G124-G126); see alignment_fixes. After G21 it recovers by itself."
+ ],
+ [
+  "I",
+  "RU102 (Есть тайны души...) has no English at all; RU151 (Муразов замолчал) is also missing."
+ ],
+ [
+  "I",
+  "English-only paragraphs: EN159 and EN188 (Hogarth's bracketed remarks); the Russian text itself breaks off at the end of RU165 (Зато…) and RU189 (мы едва…), while Hogarth gives a short filler for the first gap (EN158-159) and a continuation of Murazov's speech (EN160) that corresponds to RU166 which starts with ...хлебом, a fragment."
+ ],
+ [
+  "I",
+  "Hogarth consistently renders ваше сиятельство as your Highness and ваше благородие as your Excellency."
+ ],
+ [
+  "I",
+  "Hogarth interpolates his own wording in several places: the tailor's pitch and the shopman's patter (EN3), Chichikov's Later it came out... (EN128), the Raskolniki/peasants episode (EN137), the added sentence of the Prince about pardon (EN169), and a few explanatory clauses in the Governor-General's speeches (EN181, EN187)."
+ ],
+ [
+  "I",
+  "RU41-43, RU48: Murazov's speech about a person's duty to work is rendered closely; the almshouse (богадельня) is rendered monastery throughout."
+ ],
+ [
+  "I",
+  "EN114: Hogarth writes a plate compounded of the hardest metal where Gogol has платина (platinum) - not listed as typo since the English is probably his own wording."
+ ],
+ [
+  "I",
+  "EN137: the tax-farmer Murazov (откупщик) is introduced as the old man who had gone bail for Chichikov; the Russian text has no such statement."
+ ],
+ [
+  "I",
+  "The Russian has editors' brackets <...>, [...] throughout; I did not touch them. No Latin-in-Cyrillic look-alikes found by a scripted scan beyond those the lead already fixed."
+ ]
+]

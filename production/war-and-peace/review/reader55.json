@@ -1,0 +1,305 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.3.XXIX",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 11,
+   "new_groups": [
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      23
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      24
+     ]
+    }
+   ],
+   "why": "Machine pairing was scrambled (e.g. G4 pairs RU6-11 with EN7 only). Russian and English run strictly one-to-one here, RU[i]=EN[i] for i=2..24 (Tolstoy's bracketed translations are bundled into later RU paragraphs, which confused the matcher)."
+  },
+  {
+   "chapter": "3.3.XXIX",
+   "replace_groups_from_index": 28,
+   "replace_groups_to_index": 31,
+   "new_groups": [
+    {
+     "ru": [
+      45
+     ],
+     "en": [
+      42
+     ]
+    },
+    {
+     "ru": [
+      46
+     ],
+     "en": [
+      43
+     ]
+    },
+    {
+     "ru": [
+      47
+     ],
+     "en": [
+      44
+     ]
+    },
+    {
+     "ru": [
+      48
+     ],
+     "en": [
+      45,
+      46
+     ]
+    },
+    {
+     "ru": [
+      49
+     ],
+     "en": [
+      47,
+      48
+     ]
+    },
+    {
+     "ru": [
+      50
+     ],
+     "en": [
+      49
+     ]
+    }
+   ],
+   "why": "Machine groups G29-G31 are shifted by one-two paragraphs (RU[47] paired with EN[45-48], RU[50] with nothing). Correct pairing: RU45-EN42, RU46-EN43, RU47-EN44, RU48-EN45,46, RU49-EN47,48, RU50-EN49."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.3.XXIX",
+   "ru_par": 67,
+   "en_par": 69,
+   "kind": "mistranslation",
+   "ru": "Налево от дома светлело зарево ... на Петровке",
+   "en": "To the left of the house on the Pokróvka a fire glowed",
+   "note": "Russian has Petrovka, English Pokrovka (Maude's change)."
+  },
+  {
+   "chapter": "3.3.XXIX",
+   "ru_par": 67,
+   "en_par": 69,
+   "kind": "mistranslation",
+   "ru": "стоял высоко молодой серп месяца",
+   "en": "the sickle of the waning moon",
+   "note": "Russian: young (new) crescent; English: waning."
+  },
+  {
+   "chapter": "3.3.XXIX",
+   "ru_par": 10,
+   "en_par": 8,
+   "kind": "other",
+   "ru": "несмотря на этот козырь (он указал на крест)",
+   "en": "in spite of the cough I caught there",
+   "note": "Tolstoy's printed footnote rendering of 'toux' reads 'козырь ... крест' in the Russian bracket; Maude translates the French word. Source quirk, not a Maude fault."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "3.3.XXIX": {
+   "en": "Pierre dines with Captain Ramballe",
+   "ru": "Пьер обедает с капитаном Рамбалем"
+  },
+  "3.3.XXX": {
+   "en": "The Rostóvs watch Moscow's first fire",
+   "ru": "Ростовы видят первое зарево Москвы"
+  },
+  "3.3.XXXI": {
+   "en": "Natásha goes to Prince Andrew at night",
+   "ru": "Наташа ночью идет к князю Андрею"
+  }
+ },
+ "uncertain": [
+  "3.3.XXXI RU[5], RU[12-16]: dashes without a following space ('—умоляющим', '—сказала', '—сказала графиня'); left as printed in source, likely typographic only."
+ ],
+ "source_notes": "3.3.XXIX: Tolstoy's French footnote translations in Russian are bundled in the brackets of later paragraphs (e.g. RU[10], RU[13], RU[15], RU[19], RU[21], RU[24]); this is what scrambled the machine pairing. No source disagreements listed in these files.",
+ "coverage": "All three chapters read completely, every group, both languages; no obvious scan errors found."
+}

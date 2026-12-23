@@ -1,0 +1,154 @@
+{
+ "realign": [
+  {
+   "egid": 2603,
+   "ru_from": 8970,
+   "ru_to": 8970,
+   "why": "EN 'small and pitiful child... measured her young strength' is the second half of R8970; R8971 (Vera's thought and rush to stop the confession) is not rendered"
+  },
+  {
+   "egid": 2615,
+   "ru_from": 8995,
+   "ru_to": 8996,
+   "why": "R8994 (Raisky notices the improvement in Vera, his passion subsiding) is not rendered; EN starts with Vera's hint to Raisky (R8995)"
+  }
+ ],
+ "diff_fixes": [
+  {
+   "id": 561,
+   "action": "edit",
+   "kind": "omitted",
+   "note": "Vera's decision on work is kept (R8987), but R8988-8990 (work cannot be invented, watch what lies undone, do not rest idle) is cut"
+  },
+  {
+   "id": 562,
+   "action": "edit",
+   "kind": "mistranslated",
+   "note": "Yakov's answer 'Сподобился' (was found worthy) becomes 'he had been to church'; rest of drunken-piety scene kept"
+  },
+  {
+   "id": 570,
+   "action": "edit",
+   "kind": "condensed",
+   "note": "Passage on Vera's former pride and the new need for help (R9156-9158) cut to one sentence; the priest's wife thinking it was grief at parting is in the Russian (R9159), not an addition"
+  },
+  {
+   "id": 577,
+   "action": "delete",
+   "why": "no real difference: order and content of 'Не могу' / 'I cannot' identical"
+  },
+  {
+   "id": 578,
+   "action": "delete",
+   "why": "no real difference, faithful rendering"
+  },
+  {
+   "id": 579,
+   "action": "delete",
+   "why": "'insult' is already Vera's own words in the Russian (R9346); only 'new' became 'last'"
+  },
+  {
+   "id": 582,
+   "action": "delete",
+   "why": "English does keep the thought: 'tragedy and murder on the green' renders 'крови'"
+  },
+  {
+   "id": 583,
+   "action": "edit",
+   "kind": "mistranslated",
+   "note": "EN makes Tatiana Markovna herself descend the precipice with Savili and five peasants; in RU only Savelii with ~5 men with axes goes down, she merely ordered it and next morning supervised the levelling with the gardener; 'within two hours' and women/children removing debris are in RU"
+  }
+ ],
+ "differences_add": [
+  {
+   "egid": 2646,
+   "ru": [
+    9055,
+    9055
+   ],
+   "kind": "mistranslated",
+   "ru_text": "журавлей не видно над Волгой",
+   "en_text": "not a stork was to be seen",
+   "note": "cranes rendered as storks"
+  },
+  {
+   "egid": 2753,
+   "ru": [
+    9373,
+    9373
+   ],
+   "kind": "mistranslated",
+   "ru_text": "Поделом мне, — сказал он, сильно вздохнув",
+   "en_text": "Very well, he said between his teeth",
+   "note": "'Serves me right', sighed deeply, becomes a curt, angry 'Very well'"
+  },
+  {
+   "egid": 2757,
+   "ru": [
+    9378,
+    9378
+   ],
+   "kind": "mistranslated",
+   "ru_text": "Татьяна Марковна и Тушин не без смущения встретились",
+   "en_text": "Raisky and Tushin were embarrassed in one another's presence",
+   "note": "wrong person: the embarrassment is between Tatiana Markovna and Tushin (he knows Vera's 'sin', she knows his proposal), not Raisky"
+  },
+  {
+   "egid": 2769,
+   "ru": [
+    9409,
+    9409
+   ],
+   "kind": "mistranslated",
+   "ru_text": "сунул небрежно в карман... драть голову, одолевая неловкость... боли, огорчения или злой досады",
+   "en_text": "Without betraying any sense of discomfort, or any sign of pain or rage Mark read it rapidly",
+   "note": "meaning reversed: in RU Mark visibly shows awkwardness, pain and vexation (scratches his head)"
+  },
+  {
+   "egid": 2774,
+   "ru": [
+    9415,
+    9415
+   ],
+   "kind": "mistranslated",
+   "ru_text": "Вы объявлены ее женихом",
+   "en_text": "Are you her declared lover",
+   "note": "'fiancé' rendered 'lover' (next paragraph correctly says fiancé)"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "gid": 8933,
+   "old": "в ужасом в глазах",
+   "new": "с ужасом в глазах"
+  },
+  {
+   "gid": 9075,
+   "old": "сжал радоваться",
+   "new": "стал радоваться"
+  },
+  {
+   "gid": 9212,
+   "old": "в маком я положении",
+   "new": "в каком я положении"
+  },
+  {
+   "gid": 9283,
+   "old": "взглянув на его пристально",
+   "new": "взглянув на него пристально"
+  },
+  {
+   "gid": 9399,
+   "old": "Тушим",
+   "new": "Тушин"
+  }
+ ],
+ "en_fixes": [
+  {
+   "egid": 2595,
+   "old": "to the all world",
+   "new": "to all the world"
+  }
+ ],
+ "summary": "Alignment of chunk 14 was very reliable: only 2 realigns (E2603 narrowed to R8970, E2615 start moved to R8995) among 215 paragraphs; the 61-paragraph portrait scene R9219-9279 is correctly absent from English. Of 26 first-aligner diffs, 3 deleted as non-differences, 1 deleted as wrong (English keeps 'murder'), 4 edited (notably DIFF#583: it was Savelii, not Tatiana Markovna, who went down). Added 5 translator errors (Raisky for Tatiana Markovna at the dinner, Mark's reaction reversed, 'Serves me right' flattened, fiance/lover, cranes/storks) plus 5 Russian scan typos and 1 English typo."
+}

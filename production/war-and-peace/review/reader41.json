@@ -1,0 +1,68 @@
+{
+  "alignment_fixes": [
+    {"chapter": "3.1.XVIII", "replace_groups_from_index": 12, "replace_groups_to_index": 12,
+     "new_groups": [{"ru": [13, 14], "en": [14]}, {"ru": [15], "en": [15]}, {"ru": [16], "en": [16]}],
+     "why": "RU[15] (Natasha's inner prayer) and RU[16] (the countess) are separate paragraphs matching EN[15] and EN[16]; only RU[13]+RU[14] match EN[14]."},
+    {"chapter": "3.1.XIX", "replace_groups_from_index": 0, "replace_groups_to_index": 2,
+     "new_groups": [{"ru": [0], "en": [0]}, {"ru": [1], "en": [1]}, {"ru": [2], "en": [2]}, {"ru": [3], "en": [3, 4]}, {"ru": [4], "en": [5, 6]}],
+     "why": "The machine merged RU[0-2] with EN[0-3]; EN[3] ('In chapter 13, verse 18...') is the lead-in of RU[3] and EN[5] ('And in the fifth verse...') is the lead-in of RU[4] (the Russian puts the lead-in and quotation in one paragraph)."},
+    {"chapter": "3.1.XX", "replace_groups_from_index": 16, "replace_groups_to_index": 16,
+     "new_groups": [{"ru": [16], "en": [18]}, {"ru": [17, 18], "en": [19]}, {"ru": [19], "en": [20]}],
+     "why": "RU[16] = EN[18]; RU[17]+RU[18] = EN[19]; RU[19] = EN[20]; the machine lumped all four Russian and three English paragraphs together."}
+  ],
+  "differences": [
+    {"chapter": "3.1.XIX", "ru_par": 1, "en_par": 1, "kind": "addition",
+     "ru": "и никто никогда не узнает этого», думал он.",
+     "en": "And his soul felt calm and peaceful.",
+     "note": "English adds a closing sentence that is absent from this Russian text (Maude's own sentence or from another edition)."},
+    {"chapter": "3.1.XIX", "ru_par": 5, "en_par": 7, "kind": "mistranslation",
+     "ru": "первыми десятью буквами означаются единицы",
+     "en": "the first nine letters denote units",
+     "note": "Russian says ten; English says nine (the table in EN[8] runs a-k = 1-10, so Maude's 'nine' also contradicts her own table). Maude's/Tolstoy's inconsistency; no fix."},
+    {"chapter": "3.1.XIX", "ru_par": 5, "en_par": 8, "kind": "addition",
+     "ru": "(the Russian WS text has no table)",
+     "en": "a b c d e f g h i k 1 2 3 4 5 6 7 8 9 10 ... z 160",
+     "note": "English prints the letter-number table; WS text has none (AZ prints it inline as one run of letters and numbers). Also English adds 'z 160' while AZ stops at 'y 150'."},
+    {"chapter": "3.1.XVIII", "ru_par": 20, "en_par": 20, "kind": "omission",
+     "ru": "благочестивейшего, самодержавнейшего великого государя нашего",
+     "en": "our most gracious sovereign lord",
+     "note": "'most pious, most autocratic' is compressed to 'most gracious'; minor, probably deliberate."}
+  ],
+  "ru_fixes": [
+    {"chapter": "3.1.XVIII", "old": "Ничего he хочу", "new": "Ничего не хочу", "why": "Latin 'h','e' instead of Cyrillic 'не'."},
+    {"chapter": "3.1.XVIII", "old": "и. положив на груди крест", "new": "и, положив на груди крест", "why": "stray period instead of comma."},
+    {"chapter": "3.1.XVIII", "old": "то зло. которое она ему", "new": "то зло, которое она ему", "why": "stray period instead of comma."},
+    {"chapter": "3.1.XVIII", "old": "сожалений. желаний, укоров", "new": "сожалений, желаний, укоров", "why": "stray period instead of comma."},
+    {"chapter": "3.1.XVIII", "old": "молилась Богу о том. чтоб Он", "new": "молилась Богу о том, чтоб Он", "why": "stray period instead of comma."},
+    {"chapter": "3.1.XVIII", "old": "Боже сил. Боже спасения нашего» —", "new": "Боже сил, Боже спасения нашего» —", "why": "stray period instead of comma (vocative)."},
+    {"chapter": "3.1.XVIII", "old": "Боже сил. Боже спасения нашего! Призри", "new": "Боже сил, Боже спасения нашего! Призри", "why": "stray period instead of comma (vocative)."},
+    {"chapter": "3.1.XVIII", "old": "Доколе. Господи, доколе", "new": "Доколе, Господи, доколе", "why": "stray period instead of comma."},
+    {"chapter": "3.1.XVIII", "old": "на Него же уповаем. не посрами", "new": "на Него же уповаем, не посрами", "why": "stray period instead of comma."},
+    {"chapter": "3.1.XVIII", "old": "хорошенько . о чем она", "new": "хорошенько, о чем она", "why": "misplaced space and period instead of comma."},
+    {"chapter": "3.1.XIX", "old": "Comіе Pierre Besouhoff", "new": "Comte Pierre Besouhoff", "why": "Cyrillic 'і' and 'е' inside the French word Comte."},
+    {"chapter": "3.1.XX", "old": "повернулась,, подняла ноты", "new": "повернулась, подняла ноты", "why": "doubled comma."},
+    {"chapter": "3.1.XXI", "old": "Чтό ж так!. легче", "new": "Чтό ж так!.. легче", "why": "broken ellipsis (cf. 'легче... задавили' after it and Maude 'Gently!...')."},
+    {"chapter": "3.1.XXI", "old": "Чтό ж это ! Душегубство", "new": "Чтό ж это! Душегубство", "why": "stray space before '!'."},
+    {"chapter": "3.1.XXI", "old": "(ото стреляли в ознаменование", "new": "(это стреляли в ознаменование", "why": "typo: 'ото' for 'это'."},
+    {"chapter": "3.1.XXI", "old": "укоряли кого то, тех", "new": "укоряли кого-то, тех", "why": "missing hyphen in 'кого-то'."}
+  ],
+  "en_fixes": [],
+  "ru_source_decisions": [
+    {"chapter": "3.1.XIX", "ru_par": 5, "decision": "ws",
+     "note": "WS ends the sentence at 'имеют следующее значение:' ; AZ appends the letter-number table inline as a flat run (a b c ... 1 2 3 ... 150). The table is already printed properly in Maude (EN[8]), so keep the WS text; no fix. (The edition may want the table typeset from EN[8], with the 160/z entry checked.)"}
+  ],
+  "captions": {
+    "3.1.XVIII": {"en": "Mass at the Razumóvskis' chapel; prayer for Russia", "ru": "Обедня у Разумовских; молитва о России"},
+    "3.1.XIX": {"en": "Pierre's calculations: Napoleon and 666", "ru": "Пьер и число зверя 666"},
+    "3.1.XX": {"en": "Dinner at the Rostóvs'; the Emperor's manifesto", "ru": "Обед у Ростовых; манифест государя"},
+    "3.1.XXI": {"en": "Pétya in the Kremlin crowd for the Emperor", "ru": "Петя в толпе у Кремля в день приезда государя"}
+  },
+  "uncertain": [
+    {"chapter": "3.1.XIX", "ru_par": 9, "note": "'не можете ли вы меня облегчить. — сказал курьер:' has a period before the dash (Maude: 'relieve me of something!'). Original is probably a comma or '!'; left as is."},
+    {"chapter": "3.1.XX", "ru_par": 53, "note": "'— А заметили вы, — сказал Пьер, что сказано: «для совещания».' lacks the closing dash before 'что'; probably the source's own punctuation; left as is."},
+    {"chapter": "3.1.XVIII", "ru_par": 9, "note": "'— Миром, все вместе, ... будем молиться», думала Наташа.' opens with a dash and closes with a guillemet (missing opening «); left as is."},
+    {"chapter": "3.1.XVIII", "ru_par": 11, "note": "'« О мире ангелов' has a space after the opening guillemet; typographical, left as is."}
+  ],
+  "source_notes": "3.1.XIX: Russian WS text lacks the letter-to-number table that Maude prints (EN[8]); AZ has it as a flat inline string. English also differs from Russian on 'ten' vs 'nine' letters (see differences). Several Wikisource paragraphs in XVIII show systematic OCR-style damage: periods standing for commas ('Боже сил. Боже', 'о том. чтоб', 'зло. которое') and a Latin 'he' for 'не'; fixed. Maude chapters XVIII-XXI align cleanly to the Russian chapters (no spill-over).",
+  "coverage": "All four chapters (3.1.XVIII, XIX, XX, XXI) read completely, every group, both languages; the AZ disagreement in XIX was checked against Maude."
+}

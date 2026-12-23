@@ -1,0 +1,23 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "“He is winning,” said the patient",
+   "new": "“It is winning,” said the patient",
+   "why": "'Он' is the poppy (masculine noun), called 'it' elsewhere in the English; 'He' suggests a person",
+   "severity": "minor"
+  },
+  {
+   "old": "Taras, give them a spoon and some bread.",
+   "new": "Taras, give him a spoon and some bread.",
+   "why": "'дай им' is the servant-style respectful plural for the one patient",
+   "severity": "minor"
+  },
+  {
+   "old": "cried the attendant, coming in, in his own Ukrainian.",
+   "new": "cried the attendant, coming in.",
+   "why": "'in his own Ukrainian' is not in the Russian (optional: translator's cue for the Ukrainian speech)",
+   "severity": "minor"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+"alignment_fixes": [],
+"differences": [],
+"ru_fixes": [
+{"chapter":"4.1.XII","old":"только что он закрывал глава","new":"только что он закрывал глаза","why":"typo глава for глаза (present in both WS and AZ)"}
+],
+"en_fixes": [],
+"ru_source_decisions": [
+{"chapter":"4.1.XII","ru_par":5,"decision":"ws","note":"WS 'Но только что' is right; AZ 'На только что' is a misprint."},
+{"chapter":"4.1.XII","ru_par":10,"decision":"ws","note":"AZ has a stray 'за' before 'перегнулся'; WS is right."},
+{"chapter":"4.1.XIV","ru_par":9,"decision":"ws","note":"Only accent marks/Latin vs Cyrillic letters differ (AZ 'М-llе' has Cyrillic letters); WS is fine."}
+],
+"captions": {
+"4.1.XII": {"en":"Pierre meets Platón Karatáev","ru":"Пьер знакомится с Платоном Каратаевым"},
+"4.1.XIII": {"en":"Karatáev described","ru":"Портрет Платона Каратаева"},
+"4.1.XIV": {"en":"Princess Mary arrives at Yaroslávl","ru":"Княжна Марья приезжает в Ярославль"},
+"4.1.XV": {"en":"Princess Mary visits dying Prince Andrew","ru":"Княжна Марья у умирающего князя Андрея"}
+},
+"uncertain": [
+"4.1.XII EN[43]: Maude's quotation marks around the father's speech are unbalanced ('...would have had to go.' called us all'); left as original."
+],
+"source_notes": "Chapters are clean: alignment correct, English complete and faithful throughout; only one Russian typo found (глава for глаза, both sources).",
+"coverage": "Read every group in both languages for 4.1.XII, XIII, XIV and XV in full; no skimming."
+}

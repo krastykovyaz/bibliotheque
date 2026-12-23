@@ -1,0 +1,105 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "7.IX",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "omission",
+   "ru": "«Исаия ликуй»",
+   "en": "",
+   "note": "Wedding-service phrase omitted from the sneer at old marriage custom (\"кружения, «Исаия ликуй»\" reduced to \"ceremonies\")."
+  },
+  {
+   "chapter": "7.XI",
+   "ru_par": 6,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "что он сказал про щуку",
+   "en": "what he had said about the carp",
+   "note": "Pike rendered as carp."
+  },
+  {
+   "chapter": "7.XVI",
+   "ru_par": 20,
+   "en_par": 19,
+   "kind": "omission",
+   "ru": "Это засмеялась Кити.",
+   "en": "Suddenly laughter made him look round.",
+   "note": "Garnett omits that it was Kitty who laughed."
+  },
+  {
+   "chapter": "7.XVII",
+   "ru_par": 9,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "отказался теперь от принципа свободы",
+   "en": "abandoned the principle of free-trade",
+   "note": "Freedom narrowed to free-trade."
+  },
+  {
+   "chapter": "7.XVII",
+   "ru_par": 16,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "ложной экономической assiette нашего управления",
+   "en": "unsound economic assiette of our finances",
+   "note": "Administration (управления) rendered as finances."
+  },
+  {
+   "chapter": "7.XVII",
+   "ru_par": 27,
+   "en_par": 28,
+   "kind": "softened",
+   "ru": "у жида",
+   "en": "a Jew / waiting to see a Jew",
+   "note": "Pejorative 'жид' (used in Oblonsky's snobbish thought and his pun) neutralised to 'Jew'."
+  },
+  {
+   "chapter": "7.XVII",
+   "ru_par": 28,
+   "en_par": 29,
+   "kind": "omission",
+   "ru": "«было дело до жида, и я дожида-лся»",
+   "en": "his epigram",
+   "note": "The actual pun (дело до жида / дожидался) is not given; replaced by a mention of the epigram."
+  },
+  {
+   "chapter": "7.XIX",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "Мальчик быстро оглянулся на отца.",
+   "en": "The boy looked back quickly at his uncle.",
+   "note": "Father and uncle swapped: the boy glanced at his father."
+  },
+  {
+   "chapter": "7.XIX",
+   "ru_par": 11,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "взглянув на дядю",
+   "en": "glancing at his father",
+   "note": "Swapped again: he answered glancing at his uncle."
+  },
+  {
+   "chapter": "7.XIX",
+   "ru_par": 24,
+   "en_par": 23,
+   "kind": "omission",
+   "ru": "Славянин-гувернер",
+   "en": "His tutor",
+   "note": "'Slav' (a Slavic tutor) dropped."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [
+  {
+   "chapter": "7.X",
+   "old": "said Vorknev",
+   "new": "said Vorkuev",
+   "why": "typo, name is Vorkuev elsewhere"
+  }
+ ],
+ "coverage": "Read all 11 chapters (7.IX-7.XIX, 7.XIX last group) in full, RU and EN side by side, every machine group. Alignment looked correct throughout (offsets between RU and EN indices are consistent merges/splits), so no alignment fixes. Ran an automated scan of RU for mixed Latin/Cyrillic words, stray digits, doubled words, spacing and punctuation: nothing found (hyphenated 'пре-ду-смотрели' and 'дожида-лся' are deliberate). Differences list only clear substantive items; minor wording such as 'пшеница'/'corn', 'Дума'/'municipal council' and Garnett's name variant Volgarinov/Bolgarinov were left out as style or conventional choices. Subtle small omissions inside long paragraphs may have been missed."
+}

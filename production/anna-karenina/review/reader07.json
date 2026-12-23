@@ -1,0 +1,75 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "2.XXVIII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "в море кисеи, тюля, лент, волос и зонтиков",
+   "en": "in the sea of muslin, ribbons, feathers, parasols and flowers",
+   "note": "волос (hair) replaced by feathers and flowers; tulle omitted. Minor."
+  },
+  {
+   "chapter": "2.XXVIII",
+   "ru_par": 12,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "Но специализированный спорт есть признак развития.",
+   "en": "But specialized trials of skill are a sign of development.",
+   "note": "'спорт' rendered as 'trials of skill', while the preceding sentence uses 'sports'; the contrast in terms is blurred."
+  },
+  {
+   "chapter": "2.XXIX",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "«Недостает только цирка с львами»",
+   "en": "“The lions and gladiators will be the next thing,”",
+   "note": "'and gladiators' added by the translator."
+  },
+  {
+   "chapter": "2.XXXII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "Когда она родила ... первого ребенка",
+   "en": "she gave birth to her only child",
+   "note": "'первого' (first) rendered 'only'."
+  },
+  {
+   "chapter": "2.XXXIII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "религией, выражавшейся в обедне и всенощной",
+   "en": "found expression in litanies and all-night services",
+   "note": "'обедня' (liturgy/mass) rendered 'litanies'."
+  },
+  {
+   "chapter": "2.XXXIV",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "и потому притворялась, что ей было отчасти неловко",
+   "en": "and so she was affected, which did not altogether suit her",
+   "note": "Meaning changed: in RU she pretended to feel somewhat uncomfortable abroad; EN says she was affected and it did not suit her."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.XXXII",
+   "old": "свои галза на лице",
+   "new": "свои глаза на лице",
+   "why": "typo: галза -> глаза"
+  },
+  {
+   "chapter": "2.XXVIII",
+   "old": "Прервав речь. Алексей",
+   "new": "Прервав речь, Алексей",
+   "why": "period instead of comma inside a sentence"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read all nine chapters (2.XXVI to 2.XXXIV) in full, every machine group, RU against EN paragraph by paragraph. All machine alignment groups looked correct (merged 2:1 and 1:2 groups really do cover the same content), so no alignment fixes. One RU source paragraph break lies mid-sentence (2.XXVIII R7/R8 split at 'в присутствии / Вронского'); the group is correct and I did not propose a ru_fix since it is a paragraph split, not a text edit. Differences are few and minor; Garnett is generally faithful in these chapters, and I may have missed small shades of wording. RU/EN scan checks were done by reading plus scripts (mixed Latin/Cyrillic, digits, doubled words, odd punctuation, dictionary check of the English): only the two RU fixes above were found and no EN typos."
+}

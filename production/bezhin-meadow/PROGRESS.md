@@ -1,0 +1,12 @@
+# Bezhin Meadow progress
+- [x] source: raw/ws.html (Wikisource) + az_sketches.html + rvb.html compared; clean_source.py -> source_clean.json (5 parts made for this edition, 163 paragraphs, 6231 words)
+- fixes: тог->тот, Странно»!->Странно!, был пять->было пять, дверную->дворную, вон Хочется->хочется, уродил->уронил; 4 paragraph splits (see clean_source.py)
+- doubtful: "и этак слушается" (rvb: спущается), kept as in Wikisource+az
+- [ ] tr/bezhin.txt (EN translation, markers |F|,|P|,|I|,|K|,|V|, @art), [ ] build_inputs.py, [ ] make_art.py, [ ] make_book_json.py, [ ] build_all.sh run
+- [x] tr/bezhin.txt written (7680 EN words, ~51 min), build_inputs.py works (282 rows EN=RU speaker sequences match), voices set (Charon, Zephyr, Fenrir, Umbriel, Puck, Leda)
+- art plan: 25 scenes (see scenes.json after build_inputs), covers cover/cover_ru
+- [x] art_lib/art_parts1-3/make_art.py written, 25 pictures + 2 covers render (render.py). TODO fixes: 18_leshy png broken, cover glow too strong/RU title size, 25_morning water edge
+- [ ] make_book_json.py, build_all.sh, run PDFs (EN/RU), booklets, video_assets(_ru), thumbnails, checks, final report
+- [x] art fixed, book.json done; NEXT: bash build_all.sh (log build.log), checks
+- build ok once; rebuilding after source_note fix
+- FINAL build done, all deliverables present

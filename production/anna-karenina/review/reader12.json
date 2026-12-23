@@ -1,0 +1,178 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "4.V",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 1,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      1
+     ]
+    }
+   ],
+   "why": "E0 ends with the clerk's question 'What are you wanting?' which is R1; E1 is the reply (R2)."
+  },
+  {
+   "chapter": "4.XI",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "E2 is Levin's speech (R2); E3 holds Kitty's thought (R3) and her reply 'Really I don't remember' (R4)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "4.IV",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "addition",
+   "ru": "в какой-то огромной прогрессии",
+   "en": "in a sort of vast, arithmetical progression",
+   "note": "Garnett adds 'arithmetical'; Tolstoy has only 'огромной прогрессии'."
+  },
+  {
+   "chapter": "4.IV",
+   "ru_par": 34,
+   "en_par": 34,
+   "kind": "softened",
+   "ru": "Алексей Александрович вспыхнул",
+   "en": "Alexey Alexandrovitch flew into a rage",
+   "note": "'вспыхнул' is flared up/flushed; rendered as a stronger rage."
+  },
+  {
+   "chapter": "4.V",
+   "ru_par": 10,
+   "en_par": 9,
+   "kind": "softened",
+   "ru": "Лицо было умное, мужицкое",
+   "en": "His face was clever and manly",
+   "note": "'мужицкое' means coarse/peasant-like; 'manly' loses the contrast with the dandy dress."
+  },
+  {
+   "chapter": "4.V",
+   "ru_par": 9,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "длинная фигура старого правоведа",
+   "en": "the large figure of an old solicitor",
+   "note": "'длинная' (tall/long) rendered as 'large'."
+  },
+  {
+   "chapter": "4.VI",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "omission",
+   "ru": "сказала Долли, грустно улыбаясь",
+   "en": "said Dolly, smiling",
+   "note": "'грустно' (sadly) dropped."
+  },
+  {
+   "chapter": "4.VIII",
+   "ru_par": 23,
+   "en_par": 23,
+   "kind": "mistranslation",
+   "ru": "Прежде чем ты начнешь дело, повидайся с моею женой",
+   "en": "Before you take advice, see my wife",
+   "note": "Stiva means: before you start the divorce action; Garnett has 'take advice'."
+  },
+  {
+   "chapter": "4.IX",
+   "ru_par": 24,
+   "en_par": 23,
+   "kind": "mistranslation",
+   "ru": "Вот как! Милости просим",
+   "en": "Nonsense! Come along, please",
+   "note": "'Вот как!' is 'Is that so!', not 'Nonsense!'."
+  },
+  {
+   "chapter": "4.X",
+   "ru_par": 24,
+   "en_par": 24,
+   "kind": "mistranslation",
+   "ru": "присяжного, гласного, телеграфного чиновника",
+   "en": "a juryman, a witness, a telegraph clerk",
+   "note": "'гласный' is a member of a town/zemstvo council, not a witness."
+  },
+  {
+   "chapter": "4.XI",
+   "ru_par": 14,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "удивительно, прелесть!",
+   "en": "it was wonderful, noble!",
+   "note": "'прелесть' = charming/delightful, not 'noble'."
+  },
+  {
+   "chapter": "4.XII",
+   "ru_par": 29,
+   "en_par": 28,
+   "kind": "mistranslation",
+   "ru": "Я сомневаюсь во всем, я ненавижу сына",
+   "en": "I am in such doubt of everything that I even hate my son",
+   "note": "Two separate statements joined into a causal clause."
+  },
+  {
+   "chapter": "4.XII",
+   "ru_par": 8,
+   "en_par": 7,
+   "kind": "addition",
+   "ru": "Вызвал и убил!",
+   "en": "Called him out and shot him!",
+   "note": "'shot' not in the Russian (just 'killed')."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.VII",
+   "old": "немножно неприятные",
+   "new": "немножко неприятные",
+   "why": "typo (ж/к); the next paragraph has 'немножко'"
+  },
+  {
+   "chapter": "4.XII",
+   "old": "нельзя жить втроем,",
+   "new": "нельзя жить втроем.",
+   "why": "paragraph ends with a comma instead of a full stop; the next paragraph is a new speaker"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "4.XII",
+   "old": "“Anything, only not divorce!” answered Darya Alexandrovna",
+   "new": "“Anything, only not divorce!” answered Darya Alexandrovna.",
+   "why": "missing final full stop"
+  }
+ ],
+ "coverage": "Read every machine group of all nine chapters (4.IV-4.XII, 4.IV 35 paras to 4.XII 47) in full, RU against EN, plus a script scan of RU for digits/Latin-Cyrillic mixing/doubled words/odd punctuation and of EN for digits/spacing/doubled words. Two alignment errors found (4.V start, 4.XI group 2); everything else machine-aligned correctly. Differences are listed only where substantive; Garnett is generally faithful in this section, and I may have missed small shades of meaning in long speeches (4.V R29/R31, 4.X, 4.XII R36). Source text is clean; only two RU and one EN fix are certain. 4.V R24 'Подразделения' etc. and 4.IX R41 'бофрером' judged original, not touched."
+}

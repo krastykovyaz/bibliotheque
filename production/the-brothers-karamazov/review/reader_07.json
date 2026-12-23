@@ -1,0 +1,16 @@
+{"splits": [],
+"realign": [
+{"chapter":"5.II","ru_from":3,"ru_to":9,"spans":[["29"],[],["30"],[],["31"],["32"],["33","34","35"]],"why":"song stanza: 'The voice ceased' [33] translates 'Голос остановился' (RU 9), not the last song line"},
+{"chapter":"5.II","ru_from":12,"ru_to":19,"spans":[["42","43"],["44"],["45"],[],["46"],[],["47"],["48"]],"why":"[43] 'Why don't you go on?' ends RU 12; [44] 'The man sang again' = RU 13; verse lines then shift one place"},
+{"chapter":"5.II","ru_from":42,"ru_to":49,"spans":[["112"],[],["113"],[],["114"],[],[],["115","116","117","118","119","120","121","122"]],"why":"sneeze and the description of Smerdyakov [115]-[118] belong to RU 49, not to the song lines"}
+],
+"differences": [
+{"chapter":"5.II","ru_index":25,"kind":"mistranslated","ru":"от Смердящей","en":"descended from a filthy beggar","note":"Smerdyakov's mother, Stinking Lizaveta, is not named; the allusion is lost"},
+{"chapter":"5.II","ru_index":25,"kind":"compressed","ru":"«Ты, дескать, ей ложесна разверз». Оно пусть ложесна","en":"blames me for rebelling against my birth","note":"Grigory's biblical taunt about opening the womb is dropped"},
+{"chapter":"5.IV","ru_index":8,"kind":"mistranslated","ru":"больных печенок","en":"kidney disease","note":"liver became kidney"},
+{"chapter":"5.IV","ru_index":10,"kind":"compressed","ru":"в «Архиве», в «Старине», что ли","en":"in some collection of Russian antiquities","note":"names of the two journals dropped"},
+{"chapter":"5.IV","ru_index":8,"kind":"compressed","ru":"Папа, папа, папочка, папочка!","en":"Daddy! daddy!","note":"shortened"}
+],
+"ru_fixes": [],
+"en_fixes": [],
+"summary": "Alignment was mostly good in all three chapters (5.II, 5.III, 5.IV); the only real errors are in 5.II, where the three songs are shifted by one line and the sneeze sentences sit in the wrong place, fixed by three small realign blocks. 5.III and 5.IV (Ivan's talks and Rebellion) need no realignment. Garnett is very faithful here, with almost no omissions; only a few small slips (Smerdyakov's mother, 'liver' as 'kidney', the dropped journal names)."}

@@ -1,0 +1,12 @@
+{"splits": [], "realign": [],
+"differences": [
+{"chapter":"3.VI","ru_index":25,"kind":"compressed","ru":"и это раз навсегда, в том, что он не возьмет ничего","en":"absolute confidence in his honesty","note":"Fyodor's certainty that Smerdyakov will never steal is shortened"},
+{"chapter":"3.VIII","ru_index":20,"kind":"mistranslated","ru":"двух старцев","en":"two saints","note":"Russian has 'elders' (старцев), Garnett says saints"},
+{"chapter":"3.X","ru_index":48,"kind":"mistranslated","ru":"на два, на три мгновения","en":"two or three minutes","note":"Grushenka pauses for a few moments, not minutes"},
+{"chapter":"3.X","ru_index":69,"kind":"compressed","ru":"плетью, на эшафоте, чрез палача","en":"flogged in public on a scaffold","note":"the whip and the executioner are dropped"}
+],
+"ru_fixes": [],
+"en_fixes": [
+{"chapter":"3.VIII","sentence":179,"old":"Dernidov","new":"Demidov"}
+],
+"summary": "Chapters 3.V to 3.X (366 Russian paragraphs) are aligned correctly: the aligner followed the dialogue line by line and I found no paragraph that needed moving. Garnett is very faithful here, with almost no omissions; only a few small compressions or slips (two mistranslations, one summarised phrase), one English typo (Dernidov) and no Russian scan errors."}

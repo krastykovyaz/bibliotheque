@@ -1,0 +1,33 @@
+{
+"alignment_fixes":[
+{"chapter":"1.2.XVIII","replace_groups_from_index":6,"replace_groups_to_index":8,
+ "new_groups":[{"ru":[6],"en":[6]},{"ru":[7],"en":[7]},{"ru":[8],"en":[8]},{"ru":[9],"en":[9]},{"ru":[10],"en":[10]},{"ru":[11],"en":[11]}],
+ "why":"Machine pairing is shifted: RU[7] 'Молодцами, ребята!' = EN[7] 'Well done, lads!'; RU[8] 'Ради... ого-го-го' = EN[8] 'Glad to do our best' shout; RU[9] halt/knapsacks = EN[9]; RU[10] = EN[10]; RU[11] = EN[11]. As given, G6 swallows the dialogue and G7 pairs RU[9] with 'Well done, lads'."}
+],
+"differences":[
+{"chapter":"1.2.XVIII","ru_par":11,"en_par":11,"kind":"omission","ru":"[Тут произошла та атака, про которую Тьер говорит: «Les russes se conduisirent vaillamment...»; а Наполеон ... «Quelques bataillons russes montrèrent de l'intrepidité»...]","en":"(absent)","note":"Tolstoy's bracketed historical aside quoting Thiers and Napoleon on the attack is not in the English text (Maude probably carries it elsewhere or drops it)."},
+{"chapter":"1.2.XVIII","ru_par":0,"en_par":0,"kind":"omission","ru":"Это не может быть цепь, потому что они в куче!","en":"“It can’t be an attack, for they are not moving; it can’t be a square”","note":"The first of Andrew's three rejected hypotheses (not a skirmish line, because they are bunched) is missing in English."},
+{"chapter":"1.2.XIX","ru_par":24,"en_par":22,"kind":"omission","ru":"Бывают ли такие случаи, и что надо делать в таких случаях?","en":"“Can something bad have happened to me?” he wondered","note":"Rostov's second question (do such cases happen, what should be done) is dropped."},
+{"chapter":"1.2.XIX","ru_par":25,"en_par":23,"kind":"mistranslation","ru":"со штыком на-перевес","en":"his bayonet hanging down","note":"На-перевес = bayonet levelled/at the charge, not hanging down."},
+{"chapter":"1.2.XIX","ru_par":23,"en_par":21,"kind":"mistranslation","ru":"Теплая кровь была под ним","en":"There was warm blood under his arm","note":"RU: under him; EN adds 'arm'. Minor."}
+],
+"ru_fixes":[
+{"chapter":"1.2.XV","old":"не сдавались, a били","new":"не сдавались, а били","why":"Latin 'a' instead of Cyrillic 'а'"},
+{"chapter":"1.2.XVIII","old":"Лида солдат все","new":"Лица солдат все","why":"typo Лида -> Лица"},
+{"chapter":"1.2.XIX","old":"послал Жернова","new":"послал Жеркова","why":"typo: the character is Жерков (EN Zherkóv; named so in the next paragraph)"}
+],
+"en_fixes":[
+{"chapter":"1.2.XVII","old":"the horizon bounded by the adjacent wood","new":"the horizon was bounded by the adjacent wood","why":"missing verb 'was'"}
+],
+"ru_source_decisions":[],
+"captions":{
+"1.2.XV":{"en":"Prince Andrew rides the Grunth position","ru":"Князь Андрей объезжает позицию у Грунта"},
+"1.2.XVI":{"en":"Túshin's battery; the first cannon ball","ru":"Батарея Тушина; первое ядро"},
+"1.2.XVII":{"en":"The battle of Schön Grabern begins","ru":"Начало Шенграбенского сражения"},
+"1.2.XVIII":{"en":"Bagratión leads the Sixth Chasseurs forward","ru":"Багратион ведёт егерей в атаку"},
+"1.2.XIX":{"en":"Rostóv's first charge and wound","ru":"Первая атака Ростова"}
+},
+"uncertain":["1.2.XIX G5: Maude calls the infantry commander 'general' where RU[5] says 'пехотный полковник' (RU later says генерал); left as is.","1.2.XVII RU[8] 'Très drôle' (very amusing) rendered 'very strange' by Maude; judged free phrasing, not reported."],
+"source_notes":"No RUSSIAN SOURCE DISAGREEMENTS headers in these five files. Tolstoy's broken German-Russian of the hussar colonel (оставляяй, посмотрейть) is original and left alone. 1.2.XVIII RU[11] holds a long bracketed Thiers/Napoleon note that EN lacks.",
+"coverage":"All five chapters (XV-XIX) read in full, every group both languages; plus a mechanical scan for mixed-script words, doubled words and stray characters."
+}

@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""Writes book.json. Scene starts come from scenes.json (build_inputs.py)."""
+import json
+
+K = ["I", "II", "III", "IV", "V", "VI", "VII"]
+EN = ["Three Cards", "The Countess and Her Ward", "The Bedchamber", "The Meeting", "The Apparition", "Faro", "Conclusion"]
+RU = ["Три карты", "Графиня и воспитанница", "Спальня графини", "Свидание", "Видение", "Фараон", "Заключение"]
+ART = ["01_card_night", "08_dressing_room", "18_waiting_snow", "23_liza_ball_dress", "28_funeral", "32_salon", "37_hospital"]
+ALT = {
+    "01_card_night": "Officers at supper by candlelight after a long night of cards, the window growing pale, a young engineer standing apart",
+    "02_tomsky_tells": "A young officer with a long pipe tells a story to his friends beside a card table",
+    "03_paris_court": "A young beauty with a tall powdered coiffure surrounded by admirers in a Paris salon",
+    "04_husband_abacus": "A husband in a wig reckons on an abacus while his angry wife in a rose gown points at him",
+    "05_saint_germain": "A mysterious count in a violet coat by a candle and a glowing green flask",
+    "06_versailles_faro": "A card table at Versailles with three cards laid out and stacks of gold",
+    "08_dressing_room": "The old Countess in a yellow gown before her looking glass, three maids around her",
+    "09_embroidery_frame": "A young lady at her embroidery frame by the window talks with a young officer",
+    "10_reading_aloud": "The young ward reads aloud to the old Countess in her armchair",
+    "11_liza_room": "A poor little room with a screen, a chest of drawers and a tallow candle; a young woman in tears",
+    "12_officer_window": "From behind a window a young woman looks down at an officer standing motionless in the snowy street",
+    "13_hermann_savings": "An officer of engineers counts his savings by a single candle",
+    "14_lit_house": "A great house with every window lit, carriages at the door, and an officer watching from the snow",
+    "15_hermann_dream": "A dream of cards flying over a green table heaped with gold and banknotes",
+    "16_note_carriage": "As the old Countess is helped into her carriage, an officer slips a letter into the young ward's hand",
+    "17_liza_writing": "A young woman writes by candlelight, torn sheets at her feet",
+    "17b_shop_girl": "A milliner's girl with a hatbox hands the young ward a note",
+    "18_waiting_snow": "An officer under a street lamp in a snowstorm looks at his watch",
+    "19_bedchamber": "The Countess's bedchamber with icons, a lamp and two portraits; an intruder watches from behind the study door",
+    "20_countess_mirror": "The old Countess undressing before her mirror, her wig set aside, two old maids beside her",
+    "21_stranger": "At night a young officer stands before the old Countess in her armchair, his great shadow on the wall",
+    "22_kneeling": "The officer kneels before the old Countess and implores her",
+    "23_liza_ball_dress": "A young woman still in her white ball dress and flowers sits waiting by a candle",
+    "24_mazurka": "A mazurka under a chandelier",
+    "25_hermann_enters": "The door opens and the officer comes into the young woman's room",
+    "26_window_napoleon": "At dawn the officer sits on the window sill with folded arms; the candle has gone out",
+    "27_secret_stair": "The officer goes down a winding staircase with a candle, past the faint shape of a long-dead gallant",
+    "28_funeral": "A coffin on a high catafalque among tall candles and mourners in black",
+    "30_apparition": "A figure in white stands in a moonlit room while the officer rises from his bed",
+    "31_three_seven_ace": "The three as a great flower, the seven as a Gothic gateway, the ace as a huge spider",
+    "32_salon": "A rich gaming salon: a silver-haired banker deals at a long green table",
+    "33_first_stake": "On the green cloth a nine falls to one side and a three to the other; a hand rests by the staked three",
+    "34_second_night": "A knave and a seven on the green cloth, more banknotes and gold beside the staked seven",
+    "35_third_night": "A crowd presses round the table where the officer plays alone against the banker",
+    "36_queen_card": "The queen of spades, with the face of the old Countess, winking",
+    "37_hospital": "A bare hospital room with a barred window and a patient; three cards lie on the floor"}
+FIG = [("I", 23, "06_versailles_faro", "That very evening grandmother appeared at Versailles.", "В тот же самый вечер бабушка явилась в Версали."),
+       ("II", 52, "12_officer_window", "A young officer was standing on the same spot.", "Молодой офицер стоял на том же месте."),
+       ("II", 59, "14_lit_house", "“Whose house is that?”", "«Чей это дом?»"),
+       ("III", 20, "22_kneeling", "“Reveal to me your secret!”", "«Откройте мне вашу тайну!»"),
+       ("V", 4, "30_apparition", "“I have come to you against my will.”", "«Я пришла к тебе против своей воли»."),
+       ("VI", 31, "36_queen_card", "“Your queen is beaten.”", "«Дама ваша убита»")]
+CAM = {"01": [[.5, .65], [.28, .6], [.72, .6], [.9, .6]], "02": [[.3, .55], [.5, .75], [.72, .62], [.8, .28]], "03": [[.5, .55], [.3, .6], [.78, .62], [.5, .2]],
+       "04": [[.52, .55], [.3, .65], [.76, .55]], "05": [[.45, .55], [.58, .62], [.68, .62], [.15, .4]], "06": [[.5, .7], [.35, .62], [.75, .62], [.5, .2]],
+       "08": [[.28, .6], [.48, .35], [.72, .65], [.12, .62]], "09": [[.3, .62], [.58, .65], [.38, .35], [.82, .6]], "10": [[.3, .6], [.6, .62], [.78, .3], [.15, .85]],
+       "11": [[.55, .65], [.4, .55], [.18, .65], [.8, .65]], "12": [[.2, .6], [.5, .75], [.75, .35], [.5, .45]], "13": [[.5, .62], [.31, .55], [.6, .65], [.2, .2]],
+       "14": [[.5, .45], [.5, .75], [.26, .8], [.74, .75]], "15": [[.5, .4], [.4, .75], [.68, .72], [.2, .25]], "16": [[.85, .65], [.4, .65], [.65, .75], [.18, .45]],
+       "17": [[.45, .65], [.55, .6], [.8, .3], [.5, .9]], "17b": [[.5, .6], [.38, .55], [.64, .55], [.72, .78]], "18": [[.35, .65], [.31, .55], [.55, .4], [.78, .5]],
+       "19": [[.22, .28], [.5, .3], [.68, .65], [.92, .65]], "20": [[.42, .6], [.58, .35], [.3, .75], [.8, .65]], "21": [[.4, .62], [.66, .65], [.82, .4], [.17, .25]],
+       "22": [[.45, .65], [.3, .6], [.6, .7], [.82, .3]], "23": [[.48, .62], [.62, .65], [.18, .65], [.76, .3]], "28": [[.5, .55], [.42, .52], [.12, .72], [.85, .72], [.5, .22]],
+       "24": [[.5, .65], [.22, .65], [.78, .65], [.5, .18]], "25": [[.45, .55], [.7, .65], [.85, .6]], "26": [[.5, .45], [.28, .65], [.5, .4], [.8, .75]],
+       "27": [[.7, .55], [.3, .4], [.55, .7]], "30": [[.48, .55], [.75, .65], [.25, .3]], "31": [[.22, .45], [.5, .55], [.78, .55]],
+       "32": [[.5, .55], [.07, .68], [.5, .72], [.25, .6], [.78, .6]], "33": [[.33, .45], [.67, .45], [.5, .85], [.4, .85]], "34": [[.33, .45], [.67, .45], [.5, .85], [.72, .82]],
+       "35": [[.5, .65], [.28, .7], [.72, .7], [.5, .5]], "36": [[.5, .45], [.5, .35], [.15, .72], [.84, .75]], "37": [[.5, .65], [.78, .3], [.82, .88]]}
+scenes = json.load(open("scenes.json"))
+used = {s["art"] for s in scenes}
+FOCUS = {a: CAM[a.split("_")[0]] for a in sorted(used)}
+SNOW = ["14_lit_house", "16_note_carriage", "18_waiting_snow"]
+FLICKER = ["01_card_night", "05_saint_germain", "11_liza_room", "13_hermann_savings", "17_liza_writing", "19_bedchamber", "20_countess_mirror", "22_kneeling",
+           "23_liza_ball_dress", "27_secret_stair", "28_funeral", "33_first_stake", "34_second_night"]
+
+B = {
+    "slug": "the-queen-of-spades",
+    "prefix": "The_Queen_of_Spades",
+    "lang": "en",
+    "title": "The Queen of Spades",
+    "author": "Alexander Pushkin",
+    "author_ru": "Александр Пушкин",
+    "year": 1834,
+    "title_original": "Пиковая дама",
+    "publication_note": "written in 1833, first published in 1834 in the magazine «Библиотека для чтения» and in «Повести, изданные Александром Пушкиным»",
+    "source_note": "Russian text from ilibrary.ru (Russian Virtual Library), checked against the Academy edition at feb-web.ru. The chapter titles belong to this edition; the epigraphs are Pushkin's.",
+    "translated_from": "the Russian original",
+    "parts": K,
+    "names": dict(zip(K, EN)),
+    "art": dict(zip(K, ART)),
+    "figures": [{"part": p, "after": n, "art": a, "caption": c, "caption_ru": r} for p, n, a, c, r in FIG],
+    "scenes": scenes,
+    "art_alt": ALT,
+    "focus": FOCUS,
+    "fx": {**{a: "snow" for a in SNOW}, **{a: "flicker" for a in FLICKER}},
+    "glossary": [
+        ["French epigraphs", "II: “It seems, sir, you decidedly prefer the lady's maids.” “What would you, madam? They are fresher.” III: “You write me, my angel, four-page letters faster than I can read them.” IV: “7 May 18**. A man with no morals and no religion!”"],
+        ["faro, punt", "a card game of pure chance. A punter stakes on a card of his own; the banker deals to right and left: right wins for the bank, left for the punter."],
+        ["mirandole, routé", "ways of staking: cautiously, in small unchanged sums; or again and again on a run of luck."],
+        ["paroli, paroli-paix", "leaving stake and winnings on the card for a bigger prize, shown by bending its corners."],
+        ["on the first turn", "in the Russian, “sonika”: a card that wins at once."],
+        ["la Vénus moscovite", "the Muscovite Venus."],
+        ["au jeu de la Reine", "at the Queen's card table."],
+        ["Saint-Germain", "an 18th-century adventurer who hinted that he was centuries old."],
+        ["grand'maman, Paul", "grandmamma; Tomsky's name, Pavel, in French."],
+        ["vis-à-vis", "a partner to make up the set in a quadrille."],
+        ["oubli ou regret?", "“forgetting or regret?”: ladies give each word to one of them, and the gentleman's choice picks his partner."],
+        ["à l'oiseau royal", "“royal bird” style: an 18th-century way of dressing a man's hair, with a crest."],
+        ["une affectation", "an affectation."],
+        ["attendez", "“wait”: a punter's call to the banker to stop dealing."],
+        ["Lebrun, Leroy", "a fashionable Paris woman painter and a famous Paris clockmaker."],
+        ["Swedenborg", "a Swedish mystic who reported conversations with spirits."],
+        ["Obukhov Hospital", "a Petersburg hospital with a ward for the insane."],
+    ],
+    "thumb_art": "36_queen_card",
+    "thumb_position": "50% 50%",
+    "thumb_sub": "A TALE<br>FULL-CAST AUDIOBOOK",
+    "cover_bg": ["#0e1230", "#171024"],
+    "summary": "A frugal young officer who never touches a card hears that an old countess knows three that cannot lose. Pushkin's tale of greed and chance is as cool and sharp as a deal of faro.",
+    "site_description": "Hermann, a careful young engineer, sits up whole nights watching others gamble and never risks a rouble. Then he hears that the old Countess *** once learned the secret of three winning cards. To get it he courts her lonely ward, Lizaveta Ivanovna, and one winter night he steps into the old woman's bedroom. Pushkin's most famous prose tale, of 1834, with all its epigraphs and its short, cold conclusion, in a new English translation with original illustrations.",
+    "tags": ["Pushkin", "Alexander Pushkin", "The Queen of Spades", "audiobook", "full cast audiobook", "Russian literature", "classic literature", "public domain", "English audiobook", "ghost story"],
+    "hashtags": "#Pushkin #audiobook #classicliterature #russianliterature #publicdomain",
+    "ru": {
+        "title": "Пиковая дама",
+        "author": "Александр Пушкин",
+        "names": dict(zip(K, RU)),
+        "note": "Повесть, напечатанная в 1834 году. Издание для чтения с оригинальными иллюстрациями.",
+        "source_note": "Текст с ilibrary.ru (Русская виртуальная библиотека), сверен с академическим изданием на feb-web.ru. Названия глав принадлежат этому изданию; эпиграфы — пушкинские.",
+        "contents": "Содержание",
+        "back": "О тексте",
+        "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+        "description": "Молодой инженер Германн ночи напролет следит за чужой игрой, но сам не берет карты в руки: он расчетлив. Услышав, что старая графиня *** знает три карты, которые выигрывают сряду, он добивается внимания ее бедной воспитанницы Лизаветы Ивановны и однажды зимней ночью входит в спальню старухи. Повесть Пушкина 1834 года о расчете, случае и расплате, со всеми эпиграфами и заключением.",
+        "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+        "hashtags": "#Пушкин #аудиокнига #русскаяклассика #пиковаядама #общественноедостояние",
+        "tags": ["Пушкин", "Александр Пушкин", "Пиковая дама", "Германн", "аудиокнига", "аудиокнига на русском", "аудиокнига по ролям", "русская классика", "повесть", "слушать книгу"],
+    },
+}
+assert used >= set(ART), set(ART) - used
+assert {f["art"] for f in B["figures"]} <= used and used <= set(ALT)
+json.dump(B, open("book.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("book.json:", len(scenes), "scenes")

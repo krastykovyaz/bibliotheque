@@ -1,0 +1,33 @@
+{
+"realign": [
+ {"egid":344,"ru_from":1845,"ru_to":1951,"why":"English also renders the precipice/Volga view and Marfinka drawing back (R1948-1951), not only the start of the walk"},
+ {"egid":351,"ru_from":1969,"ru_to":1973,"why":"'Where are you going to!' is R1973 (Да куда же вы?); R1970-1972 stay omitted inside"},
+ {"egid":392,"ru_from":2255,"ru_to":2255,"why":"E392 is only Raisky's question; Leonti's answer R2256 is rendered by E393 (overlap)"}
+],
+"diff_fixes": [
+ {"id":86,"action":"edit","kind":"added","note":"English matches R1634 (Koslov complained that Markushka carried off books); only the sentence about the library installed in Koslov's house is the translator's addition"}
+],
+"differences_add": [
+ {"egid":250,"ru":[1591,1591],"kind":"added","ru_text":"(none)","en_text":"Yet his temperament was open and affectionate and his words frankly interpreted his thoughts","note":"Sentence not in the Russian"},
+ {"egid":331,"ru":[1751,1751],"kind":"mistranslated","ru_text":"Ты опять свое! — заговорила бабушка","en_text":"Your decision is final?","note":"Grandmother's reproach 'you again with your own' turned into a question"},
+ {"egid":353,"ru":[1976,1976],"kind":"mistranslated","ru_text":"в противоположном конце от своей усадьбы","en_text":"on the extreme boundary of his estate","note":"He came up at the opposite end of town from his estate"},
+ {"egid":355,"ru":[2042,2159],"kind":"other","ru_text":"Леонтий Козлов","en_text":"Leonid Koslov","note":"Name changed to Leonid (translator's form, also in E189, E193, E782), Russian has Leonti"},
+ {"egid":379,"ru":[2216,2216],"kind":"mistranslated","ru_text":"сидят, чихают вместе до глубокой ночи","en_text":"They sit there reading till all hours","note":"'sneezing (snuff) together' rendered as reading; 'по огороду' (round the kitchen-gardens) rendered 'in the town'"},
+ {"egid":380,"ru":[2219,2235],"kind":"other","ru_text":"Пойдемте в сад… (Ульяна Андреевна)","en_text":"Shall we go into the garden? (Raisky)","note":"The garden proposal is Ulinka's (R2235); English gives it to Raisky"},
+ {"egid":392,"ru":[2255,2255],"kind":"mistranslated","ru_text":"ты любишь меня… почему?","en_text":"do you love me as you used to do?","note":"'Why do you love me?' became 'as you used to'"},
+ {"egid":393,"ru":[2256,2256],"kind":"mistranslated","ru_text":"Из нужды выручал, оттаскал за волосы всего два раза","en_text":"Why do you ask? Of course.","note":"Leonti's reason (helped out of need, pulled my hair only twice) replaced by a bare assent"},
+ {"egid":400,"ru":[2262,2262],"kind":"condensed","ru_text":"Взяточница! ... а любит лакомиться, не так, как та","en_text":"she has a sweet tooth, a dainty one","note":"'Bribe-taker' dropped; the contrast with Lucretia lost"},
+ {"egid":412,"ru":[2273,2273],"kind":"mistranslated","ru_text":"Ты и после обеда, вместо кофе, хочешь мучить меня книгами: в гимназию!","en_text":"you will go over with the books to the Gymnasium for me","note":"Raisky's complaint at being tormented with books turned into an order to Leonti"},
+ {"egid":416,"ru":[2277,2277],"kind":"mistranslated","ru_text":"За словом в карман не пойдет","en_text":"She does not think before she speaks","note":"Idiom means 'never at a loss for words', not thoughtless"},
+ {"egid":420,"ru":[2281,2281],"kind":"omitted","ru_text":"надо крепкие замки приделать","en_text":"(none)","note":"Leonti's reply about fitting strong locks against Mark omitted"},
+ {"egid":424,"ru":[2287,2287],"kind":"mistranslated","ru_text":"остались в беседке","en_text":"alone with Leonti in the study","note":"Scene is the garden arbour, not the study"}
+],
+"ru_fixes": [
+ {"gid":1591,"old":"по заметила и перемены","new":"но заметила и перемены"},
+ {"gid":1595,"old":"бабушка стоил со счетами","new":"бабушка стояла со счетами"}
+],
+"en_fixes": [
+ {"egid":379,"old":"intended to be allowing","new":"intended to be alluring"}
+],
+"summary": "Alignment of chunk 03 is very reliable: 3 realignments out of 215 paragraphs (E344 range too narrow, E351 missed the last line, E392 overlapped the answer). One first-aligner difference corrected (#86); 13 differences added, mainly mistranslations in the Leonti/Ulinka scenes (E379, E412, E416, E424) and a misattributed garden line (E380). Duplicate-range paragraphs (E257/E258, E267/E268, E337/E338, E395/E396, E405/E406) are split paragraphs and fine."
+}

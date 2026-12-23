@@ -1,0 +1,26 @@
+{
+"splits": [
+{"chapter": "10.V", "sentence": 191, "cut_before": "“Perezvon, Perezvon!”"},
+{"chapter": "10.VII", "sentence": 96, "cut_before": "He broke off with a sob"}
+],
+"realign": [
+{"chapter": "10.V", "ru_from": 43, "ru_to": 45, "spans": [["186","187","188","189","190","191"],["191b"],["192","193","194","195"]], "why": "mamma's call 'Perezvon, Perezvon!' is RU 44, but sat inside the last sentence of RU 43; [192] 'Nothing will make him get up' belongs to RU 45"},
+{"chapter": "10.VII", "ru_from": 39, "ru_to": 40, "spans": [["94","95","96"],["96b","97","98"]], "why": "sentence 96 holds the end of RU 39 (the Jerusalem quotation) and the start of RU 40 (he broke off and sank on his knees)"}
+],
+"differences": [
+{"chapter": "10.V", "ru_index": 82, "kind": "other", "ru": "Вишняков ... мировой Нефедов", "en": "a fellow ... the justice of the peace", "note": "Garnett drops the names Vishnyakov and Nefedov"},
+{"chapter": "10.V", "ru_index": 83, "kind": "mistranslated", "ru": "женился неряха Колбасников", "en": "Kolbasnikov has been an ass", "note": "the epigram is rewritten: the Russian says the slovenly Kolbasnikov has married"},
+{"chapter": "10.V", "ru_index": 111, "kind": "omitted", "ru": "Действительно,", "en": "A carriage belonging to", "note": "the opening word 'Indeed' is not translated"},
+{"chapter": "10.VI", "ru_index": 41, "kind": "omitted", "ru": "чухна не рассмотрел", "en": "he did not see the good side", "note": "the contemptuous word 'чухна' for the German is left out"},
+{"chapter": "10.VII", "ru_index": 39, "kind": "added", "ru": "да прильпнет…", "en": "may my tongue—", "note": "Garnett supplies 'tongue'; the Russian breaks off after 'да прильпнет'"},
+{"chapter": "11.I", "ru_index": 4, "kind": "mistranslated", "ru": "Феня и ее мать, кухарка", "en": "Fenya and her grandmother, the cook", "note": "'mother' became 'grandmother'"},
+{"chapter": "11.I", "ru_index": 18, "kind": "other", "ru": "бальзамчику", "en": "vodka", "note": "the 'balsam' (a herbal liqueur) is rendered as vodka"}
+],
+"ru_fixes": [
+{"chapter": "10.V", "ru_index": 35, "old": "значит, не. проглотила", "new": "значит, не проглотила"},
+{"chapter": "10.V", "ru_index": 111, "old": "— Действительно, к воротам", "new": "Действительно, к воротам"},
+{"chapter": "10.VII", "ru_index": 24, "old": "в комнату Перезвон бросился", "new": "в комнату. Перезвон бросился"}
+],
+"en_fixes": [],
+"summary": "Alignment was very good: nearly all 411 Russian paragraphs of the chunk (10.IV to 11.I) carry exactly their English sentences, and only two real boundary errors were found (the Perezvon call in 10.V, the Jerusalem quotation in 10.VII), each fixed by a sentence split plus a small realign. Garnett is very faithful in this chunk: almost nothing is omitted, only dropped names, a rewritten epigram, 'mother' rendered as 'grandmother' in 11.I and a few tiny words. Three small source errors were found in the Russian text (a stray period, a missing period, a stray leading dash)."
+}

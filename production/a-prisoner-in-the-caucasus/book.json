@@ -1,0 +1,404 @@
+{
+  "slug": "a-prisoner-in-the-caucasus",
+  "prefix": "A_Prisoner_in_the_Caucasus",
+  "lang": "en",
+  "title": "A Prisoner in the Caucasus",
+  "author": "Leo Tolstoy",
+  "author_ru": "Лев Толстой",
+  "year": 1872,
+  "title_original": "Кавказский пленник",
+  "publication_note": "a true story («быль») for children, 1872",
+  "source_note": "English translation by Louise and Aylmer Maude (Twenty-Three Tales, 1906), from the transcription at marxists.org. A few phrases the translators left out were translated for this edition. Russian original: ru.wikisource.org, «Кавказский пленник (Толстой)».",
+  "translated_from": "the Russian original, by Louise and Aylmer Maude",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI"
+  ],
+  "names": {
+    "I": "The Road",
+    "II": "The Master",
+    "III": "The Dolls",
+    "IV": "The Lie of the Land",
+    "V": "The First Escape",
+    "VI": "The Pit"
+  },
+  "art": {
+    "I": "1_road",
+    "II": "3_dina_water",
+    "III": "6_wheel",
+    "IV": "8_lookout",
+    "V": "9_night",
+    "VI": "13_pole"
+  },
+  "art_alt": {
+    "1_road": "Zhílin and the stout officer Kostílin ride side by side along a sunny road into the mountains, while the slow baggage carts of the convoy stay far behind",
+    "2_letter": "At the fortress Zhílin, in his officer's coat and cap, reads a letter from his old mother and thinks about going home",
+    "3_dina_water": "In the barn Dina, a thin girl in a long blue dress with silver coins, crouches and watches with wide eyes while Zhílin drinks from a tin jug",
+    "4_room": "Zhílin stands up straight in the carpeted room while his master Abdul, in a blue coat and white hat, offers him paper and ink to write home about the ransom",
+    "5_doll": "In the early morning Dina sits on the doorstep rocking a little clay doll wrapped in red cloth, while Zhílin smiles from the barn door",
+    "6_wheel": "Zhílin's little water wheel turns in the stream after the rain with two dancing dolls on it, and children and grown-ups of the village gather round laughing",
+    "7_clock": "By the light from the door Zhílin mends a broken clock with a little knife, and his master Abdul clicks his tongue in wonder",
+    "8_lookout": "From the top of the hill at sunset Zhílin shades his eyes and finds, far across the plain between two wooded hills, the smoke of the Russian fort; a small boy stands beside him",
+    "9_night": "Under a young moon and many stars Zhílin leads the way down the valley past the sleeping huts, with Kostílin following; the spotted watch-dog wags its tail",
+    "10_deer": "In the misty night forest a tall stag with wide antlers looks at Zhílin and Kostílin, who are as surprised as he is",
+    "11_carry": "Zhílin, tired but firm, carries the big Kostílin on his back along the forest path at night, because it will not do to desert a comrade",
+    "12_toys": "In the deep pit Zhílin shapes little clay men, horses and dogs, while cherries and flat cakes drop down from Dina, who peeps over the edge",
+    "13_pole": "At night Dina lies at the edge of the pit and lowers a long pole down to Zhílin, while the stars shine above",
+    "14_home": "In the bright morning the Cossacks by their campfire run to meet Zhílin, give him bread and wrap him in a warm coat; the fort stands behind them"
+  },
+  "focus": {
+    "1_road": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.12,
+        0.7
+      ]
+    ],
+    "2_letter": [
+      [
+        0.45,
+        0.5
+      ],
+      [
+        0.72,
+        0.55
+      ],
+      [
+        0.15,
+        0.5
+      ]
+    ],
+    "3_dina_water": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.68,
+        0.6
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "4_room": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.65,
+        0.6
+      ],
+      [
+        0.88,
+        0.5
+      ]
+    ],
+    "5_doll": [
+      [
+        0.62,
+        0.6
+      ],
+      [
+        0.2,
+        0.55
+      ],
+      [
+        0.85,
+        0.3
+      ]
+    ],
+    "6_wheel": [
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.2,
+        0.55
+      ],
+      [
+        0.8,
+        0.55
+      ]
+    ],
+    "7_clock": [
+      [
+        0.38,
+        0.55
+      ],
+      [
+        0.72,
+        0.55
+      ],
+      [
+        0.5,
+        0.75
+      ]
+    ],
+    "8_lookout": [
+      [
+        0.78,
+        0.6
+      ],
+      [
+        0.28,
+        0.55
+      ],
+      [
+        0.55,
+        0.25
+      ]
+    ],
+    "9_night": [
+      [
+        0.42,
+        0.6
+      ],
+      [
+        0.68,
+        0.6
+      ],
+      [
+        0.85,
+        0.25
+      ]
+    ],
+    "10_deer": [
+      [
+        0.7,
+        0.5
+      ],
+      [
+        0.25,
+        0.65
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "11_carry": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.75
+      ],
+      [
+        0.82,
+        0.2
+      ]
+    ],
+    "12_toys": [
+      [
+        0.55,
+        0.2
+      ],
+      [
+        0.35,
+        0.65
+      ],
+      [
+        0.75,
+        0.75
+      ]
+    ],
+    "13_pole": [
+      [
+        0.55,
+        0.25
+      ],
+      [
+        0.45,
+        0.65
+      ],
+      [
+        0.8,
+        0.15
+      ]
+    ],
+    "14_home": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.15,
+        0.45
+      ]
+    ]
+  },
+  "fx": {},
+  "scenes": [],
+  "figures": [
+    {
+      "part": "I",
+      "after": 2,
+      "art": "2_letter",
+      "caption": "A letter from home: his old mother wants to see him.",
+      "caption_ru": "Письмо из дома: старуха мать хочет повидать сына."
+    },
+    {
+      "part": "II",
+      "after": 59,
+      "art": "4_room",
+      "caption": "Zhílin will not be frightened, and names his own price.",
+      "caption_ru": "Жилин не робеет и стоит на своём."
+    },
+    {
+      "part": "III",
+      "after": 9,
+      "art": "5_doll",
+      "caption": "Dina rocks the clay doll like a baby.",
+      "caption_ru": "Дина качает куклу, как ребёнка."
+    },
+    {
+      "part": "III",
+      "after": 22,
+      "art": "7_clock",
+      "caption": "The broken clock ticks again.",
+      "caption_ru": "Сломанные часы снова идут."
+    },
+    {
+      "part": "V",
+      "after": 28,
+      "art": "10_deer",
+      "caption": "“It's a stag. We were afraid of him, and he is afraid of us.”",
+      "caption_ru": "«Это олень. Мы его боимся, а он нас боится»."
+    },
+    {
+      "part": "V",
+      "after": 54,
+      "art": "11_carry",
+      "caption": "It won't do to desert a comrade.",
+      "caption_ru": "Не годится товарища бросать."
+    },
+    {
+      "part": "VI",
+      "after": 4,
+      "art": "12_toys",
+      "caption": "Clay toys for Dina, and cherries from above.",
+      "caption_ru": "Игрушки из глины для Дины, а сверху сыплются черешни."
+    },
+    {
+      "part": "VI",
+      "after": 52,
+      "art": "14_home",
+      "caption": "Among friends at last.",
+      "caption_ru": "Наконец среди своих."
+    }
+  ],
+  "glossary": [
+    [
+      "Zhílin, Kostílin",
+      "the names suit the men: they recall the Russian words for a sinew (wiry, tough) and a crutch."
+    ],
+    [
+      "Tartars",
+      "in Tolstoy's time Russians used this word for the mountain peoples of the North Caucasus, who were Muslims."
+    ],
+    [
+      "Aoul",
+      "a mountain village in the Caucasus."
+    ],
+    [
+      "Nogáy",
+      "a man of the Nogai, one of the peoples of the North Caucasus."
+    ],
+    [
+      "Dzhigit",
+      "a bold, skilful horseman; a brave fellow."
+    ],
+    [
+      "buza",
+      "a thick drink made from millet."
+    ],
+    [
+      "Mullah",
+      "a Muslim religious teacher who leads the prayers."
+    ],
+    [
+      "Hajji",
+      "a man who has made the pilgrimage to Mecca."
+    ],
+    [
+      "Iván",
+      "a very common Russian name; the villagers call every Russian by it."
+    ],
+    [
+      "ruble",
+      "the Russian unit of money."
+    ],
+    [
+      "Cossacks",
+      "free horsemen who served as soldiers and guarded the borders."
+    ]
+  ],
+  "thumb_art": "3_dina_water",
+  "cover_bg": [
+    "#ffe6c0",
+    "#fff6e0"
+  ],
+  "kids": true,
+  "summary": "The Russian officer Zhílin is captured in the mountains of the Caucasus and held for ransom. Clever with his hands and brave at heart, he wins the friendship of his captor's young daughter Dina and plans his escape. Leo Tolstoy's true story for children.",
+  "site_description": "On his way home to see his old mother, the Russian officer Zhílin is taken prisoner in the mountains and held for ransom. He mends clocks, models clay dolls for his captor's little daughter Dina, and watches for a chance to escape, without leaving his weaker comrade behind. Leo Tolstoy's true story of 1872 for children, in the Maudes' English translation, with a free illustrated PDF.",
+  "tags": [
+    "Tolstoy",
+    "Leo Tolstoy",
+    "A Prisoner in the Caucasus",
+    "short story",
+    "story for kids",
+    "Russian literature",
+    "school reading",
+    "public domain"
+  ],
+  "hashtags": "#kidsstory #Tolstoy #Russianliterature #publicdomain",
+  "text_note": "",
+  "ru": {
+    "title": "Кавказский пленник",
+    "author": "Лев Толстой",
+    "names": {
+      "I": "Дорога",
+      "II": "Хозяин",
+      "III": "Куклы",
+      "IV": "Разведка",
+      "V": "Первый побег",
+      "VI": "Яма"
+    },
+    "note": "Быль Льва Толстого (1872) в издании для детей и семейного чтения, с иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org, страница «Кавказский пленник (Толстой)», без редакторских сносок.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "description": "Офицер Жилин едет домой к старой матери и попадает в плен в кавказских горах. Он чинит часы, лепит кукол для хозяйской дочки Дины и ищет случая бежать, не бросая товарища. Быль Льва Толстого (1872) для детей, с иллюстрациями и бесплатным PDF.",
+    "hashtags": "#рассказдлядетей #длядетей #КавказскийПленник #Толстой #русскаялитература",
+    "tags": [
+      "Толстой",
+      "Лев Толстой",
+      "Кавказский пленник",
+      "рассказы Толстого для детей",
+      "быль",
+      "школьная программа",
+      "русская литература"
+    ]
+  }
+}

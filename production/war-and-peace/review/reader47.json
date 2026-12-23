@@ -1,0 +1,136 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "3.2.XXIV",
+   "ru_par": 5,
+   "en_par": 6,
+   "kind": "addition",
+   "ru": "За сараем послышались голоса.",
+   "en": "After he had returned, voices were heard outside the shed.",
+   "note": "English has an extra clause 'After he had returned' with no Russian counterpart (he has only just walked out and is still outside); likely an artefact of the machine re-cut or an error in the English text."
+  },
+  {
+   "chapter": "3.2.XXV",
+   "ru_par": 32,
+   "en_par": 32,
+   "kind": "mistranslation",
+   "ru": "О ja, ... подтвердил первый голос",
+   "en": "“Oh, no,” agreed the other.",
+   "note": "Russian: the first voice repeats 'О ja' (Oh yes) in agreement; English has 'Oh, no' which contradicts 'agreed'. Probably 'Oh, yes' in Maude; left unchanged as a translation matter."
+  },
+  {
+   "chapter": "3.2.XXVII",
+   "ru_par": 20,
+   "en_par": 17,
+   "kind": "other",
+   "ru": "дивизиями Морана и Жерара",
+   "en": "Morand’s and Gibrard’s divisions",
+   "note": "Name rendered 'Gibrard' here but 'Gérard' elsewhere in the chapter; probably Maude's own form for Жерар, not a transcription fault."
+  },
+  {
+   "chapter": "3.2.XXVII",
+   "ru_par": 27,
+   "en_par": 25,
+   "kind": "other",
+   "ru": "дивизиями Морана и Фриана",
+   "en": "Morand’s and Gérard’s divisions",
+   "note": "Russian says Friant (Фриан) here and in pars 28 and 29; Maude systematically gives Gérard (historically the right name). Deliberate correction, not a fault."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.2.XXV",
+   "old": "смотрели на. толстую",
+   "new": "смотрели на толстую",
+   "why": "stray period"
+  },
+  {
+   "chapter": "3.2.XXV",
+   "old": "так воина.",
+   "new": "так война.",
+   "why": "typo воина"
+  },
+  {
+   "chapter": "3.2.XXV",
+   "old": "тысяч людей, a потом",
+   "new": "тысяч людей, а потом",
+   "why": "Latin a for Cyrillic а"
+  },
+  {
+   "chapter": "3.2.XXV",
+   "old": "Эго воззрение",
+   "new": "Это воззрение",
+   "why": "typo Эго"
+  },
+  {
+   "chapter": "3.2.XXVI",
+   "old": "в это гремя",
+   "new": "в это время",
+   "why": "typo гремя"
+  },
+  {
+   "chapter": "3.2.XXVI",
+   "old": "и и проговорил",
+   "new": "и проговорил",
+   "why": "doubled word"
+  },
+  {
+   "chapter": "3.2.XXVII",
+   "old": "Начальник артиллерии 3 го корпуса",
+   "new": "Начальник артиллерии 3-го корпуса",
+   "why": "missing hyphen"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.2.XXII",
+   "old": "the left flank?” asked Pierre",
+   "new": "the left flank?” asked Pierre.",
+   "why": "missing full stop"
+  }
+ ],
+ "ru_source_decisions": [],
+ "captions": {
+  "3.2.XXII": {
+   "en": "Pierre meets Borís and Dólokhov",
+   "ru": "Пьер встречает Бориса и Долохова"
+  },
+  "3.2.XXIII": {
+   "en": "Bennigsen's ride along the line",
+   "ru": "Объезд позиции с Бенигсеном"
+  },
+  "3.2.XXIV": {
+   "en": "Prince Andrew's eve-of-battle thoughts",
+   "ru": "Мысли князя Андрея накануне боя"
+  },
+  "3.2.XXV": {
+   "en": "Andrew and Pierre talk of war",
+   "ru": "Разговор князя Андрея с Пьером о войне"
+  },
+  "3.2.XXVI": {
+   "en": "Napoleon and the King of Rome portrait",
+   "ru": "Наполеон и портрет Римского короля"
+  },
+  "3.2.XXVII": {
+   "en": "Napoleon's disposition for Borodinó",
+   "ru": "Диспозиция Наполеона к Бородинскому бою"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "3.2.XXV",
+   "note": "Group 28 ends with the Russian 'Все помолчали.' while the English puts 'All were silent.' at the start of the next paragraph (G29); the boundary is off by one sentence but the pairing is left as is."
+  },
+  {
+   "chapter": "3.2.XXVII",
+   "note": "EN[22] 'Pernetti and Fouché; which were to come in line' has an odd semicolon; may be Maude's own punctuation, left untouched."
+  },
+  {
+   "chapter": "3.2.XXV",
+   "note": "German 'im Raum' (RU) vs 'in Raum' (EN) in the quoted phrase: left as printed."
+  }
+ ],
+ "source_notes": "Chapters contain no RUSSIAN SOURCE DISAGREEMENTS. The Maude English follows the Russian closely; the only systematic point is that she renders Friant as Gérard in the disposition (3.2.XXVII).",
+ "coverage": "All six chapters (3.2.XXII to 3.2.XXVII) read fully, every group in both languages."
+}

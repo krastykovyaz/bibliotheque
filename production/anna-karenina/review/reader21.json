@@ -1,0 +1,125 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "6.XXX",
+   "ru_par": 25,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "в сорока верстах",
+   "en": "over thirty miles",
+   "note": "Forty versts is about twenty-six miles; 'over thirty' is inaccurate."
+  },
+  {
+   "chapter": "6.XXXI",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "двенадцатью шарами",
+   "en": "twenty votes",
+   "note": "Telegram says Nevyedovsky was elected by twelve ballots, not twenty."
+  },
+  {
+   "chapter": "7.I",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "жили уже третий месяц",
+   "en": "had been three months",
+   "note": "'Третий месяц' means in the third month (about two months), not three full months."
+  },
+  {
+   "chapter": "7.II",
+   "ru_par": 42,
+   "en_par": 42,
+   "kind": "mistranslation",
+   "ru": "перековали, а все хромает",
+   "en": "has been badly shod and is quite lame",
+   "note": "RU: the horse has been reshod and is still lame; EN invents 'badly shod'."
+  },
+  {
+   "chapter": "7.II",
+   "ru_par": 46,
+   "en_par": 46,
+   "kind": "mistranslation",
+   "ru": "с Воздвиженки на Сивцев Вражек ... четверть версты",
+   "en": "from one end of Moscow to the other ... three miles",
+   "note": "Street names omitted; 'quarter of a verst' became 'three miles'."
+  },
+  {
+   "chapter": "7.II",
+   "ru_par": 50,
+   "en_par": 51,
+   "kind": "mistranslation",
+   "ru": "десять четвертей овса; от святой до заговень",
+   "en": "nine measures of oats; from Easter to Ash Wednesday",
+   "note": "Ten, not nine; 'заговень' is the eve of a fast (before Advent fast), not Ash Wednesday."
+  },
+  {
+   "chapter": "7.III",
+   "ru_par": 22,
+   "en_par": 21,
+   "kind": "softened",
+   "ru": "подлог, донос и обман",
+   "en": "scoundrelly betrayal and treachery",
+   "note": "'Подлог' (forgery/falsification) has no equivalent; 'донос' (denunciation) rendered as betrayal."
+  },
+  {
+   "chapter": "7.V",
+   "ru_par": 1,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "Король Лир в степи",
+   "en": "King Lear",
+   "note": "'в степи' (on the heath/steppe) dropped from the title of the fantasia; same at R5/E4."
+  },
+  {
+   "chapter": "7.V",
+   "ru_par": 5,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "фантазия изображала короля Лира в степи",
+   "en": "the fantasia was supposed to represent King Lear",
+   "note": "'в степи' omitted."
+  },
+  {
+   "chapter": "7.VI",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "mistranslation",
+   "ru": "про оперу и про освещение",
+   "en": "about the opera, and about culture",
+   "note": "'Освещение' (lighting) rendered as 'culture'."
+  },
+  {
+   "chapter": "7.VI",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "mistranslation",
+   "ru": "folle journée у Тюрина",
+   "en": "folle journée at Turin's",
+   "note": "Surname Тюрин rendered as the city Turin."
+  },
+  {
+   "chapter": "7.VI",
+   "ru_par": 22,
+   "en_par": 21,
+   "kind": "mistranslation",
+   "ru": "наказать щуку, пустив ее в воду",
+   "en": "punishing a carp by putting it into the water",
+   "note": "Krylov's fable is about a pike, not a carp."
+  },
+  {
+   "chapter": "7.VII",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "ухою из налимов",
+   "en": "eel soup",
+   "note": "Налим is burbot, not eel."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "coverage": "Read all groups of 6.XXX-6.XXXII and 7.I-7.VIII in full (RU and EN side by side) via show.py. Machine alignment looked correct everywhere (2:1 and 1:2 groupings all match content), so no alignment fixes. Ran a script over RU lines for mixed Latin/Cyrillic words, digits, doubled words and odd punctuation and over EN for doubled words and spacing; nothing obvious found, so no ru_fixes or en_fixes. Differences are only the clear mistranslations and omissions I noticed; Garnett's usual smoothing was not listed, and subtle single-word shifts may have been missed."
+}

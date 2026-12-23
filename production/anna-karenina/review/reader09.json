@@ -1,0 +1,240 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.XII",
+   "replace_groups_from_index": 4,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7
+     ]
+    }
+   ],
+   "why": "Machine merged four clean 1:1 paragraph pairs into one group."
+  },
+  {
+   "chapter": "3.XIII",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11
+     ],
+     "en": [
+      11
+     ]
+    }
+   ],
+   "why": "Garnett splits RU7 after 'make the best of the position' (last RU sentence = E8); then R8=E9, R9=E10; E11 holds both R10 and R11 (duel monologue plus 'Considering and rejecting the duel... divorce')."
+  },
+  {
+   "chapter": "3.XVI",
+   "replace_groups_from_index": 4,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6
+     ],
+     "en": [
+      5,
+      6
+     ]
+    }
+   ],
+   "why": "E5 ends with the first sentences of R6 ('How was it I didn't guess... worse ruin yet'); E6 starts at 'She recalled the words from the letter'. So R4=E4 and R5+R6 = E5+E6."
+  },
+  {
+   "chapter": "3.XVII",
+   "replace_groups_from_index": 10,
+   "replace_groups_to_index": 10,
+   "new_groups": [
+    {
+     "ru": [
+      10,
+      11
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      12,
+      13
+     ],
+     "en": [
+      11,
+      12,
+      13
+     ]
+    }
+   ],
+   "why": "E10 = R10+R11 only; R12 (Betsy's reply, note, 'Alexey's playing us false') plus R13 (Anna knew Betsy knew) are E11-E13."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.IX",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "и в чем оно состояло",
+   "en": "No one was better able to appreciate her grandeur than Levin.",
+   "note": "Clause 'and in what it consisted' left out."
+  },
+  {
+   "chapter": "3.X",
+   "ru_par": 14,
+   "en_par": 14,
+   "kind": "omission",
+   "ru": "Я знала только то, что что-то было, но что, я никогда не могла узнать от Кити. Я видела только, что было что-то",
+   "en": "All I knew was that something had happened",
+   "note": "'but what, I could never learn from Kitty' is dropped."
+  },
+  {
+   "chapter": "3.X",
+   "ru_par": 50,
+   "en_par": 49,
+   "kind": "mistranslation",
+   "ru": "не могла не рассказать Левину своего несчастья",
+   "en": "she could not speak to Levin of her misery",
+   "note": "Sense reversed: Russian says she could not help telling Levin of her misfortune."
+  },
+  {
+   "chapter": "3.XI",
+   "ru_par": 14,
+   "en_par": 14,
+   "kind": "mistranslation",
+   "ru": "Крупное, слежавшееся сено не бралось сразу на вилы. Она сначала расправляла его",
+   "en": "The close-packed hay did not once break away off her fork.",
+   "note": "Russian: the coarse, compacted hay would not come up on the fork at once, so she first loosened it; English gives a different, inverted idea."
+  },
+  {
+   "chapter": "3.XIV",
+   "ru_par": 10,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "французская книга о евгюбических надписях",
+   "en": "the French work on Egyptian hieroglyphics",
+   "note": "Eugubine (Iguvine) inscriptions rendered as Egyptian hieroglyphics, repeated throughout the paragraph."
+  },
+  {
+   "chapter": "3.XIV",
+   "ru_par": 10,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "белой прекрасной руки с безымянным пальцем, покрытым перстнями",
+   "en": "handsome white hand with one finger lifted, covered with rings",
+   "note": "'ring finger covered with rings' becomes 'one finger lifted'; 'lifted' is added."
+  },
+  {
+   "chapter": "3.XIV",
+   "ru_par": 10,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "№ 17015 и 18308",
+   "en": "No. 17,015 and 18,038",
+   "note": "Second document number digits transposed."
+  },
+  {
+   "chapter": "3.XVII",
+   "ru_par": 12,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "чаю в маленькую гостиную",
+   "en": "Tea in the little dining-room",
+   "note": "'little drawing-room' (as the same room is later called in E22) rendered as dining-room."
+  },
+  {
+   "chapter": "3.XVII",
+   "ru_par": 14,
+   "en_par": 14,
+   "kind": "addition",
+   "ru": "Как может ваше общество компрометировать кого-нибудь?",
+   "en": "How can you or your friends compromise anyone?",
+   "note": "'you or' added; minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.XII",
+   "old": "взгляды на жизнь!\"",
+   "new": "взгляды на жизнь!»",
+   "why": "Stray ASCII quote closing a guillemet-opened sentence."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.XIII",
+   "old": "divorce, One might",
+   "new": "divorce, one might",
+   "why": "Stray capital mid-sentence."
+  }
+ ],
+ "coverage": "Read every paragraph of 3.IX-3.XVII (RU and EN, all machine groups) in full via show.py, comparing sentence by sentence from memory of the Russian and the Garnett text; no external source or second Russian edition was available. Ran a script for mixed Latin/Cyrillic words, stray digits, doubled words and quote imbalance in the RU (only the 3.XII quote and expected cases like PS/ridicule/we'll have a cosy chat turned up; 'в 6 часов' and the 3.XIV document numbers are original). I did not run a spell check on EN beyond reading, so subtle typos may be missed. Differences list is limited to clear ones; small softenings or word-level drift in the long 3.XIII, 3.XIV and 3.XV paragraphs may have been missed. Alignment of 3.IX, 3.X, 3.XI, 3.XV looked correct as is."
+}

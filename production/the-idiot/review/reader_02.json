@@ -1,0 +1,683 @@
+{
+ "splits": [
+  {
+   "chapter": "1.V",
+   "sentence": 19,
+   "cut_before": "but he is a sort of relation"
+  },
+  {
+   "chapter": "1.V",
+   "sentence": 44,
+   "cut_before": "—and the general bolted"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "1.IV",
+   "ru_from": 2,
+   "ru_to": 15,
+   "spans": [
+    [
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26"
+    ],
+    [
+     "27",
+     "28",
+     "29",
+     "30",
+     "31",
+     "32",
+     "33",
+     "34",
+     "35",
+     "36",
+     "37",
+     "38",
+     "39",
+     "40",
+     "41"
+    ],
+    [
+     "42",
+     "43",
+     "44",
+     "45",
+     "46"
+    ],
+    [
+     "47",
+     "48",
+     "49",
+     "50",
+     "51",
+     "52",
+     "53",
+     "54",
+     "55",
+     "56",
+     "57",
+     "58",
+     "59",
+     "60",
+     "61",
+     "62",
+     "63",
+     "64",
+     "65"
+    ],
+    [
+     "66",
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    [
+     "71",
+     "72",
+     "73",
+     "74",
+     "75"
+    ],
+    [
+     "76",
+     "77"
+    ],
+    [
+     "78",
+     "79",
+     "80",
+     "81",
+     "82",
+     "83",
+     "84",
+     "85",
+     "86",
+     "87",
+     "88",
+     "89",
+     "90",
+     "91",
+     "92"
+    ],
+    [
+     "93",
+     "94",
+     "95",
+     "96",
+     "97",
+     "98",
+     "99",
+     "100",
+     "101",
+     "102",
+     "103",
+     "104"
+    ],
+    [
+     "105",
+     "106",
+     "107",
+     "108",
+     "109",
+     "110",
+     "111",
+     "112",
+     "113",
+     "114",
+     "115",
+     "116",
+     "117",
+     "118",
+     "119",
+     "120",
+     "121",
+     "122",
+     "123",
+     "124"
+    ],
+    [
+     "125",
+     "126",
+     "127",
+     "128",
+     "129",
+     "130",
+     "131",
+     "132",
+     "133",
+     "134",
+     "135",
+     "136",
+     "137",
+     "138",
+     "139"
+    ],
+    [
+     "140",
+     "141",
+     "142",
+     "143",
+     "144",
+     "145",
+     "146",
+     "147",
+     "148",
+     "149",
+     "150",
+     "151",
+     "152",
+     "153",
+     "154",
+     "155",
+     "156",
+     "157",
+     "158",
+     "159"
+    ],
+    [
+     "160",
+     "161",
+     "162",
+     "163",
+     "164",
+     "165",
+     "166",
+     "167",
+     "168",
+     "169",
+     "170",
+     "171",
+     "172",
+     "173",
+     "174"
+    ],
+    [
+     "175",
+     "176",
+     "177",
+     "178",
+     "179",
+     "180",
+     "181",
+     "182",
+     "183",
+     "184"
+    ]
+   ],
+   "why": "Martin reorders/merges: sentence 26 closes RU2; the 'new woman' sentences shift by one paragraph; RU9 had no English though 78-92 translate it; RU12/13/14/15 boundaries moved"
+  },
+  {
+   "chapter": "1.V",
+   "ru_from": 5,
+   "ru_to": 23,
+   "spans": [
+    [
+     "17",
+     "18"
+    ],
+    [],
+    [
+     "19"
+    ],
+    [],
+    [
+     "19b"
+    ],
+    [
+     "20"
+    ],
+    [
+     "21"
+    ],
+    [
+     "22",
+     "23"
+    ],
+    [
+     "24"
+    ],
+    [],
+    [
+     "25"
+    ],
+    [
+     "26"
+    ],
+    [
+     "27",
+     "28",
+     "29"
+    ],
+    [
+     "30",
+     "31",
+     "32",
+     "33",
+     "34",
+     "35"
+    ],
+    [
+     "36"
+    ],
+    [
+     "37",
+     "38",
+     "39",
+     "40"
+    ],
+    [
+     "41",
+     "42"
+    ],
+    [
+     "43",
+     "44"
+    ],
+    [
+     "44b"
+    ]
+   ],
+   "why": "RU5 had no English (17-18 are its translation); dialogue lines shifted by one; two Russian lines omitted by Martin; sentence 19 merges RU7 and RU9; 44 holds end of RU22 and start of RU23"
+  },
+  {
+   "chapter": "1.V",
+   "ru_from": 75,
+   "ru_to": 78,
+   "spans": [
+    [
+     "179",
+     "180",
+     "181"
+    ],
+    [
+     "182"
+    ],
+    [
+     "183"
+    ],
+    [
+     "184",
+     "185"
+    ]
+   ],
+   "why": "quote line and following lines shifted by one"
+  },
+  {
+   "chapter": "1.V",
+   "ru_from": 91,
+   "ru_to": 92,
+   "spans": [
+    [
+     "217",
+     "218",
+     "219"
+    ],
+    [
+     "220",
+     "221",
+     "222",
+     "223",
+     "224",
+     "225",
+     "226",
+     "227",
+     "228",
+     "229",
+     "230",
+     "231",
+     "232",
+     "233",
+     "234",
+     "235",
+     "236",
+     "237",
+     "238",
+     "239",
+     "240",
+     "241",
+     "242",
+     "243",
+     "244",
+     "245",
+     "246",
+     "247"
+    ]
+   ],
+   "why": "220-221 are the prince's reply (start of RU92)"
+  },
+  {
+   "chapter": "1.V",
+   "ru_from": 111,
+   "ru_to": 112,
+   "spans": [
+    [
+     "277",
+     "278"
+    ],
+    [
+     "279",
+     "280",
+     "281"
+    ]
+   ],
+   "why": "'At this they laughed' closes RU111"
+  },
+  {
+   "chapter": "1.V",
+   "ru_from": 134,
+   "ru_to": 135,
+   "spans": [
+    [],
+    [
+     "324",
+     "325"
+    ]
+   ],
+   "why": "Martin omits Mrs Epanchin's 'Это странно'; both sentences translate RU135 (Aglaya)"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.IV",
+   "ru_index": 5,
+   "kind": "mistranslated",
+   "ru": "шести и семи лет",
+   "en": "of seven and eight years",
+   "note": "daughters' ages changed"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 5,
+   "kind": "added",
+   "ru": "помер в горячке",
+   "en": "died shortly after in the town hospital",
+   "note": "hospital added; fever dropped"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 5,
+   "kind": "compressed",
+   "ru": "староста, верхом, с обожженною щекой ... «вотчина сгорела»",
+   "en": "the chief peasant ... followed him shortly after",
+   "note": "burnt cheek/beard and the steward's words lost"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 12,
+   "kind": "omitted",
+   "ru": "неопределенный мрак, полное неверие в обновление жизни ... романтизм",
+   "en": "(none)",
+   "note": "Totski's speech about her gloom and romanticism omitted"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 12,
+   "kind": "added",
+   "ru": "снисходительно",
+   "en": "being often lonely, and rather tired of her present life",
+   "note": "explanation added"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 13,
+   "kind": "compressed",
+   "ru": "Нина Александровна ... Варвара Ардалионовна",
+   "en": "his mother and sister",
+   "note": "names dropped"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 6,
+   "kind": "omitted",
+   "ru": "Про-эк-за-ме-но-вать?",
+   "en": "(none)",
+   "note": "Mrs Epanchin's astonished echo omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 8,
+   "kind": "omitted",
+   "ru": "Ввести к нам? Из Швейцарии?!",
+   "en": "(none)",
+   "note": "line omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 9,
+   "kind": "compressed",
+   "ru": "Швейцария тут не помешает ... не знает, где главу приклонить",
+   "en": "he is a sort of relation, remember",
+   "note": "Switzerland remark and 'nowhere to lay his head' dropped"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 14,
+   "kind": "omitted",
+   "ru": "Аделаида, смешливая, не выдержала и рассмеялась",
+   "en": "(none)",
+   "note": "narration omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 30,
+   "kind": "mistranslated",
+   "ru": "ездил в Орду",
+   "en": "He went to Oreol",
+   "note": "the Horde mistaken for a place name; 'religious world' added"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 52,
+   "kind": "mistranslated",
+   "ru": "Больше двух или трех идей последовательно я не мог связать",
+   "en": "This would continue for three or four days",
+   "note": "idea limit replaced by invented duration"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 56,
+   "kind": "mistranslated",
+   "ru": "Я осла видела — сказала Аделаида",
+   "en": "said Aglaya",
+   "note": "speakers of the two donkey lines swapped"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 60,
+   "kind": "mistranslated",
+   "ru": "А вы добрый, князь?",
+   "en": "Are you a patient man",
+   "note": "'kind' rendered as 'patient'"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 75,
+   "kind": "added",
+   "ru": "сюжета для картины два года найти не могу",
+   "en": "I've done all I know.",
+   "note": "extra sentence not in Russian"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 76,
+   "kind": "mistranslated",
+   "ru": "Восток и Юг давно описан",
+   "en": "The North and South I know by heart",
+   "note": "East and South became North and South; line changed"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 85,
+   "kind": "omitted",
+   "ru": "Ложился спать я очень довольный, а вставал еще счастливее",
+   "en": "(none)",
+   "note": "sentence omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 87,
+   "kind": "compressed",
+   "ru": "такой большой город мне всё мечтался, как Неаполь, в нем всё дворцы, шум, гром, жизнь",
+   "en": "perhaps some great city where life should be grander and richer",
+   "note": "Naples and the noise/palaces lost"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 91,
+   "kind": "compressed",
+   "ru": "Евлампии Николавны ... город Неаполь продали, и, кажется, с барышом",
+   "en": "an old woman we know, who is rich",
+   "note": "name, widow/clerk detail and Naples jibe lost"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 92,
+   "kind": "omitted",
+   "ru": "Он умирал двадцати семи лет, здоровый и сильный",
+   "en": "(none)",
+   "note": "his age and health omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 92,
+   "kind": "compressed",
+   "ru": "Жизнь его в тюрьме была очень грустная ... но уж конечно не копеечная",
+   "en": "His life in prison was sad enough",
+   "note": "'not a kopeck life' retort to Aglaya lost"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 101,
+   "kind": "mistranslated",
+   "ru": "А всё-таки, как-то не верится…",
+   "en": "And yet, why shouldn't one do it?",
+   "note": "'somehow I can't believe it' turned into a question"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 134,
+   "kind": "omitted",
+   "ru": "Это странно, — заметила генеральша.",
+   "en": "(none)",
+   "note": "Mrs Epanchin's remark omitted"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 141,
+   "kind": "omitted",
+   "ru": "потом туалет (вы знаете, что такое туалет преступника?)",
+   "en": "Then he is dressed",
+   "note": "question about the criminal's toilette dropped"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 141,
+   "kind": "mistranslated",
+   "ru": "десять тысяч лиц, десять тысяч глаз",
+   "en": "ten thousand faces, twenty thousand eyes",
+   "note": "number of eyes changed"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "Один проезжий французский комми",
+   "en": "a commercial traveller",
+   "note": "'French' dropped"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "Я был такой большой, я всегда такой мешковатый",
+   "en": "I was such a sickly, awkward kind of a fellow",
+   "note": "'big' became 'sickly'"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Я слыхал даже, что ее хотели присудить к наказанию",
+   "en": "(none)",
+   "note": "sentence omitted"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Мари чуть с ума не сошла от такого внезапного счастия ... Мари мне кланяется",
+   "en": "(none)",
+   "note": "passage on Marie's joy and the children's messages omitted"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "compressed",
+   "ru": "их было человек сорок слишком школьников",
+   "en": "The children used to pelt her with mud",
+   "note": "number of tormentors lost"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "compressed",
+   "ru": "у одной, почти прямой, отвесной скалы был выступ",
+   "en": "She used to sit on a stone near",
+   "note": "cliff ledge scene reduced"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "В последний год я даже почти помирился с Тибо и с пастором",
+   "en": "(none)",
+   "note": "reconciliation omitted; 157 garbled"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "«Léon s’en va, Léon s’en va pour toujours!»",
+   "en": "(none)",
+   "note": "children's French farewell lost"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Вся судьба моя пошла на них.",
+   "en": "(none)",
+   "note": "sentence omitted"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.IV",
+   "ru_index": 1,
+   "old": "особенное, И хотя",
+   "new": "особенное. И хотя"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.VI",
+   "sentence": 174,
+   "old": "if can get",
+   "new": "if I can get"
+  }
+ ],
+ "summary": "Chapter IV and the first part of V were badly misaligned (paragraphs shifted by one, dialogue lines and omitted Russian lines pushed neighbours out of step); chapter V from RU 140 on and chapter VI (one Russian paragraph) were essentially correct. Martin is generally faithful in sense but drops short dialogue lines, compresses descriptions and long speeches, and makes a few slips (Orda rendered as a place, swapped speakers, ages)."
+}

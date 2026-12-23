@@ -1,0 +1,143 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "6.XXIII",
+   "replace_groups_from_index": 28,
+   "replace_groups_to_index": 30,
+   "new_groups": [
+    {
+     "ru": [
+      29,
+      30
+     ],
+     "en": [
+      28
+     ]
+    },
+    {
+     "ru": [
+      31,
+      32
+     ],
+     "en": [
+      29
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      30,
+      31
+     ]
+    }
+   ],
+   "why": "Machine groups misaligned Anna's 'The doctor told me...' (R31/R32 dotted line) with Dolly's 'Impossible!' (E30). R31+R32 = E29; R33 'Не может быть!...Для нее это было одно из тех открытий' = E30+E31."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "6.XXI",
+   "ru_par": 23,
+   "en_par": 23,
+   "kind": "mistranslation",
+   "ru": "И завтра родится сын",
+   "en": "One day a son may be born",
+   "note": "Tolstoy: 'tomorrow a son will be born' (certainty); Garnett makes it a vague possibility."
+  },
+  {
+   "chapter": "6.XXII",
+   "ru_par": 55,
+   "en_par": 53,
+   "kind": "omission",
+   "ru": "попечительство, судья, гласный, присяжный, конской что-то",
+   "en": "a member, I do believe, of five or six different public bodies",
+   "note": "Anna's list of Vronsky's offices (trusteeship, justice, district councillor, juror, horse-something) is dropped."
+  },
+  {
+   "chapter": "6.XXIV",
+   "ru_par": 27,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "овса всего три меры дали",
+   "en": "three pots of oats was all they gave us",
+   "note": "'мера' is a measure (of oats), not a pot."
+  },
+  {
+   "chapter": "6.XXIV",
+   "ru_par": 27,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "Ныне овес у дворников сорок пять копеек",
+   "en": "oats now down to forty-five kopecks",
+   "note": "Original: oats cost 45 kopecks at the inns (у дворников); 'down to' and the inn are lost, so the coachman's point (they were stingy) is blurred."
+  },
+  {
+   "chapter": "6.XXV",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "прожили все лето и часть осени",
+   "en": "spent the whole summer and part of the winter",
+   "note": "Original says part of the autumn; the next sentence even says 'especially in the autumn'."
+  },
+  {
+   "chapter": "6.XXVI",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "председатель, не сдав должности, был на сессии",
+   "en": "the president, though he had not given over his duties to a deputy, was at the elections",
+   "note": "Original: the president, not having handed over his post, was away at a session (of the court); Garnett turns it into the elections."
+  },
+  {
+   "chapter": "6.XXVI",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "придавал земству ... сословный характер",
+   "en": "giving a purely party character to the district council",
+   "note": "'сословный' means class/estate (noble) character, not 'party'."
+  },
+  {
+   "chapter": "6.XXVII",
+   "ru_par": 1,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "со шпагами и шляпами",
+   "en": "with spurs and hats",
+   "note": "Original: swords (шпаги), not spurs."
+  },
+  {
+   "chapter": "6.XXVII",
+   "ru_par": 1,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "шитьем министерства юстиции",
+   "en": "embroidered badges of justices of the peace",
+   "note": "Original: embroidery of the Ministry of Justice."
+  },
+  {
+   "chapter": "6.XXVII",
+   "ru_par": 3,
+   "en_par": 4,
+   "kind": "softened",
+   "ru": "тщетно напрягая свои умственные силы, чтобы понять",
+   "en": "he conscientiously exerted all his intelligence trying to understand",
+   "note": "'тщетно' (in vain) is missing; Levin's failure to understand is turned into diligence."
+  },
+  {
+   "chapter": "6.XXVIII",
+   "ru_par": 22,
+   "en_par": 19,
+   "kind": "mistranslation",
+   "ru": "послать на извозчике",
+   "en": "in a sledge",
+   "note": "'на извозчике' = by cab, not sledge."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "coverage": "Read every group of chapters 6.XXI-6.XXIX in full (RU and EN) via show.py --group 19, comparing paragraph by paragraph from reading, no automated diff. Checked alignment of every group; only 6.XXIII needed a fix. Differences listed are those I noticed (mistranslations, one omission); small ones may have been missed, esp. in the long paragraphs of 6.XXV-6.XXVI and the German/French lines. No clear scan errors found in RU or EN, so no ru_fixes/en_fixes (Garnett's modernized German spelling and 'depravée' left alone)."
+}

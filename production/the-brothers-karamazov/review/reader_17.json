@@ -1,0 +1,151 @@
+{
+ "splits": [],
+ "realign": [
+  {
+   "chapter": "11.IV",
+   "ru_from": 36,
+   "ru_to": 52,
+   "spans": [
+    [
+     "181",
+     "182",
+     "183",
+     "184",
+     "185",
+     "186",
+     "187",
+     "188",
+     "189",
+     "190",
+     "191",
+     "192",
+     "193",
+     "194",
+     "195",
+     "196",
+     "197",
+     "198",
+     "199",
+     "200",
+     "201",
+     "202",
+     "203",
+     "204",
+     "205",
+     "206",
+     "207",
+     "208",
+     "209",
+     "210",
+     "211"
+    ],
+    [
+     "212"
+    ],
+    [],
+    [
+     "213"
+    ],
+    [],
+    [
+     "214"
+    ],
+    [],
+    [],
+    [],
+    [
+     "215"
+    ],
+    [],
+    [],
+    [],
+    [
+     "216",
+     "217",
+     "218",
+     "219"
+    ],
+    [
+     "220",
+     "221"
+    ],
+    [
+     "222"
+    ],
+    [
+     "223",
+     "224",
+     "225",
+     "226",
+     "227",
+     "228",
+     "229"
+    ]
+   ],
+   "why": "Rakitin's poem (RU 37-48) got shifted English: [211] ends RU 36, the four verse sentences cover the 12 lines, [216]-[219] belong to RU 49 comment, [220]-[221] RU 50, [222] RU 51, [223]-[229] RU 52"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "11.II",
+   "ru_index": 19,
+   "kind": "compressed",
+   "ru": "Эта ножка, эта ножка Разболелася немножко",
+   "en": "A captivating little foot.",
+   "note": "verse couplet reduced to one short line"
+  },
+  {
+   "chapter": "11.IV",
+   "ru_index": 21,
+   "kind": "other",
+   "ru": "де мыслибус non est disputandum",
+   "en": "De ideabus non est disputandum",
+   "note": "Mitya's Latin pun on 'мысли' changed to 'ideabus'"
+  },
+  {
+   "chapter": "11.IV",
+   "ru_index": 37,
+   "kind": "other",
+   "ru": "Уж какая ж эта ножка... Чтоб головка понимала",
+   "en": "A captivating little foot, Though swollen...",
+   "note": "12-line poem freely rewritten as four rhymed quatrain-sentences (content and rhyme changed)"
+  },
+  {
+   "chapter": "11.IV",
+   "ru_index": 57,
+   "kind": "mistranslated",
+   "ru": "Врет Ракитин",
+   "en": "Rakitin's laughing!",
+   "note": "'Rakitin is lying' rendered as 'laughing'"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "11.II",
+   "ru_index": 0,
+   "old": "по пристойном",
+   "new": "но пристойном"
+  },
+  {
+   "chapter": "11.II",
+   "ru_index": 34,
+   "old": "Lise, a я",
+   "new": "Lise, а я"
+  },
+  {
+   "chapter": "11.II",
+   "ru_index": 36,
+   "old": "Lise, a она",
+   "new": "Lise, а она"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "11.III",
+   "sentence": 135,
+   "old": "fun. it takes",
+   "new": "fun. It takes"
+  }
+ ],
+ "summary": "Alignment was good in 11.II, 11.III and 11.V and almost all of 11.IV; the one real error is Rakitin's poem and the comments around it (11.IV RU 36-52), where the English is shifted and fixed by one realign block. Garnett is faithful here, with only the verse, one Latin pun and 'Врет Ракитин' changed; no omissions of note. Source: three small Russian typos (one wrong letter, two Latin 'a')."
+}

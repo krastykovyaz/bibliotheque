@@ -1,0 +1,102 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "5.1.XVI",
+   "replace_groups_from_index": 42,
+   "replace_groups_to_index": 44,
+   "new_groups": [
+    {
+     "ru": [
+      42
+     ],
+     "en": [
+      42
+     ]
+    },
+    {
+     "ru": [
+      43
+     ],
+     "en": [
+      43
+     ]
+    },
+    {
+     "ru": [
+      44
+     ],
+     "en": [
+      44,
+      45
+     ]
+    }
+   ],
+   "why": "EN[43] 'Are you ill?' translates RU[43] (Etes-vous indisposé?), and EN[44] 'No,' answered Nicholas belongs with RU[44] (Non, ... отвечал Николинька); machine had them shifted by one."
+  }
+ ],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "5.1.XIV",
+   "old": "m-г Dessales, je demanderai",
+   "new": "m-r Dessales, je demanderai",
+   "why": "Cyrillic 'г' in place of Latin 'r' in 'm-r'"
+  },
+  {
+   "chapter": "5.1.XIV",
+   "old": "tont-à-l’heure",
+   "new": "tout-à-l’heure",
+   "why": "typo in French 'tout'"
+  },
+  {
+   "chapter": "5.1.XV",
+   "old": "Она сморела на него",
+   "new": "Она смотрела на него",
+   "why": "typo: сморела -> смотрела"
+  },
+  {
+   "chapter": "5.1.XVI",
+   "old": "[*[открыть поприще,]*]",
+   "new": "[открыть поприще,]",
+   "why": "stray asterisks and doubled brackets around the printed translation"
+  },
+  {
+   "chapter": "5.1.XVI",
+   "old": "[*[нитями Богородицы.]*]",
+   "new": "[нитями Богородицы.]",
+   "why": "stray asterisks and doubled brackets around the printed translation"
+  },
+  {
+   "chapter": "5.2.I",
+   "old": "XVІІІ-го столетия",
+   "new": "XVIII-го столетия",
+   "why": "Cyrillic 'І' letters inside the Roman numeral instead of Latin 'I'"
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "5.1.XIV": {
+   "en": "Pierre's plan for a society; Nicholas objects",
+   "ru": "Спор Пьера и Николая о тайном обществе"
+  },
+  "5.1.XV": {
+   "en": "Countess Mary's diary; Nicholas's worries",
+   "ru": "Дневник графини Марьи, разговор супругов"
+  },
+  "5.1.XVI": {
+   "en": "Natásha and Pierre; little Nicholas's dream",
+   "ru": "Наташа и Пьер; сон Николиньки"
+  },
+  "5.2.I": {
+   "en": "History and the force moving nations",
+   "ru": "История и сила, движущая народами"
+  }
+ },
+ "uncertain": [],
+ "source_notes": [
+  "Russian footnote translations in 5.1.XVI were printed as '[*[...]*]' (two cases); likely a systematic markup artifact of the Russian source, other chapters may have it too.",
+  "No Russian source disagreements section in my four files."
+ ],
+ "coverage": "All four chapters (5.1.XIV, 5.1.XV, 5.1.XVI, 5.2.I) read fully, every group in both languages; plus a scripted scan for mixed-script words, doubled words and stray asterisks."
+}

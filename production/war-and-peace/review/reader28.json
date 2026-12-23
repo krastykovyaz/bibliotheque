@@ -1,0 +1,38 @@
+{
+ "alignment_fixes": [
+  {"chapter": "2.3.XIV", "replace_groups_from_index": 40, "replace_groups_to_index": 41,
+   "new_groups": [{"ru": [40, 41], "en": [44, 45]}],
+   "why": "RU[40] ends with 'Перонская похвалила туалеты Ростовых.' which Maude puts at the start of EN[45] ('She praised the Rostovs' toilets.'); the two paragraphs overlap, so they must be one group."}
+ ],
+ "differences": [
+  {"chapter": "2.3.X", "ru_par": 14, "en_par": 14, "kind": "other",
+   "ru": "и будто я ему говорю: «это я написал»", "en": "I said, \"I drew that,\"",
+   "note": "Russian says 'wrote' (написал); Maude has 'drew'. Minor, probably Maude's own reading, not changed."},
+  {"chapter": "2.3.XIV", "ru_par": 6, "en_par": 7, "kind": "addition",
+   "ru": "фрейлина старого двора", "en": "maid of honor at the court of the Dowager Empress",
+   "note": "Maude's explanatory gloss; harmless."}
+ ],
+ "ru_fixes": [],
+ "en_fixes": [
+  {"chapter": "2.3.XIII", "old": "both mother, and daughter", "new": "both mother and daughter", "why": "stray comma"},
+  {"chapter": "2.3.XIV", "old": "a thin and shallow maid of honor", "new": "a thin and sallow maid of honor", "why": "typo; Russian 'желтая' = sallow"},
+  {"chapter": "2.3.XIV", "old": "1809 - 10", "new": "1809-10", "why": "stray spaces around the hyphen in the year"}
+ ],
+ "ru_source_decisions": [
+  {"chapter": "2.3.XIII", "ru_par": 2, "decision": "ws", "note": "WS 'поцеловала ее под подбородок' is right (Maude: kissed her on the throat); AZ drops 'под' and is ungrammatical. No change."}
+ ],
+ "captions": {
+  "2.3.X": {"en": "Pierre's Masonic diary and dreams", "ru": "Масонский дневник и сны Пьера"},
+  "2.3.XI": {"en": "Berg proposes to Véra", "ru": "Берг делает предложение Вере"},
+  "2.3.XII": {"en": "Borís visits Natásha in Petersburg", "ru": "Борис у Ростовых в Петербурге"},
+  "2.3.XIII": {"en": "Natásha and her mother talk at night", "ru": "Ночной разговор Наташи с матерью"},
+  "2.3.XIV": {"en": "Dressing for the New Year's ball", "ru": "Сборы на новогодний бал"},
+  "2.3.XV": {"en": "Natásha arrives at the ball", "ru": "Наташа приезжает на бал"}
+ },
+ "uncertain": [
+  {"chapter": "2.3.XIV", "ru_par": 8, "note": "'масака бархатное платье' in RU: odd word 'масака' (Maude: claret-colored); left as is, probably original."},
+  {"chapter": "2.3.XV", "ru_par": 1, "note": "'глаза ее разбегались' rendered 'her eyes growing misty'; loose but acceptable, not reported."}
+ ],
+ "source_notes": "Only 2.3.XIII has a WS/AZ disagreement. Chapter 2.3.XI's file also contains the opening of XII (group indexes restart at G0 for it) and XIII's first group boundary is clean; all headings in the files are consistent. Chapter 2.3.X is entirely Pierre's diary, so Maude's footnote-free English matches closely.",
+ "coverage": "All six chapters (2.3.X to 2.3.XV) read in full, every group, both languages."
+}

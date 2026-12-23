@@ -1,0 +1,121 @@
+{
+ "splits": [
+  {
+   "chapter": "E.II",
+   "sentence": 179,
+   "cut_before": "“Do you hear what I am asking"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "E.II",
+   "ru_from": 24,
+   "ru_to": 25,
+   "spans": [
+    [
+     "105",
+     "106",
+     "107",
+     "108",
+     "109",
+     "110",
+     "111",
+     "112",
+     "113",
+     "114",
+     "115",
+     "116",
+     "117",
+     "118",
+     "119",
+     "120",
+     "121",
+     "122"
+    ],
+    [
+     "123",
+     "124",
+     "125",
+     "126",
+     "127",
+     "128",
+     "129",
+     "130",
+     "131",
+     "132",
+     "133",
+     "134",
+     "135",
+     "136",
+     "137",
+     "138",
+     "139",
+     "140",
+     "141",
+     "142"
+    ]
+   ],
+   "why": "[123] 'So this is what I've decided, Alyosha, listen' translates the opening of RU 25, not the end of RU 24"
+  },
+  {
+   "chapter": "E.II",
+   "ru_from": 37,
+   "ru_to": 38,
+   "spans": [
+    [
+     "178",
+     "179"
+    ],
+    [
+     "179b"
+    ]
+   ],
+   "why": "Garnett's [179] holds both Mitya's tag (RU 37) and the question 'Do you hear' (RU 38)"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "12.XIII",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "московским купчихам, боящимся «металла» и «жупела»",
+   "en": "Moscow women in Ostrovsky's play",
+   "note": "Garnett adds Ostrovsky; 'металл'/'жупел' words lost (Russian: Moscow merchants' wives)"
+  },
+  {
+   "chapter": "12.XIII",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "романа моего клиента с госпожою Верховцевой",
+   "en": "my client's engagement",
+   "note": "name Verkhovtseva dropped; 'роман' (affair) rendered 'engagement'"
+  },
+  {
+   "chapter": "12.XIV",
+   "ru_index": 2,
+   "kind": "compressed",
+   "ru": "«Христова лжеподобия»... «распятым человеколюбцем»",
+   "en": "charge of uttering unorthodox opinions",
+   "note": "prosecutor's accusation about Christ summarised in one clause"
+  },
+  {
+   "chapter": "12.XIV",
+   "ru_index": 35,
+   "kind": "mistranslated",
+   "ru": "ломать головы безменами",
+   "en": "with a pestle",
+   "note": "'безмен' is a steelyard, not the pestle"
+  },
+  {
+   "chapter": "E.III",
+   "ru_index": 29,
+   "kind": "mistranslated",
+   "ru": "Обидели мамочку",
+   "en": "I was unkind to mamma",
+   "note": "Russian: mamma has been wronged (by others), not 'I was unkind'"
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "summary": "Alignment was very good: only two real errors in E.II (a sentence of Mitya's America plan sitting in the wrong paragraph, and one English sentence holding the end of RU 37 plus all of RU 38). Garnett is faithful in this chunk, with almost no omissions, only a few compressed or loosely rendered bits (Ostrovsky addition, Verkhovtseva lost, steelyard as pestle)."
+}

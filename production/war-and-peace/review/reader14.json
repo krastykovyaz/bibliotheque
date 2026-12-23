@@ -1,0 +1,21 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"1.3.III","ru_par":0,"en_par":0,"kind":"mistranslation","ru":"в декабре 1805 года","en":"in November, 1805","note":"Russian says December; Maude has November (her own inconsistency with the chapter's start, 'ноябре' in 1.3.II)."},
+{"chapter":"1.3.II","ru_par":39,"en_par":40,"kind":"addition","ru":"поцеловал его своим старческим ртом","en":"kissed him with his malodorous mouth","note":"Maude's 'malodorous' is not in the Russian (only 'старческим', old man's)."},
+{"chapter":"1.3.III","ru_par":46,"en_par":44,"kind":"omission","ru":"по-французски спросил он","en":"Anatole asked","note":"'in French' is left out (minor)."},
+{"chapter":"1.3.II","ru_par":2,"en_par":2,"kind":"omission","ru":"Но несмотря на то... он не чувствовал себя в силах обмануть его ожидания","en":"Pierre felt unable to disappoint him","note":"Only a trivial compression; no real loss. Not a fault."}
+],
+"ru_fixes": [
+{"chapter":"1.3.III","old":"совершенно , искренно","new":"совершенно искренно","why":"stray space before comma"}
+],
+"en_fixes": [],
+"ru_source_decisions": [],
+"captions": {
+"1.3.II": {"en":"Hélène's name-day supper; Pierre proposes","ru":"Именины Элен; Пьер делает предложение"},
+"1.3.III":{"en":"The Kuragins arrive at Bald Hills","ru":"Курагины приезжают в Лысые Горы"}
+},
+"uncertain": ["1.3.III en_par 42: 'overcoat' for 'камзол' (waistcoat/coat) is loose but harmless; left alone."],
+"source_notes": "No RUSSIAN SOURCE DISAGREEMENTS section in either file. The last 'difference' listed for 1.3.II is a non-issue and can be ignored.",
+"coverage": "Both chapters (1.3.II and 1.3.III) read completely, every group, both languages; pairing checked group by group."
+}

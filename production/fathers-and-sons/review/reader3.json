@@ -1,0 +1,453 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "XV",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      6
+     ]
+    }
+   ],
+   "why": "EN par 5 ('Yet, like Sitnikov, he could only subside into a chair...') is the end of RU par 3 (Bazarov sprawls in the armchair like Sitnikov); Hogarth split the paragraph around the thought 'Phaugh!'. The machine put it with RU par 4 (Odintsova's biography), which starts at EN par 6."
+  },
+  {
+   "chapter": "XVI",
+   "replace_groups_from_index": 9,
+   "replace_groups_to_index": 9,
+   "new_groups": [
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      12
+     ]
+    }
+   ],
+   "why": "Optional tidy-up, content was in order already: RU 10 (drawing-room, portrait, 'Must be he', hostess enters) = EN 9-11; RU 11 (hostess's speech) = EN 12. The merged group is not wrong."
+  },
+  {
+   "chapter": "XVII",
+   "replace_groups_from_index": 87,
+   "replace_groups_to_index": 90,
+   "new_groups": [
+    {
+     "ru": [
+      93
+     ],
+     "en": [
+      97
+     ]
+    },
+    {
+     "ru": [
+      94
+     ],
+     "en": [
+      98
+     ]
+    },
+    {
+     "ru": [
+      95
+     ],
+     "en": [
+      99
+     ]
+    },
+    {
+     "ru": [
+      96,
+      97
+     ],
+     "en": [
+      100
+     ]
+    }
+   ],
+   "why": "Off by one in the stichomythia 'Случается что? / Полюбить / А вы почем это знаете? / Понаслышке': EN 97 'What experience do you mean?' = RU 93 only; EN 98 'The experience of falling in love.' = RU 94 ('Полюбить'); EN 99 'How come you to know that?' = RU 95; EN 100 ('By hearsay,' he replied irritably, while to himself...) = RU 96 + RU 97. As machine-aligned, each question was shown next to the wrong answer."
+  },
+  {
+   "chapter": "XIX",
+   "replace_groups_from_index": 10,
+   "replace_groups_to_index": 11,
+   "new_groups": [
+    {
+     "ru": [
+      11,
+      12
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      13
+     ]
+    }
+   ],
+   "why": "RU par 12 ('Неожиданный случай вывел ее из затруднения: дворецкий доложил о приезде Ситникова') is rendered by Hogarth at the end of EN par 12 ('To her dilemma, however, an unexpected incident put an end. This was the entry of the butler to announce Sitnikov!'), not in EN 13, which translates RU 13 (Sitnikov enters like a quail)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "XV",
+   "ru_par": 4,
+   "en_par": 6,
+   "kind": "omission",
+   "ru": "«Вы понимаете чего?» — договаривали негодующие рассказчики ... «И через медные трубы»",
+   "en": "(only) 'she has been through the mill right enough'",
+   "note": "The insinuation (the 'unfortunate results' of her trip abroad) and the local wit's addition about the 'copper pipes' are not in the English; 'огонь и вода' is shortened to one idiom."
+  },
+  {
+   "chapter": "XV",
+   "ru_par": 4,
+   "en_par": 6,
+   "kind": "addition",
+   "ru": "кислый, впрочем, не глупый и не злой",
+   "en": "semi-imbecile hypochondriac of forty-six who was, nevertheless, neither stupid nor cruel",
+   "note": "'semi-imbecile' is Hogarth's addition and contradicts 'не глупый'."
+  },
+  {
+   "chapter": "XV",
+   "ru_par": 14,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "В переделе была, братец ты мой, нашего хлеба покушала",
+   "en": "she has undergone a rebirth, and eaten of our bread",
+   "note": "'В переделе была' = she has been in a tight corner/been through trouble; 'rebirth' is wrong."
+  },
+  {
+   "chapter": "XV",
+   "ru_par": 17,
+   "en_par": 19,
+   "kind": "mistranslation",
+   "ru": "Перестань, ради Бога, Евгений! Это ни на что не похоже.",
+   "en": "Stop, stop, for God's sake! Her body differs from all other women's.",
+   "note": "Arkady says 'This is outrageous/beyond all bounds'; the English invents a claim about her body."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "Какой гранжанр! ... Герцогиня, да и полно.",
+   "en": "What grandeur! In your opinion, how ought our hostess to be addressed? In the style of a duchess?",
+   "note": "'Гранжанр' (grand genre) and 'a duchess, and that is all' turned into a question that is not in the Russian."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 8,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "А все-таки избаловала она себя; ох, как избаловала себя эта барыня! Уж не фраки ли нам надеть?",
+   "en": "Thus you see that the lady is mistaken, woefully mistaken. We haven't such a thing as a tail-coat, have we?",
+   "note": "'Избаловала себя' = has pampered herself/spoiled herself, not 'is mistaken'. Also 'Аль удрать?' (RU 10, 'Or shall we bolt?') is left out in EN 10."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 33,
+   "en_par": 35,
+   "kind": "changed number",
+   "ru": "на целых десяти страницах",
+   "en": "in a hundred pages",
+   "note": "Ten pages in Russian."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 37,
+   "en_par": 39,
+   "kind": "mistranslation",
+   "ru": "уметь узнавать и изучать людей",
+   "en": "to help one to examine and to instruct one's fellow man",
+   "note": "'Instruct' is wrong: to know and study people."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 43,
+   "en_par": 45,
+   "kind": "mistranslation",
+   "ru": "а глаза его бегали по углам",
+   "en": "while his eyes glowed like coals",
+   "note": "His eyes darted into the corners; nothing about glowing."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 85,
+   "en_par": 90,
+   "kind": "mistranslation",
+   "ru": "она ни перед чем не отступала и никуда не шла",
+   "en": "she rendered obeisance to nothing, and had in view no goal",
+   "note": "'Ни перед чем не отступала' = she recoiled before nothing; 'obeisance' reverses the sense."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 88,
+   "en_par": 93,
+   "kind": "mistranslation",
+   "ru": "пробежала глазами страницы две глупого французского романа, выронила книжку",
+   "en": "ran an eye over the pages of two foolish French novels, let fall the second of these volumes",
+   "note": "One silly French novel, two pages of it, not two novels."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 78,
+   "en_par": 83,
+   "kind": "mistranslation",
+   "ru": "баба с мозгом. Ну, и видала же она виды",
+   "en": "She certainly possesses brains. Also, she has dreamed dreams.",
+   "note": "'Видала виды' = has seen a lot of life; not 'dreamed dreams'."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 81,
+   "en_par": 86,
+   "kind": "mistranslation",
+   "ru": "Как? эта смугленькая?",
+   "en": "What? That hoyden?",
+   "note": "'Смугленькая' = the dark-complexioned one, not 'hoyden'. The same in EN 87."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 82,
+   "en_par": 87,
+   "kind": "mistranslation",
+   "ru": "а та — тертый калач",
+   "en": "whereas of the other there is nothing to be said save that she represents a yesterday's loaf",
+   "note": "'Тертый калач' = an old hand, a person who has been through everything; 'yesterday's loaf' is a literal misreading."
+  },
+  {
+   "chapter": "XVI",
+   "ru_par": 59,
+   "en_par": 59,
+   "kind": "minor",
+   "ru": "Казачок в ливрее",
+   "en": "a Cossack footman",
+   "note": "'Казачок' is a young house-boy/page in livery, not a Cossack. Small."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 3,
+   "en_par": "6-8",
+   "kind": "omission",
+   "ru": "А между тем Базаров не совсем ошибался. Он поразил воображение Одинцовой; он занимал ее, она много о нем думала. В его отсутствие она не скучала, не ждала его, но его появление тотчас ее оживляло; она охотно оставалась с ним наедине ... Она как будто хотела и его испытать, и себя изведать.",
+   "en": "(nothing) EN 8 ends 'mentally shaking his fist at himself', EN 9 begins 'Once, when walking with her in the garden'",
+   "note": "The whole of RU par 3 is missing in Hogarth (checked against raw/pg47935.txt: the text goes straight from 'shaking his fist at himself.' to 'Once, when walking with her'). This is Turgenev's point that Odintsova is drawn to Bazarov too. In the current alignment RU 3 sits in a group with RU 2 (EN 6-8) and so shows with no English."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 18,
+   "en_par": 23,
+   "kind": "mistranslation",
+   "ru": "не расписывай. Скажи им, что скоро буду.",
+   "en": "Do not make too long a stay of it, but tell them that I will come presently.",
+   "note": "'Не расписывай' = don't go on/don't lay it on thick (to the old man about the parents' longing), not about the length of a stay."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 40,
+   "en_par": 45,
+   "kind": "mistranslation",
+   "ru": "Вы напрашиваетесь на любезность",
+   "en": "But you know how to play the esquire?",
+   "note": "She says he is fishing for a compliment; the English is unrelated."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 65,
+   "en_par": 69,
+   "kind": "changed",
+   "ru": "— Как? Как вы это сказали? ... С моей... красотой?",
+   "en": "But first be so good as to explain what you mean by my 'beauty.'",
+   "note": "She repeats the word in surprise; the English makes her demand an explanation."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 68,
+   "en_par": 72,
+   "kind": "mistranslation",
+   "ru": "Вы этого не понимаете... Однако вы объясняете это себе как-нибудь?",
+   "en": "You cannot understand it, you cannot explain it? (then EN 73: 'No. There is only one possible explanation')",
+   "note": "Russian asks 'do you explain it to yourself somehow?' and he answers 'Да' (yes). The English makes the question a statement and turns his answer into 'No'."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 74,
+   "en_par": 78,
+   "kind": "mistranslation",
+   "ru": "почему мы сошлись с вами; ведь и вы такой же, как я",
+   "en": "I cease to wonder that you and I do not get on together. You are exactly like myself.",
+   "note": "'Сошлись' = came together/got on; the English says the opposite ('do not get on'). Repeated in EN 79 ('That you and I do not get on together?') for «Мы сошлись...»."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 85,
+   "en_par": 89,
+   "kind": "changed",
+   "ru": "Вы здоровы, независимы, богаты",
+   "en": "You are yet young ... rich and independent",
+   "note": "'Здоровы' (healthy) became 'young'."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 86,
+   "en_par": 90,
+   "kind": "mistranslation",
+   "ru": "промолвила с расстановкой Одинцова",
+   "en": "she replied with a shiver (EN 92)",
+   "note": "Slowly/with pauses (RU 88), not a shiver."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 103,
+   "en_par": 107,
+   "kind": "reversed sense",
+   "ru": "Если я не имею никакой цены, кому же нужна моя преданность?",
+   "en": "If one had value, no one would desire one's surrender.",
+   "note": "The Russian: if I have no worth, who needs my devotion? The English reverses the condition."
+  },
+  {
+   "chapter": "XVII",
+   "ru_par": 112,
+   "en_par": 116,
+   "kind": "mistranslation",
+   "ru": "Базаров поднялся.",
+   "en": "Bazarov raised his head.",
+   "note": "He rose to his feet (as shown by EN 117 'Time for you to go')."
+  },
+  {
+   "chapter": "XVIII",
+   "ru_par": 46,
+   "en_par": 48,
+   "kind": "mistranslation",
+   "ru": "страсть, похожая на злобу и, быть может, сродни ей",
+   "en": "a strong and terrible emotion which resembled madness and was, perhaps, akin to it",
+   "note": "'Злоба' = malice/anger, not madness."
+  },
+  {
+   "chapter": "XVIII",
+   "ru_par": 52,
+   "en_par": 58,
+   "kind": "omission",
+   "ru": "что заставляло ее «добиваться», по выражению Базарова, его откровенности",
+   "en": "what had led her to force Bazarov's confidence",
+   "note": "The quotation marks and 'as Bazarov put it' (a callback to RU XVII 'добьешься толку') are dropped."
+  },
+  {
+   "chapter": "XIX",
+   "ru_par": 7,
+   "en_par": 8,
+   "kind": "omission",
+   "ru": "Следовательно, мне надобно уехать.",
+   "en": "(left out) after 'it was only a question of time before this should happen'",
+   "note": "One short sentence lost."
+  },
+  {
+   "chapter": "XIX",
+   "ru_par": 20,
+   "en_par": 20,
+   "kind": "mistranslation",
+   "ru": "Много будешь знать, состареешься.",
+   "en": "When you are come to be a little older, you will know more.",
+   "note": "A proverbial rebuff (the more you know, the sooner you age); the English turns it into the opposite advice."
+  },
+  {
+   "chapter": "XIX",
+   "ru_par": 40,
+   "en_par": 44,
+   "kind": "mistranslation",
+   "ru": "княжна даже перекрестилась под своею шалью, так что он не мог этого не заметить",
+   "en": "the Princess went so far as to cross herself under her shawl--a precaution against the young men observing the gesture",
+   "note": "Reversed: she did it so that he could not fail to notice."
+  },
+  {
+   "chapter": "XIX",
+   "ru_par": 56,
+   "en_par": 60,
+   "kind": "changed",
+   "ru": "где на следующий день, у Кукшиной, сильно досталось двум «противным гордецам и невежам»",
+   "en": "where, on the following day, he declared to Madame Kukshin that he had had enough of 'those odious churls and upstarts.'",
+   "note": "In Russian the two friends were roundly abused at Kukshina's; the English makes Sitnikov say he had had enough of them (close but not the same)."
+  },
+  {
+   "chapter": "XIX",
+   "ru_par": 60,
+   "en_par": 64,
+   "kind": "mistranslation",
+   "ru": "Расклеилась машина.",
+   "en": "the infernal thing has come unrolled",
+   "note": "'Машина' is his body (the machine has come unglued), not the cigar."
+  },
+  {
+   "chapter": "XIX",
+   "ru_par": 81,
+   "en_par": 85,
+   "kind": "mistranslation",
+   "ru": "в молодой березовой рощице, виднелся дворянский домик под соломенною крышей",
+   "en": "homestead of the manor ... amid a clump of young birch trees, there could be seen the servants' quarters under their thatched roofs",
+   "note": "The small gentry house of Bazarov's parents, thatched, in a birch grove, becomes 'servants' quarters'."
+  },
+  {
+   "chapter": "XIX",
+   "ru_par": 57,
+   "en_par": 61,
+   "kind": "minor",
+   "ru": "Предшествовавшую ночь он всю не спал и не курил, и почти ничего не ел уже несколько дней",
+   "en": "During the previous night ... never once closed his eyes. Also, for several days past he had neither smoked a cigar nor eaten ...",
+   "note": "Not smoking is tied to last night in Russian, to several days in English; 'the elder man' is also added."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "XVIII",
+   "old": "Pelouse et Fremy, Notions generales",
+   "new": "Pelouse et Frémy, Notions générales",
+   "why": "The same book title was given its French accents in chapter XVII par 26 by clean_source.py FIXES but the repeat in XVIII par 5 was missed (clean_source.py has no XVIII entry for it). Accents only, nothing else changed. Optional: the clean_source.py assertion needs the pair to be unique per chapter, so add it as a new XVIII entry."
+  }
+ ],
+ "en_fixes": [],
+ "title_notes": [
+  "XV 'Anna Sergeevna Odintsova' / 'Анна Сергеевна Одинцова': fits (Bazarov and Arkady visit her; her biography fills the middle).",
+  "XVI 'Nikolskoe' / 'Никольское': fits (arrival at the estate, house, dinner, the sisters, Mozart sonata, Anna's portrait).",
+  "XVII 'Two Weeks at Nikolskoe' / 'Две недели в Никольском': fits (fortnight summary, then Bazarov's talk of leaving and the night scene). Could stay; the chapter is mostly the evening talk, but the first page is the fortnight.",
+  "XVIII 'The Declaration' / 'Объяснение': fits (Bazarov declares his love).",
+  "XIX 'Leaving Nikolskoe' / 'Отъезд из Никольского': fits (Sitnikov arrives, Arkady and Bazarov leave, the drive to Bazarov's parents)."
+ ],
+ "glossary_notes": [
+  "Nothing in the glossary is wrong for chapters XV-XIX. 'Marino, Nikolskoe' (Kirsanov estate and Odintsova's estate, fictional) is right; 'Russian names' (Thedot = Fedot, Thenichka) is right.",
+  "Terms in these chapters not in the glossary (optional): obrok (XVII: the estate is let on obrok, peasants pay money rent instead of labour); koliaska and drozhki (XIX, only tarantass is explained); 'preference' the card game (XVI; Hogarth writes 'Preferences'); Speransky (XVI, grandson of a priest who became a statesman); Toggenburg and the Minnesingers (XVII)."
+ ],
+ "coverage": "Read in full, both Russian and English, side by side, every group of chapters XV (24 groups), XVI (80), XVII (112), XVIII (56) and XIX (77): all text, not samples; judged every alignment group; the chapter XVII omission (RU 3) was confirmed against raw/pg47935.txt. Differences list is what I noticed on one careful reading, not an exhaustive line-by-line audit; minor free phrasing was ignored on purpose, so some small mistranslations may be missing. Scan errors: ran regex checks (Latin letters in Russian words, digits, doubled words, odd characters, spacing before/after punctuation, odd quote counts) on all five chapters in both languages, and listed all Russian words that occur once in the whole book (333 in my chapters) and checked them by eye: no OCR/typo errors found in either language besides the missing accents in XVIII par 5. No spell-check dictionary was available, so a misspelling that gives a real word could have escaped me. I did not edit any file except this report."
+}

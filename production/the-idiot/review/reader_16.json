@@ -1,0 +1,307 @@
+{
+ "splits": [
+  {
+   "chapter": "4.XI",
+   "sentence": 81,
+   "cut_before": "Rogojin had not returned"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "4.XI",
+   "ru_from": 37,
+   "ru_to": 46,
+   "spans": [
+    [
+     "67",
+     "68",
+     "69",
+     "70",
+     "71",
+     "72"
+    ],
+    [
+     "73",
+     "74",
+     "75",
+     "76",
+     "77",
+     "78",
+     "79",
+     "80",
+     "81"
+    ],
+    [
+     "81b",
+     "82",
+     "83",
+     "84",
+     "85",
+     "86",
+     "87"
+    ],
+    [
+     "88",
+     "89",
+     "90",
+     "91",
+     "92"
+    ],
+    [
+     "93",
+     "94",
+     "95",
+     "96",
+     "97",
+     "98",
+     "99"
+    ],
+    [
+     "100",
+     "101",
+     "102",
+     "103",
+     "104",
+     "105"
+    ],
+    [
+     "106",
+     "107",
+     "108",
+     "109"
+    ],
+    [
+     "110",
+     "111",
+     "112"
+    ],
+    [
+     "113",
+     "114"
+    ],
+    [
+     "115",
+     "116",
+     "117",
+     "118",
+     "119",
+     "120",
+     "121"
+    ]
+   ],
+   "why": "English was shifted one paragraph late from RU 37 on (RU 37 had none); realigned to the Russian paragraph breaks, sentence 81 split"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_from": 93,
+   "ru_to": 96,
+   "spans": [
+    [
+     "230",
+     "231"
+    ],
+    [
+     "232"
+    ],
+    [
+     "233"
+    ],
+    [
+     "234",
+     "235"
+    ]
+   ],
+   "why": "each reply line shifted one paragraph early"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_from": 122,
+   "ru_to": 125,
+   "spans": [
+    [
+     "302",
+     "303",
+     "304"
+    ],
+    [
+     "305"
+    ],
+    [],
+    [
+     "306",
+     "307"
+    ]
+   ],
+   "why": "RU 122 speech ends at 304; prince's 'Нет!' (RU 124) has no English; 'Ходит! В зале' is 306-307"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "4.XI",
+   "ru_index": 25,
+   "kind": "compressed",
+   "ru": "Иной раз с парадного хода зайдет, и не увидишь",
+   "en": "Yes, he was.",
+   "note": "second sentence of porter's reply dropped"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 30,
+   "kind": "compressed",
+   "ru": "вдовы учительши, семейной и почтенной дамы... три недели назад",
+   "en": "a respectable widow, who had well-furnished rooms to let",
+   "note": "details of the widow and the timing trimmed"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 31,
+   "kind": "compressed",
+   "ru": "тощая, желтая тетка... бабушка в очках; в Семеновский полк",
+   "en": "The whole family, of all ages... a German lady",
+   "note": "aunt and grandmother omitted; Semenovsky regiment district not named"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 38,
+   "kind": "compressed",
+   "ru": "Странное ощущение овладело им... мучительно стремившееся осуществиться в какую-то мысль",
+   "en": "crossed the dark passage (which filled him with horrible impressions",
+   "note": "long passage on the strange sensation and dizzy departure shortened to a parenthesis; Liteinaya not named"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 41,
+   "kind": "compressed",
+   "ru": "в дураки, в преферанс, в мельники, в вист, в свои козыри",
+   "en": "either at “preference” or “little fool,” or “whist”",
+   "note": "list of card games shortened; description of the rooms omitted"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 43,
+   "kind": "compressed",
+   "ru": "может, Лебедев и знает что-нибудь... Рогожин к Ипполиту ездил",
+   "en": "of Vera Lebedeff, and of her father; of Hippolyte",
+   "note": "thoughts about Lebedev knowing something and Rogojin visiting Hippolyte lost"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 45,
+   "kind": "compressed",
+   "ru": "почему даже быть того не может, чтоб они наконец не сошлись?",
+   "en": "he could not have explained why",
+   "note": "prince's self-questioning cut"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 55,
+   "kind": "mistranslated",
+   "ru": "шагов пятьсот",
+   "en": "half a mile",
+   "note": "about 500 paces is much less than half a mile"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 68,
+   "kind": "mistranslated",
+   "ru": "с Пафнутьевной разговариваешь",
+   "en": "talking to the servant opposite",
+   "note": "Pafnutievna is the mother's servant; name lost and she is placed opposite"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 107,
+   "kind": "compressed",
+   "ru": "Потому, брат, дух... Это как там… в Москве?",
+   "en": "as they did at Moscow—you remember?",
+   "note": "prince's question merged into Rogojin's speech; RU 108 has no separate English"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 121,
+   "kind": "mistranslated",
+   "ru": "на полтора… али даже на два вершка; Он у меня всё в книге заложен лежал",
+   "en": "only went in a couple of inches; It has been inside the book ever since",
+   "note": "vershok is 4.4 cm so about 3 inches; 'always kept in a book' becomes 'ever since'"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 124,
+   "kind": "omitted",
+   "ru": "— Нет! — ... выговорил князь",
+   "en": "(nothing)",
+   "note": "prince's reply 'Нет!' left out"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 138,
+   "kind": "omitted",
+   "ru": "Еще кадет… кадет… кадет подскочил…",
+   "en": "Didn’t she whip him smartly, eh?",
+   "note": "the cadet who jumped forward is dropped"
+  },
+  {
+   "chapter": "4.XII",
+   "ru_index": 0,
+   "kind": "added",
+   "ru": "(heading)",
+   "en": "(nothing)",
+   "note": "Russian heading '§ Заключение' not translated"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 3,
+   "kind": "mistranslated",
+   "ru": "уроки, вынесенные семейством, страшно на него подействовали",
+   "en": "had given Adelaida much to think about",
+   "note": "'на него' is Prince Shch., Martin makes it Adelaida"
+  },
+  {
+   "chapter": "4.XII",
+   "ru_index": 3,
+   "kind": "added",
+   "ru": "в последнее время",
+   "en": "during the last six or seven months... as friend and confidant",
+   "note": "Martin adds a time span and 'confidant'"
+  },
+  {
+   "chapter": "4.XII",
+   "ru_index": 4,
+   "kind": "omitted",
+   "ru": "17-го января. 1869.",
+   "en": "(nothing)",
+   "note": "date line at end of the novel not translated"
+  },
+  {
+   "chapter": "4.XI",
+   "ru_index": 101,
+   "kind": "other",
+   "ru": "Дарье Алексеевне",
+   "en": "Dana Alexeyevna",
+   "note": "name garbled (later Daria Alexeyevna)"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.XI",
+   "ru_index": 9,
+   "old": "хороша знакомы",
+   "new": "хорошо знакомы"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "4.XI",
+   "sentence": 183,
+   "old": "anothers faces",
+   "new": "another’s faces"
+  },
+  {
+   "chapter": "4.XI",
+   "sentence": 101,
+   "old": "Dana Alexeyevna",
+   "new": "Daria Alexeyevna"
+  }
+ ],
+ "summary": "Chapter 4.XI was aligned correctly until RU 37 (no English assigned), then the English ran one paragraph late through RU 46 and needed a block realign with one split (sentence 81); smaller shifts at RU 93-96 and 122-125. Chapter 4.XII is aligned well. Martin is faithful in the dialogue and the bedroom scene, but compresses the search-through-Petersburg narration (RU 30-45) and the Epanchin epilogue, drops a few phrases, and has small errors (Pafnutievna, vershok, Dana/Daria)."
+}

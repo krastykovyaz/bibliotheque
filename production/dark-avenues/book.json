@@ -1,0 +1,4164 @@
+{
+ "slug": "dark-avenues",
+ "prefix": "Dark_Avenues",
+ "lang": "en",
+ "title": "Dark Avenues",
+ "author": "Ivan Bunin",
+ "author_ru": "Иван Бунин",
+ "year": 1953,
+ "title_original": "Тёмные аллеи",
+ "publication_note": "written in 1937-1949 and published as a book in Paris in 1946 and, in the author's final form with forty stories, in New York in 1953 (Chekhov Publishing House)",
+ "source_note": "Russian text of the final cycle in its author's order (the 1953 edition: forty stories in three parts), from the Collected Works in six volumes (Moscow, 1987) as posted on traumlibrary.ru, compared word by word with az.lib.ru (the three stories «Гость», «Барышня Клара», «Железная Шерсть» are not in that copy of the cycle; the last two were compared with az.lib.ru and libcat.ru); plain scan errors were not found in the main copy, the author's spelling and the dates under the stories were left as printed. The English translation was made for this edition from the Russian, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII",
+  "XXIV",
+  "XXV",
+  "XXVI",
+  "XXVII",
+  "XXVIII",
+  "XXIX",
+  "XXX",
+  "XXXI",
+  "XXXII",
+  "XXXIII",
+  "XXXIV",
+  "XXXV",
+  "XXXVI",
+  "XXXVII",
+  "XXXVIII",
+  "XXXIX",
+  "XL"
+ ],
+ "names": {
+  "I": "Dark Avenues",
+  "II": "The Caucasus",
+  "III": "Ballad",
+  "IV": "Styopa",
+  "V": "Muza",
+  "VI": "A Late Hour",
+  "VII": "Rusya",
+  "VIII": "The Beauty",
+  "IX": "The Simpleton",
+  "X": "Antigone",
+  "XI": "Smaragd",
+  "XII": "The Guest",
+  "XIII": "Wolves",
+  "XIV": "Visiting Cards",
+  "XV": "Zoyka and Valeria",
+  "XVI": "Tanya",
+  "XVII": "In Paris",
+  "XVIII": "Galya Ganskaya",
+  "XIX": "Heinrich",
+  "XX": "Natalie",
+  "XXI": "In a Familiar Street",
+  "XXII": "The River Tavern",
+  "XXIII": "The Godmother",
+  "XXIV": "The Beginning",
+  "XXV": "“Dubki”",
+  "XXVI": "Miss Clara",
+  "XXVII": "“Madrid”",
+  "XXVIII": "The Second Coffeepot",
+  "XXIX": "Iron Wool",
+  "XXX": "Cold Autumn",
+  "XXXI": "The Steamer “Saratov”",
+  "XXXII": "The Raven",
+  "XXXIII": "Camargue",
+  "XXXIV": "A Hundred Rupees",
+  "XXXV": "Revenge",
+  "XXXVI": "The Swing",
+  "XXXVII": "Clean Monday",
+  "XXXVIII": "The Chapel",
+  "XXXIX": "In Judea, in Spring",
+  "XL": "A Night’s Lodging"
+ },
+ "art": {
+  "I": "01a_tula_road_inn",
+  "II": "02a_rooms_near_arbat",
+  "III": "03a_christmas_house",
+  "IV": "04a_storm_on_the_highway",
+  "V": "05a_painters_studio",
+  "VI": "06a_late_traveller",
+  "VII": "07a_night_station",
+  "VIII": "08a_boy_on_the_floor",
+  "IX": "09a_dark_kitchen",
+  "X": "10a_second_class_carriage",
+  "XI": "11a_window_and_moon",
+  "XII": "12a_flat_door",
+  "XIII": "13a_cart_in_the_dark",
+  "XIV": "14a_volga_in_autumn",
+  "XV": "15a_moscow_flat_door",
+  "XVI": "16a_kazakova_manor",
+  "XVII": "17a_man_in_the_metro",
+  "XVIII": "18a_paris_cafe_terrace",
+  "XIX": "19a_tverskaya_frost",
+  "XX": "20a_student_cap_summer",
+  "XXI": "21a_paris_boulevard_night",
+  "XXII": "22a_prague_restaurant_window",
+  "XXIII": "23a_pine_dachas_lake",
+  "XXIV": "24a_train_velvet_compartment",
+  "XXV": "25a_dubki_oaks_hut",
+  "XXVI": "26a_palkin_restaurant_evening",
+  "XXVII": "27a_tverskoy_boulevard_moonlight",
+  "XXVIII": "28a_studio_znamenka",
+  "XXIX": "29a_northern_forest",
+  "XXX": "30a_summer_estate",
+  "XXXI": "31a_spring_dusk_room",
+  "XXXII": "32a_charity_kiosk",
+  "XXXIII": "33a_train_gypsy",
+  "XXXIV": "34a_courtyard_chair",
+  "XXXV": "35a_cannes_pension",
+  "XXXVI": "36a_summer_drawing_room",
+  "XXXVII": "37a_moscow_winter_dusk",
+  "XXXVIII": "38a_abandoned_chapel",
+  "XXXIX": "39a_judean_spring",
+  "XL": "40a_moonlit_pass"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 55,
+   "art": "01e_road_at_sunset",
+   "caption": "A tarantass on the muddy highway toward evening"
+  },
+  {
+   "part": "III",
+   "after": 28,
+   "art": "03d_candles_in_the_hall",
+   "caption": "An icon corner"
+  },
+  {
+   "part": "IV",
+   "after": 11,
+   "art": "04c_lamp_in_the_dark_hut",
+   "caption": "A dim peasant hut interior at dusk"
+  },
+  {
+   "part": "V",
+   "after": 20,
+   "art": "05c_tea_and_apples",
+   "caption": "A small table in a dim furnished room"
+  },
+  {
+   "part": "VI",
+   "after": 9,
+   "art": "06e_garden_bench_apple_trees",
+   "caption": "A bench under old apple trees in a moonlit garden"
+  },
+  {
+   "part": "VII",
+   "after": 48,
+   "art": "07d_boat_among_lilies",
+   "caption": "A flat-bottomed boat gliding through reeds and white water lilies on a bright humid summer day"
+  },
+  {
+   "part": "VII",
+   "after": 90,
+   "art": "07f_old_magazines",
+   "caption": "A shabby drawing-room in the afternoon"
+  },
+  {
+   "part": "X",
+   "after": 25,
+   "art": "10f_library_in_the_rain",
+   "caption": "A cosy library smelling of cigar smoke"
+  },
+  {
+   "part": "XIV",
+   "after": 48,
+   "art": "14f_cabin_half_light",
+   "caption": "A small first-class cabin in half-light"
+  },
+  {
+   "part": "XV",
+   "after": 19,
+   "art": "15g_station_in_sun_rain",
+   "caption": "A little country railway station in a pine forest"
+  },
+  {
+   "part": "XV",
+   "after": 49,
+   "art": "15k_swing_at_dusk",
+   "caption": "A warm summer dusk in a dacha yard: linden trees in bloom behind a lit kitchen window"
+  },
+  {
+   "part": "XVI",
+   "after": 47,
+   "art": "16i_gig_in_the_fog",
+   "caption": "A light gig drawn by a tall old black mare on a rutted village road in thick blue-grey fog"
+  },
+  {
+   "part": "XVI",
+   "after": 65,
+   "art": "16n_moscow_in_snow",
+   "caption": "A snowy Moscow evening in the mind: a cab"
+  },
+  {
+   "part": "XVI",
+   "after": 123,
+   "art": "16t_dark_room_after_candle",
+   "caption": "A dark room after the candle is out"
+  },
+  {
+   "part": "XVII",
+   "after": 94,
+   "art": "17e_hands_in_the_cinema",
+   "caption": "Two figures seen from behind on the cinema balcony"
+  },
+  {
+   "part": "XVIII",
+   "after": 19,
+   "art": "18e_bessarabian_autumn",
+   "caption": "An Odessa street in golden autumn light"
+  },
+  {
+   "part": "XIX",
+   "after": 60,
+   "art": "19g_night_in_the_compartment",
+   "caption": "A dark swaying sleeping compartment"
+  },
+  {
+   "part": "XIX",
+   "after": 89,
+   "art": "19l_nice_balcony_at_dusk",
+   "caption": "A man in evening dress alone on a hotel balcony at blue dusk above the promenade"
+  },
+  {
+   "part": "XX",
+   "after": 35,
+   "art": "20e_candle_on_the_threshold",
+   "caption": "The doorway of a guest room at night: a girl in a dressing-gown"
+  },
+  {
+   "part": "XX",
+   "after": 46,
+   "art": "20i_balcony_in_the_sun",
+   "caption": "A stone balcony in full summer sun"
+  },
+  {
+   "part": "XX",
+   "after": 72,
+   "art": "20l_storm_cloud_balcony",
+   "caption": "The balcony of a country house as a summer thundercloud rises behind the garden: the air dimming"
+  },
+  {
+   "part": "XX",
+   "after": 144,
+   "art": "20p_highway_at_sunset",
+   "caption": "A bare steppe upland at sunset: an empty high road"
+  },
+  {
+   "part": "XX",
+   "after": 188,
+   "art": "20t_blizzard_voronezh",
+   "caption": "A snowstorm at night in Voronezh: a cab sleigh carrying a young man in a student greatcoat from the station"
+  },
+  {
+   "part": "XX",
+   "after": 201,
+   "art": "20y_lamp_on_the_porch",
+   "caption": "A porch in a mild evening after rain: a young woman in a green tussore dress holds out both hands"
+  },
+  {
+   "part": "XXII",
+   "after": 13,
+   "art": "22d_tavern_balalaikas_accordion",
+   "caption": "A noisy wooden tavern on piles over the Volga at midnight"
+  },
+  {
+   "part": "XXV",
+   "after": 13,
+   "art": "25c_lavr_enters_snow",
+   "caption": "A huge shaggy peasant in a sheepskin and cap white"
+  },
+  {
+   "part": "XXVII",
+   "after": 66,
+   "art": "27d_frosted_window_tverskaya",
+   "caption": "A double-glazed window frosted over at the bottom"
+  },
+  {
+   "part": "XXXII",
+   "after": 9,
+   "art": "32e_fire_brigade_window",
+   "caption": "A window thrown open on a wet boulevard: a fire brigade racing past on long wagons"
+  },
+  {
+   "part": "XXXV",
+   "after": 68,
+   "art": "35e_red_cliffs_shade",
+   "caption": "The green cove from the shade of the red cliffs: sunlit water"
+  },
+  {
+   "part": "XXXVII",
+   "after": 32,
+   "art": "37f_gypsies_in_the_private_room",
+   "caption": "A private room in a restaurant outside the city"
+  },
+  {
+   "part": "XXXVII",
+   "after": 60,
+   "art": "37j_egorovs_tavern",
+   "caption": "The upper room of a Moscow tavern"
+  },
+  {
+   "part": "XXXVII",
+   "after": 89,
+   "art": "37l_art_theatre_kapustnik",
+   "caption": "A crowded theatre supper-cabaret hall"
+  },
+  {
+   "part": "XXXIX",
+   "after": 4,
+   "art": "39d_girl_with_the_water_tin",
+   "caption": "A young Bedouin woman in a long indigo shift walking past a black tent"
+  },
+  {
+   "part": "XL",
+   "after": 31,
+   "art": "40g_three_beds_and_firefly",
+   "caption": "A bare upper room"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01a_tula_road_inn"
+  },
+  {
+   "id": 21,
+   "art": "01c_the_innkeeper"
+  },
+  {
+   "id": 74,
+   "art": "01e_road_at_sunset"
+  },
+  {
+   "id": 85,
+   "art": "02a_rooms_near_arbat"
+  },
+  {
+   "id": 92,
+   "art": "02b_moscow_station_rain"
+  },
+  {
+   "id": 94,
+   "art": "02c_compartment_night"
+  },
+  {
+   "id": 107,
+   "art": "02e_sunset_clouds"
+  },
+  {
+   "id": 112,
+   "art": "03a_christmas_house"
+  },
+  {
+   "id": 123,
+   "art": "03b_masha_on_the_chest"
+  },
+  {
+   "id": 154,
+   "art": "03d_candles_in_the_hall"
+  },
+  {
+   "id": 176,
+   "art": "03e_old_prince_at_krutye_gory"
+  },
+  {
+   "id": 191,
+   "art": "04a_storm_on_the_highway"
+  },
+  {
+   "id": 194,
+   "art": "04b_pronin_inn_yard"
+  },
+  {
+   "id": 205,
+   "art": "04c_lamp_in_the_dark_hut"
+  },
+  {
+   "id": 237,
+   "art": "04e_sunrise_farewell"
+  },
+  {
+   "id": 249,
+   "art": "05a_painters_studio"
+  },
+  {
+   "id": 253,
+   "art": "05b_girl_at_the_door"
+  },
+  {
+   "id": 275,
+   "art": "05c_tea_and_apples"
+  },
+  {
+   "id": 291,
+   "art": "05e_winter_in_the_country"
+  },
+  {
+   "id": 327,
+   "art": "06a_late_traveller"
+  },
+  {
+   "id": 331,
+   "art": "06c_sleeping_town_gardens"
+  },
+  {
+   "id": 334,
+   "art": "06d_sitting_on_a_post"
+  },
+  {
+   "id": 336,
+   "art": "06e_garden_bench_apple_trees"
+  },
+  {
+   "id": 344,
+   "art": "06g_the_cemetery_grave"
+  },
+  {
+   "id": 345,
+   "art": "07a_night_station"
+  },
+  {
+   "id": 384,
+   "art": "07b_sleeping_compartment"
+  },
+  {
+   "id": 399,
+   "art": "07d_boat_among_lilies"
+  },
+  {
+   "id": 424,
+   "art": "07e_night_boat_by_forest"
+  },
+  {
+   "id": 447,
+   "art": "07f_old_magazines"
+  },
+  {
+   "id": 461,
+   "art": "07h_dining_car"
+  },
+  {
+   "id": 470,
+   "art": "08a_boy_on_the_floor"
+  },
+  {
+   "id": 475,
+   "art": "09a_dark_kitchen"
+  },
+  {
+   "id": 478,
+   "art": "09b_the_road_beggars"
+  },
+  {
+   "id": 481,
+   "art": "10a_second_class_carriage"
+  },
+  {
+   "id": 492,
+   "art": "10c_general_study"
+  },
+  {
+   "id": 505,
+   "art": "10e_night_door"
+  },
+  {
+   "id": 514,
+   "art": "10f_library_in_the_rain"
+  },
+  {
+   "id": 551,
+   "art": "10g_morning_in_her_bed"
+  },
+  {
+   "id": 573,
+   "art": "10h_troika_departure"
+  },
+  {
+   "id": 574,
+   "art": "11a_window_and_moon"
+  },
+  {
+   "id": 598,
+   "art": "12a_flat_door"
+  },
+  {
+   "id": 626,
+   "art": "12b_kitchen_by_the_stove"
+  },
+  {
+   "id": 636,
+   "art": "13a_cart_in_the_dark"
+  },
+  {
+   "id": 644,
+   "art": "13b_fire_and_wolves"
+  },
+  {
+   "id": 652,
+   "art": "14a_volga_in_autumn"
+  },
+  {
+   "id": 676,
+   "art": "14c_dining_saloon"
+  },
+  {
+   "id": 704,
+   "art": "14e_back_at_the_table"
+  },
+  {
+   "id": 713,
+   "art": "14f_cabin_half_light"
+  },
+  {
+   "id": 720,
+   "art": "14g_landing_at_dusk"
+  },
+  {
+   "id": 721,
+   "art": "15a_moscow_flat_door"
+  },
+  {
+   "id": 724,
+   "art": "15c_tea_table_blush"
+  },
+  {
+   "id": 739,
+   "art": "15e_kursk_station_cart"
+  },
+  {
+   "id": 747,
+   "art": "15g_station_in_sun_rain"
+  },
+  {
+   "id": 749,
+   "art": "15h_dacha_yard_croquet"
+  },
+  {
+   "id": 750,
+   "art": "15i_cherries_on_balcony"
+  },
+  {
+   "id": 786,
+   "art": "15k_swing_at_dusk"
+  },
+  {
+   "id": 791,
+   "art": "15l_starry_yard_night"
+  },
+  {
+   "id": 799,
+   "art": "15m_fir_avenue_night"
+  },
+  {
+   "id": 814,
+   "art": "16a_kazakova_manor"
+  },
+  {
+   "id": 823,
+   "art": "16c_candle_on_the_wall"
+  },
+  {
+   "id": 835,
+   "art": "16f_tarantass_step"
+  },
+  {
+   "id": 840,
+   "art": "16g_samovar_on_porch"
+  },
+  {
+   "id": 869,
+   "art": "16i_gig_in_the_fog"
+  },
+  {
+   "id": 875,
+   "art": "16k_fog_road_at_night"
+  },
+  {
+   "id": 884,
+   "art": "16m_first_snow_village"
+  },
+  {
+   "id": 890,
+   "art": "16n_moscow_in_snow"
+  },
+  {
+   "id": 896,
+   "art": "16o_house_in_the_blizzard"
+  },
+  {
+   "id": 927,
+   "art": "16r_study_by_day_snow"
+  },
+  {
+   "id": 951,
+   "art": "16t_dark_room_after_candle"
+  },
+  {
+   "id": 981,
+   "art": "16v_girl_waiting_on_the_chest"
+  },
+  {
+   "id": 990,
+   "art": "16x_february_night_dogs"
+  },
+  {
+   "id": 1022,
+   "art": "16y_two_on_the_ottoman"
+  },
+  {
+   "id": 1037,
+   "art": "17a_man_in_the_metro"
+  },
+  {
+   "id": 1066,
+   "art": "17c_the_restaurant_second_evening"
+  },
+  {
+   "id": 1117,
+   "art": "17d_etoile_in_the_rain"
+  },
+  {
+   "id": 1146,
+   "art": "17e_hands_in_the_cinema"
+  },
+  {
+   "id": 1165,
+   "art": "17g_the_flat_at_night"
+  },
+  {
+   "id": 1181,
+   "art": "17h_the_grey_coat"
+  },
+  {
+   "id": 1184,
+   "art": "18a_paris_cafe_terrace"
+  },
+  {
+   "id": 1196,
+   "art": "18c_starlings_on_deribasovskaya"
+  },
+  {
+   "id": 1203,
+   "art": "18d_cliff_above_the_black_sea"
+  },
+  {
+   "id": 1215,
+   "art": "18e_bessarabian_autumn"
+  },
+  {
+   "id": 1239,
+   "art": "18g_the_slammed_door"
+  },
+  {
+   "id": 1244,
+   "art": "19a_tverskaya_frost"
+  },
+  {
+   "id": 1274,
+   "art": "19c_brest_station_li"
+  },
+  {
+   "id": 1289,
+   "art": "19e_snow_forest_night"
+  },
+  {
+   "id": 1308,
+   "art": "19f_gypsy_at_the_strelna"
+  },
+  {
+   "id": 1318,
+   "art": "19g_night_in_the_compartment"
+  },
+  {
+   "id": 1335,
+   "art": "19i_warsaw_wet_evening"
+  },
+  {
+   "id": 1353,
+   "art": "19k_vienna_to_the_semmering"
+  },
+  {
+   "id": 1354,
+   "art": "19l_nice_balcony_at_dusk"
+  },
+  {
+   "id": 1361,
+   "art": "19m_nice_night_streets"
+  },
+  {
+   "id": 1367,
+   "art": "19n_dusk_over_the_sea_and_the_paper"
+  },
+  {
+   "id": 1369,
+   "art": "20a_student_cap_summer"
+  },
+  {
+   "id": 1386,
+   "art": "20c_supper_by_the_lamp"
+  },
+  {
+   "id": 1403,
+   "art": "20d_night_at_the_open_window"
+  },
+  {
+   "id": 1417,
+   "art": "20e_candle_on_the_threshold"
+  },
+  {
+   "id": 1422,
+   "art": "20g_the_uhlans_study"
+  },
+  {
+   "id": 1429,
+   "art": "20h_breakfast_and_daydream"
+  },
+  {
+   "id": 1430,
+   "art": "20i_balcony_in_the_sun"
+  },
+  {
+   "id": 1440,
+   "art": "20j_shuttered_afternoon"
+  },
+  {
+   "id": 1444,
+   "art": "20k_summer_routine"
+  },
+  {
+   "id": 1458,
+   "art": "20l_storm_cloud_balcony"
+  },
+  {
+   "id": 1512,
+   "art": "20n_green_dress_on_the_balcony"
+  },
+  {
+   "id": 1544,
+   "art": "20p_highway_at_sunset"
+  },
+  {
+   "id": 1567,
+   "art": "20q_moon_and_clouds"
+  },
+  {
+   "id": 1585,
+   "art": "20s_green_lightning"
+  },
+  {
+   "id": 1597,
+   "art": "20t_blizzard_voronezh"
+  },
+  {
+   "id": 1601,
+   "art": "20v_the_telegram"
+  },
+  {
+   "id": 1609,
+   "art": "20x_gasha_and_the_child"
+  },
+  {
+   "id": 1615,
+   "art": "20y_lamp_on_the_porch"
+  },
+  {
+   "id": 1630,
+   "art": "20z_the_dining_room_talk"
+  },
+  {
+   "id": 1660,
+   "art": "20aa_the_rotunda_at_night"
+  },
+  {
+   "id": 1672,
+   "art": "21a_paris_boulevard_night"
+  },
+  {
+   "id": 1681,
+   "art": "22a_prague_restaurant_window"
+  },
+  {
+   "id": 1693,
+   "art": "22b_girl_in_empty_church"
+  },
+  {
+   "id": 1697,
+   "art": "22c_volga_night_from_tavern"
+  },
+  {
+   "id": 1706,
+   "art": "22d_tavern_balalaikas_accordion"
+  },
+  {
+   "id": 1712,
+   "art": "22e_arbat_spring_night"
+  },
+  {
+   "id": 1716,
+   "art": "23a_pine_dachas_lake"
+  },
+  {
+   "id": 1754,
+   "art": "23c_night_corridor_dawn"
+  },
+  {
+   "id": 1773,
+   "art": "24a_train_velvet_compartment"
+  },
+  {
+   "id": 1782,
+   "art": "24b_troika_pine_road_snow"
+  },
+  {
+   "id": 1784,
+   "art": "25a_dubki_oaks_hut"
+  },
+  {
+   "id": 1787,
+   "art": "25b_hut_lit_by_splinter"
+  },
+  {
+   "id": 1799,
+   "art": "25c_lavr_enters_snow"
+  },
+  {
+   "id": 1809,
+   "art": "25d_morning_rider_in_snow"
+  },
+  {
+   "id": 1814,
+   "art": "26a_palkin_restaurant_evening"
+  },
+  {
+   "id": 1836,
+   "art": "26c_sleigh_to_ligovka"
+  },
+  {
+   "id": 1850,
+   "art": "26e_night_express_snow"
+  },
+  {
+   "id": 1851,
+   "art": "27a_tverskoy_boulevard_moonlight"
+  },
+  {
+   "id": 1886,
+   "art": "27b_madrid_hall_keys"
+  },
+  {
+   "id": 1919,
+   "art": "27d_frosted_window_tverskaya"
+  },
+  {
+   "id": 1956,
+   "art": "27f_dark_bed_street_light"
+  },
+  {
+   "id": 1977,
+   "art": "28a_studio_znamenka"
+  },
+  {
+   "id": 1993,
+   "art": "28b_cabmen_tavern"
+  },
+  {
+   "id": 2000,
+   "art": "29a_northern_forest"
+  },
+  {
+   "id": 2002,
+   "art": "29c_bedchamber_icons"
+  },
+  {
+   "id": 2003,
+   "art": "30a_summer_estate"
+  },
+  {
+   "id": 2015,
+   "art": "30b_dining_room_lamp"
+  },
+  {
+   "id": 2041,
+   "art": "30d_departure_morning"
+  },
+  {
+   "id": 2043,
+   "art": "30f_nice_window"
+  },
+  {
+   "id": 2044,
+   "art": "31a_spring_dusk_room"
+  },
+  {
+   "id": 2053,
+   "art": "31b_boudoir"
+  },
+  {
+   "id": 2079,
+   "art": "31c_amber_holder"
+  },
+  {
+   "id": 2122,
+   "art": "31e_steamer_deck"
+  },
+  {
+   "id": 2123,
+   "art": "32a_charity_kiosk"
+  },
+  {
+   "id": 2125,
+   "art": "32b_cold_dining_room"
+  },
+  {
+   "id": 2126,
+   "art": "32c_samovar_evening"
+  },
+  {
+   "id": 2139,
+   "art": "32e_fire_brigade_window"
+  },
+  {
+   "id": 2140,
+   "art": "32f_lilya_drawings"
+  },
+  {
+   "id": 2149,
+   "art": "32h_mariinsky_box"
+  },
+  {
+   "id": 2150,
+   "art": "33a_train_gypsy"
+  },
+  {
+   "id": 2155,
+   "art": "34a_courtyard_chair"
+  },
+  {
+   "id": 2159,
+   "art": "35a_cannes_pension"
+  },
+  {
+   "id": 2179,
+   "art": "35c_red_cove"
+  },
+  {
+   "id": 2214,
+   "art": "35d_casino_roulette"
+  },
+  {
+   "id": 2240,
+   "art": "35e_red_cliffs_shade"
+  },
+  {
+   "id": 2245,
+   "art": "35f_casino_tearoom"
+  },
+  {
+   "id": 2261,
+   "art": "35g_late_cove"
+  },
+  {
+   "id": 2272,
+   "art": "36a_summer_drawing_room"
+  },
+  {
+   "id": 2306,
+   "art": "37a_moscow_winter_dusk"
+  },
+  {
+   "id": 2308,
+   "art": "37c_the_handsome_couple"
+  },
+  {
+   "id": 2319,
+   "art": "37d_kettle_and_the_window"
+  },
+  {
+   "id": 2345,
+   "art": "37f_gypsies_in_the_private_room"
+  },
+  {
+   "id": 2367,
+   "art": "37h_novodevichy_dusk"
+  },
+  {
+   "id": 2385,
+   "art": "37j_egorovs_tavern"
+  },
+  {
+   "id": 2401,
+   "art": "37r_chronicle_by_lamplight"
+  },
+  {
+   "id": 2421,
+   "art": "37l_art_theatre_kapustnik"
+  },
+  {
+   "id": 2437,
+   "art": "37n_night_flat_door_ajar"
+  },
+  {
+   "id": 2451,
+   "art": "37q_convent_procession"
+  },
+  {
+   "id": 2456,
+   "art": "38a_abandoned_chapel"
+  },
+  {
+   "id": 2460,
+   "art": "39a_judean_spring"
+  },
+  {
+   "id": 2465,
+   "art": "39c_sheikhs_tent"
+  },
+  {
+   "id": 2467,
+   "art": "39d_girl_with_the_water_tin"
+  },
+  {
+   "id": 2483,
+   "art": "39f_shot_on_the_stony_road"
+  },
+  {
+   "id": 2484,
+   "art": "40a_moonlit_pass"
+  },
+  {
+   "id": 2494,
+   "art": "40c_smoky_kitchen"
+  },
+  {
+   "id": 2497,
+   "art": "40d_fireflies_in_the_passage"
+  },
+  {
+   "id": 2515,
+   "art": "40f_upstairs_window_moon"
+  },
+  {
+   "id": 2529,
+   "art": "40g_three_beds_and_firefly"
+  },
+  {
+   "id": 2539,
+   "art": "40h_girl_and_dog_on_the_threshold"
+  },
+  {
+   "id": 2557,
+   "art": "40i_moonlit_room_and_revolver"
+  }
+ ],
+ "art_alt": {
+  "01a_tula_road_inn": "A long peasant house on a wide Tula highway in cold autumn rain, a mud-spattered tarantass with a half-raised hood and a troika standing before the porch, black ruts filled with water",
+  "01c_the_innkeeper": "A dark-haired woman in a red blouse and black skirt standing in the doorway of the room, seen half from behind, the officer in his uniform by the table",
+  "01e_road_at_sunset": "A tarantass on the muddy highway toward evening, pale sun breaking through low clouds over empty brown fields, the coachman’s back and the three horses trotting",
+  "02a_rooms_near_arbat": "A small furnished room in a side street off the Arbat, rain on the window, a lady’s umbrella thrown on a chair and a veil lying on the table",
+  "02b_moscow_station_rain": "A Moscow railway station on a dark rainy evening, wet black platform under yellow lamps, umbrellas and porters with luggage, a lit carriage window with the blind drawn",
+  "02c_compartment_night": "A small first-class compartment at night, a lady in a hat sitting on the sofa, a bottle of mineral water and a glass on the folding table, the lamp turned low",
+  "02e_sunset_clouds": "A small window above a dark cypress slope, the sea violet below and towering sunset clouds blazing over it, a woman’s shape on a couch with a gauze scarf over her face",
+  "03a_christmas_house": "A low country manor at Christmas with all doors thrown open one after another, the oak floors covered with clean blankets, wax candles and icon-lamps glowing in the corners",
+  "03b_masha_on_the_chest": "A small grey-haired old woman in woollen stockings sitting on a black chest in a dark entry hall, hands crossed on her breast, golden candlelight from the rooms beyond",
+  "03d_candles_in_the_hall": "An icon corner with burning candles in silver sockets, a small old woman standing on a chair to relight a fallen candle, frosted windows black with night",
+  "03e_old_prince_at_krutye_gory": "A bare hilltop manor of three storeys above a river, a stern handsome elderly prince at a lit window of the house, a troika of horses waiting in the snowy yard at night",
+  "04a_storm_on_the_highway": "A young merchant in a belted coat driving a racing gig on a highway in a thunderstorm, a brown pointer running beside the wheel, ruby lightning branching across a wall of black cloud",
+  "04b_pronin_inn_yard": "A lonely wayside inn with a rusty iron roof and a wooden porch at dusk after rain, black storm clouds with red lightning behind a low line of forest, a muddy mad-eyed dog on the steps",
+  "04c_lamp_in_the_dark_hut": "A dim peasant hut interior at dusk, a small tin lamp over a table, a slight girl in a yellow cotton dress on tiptoe reaching up, the tall figure of a man behind her, flicker of distant lightning in the window",
+  "04e_sunrise_farewell": "A low sun just risen behind a hut window, a man in cap and long jacket seen from behind against the blazing light, a girl kneeling on the sleeping-bench with her hands pressed together",
+  "05a_painters_studio": "A cluttered artist’s studio in Moscow with a long-haired stout painter in a velvet jacket and grey gaiters, a pipe, a half-finished canvas on an easel, dusty props, a snowy window",
+  "05b_girl_at_the_door": "A tall girl in a grey coat and grey hat standing on the threshold of a small furnished room, drops of rain and snow on her face, a young man holding the door",
+  "05c_tea_and_apples": "A small table in a dim furnished room with a samovar, glasses, and a paper bag of rennet apples, a girl’s grey hat on the divan, a lamp just lit",
+  "05e_winter_in_the_country": "A snowbound Tambov manor in the evening, a samovar on the dining table, a red-haired meek gentleman at the piano playing four hands with a young woman seen from behind, a lamp, frosted windows",
+  "06a_late_traveller": "A lone elderly man in an overcoat standing at the dark edge of a sleeping town, a long road and river behind him, a full July moon high above",
+  "06c_sleeping_town_gardens": "A sleeping provincial town at night, wide empty streets half in black shadow and half in moonlight, white house walls, garden trees, a large moon through branches, lace-like shadows on the pavement",
+  "06d_sitting_on_a_post": "An old man seated on a hitching post beside a locked merchant’s house with heavy gates, moonlight on the dusty street, the empty Old Street receding behind him",
+  "06e_garden_bench_apple_trees": "A bench under old apple trees in a moonlit garden, a young couple seen from behind sitting close, a low green star above a neighbouring garden, a house roof gleaming like fish scales",
+  "06g_the_cemetery_grave": "A long avenue of old elms, limes and birches in a moonlit cemetery with scattered crosses, and at the end beside the back wall a lone narrow stone slab in dry grass, a low green star shining over the wall",
+  "07a_night_station": "A small dark railway station at dusk, an express train standing at the second track, a lowered carriage window, a conductor with a red lantern, and a long pale summer afterglow over black wooded fields",
+  "07b_sleeping_compartment": "A sleeper compartment at night, a small blue-violet lamp over the door glowing in the dark, white bed linen, a man lying awake with a cigarette",
+  "07d_boat_among_lilies": "A flat-bottomed boat gliding through reeds and white water lilies on a bright humid summer day, bright clouds reflected in the shallow water, a girl in a yellow sarafan in the stern",
+  "07e_night_boat_by_forest": "A boat resting at the edge of a dark forest on a still lake at night, a pale greenish glow on the horizon, glow-worms in the woods, dragonflies and mist, a plaid thrown over the stern",
+  "07f_old_magazines": "A shabby drawing-room in the afternoon, two young heads bent close over an old illustrated magazine on a sofa, a door standing open in the background and a dark figure in a worn robe appearing in it",
+  "07h_dining_car": "A dining car in bright sunlight beyond Kursk, a table with a coffee cup and a small glass of cognac, a woman looking out of the sunlit window",
+  "08a_boy_on_the_floor": "A small provincial drawing-room with blue velvet furniture, a palm in a tub, and a thin mattress rolled in the corner where a small boy sits alone with a slate",
+  "09a_dark_kitchen": "A hot village kitchen at night, a great whitewashed stove, plank bunks in the dark, a single window with moonlight and a shadow of a young man in the doorway",
+  "09b_the_road_beggars": "A dusty summer village road, a barefoot woman with a rough sack and a tall staff, a small boy trudging behind her in huge worn-out shoes, wooden izbas on either side",
+  "10a_second_class_carriage": "A student in a white cap and white tunic reading in a second-class railway carriage on a bright June day, telegraph poles with white porcelain insulators rising and falling in the window",
+  "10c_general_study": "A vast study with an enormous desk, a divan covered with Turkestan fabrics, oriental weapons crossed on a rug on the wall, inlaid smoking tables, and a framed photograph on the mantelpiece",
+  "10e_night_door": "A guest bedroom at night with an open window onto a dark park, white linen on the bed, a small door in the wall by the bedhead with a second door behind it and a thin line of lamplight",
+  "10f_library_in_the_rain": "A cosy library smelling of cigar smoke, leather sofas along three walls, a glass door onto stone steps and a park, wind bending young trees under a darkening sky and the first streaks of rain on the panes",
+  "10g_morning_in_her_bed": "A woman's bedroom in morning light, rumpled linen, a bare arm thrown behind a head on the pillow, a locked door and a pair of men's slippers beside the bed",
+  "10h_troika_departure": "A troika leaving down the drive of a country estate in afternoon light, a young woman in a pretty hat seated in the carriage waving a glove toward a figure on the porch",
+  "11a_window_and_moon": "A girl sitting sideways on the sill of an open window under a night sky of slow white clouds and a high moon, a young man standing close by, one bright star drifting beside the moon",
+  "12a_flat_door": "A narrow entrance hall of a city flat, sun falling from a drawing-room with garnet velvet armchairs and a portrait of Beethoven, a coat rack, a wooden chest against the wall, a closed front door",
+  "12b_kitchen_by_the_stove": "A tidy city kitchen with a large stove, copper pans, a table with a small lamp, paper frills on the shelves, a girl standing with her back to us at the stove, her shoulders bowed",
+  "13a_cart_in_the_dark": "A small cart rolling along a soft dusty field road on a dark August night, heat lightning faintly lighting a pair of horses, a driver on the box, a girl in a red kerchief throwing a lit match into the dark",
+  "13b_fire_and_wolves": "A distant fire reddening the horizon beyond a black wood, three grey wolves at the edge of the trees in the glare, a cart with startled horses galloping off across a ploughed field",
+  "14a_volga_in_autumn": "A paddle steamer on the wide grey Volga in early autumn, a flag snapping at the stern, russet eastern banks, a single gull wheeling behind the wake",
+  "14c_dining_saloon": "A first-class dining saloon on a river steamer, a table with a decanter of vodka, small glasses, a dish of grainy caviar and a hot white loaf, grey light from a window onto the river",
+  "14e_back_at_the_table": "The steamer's dining saloon again, a worn woman in a flannelette dress smoking her first cigarette, a black hat and a grey coat lying on the chair beside her, a man's large hand over her thin one",
+  "14f_cabin_half_light": "A small first-class cabin in half-light, a slatted shade lowered over the window with the legs of strolling passengers faintly visible beyond it, a narrow berth, a black hat and a grey coat on a hook, a dress fallen on the floor",
+  "14g_landing_at_dusk": "A steamer berthed at a wooden landing stage at early evening, a coarse crowd on the quay, a small woman in a black hat hurrying down the gangway away from the viewer, a man's figure at the rail",
+  "15a_moscow_flat_door": "The front hall of a large Moscow doctor's apartment on a winter evening: carpets, heavy old furniture, a tall grandfather clock, and a lean young man in a worn student's coat hanging up his cap",
+  "15c_tea_table_blush": "A tea table with a samovar, cups and jam dishes; a stout bearded doctor laughing in his chair, a lean red-haired student blushing, and a young woman in a black silk cap half-reclining in an armchair",
+  "15e_kursk_station_cart": "A sandy road through a pine forest on a bright June morning, a station cab's little cart with a young man sitting beside a dark-haired girl in a travelling hat, a trunk and a basket at their feet",
+  "15g_station_in_sun_rain": "A little country railway station in a pine forest, green carriages shining wet after a sudden rain through sunshine, white steam drifting up, holiday crowds on the platform and cab-carts waiting on the sandy square",
+  "15h_dacha_yard_croquet": "A large dacha courtyard on a hot Sunday morning: an old stable with a hayloft, a long servants' wing, tall pines with a giant stride and swings on the lawns, and far off by the forest wall figures with croquet mallets",
+  "15i_cherries_on_balcony": "A shaded balcony table with a bowl of dark cherries, a lady with red-stained fingertips and a gilt fork pitting fruit, a young man in a worn white tunic sitting stooped opposite",
+  "15k_swing_at_dusk": "A warm summer dusk in a dacha yard: linden trees in bloom behind a lit kitchen window, and under the dark pines a swing with a young woman in a pale skirt flying up into the branches",
+  "15l_starry_yard_night": "A dark dacha yard under a milky sky of countless small stars, the black silhouette of the house with a few windows reflecting starlight, the lone small figure of a young man with his head thrown back",
+  "15m_fir_avenue_night": "A long avenue of ancient black firs at night, glow-worms in the dark, and at its far end one broad fir like a dark tent; a pale shawl lying on the ground beneath it",
+  "16a_kazakova_manor": "A small country manor house of weathered logs on a late autumn afternoon: a bare orchard, a wooden porch, a dog at the steps, a girl in a faded apron carrying a pail across the yard",
+  "16c_candle_on_the_wall": "A girl kneeling on an ottoman in a dim log-walled room, moving a lit candle along the wall; the figure of a man in the doorway in a long coat, his gun on his shoulder",
+  "16f_tarantass_step": "A mud-caked old tarantass standing beside a carriage shed in moonlight, a man sitting on its step with his head bowed, a long shadow on the frosty ground",
+  "16g_samovar_on_porch": "A wooden porch at dusk in early November: a girl in a headscarf crouching at a steaming samovar, thrusting in glowing splinters, the grey yard behind her",
+  "16i_gig_in_the_fog": "A light gig drawn by a tall old black mare on a rutted village road in thick blue-grey fog, red smoky lights of huts dimly seen, the driver bent forward, a cigarette glowing",
+  "16k_fog_road_at_night": "A pitch-dark November road in fog, the gig standing still, a single dim lantern glow on the mare's flank, a man's dark coat spread on the ground beside the wheel",
+  "16m_first_snow_village": "A village street in early winter under a leaden sky: first snow powdering frozen mud, women and girls in hemp shawls sitting on sacking mats by cottage doorsteps sorting heaps of potatoes, a man in a fur cap walking past",
+  "16n_moscow_in_snow": "A snowy Moscow evening in the mind: a cab with a bell crossing the square opposite the Iberian Chapel, high electric lamps of Tverskaya in swirling snow, the glow of a restaurant's lit windows",
+  "16o_house_in_the_blizzard": "A lone old manor house at night in a racing white snowstorm, one dim window glowing, shutters shaking, drifts piled to the sills",
+  "16r_study_by_day_snow": "A study by day: a man in an armchair with an open book, the windows white with driven snow, a lamp not yet lit, drifts rising up the walls of the house",
+  "16t_dark_room_after_candle": "A dark room after the candle is out, the glow of a cigarette end, two figures lying quiet under a quilt, faint grey at the shutter chinks",
+  "16v_girl_waiting_on_the_chest": "A girl in a brown woollen dress and a white silk kerchief sitting alone on the old chest in an empty hall, her face turned to a tall window with a snow-bright yard beyond it",
+  "16x_february_night_dogs": "A windy early-spring night: a garden of bare trees tossing under a bright sky, a pit among young firs where dogs crowd and bark, a lit golden window of the manor house in the dark",
+  "16y_two_on_the_ottoman": "A moonlit room with a pale square of window on the floor, a man sitting up on an ottoman with a small slight figure curled beside him, seen from behind, the shapes of two heads close together",
+  "17a_man_in_the_metro": "A tall lean man in a long raincoat and grey hat standing in a Paris Metro carriage, his face half turned to the window, the lamps of the carriage glinting on the glass",
+  "17c_the_restaurant_second_evening": "The small Russian eating-house in the evening, paper-covered tables, a woman in a white apron noting an order on a pad, a man at the far corner table looking up at her",
+  "17d_etoile_in_the_rain": "The mouth of the Etoile Metro on a rainy Monday evening, a crowd climbing the steps under opening umbrellas, red-smeared night sky over Paris, a taxi waiting at the kerb",
+  "17e_hands_in_the_cinema": "Two figures seen from behind on the cinema balcony, their joined hands on the armrest, a smoky bluish beam of light crossing the dark above them toward the white screen",
+  "17g_the_flat_at_night": "A lonely side street at night, a tall house with a lit doorway, rain falling in the light of a gas lamp onto a zinc rubbish bin, a narrow lift rising behind the glass",
+  "17h_the_grey_coat": "A hall closet in a Paris flat, a man's old grey summer coat with red lining on a hanger, light from a spring afternoon falling across the floor",
+  "18a_paris_cafe_terrace": "Two men at a table on the terrace of a Paris café in April, glasses of beer, a pipe, young women in new spring costumes passing in the sunlit street",
+  "18c_starlings_on_deribasovskaya": "A bright April day in Odessa at a corner of a five-storey house whose cornices are lined with starlings, a girl in light grey with a small bunch of violets, a street full of well-dressed people",
+  "18d_cliff_above_the_black_sea": "A bluff above a cold green sea in early spring, gardens just coming into leaf, a girl in white lace under a lace parasol standing with her back turned, whitecaps on the water",
+  "18e_bessarabian_autumn": "An Odessa street in golden autumn light, the corner by the coffee-house, a young woman in a straw hat walking toward the viewer, laughing, with a hint of the blue sea at the end of the street",
+  "18g_the_slammed_door": "An empty studio at evening, a door standing shut, the light in the window turning copper, a scattering of canvases and a lone glove on the sofa, the stair beyond the door in shadow",
+  "19a_tverskaya_frost": "A fast cabbie’s narrow high sledge speeding down snowy Tverskaya at dusk, lilac hoarfrost on the garden trees, lamps newly lit in the blue frosty haze, a clear green sky in the west",
+  "19c_brest_station_li": "The entrance of the Brest station lit in the blue frosty night, a tall slim woman in a black astrakhan coat and a black velvet beret with long curls along her cheeks, hands in a big muff, among hurrying porters",
+  "19e_snow_forest_night": "Through a black train window, a night forest of black pine thickets and white snow slopes lit by the passing train, a rain of orange sparks streaming backward",
+  "19f_gypsy_at_the_strelna": "A private room at the Strelna restaurant at night, a gypsy chorus with tambourines, a thin dark woman in a long silk dress the colour of golden onion skin, holding up a heavy shawl and swaying silver earrings",
+  "19g_night_in_the_compartment": "A dark swaying sleeping compartment, the flicker of station lamps along the edge of a drawn blind, two figures lying side by side seen only as shapes under a blanket",
+  "19i_warsaw_wet_evening": "A wet Warsaw evening, an open carriage with a wrinkled cabman in a leather cap, a pair of horses driven angrily, a thin cold rain slanting through the lamplight over provincial streets",
+  "19k_vienna_to_the_semmering": "A Vienna station cab with a nervous thin horse and a red-nosed cabman in a cape, then a dining car window with a posy and two glasses, white snow summits filling the sky above a blue gorge",
+  "19l_nice_balcony_at_dusk": "A man in evening dress alone on a hotel balcony at blue dusk above the promenade, a long curved chain of shore lights stretching toward Cap d’Antibes, a bellboy’s blue jacket glimpsed far below in a bright hall",
+  "19m_nice_night_streets": "A night promenade in Nice, thick crowds under lamps, the pitch-black sea beyond the parapet with its curved necklace of lights, a man in a top hat and white tie walking slowly through it",
+  "19n_dusk_over_the_sea_and_the_paper": "An evening seashore at Nice, the pale flat sea like green opal, gulls above it, a small orange sun sinking dim behind Cap d’Antibes, a man on a bench with a newspaper held open in the failing light",
+  "20a_student_cap_summer": "A summer afternoon in the Russian steppe country: a young man in a blue-banded student's cap rides in a tarantass along a dusty road between ripening fields toward a far-off manor among old trees",
+  "20c_supper_by_the_lamp": "The dining room late at night: a bright hanging lamp over a table with cold cutlets, a piece of cheese and a bottle of red wine, black open windows behind, a girl sitting with one leg tucked under her",
+  "20d_night_at_the_open_window": "A warm summer night seen through a wide-open window: the black garden, a faint star-sprinkled sky, a lamp burning low on the table, a curl of cigarette smoke",
+  "20e_candle_on_the_threshold": "The doorway of a guest room at night: a girl in a dressing-gown, her face turned away, lowers a dripping candle beside the doorpost; wax runs down onto her hand",
+  "20g_the_uhlans_study": "The old uhlan's study-bedroom in morning light: a triple Italian window under a silvery poplar, oak bookcases, a mahogany clock, a heap of pipes with beaded stems, a barometer, a big dark painting above a broad bed",
+  "20h_breakfast_and_daydream": "A dining room in the morning: open windows onto a green garden, a silver coffee-pot, a thick glass in a silver holder, a tiny hunchbacked old nurse serving, a young man in a red silk shirt looking dreamily at the door",
+  "20i_balcony_in_the_sun": "A stone balcony in full summer sun, a worn balustrade, a young man leaning on it with his back to us, below him the green garden and a river lowland shimmering in the heat",
+  "20j_shuttered_afternoon": "A room in the afternoon heat: slatted shutters drawn, thin bars of sunlight on a Turkish divan and a rug, a young man lying with his hands behind his head, a garden glimpsed in the chinks",
+  "20k_summer_routine": "A shady glade under old oaks near a manor: two girls embroidering on a bench, a young man with a book, a copper jam-pan on a small fire, a croquet lawn in the distance, long afternoon light",
+  "20l_storm_cloud_balcony": "The balcony of a country house as a summer thundercloud rises behind the garden: the air dimming, the tops of the trees bending, a young man standing at the rail with a hand raised to the wind",
+  "20n_green_dress_on_the_balcony": "A balcony at evening tea time: a young woman in a simple, neatly fitted green dress and little black high-heeled shoes stands in the doorway, her hair done up smoothly, a young man looking up from a magazine",
+  "20p_highway_at_sunset": "A bare steppe upland at sunset: an empty high road, a young man with a stick walking back, on the right a regular row of white village huts glowing red, a young moon shaped like an acorn in the green sky",
+  "20q_moon_and_clouds": "A balcony at night: a young man seated alone looking out, above the garden a young moon like a pale human profile among heaped smoky-white clouds, a phosphorescent light on the leaves",
+  "20s_green_lightning": "A dark room at night with open windows: a green-blue flash of lightning lights every window frame to the last cross-bar, the garden thrashing in the wind, a young man struggling to pull a casement shut",
+  "20t_blizzard_voronezh": "A snowstorm at night in Voronezh: a cab sleigh carrying a young man in a student greatcoat from the station, street lanterns barely visible as blurred yellow smudges through the whirling snow",
+  "20v_the_telegram": "A bright late-May afternoon on a country porch: a messenger from the station handing a telegram to an old gentleman in a long coat who crosses himself, a young man in the doorway behind him",
+  "20x_gasha_and_the_child": "A bright old nursery in a country house: a small, thin, dark-haired young woman in a plain dress sitting by the window with a baby at her breast, an old grey-haired servant at the door, a man standing before her with bowed head",
+  "20y_lamp_on_the_porch": "A porch in a mild evening after rain: a young woman in a green tussore dress holds out both hands, a maid behind her raising a lamp around whose glass small pink moths circle",
+  "20z_the_dining_room_talk": "A lamp-lit dining room late in the evening: a tea table with thin china and a spirit stove, a young widow in green raising her face with dark lashes and wide black eyes, a man across from her in shadow",
+  "20aa_the_rotunda_at_night": "An old garden rotunda with wooden columns in a clearing at night: an open window, an armchair beside a bed, the round moon low behind apple trees, bright glassy patches of light and mysterious dappled shade",
+  "21a_paris_boulevard_night": "An autumn night on a Paris boulevard, thick dark foliage overhead, street lamps gleaming like metal among the leaves, a lone man walking under them",
+  "22a_prague_restaurant_window": "A crowded Moscow restaurant in spring, blazing chandeliers, two men at a table by a window open on the night street with trams passing below",
+  "22b_girl_in_empty_church": "An old low church at evening, yellow light through a barred window, golden icon covers glimmering in the dusk, a slender girl in grey kneeling on the floor seen from behind, a grey parasol beside her",
+  "22c_volga_night_from_tavern": "A tavern on piles over the Volga on a summer night, open windows onto the black river, scattered coloured lights, a raft and a steamer passing in the dark",
+  "22d_tavern_balalaikas_accordion": "A noisy wooden tavern on piles over the Volga at midnight, hot lamps, balalaika players in embroidered peasant shirts in two rows on a plank stage, an accordionist with a lacquered-boot swagger, a girl in a khaki cap seen from behind at the door",
+  "22e_arbat_spring_night": "The corner of the Arbat on a spring night after rain, wet pavements, street lamps under young green leaves on the Prechistensky Boulevard, two men in coats saying goodbye",
+  "23a_pine_dachas_lake": "Summer cottages among pine woods near Moscow, a shallow lake with bathing-houses on its marshy banks, a Swedish-style house with bright flower beds before a wide terrace",
+  "23c_night_corridor_dawn": "A dark quiet country house at night, a man in a dressing gown slipping along a corridor, a clock ticking, a window open on a balcony with the pale unfading light of a June dawn",
+  "24a_train_velvet_compartment": "A hot old-fashioned railway carriage with red velvet sofas, snowy pine forest sliding past the window, a young schoolboy sitting alone, a tall man in a reindeer fur coat and a lady lying with her face turned away",
+  "24b_troika_pine_road_snow": "A troika sleigh with a grey pair gliding along a deep silent snowy road cut through pine forest, a boy wrapped in an enormous old fur coat with his eyes closed",
+  "25a_dubki_oaks_hut": "A deserted manor in a snowbound Russian village, a rough old hut beneath ancient mighty oaks, buried wasteland of a felled garden behind, the dark windowless ruin of the big house in the distance",
+  "25b_hut_lit_by_splinter": "The inside of a peasant hut at night, a burning splinter in an iron holder over a tub of water, a table laid with nuts and gingerbread on a white cloth, a woman in a lilac sarafan and coral necklace seated before a window white with snow",
+  "25c_lavr_enters_snow": "A huge shaggy peasant in a sheepskin and cap white with snow standing in the low doorway of a hut, the splinter flaring, a woman with lowered eyes at the table and a young officer seated stiffly on the bench",
+  "25d_morning_rider_in_snow": "A grey winter dawn, a rider galloping through deep snow towards a village, the hut under the great oaks standing silent and shut in the distance",
+  "26a_palkin_restaurant_evening": "A large crowded restaurant in St Petersburg, a string orchestra, a swarthy man in a blue suit eating soup at a small table, the lit windows behind him on a snowy Nevsky Prospect with trams and cabbies",
+  "26c_sleigh_to_ligovka": "A fast cabbie’s sleigh plastered with snow racing along a Petersburg street at night, the tall five-storey house ahead with a single lit window at the top",
+  "26e_night_express_snow": "A night express train racing through snowy fields, the lit windows of its carriages streaming past in the dark",
+  "27a_tverskoy_boulevard_moonlight": "A moonlit boulevard in winter, bare trees and frost, a girl in a small karakul cap with her hands in a muff walking towards a man in an overcoat",
+  "27b_madrid_hall_keys": "The dim hall of a cheap furnished-rooms hotel, a small lamp over an empty desk, a board of keys on the wall, a steep stair with a worn carpet behind",
+  "27d_frosted_window_tverskaya": "A double-glazed window frosted over at the bottom, pale street lamps in moonlight outside, a man’s back and a cigarette glow, a girl’s shape on the bed behind him in the dark",
+  "27f_dark_bed_street_light": "A dark hotel bedroom with a pale stripe of street light across the ceiling, two heads close together on one pillow seen from above and behind",
+  "28a_studio_znamenka": "A painter's studio on Znamenka in morning light: an easel with a half-finished canvas of a bather by a forest stream, a small wooden dais, straw mats, a gas ring with a coffeepot in the corner, a young yellow-haired woman seen from behind",
+  "28b_cabmen_tavern": "A cabmen’s tavern in old Moscow at dawn: a big samovar steaming on the counter, a girl in a plain dress and an apron carrying it, two gentlemen in fur coats laughing in the doorway, a waiter in a white shirt behind her",
+  "29a_northern_forest": "A dark northern forest in the first snow: black spruces, a horned elk standing among the trunks, an eared owl with an amber eye on a branch, a lake grey with mist in the distance",
+  "29c_bedchamber_icons": "A peasant bedchamber at night: icons in the corner with oil lamps glowing red, a wedding bed with a white cover, an open door onto the dark yard and a snowy forest beyond",
+  "30a_summer_estate": "A country manor on a June morning: a table on the veranda with a samovar and teacups, a newspaper lying beside the tea things, an old garden with lime trees, an older man in the doorway",
+  "30b_dining_room_lamp": "A dining-room at night: a hot lamp over the table with its cloth, cards laid out for patience, a dark balcony door with misted panes, a figure pacing at the far end of the room",
+  "30d_departure_morning": "A frosty bright morning on the steps of a manor house: grass white with rime, a carriage waiting at the foot of the steps, a woman’s hand and an older woman’s hand raised in blessing, a distant figure in a military greatcoat",
+  "30f_nice_window": "A narrow room in Nice at dusk: an old woman in black seen from behind at a window, the sea and the lamps of the Promenade glimmering below, on the table a small gold icon on a worn cord",
+  "31a_spring_dusk_room": "A bachelor officer’s dim study at twilight in May: an ottoman by the open window, a tin lamp burning in the kitchen beyond, a sabre and a cap on a chair, a garden street and poplars outside after rain",
+  "31b_boudoir": "A small boudoir crowded with furniture: a silk pouffe, a silk settee, an oriental table with an ashtray and an amber cigarette holder trailing smoke, a rag doll in a red sarafan lying on the carpet, a lamp with a rose-coloured shade, a door ajar",
+  "31c_amber_holder": "A close view of the lamplit table: a long amber cigarette holder smoking in a pale hand, a man’s hand gripping the arm of the silk settee, a rose-coloured lampshade, silk and shadow",
+  "31e_steamer_deck": "The deck of a steamer in the Indian Ocean under a stretched awning, glaring light, mirror-bright water, men in white canvas trousers sitting and lying, leg irons at their ankles, a man at the rail looking down at the deep blue wave along the high steel side",
+  "32a_charity_kiosk": "A governor’s charity ball in a provincial town: a kiosk built like a Russian cottage with a stout lady in brocade and a kokoshnik pouring pale champagne, dancers beyond, and a heavy dark man in a black tailcoat standing stooped beside it like a great raven",
+  "32b_cold_dining_room": "A vast cold official dining-room by day: a long table laid for dinner, mirror-clean parquet, a heavy dark man at its head, a slender fair-haired girl in a white blouse with lowered eyes, a black-haired little girl, an old manservant in knitted gloves holding a dish",
+  "32c_samovar_evening": "The dining-room in the evening lamplight: a samovar on a white cloth with a young fair-haired girl pouring tea, a heavy man in a long jacket with a red lining seated in an armchair holding out a gold-rimmed cup, a young man at a side table laying out cards",
+  "32e_fire_brigade_window": "A window thrown open on a wet boulevard: a fire brigade racing past on long wagons, helmeted firemen with brass helmets, hoses and ladders, black draught horses with bells under the arch of the harness, rain streaming on the poplars, two figures at the sill seen from behind",
+  "32f_lilya_drawings": "A sick child’s bedroom in July: a girl propped on pillows drawing fairy-tale towns in coloured pencils on large sheets pinned to a board, a young woman beside the bed embroidering a Ukrainian shirt, a window with a bowl of raspberries on the sill",
+  "32h_mariinsky_box": "The auditorium of the Mariinsky Theatre before the curtain: glittering chandeliers, a filling stalls, a box beside the stage with a small mother-of-pearl opera glass on the barrier, a stooped man in tailcoat reading a programme and a fair-haired young woman in crimson velvet with a ruby cross at her throat",
+  "33a_train_gypsy": "The inside of a third-class railway carriage in Provence: plain wooden benches full of working people, a dark-skinned young woman in black skirt and faded blue shawl seated by the window, silver earrings, cracked pistachio shells in her lap, flat marshes and a pale sky outside",
+  "34a_courtyard_chair": "The courtyard of an old Dutch house among coconut palms by the ocean in the early morning: a cane chair in the thin shade beside a veranda, a small table with a tray and a cup of golden tea, a fan of straw lying on the chair’s arm, a tall servant in white leaving across gravel",
+  "35a_cannes_pension": "A small guesthouse in Cannes at the end of August: a sunny gravel garden, a breakfast table in a shaded dining-room with one woman in a red dress sitting alone at a separate table, a young waitress with a tray, an open window onto the street",
+  "35c_red_cove": "A small green cove between blood-red cliffs at noon: a red parasol and a pair of espadrilles lying on the pebbles, a pale dress folded on a rock, glittering sea beyond, scrubby pines above, a man seated high on the stones looking down",
+  "35d_casino_roulette": "The roulette room of the Monte Carlo casino at night: a green baize table under heavy chandeliers, stacks of counters, a ball on the wheel, a woman in a dark dress and a man in a rumpled dinner jacket seen from behind",
+  "35e_red_cliffs_shade": "The green cove from the shade of the red cliffs: sunlit water, a woman’s parasol and shoes left on the pebbles, two figures seated side by side in the shadow of the rocks, twisted pines above, cicadas in the heat",
+  "35f_casino_tearoom": "A casino tea-room at evening: round tables with small cakes and a cigarette case lying open and empty, tall windows with a darkening sky and a glassy calm sea, palm branches, an empty bandstand with chairs and music stands, a waiter in gaiters and a green livery",
+  "35g_late_cove": "The cove in the late afternoon: long shadows of the red rocks over the green water, a small pile of clothes and a parasol on the stones, two figures sitting close together far off, a pine branch in the foreground",
+  "36a_summer_drawing_room": "A summer evening in a country drawing room, a piano with its lid up, the balcony door open onto a garden, a girl in a blue sarafan in the doorway seen from behind",
+  "37a_moscow_winter_dusk": "A grey Moscow winter dusk, gas lamps lit in the street, lit shop windows, a trotting sleigh and a tram throwing green sparks from its wires, dark figures hurrying along the snowy pavement",
+  "37c_the_handsome_couple": "A couple in a Moscow restaurant seen from behind, a woman in a garnet velvet dress with black hair and bare shoulders, a young man beside her, other diners turning to look, candles and palms",
+  "37d_kettle_and_the_window": "Through the tall window of a flat, the huge snowy blue-grey panorama of Moscow beyond the river, part of the Kremlin to the left, the white mass of a new cathedral with a gilded dome and jackdaws circling it",
+  "37f_gypsies_in_the_private_room": "A private room in a restaurant outside the city, a haze of tobacco smoke, an old gypsy with a bald head and a guitar on a blue ribbon at the head of the chorus, a gypsy woman beside him, a woman guest listening, half turned away",
+  "37h_novodevichy_dusk": "A snowy convent cemetery at dusk with frosted branches like grey coral against a golden sunset, small lamps glowing on the graves, jackdaws on blood-red brick walls, two figures walking away along a snowy path",
+  "37j_egorovs_tavern": "The upper room of a Moscow tavern, low ceiling, a long table and a black leather sofa, an icon of the Mother of God with Three Hands and a red lamp in the corner, pancakes and a bottle of champagne, a woman in a",
+  "37r_chronicle_by_lamplight": "A woman at a tavern table in lamplight reciting with a quiet glow in her eyes, a young man opposite her listening with a half-smile, an icon lamp burning red in the corner",
+  "37l_art_theatre_kapustnik": "A crowded theatre supper-cabaret hall with small tables and champagne, two big actors dancing a wild cancan on a small stage, a woman in black velvet smoking and watching, a pale actor with a glass approaching her",
+  "37n_night_flat_door_ajar": "A night flat with every lamp lit, a door ajar on a bedroom where a lamp glows, a velvet dress thrown over the arm of a Turkish sofa, a pair of swan-down slippers",
+  "37q_convent_procession": "The gate of a convent courtyard at night, dark carriages, a lit small church with open doors, a white-clad procession of sisters with candles and banners moving across the snow, one face lifted toward the dark",
+  "38a_abandoned_chapel": "A ruined brick chapel overgrown with flowers, nettles and thistles in a field behind an old manor garden, burial mounds in tall grass, children crouching at a low broken window under a blue sky with white clouds",
+  "39a_judean_spring": "The stony hills of the Judean wilderness in spring light, a lone rider with a crutch strapped to the saddle on a mare, the pale road toward Jericho winding away",
+  "39c_sheikhs_tent": "Inside a spacious black tent with its flaps raised, elderly Bedouins sitting in a ring on a carpet, a brass coffee pot, the white blaze of sand outside",
+  "39d_girl_with_the_water_tin": "A young Bedouin woman in a long indigo shift walking past a black tent, upright, a large tin of water on her head steadied by her raised arm, her face half turned",
+  "39f_shot_on_the_stony_road": "A rider flattened over the neck of a galloping mare on a stony desert road, a puff of smoke from a rock before him, a lone distant figure on a ridge behind",
+  "40a_moonlit_pass": "A June night in the mountains of southern Spain, a small pinkish moon high overhead, low wooded passes silvered to the horizon, a narrow valley running north with a stream",
+  "40c_smoky_kitchen": "A low smoke-blackened kitchen with a kerosene lamp hanging on an iron chain, a bare table and slick benches, a tall man in a white burnoose eating, a girl serving him, a hearth in the far corner",
+  "40d_fireflies_in_the_passage": "A dark stone passage seen from the lit kitchen doorway, a girl running out with a wine jug, fireflies flaring slowly like amethyst and topaz sparks in the dark",
+  "40f_upstairs_window_moon": "An upper room flooded with moonlight through an open shutter, a girl leaning out of the window above a dog standing in the yard with its muzzle raised, the sky wide and pale with few stars",
+  "40g_three_beds_and_firefly": "A bare upper room with three wide beds with plain sheets against the right-hand wall, both shutters open to the moon, a single firefly glowing blue-green above a pillow",
+  "40h_girl_and_dog_on_the_threshold": "A girl sitting on a stone threshold at night with her arms round the neck of a big black dog, a lit window above and the moonlit square beyond",
+  "40i_moonlit_room_and_revolver": "The upper room in full moonlight, a long-barrelled revolver gleaming on the round table, a pile of white clothes on a bed, a jug of water, the door standing open on a dark staircase"
+ },
+ "focus": {
+  "01a_tula_road_inn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01c_the_innkeeper": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01e_road_at_sunset": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02a_rooms_near_arbat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02b_moscow_station_rain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02c_compartment_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02e_sunset_clouds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03a_christmas_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03b_masha_on_the_chest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03d_candles_in_the_hall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03e_old_prince_at_krutye_gory": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04a_storm_on_the_highway": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04b_pronin_inn_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04c_lamp_in_the_dark_hut": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04e_sunrise_farewell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05a_painters_studio": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05b_girl_at_the_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05c_tea_and_apples": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05e_winter_in_the_country": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06a_late_traveller": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06c_sleeping_town_gardens": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06d_sitting_on_a_post": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06e_garden_bench_apple_trees": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06g_the_cemetery_grave": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07a_night_station": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07b_sleeping_compartment": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07d_boat_among_lilies": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07e_night_boat_by_forest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07f_old_magazines": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07h_dining_car": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08a_boy_on_the_floor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09a_dark_kitchen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09b_the_road_beggars": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10a_second_class_carriage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10c_general_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10e_night_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10f_library_in_the_rain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10g_morning_in_her_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10h_troika_departure": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11a_window_and_moon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12a_flat_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12b_kitchen_by_the_stove": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13a_cart_in_the_dark": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13b_fire_and_wolves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14a_volga_in_autumn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14c_dining_saloon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14e_back_at_the_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14f_cabin_half_light": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14g_landing_at_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15a_moscow_flat_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15c_tea_table_blush": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15e_kursk_station_cart": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15g_station_in_sun_rain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15h_dacha_yard_croquet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15i_cherries_on_balcony": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15k_swing_at_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15l_starry_yard_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15m_fir_avenue_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16a_kazakova_manor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16c_candle_on_the_wall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16f_tarantass_step": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16g_samovar_on_porch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16i_gig_in_the_fog": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16k_fog_road_at_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16m_first_snow_village": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16n_moscow_in_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16o_house_in_the_blizzard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16r_study_by_day_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16t_dark_room_after_candle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16v_girl_waiting_on_the_chest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16x_february_night_dogs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16y_two_on_the_ottoman": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17a_man_in_the_metro": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17c_the_restaurant_second_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17d_etoile_in_the_rain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17e_hands_in_the_cinema": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17g_the_flat_at_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17h_the_grey_coat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18a_paris_cafe_terrace": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18c_starlings_on_deribasovskaya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18d_cliff_above_the_black_sea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18e_bessarabian_autumn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18g_the_slammed_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19a_tverskaya_frost": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19c_brest_station_li": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19e_snow_forest_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19f_gypsy_at_the_strelna": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19g_night_in_the_compartment": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19i_warsaw_wet_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19k_vienna_to_the_semmering": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19l_nice_balcony_at_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19m_nice_night_streets": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19n_dusk_over_the_sea_and_the_paper": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20a_student_cap_summer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20c_supper_by_the_lamp": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20d_night_at_the_open_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20e_candle_on_the_threshold": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20g_the_uhlans_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20h_breakfast_and_daydream": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20i_balcony_in_the_sun": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20j_shuttered_afternoon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20k_summer_routine": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20l_storm_cloud_balcony": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20n_green_dress_on_the_balcony": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20p_highway_at_sunset": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20q_moon_and_clouds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20s_green_lightning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20t_blizzard_voronezh": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20v_the_telegram": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20x_gasha_and_the_child": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20y_lamp_on_the_porch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20z_the_dining_room_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20aa_the_rotunda_at_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21a_paris_boulevard_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22a_prague_restaurant_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22b_girl_in_empty_church": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22c_volga_night_from_tavern": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22d_tavern_balalaikas_accordion": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22e_arbat_spring_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23a_pine_dachas_lake": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23c_night_corridor_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24a_train_velvet_compartment": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24b_troika_pine_road_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25a_dubki_oaks_hut": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25b_hut_lit_by_splinter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25c_lavr_enters_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25d_morning_rider_in_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26a_palkin_restaurant_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26c_sleigh_to_ligovka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26e_night_express_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27a_tverskoy_boulevard_moonlight": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27b_madrid_hall_keys": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27d_frosted_window_tverskaya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27f_dark_bed_street_light": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28a_studio_znamenka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28b_cabmen_tavern": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29a_northern_forest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29c_bedchamber_icons": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30a_summer_estate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30b_dining_room_lamp": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30d_departure_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30f_nice_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31a_spring_dusk_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31b_boudoir": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31c_amber_holder": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31e_steamer_deck": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32a_charity_kiosk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32b_cold_dining_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32c_samovar_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32e_fire_brigade_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32f_lilya_drawings": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32h_mariinsky_box": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33a_train_gypsy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34a_courtyard_chair": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35a_cannes_pension": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35c_red_cove": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35d_casino_roulette": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35e_red_cliffs_shade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35f_casino_tearoom": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35g_late_cove": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36a_summer_drawing_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37a_moscow_winter_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37c_the_handsome_couple": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37d_kettle_and_the_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37f_gypsies_in_the_private_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37h_novodevichy_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37j_egorovs_tavern": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37r_chronicle_by_lamplight": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37l_art_theatre_kapustnik": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37n_night_flat_door_ajar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37q_convent_procession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "38a_abandoned_chapel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39a_judean_spring": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39c_sheikhs_tent": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39d_girl_with_the_water_tin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39f_shot_on_the_stony_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40a_moonlit_pass": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40c_smoky_kitchen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40d_fireflies_in_the_passage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40f_upstairs_window_moon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40g_three_beds_and_firefly": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40h_girl_and_dog_on_the_threshold": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40i_moonlit_room_and_revolver": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "01a_tula_road_inn": "rain",
+  "02b_moscow_station_rain": "rain",
+  "04a_storm_on_the_highway": "rain",
+  "03a_christmas_house": "flicker",
+  "03b_masha_on_the_chest": "flicker",
+  "03d_candles_in_the_hall": "flicker",
+  "10f_library_in_the_rain": "rain",
+  "07b_sleeping_compartment": "flicker",
+  "13b_fire_and_wolves": "flicker",
+  "16c_candle_on_the_wall": "flicker",
+  "16n_moscow_in_snow": "snow",
+  "16o_house_in_the_blizzard": "snow",
+  "17d_etoile_in_the_rain": "rain",
+  "17g_the_flat_at_night": "rain",
+  "19f_gypsy_at_the_strelna": "flicker",
+  "19g_night_in_the_compartment": "flicker",
+  "19i_warsaw_wet_evening": "rain",
+  "20t_blizzard_voronezh": "snow",
+  "20e_candle_on_the_threshold": "flicker",
+  "20d_night_at_the_open_window": "flicker",
+  "22b_girl_in_empty_church": "flicker",
+  "24b_troika_pine_road_snow": "snow",
+  "25a_dubki_oaks_hut": "snow",
+  "25b_hut_lit_by_splinter": "flicker",
+  "25c_lavr_enters_snow": "flicker",
+  "25d_morning_rider_in_snow": "snow",
+  "26c_sleigh_to_ligovka": "snow",
+  "27b_madrid_hall_keys": "flicker",
+  "29a_northern_forest": "snow",
+  "32e_fire_brigade_window": "rain",
+  "28b_cabmen_tavern": "flicker",
+  "29c_bedchamber_icons": "flicker",
+  "30b_dining_room_lamp": "flicker",
+  "37a_moscow_winter_dusk": "snow",
+  "37q_convent_procession": "snow",
+  "37n_night_flat_door_ajar": "flicker",
+  "37j_egorovs_tavern": "flicker",
+  "37r_chronicle_by_lamplight": "flicker",
+  "40c_smoky_kitchen": "flicker",
+  "37h_novodevichy_dusk": "snow"
+ },
+ "glossary": [
+  [
+   "Dark Avenues",
+   "the title is from a poem by Nikolai Ogaryov: «Around, wild rose bloomed red, / there stood an avenue of dark lime trees»; Bunin's own favourite title for the cycle was Wild Rose."
+  ],
+  [
+   "verst",
+   "an old Russian measure of distance, a little over a kilometre."
+  ],
+  [
+   "tarantass",
+   "a long, springless, four-wheeled carriage for long roads, with a folding hood."
+  ],
+  [
+   "samovar",
+   "a metal urn with a chimney for boiling water for tea, the centre of every Russian table."
+  ],
+  [
+   "Lent and Clean Monday",
+   "the great fast before Easter; its first day, Clean Monday, is the day of cleansing after the carnival of the Forgiveness Sunday."
+  ],
+  [
+   "izba",
+   "a peasant log hut; a post house or an inn on a country road is often just a long izba."
+  ],
+  [
+   "icon lamp",
+   "a small oil lamp burning day and night before the icons in the corner of the room."
+  ],
+  [
+   "emigration",
+   "after 1917 Bunin lived in France; many of the later stories were written in Grasse in 1940-1944 and look back at the old Russia."
+  ],
+  [
+   "Tigr-Efrat",
+   "The name Mashenka gives to the legendary beast, a folk corruption of Tigris and Euphrates."
+  ],
+  [
+   "alector",
+   "An old Church Slavonic word for the cock."
+  ],
+  [
+   "sarafan",
+   "A long, loose, sleeveless peasant dress."
+  ],
+  [
+   "smaragd",
+   "An old word for emerald."
+  ],
+  [
+   "giant stride",
+   "A tall pole with ropes, on which children swing round in wide circles."
+  ],
+  [
+   "plakhta",
+   "A Ukrainian woman's wrap-around skirt of bright cloth."
+  ],
+  [
+   "ottoman",
+   "A broad, hard sofa used as a bed."
+  ],
+  [
+   "okroshka",
+   "A cold summer soup of kvass with chopped vegetables and meat."
+  ],
+  [
+   "godmother",
+   "She and the man have stood as godparents to the same child, so they call each other godmother and godfather."
+  ],
+  [
+   "splinter",
+   "A thin sliver of wood burned as a torch, stuck in an iron holder near the stove."
+  ],
+  [
+   "doves",
+   "Light one-horse cab sledges."
+  ],
+  [
+   "Iron Wool",
+   "The folk name, in the far north, for the bear."
+  ],
+  [
+   "skufya",
+   "The soft black cap of a monk or pilgrim."
+  ],
+  [
+   "kapustnik",
+   "An informal evening of skits, parodies and songs given by the actors of the Art Theatre for themselves and their friends."
+  ]
+ ],
+ "thumb_art": "01a_tula_road_inn",
+ "thumb_position": "50% 50%",
+ "thumb_sub": "FORTY STORIES<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#161a2a",
+  "#6b5a3c"
+ ],
+ "mature": true,
+ "summary": "Bunin's last great book: forty short stories of love, desire and parting, written in France during the war years, from Dark Avenues to Clean Monday. For adults.",
+ "site_description": "Forty stories of love and parting, written in the south of France in 1937-1944 and gathered in a book that its author called the best he had written. An old general meets at a coaching inn the peasant girl he loved and left; a man shoots himself after a summer on the Caucasian coast; a girl waits in an empty house in a blizzard; a student and a nurse; a cold autumn that ends a life; a Moscow winter ending on Clean Monday. Bunin's prose is exact, sensuous and unsentimental: a weather, a smell, a hand, and a whole life shown through them. Adult themes: desire, adultery, sexual violence, suicide and war; unsuitable for young listeners.",
+ "tags": [
+  "Bunin",
+  "Ivan Bunin",
+  "Dark Avenues",
+  "Clean Monday",
+  "Cold Autumn",
+  "Natalie",
+  "short stories",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Bunin #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "Dark Avenues, The Caucasus, Ballad and Styopa",
+   "from_part": "I",
+   "to_part": "IV",
+   "thumb_art": "01a_tula_road_inn",
+   "blurb": "A general stops at a coaching inn and finds the woman he loved and left; a secret journey to the Caucasian coast; a Christmas night and a wanderer's ballad; a young merchant caught by a thunderstorm.",
+   "title_ru": "Тёмные аллеи, Кавказ, Баллада и Степа",
+   "blurb_ru": "Генерал останавливается на почтовой станции и встречает женщину, которую любил и бросил; тайная поездка на кавказский берег; святочная ночь и баллада странницы; молодой купец, застигнутый грозой."
+  },
+  {
+   "title": "Muza, A Late Hour and Rusya",
+   "from_part": "V",
+   "to_part": "VII",
+   "thumb_art": "05a_painters_studio",
+   "blurb": "A painter's strange winter and a girl called Muza; a man walking in memory through the town where he loved at nineteen; an express that stops at a small station, and a story of first love.",
+   "title_ru": "Муза, Поздний час и Руся",
+   "blurb_ru": "Странная зима художника и девушка по имени Муза; человек, мысленно идущий по городу, где любил в девятнадцать лет; экспресс, остановившийся на маленькой станции, и история первой любви."
+  },
+  {
+   "title": "Six Short Stories",
+   "from_part": "VIII",
+   "to_part": "XIII",
+   "thumb_art": "08a_boy_on_the_floor",
+   "blurb": "A treasury clerk's young wife, a seminarian and a kitchen simpleton, a student and the nurse of his uncle, a sky the colour of emerald, a guest at a flat, and a night cart pursued by wolves.",
+   "title_ru": "Шесть коротких рассказов",
+   "blurb_ru": "Молодая жена казначейского чиновника, семинарист и кухарка-дурочка, студент и сиделка его дяди, небо цвета смарагда, гость в чужой квартире и ночная повозка, за которой гонятся волки."
+  },
+  {
+   "title": "Visiting Cards and Zoyka and Valeria",
+   "from_part": "XIV",
+   "to_part": "XV",
+   "thumb_art": "14a_volga_in_autumn",
+   "blurb": "A writer and a married woman on a Volga steamer in early autumn; a Moscow family, a summer dacha among the pines, and a student who loves the wrong sister.",
+   "title_ru": "Визитные карточки и Зойка и Валерия",
+   "blurb_ru": "Писатель и замужняя женщина на волжском пароходе ранней осенью; московская семья, летняя дача в сосновом лесу и студент, полюбивший не ту сестру."
+  },
+  {
+   "title": "Tanya and In Paris",
+   "from_part": "XVI",
+   "to_part": "XVII",
+   "thumb_art": "16a_kazakova_manor",
+   "blurb": "A country maid, her master and a winter at the edge of the revolution; a lonely Russian émigré and a Paris waitress.",
+   "title_ru": "Таня и В Париже",
+   "blurb_ru": "Горничная, её барин и зима накануне революции; одинокий русский эмигрант и парижская официантка."
+  },
+  {
+   "title": "Galya Ganskaya and Heinrich",
+   "from_part": "XVIII",
+   "to_part": "XIX",
+   "thumb_art": "18a_paris_cafe_terrace",
+   "blurb": "An artist and a former sailor on a Paris terrace in April, remembering Odessa; a frosty Moscow evening, a fast cabbie and a hotel.",
+   "title_ru": "Галя Ганская и Генрих",
+   "blurb_ru": "Художник и бывший моряк на парижской террасе в апреле вспоминают Одессу; морозный московский вечер, лихач и гостиница."
+  },
+  {
+   "title": "Natalie",
+   "from_part": "XX",
+   "to_part": "XX",
+   "thumb_art": "20a_student_cap_summer",
+   "blurb": "The longest story of the book: a student, two cousins, a country house and years of a love that never quite arrives.",
+   "title_ru": "Натали",
+   "blurb_ru": "Самый длинный рассказ книги: студент, две кузины, усадьба и годы любви, которая так и не приходит."
+  },
+  {
+   "title": "In a Familiar Street, The River Tavern, The Godmother, The Beginning and Dubki",
+   "from_part": "XXI",
+   "to_part": "XXV",
+   "thumb_art": "21a_paris_boulevard_night",
+   "blurb": "A Paris boulevard at night; a Prague restaurant and a confession; summer cottages near Moscow; a boy's first love at Christmas; a guards cornet in the days of Nicholas I.",
+   "title_ru": "В одной знакомой улице, Речной трактир, Кума, Начало и «Дубки»",
+   "blurb_ru": "Парижский бульвар ночью; ресторан «Прага» и исповедь; подмосковные дачи; первая любовь мальчика на рождественских каникулах; гвардейский корнет времён Николая Павловича."
+  },
+  {
+   "title": "Miss Clara to the Steamer Saratov",
+   "from_part": "XXVI",
+   "to_part": "XXXI",
+   "thumb_art": "26a_palkin_restaurant_evening",
+   "blurb": "A Georgian merchant's son in Petersburg; a moonlit boulevard in Moscow; a painter's model; a wanderer and a bear; June 1914 and a cold autumn; a steamer in May.",
+   "title_ru": "От Барышни Клары до парохода «Саратов»",
+   "blurb_ru": "Сын грузинского купца в Петербурге; лунный бульвар в Москве; натурщица художника; странник и медведь; июнь четырнадцатого года и холодная осень; пароход в мае."
+  },
+  {
+   "title": "The Raven to The Swing",
+   "from_part": "XXXII",
+   "to_part": "XXXVI",
+   "thumb_art": "32a_charity_kiosk",
+   "blurb": "A father who looked like a raven; a gipsy girl on a train to Arles; a hundred rupees at a hotel by the ocean; a woman at a pension in Cannes; a summer evening and a swing.",
+   "title_ru": "От «Ворона» до «Качелей»",
+   "blurb_ru": "Отец, похожий на ворона; цыганка в поезде до Арля; сто рупий в гостинице у океана; женщина в пансионе в Каннах; летний вечер и качели."
+  },
+  {
+   "title": "Clean Monday, The Chapel and In Judea, in Spring",
+   "from_part": "XXXVII",
+   "to_part": "XXXIX",
+   "thumb_art": "37a_moscow_winter_dusk",
+   "blurb": "A Moscow winter of theatres, restaurants and the Kremlin bells, ending on the first day of Lent; a ruined chapel in a summer field; a man who remembers a spring in Judea.",
+   "title_ru": "Чистый понедельник, Часовня и Весной, в Иудее",
+   "blurb_ru": "Московская зима, театры, рестораны и кремлёвские колокола, заканчивающаяся в первый день Великого поста; разрушенная часовня в летнем поле; человек, вспоминающий весну в Иудее."
+  },
+  {
+   "title": "A Night's Lodging",
+   "from_part": "XL",
+   "to_part": "XL",
+   "thumb_art": "40a_moonlit_pass",
+   "blurb": "The last story of the book: a night in a remote mountain region in the south of Spain.",
+   "title_ru": "Ночлег",
+   "blurb_ru": "Последний рассказ книги: ночь в глухом горном краю на юге Испании."
+  }
+ ],
+ "ru": {
+  "title": "Тёмные аллеи",
+  "author": "Иван Бунин",
+  "names": {
+   "I": "Тёмные аллеи",
+   "II": "Кавказ",
+   "III": "Баллада",
+   "IV": "Степа",
+   "V": "Муза",
+   "VI": "Поздний час",
+   "VII": "Руся",
+   "VIII": "Красавица",
+   "IX": "Дурочка",
+   "X": "Антигона",
+   "XI": "Смарагд",
+   "XII": "Гость",
+   "XIII": "Волки",
+   "XIV": "Визитные карточки",
+   "XV": "Зойка и Валерия",
+   "XVI": "Таня",
+   "XVII": "В Париже",
+   "XVIII": "Галя Ганская",
+   "XIX": "Генрих",
+   "XX": "Натали",
+   "XXI": "В одной знакомой улице",
+   "XXII": "Речной трактир",
+   "XXIII": "Кума",
+   "XXIV": "Начало",
+   "XXV": "«Дубки»",
+   "XXVI": "Барышня Клара",
+   "XXVII": "«Мадрид»",
+   "XXVIII": "Второй кофейник",
+   "XXIX": "Железная Шерсть",
+   "XXX": "Холодная осень",
+   "XXXI": "Пароход «Саратов»",
+   "XXXII": "Ворон",
+   "XXXIII": "Камарг",
+   "XXXIV": "Сто рупий",
+   "XXXV": "Месть",
+   "XXXVI": "Качели",
+   "XXXVII": "Чистый понедельник",
+   "XXXVIII": "Часовня",
+   "XXXIX": "Весной, в Иудее",
+   "XL": "Ночлег"
+  },
+  "note": "Сорок рассказов, 1937-1953. Издание для чтения с оригинальными иллюстрациями. Для взрослых читателей.",
+  "source_note": "Текст цикла в последней авторской редакции (издание 1953 года: сорок рассказов в трёх книгах) по Собранию сочинений в шести томах (М., 1987), как он размещён на traumlibrary.ru, сверен слово в слово с az.lib.ru (рассказов «Гость», «Барышня Клара», «Железная Шерсть» нет в той копии цикла; два последних сверены с az.lib.ru и libcat.ru). Явных ошибок распознавания в основном тексте не найдено; авторское написание сохранено, даты под рассказами не включены в чтение. Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Сорок рассказов о любви и разлуке, написанных на юге Франции в 1937-1944 годах и собранных в книгу, которую автор считал лучшей из своих. Старый генерал встречает на почтовой станции крепостную, которую когда-то любил и бросил; человек стреляется после лета на кавказском берегу; девушка ждёт в пустом доме в метель; студент и сиделка; холодная осень, оборвавшая жизнь; московская зима, кончающаяся Чистым понедельником. Проза Бунина точна, чувственна и лишена сентиментальности: погода, запах, рука, и через них вся жизнь. Взрослые темы: страсть, измена, насилие, самоубийство и война; не для юных слушателей.",
+  "thumb_sub": "СОРОК РАССКАЗОВ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Бунин #аудиокнига #русскаяклассика #ТёмныеАллеи #общественноедостояние",
+  "tags": [
+   "Бунин",
+   "Иван Бунин",
+   "Тёмные аллеи",
+   "Чистый понедельник",
+   "Холодная осень",
+   "Натали",
+   "рассказы",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "слушать книгу"
+  ]
+ }
+}

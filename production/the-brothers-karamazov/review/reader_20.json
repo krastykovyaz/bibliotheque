@@ -1,0 +1,115 @@
+{
+ "splits": [
+  {
+   "chapter": "12.IV",
+   "sentence": 153,
+   "cut_before": "and his sobs were audible"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "12.IV",
+   "ru_from": 36,
+   "ru_to": 37,
+   "spans": [
+    [
+     "153"
+    ],
+    [
+     "153b",
+     "154"
+    ]
+   ],
+   "why": "Garnett's sentence 153 holds Mitya's cry (RU 36) and the sobbing line (start of RU 37)"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "12.IV",
+   "ru_index": 34,
+   "kind": "mistranslated",
+   "ru": "пяти тысячах",
+   "en": "four thousand roubles",
+   "note": "Garnett gives four thousand, Russian says five thousand"
+  },
+  {
+   "chapter": "12.IV",
+   "ru_index": 35,
+   "kind": "mistranslated",
+   "ru": "последние пять тысяч",
+   "en": "last four thousand",
+   "note": "five thousand in Russian, four thousand in Garnett (twice)"
+  },
+  {
+   "chapter": "12.V",
+   "ru_index": 34,
+   "kind": "omitted",
+   "ru": "Так вскрикивала она вне себя.",
+   "en": "",
+   "note": "sentence not translated"
+  },
+  {
+   "chapter": "12.VI",
+   "ru_index": 3,
+   "kind": "compressed",
+   "ru": "воспитывает своих маленьких детей на заднем дворе",
+   "en": "left his little children to the servants",
+   "note": "back yard turned into servants"
+  },
+  {
+   "chapter": "12.VI",
+   "ru_index": 5,
+   "kind": "omitted",
+   "ru": "Заметьте, он выдал документ",
+   "en": "A letter is in existence",
+   "note": "'he signed a document' dropped"
+  },
+  {
+   "chapter": "12.VI",
+   "ru_index": 5,
+   "kind": "compressed",
+   "ru": "Двадцать девять сотен прокутил, а всё же одну возвратил",
+   "en": "a thief would have stolen it all",
+   "note": "the imagined speech is shortened"
+  },
+  {
+   "chapter": "12.VII",
+   "ru_index": 3,
+   "kind": "other",
+   "ru": "госпожою Верховцевой",
+   "en": "that young lady",
+   "note": "Katerina Ivanovna's surname dropped"
+  },
+  {
+   "chapter": "12.VII",
+   "ru_index": 3,
+   "kind": "omitted",
+   "ru": "в пакете с красною ленточкой",
+   "en": "the envelope with the notes",
+   "note": "'with red ribbon' detail dropped"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "12.III",
+   "ru_index": 0,
+   "old": "подсудимого, на и теперь",
+   "new": "подсудимого, но и теперь"
+  },
+  {
+   "chapter": "12.VI",
+   "ru_index": 3,
+   "old": "духовном безудержем",
+   "new": "духовным безудержем"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "12.V",
+   "sentence": 174,
+   "old": "underlining it",
+   "new": "underlying it"
+  }
+ ],
+ "summary": "The aligner was almost perfect: only one real error (Mitya's cry 'Katya, why have you ruined me?' sits inside a sentence shared with the next paragraph, so a split was needed). Garnett is faithful here, with only small omissions and the repeated four-thousand-for-five-thousand slip in Katya's evidence."
+}

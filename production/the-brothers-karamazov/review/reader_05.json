@@ -1,0 +1,26 @@
+{
+"splits": [
+{"chapter":"4.III","sentence":35,"cut_before":"and six stones flew"},
+{"chapter":"4.III","sentence":53,"cut_before":"and again a fire of stones"}
+],
+"realign": [
+{"chapter":"4.III","ru_from":7,"ru_to":8,"spans":[["33","34","35"],["35b","36","37","38"]],"why":"'Come, all throw at him at once!' translates the end of RU 7; the stones flying starts RU 8"},
+{"chapter":"4.III","ru_from":13,"ru_to":14,"spans":[["51","52","53"],["53b","54","55","56"]],"why":"'and again a fire of stones ... began' translates the start of RU 14 (И опять началась перестрелка)"}
+],
+"differences": [
+{"chapter":"3.XI","ru_index":27,"kind":"omitted","ru":"почти не раздеваясь","en":"Taking off his boots","note":"'almost without undressing' left out"},
+{"chapter":"4.I","ru_index":14,"kind":"mistranslated","ru":"В неделю ко штям сухая рыба","en":"On weekdays we have dried fish","note":"'В неделю' means Sunday, not weekdays"},
+{"chapter":"4.I","ru_index":14,"kind":"mistranslated","ru":"каша соковая, всё с маслом","en":"all with hemp oil","note":"'hemp' added; the Russian says only 'oil'"},
+{"chapter":"4.I","ru_index":15,"kind":"omitted","ru":"произнося букву г придыхательно, почти как хер","en":"asked Father Ferapont, suddenly","note":"the aspirated 'g' remark is dropped"},
+{"chapter":"4.I","ru_index":9,"kind":"compressed","ru":"Говорил с сильным ударением на о","en":"He spoke with a broad accent","note":"the stress on 'o' is generalised to 'broad accent'"},
+{"chapter":"4.II","ru_index":3,"kind":"omitted","ru":"Но не счеты его занимали","en":"","note":"sentence that the accounts did not really occupy him is left out, also 'к обеду'"},
+{"chapter":"4.II","ru_index":25,"kind":"mistranslated","ru":"трехкопеечную французскую булку","en":"halfpenny French roll","note":"three-kopeck roll became a halfpenny roll"},
+{"chapter":"4.IV","ru_index":7,"kind":"omitted","ru":"Но и брат-то ваш ... о боже!","en":"your brother Dmitri ... my goodness!","note":"slightly shortened, 'Алексей Федорович, я сбиваюсь' rendered 'I am forgetting'"}
+],
+"ru_fixes": [
+{"chapter":"3.XI","ru_index":24,"old":"no-вечеру","new":"по-вечеру"},
+{"chapter":"4.II","ru_index":0,"old":"флигеле/ сообщила","new":"флигеле) сообщила"}
+],
+"en_fixes": [],
+"summary": "Alignment in this chunk (3.XI, 4.I-4.IV) was very good; only two real boundary errors, both in 4.III where one English sentence holds the end of one Russian paragraph and the start of the next (sentences 35 and 53), fixed with splits. Garnett is faithful here with only small omissions or slips (the fast list in 4.I, a few descriptive clauses), and two scan errors in the Russian were found."
+}

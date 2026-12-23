@@ -1,0 +1,1899 @@
+{
+ "slug": "the-life-of-arseniev",
+ "prefix": "The_Life_of_Arseniev",
+ "lang": "en",
+ "title": "The Life of Arseniev",
+ "author": "Ivan Bunin",
+ "author_ru": "Иван Бунин",
+ "year": 1930,
+ "title_original": "Жизнь Арсеньева",
+ "publication_note": "written 1927–1939 in exile in France; Books One to Four appeared in the Paris journal «Sovremennye Zapiski» (1927–1929) and as a book in 1930, Book Five («Lika») in 1939; the Nobel Prize awarded to Bunin in 1933 rested largely on this novel",
+ "source_note": "Russian text from azbyka.ru (the novel as printed in the Sovetskaya Rossiya edition of 1982): all five books, 107 chapters, unabridged; Bunin numbered the chapters but gave them no titles, so the chapter titles are editorial and were added for this edition. Seven obvious scan errors were corrected (misspelt letters and a stray footnote number in the French passage of Book One, Latin letters in a Ukrainian phrase); dashes were set as em dashes. The English translation was made for this edition from the Russian, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "toc_num_mm": 19,
+ "parts": [
+  "1.I",
+  "1.II",
+  "1.III",
+  "1.IV",
+  "1.V",
+  "1.VI",
+  "1.VII",
+  "1.VIII",
+  "1.IX",
+  "1.X",
+  "1.XI",
+  "1.XII",
+  "1.XIII",
+  "1.XIV",
+  "1.XV",
+  "1.XVI",
+  "1.XVII",
+  "1.XVIII",
+  "1.XIX",
+  "1.XX",
+  "1.XXI",
+  "2.I",
+  "2.II",
+  "2.III",
+  "2.IV",
+  "2.V",
+  "2.VI",
+  "2.VII",
+  "2.VIII",
+  "2.IX",
+  "2.X",
+  "2.XI",
+  "2.XII",
+  "2.XIII",
+  "2.XIV",
+  "2.XV",
+  "2.XVI",
+  "2.XVII",
+  "2.XVIII",
+  "2.XIX",
+  "3.I",
+  "3.II",
+  "3.III",
+  "3.IV",
+  "3.V",
+  "3.VI",
+  "3.VII",
+  "3.VIII",
+  "3.IX",
+  "3.X",
+  "3.XI",
+  "3.XII",
+  "3.XIII",
+  "3.XIV",
+  "4.I",
+  "4.II",
+  "4.III",
+  "4.IV",
+  "4.V",
+  "4.VI",
+  "4.VII",
+  "4.VIII",
+  "4.IX",
+  "4.X",
+  "4.XI",
+  "4.XII",
+  "4.XIII",
+  "4.XIV",
+  "4.XV",
+  "4.XVI",
+  "4.XVII",
+  "4.XVIII",
+  "4.XIX",
+  "4.XX",
+  "4.XXI",
+  "4.XXII",
+  "5.I",
+  "5.II",
+  "5.III",
+  "5.IV",
+  "5.V",
+  "5.VI",
+  "5.VII",
+  "5.VIII",
+  "5.IX",
+  "5.X",
+  "5.XI",
+  "5.XII",
+  "5.XIII",
+  "5.XIV",
+  "5.XV",
+  "5.XVI",
+  "5.XVII",
+  "5.XVIII",
+  "5.XIX",
+  "5.XX",
+  "5.XXI",
+  "5.XXII",
+  "5.XXIII",
+  "5.XXIV",
+  "5.XXV",
+  "5.XXVI",
+  "5.XXVII",
+  "5.XXVIII",
+  "5.XXIX",
+  "5.XXX",
+  "5.XXXI"
+ ],
+ "names": {
+  "1.I": "Things and Deeds",
+  "1.II": "The First Memory",
+  "1.III": "The Journey to the City",
+  "1.IV": "Father, Mother, and Nurse",
+  "1.V": "The Pale Autumn Moon",
+  "1.VI": "Behind the Servants’ Hut",
+  "1.VII": "Every Place Had Its Charm",
+  "1.VIII": "A Day on the Estate",
+  "1.IX": "Christmas Mass at Rozhdestvo",
+  "1.X": "The Sense of Death",
+  "1.XI": "The Boy in the Mirror",
+  "1.XII": "The Man in the Frock Coat",
+  "1.XIII": "The Dagger and the Saber",
+  "1.XIV": "Castles, Palms and Giraffes",
+  "1.XV": "Pushkin and Gogol",
+  "1.XVI": "Real Life Was Poor",
+  "1.XVII": "First Illness, First Deaths",
+  "1.XVIII": "Lives of the Saints",
+  "1.XIX": "The Blue Cap",
+  "1.XX": "Hunting in August",
+  "1.XXI": "A Dream in the Birch Wood",
+  "2.I": "The Chernava Road",
+  "2.II": "Roads to the Old Town",
+  "2.III": "The Rostovtsevs’ House",
+  "2.IV": "Rostovtsev’s Pride",
+  "2.V": "The Gymnasium Years",
+  "2.VI": "The Town on Feast Days",
+  "2.VII": "First Frosts",
+  "2.VIII": "The Nobles’ Hotel",
+  "2.IX": "Vespers at the Exaltation",
+  "2.X": "Winter Days and a Ball",
+  "2.XI": "The Circle of Noble Pupils",
+  "2.XII": "The Russian Thirst for a Holiday",
+  "2.XIII": "The Old Maple and the Station",
+  "2.XIV": "After the Arrest",
+  "2.XV": "The Awakening",
+  "2.XVI": "Why I Left School",
+  "2.XVII": "Snowstorm and Railway",
+  "2.XVIII": "A Winter of Poets",
+  "2.XIX": "Pisarev’s Death",
+  "3.I": "The Morning of the Funeral",
+  "3.II": "The Funeral",
+  "3.III": "The Funeral Dinner",
+  "3.IV": "Anhen Leaves",
+  "3.V": "A Full Life",
+  "3.VI": "Moonlit Nights",
+  "3.VII": "A Girl in a Gray Dress",
+  "3.VIII": "Pushkin in My Blood",
+  "3.IX": "Summer Days and Nights",
+  "3.X": "Mowing and Threshing",
+  "3.XI": "The Night Ride to Town",
+  "3.XII": "The Grain Merchant",
+  "3.XIII": "Tonka",
+  "3.XIV": "The Thunder Over the Pond",
+  "4.I": "The Nest Breaks Up",
+  "4.II": "A Spring of Recovery",
+  "4.III": "The Cuckoo in the Forest",
+  "4.IV": "Balavin at the Fair",
+  "4.V": "What Life Is",
+  "4.VI": "The Death of Kabardinka",
+  "4.VII": "Olga in the Empty House",
+  "4.VIII": "Kroptovka and Lermontov",
+  "4.IX": "A Stormy Night",
+  "4.X": "The Journey Begins",
+  "4.XI": "The Night Train South",
+  "4.XII": "First Day in Kharkov",
+  "4.XIII": "The Kharkov Circle",
+  "4.XIV": "A Notebook I Could Not Buy",
+  "4.XV": "South to the Sea",
+  "4.XVI": "The Lay of Igor’s Campaign",
+  "4.XVII": "The Newspaper Office in Oryol",
+  "4.XVIII": "Lika",
+  "4.XIX": "The Funeral Train",
+  "4.XX": "A Winter on the Riviera",
+  "4.XXI": "The Coffin in the Salon",
+  "4.XXII": "Mistral at Night",
+  "5.I": "The Last Days of My Youth",
+  "5.II": "Home in the Dark",
+  "5.III": "The Locomotive and the Birthday Dinner",
+  "5.IV": "The Doctor’s Questions",
+  "5.V": "The Inn on Shchepnaya Square",
+  "5.VI": "The Night Train",
+  "5.VII": "A Winter in Oryol",
+  "5.VIII": "Quarrels Over Poetry and the Theater",
+  "5.IX": "The Ball",
+  "5.X": "The Amateur Play",
+  "5.XI": "Provincial Lenten Days",
+  "5.XII": "A Night at the Station",
+  "5.XIII": "Where to Begin",
+  "5.XIV": "A Notebook in Black Oilcloth",
+  "5.XV": "The Decision to Leave",
+  "5.XVI": "Night Train to Vitebsk",
+  "5.XVII": "Petersburg, Moscow, and Her",
+  "5.XVIII": "South by Train in Spring",
+  "5.XIX": "The Town of Gardens",
+  "5.XX": "Mornings and the Board Office",
+  "5.XXI": "A Summer Afternoon in Little Russia",
+  "5.XXII": "Evenings by the Garden Wall",
+  "5.XXIII": "The Road to Shishaki",
+  "5.XXIV": "Family Happiness",
+  "5.XXV": "The Walks Alone",
+  "5.XXVI": "Keeper of the Library",
+  "5.XXVII": "Wanderings",
+  "5.XXVIII": "A Winter of Balls",
+  "5.XXIX": "The Note She Left",
+  "5.XXX": "The Return to Baturino",
+  "5.XXXI": "A Dream of Her"
+ },
+ "art": {
+  "1.I": "e01_estate_fields",
+  "2.I": "e04_old_road_willow",
+  "3.I": "e07_night_before_funeral",
+  "4.I": "e09_last_days_nest",
+  "5.I": "e11_orel_bishop"
+ },
+ "figures": [
+  {
+   "part": "1.II",
+   "after": 3,
+   "art": "e01_rye_beetle",
+   "caption": "Alone in the rye",
+   "caption_ru": "Один во ржи"
+  },
+  {
+   "part": "1.III",
+   "after": 3,
+   "art": "e01_prison_house",
+   "caption": "The yellow house with bars",
+   "caption_ru": "Желтый дом с решетками"
+  },
+  {
+   "part": "1.V",
+   "after": 1,
+   "art": "e01_snow_blizzard",
+   "caption": "Buried in snow",
+   "caption_ru": "Занесенные снегом"
+  },
+  {
+   "part": "1.VIII",
+   "after": 1,
+   "art": "e01_morning_yard",
+   "caption": "Morning in the yard",
+   "caption_ru": "Утро на дворе"
+  },
+  {
+   "part": "1.IX",
+   "after": 2,
+   "art": "e02_village_church",
+   "caption": "The village church on the hill",
+   "caption_ru": "Сельская церковь на горе"
+  },
+  {
+   "part": "1.X",
+   "after": 3,
+   "art": "e02_easter_christ_bearers",
+   "caption": "The Christ-bearers at Easter",
+   "caption_ru": "Христоносцы на Пасху"
+  },
+  {
+   "part": "1.XIII",
+   "after": 1,
+   "art": "e02_attic_search",
+   "caption": "The search for the sabre",
+   "caption_ru": "Поиски сабли на чердаке"
+  },
+  {
+   "part": "1.XV",
+   "after": 1,
+   "art": "e02_lukomorye",
+   "caption": "By the curved shore: a green oak",
+   "caption_ru": "У лукоморья дуб зелёный"
+  },
+  {
+   "part": "1.XVI",
+   "after": 1,
+   "art": "e03_field_estate",
+   "caption": "The boundless open field",
+   "caption_ru": "Беспредельное поле"
+  },
+  {
+   "part": "1.XVI",
+   "after": 3,
+   "art": "e03_church_gold",
+   "caption": "Gold and candles at Rozhdestvo",
+   "caption_ru": "Золото и свечи в Рождестве"
+  },
+  {
+   "part": "1.XVIII",
+   "after": 1,
+   "art": "e03_icon_prayer",
+   "caption": "Prayer before the icons",
+   "caption_ru": "Молитва перед образами"
+  },
+  {
+   "part": "1.XX",
+   "after": 3,
+   "art": "e03_colt_harrow",
+   "caption": "The colt at the harrow",
+   "caption_ru": "Стригун в бороне"
+  },
+  {
+   "part": "2.II",
+   "after": 2,
+   "art": "e04_toll_gate",
+   "caption": "The toll gate to the old town",
+   "caption_ru": "Застава у древнего города"
+  },
+  {
+   "part": "2.VI",
+   "after": 2,
+   "art": "e04_illumination",
+   "caption": "Holiday lights in the garden",
+   "caption_ru": "Праздничная иллюминация"
+  },
+  {
+   "part": "2.VII",
+   "after": 1,
+   "art": "e04_late_autumn_room",
+   "caption": "Late autumn, a lamp and a book",
+   "caption_ru": "Поздняя осень, лампа и книга"
+  },
+  {
+   "part": "2.IX",
+   "after": 1,
+   "art": "e05_vespers",
+   "caption": "Vespers at the Exaltation church",
+   "caption_ru": "Всенощная в церкви Воздвиженья"
+  },
+  {
+   "part": "2.X",
+   "after": 1,
+   "art": "e05_epiphany_frost",
+   "caption": "Orion over the frozen town",
+   "caption_ru": "Орион над морозным городом"
+  },
+  {
+   "part": "2.XIII",
+   "after": 1,
+   "art": "e05_batur_maple",
+   "caption": "The garden at Baturino",
+   "caption_ru": "Сад в Батурине"
+  },
+  {
+   "part": "2.XIV",
+   "after": 7,
+   "art": "e05_cliff_town",
+   "caption": "Alone above the town",
+   "caption_ru": "Один над городом"
+  },
+  {
+   "part": "2.XV",
+   "after": 1,
+   "art": "e06_spring_valley",
+   "caption": "The tree in first leaf",
+   "caption_ru": "Дерево в первой листве"
+  },
+  {
+   "part": "2.XVII",
+   "after": 1,
+   "art": "e06_troika_rye",
+   "caption": "The troika through the rye",
+   "caption_ru": "Тройка во ржи"
+  },
+  {
+   "part": "2.XVIII",
+   "after": 1,
+   "art": "e06_winter_estate",
+   "caption": "The estate in winter sun",
+   "caption_ru": "Усадьба зимним солнцем"
+  },
+  {
+   "part": "2.XIX",
+   "after": 5,
+   "art": "e06_pisarev_hall",
+   "caption": "The hall at evening",
+   "caption_ru": "Зал вечером"
+  },
+  {
+   "part": "2.XIX",
+   "after": 11,
+   "art": "e06_night_light",
+   "caption": "One late light across the valley",
+   "caption_ru": "Огонёк за долиной"
+  },
+  {
+   "part": "3.II",
+   "after": 1,
+   "art": "e07_church_candles",
+   "caption": "Before the royal doors",
+   "caption_ru": "Перед царскими вратами"
+  },
+  {
+   "part": "3.IV",
+   "after": 1,
+   "art": "e07_spring_with_anhen",
+   "caption": "Spring after the funeral",
+   "caption_ru": "Весна после похорон"
+  },
+  {
+   "part": "3.VI",
+   "after": 1,
+   "art": "e07_moonlit_garden",
+   "caption": "The moon followed me",
+   "caption_ru": "Луна шла за мной"
+  },
+  {
+   "part": "3.VII",
+   "after": 16,
+   "art": "e07_storm_road",
+   "caption": "Night on the highway",
+   "caption_ru": "Ночь на шоссе"
+  },
+  {
+   "part": "3.IX",
+   "after": 1,
+   "art": "e08_june_pond",
+   "caption": "June at the pond",
+   "caption_ru": "Июнь у пруда"
+  },
+  {
+   "part": "3.X",
+   "after": 2,
+   "art": "e08_mowing",
+   "caption": "The mowers",
+   "caption_ru": "Косцы"
+  },
+  {
+   "part": "3.XI",
+   "after": 1,
+   "art": "e08_gallop",
+   "caption": "Riding to town at dusk",
+   "caption_ru": "Вечером в город"
+  },
+  {
+   "part": "3.XIII",
+   "after": 2,
+   "art": "e08_winter_village",
+   "caption": "Winter at the neighbour's manor",
+   "caption_ru": "Зима в усадьбе"
+  },
+  {
+   "part": "4.III",
+   "after": 2,
+   "art": "e09_nightingale_forest",
+   "caption": "Evening forest, nightingales and cuckoo",
+   "caption_ru": "Вечерний лес, соловьи и кукушка"
+  },
+  {
+   "part": "4.VI",
+   "after": 2,
+   "art": "e09_gift_of_the_gun",
+   "caption": "His father's only treasure",
+   "caption_ru": "Отцовская двустволка"
+  },
+  {
+   "part": "4.IX",
+   "after": 1,
+   "art": "e09_stormy_night",
+   "caption": "A stormy night, a haloed moon",
+   "caption_ru": "Бурная ночь, лунное кольцо"
+  },
+  {
+   "part": "4.XI",
+   "after": 3,
+   "art": "e09_night_express",
+   "caption": "The night express to the south",
+   "caption_ru": "Скорый поезд на юг"
+  },
+  {
+   "part": "4.XIII",
+   "after": 1,
+   "art": "e10_student_evening",
+   "caption": "The student evening in Kharkov",
+   "caption_ru": "Харьковская студенческая вечеринка"
+  },
+  {
+   "part": "4.XIV",
+   "after": 3,
+   "art": "e10_ganski_piano",
+   "caption": "Ganski plays by candlelight",
+   "caption_ru": "Ганский играет при свечах"
+  },
+  {
+   "part": "4.XV",
+   "after": 13,
+   "art": "e10_crimea_road",
+   "caption": "On foot above the sea",
+   "caption_ru": "Пешком над морем"
+  },
+  {
+   "part": "4.XVII",
+   "after": 7,
+   "art": "e10_orel_editorial",
+   "caption": "The editorial office in the garden",
+   "caption_ru": "Редакция в саду"
+  },
+  {
+   "part": "4.XXI",
+   "after": 9,
+   "art": "e10_funeral_salon",
+   "caption": "The farewell in the salon",
+   "caption_ru": "Прощание в гостиной"
+  },
+  {
+   "part": "5.II",
+   "after": 1,
+   "art": "e11_april_night",
+   "caption": "April night, one lit window",
+   "caption_ru": "Апрельская ночь, огонь в окне"
+  },
+  {
+   "part": "5.III",
+   "after": 1,
+   "art": "e11_ista_dawn",
+   "caption": "Dawn on the cliff above the Ista",
+   "caption_ru": "Рассвет на обрыве над Истой"
+  },
+  {
+   "part": "5.IV",
+   "after": 7,
+   "art": "e11_turkish_sofa",
+   "caption": "Alone on the Turkish sofa",
+   "caption_ru": "Один на турецком диване"
+  },
+  {
+   "part": "5.V",
+   "after": 1,
+   "art": "e11_cemetery",
+   "caption": "The old cemetery behind the monastery",
+   "caption_ru": "Старое кладбище за монастырём"
+  },
+  {
+   "part": "5.VI",
+   "after": 1,
+   "art": "e12_moon_sleigh",
+   "caption": "The moonlit road to the train",
+   "caption_ru": "Лунная дорога к поезду"
+  },
+  {
+   "part": "5.VIII",
+   "after": 4,
+   "art": "e12_poetry_sofa",
+   "caption": "Verses read aloud, unheard",
+   "caption_ru": "Стихи, которых не слышат"
+  },
+  {
+   "part": "5.IX",
+   "after": 1,
+   "art": "e12_grey_coat",
+   "caption": "Her grey coat on the hanger",
+   "caption_ru": "Её серая шубка на вешалке"
+  },
+  {
+   "part": "5.X",
+   "after": 6,
+   "art": "e12_amateur_play",
+   "caption": "The amateur play in Orel",
+   "caption_ru": "Любительский спектакль в Орле"
+  },
+  {
+   "part": "5.XI",
+   "after": 1,
+   "art": "e13_lenten_cabmen",
+   "caption": "Lent in the provincial town",
+   "caption_ru": "Великопостные дни в Орле"
+  },
+  {
+   "part": "5.XI",
+   "after": 8,
+   "art": "e13_library_room",
+   "caption": "The forgotten old library",
+   "caption_ru": "Старая никому не нужная библиотека"
+  },
+  {
+   "part": "5.XIII",
+   "after": 1,
+   "art": "e13_hotel_dawn",
+   "caption": "Grey dawn, a blank page",
+   "caption_ru": "Серое утро, чистый лист"
+  },
+  {
+   "part": "5.XIV",
+   "after": 4,
+   "art": "e13_organ_grinder",
+   "caption": "The organ-grinder at frosty sunset",
+   "caption_ru": "Шарманщик на морозном закате"
+  },
+  {
+   "part": "5.XV",
+   "after": 8,
+   "art": "e13_church_wanderer",
+   "caption": "The wanderer in candlelight",
+   "caption_ru": "Странник в свете свечей"
+  },
+  {
+   "part": "5.XVI",
+   "after": 1,
+   "art": "e14_night_train",
+   "caption": "Alone on the night train",
+   "caption_ru": "Один в ночном вагоне"
+  },
+  {
+   "part": "5.XVII",
+   "after": 17,
+   "art": "e14_hotel_room",
+   "caption": "Unlit candles, a hat on the sofa",
+   "caption_ru": "Нетронутые свечи, шляпка на диване"
+  },
+  {
+   "part": "5.XX",
+   "after": 2,
+   "art": "e14_poplar_street",
+   "caption": "Poplars and hot plank sidewalks",
+   "caption_ru": "Тополя и горячие мостки"
+  },
+  {
+   "part": "5.XXII",
+   "after": 1,
+   "art": "e14_glass_gallery",
+   "caption": "Evening song in the gallery",
+   "caption_ru": "Вечерняя песня на галерее"
+  },
+  {
+   "part": "5.XXIV",
+   "after": 1,
+   "art": "e15_open_book_bedroom",
+   "caption": "The open book on her table",
+   "caption_ru": "Раскрытая книга на ночном столике"
+  },
+  {
+   "part": "5.XXVII",
+   "after": 1,
+   "art": "e15_melon_field",
+   "caption": "August evening in the melon field",
+   "caption_ru": "Августовский вечер на баштане"
+  },
+  {
+   "part": "5.XXIX",
+   "after": 5,
+   "art": "e15_empty_chair_rain",
+   "caption": "The November night, the empty chair",
+   "caption_ru": "Ноябрьская ночь, пустой стул"
+  },
+  {
+   "part": "5.XXXI",
+   "after": 2,
+   "art": "e15_brown_notebook",
+   "caption": "The brown notebook, kept to this day",
+   "caption_ru": "Тетрадь в коричневом сафьяне"
+  }
+ ],
+ "art_alt": {
+  "e01_estate_fields": "A small manor house among trees in the vast golden rye fields of central Russia at dawn, a child on the road.",
+  "e01_rye_beetle": "A small child stands alone in tall rye at sunset, watching a red beetle fly up into the sky beneath a great white cloud.",
+  "e01_prison_house": "A huge yellow barred house behind a stone wall at sunset; a man in grey stands at one window, a tarantass drives away toward the sun.",
+  "e01_snow_blizzard": "The manor half buried in huge snowdrifts after a blizzard, its windows glowing; workers dig with shovels.",
+  "e01_morning_yard": "Sunrise on the estate: sheep, cows and horses stream out of the gate, children run toward the cherry orchard.",
+  "e02_village_church": "A stone bridge over a dark river under willows full of rooks, and on the far hill a white church with a crowd of villagers in bright clothes.",
+  "e02_easter_christ_bearers": "On Easter evening bareheaded young men carry a great cross, and girls carry icons in white towels, across spring fields; a mother and boy wait in the foreground.",
+  "e02_attic_search": "In the dim attic under the rafters Baskakov sits on a beam while the boy looks out of the dormer window; old trunks and a spinning wheel lie about and a sabre glints.",
+  "e02_lukomorye": "A great green oak with a golden chain stands by the sea at sunset, a learned cat walks the chain, and thirty knights rise from the waves.",
+  "e03_field_estate": "A lone estate with haystacks on a vast open field under a huge sky; a small boy stands on a dusty road, a peasant far off.",
+  "e03_church_gold": "Inside the village church at Rozhdestvo: a golden iconostasis, hundreds of candles, a priest with a censer, peasants and a small boy.",
+  "e03_icon_prayer": "A boy in a red shirt prays before the icon corner with its red lamp; cheap booklets of saints' lives and a candle lie on the table, the nurse stands near.",
+  "e03_colt_harrow": "On the black ploughland a bay colt drags a harrow in the dust, a peasant walking behind; the Zakaz wood is on the horizon and the boy watches.",
+  "e04_old_road_willow": "A tarantass with a father and a small boy rolls along the grassy old Chernava road past a hollow, lightning-split willow with a raven on it.",
+  "e04_toll_gate": "A soldier at a striped sentry box lifts the striped barrier pole for a waiting tarantass; the old town with its domes and monastery lies ahead.",
+  "e04_illumination": "At night in the city garden a great crowd gathers under strings of coloured lanterns before the glowing bandshell of the military orchestra.",
+  "e04_late_autumn_room": "In late autumn a boy reads by a lamp while two girls make lace by a window with geese flying in the grey sky and an alarm clock ticking.",
+  "e05_vespers": "Dim little church at vespers: old women kneeling, candles and lamps by the iconostasis, a gymnasium boy waiting.",
+  "e05_epiphany_frost": "Epiphany frost at night: Orion over the snowed-in town, red smoke rising from chimneys, lit windows.",
+  "e05_batur_maple": "Autumn garden at Baturino in bright morning light; a felled century-old maple lies across the avenue.",
+  "e05_cliff_town": "Alexei on the bluff above the lower town in autumn sun, the white monastery wall and a young nun at its gate.",
+  "e06_spring_valley": "A great tree bursting into green on a spring slope above a shining river, swans flying over the valley, and a young man watching them.",
+  "e06_troika_rye": "A troika with a carriage races through thick rye at sunset toward a birch grove, two brothers sitting in it.",
+  "e06_winter_estate": "A snowy manor yard in bright frost: a long roof between two smoking chimneys, an old spruce behind, jackdaws on the porch, two brothers walking.",
+  "e06_pisarev_hall": "An evening hall with the sun in two windows, a table under a white sheet with tall candles at its head, and a youth standing small in the doorway.",
+  "e06_night_light": "A starry cold night; a youth stands alone in the yard looking across a misty valley at one red light in a house on the far hill.",
+  "e07_night_before_funeral": "A starry spring night over the dark manor at Vasilyevskoye; a coffin lid leans by the porch, and a lone youth walks off into the black fields.",
+  "e07_church_candles": "Inside the village church the closed coffin stands before the royal doors under a dome painted with grey clouds; candles burn and mourners stand around.",
+  "e07_spring_with_anhen": "A blossoming spring garden by the manor; Alexei and the young Anhen stand close by a bench among lilacs and apple trees.",
+  "e07_moonlit_garden": "On a moonlit night a youth with a long shadow crosses the dewy glade towards the pond, the moon rolling through the black trees.",
+  "e07_storm_road": "At night a line of brick carts creeps along the highway under red lightning and wind; Alexei trudges beside them with a peasant.",
+  "e08_june_pond": "A hot June day at the pond under bright willows, a young man in the grass, the manor beyond the water.",
+  "e08_mowing": "Peasants in a line mow ripe rye under a blazing sky, while the young master sits and watches on the stubble.",
+  "e08_gallop": "A young rider gallops at dusk down a dark autumn road across the empty fields toward distant lights.",
+  "e08_winter_village": "A snowy winter dusk in the village, the neighbour's manor with lit windows among drifts and a lone figure walking.",
+  "e09_last_days_nest": "At golden sunset a father and mother sit on a bench before the manor while a slim young man stands apart, and swallows circle an empty nest under the eaves.",
+  "e09_nightingale_forest": "A young rider on a bay mare walks through flower-deep grass into an evening forest toward the low sun while nightingales sing and a cuckoo calls.",
+  "e09_gift_of_the_gun": "In a room with small square panes and a cold blue autumn sky, a father stands by the sofa where his grieving son sits beside a double-barrelled gun.",
+  "e09_stormy_night": "On a stormy night a young man walks across the frozen lawn before the dark manor, one window glowing, the garden roaring and the haloed moon racing behind black clouds.",
+  "e09_night_express": "Under a starry winter sky a night express with a huge engine and blue-lit curtained carriages races south along the embankment.",
+  "e10_student_evening": "In a smoky small flat students and an old bearded revolutionary sing round a samovar and empty bottles while a young Alexei sits uneasily at the edge.",
+  "e10_ganski_piano": "By candlelight Ganski plays the piano in a dim room while Alexei and his brother listen in the shadow under a starry window.",
+  "e10_crimea_road": "A lone young traveller with a bundle walks the white highway winding up bare Crimean mountains above the blue sea.",
+  "e10_orel_editorial": "On a hot morning in Orel Alexei arrives at the long grey house in an overgrown garden where a ragged boy runs to lead him to the editorial office.",
+  "e10_funeral_salon": "In a dim southern salon lit red by lowered blinds and tall candles, mourners stand in silence around a long coffin covered by a tricolour flag.",
+  "e11_orel_bishop": "On a bright spring morning in Orel a young man with a fresh haircut watches a bishop in a black carriage drawn by two black horses roll past bell-ringing churches.",
+  "e11_april_night": "On a black April night a small cart crosses dark fields in the rain toward a lone lit window of the manor among pines, with a green glow low in the sky.",
+  "e11_ista_dawn": "At dawn on the cliff above the Ista a girl in a light skirt faces the golden sunrise over the yellow fields while a young man waits under an old birch.",
+  "e11_turkish_sofa": "A young man sits alone on a Turkish sofa in a dim dining room, smoking, beside an empty place with a shawl, a clock ticking and a red dog on the stairs.",
+  "e11_cemetery": "In late autumn a lone young man walks toward the old cemetery wall of the monastery, its gate painted with a blue angel and trumpet, among leaning crosses.",
+  "e12_moon_sleigh": "Under a huge winter moon ringed by a halo, a pair of horses races a sleigh over the endless silver snow toward the night train.",
+  "e12_poetry_sofa": "In a lamp-lit room a young man reads verses aloud while a young woman lies turned away on a sofa, and a blizzard whirls beyond the window.",
+  "e12_grey_coat": "In the quiet editorial hall a small grey fur coat hangs on a peg above a pair of grey boots, with the low morning sun in the frosty window.",
+  "e12_amateur_play": "From the front row of a dark hall the audience watches a sunlit amateur play on a stage framed by red curtains.",
+  "e13_lenten_cabmen": "On a grey Lenten day idle cabmen with sleighs and horses stand at a snowy provincial corner while rooks wheel over the low houses and an officer strolls by.",
+  "e13_library_room": "In the shabby reading room of the old library the young poet and a thin schoolboy read at a round table beneath a lamp, shelves of worn books behind.",
+  "e13_hotel_dawn": "In a cold hotel room at grey dawn the young writer sits at a small table with paper and a candle, a pigeon huddled on the snowy windowsill.",
+  "e13_organ_grinder": "At a frosty green sunset a ragged blue-cold organ-grinder plays his old barrel organ on the snowy Bolkhovskaya while the young writer listens.",
+  "e13_church_wanderer": "In a candle-lit church a gaunt long-haired wanderer with a staff and black bag stands apart in golden light as the young man resolves to leave.",
+  "e14_night_train": "A young man sits alone in a bare third-class compartment at night, a swinging lantern lighting the wooden benches and a black snowy window.",
+  "e14_hotel_room": "In a hotel room, unlit candles stand before a mirror, white curtains hang in thaw light and a woman's hat and gloves lie on the sofa.",
+  "e14_poplar_street": "Under a blazing sun two brothers and a clerk walk the wooden pavement beneath tall poplars toward the white town cathedral.",
+  "e14_glass_gallery": "At evening a young woman sings beside the tea table and samovar in a glass gallery open to a yard with white acacias, two men listening.",
+  "e15_open_book_bedroom": "In the sunlit bedroom a tanned young man stands in his travelling coat before a bed and night table where a small book lies open.",
+  "e15_melon_field": "On an August evening a young man and a girl sit on the ground among melons beside a straw watchman's hut, a village beyond the steppe.",
+  "e15_empty_chair_rain": "At night with rain on the black window a man sits bowed on a couch by one candle, and beside the table an empty chair holds a shawl.",
+  "e15_brown_notebook": "At dusk by an open window over the Maritime Alps and the sea, a brown morocco notebook lies on a desk beside a lamp and a glass of mimosa."
+ },
+ "focus": {
+  "e01_estate_fields": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.44,
+    0.7
+   ],
+   [
+    0.72,
+    0.42
+   ]
+  ],
+  "e01_rye_beetle": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.58,
+    0.78
+   ],
+   [
+    0.3,
+    0.2
+   ]
+  ],
+  "e01_prison_house": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.58,
+    0.4
+   ],
+   [
+    0.72,
+    0.85
+   ]
+  ],
+  "e01_snow_blizzard": [
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.7,
+    0.82
+   ]
+  ],
+  "e01_morning_yard": [
+   [
+    0.55,
+    0.7
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "e02_village_church": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.77,
+    0.3
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "e02_easter_christ_bearers": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.6,
+    0.45
+   ],
+   [
+    0.2,
+    0.9
+   ]
+  ],
+  "e02_attic_search": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.72,
+    0.4
+   ],
+   [
+    0.3,
+    0.65
+   ]
+  ],
+  "e02_lukomorye": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.69,
+    0.5
+   ],
+   [
+    0.4,
+    0.6
+   ]
+  ],
+  "e03_field_estate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.33,
+    0.9
+   ],
+   [
+    0.69,
+    0.7
+   ]
+  ],
+  "e03_church_gold": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.62,
+    0.9
+   ]
+  ],
+  "e03_icon_prayer": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.62,
+    0.8
+   ],
+   [
+    0.42,
+    0.7
+   ]
+  ],
+  "e03_colt_harrow": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.8
+   ],
+   [
+    0.75,
+    0.9
+   ]
+  ],
+  "e04_old_road_willow": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.78,
+    0.4
+   ],
+   [
+    0.5,
+    0.9
+   ]
+  ],
+  "e04_toll_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.74,
+    0.62
+   ],
+   [
+    0.78,
+    0.4
+   ]
+  ],
+  "e04_illumination": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.33,
+    0.93
+   ]
+  ],
+  "e04_late_autumn_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.3
+   ],
+   [
+    0.7,
+    0.7
+   ]
+  ],
+  "e05_vespers": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.4,
+    0.88
+   ]
+  ],
+  "e05_epiphany_frost": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.65,
+    0.2
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "e05_batur_maple": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.8
+   ],
+   [
+    0.62,
+    0.3
+   ]
+  ],
+  "e05_cliff_town": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.32,
+    0.92
+   ],
+   [
+    0.64,
+    0.75
+   ]
+  ],
+  "e06_spring_valley": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.42
+   ],
+   [
+    0.75,
+    0.2
+   ]
+  ],
+  "e06_troika_rye": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.45,
+    0.8
+   ],
+   [
+    0.8,
+    0.3
+   ]
+  ],
+  "e06_winter_estate": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.8,
+    0.9
+   ],
+   [
+    0.35,
+    0.3
+   ]
+  ],
+  "e06_pisarev_hall": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.4,
+    0.75
+   ],
+   [
+    0.8,
+    0.9
+   ]
+  ],
+  "e06_night_light": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.9
+   ],
+   [
+    0.85,
+    0.52
+   ]
+  ],
+  "e07_night_before_funeral": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.78,
+    0.9
+   ]
+  ],
+  "e07_church_candles": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.5,
+    0.15
+   ]
+  ],
+  "e07_spring_with_anhen": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.88
+   ],
+   [
+    0.15,
+    0.55
+   ]
+  ],
+  "e07_moonlit_garden": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.72,
+    0.22
+   ],
+   [
+    0.43,
+    0.9
+   ]
+  ],
+  "e07_storm_road": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.3
+   ],
+   [
+    0.3,
+    0.95
+   ]
+  ],
+  "e08_june_pond": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.82
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "e08_mowing": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.95
+   ],
+   [
+    0.65,
+    0.78
+   ]
+  ],
+  "e08_gallop": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.88,
+    0.58
+   ]
+  ],
+  "e08_winter_village": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.62,
+    0.9
+   ]
+  ],
+  "e09_last_days_nest": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.66,
+    0.85
+   ],
+   [
+    0.3,
+    0.6
+   ]
+  ],
+  "e09_nightingale_forest": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.8
+   ],
+   [
+    0.35,
+    0.35
+   ]
+  ],
+  "e09_gift_of_the_gun": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.28,
+    0.65
+   ],
+   [
+    0.7,
+    0.4
+   ]
+  ],
+  "e09_stormy_night": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.7,
+    0.9
+   ],
+   [
+    0.43,
+    0.68
+   ]
+  ],
+  "e09_night_express": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.8,
+    0.65
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "e10_student_evening": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.34,
+    0.75
+   ],
+   [
+    0.88,
+    0.82
+   ]
+  ],
+  "e10_ganski_piano": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.36,
+    0.46
+   ],
+   [
+    0.7,
+    0.88
+   ]
+  ],
+  "e10_crimea_road": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.42,
+    0.78
+   ],
+   [
+    0.78,
+    0.55
+   ]
+  ],
+  "e10_orel_editorial": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.78,
+    0.9
+   ],
+   [
+    0.6,
+    0.5
+   ]
+  ],
+  "e10_funeral_salon": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.2
+   ],
+   [
+    0.3,
+    0.55
+   ]
+  ],
+  "e11_orel_bishop": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.28,
+    0.75
+   ],
+   [
+    0.73,
+    0.85
+   ]
+  ],
+  "e11_april_night": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.42,
+    0.78
+   ],
+   [
+    0.86,
+    0.6
+   ]
+  ],
+  "e11_ista_dawn": [
+   [
+    0.62,
+    0.5
+   ],
+   [
+    0.48,
+    0.9
+   ],
+   [
+    0.17,
+    0.65
+   ]
+  ],
+  "e11_turkish_sofa": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.36,
+    0.75
+   ],
+   [
+    0.93,
+    0.5
+   ]
+  ],
+  "e11_cemetery": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.28,
+    0.6
+   ],
+   [
+    0.65,
+    0.85
+   ]
+  ],
+  "e12_moon_sleigh": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.45,
+    0.85
+   ],
+   [
+    0.68,
+    0.25
+   ]
+  ],
+  "e12_poetry_sofa": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.4,
+    0.88
+   ],
+   [
+    0.78,
+    0.3
+   ]
+  ],
+  "e12_grey_coat": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.78,
+    0.3
+   ]
+  ],
+  "e12_amateur_play": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.5,
+    0.85
+   ]
+  ],
+  "e13_lenten_cabmen": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.28,
+    0.82
+   ],
+   [
+    0.6,
+    0.85
+   ]
+  ],
+  "e13_library_room": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.4,
+    0.75
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "e13_hotel_dawn": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.73,
+    0.5
+   ]
+  ],
+  "e13_organ_grinder": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.54,
+    0.75
+   ],
+   [
+    0.2,
+    0.45
+   ]
+  ],
+  "e13_church_wanderer": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.75,
+    0.75
+   ],
+   [
+    0.53,
+    0.55
+   ]
+  ],
+  "e14_night_train": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.2
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "e14_hotel_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.55,
+    0.52
+   ],
+   [
+    0.25,
+    0.6
+   ]
+  ],
+  "e14_poplar_street": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.8,
+    0.45
+   ],
+   [
+    0.2,
+    0.85
+   ]
+  ],
+  "e14_glass_gallery": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.62,
+    0.62
+   ]
+  ],
+  "e15_open_book_bedroom": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.54,
+    0.62
+   ],
+   [
+    0.17,
+    0.8
+   ]
+  ],
+  "e15_melon_field": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.46,
+    0.85
+   ],
+   [
+    0.16,
+    0.5
+   ]
+  ],
+  "e15_empty_chair_rain": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.9,
+    0.82
+   ]
+  ],
+  "e15_brown_notebook": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.88
+   ],
+   [
+    0.8,
+    0.82
+   ]
+  ]
+ },
+ "fx": {
+  "e01_snow_blizzard": "snow",
+  "e03_church_gold": "flicker",
+  "e03_icon_prayer": "flicker",
+  "e04_late_autumn_room": "flicker",
+  "e05_vespers": "flicker",
+  "e05_epiphany_frost": "snow",
+  "e05_batur_maple": "leaves",
+  "e06_pisarev_hall": "flicker",
+  "e07_church_candles": "flicker",
+  "e07_storm_road": "rain",
+  "e08_winter_village": "snow",
+  "e10_student_evening": "flicker",
+  "e10_ganski_piano": "flicker",
+  "e10_funeral_salon": "flicker",
+  "e11_april_night": "rain",
+  "e11_turkish_sofa": "flicker",
+  "e12_moon_sleigh": "snow",
+  "e12_poetry_sofa": "flicker",
+  "e13_lenten_cabmen": "snow",
+  "e13_church_wanderer": "flicker",
+  "e14_night_train": "flicker",
+  "e15_empty_chair_rain": "flicker"
+ },
+ "glossary": [
+  [
+   "verst, desyatina, pood, arshin",
+   "Russian measures: a verst is about 1.07 km (two thirds of a mile), a desyatina about 1.1 hectares (2.7 acres), a pood about 16 kg (36 lb), an arshin about 71 cm (28 in)."
+  ],
+  [
+   "estate, manor (usadba)",
+   "the house, outbuildings, garden and land of a landowning family; the Arseniev estates in the book lie in the black-earth country of central Russia."
+  ],
+  [
+   "tarantass, britzka, troika",
+   "the tarantass is a long, springless, four-wheeled country carriage; a britzka a light half-covered carriage; a troika a team of three horses abreast."
+  ],
+  [
+   "gymnasium",
+   "the Russian classical secondary school, with Latin and Greek, leading to the university; pupils wore a uniform and boarded with townspeople."
+  ],
+  [
+   "Church year",
+   "Lent and Passion Week lead to Easter (the Resurrection), the greatest feast; Spirits’ Day is Whit Monday; Yuletide (Svyatki) runs from Christmas to Epiphany, when the waters are blessed."
+  ],
+  [
+   "Little Russia",
+   "the old name for the Ukrainian lands of the empire (Poltava, Kharkov, Kiev); the Ukrainian songs in the book are heard there."
+  ],
+  [
+   "Pushkin, Lermontov, Gogol, Nadson",
+   "the poets and prose-writers the young Arseniev reads and recites; Semyon Nadson (1862–1887) was the poet of the 1880s whose melancholy verses a whole generation knew by heart."
+  ],
+  [
+   "The Lay of Igor’s Campaign",
+   "the medieval Russian epic of a prince’s raid on the steppe and his defeat, which Arseniev loves for its old words and its wide landscapes."
+  ],
+  [
+   "Zhelyabov, Pobedonostsev, “the First of March”",
+   "Zhelyabov was a leader of the revolutionary People’s Will, hanged in 1881 for the murder of Tsar Alexander II on 1 March; Pobedonostsev was the conservative adviser of the next tsars."
+  ]
+ ],
+ "thumb_art": "e01_estate_fields",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVEL<br>IN FIVE BOOKS",
+ "cover_bg": [
+  "#16202e",
+  "#12160f"
+ ],
+ "summary": "An old man in exile looks back on the Russia of his boyhood and youth: a decaying country estate, the gymnasium of a provincial town, first poems and first loves, and at last Lika. Bunin’s great autobiographical novel in five books, the work on which his Nobel Prize largely rests.",
+ "site_description": "“I was born half a century ago, in central Russia, in the country, on my father’s estate.” So begins the story of Alexei Arseniev, told by an old man in exile who remembers the smells, the sounds and the light of a vanished Russia: the manor and the fields around it, the threshing floors and the Easter night, the gymnasium of a provincial town, the death of a sister, the first poems, the journeys by train, a young man’s search for what to do with his life, and the woman he loved. Ivan Bunin wrote the novel in France between 1927 and 1939 and received the Nobel Prize in 1933, in large part for it. Complete in five books and 107 chapters, in a new English translation made for this edition from the Russian original; the Russian text and illustrations alongside.",
+ "tags": [
+  "Bunin",
+  "Ivan Bunin",
+  "The Life of Arseniev",
+  "Arsenyev",
+  "Nobel Prize",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "autobiographical novel",
+  "public domain",
+  "English translation"
+ ],
+ "hashtags": "#Bunin #classicliterature #russianliterature #publicdomain #novel",
+ "ru": {
+  "title": "Жизнь Арсеньева",
+  "author": "Иван Бунин",
+  "names": {
+   "1.I": "Вещи и дела",
+   "1.II": "Первое воспоминание",
+   "1.III": "Поездка в город",
+   "1.IV": "Отец, мать и няня",
+   "1.V": "Бледная осенняя луна",
+   "1.VI": "За людской избой",
+   "1.VII": "Всюду своя прелесть",
+   "1.VIII": "День в усадьбе",
+   "1.IX": "Рождественская обедня",
+   "1.X": "Чувство смерти",
+   "1.XI": "Мальчик в зеркале",
+   "1.XII": "Человек в сюртучке",
+   "1.XIII": "Кинжал и сабля",
+   "1.XIV": "Замки, пальмы и жирафы",
+   "1.XV": "Пушкин и Гоголь",
+   "1.XVI": "Подлинная жизнь была бедна",
+   "1.XVII": "Первая болезнь, первые смерти",
+   "1.XVIII": "Жития святых",
+   "1.XIX": "Синий картузик",
+   "1.XX": "Августовская охота",
+   "1.XXI": "Сон в березовой роще",
+   "2.I": "Чернавская дорога",
+   "2.II": "Дороги к старому городу",
+   "2.III": "В доме Ростовцевых",
+   "2.IV": "Гордость Ростовцева",
+   "2.V": "Гимназические годы",
+   "2.VI": "Город в праздники",
+   "2.VII": "Первые холода",
+   "2.VIII": "Дворянская гостиница",
+   "2.IX": "Всенощная в церкви Воздвиженья",
+   "2.X": "Зимние дни и бал",
+   "2.XI": "Кружок дворян-гимназистов",
+   "2.XII": "Русская жажда праздника",
+   "2.XIII": "Старый клен и вокзал",
+   "2.XIV": "После ареста",
+   "2.XV": "Пробуждение",
+   "2.XVI": "Почему я бросил гимназию",
+   "2.XVII": "Метель и железная дорога",
+   "2.XVIII": "Зима поэтов",
+   "2.XIX": "Смерть Писарева",
+   "3.I": "Утро похорон",
+   "3.II": "Похороны",
+   "3.III": "Поминальный обед",
+   "3.IV": "Отъезд Анхен",
+   "3.V": "Полная жизнь",
+   "3.VI": "Лунные ночи",
+   "3.VII": "Девочка в сером платье",
+   "3.VIII": "Пушкин",
+   "3.IX": "Лето и бессонные ночи",
+   "3.X": "Косьба и молотьба",
+   "3.XI": "Ночная дорога в город",
+   "3.XII": "Хлебный торговец",
+   "3.XIII": "Тонька",
+   "3.XIV": "Гроза над прудом",
+   "4.I": "Разлетается гнездо",
+   "4.II": "Весна выздоровления",
+   "4.III": "Кукушка в лесу",
+   "4.IV": "Балавин на ярмарке",
+   "4.V": "Что такое жизнь",
+   "4.VI": "Смерть Кабардинки",
+   "4.VII": "Оля в пустом доме",
+   "4.VIII": "Кроптовка и Лермонтов",
+   "4.IX": "Бурная ночь",
+   "4.X": "Первая дорога",
+   "4.XI": "Ночной поезд на юг",
+   "4.XII": "Первый день в Харькове",
+   "4.XIII": "Харьковский круг",
+   "4.XIV": "Записная книжка, которую не купить",
+   "4.XV": "На юг, к морю",
+   "4.XVI": "Слово о полку Игореве",
+   "4.XVII": "Редакция в Орле",
+   "4.XVIII": "Лика",
+   "4.XIX": "Траурный поезд",
+   "4.XX": "Зима на юге Франции",
+   "4.XXI": "Прощание",
+   "4.XXII": "Ночной мистраль",
+   "5.I": "Последние юношеские дни",
+   "5.II": "Возвращение в Батурино",
+   "5.III": "Паровоз и именинный обед",
+   "5.IV": "Вопросы доктора",
+   "5.V": "Подворье на Щепной площади",
+   "5.VI": "Ночной поезд",
+   "5.VII": "Зима в Орле",
+   "5.VIII": "Споры о стихах и о театре",
+   "5.IX": "Бал",
+   "5.X": "Любительский спектакль",
+   "5.XI": "Провинциальные великопостные дни",
+   "5.XII": "Ночь на вокзале",
+   "5.XIII": "С чего начать",
+   "5.XIV": "Тетрадь в черной клеенке",
+   "5.XV": "Решение уехать",
+   "5.XVI": "Ночной поезд в Витебск",
+   "5.XVII": "Петербург, Москва и встреча",
+   "5.XVIII": "Весной на юг",
+   "5.XIX": "Город в садах",
+   "5.XX": "Утро и служба в управе",
+   "5.XXI": "Летний день в Малороссии",
+   "5.XXII": "Вечера",
+   "5.XXIII": "Дорога на Шишаки",
+   "5.XXIV": "Семейное счастье",
+   "5.XXV": "Прогулки в одиночку",
+   "5.XXVI": "Хранитель библиотеки",
+   "5.XXVII": "Скитания",
+   "5.XXVIII": "Зима праздников",
+   "5.XXIX": "Записка",
+   "5.XXX": "Возвращение в Батурино",
+   "5.XXXI": "Сон о ней"
+  },
+  "note": "Роман в пяти книгах, 1927–1939. Полный текст для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с azbyka.ru (роман по изданию «Советская Россия», 1982): все пять книг, 107 глав, без сокращений; Бунин нумеровал главы, но названий им не давал, поэтому названия глав редакционные, сделаны для этого издания. Исправлены семь явных ошибок распознавания (опечатки и случайный номер сноски во французском отрывке первой книги, латинские буквы в украинской фразе); тире приведены к единому виду. Английский перевод сделан для этого издания с русского оригинала, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "«Я родился полвека тому назад, в средней России, в деревне, в отцовской усадьбе». Так начинается рассказ Алексея Арсеньева, который старик в изгнании ведёт о потерянной России: о барском доме и окрестных полях, о гумне и пасхальной ночи, о гимназии в уездном городе, о смерти сестры, о первых стихах, о железнодорожных дорогах, о поисках места в жизни и о женщине, которую он любил. Бунин писал роман во Франции в 1927–1939 годах, и получил в 1933 году Нобелевскую премию во многом за него. Полностью, пять книг, 107 глав; английский перевод сделан для этого издания.",
+  "thumb_sub": "РОМАН<br>В ПЯТИ КНИГАХ",
+  "hashtags": "#Бунин #русскаяклассика #общественноедостояние #роман",
+  "tags": [
+   "Бунин",
+   "Иван Бунин",
+   "Жизнь Арсеньева",
+   "Нобелевская премия",
+   "русская классика",
+   "роман",
+   "читать онлайн"
+  ]
+ }
+}

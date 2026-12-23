@@ -1,0 +1,123 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "1.3.XII",
+   "ru_par": 8,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "20-го ноября 1805 года",
+   "en": "November 30, 1805",
+   "note": "Date of the disposition is the twentieth (day of Austerlitz); English has 30 (misprint)."
+  },
+  {
+   "chapter": "1.3.XII",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "omission",
+   "ru": "В 8-м часу приехал ординарец Багратиона",
+   "en": "At last Bagratión’s orderly came",
+   "note": "Time detail (in the eighth hour) not rendered; minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.3.X",
+   "old": "Quelle Au terrible chose",
+   "new": "Quelle terrible chose",
+   "why": "stray word 'Au' inside the French phrase (Maude: Quelle terrible chose que la guerre)"
+  },
+  {
+   "chapter": "1.3.XII",
+   "old": "Fluegel dse Feindes",
+   "new": "Fluegel des Feindes",
+   "why": "typo in German (dse -> des)"
+  },
+  {
+   "chapter": "1.3.XII",
+   "old": "он стоял c Несвицким",
+   "new": "он стоял с Несвицким",
+   "why": "Latin 'c' instead of Cyrillic 'с'"
+  },
+  {
+   "chapter": "1.3.XIII",
+   "old": "Он вздрогнул и открыл глава.",
+   "new": "Он вздрогнул и открыл глаза.",
+   "why": "typo: глава -> глаза"
+  },
+  {
+   "chapter": "1.3.XIII",
+   "old": "достоин моего народа, вас и меня.",
+   "new": "достоин моего народа, вас и меня. Наполеон\".",
+   "why": "WS lacks Napoleon's signature and closing quote that AZ has; Maude has NAPOLEON"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.3.XII",
+   "old": "November 30, 1805",
+   "new": "November 20, 1805",
+   "why": "date misprint; the Russian and history give the twentieth"
+  },
+  {
+   "chapter": "1.3.XII",
+   "old": "Dohktúrov, a little man",
+   "new": "Dokhtúrov, a little man",
+   "why": "misspelling, consistent with Dokhtúrov elsewhere"
+  },
+  {
+   "chapter": "1.3.XII",
+   "old": "Dohktúrov noted them down",
+   "new": "Dokhtúrov noted them down",
+   "why": "misspelling, consistent with Dokhtúrov elsewhere"
+  },
+  {
+   "chapter": "1.3.XIII",
+   "old": "his love devotion to the sovereign",
+   "new": "his love and devotion to the sovereign",
+   "why": "missing word 'and'"
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "1.3.XIII",
+   "ru_par": 43,
+   "decision": "az",
+   "note": "AZ keeps Napoleon's signature and the closing quote mark; Maude has the signature NAPOLEON as a separate paragraph, so WS is truncated."
+  }
+ ],
+ "captions": {
+  "1.3.X": {
+   "en": "Rostóv sees the Emperor at Wischau",
+   "ru": "Ростов видит государя под Вишау"
+  },
+  "1.3.XI": {
+   "en": "Dolgorúkov and Andrew before the battle",
+   "ru": "Накануне сражения: Долгоруков и князь Андрей"
+  },
+  "1.3.XII": {
+   "en": "Council of war at Kutúzov's",
+   "ru": "Военный совет у Кутузова"
+  },
+  "1.3.XIII": {
+   "en": "Night picket and Napoleon's proclamation",
+   "ru": "Ночь в цепи, приказ Наполеона"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "1.3.XIII",
+   "note": "RU[7] 'А кто ё знает' kept as printed (dialect spelling)."
+  },
+  {
+   "chapter": "1.3.XII",
+   "note": "RU[29] has an editorial '[ни]' inside Tolstoy's text; left alone."
+  },
+  {
+   "chapter": "1.3.X",
+   "note": "English EN[0] adds 'of November' to the date (sixteenth); harmless addition, not reported."
+  }
+ ],
+ "source_notes": "Pairings in all four chapters are correct; no alignment fixes. Chapter 1.3.XII has Maude's date misprint (30 for 20 November) and her 'Dohktúrov' misspelling.",
+ "coverage": "All four chapters (1.3.X-1.3.XIII) read in full, every group, both languages; plus a regex scan for mixed scripts, doubled words and stray asterisks."
+}

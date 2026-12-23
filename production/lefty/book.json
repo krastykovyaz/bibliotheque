@@ -1,0 +1,806 @@
+{
+ "slug": "lefty",
+ "prefix": "Lefty",
+ "lang": "en",
+ "title": "Lefty",
+ "subtitle": "The Tale of the Cross-Eyed Left-Hander of Tula and the Steel Flea",
+ "author": "Nikolai Leskov",
+ "author_ru": "Николай Лесков",
+ "year": 1881,
+ "title_original": "Левша (Сказ о тульском косом левше и о стальной блохе)",
+ "publication_note": "first published in the newspaper «Русь», 1881",
+ "source_note": "Text from ilibrary.ru, after N. S. Leskov, Collected Works in 11 volumes, Moscow, 1958, vol. 7.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX"
+ ],
+ "names": {
+  "I": "After the Council",
+  "II": "The Pistol",
+  "III": "The Steel Flea",
+  "IV": "The New Tsar",
+  "V": "The Gunsmiths of Tula",
+  "VI": "Gone from Town",
+  "VII": "Behind Shutters",
+  "VIII": "Full Gallop",
+  "IX": "Off Comes the Roof",
+  "X": "Without a Dockyment",
+  "XI": "Behind the Stove",
+  "XII": "No Dansay",
+  "XIII": "The Smallscope",
+  "XIV": "Little Nails",
+  "XV": "Lefty in London",
+  "XVI": "The Old Guns",
+  "XVII": "The Wager",
+  "XVIII": "Two Fates",
+  "XIX": "A Word for the Tsar",
+  "XX": "The Legend"
+ },
+ "art": {
+  "I": "01_europe_road",
+  "II": "03_kunstkammer",
+  "III": "06_sugar_works",
+  "IV": "12_empress_casket",
+  "V": "15_tula_town",
+  "VI": "16_three_walkers",
+  "VII": "17_stone_cross",
+  "VIII": "19_troika",
+  "IX": "20_roof_off",
+  "X": "22_lefty_in_calash",
+  "XI": "23_behind_stove",
+  "XII": "24_princess_key",
+  "XIII": "26_smallscope",
+  "XIV": "29_bathhouse",
+  "XV": "30_road_london",
+  "XVI": "36_english_works",
+  "XVII": "40_sea_devil",
+  "XVIII": "42_embassy_bed",
+  "XIX": "45_platov_old",
+  "XX": "48_tula_today"
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_europe_road"
+  },
+  {
+   "id": 8,
+   "art": "02_platov_night"
+  },
+  {
+   "id": 10,
+   "art": "03_kunstkammer"
+  },
+  {
+   "id": 27,
+   "art": "04_pistol_lock"
+  },
+  {
+   "id": 43,
+   "art": "05_platov_awake"
+  },
+  {
+   "id": 49,
+   "art": "06_sugar_works"
+  },
+  {
+   "id": 61,
+   "art": "07_pyramids"
+  },
+  {
+   "id": 65,
+   "art": "08_empty_tray"
+  },
+  {
+   "id": 99,
+   "art": "09_flea_dance"
+  },
+  {
+   "id": 101,
+   "art": "10_diamond_nut"
+  },
+  {
+   "id": 119,
+   "art": "11_road_home"
+  },
+  {
+   "id": 125,
+   "art": "12_empress_casket"
+  },
+  {
+   "id": 130,
+   "art": "13_new_tsar"
+  },
+  {
+   "id": 140,
+   "art": "14_platov_couch"
+  },
+  {
+   "id": 156,
+   "art": "15_tula_town"
+  },
+  {
+   "id": 175,
+   "art": "16_three_walkers"
+  },
+  {
+   "id": 180,
+   "art": "17_stone_cross"
+  },
+  {
+   "id": 181,
+   "art": "18_shuttered_house"
+  },
+  {
+   "id": 187,
+   "art": "19_troika"
+  },
+  {
+   "id": 192,
+   "art": "20_roof_off"
+  },
+  {
+   "id": 213,
+   "art": "21_open_casket"
+  },
+  {
+   "id": 234,
+   "art": "22_lefty_in_calash"
+  },
+  {
+   "id": 246,
+   "art": "23_behind_stove"
+  },
+  {
+   "id": 257,
+   "art": "24_princess_key"
+  },
+  {
+   "id": 265,
+   "art": "25_porch"
+  },
+  {
+   "id": 277,
+   "art": "26_smallscope"
+  },
+  {
+   "id": 290,
+   "art": "27_lefty_before_tsar"
+  },
+  {
+   "id": 322,
+   "art": "28_horseshoe"
+  },
+  {
+   "id": 353,
+   "art": "29_bathhouse"
+  },
+  {
+   "id": 355,
+   "art": "30_road_london"
+  },
+  {
+   "id": 357,
+   "art": "31_inn_table"
+  },
+  {
+   "id": 366,
+   "art": "32_toast"
+  },
+  {
+   "id": 382,
+   "art": "33_questions"
+  },
+  {
+   "id": 403,
+   "art": "34_english_parlour"
+  },
+  {
+   "id": 455,
+   "art": "34b_matchmaker"
+  },
+  {
+   "id": 465,
+   "art": "35_english_ladies"
+  },
+  {
+   "id": 489,
+   "art": "36_english_works"
+  },
+  {
+   "id": 492,
+   "art": "37_gun_barrel"
+  },
+  {
+   "id": 517,
+   "art": "38_ship_deck"
+  },
+  {
+   "id": 525,
+   "art": "39_two_drinkers"
+  },
+  {
+   "id": 552,
+   "art": "40_sea_devil"
+  },
+  {
+   "id": 564,
+   "art": "41_petersburg_quay"
+  },
+  {
+   "id": 566,
+   "art": "42_embassy_bed"
+  },
+  {
+   "id": 571,
+   "art": "43_sledge_night"
+  },
+  {
+   "id": 572,
+   "art": "44_corridor"
+  },
+  {
+   "id": 585,
+   "art": "45_platov_old"
+  },
+  {
+   "id": 591,
+   "art": "46_last_words"
+  },
+  {
+   "id": 598,
+   "art": "47_crimea"
+  },
+  {
+   "id": 605,
+   "art": "48_tula_today"
+  },
+  {
+   "id": 607,
+   "art": "49_smithy_lamp"
+  }
+ ],
+ "art_alt": {
+  "01_europe_road": "The Emperor's carriage and troika on a road in Europe, Platov beside him",
+  "02_platov_night": "Platov snoring under his felt cloak, icons and a flask by candlelight",
+  "03_kunstkammer": "A hall of curiosities with the statue of Apollo holding a gun and a pistol",
+  "04_pistol_lock": "A screwdriver opening the lock of a pistol, with the word Tula inside",
+  "05_platov_awake": "Platov sitting up at night with a candle and a glass",
+  "06_sugar_works": "Boiling vats and sugar loaves at an English sugar works",
+  "07_pyramids": "A cabinet of curiosities with little pyramids, stones and a stuffed crocodile",
+  "08_empty_tray": "English workmen offering the Tsar a silver tray with one tiny speck",
+  "09_flea_dance": "The steel flea dancing on a silver tray with a key in its belly",
+  "10_diamond_nut": "A diamond nut opened in two, a gold snuffbox and silver coins",
+  "11_road_home": "The Tsar and Platov in a carriage, a long pipe smoking out of the window",
+  "12_empress_casket": "The widowed Empress in black beside the open casket",
+  "13_new_tsar": "The new Tsar looking into his brother's casket by candlelight",
+  "14_platov_couch": "Old Platov lying on his couch smoking a pipe",
+  "15_tula_town": "Tula with its kremlin and chimneys, Platov showing the flea to three gunsmiths",
+  "16_three_walkers": "Three craftsmen with bags walking out of the town gate at sunset",
+  "17_stone_cross": "Three men praying before the icon of Saint Nicholas and a stone cross by a river",
+  "18_shuttered_house": "A little house at night with closed shutters and light in the cracks",
+  "19_troika": "Platov's calash at full gallop with two Cossacks on the box",
+  "20_roof_off": "Cossacks lifting the roof off the craftsmen's little house with a beam",
+  "21_open_casket": "Platov opening the casket and finding the flea as before",
+  "22_lefty_in_calash": "Lefty at Platov's feet in the galloping calash",
+  "23_behind_stove": "Platov hiding the casket behind a palace stove",
+  "24_princess_key": "A young princess trying to wind the flea",
+  "25_porch": "Platov seizing Lefty by the hair on the palace steps",
+  "26_smallscope": "A brass microscope on a red cushion before the Tsar",
+  "27_lefty_before_tsar": "Lefty in torn clothes standing before the Tsar in a great hall",
+  "28_horseshoe": "Through the lens: a tiny golden horseshoe on the flea's steel foot",
+  "29_bathhouse": "Lefty being scrubbed in a bath tub, a red court kaftan waiting",
+  "30_road_london": "Lefty singing in a carriage on the road from Petersburg to London",
+  "31_inn_table": "Lefty at an English inn table before a flaming pudding",
+  "32_toast": "Englishmen raising their glasses to Lefty",
+  "33_questions": "Englishmen questioning Lefty beside a blackboard of sums",
+  "34_english_parlour": "Lefty by an English fireside, two gentlemen persuading him to stay",
+  "34b_matchmaker": "A Tula room with lace and a samovar, a matchmaker and a young woman",
+  "35_english_ladies": "English ladies in large bonnets, a monkey in a cape and a puzzled Lefty",
+  "36_english_works": "An English workshop with a multiplication table on the wall",
+  "37_gun_barrel": "Lefty putting his finger into the muzzle of an old gun",
+  "38_ship_deck": "Lefty sitting on deck under a tarpaulin, looking towards home",
+  "39_two_drinkers": "Lefty and the half-skipper drinking across a barrel at sea",
+  "40_sea_devil": "A comic ginger, red-brown devil rising from the waves beside the ship",
+  "41_petersburg_quay": "Two carts on the Petersburg quay carrying the two drinkers different ways",
+  "42_embassy_bed": "The half-skipper in a feather bed attended by a doctor and an apothecary",
+  "43_sledge_night": "Lefty lying uncovered in a sledge on a snowy night",
+  "44_corridor": "Lefty lying on the floor of a dim hospital corridor",
+  "45_platov_old": "The half-skipper pleading with old Platov",
+  "46_last_words": "Lefty on a hospital cot, a doctor bending to hear him, one candle",
+  "47_crimea": "Muskets, bricks and army tents in the Crimea",
+  "48_tula_today": "A factory with tall chimneys in Tula and workmen walking home",
+  "49_smithy_lamp": "An anvil, hammers and the shod steel flea by candlelight"
+ },
+ "focus": {
+  "01_europe_road": [
+   [
+    0.55,
+    0.75
+   ],
+   [
+    0.26,
+    0.7
+   ],
+   [
+    0.75,
+    0.4
+   ]
+  ],
+  "03_kunstkammer": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.16,
+    0.75
+   ],
+   [
+    0.84,
+    0.75
+   ]
+  ],
+  "04_pistol_lock": [
+   [
+    0.48,
+    0.55
+   ],
+   [
+    0.65,
+    0.35
+   ],
+   [
+    0.3,
+    0.55
+   ]
+  ],
+  "09_flea_dance": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.38,
+    0.45
+   ],
+   [
+    0.5,
+    0.8
+   ]
+  ],
+  "15_tula_town": [
+   [
+    0.7,
+    0.75
+   ],
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.7,
+    0.4
+   ]
+  ],
+  "17_stone_cross": [
+   [
+    0.56,
+    0.6
+   ],
+   [
+    0.35,
+    0.6
+   ],
+   [
+    0.8,
+    0.8
+   ]
+  ],
+  "18_shuttered_house": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.33,
+    0.6
+   ],
+   [
+    0.68,
+    0.6
+   ]
+  ],
+  "20_roof_off": [
+   [
+    0.58,
+    0.45
+   ],
+   [
+    0.2,
+    0.75
+   ],
+   [
+    0.58,
+    0.7
+   ]
+  ],
+  "28_horseshoe": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.62,
+    0.65
+   ]
+  ],
+  "26_smallscope": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.78,
+    0.65
+   ]
+  ],
+  "27_lefty_before_tsar": [
+   [
+    0.52,
+    0.65
+   ],
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.66,
+    0.55
+   ]
+  ],
+  "40_sea_devil": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.74,
+    0.65
+   ],
+   [
+    0.22,
+    0.4
+   ]
+  ]
+ },
+ "fx": {
+  "43_sledge_night": "snow",
+  "39_two_drinkers": "rain",
+  "40_sea_devil": "rain",
+  "02_platov_night": "flicker",
+  "05_platov_awake": "flicker",
+  "09_flea_dance": "flicker",
+  "12_empress_casket": "flicker",
+  "13_new_tsar": "flicker",
+  "17_stone_cross": "flicker",
+  "18_shuttered_house": "flicker",
+  "34_english_parlour": "flicker",
+  "46_last_words": "flicker",
+  "49_smithy_lamp": "flicker",
+  "11_road_home": "leaves"
+ },
+ "episodes": [
+  {
+   "title": "The Steel Flea",
+   "from_part": "I",
+   "to_part": "X",
+   "thumb_art": "09_flea_dance",
+   "blurb": "The English give Tsar Alexander a steel flea that dances. Years later three gunsmiths of Tula lock themselves in to outdo it, and Platov carries one of them off to Petersburg.",
+   "title_ru": "Стальная блоха",
+   "blurb_ru": "Англичане дарят государю Александру Павловичу стальную блоху, которая танцует. Через годы три тульских оружейника запираются в домике, чтобы превзойти их, а Платов увозит одного из мастеров в Петербург."
+  },
+  {
+   "title": "Lefty Goes to England",
+   "from_part": "XI",
+   "to_part": "XX",
+   "thumb_art": "27_lefty_before_tsar",
+   "blurb": "What did the Tula men do to the flea? Lefty must explain it to the Tsar, then travel to London, and then find his way home across a stormy sea.",
+   "title_ru": "Левша в Англии",
+   "blurb_ru": "Что же туляки сделали с блохой? Левше предстоит объяснить это государю, потом съездить в Лондон и вернуться домой по бурному морю."
+  }
+ ],
+ "glossary": [
+  [
+   "Anglish",
+   "аглицкий: the folk word for “English”."
+  ],
+  [
+   "internecine conversations",
+   "междоусобные разговоры: for friendly, private talks."
+  ],
+  [
+   "soap-and-sawmills",
+   "мыльно-пильные заводы: soap works and sawmills run together."
+  ],
+  [
+   "sour-lyarka",
+   "кислярка: kizlyarka, a grape vodka from Kizlyar."
+  ],
+  [
+   "two-sitter",
+   "двухсестная карета: a carriage for two."
+  ],
+  [
+   "bustaliers",
+   "бюстры: busts and chandeliers in one word."
+  ],
+  [
+   "balderdachin",
+   "валдахин: a baldachin, a canopy."
+  ],
+  [
+   "Apollo Pail-vedere",
+   "Аболон полведерский: the Apollo Belvedere; “half-bucket” in Russian."
+  ],
+  [
+   "stormometer",
+   "буреметр: a barometer."
+  ],
+  [
+   "cameel-hair mantoons",
+   "мерблюзьи мантоны: camel-hair cloaks."
+  ],
+  [
+   "unsoakables",
+   "непромокабли: waterproofs."
+  ],
+  [
+   "expectoration",
+   "ажидация: expectation; here a stubborn pose."
+  ],
+  [
+   "twelve nations",
+   "дванадесять язык: Napoleon's army of 1812."
+  ],
+  [
+   "Candelabria",
+   "Канделабрия: Calabria."
+  ],
+  [
+   "Molvo",
+   "молво: sugar named after a manufacturer, Molvo."
+  ],
+  [
+   "nymphosoria",
+   "нимфозория: infusoria; here any marvellous tiny creature."
+  ],
+  [
+   "ceramid",
+   "керамида: a pyramid."
+  ],
+  [
+   "smallscope",
+   "мелкоскоп: a microscope."
+  ],
+  [
+   "dansay",
+   "дансе: French danser, to dance."
+  ],
+  [
+   "fairiations",
+   "верояции: variations."
+  ],
+  [
+   "quad-drill",
+   "кавриль: a quadrille."
+  ],
+  [
+   "mother-of-purl",
+   "преламут: mother-of-pearl."
+  ],
+  [
+   "grouch-couch",
+   "досадная укушетка: a “couchette” for sulking, with a bite in it."
+  ],
+  [
+   "whistle-orderlies",
+   "свистовые: orderlies (вестовые) who rush about whistling."
+  ],
+  [
+   "two nineties of versts",
+   "два девяносто верст: the peasant way of saying 180 versts."
+  ],
+  [
+   "sweaty spiral",
+   "потная спираль: thick, stale air."
+  ],
+  [
+   "dockyment",
+   "тугамент: a document, a passport."
+  ],
+  [
+   "Count Kisselrode",
+   "граф Кисельвроде: Count Nesselrode; kissel is a fruit jelly."
+  ],
+  [
+   "chill-pudding",
+   "студинг: pudding, crossed with студень, cold jelly."
+  ],
+  [
+   "libelleton",
+   "клеветон: a feuilleton, with libel (клевета) in it."
+  ],
+  [
+   "public-police gazettes",
+   "публицейские ведомости: public and police at once."
+  ],
+  [
+   "symphon, air-fix",
+   "симфон, ерфикс: a soda siphon and its fizzy gas."
+  ],
+  [
+   "Half-Dream Book",
+   "Полусонник: сонник, a book of dreams, heard as “half-asleep”."
+  ],
+  [
+   "grandez-vous",
+   "грандеву: a rendezvous."
+  ],
+  [
+   "drum-table",
+   "долбица умножения: the multiplication table, drummed in."
+  ],
+  [
+   "stiblets",
+   "щиглеты: a kind of boots."
+  ],
+  [
+   "trepeater",
+   "трепетир: a repeater, a watch that strikes."
+  ],
+  [
+   "tar-present",
+   "презент: брезент, a tarpaulin."
+  ],
+  [
+   "Mediterrible Sea",
+   "Твердиземное море: the Mediterranean; “hard land” in Russian."
+  ],
+  [
+   "sea-pig",
+   "морская свинка: a guinea pig, said instead of seasickness."
+  ],
+  [
+   "half-skipper",
+   "полшкипер: подшкипер, a mate or under-skipper."
+  ],
+  [
+   "parry",
+   "парей: a pari, a wager."
+  ],
+  [
+   "water-goggler",
+   "водоглаз: водолаз, a diver."
+  ],
+  [
+   "chicken with mice",
+   "курица с рысью: chicken with rice; рысь is a lynx."
+  ],
+  [
+   "apple-plexy",
+   "пуплекция: apoplexy, a stroke."
+  ],
+  [
+   "sheepkin, humankin",
+   "шуба овечкина, душа человечкина: the Englishman's broken Russian."
+  ],
+  [
+   "pleasure-squirt",
+   "плезирная трубка: a clyster pipe."
+  ],
+  [
+   "Platov",
+   "М. И. Платов, ataman of the Don Cossacks in 1812."
+  ],
+  [
+   "verst",
+   "about 1.07 kilometres."
+  ]
+ ],
+ "thumb_art": "09_flea_dance",
+ "thumb_position": "50% 50%",
+ "cover_bg": [
+  "#16224a",
+  "#4a1c22"
+ ],
+ "summary": "The English forge a steel flea that dances. Three gunsmiths of Tula, one of them cross-eyed and left-handed, set out to do better, and shoe it. Leskov's comic and bitter tale of Russian skill, told in a folk narrator's wonderfully mangled words.",
+ "site_description": "When the English present Emperor Alexander with a steel flea so small it can only be wound through a microscope, the Cossack Platov will not hear that Russians cannot match it. In Tula three gunsmiths lock their shutters and set to work. What they make carries the cross-eyed Lefty to the Tsar, to London, and home again to a country that has no use for him. Leskov's celebrated tale of 1881, in a new translation that answers its folk puns with English ones: smallscope, nymphosoria, the Mediterrible Sea. The complete text, all twenty chapters.",
+ "tags": [
+  "Leskov",
+  "Nikolai Leskov",
+  "Lefty",
+  "The Left-Handed Craftsman",
+  "The Steel Flea",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Leskov #Lefty #audiobook #classicliterature #russianliterature",
+ "ru": {
+  "title": "Левша",
+  "author": "Николай Лесков",
+  "names": {
+   "I": "После венского совета",
+   "II": "Пистоля",
+   "III": "Стальная блоха",
+   "IV": "Новый государь",
+   "V": "Тульские оружейники",
+   "VI": "Ушли из города",
+   "VII": "За ставнями",
+   "VIII": "Во весь опор",
+   "IX": "Без крыши",
+   "X": "Без тугамента",
+   "XI": "За печкой",
+   "XII": "Блоха не танцует",
+   "XIII": "Мелкоскоп",
+   "XIV": "Гвоздики",
+   "XV": "Левша в Лондоне",
+   "XVI": "Старые ружья",
+   "XVII": "Пари",
+   "XVIII": "Две судьбы",
+   "XIX": "Слово государю",
+   "XX": "Предание"
+  },
+  "note": "Сказ о тульском косом левше и о стальной блохе, напечатанный в 1881 году. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с ilibrary.ru, по изданию: Н. С. Лесков, Собрание сочинений в 11 томах, М.: Гослитиздат, 1958, т. 7.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Англичане дарят государю стальную блоху, которую можно завести только под мелкоскопом, и она танцует дансе. Казак Платов не желает верить, что русские так не сумеют, и в Туле три оружейника запирают ставни и берутся за дело. Их работа приводит косого левшу к государю, потом в Лондон и обратно домой, где он никому не нужен. Знаменитый сказ Лескова 1881 года, полный текст, все двадцать глав.",
+  "thumb_sub": "СКАЗ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Лесков #Левша #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Лесков",
+   "Николай Лесков",
+   "Левша",
+   "сказ о тульском косом левше",
+   "стальная блоха",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "слушать книгу"
+  ]
+ }
+}

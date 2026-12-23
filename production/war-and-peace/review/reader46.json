@@ -1,0 +1,36 @@
+{
+ "alignment_fixes": [
+  {"chapter":"3.2.XVIII","replace_groups_from_index":21,"replace_groups_to_index":22,
+   "new_groups":[{"ru":[21,22],"en":[22,23]},{"ru":[23],"en":[24]},{"ru":[24],"en":[25,26]}],
+   "why":"RU[22] holds the French letter plus its bracketed Russian translation, which together correspond to EN[22] and EN[23] (the two halves of the Emperor's letter); the machine group G22 then wrongly merged the Vorontsovo-return paragraphs RU[23] and RU[24] with it. RU[23]=EN[24]; RU[24]=EN[25,26]."}
+ ],
+ "differences": [
+  {"chapter":"3.2.XIX","ru_par":15,"en_par":15,"kind":"omission","ru":"В грубой форме план предполагаемого сражения и происшедшего сражения будет следующий:","en":"(absent; paragraph ends after 'the twenty-sixth of August took place')","note":"Tolstoy's lead-in to the battle diagram is missing; Maude has no diagram and no lead-in."},
+  {"chapter":"3.2.XIX","ru_par":16,"en_par":16,"kind":"mistranslation","ru":"24-го произошло бы генеральное сражение на той позиции, которая была укреплена и предвидена","en":"the engagement would have taken place on the twenty-fifth, in the position we intended and had fortified","note":"Russian says the general battle would have taken place on the 24th; Maude has 'twenty-fifth' (her own reading/error)."},
+  {"chapter":"3.2.XXI","ru_par":32,"en_par":33,"kind":"addition","ru":"Другой генерал стоял в воинственной позе и потряхивал рукой перед грудью","en":"Another general stood in a martial pose, crossing himself by shaking his hand in front of his chest","note":"Maude adds that he was crossing himself by shaking his hand; the Russian says only that he shook his hand before his chest."}
+ ],
+ "ru_fixes": [
+  {"chapter":"3.2.XVII","old":"смотреть на пего","new":"смотреть на него","why":"typo пего -> него"},
+  {"chapter":"3.2.XIX","old":"чем вся кое другое поле","new":"чем всякое другое поле","why":"word wrongly split: вся кое -> всякое"},
+  {"chapter":"3.2.XIX","old":"заявления о желания вести","new":"заявления о желании вести","why":"case ending typo: желания -> желании"},
+  {"chapter":"3.2.XX","old":"скопанной в горе дороги, Из-за","new":"скопанной в горе дороги. Из-за","why":"comma before a capital letter at a sentence boundary should be a full stop"},
+  {"chapter":"3.2.XXI","old":"офицер о улыбкой удовольствия","new":"офицер с улыбкой удовольствия","why":"typo о -> с"}
+ ],
+ "en_fixes": [
+  {"chapter":"3.2.XIX","old":"by the twenty fifth and that","new":"by the twenty-fifth and that","why":"missing hyphen"}
+ ],
+ "ru_source_decisions": [],
+ "captions": {
+  "3.2.XVII": {"en":"Julie Drubetskáya's farewell soirée","ru":"Прощальный вечер у Жюли Друбецкой"},
+  "3.2.XVIII": {"en":"Pierre leaves Moscow for Mozháysk","ru":"Пьер уезжает из Москвы в Можайск"},
+  "3.2.XIX": {"en":"Why Borodinó was fought where it was","ru":"Как и где произошло Бородинское сражение"},
+  "3.2.XX": {"en":"Wounded on the Mozháysk road","ru":"Раненые на дороге у Можайска"},
+  "3.2.XXI": {"en":"The Borodinó field and the icon","ru":"Бородинское поле и крестный ход с иконой"}
+ },
+ "uncertain": [
+  "3.2.XIX RU[15]: 'на Шевардинской редут' looks like a case slip (Шевардинский), but could be a 1937 text form; left unchanged.",
+  "3.2.XVIII: Maude places '(This was the battle of Shevárdino.)' before the sentence about the earth trembling; Russian puts it after the question about who won. Treated as free reordering, not reported."
+ ],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in these five files. Alignment otherwise correct; Maude's 'Moscovites', 'Búrdino' etc. are original.",
+ "coverage": "All five chapters (3.2.XVII to 3.2.XXI) read fully, every group in both languages; differences judged by close comparison of each paragraph pair."
+}

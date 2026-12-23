@@ -1,0 +1,368 @@
+{
+ "splits": [
+  {
+   "chapter": "1.VII",
+   "sentence": 21,
+   "cut_before": "How can I help loving thee?"
+  },
+  {
+   "chapter": "1.VII",
+   "sentence": 22,
+   "cut_before": "All have started smoking thee."
+  },
+  {
+   "chapter": "1.VII",
+   "sentence": 27,
+   "cut_before": "But to count them there"
+  },
+  {
+   "chapter": "1.VII",
+   "sentence": 28,
+   "cut_before": "But there really is no way."
+  },
+  {
+   "chapter": "1.VII",
+   "sentence": 29,
+   "cut_before": "Now sing out the birds"
+  },
+  {
+   "chapter": "1.VIII",
+   "sentence": 149,
+   "cut_before": "while Yarchenko asked"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "1.VI",
+   "ru_from": 19,
+   "ru_to": 21,
+   "spans": [
+    [
+     "46",
+     "47"
+    ],
+    [
+     "48"
+    ],
+    [
+     "49",
+     "50"
+    ]
+   ],
+   "why": "question 'Whom do you speak to?' belongs to RU 19, 'over there--to the musicians' to RU 20"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_from": 6,
+   "ru_to": 9,
+   "spans": [
+    [
+     "21"
+    ],
+    [
+     "21b"
+    ],
+    [
+     "22"
+    ],
+    [
+     "22b"
+    ]
+   ],
+   "why": "4-line verse, English gives two lines per sentence; split per line"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_from": 14,
+   "ru_to": 19,
+   "spans": [
+    [
+     "27"
+    ],
+    [
+     "27b"
+    ],
+    [
+     "28"
+    ],
+    [
+     "28b"
+    ],
+    [
+     "29"
+    ],
+    [
+     "29b"
+    ]
+   ],
+   "why": "6-line verse, English gives two lines per sentence; split per line"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_from": 47,
+   "ru_to": 48,
+   "spans": [
+    [
+     "149"
+    ],
+    [
+     "149b"
+    ]
+   ],
+   "why": "Lichonin's line and Yarchenko's question merged in one English sentence"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.I",
+   "ru_index": 4,
+   "kind": "mistranslated",
+   "ru": "ерническом, ропетовском стиле",
+   "en": "debauched pseudo-Russian style a la Ropetovsky",
+   "note": "ерническом (buffoonish, mocking) rendered as 'debauched'"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 2,
+   "kind": "mistranslated",
+   "ru": "оскверненными за ночь руками",
+   "en": "hands, which have been denied during the night",
+   "note": "'defiled' rendered as 'denied'"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 14,
+   "kind": "other",
+   "ru": "Фома Фомич",
+   "en": "Phoma Phornich",
+   "note": "patronymic Fomich garbled"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 13,
+   "kind": "other",
+   "ru": "Сиклитиний",
+   "en": "Cyclitinias",
+   "note": "Russian folk name Siklitiniya rendered in Greek form; harmless"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 18,
+   "kind": "mistranslated",
+   "ru": "великопостный ирмос... «Вонми небо и возглаголю...",
+   "en": " pre-Lenten first verse of a hymn ... 'When I consider thy heavens ...'",
+   "note": "Lenten irmos 'Hear, O heaven, and I will speak' given as pre-Lenten and a different (Psalm 8) text"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 49,
+   "kind": "other",
+   "ru": "борщ со свиной кожицей",
+   "en": "A tasty vegetable soup of pork rinds",
+   "note": "borshch rendered as vegetable soup"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 4,
+   "kind": "compressed",
+   "ru": "артельщик или кассир",
+   "en": "some member of a workingmen's association or a cashier",
+   "note": "artelshchik (cashier of an artel) loosely rendered"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 32,
+   "kind": "mistranslated",
+   "ru": "с махровыми манжетами",
+   "en": "with shirt cuffs the colour of a cabbage rose",
+   "note": "'terry/frayed cuffs' rendered as a colour"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 63,
+   "kind": "mistranslated",
+   "ru": "там… у себя на родине",
+   "en": "there...near his birthplace",
+   "note": "'at home, in his native place' turned into 'near his birthplace'"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 14,
+   "kind": "mistranslated",
+   "ru": "лили где-то крюшон со льдом в фортепиано",
+   "en": "pouring in some place or other a jug of ice into a pianoforte",
+   "note": "kryushon (fruit punch with ice) lost"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 19,
+   "kind": "mistranslated",
+   "ru": "оставшись благополучными русскими либералами",
+   "en": "having remained fortuitous Russian liberals",
+   "note": "'comfortably-off, prosperous' rendered as 'fortuitous'"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 39,
+   "kind": "mistranslated",
+   "ru": "на колени к себе и соседу посадил маленького Толпыгина",
+   "en": "seated him on his knees and those of his neighbour, the little Tolpygin",
+   "note": "English makes it look as if Yarchenko is seated on the knees; it is Tolpygin who is seated on Lichonin's and Yarchenko's knees"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.I",
+   "ru_index": 5,
+   "old": "которую' посещают",
+   "new": "которую посещают"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 5,
+   "old": "к' удивлению",
+   "new": "к удивлению"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 7,
+   "old": "выше. другого",
+   "new": "выше другого"
+  },
+  {
+   "chapter": "1.IV",
+   "ru_index": 10,
+   "old": "и .даже",
+   "new": "и даже"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 2,
+   "old": "трюмо г,",
+   "new": "трюмо в"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 31,
+   "old": "скромное .платье",
+   "new": "скромное платье"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 31,
+   "old": "белокурой .головке",
+   "new": "белокурой головке"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 32,
+   "old": "смехе- смехе",
+   "new": "смехе — смехе"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 45,
+   "old": "АН нет",
+   "new": "Ах нет"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 52,
+   "old": "Ив Кольку",
+   "new": "И в Кольку"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 55,
+   "old": "неземяая",
+   "new": "неземная"
+  },
+  {
+   "chapter": "1.V",
+   "ru_index": 55,
+   "old": "Тьфу! ' Она",
+   "new": "Тьфу! Она"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 30,
+   "old": "вязаной — скатертью",
+   "new": "вязаной скатертью"
+  },
+  {
+   "chapter": "1.VI",
+   "ru_index": 58,
+   "old": "увлечения Или злобы",
+   "new": "увлечения или злобы"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 23,
+   "old": "говорило",
+   "new": "говорила"
+  },
+  {
+   "chapter": "1.VII",
+   "ru_index": 25,
+   "old": "усилиями я унижениями",
+   "new": "усилиями и унижениями"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 3,
+   "old": "от Нечаянных",
+   "new": "от нечаянных"
+  },
+  {
+   "chapter": "1.VIII",
+   "ru_index": 24,
+   "old": "имущественных. семейных",
+   "new": "имущественных, семейных"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.I",
+   "sentence": 16,
+   "old": "In general",
+   "new": "in general"
+  },
+  {
+   "chapter": "1.V",
+   "sentence": 64,
+   "old": "pounce an me",
+   "new": "pounce on me"
+  },
+  {
+   "chapter": "1.V",
+   "sentence": 87,
+   "old": "versimilitude",
+   "new": "verisimilitude"
+  },
+  {
+   "chapter": "1.VI",
+   "sentence": 62,
+   "old": "fox me",
+   "new": "for me"
+  },
+  {
+   "chapter": "1.VI",
+   "sentence": 157,
+   "old": "turn, down",
+   "new": "turn down"
+  },
+  {
+   "chapter": "1.VIII",
+   "sentence": 120,
+   "old": "Yarchenka",
+   "new": "Yarchenko"
+  },
+  {
+   "chapter": "1.VIII",
+   "sentence": 149,
+   "old": "Uchonin",
+   "new": "Lichonin"
+  }
+ ],
+ "summary": "Alignment is very good: only four blocks needed fixing (1.VI RU 19-21 shifted dialogue; two verse passages in 1.VII, where one English sentence holds two lines of verse, so cut per line; 1.VIII RU 47-48 merged speaker tag). Guerney is faithful in this chunk, with no omitted sentences found; differences are a handful of small mistranslations (hymn text, 'defiled' as 'denied', the Tolpygin seating, kryushon) and some names. Several scan errors in the Russian (stray dots/apostrophes, 'АН', 'Ив', 'неземяая') and a few English typos are listed."
+}

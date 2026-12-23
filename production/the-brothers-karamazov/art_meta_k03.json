@@ -1,0 +1,227 @@
+[
+ {
+  "name": "k03_khokhlakov_house",
+  "part": "4.IV",
+  "para": 1,
+  "alt": "Alyosha walks up to Madame Khokhlakov's handsome two-storey stone house, with its green roof and white cornice, behind a wooden fence.",
+  "focus": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.55,
+    0.9
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": false
+ },
+ {
+  "name": "k03_drawing_room",
+  "part": "4.V",
+  "para": 1,
+  "alt": "In Madame Khokhlakov's drawing room the proud Katerina Ivanovna turns to Alyosha, while Ivan stands ready to go and Madame Khokhlakov sits on the sofa.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "In the drawing-room",
+   "caption_ru": "В гостиной"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k03_snegiryov_cottage",
+  "part": "4.VI",
+  "para": 8,
+  "alt": "In a poor cottage with a huge stove and rags on a line, the ragged Captain Snegiryov bows to Alyosha at the door, while the sick boy lies in his corner.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.52,
+    0.7
+   ],
+   [
+    0.8,
+    0.75
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "The captain's cottage",
+   "caption_ru": "В избе штабс-капитана"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k03_fresh_air",
+  "part": "4.VII",
+  "para": 1,
+  "alt": "By an old fence in the evening light the captain, hat in hand, stands with Alyosha; two crumpled banknotes lie on the sand near the great stone.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.4,
+    0.75
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "In the open air",
+   "caption_ru": "На свежем воздухе"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k03_tavern_metropolis",
+  "part": "5.I",
+  "para": 1,
+  "alt": "In the tavern called the Metropolis, behind a screen by the window, Ivan and Alyosha sit over tea at dusk beneath an icon lamp.",
+  "focus": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.32,
+    0.6
+   ],
+   [
+    0.68,
+    0.6
+   ]
+  ],
+  "fx": "flicker",
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "k03_arbour_garden",
+  "part": "5.II",
+  "para": 3,
+  "alt": "At sunset Alyosha waits unseen in a garden arbour while, farther off, Smerdyakov plays the guitar on a bench beside a girl.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.75,
+    0.75
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": false
+ },
+ {
+  "name": "k03_brothers_table",
+  "part": "5.IV",
+  "para": 1,
+  "alt": "Ivan and Alyosha face each other across a tavern table by a dusk window, a candle and teacups between them, as Ivan makes his confession.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.26,
+    0.55
+   ],
+   [
+    0.74,
+    0.55
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "Ivan confides in Alyosha",
+   "caption_ru": "Иван исповедуется Алёше"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k03_seville_square",
+  "part": "5.V",
+  "para": 10,
+  "alt": "In the hot square of Seville before the cathedral the people kneel round the silent Christ in his plain robe, while a far-off pyre smokes beyond the rooftops.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.45,
+    0.75
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "Christ in Seville",
+   "caption_ru": "Христос в Севилье"
+  },
+  "art_part": false
+ },
+ {
+  "name": "k03_grand_inquisitor",
+  "part": "5.V",
+  "para": 20,
+  "alt": "In a stone cell lit by a lamp the old Grand Inquisitor in his red robe speaks to the silent Christ, who stands before him in a plain robe.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "The Grand Inquisitor",
+   "caption_ru": "Великий инквизитор"
+  },
+  "art_part": false
+ }
+]

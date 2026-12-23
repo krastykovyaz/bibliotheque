@@ -1,0 +1,457 @@
+{
+ "splits": [
+  {
+   "chapter": "3.V",
+   "sentence": 158,
+   "cut_before": "“That’s not the way to settle this business"
+  },
+  {
+   "chapter": "3.V",
+   "sentence": 280,
+   "cut_before": "As Hippolyte said this"
+  },
+  {
+   "chapter": "3.V",
+   "sentence": 286,
+   "cut_before": "“You don’t like me at all!”"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "3.IV",
+   "ru_from": 46,
+   "ru_to": 48,
+   "spans": [
+    [],
+    [
+     "131"
+    ],
+    [
+     "132",
+     "133",
+     "134",
+     "135",
+     "136",
+     "137",
+     "138"
+    ]
+   ],
+   "why": "131 answers RU 47; 132 starts RU 48; RU 46 narration omitted"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_from": 71,
+   "ru_to": 72,
+   "spans": [
+    [
+     "193",
+     "194"
+    ],
+    [
+     "195",
+     "196",
+     "197"
+    ]
+   ],
+   "why": "'Who told you that?' is RU 72"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_from": 87,
+   "ru_to": 88,
+   "spans": [
+    [
+     "243",
+     "244",
+     "245",
+     "246"
+    ],
+    [
+     "247",
+     "248",
+     "249"
+    ]
+   ],
+   "why": "247 is the general's outcry of RU 88"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_from": 100,
+   "ru_to": 101,
+   "spans": [
+    [
+     "279",
+     "280",
+     "281"
+    ],
+    [
+     "282",
+     "283",
+     "284"
+    ]
+   ],
+   "why": "282 is Evgenie's whisper of RU 101"
+  },
+  {
+   "chapter": "3.V",
+   "ru_from": 24,
+   "ru_to": 29,
+   "spans": [
+    [
+     "104"
+    ],
+    [
+     "105",
+     "106"
+    ],
+    [
+     "107",
+     "108"
+    ],
+    [
+     "109",
+     "110"
+    ],
+    [
+     "111"
+    ],
+    [
+     "112"
+    ]
+   ],
+   "why": "speech tags regrouped (Martin swaps speakers of RU 24/25)"
+  },
+  {
+   "chapter": "3.V",
+   "ru_from": 34,
+   "ru_to": 36,
+   "spans": [
+    [
+     "121",
+     "122"
+    ],
+    [
+     "123",
+     "124"
+    ],
+    [
+     "125",
+     "126",
+     "127",
+     "128",
+     "129",
+     "130",
+     "131",
+     "132",
+     "133",
+     "134",
+     "135",
+     "136",
+     "137",
+     "138",
+     "139",
+     "140"
+    ]
+   ],
+   "why": "123-124 narrate RU 35; 125-126 translate RU 36 start"
+  },
+  {
+   "chapter": "3.V",
+   "ru_from": 43,
+   "ru_to": 44,
+   "spans": [
+    [
+     "158"
+    ],
+    [
+     "158b"
+    ]
+   ],
+   "why": "158 holds narration and Rogojin's words"
+  },
+  {
+   "chapter": "3.V",
+   "ru_from": 50,
+   "ru_to": 51,
+   "spans": [
+    [
+     "174",
+     "175"
+    ],
+    [
+     "176",
+     "177",
+     "178",
+     "179",
+     "180"
+    ]
+   ],
+   "why": "176 'It was you' is RU 51 start"
+  },
+  {
+   "chapter": "3.V",
+   "ru_from": 58,
+   "ru_to": 59,
+   "spans": [
+    [
+     "192",
+     "193",
+     "194",
+     "195",
+     "196",
+     "197",
+     "198",
+     "199",
+     "200",
+     "201",
+     "202",
+     "203",
+     "204",
+     "205",
+     "206",
+     "207",
+     "208",
+     "209"
+    ],
+    [
+     "210",
+     "211",
+     "212",
+     "213",
+     "214",
+     "215",
+     "216",
+     "217",
+     "218"
+    ]
+   ],
+   "why": "210-211 translate the start of RU 59"
+  },
+  {
+   "chapter": "3.V",
+   "ru_from": 66,
+   "ru_to": 69,
+   "spans": [
+    [
+     "280"
+    ],
+    [
+     "280b"
+    ],
+    [
+     "281"
+    ],
+    [
+     "282",
+     "283"
+    ]
+   ],
+   "why": "280 holds RU 66 and RU 67"
+  },
+  {
+   "chapter": "3.V",
+   "ru_from": 72,
+   "ru_to": 74,
+   "spans": [
+    [
+     "286"
+    ],
+    [
+     "286b"
+    ],
+    [
+     "287",
+     "288",
+     "289"
+    ]
+   ],
+   "why": "286 holds narration and 'You don't like me'; 287 is RU 74 start"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.IV",
+   "ru_index": 3,
+   "kind": "compressed",
+   "ru": "Ипполит… расположился на диване; потом к нему сошел Лебедев… Ганя и Птицын… (происшествие в воксале)",
+   "en": "Hippolyte had arrived… Gania and Ptitsin had dropped in accidentally",
+   "note": "sofa, order of arrivals and the station incident dropped"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 4,
+   "kind": "other",
+   "ru": "господин Терентьев",
+   "en": "Mr. Hippolyte",
+   "note": "name changed (Terentyev is Hippolyte's surname)"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 19,
+   "kind": "other",
+   "ru": "Курмышевым",
+   "en": "Moloftsoff",
+   "note": "name changed (Kurmyshev)"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 20,
+   "kind": "other",
+   "ru": "С каким Курмышевым?",
+   "en": "What Moloftsoff?",
+   "note": "name changed"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 46,
+   "kind": "omitted",
+   "ru": "Ипполит спрашивал резко… точно командовал",
+   "en": "(nothing)",
+   "note": "narrator's remark on Hippolyte's commanding tone omitted"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 73,
+   "kind": "mistranslated",
+   "ru": "смотреть в потолок",
+   "en": "looked up at the sky",
+   "note": "ceiling became sky; also 'as the latter commentated on the paradox' added"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 96,
+   "kind": "mistranslated",
+   "ru": "на полверсте отвесной высоты",
+   "en": "half a mile at least above sea-level",
+   "note": "height of the cliff, not sea level"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 102,
+   "kind": "omitted",
+   "ru": "(Я беру половину на половину)",
+   "en": "(nothing)",
+   "note": "parenthesis dropped; text otherwise close"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 103,
+   "kind": "added",
+   "ru": "все встали из-за стола",
+   "en": "the committee left their seats",
+   "note": "'committee' not in the Russian"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 24,
+   "kind": "mistranslated",
+   "ru": "Лучше не читать! (Евгений Павлович) / Не читайте! (князь)",
+   "en": "said the prince / cried Evgenie",
+   "note": "speakers swapped"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 29,
+   "kind": "omitted",
+   "ru": "Да что тут такое? — осведомлялись остальные",
+   "en": "(nothing)",
+   "note": "question of the others omitted"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 54,
+   "kind": "added",
+   "ru": "(no such line)",
+   "en": "“He’s either mad or delirious,” murmured Rogojin.",
+   "note": "added remark by Rogojin"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 58,
+   "kind": "compressed",
+   "ru": "Я спросил его, что он подразумевает под своими беспрерывными «деревьями»",
+   "en": "When I asked him why he made such a point of his ‘green trees’",
+   "note": "small condensations; 'which he says' garbles the sense"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 59,
+   "kind": "compressed",
+   "ru": "Впрочем, я напрасно написал слова «правда последняя и торжественная»",
+   "en": "This is my ‘last and solemn’—but why need I call it that?",
+   "note": "argument condensed, 'a fortnight of life is not worth having' adds a thought"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 62,
+   "kind": "mistranslated",
+   "ru": "по убеждениям своим он материалист, атеист и нигилист",
+   "en": "a Nationalist, an Atheist, and a Nihilist",
+   "note": "materialist became 'Nationalist'"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 63,
+   "kind": "mistranslated",
+   "ru": "какой-то ее знакомый",
+   "en": "some friends of hers",
+   "note": "one acquaintance became several; details of the creature's feelers shortened"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 74,
+   "kind": "compressed",
+   "ru": "закройте вашу рукопись… ложитесь спать здесь, в моей комнате… никогда не развертывать",
+   "en": "give me the papers, and go to bed… you mustn’t go on with this reading",
+   "note": "'never open these pages again' softened; 'Hippolyte blushed' omitted"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 79,
+   "kind": "compressed",
+   "ru": "Зарницын… Иван Фомич Суриков… гору золотых империалов и наполеондоров",
+   "en": "that fool… some wretched fellow who has known better days",
+   "note": "names Zarnitsyn and Surikov and the gold-pile image dropped; 'sixty years' becomes 'fifty or sixty'"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 80,
+   "kind": "mistranslated",
+   "ru": "грыз по ночам мою подушку",
+   "en": "soak my pillow at night with tears",
+   "note": "gnawing the pillow became tears"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 82,
+   "kind": "added",
+   "ru": "(no such line)",
+   "en": "I have suffered already in reading so far.",
+   "note": "added sentence"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 83,
+   "kind": "omitted",
+   "ru": "я запретил Матрене ее подымать",
+   "en": "I forbade anyone to pick it up",
+   "note": "Matrena's name omitted"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.IV",
+   "ru_index": 96,
+   "old": "людоеды, ri, может",
+   "new": "людоеды, и, может"
+  },
+  {
+   "chapter": "3.V",
+   "ru_index": 33,
+   "old": "пометался",
+   "new": "помешался"
+  }
+ ],
+ "en_fixes": [],
+ "summary": "Alignment is mostly good; 11 blocks needed fixing, mainly dialogue tags and speaker lines pushed into the neighbouring paragraph, plus three sentences that hold two Russian paragraphs (Rogojin's words, Hippolyte's 'too much about myself', 'You don't like me'). Martin is faithful in the long speeches (Lebedev's cannibal story, Hippolyte's Explanation) but renames Kurmyshev as Moloftsoff, swaps the speakers of 'Better not read it', calls the materialist student a 'Nationalist' and compresses names and details in Hippolyte's rant."
+}

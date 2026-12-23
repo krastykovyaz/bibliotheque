@@ -1,0 +1,35 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "And Pron swore at him without trial.",
+   "new": "And Pron cursed him beyond all measure.",
+   "why": "'материл не судом' = swore at him furiously, not 'without trial'",
+   "severity": "serious"
+  },
+  {
+   "old": "And made me, the idler that I am,\nGo digging",
+   "new": "And he, the old idler, set me\nTo digging",
+   "why": "'бездельник' is the miller, not the narrator",
+   "severity": "serious"
+  },
+  {
+   "old": "That dangles between the legs.",
+   "new": "That rolls between a man’s legs.",
+   "why": "'катающейся' = rolling (a bicycle); 'dangles' creates an obscene meaning",
+   "severity": "serious"
+  },
+  {
+   "old": "That’s when they nicked off our Pronya...",
+   "new": "That’s when they did for our Pronya...",
+   "why": "'чикнули' = killed; 'nicked off' is broken English",
+   "severity": "serious"
+  },
+  {
+   "old": "“The peasants still need to be boiled.”",
+   "new": "“The peasants still need to be brought to the boil.”",
+   "why": "'варить' = stir up/ripen; 'boiled' reads as literal cooking",
+   "severity": "minor"
+  }
+ ]
+}

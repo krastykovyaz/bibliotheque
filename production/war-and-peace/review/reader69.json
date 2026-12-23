@@ -1,0 +1,129 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "5.1.XII",
+   "replace_groups_from_index": 19,
+   "replace_groups_to_index": 22,
+   "new_groups": [
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      23,
+      24
+     ],
+     "en": [
+      23,
+      24
+     ]
+    }
+   ],
+   "why": "EN[21] (they take the presents to the nursery and then to the countess) translates RU[21]; EN[22] (countess playing grand-patience) translates RU[22]; RU[23] (description of the countess) is in EN[23]. The machine pairing is shifted by one."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "5.1.XIII",
+   "ru_par": 4,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "к здоровью князя Ивана и графини Марьи Антоновны",
+   "en": "Countess Mary Alexéevna",
+   "note": "Russian here has Mary Antónovna (as in RU[10]); Maude has Alexéevna, the name of the earlier greeting (RU[3]). Maude's own slip or variant; left as is."
+  },
+  {
+   "chapter": "5.1.IX",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "Василий Федорович Денисов",
+   "en": "Vasíli Dmítrich Denísov",
+   "note": "Patronymic differs (Fyodorovich vs Dmítrich); Maude's own, left as is."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "5.1.IX",
+   "old": "Не по хорошỳ мил, а по милỳ хорош",
+   "new": "Не по хорошу мил, а по милу хорош",
+   "why": "WS has a Latin y with grave in place of Cyrillic у (AZ has a Latin/other stray letter); correct reading is 'по хорошу мил, а по милу хорош'."
+  },
+  {
+   "chapter": "5.1.XII",
+   "old": "Ho впоследствии",
+   "new": "Но впоследствии",
+   "why": "Latin H and o in place of Cyrillic Н and о."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "5.1.IX",
+   "old": "It seems to be that you",
+   "new": "It seems to me that you",
+   "why": "typo"
+  },
+  {
+   "chapter": "5.1.XIII",
+   "old": "beside countess Mary",
+   "new": "beside Countess Mary",
+   "why": "lower-case title before name; elsewhere capitalised"
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "5.1.IX",
+   "ru_par": 35,
+   "decision": "other",
+   "note": "Both sources corrupt the final letters of 'хорошу'/'милу' (WS: Latin y with grave; AZ: stray letter). Correct is Cyrillic у; fixed in WS text."
+  }
+ ],
+ "captions": {
+  "5.1.IX": {
+   "en": "Eve of St. Nicholas at Bald Hills",
+   "ru": "Канун Николина дня в Лысых Горах"
+  },
+  "5.1.X": {
+   "en": "Natásha as wife and mother",
+   "ru": "Наташа — жена и мать"
+  },
+  "5.1.XI": {
+   "en": "Pierre returns from Petersburg",
+   "ru": "Возвращение Пьера из Петербурга"
+  },
+  "5.1.XII": {
+   "en": "Pierre's presents and the old countess",
+   "ru": "Подарки Пьера и старая графиня"
+  },
+  "5.1.XIII": {
+   "en": "Tea talk of Petersburg and the Bible Society",
+   "ru": "Чай и разговор о Библейском обществе"
+  }
+ },
+ "uncertain": [
+  "5.1.XI G5: EN[5] contains only the first half of RU[5] and EN[6] begins with the end of RU[5] ('And she would go to the nursery...'), then RU[6]; the pairing RU[5,6]/EN[5,6] is correct as a group, only the internal split differs."
+ ],
+ "source_notes": "Chapters 5.1.IX-XIII: no omissions of a sentence or more found; Maude is complete. Text is clean apart from the listed fixes.",
+ "coverage": "All five chapters (5.1.IX-XIII) read fully, every group in both languages; Latin/Cyrillic and doubled-word checks run mechanically."
+}

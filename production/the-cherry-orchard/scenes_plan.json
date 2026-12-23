@@ -1,0 +1,800 @@
+{
+ "scenes": [
+  {
+   "id": 1,
+   "art": "i01"
+  },
+  {
+   "id": 18,
+   "art": "i02"
+  },
+  {
+   "id": 40,
+   "art": "i03"
+  },
+  {
+   "id": 78,
+   "art": "i04"
+  },
+  {
+   "id": 110,
+   "art": "i05"
+  },
+  {
+   "id": 153,
+   "art": "i06"
+  },
+  {
+   "id": 174,
+   "art": "i07"
+  },
+  {
+   "id": 190,
+   "art": "i08"
+  },
+  {
+   "id": 224,
+   "art": "i09"
+  },
+  {
+   "id": 252,
+   "art": "i10"
+  },
+  {
+   "id": 286,
+   "art": "i11"
+  },
+  {
+   "id": 324,
+   "art": "i12"
+  },
+  {
+   "id": 347,
+   "art": "i13"
+  },
+  {
+   "id": 351,
+   "art": "ii01"
+  },
+  {
+   "id": 370,
+   "art": "ii02"
+  },
+  {
+   "id": 402,
+   "art": "ii03"
+  },
+  {
+   "id": 437,
+   "art": "ii04"
+  },
+  {
+   "id": 471,
+   "art": "ii05"
+  },
+  {
+   "id": 494,
+   "art": "ii06"
+  },
+  {
+   "id": 530,
+   "art": "ii07"
+  },
+  {
+   "id": 551,
+   "art": "ii08"
+  },
+  {
+   "id": 566,
+   "art": "iii01"
+  },
+  {
+   "id": 585,
+   "art": "iii02"
+  },
+  {
+   "id": 638,
+   "art": "iii03"
+  },
+  {
+   "id": 656,
+   "art": "iii04"
+  },
+  {
+   "id": 674,
+   "art": "iii05"
+  },
+  {
+   "id": 714,
+   "art": "iii06"
+  },
+  {
+   "id": 748,
+   "art": "iii07"
+  },
+  {
+   "id": 785,
+   "art": "iii08"
+  },
+  {
+   "id": 799,
+   "art": "iii09"
+  },
+  {
+   "id": 804,
+   "art": "iv01"
+  },
+  {
+   "id": 825,
+   "art": "iv02"
+  },
+  {
+   "id": 849,
+   "art": "iv03"
+  },
+  {
+   "id": 874,
+   "art": "iv04"
+  },
+  {
+   "id": 900,
+   "art": "iv05"
+  },
+  {
+   "id": 932,
+   "art": "iv06"
+  },
+  {
+   "id": 965,
+   "art": "iv07"
+  },
+  {
+   "id": 1006,
+   "art": "iv08"
+  }
+ ],
+ "art_alt": {
+  "i01": "Lopakhin, Dunyasha in the old nursery",
+  "i02": "Lopakhin, Epikhodov, Dunyasha in the old nursery",
+  "i03": "Lubov Andreyevna, Varya, Anya, Dunyasha in the old nursery",
+  "i04": "Varya, Anya, Dunyasha, Yasha in the old nursery",
+  "i05": "Lubov Andreyevna, Gaev, Varya, Anya, Fiers in the old nursery",
+  "i06": "Lubov Andreyevna, Gaev, Lopakhin, Pischin in the old nursery",
+  "i07": "Lubov Andreyevna, Gaev, Lopakhin, Pischin, Fiers in the old nursery",
+  "i08": "Lubov Andreyevna, Gaev, Lopakhin, Varya, Pischin in the old nursery",
+  "i09": "Lubov Andreyevna, Gaev, Lopakhin, Varya, Pischin in the old nursery",
+  "i10": "Lubov Andreyevna, Gaev, Varya, Trofimov, Pischin in the old nursery",
+  "i11": "Gaev, Varya, Anya, Yasha in the old nursery",
+  "i12": "Gaev, Varya, Anya, Fiers in the old nursery",
+  "i13": "Varya, Anya in the old nursery",
+  "ii01": "Charlotta, Epikhodov, Dunyasha, Yasha in the field by the old shrine",
+  "ii02": "Lubov Andreyevna, Lopakhin, Epikhodov, Dunyasha, Yasha in the field by the old shrine",
+  "ii03": "Lubov Andreyevna, Gaev, Lopakhin, Yasha in the field by the old shrine",
+  "ii04": "Lubov Andreyevna, Gaev, Lopakhin, Fiers in the field by the old shrine",
+  "ii05": "Lubov Andreyevna, Gaev, Lopakhin, Trofimov in the field by the old shrine",
+  "ii06": "Lubov Andreyevna, Gaev, Lopakhin, Trofimov, the Tramp in the field by the old shrine",
+  "ii07": "Lubov Andreyevna, Lopakhin, Varya, Anya, Trofimov in the field by the old shrine",
+  "ii08": "Anya, Trofimov in the field by the old shrine",
+  "iii01": "Varya, Trofimov, Pischin in the reception-room at the ball",
+  "iii02": "Lubov Andreyevna, Varya, Trofimov, Pischin, Charlotta in the reception-room at the ball",
+  "iii03": "Lubov Andreyevna, Varya, Trofimov in the reception-room at the ball",
+  "iii04": "Lubov Andreyevna, Trofimov in the reception-room at the ball",
+  "iii05": "Lubov Andreyevna, Anya, Trofimov, Fiers, Yasha in the reception-room at the ball",
+  "iii06": "Varya, Pischin, Epikhodov, Dunyasha, Yasha in the reception-room at the ball",
+  "iii07": "Lubov Andreyevna, Gaev, Lopakhin, Varya, Pischin in the reception-room at the ball",
+  "iii08": "Lopakhin in the reception-room at the ball",
+  "iii09": "Lopakhin, Anya in the reception-room at the ball",
+  "iv01": "Lopakhin, Yasha in the bare room with the luggage",
+  "iv02": "Lopakhin, Trofimov in the bare room with the luggage",
+  "iv03": "Lopakhin, Anya, Trofimov, Epikhodov, Yasha in the bare room with the luggage",
+  "iv04": "Lubov Andreyevna, Gaev, Anya, Dunyasha, Yasha in the bare room with the luggage",
+  "iv05": "Gaev, Lopakhin, Pischin, Charlotta in the bare room with the luggage",
+  "iv06": "Lubov Andreyevna, Lopakhin, Varya in the bare room with the luggage",
+  "iv07": "Lubov Andreyevna, Gaev, Lopakhin, Varya, Trofimov in the bare room with the luggage",
+  "iv08": "Fiers in the bare room with the luggage",
+  "1_nursery": "Lubov Andreyevna, Anya, Varya, Gaev and Lopakhin in the old nursery, the orchard in bloom at the windows",
+  "2_field": "Lopakhin, Lubov Andreyevna and Gaev in the field by the old shrine at sunset",
+  "3_ball": "Lubov Andreyevna, Trofimov, Pischin and Charlotta at the ball in the reception-room",
+  "4_departure": "Lubov Andreyevna, Gaev, Lopakhin and Anya in the bare room among the luggage"
+ },
+ "focus": {
+  "i01": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "i02": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "i03": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i04": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i05": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "i06": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i07": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "i08": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "i09": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "i10": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "i11": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i12": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i13": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "ii01": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii02": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "ii03": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii04": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii05": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii06": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "ii07": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "ii08": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "iii01": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "iii02": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "iii03": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "iii04": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "iii05": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "iii06": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "iii07": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "iii08": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "iii09": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "iv01": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "iv02": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "iv03": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "iv04": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "iv05": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iv06": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "iv07": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "iv08": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "1_nursery": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "2_field": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "3_ball": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "4_departure": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ]
+ },
+ "fx": {
+  "iv01": "leaves",
+  "iv02": "leaves",
+  "iv03": "leaves",
+  "iv04": "leaves",
+  "iv05": "leaves",
+  "iv06": "leaves",
+  "iv07": "leaves",
+  "iv08": "leaves"
+ }
+}

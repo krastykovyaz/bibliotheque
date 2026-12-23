@@ -1,0 +1,103 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.VI",
+   "replace_groups_from_index": 53,
+   "replace_groups_to_index": 53,
+   "new_groups": [
+    {
+     "ru": [
+      59,
+      60
+     ],
+     "en": [
+      57
+     ]
+    },
+    {
+     "ru": [
+      61,
+      62
+     ],
+     "en": [
+      58
+     ]
+    }
+   ],
+   "why": "Garnett splits at the 'At moments he felt he was raving' sentence (RU 61); the machine merged RU 59-62 into one group with both EN paragraphs; first two RU paragraphs are all in EN 57, the last two all in EN 58."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.VI",
+   "ru_par": 6,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "раскидал бы на все стороны десятка два плюх, умненько",
+   "en": "spit a dozen times in all directions. I’d hit out in all directions, neatly too",
+   "note": "Razumihin says: spit in their faces, then hand out two dozen slaps; Garnett turns the slaps into a second 'spit a dozen times' and repeats 'in all directions'."
+  },
+  {
+   "chapter": "3.VI",
+   "ru_par": 6,
+   "en_par": 7,
+   "kind": "softening",
+   "ru": "тухлая краска",
+   "en": "the new paint",
+   "note": "'Тухлая' = foul/rotten smelling paint; Garnett says only 'new'."
+  },
+  {
+   "chapter": "4.I",
+   "ru_par": 32,
+   "en_par": 33,
+   "kind": "mistranslation",
+   "ru": "Город канцеляристов и всевозможных семинаристов",
+   "en": "A town of officials and students of all sorts",
+   "note": "'Семинаристов' = seminary students, rendered as generic students."
+  },
+  {
+   "chapter": "4.II",
+   "ru_par": 18,
+   "en_par": 18,
+   "kind": "softening",
+   "ru": "Я плюнул и ушел",
+   "en": "I cursed and came away",
+   "note": "Razumihin spat (physical gesture); Garnett has 'cursed'."
+  },
+  {
+   "chapter": "4.II",
+   "ru_par": 27,
+   "en_par": 26,
+   "kind": "mistranslation",
+   "ru": "наши национальные дороги весьма длинны",
+   "en": "our national railways are of terrible length",
+   "note": "'Дороги' = roads; Garnett writes railways (Luzhin is joking about Russian distances, travel on rail is not stated here)."
+  },
+  {
+   "chapter": "4.II",
+   "ru_par": 107,
+   "en_par": 106,
+   "kind": "mistranslation",
+   "ru": "Да он о двух головах, что ли!",
+   "en": "Does the fellow want his head smashed?",
+   "note": "Literal: 'has he got two heads, then?'; Garnett changes the idiom into a threat."
+  },
+  {
+   "chapter": "4.III",
+   "ru_par": 26,
+   "en_par": 26,
+   "kind": "mistranslation",
+   "ru": "взять на себя половину переводной работы и три рубля задатку",
+   "en": "take half his translation and half the payment for it",
+   "note": "RU: half the translation work and a three-rouble advance; Garnett: half the payment (the three roubles lost)."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "uncertain": [
+  "4.I RU34 'пуантов' rendered 'parades' by Garnett (EN35); unsure what Dostoevsky means (card-game points or ballet), left alone.",
+  "4.I RU72 Svidrigailov repeats his question twice ('верите ли вы, что есть привидения?'); Garnett condenses to one sentence (EN74) and renders 'здоровее вас впятеро' as 'five times as strong'; judged ordinary free phrasing, not listed.",
+  "No scan errors in the Russian found in these four chapters; 'В - й церкви' (3.VI RU48) is original Dostoevsky style."
+ ],
+ "coverage": "Read in full, group by group, both RU and EN: 3.VI (62 groups), 4.I (128 groups), 4.II (108 groups), 4.III (59 groups). Only alignment problem found: 3.VI group 53; other groups (including the 1:2, 2:1 and 5:1 ones) are correct."
+}

@@ -1,0 +1,191 @@
+{
+ "realign": [
+  {
+   "egid": 131,
+   "ru_from": 578,
+   "ru_to": 578,
+   "why": "E131 renders the closing sentences of R578 ('Вот в какое лоно патриархальной тишины... идеал доброго дяди'), not an addition"
+  },
+  {
+   "egid": 150,
+   "ru_from": 608,
+   "ru_to": 609,
+   "why": "'Veroshka had run on in front' renders R609"
+  },
+  {
+   "egid": 152,
+   "ru_from": 611,
+   "ru_to": 615,
+   "why": "Veroshka at the press, musty smell, caftans and uniforms with big buttons is R615"
+  },
+  {
+   "egid": 193,
+   "ru_from": 1131,
+   "ru_to": 1132,
+   "why": "'universal summer exodus ... abroad' renders R1131"
+  }
+ ],
+ "diff_fixes": [
+  {
+   "id": 41,
+   "action": "delete",
+   "why": "E131 renders the end of R578, not a translator's addition"
+  },
+  {
+   "id": 43,
+   "action": "delete",
+   "why": "EN does say 'accursed spot'; faithful"
+  },
+  {
+   "id": 44,
+   "action": "delete",
+   "why": "not a difference, faithful"
+  },
+  {
+   "id": 50,
+   "action": "edit",
+   "kind": "omitted",
+   "note": "Veroshka at the cupboards is rendered (R615); only the portraits that follow with their eyes, dust and rustling (R616-R618) are omitted"
+  },
+  {
+   "id": 59,
+   "action": "edit",
+   "kind": "mistranslated",
+   "note": "RU: only you and Koslov have nothing in view; EN 'exceptions' loses that (EN reads as if they alone are exceptions to the rule of choosing)"
+  },
+  {
+   "id": 62,
+   "action": "delete",
+   "why": "order is preserved; not a real difference"
+  },
+  {
+   "id": 63,
+   "action": "edit",
+   "kind": "added",
+   "note": "'Life knocked at the door... alternating pleasure and boredom' is the translator's gloss; EN also turns RU 'после бешеной масленицы вдруг очнулся и бросился в академию' into a weekly alternation; RU says several women's portraits and three waltzes"
+  },
+  {
+   "id": 65,
+   "action": "edit",
+   "kind": "mistranslated",
+   "note": "RU 'увлекла было за границу' (almost carried him abroad, but things turned out otherwise); EN 'had driven him abroad' reverses it; Finland plans cut"
+  }
+ ],
+ "differences_add": [
+  {
+   "egid": 92,
+   "ru": [
+    534,
+    534
+   ],
+   "kind": "mistranslated",
+   "ru_text": "Барыня назначила его дворецким",
+   "en_text": "his master had made him butler",
+   "note": "the mistress (grandmother) became 'master'"
+  },
+  {
+   "egid": 123,
+   "ru": [
+    567,
+    567
+   ],
+   "kind": "mistranslated",
+   "ru_text": "душ двести пятьдесят или триста",
+   "en_text": "two or three hundred souls",
+   "note": "number changed 250-300 to 200-300"
+  },
+  {
+   "egid": 125,
+   "ru": [
+    572,
+    572
+   ],
+   "kind": "mistranslated",
+   "ru_text": "не обнаружил... признака порочности",
+   "en_text": "gave no sign of intimacy before strangers",
+   "note": "RU: never showed any trace of impropriety toward or near her; EN invents 'before strangers' intimacy"
+  },
+  {
+   "egid": 126,
+   "ru": [
+    574,
+    574
+   ],
+   "kind": "mistranslated",
+   "ru_text": "Помнившие ее молодою",
+   "en_text": "Those who remembered them when they were young",
+   "note": "RU refers to her alone, not both"
+  },
+  {
+   "egid": 135,
+   "ru": [
+    583,
+    583
+   ],
+   "kind": "mistranslated",
+   "ru_text": "коршун",
+   "en_text": "goshawks",
+   "note": "kite rendered as goshawks (plural)"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "gid": 533,
+   "old": "Kогда",
+   "new": "Когда"
+  },
+  {
+   "gid": 572,
+   "old": "K бабушке",
+   "new": "К бабушке"
+  },
+  {
+   "gid": 562,
+   "old": "домашнвх",
+   "new": "домашних"
+  },
+  {
+   "gid": 578,
+   "old": "нечаннно",
+   "new": "нечаянно"
+  },
+  {
+   "gid": 578,
+   "old": "при мирить",
+   "new": "примирить"
+  },
+  {
+   "gid": 554,
+   "old": "вещать",
+   "new": "вешать"
+  },
+  {
+   "gid": 541,
+   "old": "окощка",
+   "new": "окошка"
+  },
+  {
+   "gid": 570,
+   "old": "в естественных наук",
+   "new": "и естественных наук"
+  },
+  {
+   "gid": 592,
+   "old": "а кабинет",
+   "new": "в кабинет"
+  },
+  {
+   "gid": 1516,
+   "old": "рассыпанный зерна",
+   "new": "рассыпанные зерна"
+  }
+ ],
+ "en_fixes": [
+  {
+   "egid": 208,
+   "old": "Nature himself",
+   "new": "Nature herself"
+  }
+ ],
+ "summary": "Alignment of this chunk was very reliable: 4 range corrections (E131 is a rendering of R578, not an addition; E150 +R609; E152 +R615; E193 +R1131), plus 8 DIFF corrections and 5 added differences. E191 (R790..R838) bridges the whole Academy episode but the English really spans it, so left as is; huge omitted stretches (R651-R721, R840-R1131, R1143-R1488) are correctly shown as omissions. 10 Russian scan typos and 1 English fix found."
+}

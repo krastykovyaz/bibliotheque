@@ -1,0 +1,156 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.III",
+   "replace_groups_from_index": 57,
+   "replace_groups_to_index": 57,
+   "new_groups": [
+    {
+     "ru": [
+      58
+     ],
+     "en": [
+      57
+     ]
+    },
+    {
+     "ru": [
+      59
+     ],
+     "en": []
+    }
+   ],
+   "why": "R59 'Ну, однако, поедем.' has no counterpart in Garnett; E57 translates only R58."
+  },
+  {
+   "chapter": "3.VII",
+   "replace_groups_from_index": 5,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      6,
+      7
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      6
+     ]
+    }
+   ],
+   "why": "Garnett's E6 opens with Matrena's line 'Just see, now, and you were quite in despair' (= R8); machine put R8 into the previous group."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.XXXV",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "Эрлаухт, эксцеленц, дурхлаухт",
+   "en": "Erlaucht, Durchlaucht?",
+   "note": "'Excellenz' dropped from the shopkeepers' titles."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "softened",
+   "ru": "хохлацкая лень",
+   "en": "rural laziness",
+   "note": "'Khokhol' (Ukrainian peasant) laziness generalised to 'rural'."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "сказал, что она не вывихнута",
+   "en": "said it was not broken",
+   "note": "вывих = dislocation, not fracture."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "оставшись обедать",
+   "en": "",
+   "note": "Doctor staying to dinner is not rendered."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "у которого брались окуни",
+   "en": "from which the carp was caught",
+   "note": "окунь = perch, not carp."
+  },
+  {
+   "chapter": "3.III",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "На четыре тысячи квадратных верст",
+   "en": "For the three thousand square miles",
+   "note": "Figure changed; 4000 sq. versts is under 2000 sq. miles."
+  },
+  {
+   "chapter": "3.III",
+   "ru_par": 59,
+   "en_par": 57,
+   "kind": "omission",
+   "ru": "Ну, однако, поедем.",
+   "en": "",
+   "note": "Whole paragraph omitted."
+  },
+  {
+   "chapter": "3.IV",
+   "ru_par": 47,
+   "en_par": 45,
+   "kind": "mistranslation",
+   "ru": "пошел к лошади",
+   "en": "he went towards his house",
+   "note": "Levin goes to his horse, not to the house (he rides home in the next paragraph)."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 26,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "иваном-да-марьей",
+   "en": "wild heart's-ease",
+   "note": "иван-да-марья (cow-wheat) is not heart's-ease."
+  },
+  {
+   "chapter": "3.VII",
+   "ru_par": 4,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "одни тельные, другие первым теленком",
+   "en": "some were about to calve, others had just calved",
+   "note": "'первым теленком' = in-calf with first calf / heifers; rendering is loose."
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "к девяти часам",
+   "en": "towards ten o'clock",
+   "note": "Time changed from nine to ten."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "coverage": "Read all of group 7 (2.XXXV, 3.I-3.VIII) in full, every RU/EN pair. Checked alignment paragraph by paragraph; only two groups needed correction. Differences list is substantive items only; smaller rendering liberties (fish/plant names, distance conversions, gendarmes->police, unfaithful for 'виноватые') were skipped. Ran a script for Latin/Cyrillic mixes, digits, doubled words and spacing in RU and doubled words/spacing in EN: no real scan errors found, so ru_fixes and en_fixes are empty. A few subtle mistranslations may have been missed since I did not compare against the original word by word."
+}

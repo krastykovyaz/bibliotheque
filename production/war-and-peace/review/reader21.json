@@ -1,0 +1,32 @@
+{
+ "alignment_fixes": [
+  {"chapter": "2.1.XII", "replace_groups_from_index": 12, "replace_groups_to_index": 12,
+   "new_groups": [{"ru": [12], "en": [12]}, {"ru": [13], "en": [13]}, {"ru": [14], "en": [14]}, {"ru": [15], "en": [15]}],
+   "why": "Machine merged four paragraphs (Iogel's invitation, Denisov's refusal, Iogel's reply, the mazurka narration) into one group; they match one to one."}
+ ],
+ "differences": [
+  {"chapter": "2.1.VII", "ru_par": 7, "en_par": 7, "kind": "mistranslation",
+   "ru": "Получил известие. В числе пленных нет, в числе убитых нет.",
+   "en": "Bad news! He's not among the prisoners nor among the killed!",
+   "note": "Russian is neutral 'I have received news'; Maude adds 'Bad news!'. Minor, probably Maude's choice."},
+  {"chapter": "2.1.XIII", "ru_par": 13, "en_par": 14, "kind": "other",
+   "ru": "треснув разорванною колодой",
+   "en": "springing a new pack of cards",
+   "note": "Russian: cracking a pack with the wrapper torn open; English says 'new pack'. Very minor."}
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "2.1.VII": {"en": "Word of Prince Andrew's death", "ru": "Известие о гибели князя Андрея"},
+  "2.1.VIII": {"en": "Lise's labor begins at Bald Hills", "ru": "Начало родов Лизы в Лысых Горах"},
+  "2.1.IX": {"en": "Birth of the child; Lise's death", "ru": "Роды и смерть маленькой княгини"},
+  "2.1.X": {"en": "Dólokhov and the Rostóvs in Moscow", "ru": "Долохов в доме Ростовых"},
+  "2.1.XI": {"en": "Sónya refuses Dólokhov's proposal", "ru": "Соня отказывает Долохову"},
+  "2.1.XII": {"en": "Iogel's ball; Denísov's mazurka", "ru": "Бал у Иогеля, мазурка Денисова"},
+  "2.1.XIII": {"en": "Rostóv loses at cards to Dólokhov", "ru": "Ростов проигрывается Долохову"}
+ },
+ "uncertain": [],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in these seven files. Denisov's speech-defect spellings in the English (weal, gwace, wecollect, mazuwka, faiwy, weady) are intentional Maude renderings of his r-for-w lisp, not typos. Bracketed Tolstoy translations after French in the Russian are consistent.",
+ "coverage": "All seven chapters (2.1.VII to 2.1.XIII) read in full, every group in both languages; no skimming. Texts are clean, no scan errors found."
+}

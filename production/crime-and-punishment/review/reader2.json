@@ -1,0 +1,308 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.V",
+   "replace_groups_from_index": 5,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      6,
+      7
+     ],
+     "en": [
+      6
+     ]
+    }
+   ],
+   "why": "EN[5] 'And suddenly he realised' = RU[5]; EN[6] carries RU[6] quote and RU[7] narration."
+  },
+  {
+   "chapter": "1.V",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      9,
+      10,
+      11
+     ]
+    }
+   ],
+   "why": "Dream-theory paragraph RU[9]=EN[8]; RU[10] (dream narration ending in the colon) = EN[9] plus Garnett's split dialogue EN[10], EN[11]."
+  },
+  {
+   "chapter": "1.VI",
+   "replace_groups_from_index": 42,
+   "replace_groups_to_index": 44,
+   "new_groups": [
+    {
+     "ru": [
+      46
+     ],
+     "en": [
+      45
+     ]
+    },
+    {
+     "ru": [
+      47
+     ],
+     "en": [
+      46
+     ]
+    },
+    {
+     "ru": [
+      48
+     ],
+     "en": [
+      47
+     ]
+    },
+    {
+     "ru": [
+      49
+     ],
+     "en": [
+      48
+     ]
+    },
+    {
+     "ru": [
+      50
+     ],
+     "en": [
+      49
+     ]
+    },
+    {
+     "ru": [
+      51
+     ],
+     "en": [
+      50,
+      51
+     ]
+    },
+    {
+     "ru": [
+      52
+     ],
+     "en": [
+      52
+     ]
+    }
+   ],
+   "why": "Machine group 42 had RU[46-48] against EN[45-48] and left EN[48] (= RU[49]) misattached; groups 43/44 were shifted so RU[52] had no EN. One-to-one from RU[46] to RU[52]; EN[50]+EN[51] = RU[51] (quote + narration)."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 79,
+   "replace_groups_to_index": 80,
+   "new_groups": [
+    {
+     "ru": [
+      82
+     ],
+     "en": [
+      116
+     ]
+    },
+    {
+     "ru": [
+      83
+     ],
+     "en": [
+      117
+     ]
+    },
+    {
+     "ru": [
+      84
+     ],
+     "en": [
+      118,
+      119
+     ]
+    },
+    {
+     "ru": [
+      85
+     ],
+     "en": [
+      120,
+      121
+     ]
+    }
+   ],
+   "why": "EN[117] 'Now then! Enough!' is RU[83], not RU[82]; EN[118-119] = RU[84]; EN[120-121] = RU[85] (Garnett split the long speech after 'A nice set, these authors!')."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.V",
+   "ru_par": 40,
+   "en_par": 44,
+   "kind": "mistranslation",
+   "ru": "она падает на землю, точно ей подсекли все четыре ноги разом",
+   "en": "she fell on the ground like a log",
+   "note": "Image of all four legs cut from under her replaced by a simile 'like a log'."
+  },
+  {
+   "chapter": "1.V",
+   "ru_par": 65,
+   "en_par": 64,
+   "kind": "omission",
+   "ru": "коллежской регистраторши и процентщицы",
+   "en": "the old pawnbroker, Alyona Ivanovna",
+   "note": "Her rank (collegiate registrar's widow) is dropped; also 'в нижних этажах ... у распивочных' reduced to 'round the taverns'."
+  },
+  {
+   "chapter": "1.V",
+   "ru_par": 65,
+   "en_par": 64,
+   "kind": "addition",
+   "ru": "внимательно слушала их",
+   "en": "listening earnestly and doubtfully",
+   "note": "'doubtfully' is Garnett's addition."
+  },
+  {
+   "chapter": "1.V",
+   "ru_par": 35,
+   "en_par": 36,
+   "kind": "mistranslation",
+   "ru": "А чтобы те леший!",
+   "en": "I'll teach you to kick",
+   "note": "Mikolka's curse replaced by a different sentence (free; low importance)."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "взял у нее два \"билетика\"",
+   "en": "He got two roubles from her",
+   "note": "'билетика' (two banknotes/tickets, in quotes) rendered as a specific sum; quotation marks lost."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 3,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "Алену Ивановну, коллежскую секретаршу",
+   "en": "the pawnbroker Alyona Ivanovna",
+   "note": "Her rank (collegiate secretary's widow) is dropped."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 4,
+   "en_par": 3,
+   "kind": "softening",
+   "ru": "Только стерва ужасная...",
+   "en": "But she is an awful old harpy....",
+   "note": "'стерва' (a vulgar word, bitch/carrion) softened to 'harpy'."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 15,
+   "en_par": 13,
+   "kind": "softening",
+   "ru": "от венерических больниц",
+   "en": "from the Lock hospitals",
+   "note": "Venereal hospitals given as the euphemism 'Lock hospitals'."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 15,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "Сто, тысячу добрых дел",
+   "en": "A hundred thousand good deeds",
+   "note": "'a hundred, a thousand good deeds' merged into 'a hundred thousand'; also 'чахоточной' (consumptive) softened to 'sickly'."
+  },
+  {
+   "chapter": "1.VI",
+   "ru_par": 47,
+   "en_par": 46,
+   "kind": "omission",
+   "ru": "Последний же день, так нечаянно наступивший ... Точно он попал клочком одежды в колесо машины, и его начало в нее втягивать.",
+   "en": "(none)",
+   "note": "Final three sentences of the paragraph (the last day acting mechanically on him, the machine-wheel image) are missing; EN[46] ends after 'drawing him to it'."
+  },
+  {
+   "chapter": "1.VII",
+   "ru_par": 21,
+   "en_par": 22,
+   "kind": "mistranslation",
+   "ru": "финифтяный образок",
+   "en": "an image in silver filigree",
+   "note": "'финифть' is enamel; filigree is a different technique."
+  },
+  {
+   "chapter": "1.VII",
+   "ru_par": 76,
+   "en_par": 79,
+   "kind": "softening",
+   "ru": "Эй, леший, черт! Держи!",
+   "en": "Hey there! Catch the brute!",
+   "note": "'леший, черт' (forest-demon, devil) rendered as 'brute'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 59,
+   "en_par": 92,
+   "kind": "mistranslation",
+   "ru": "а теперь уже двенадцатый час",
+   "en": "and now it's twelve",
+   "note": "'двенадцатый час' = between eleven and twelve; Garnett translated it as noon (he rendered 'Одиннадцатый час' as 'past ten' earlier, so inconsistent)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 72,
+   "en_par": 106,
+   "kind": "omission",
+   "ru": "надворному советнику Чебарову",
+   "en": "one Mr. Tchebarov",
+   "note": "Rank (court councillor) dropped; 'коллежской асессорше' given as 'the assessor' (widow of)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 80,
+   "en_par": 114,
+   "kind": "omission",
+   "ru": "Я, говориль, на вас большой сатир гедрюкт будет",
+   "en": "'I will show you up,' he said",
+   "note": "The 'satire will be printed about you' threat is reduced; the satire motif is picked up by Ilya Petrovich in RU[85] ('в сатире за то опишу') but not prepared here."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "uncertain": [
+  "1.VI: Garnett says 'one flat on the first floor' where RU says 'во втором этаже' (EN[58]) but in 1.VII EN[83] says 'second floor' for the same flat, so his floor numbering is inconsistent; not recorded as a difference.",
+  "1.VI RU[8]/RU[1] etc: 'восьми вершков' rendered 'six feet'/'sixteen inches' for measures; left as free phrasing (approximate).",
+  "2.I RU[92]: 'удрученный' rendered 'shattered'; meaning is close (oppressed), not recorded.",
+  "Groups of 1:n in 2.I 0-5 are single RU paragraphs against several EN paragraphs (Garnett split by dialogue); left as is because the RU paragraph cannot be split."
+ ],
+ "coverage": "Read in full, both languages, every group of 1.V (72 groups), 1.VI (54 groups), 1.VII (84 groups), 2.I (131 groups) via showal.py output. Ran a script over RU and EN paragraphs of these four chapters looking for Latin/Cyrillic mixes, doubled words, odd spacing and non-ASCII oddities: nothing real found, so ru_fixes and en_fixes are empty."
+}

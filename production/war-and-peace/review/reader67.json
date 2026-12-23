@@ -1,0 +1,25 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"4.4.XVIII","ru_par":1,"en_par":1,"kind":"omission","ru":"то ревновал ее к прошедшему, то упрекал, то прощал себя за это","en":"at one moment jealous of her past, then reproaching himself for that feeling","note":"The third phase (he forgave himself) is dropped; minor."},
+{"chapter":"5.1.I","ru_par":0,"en_par":0,"kind":"omission","ru":"Прошло семь лет после 12-го года.","en":"Seven years had passed.","note":"'after 1812' not stated; minor, Maude's rendering."},
+{"chapter":"5.1.II","ru_par":9,"en_par":9,"kind":"addition","ru":"составляют общую сущность этих событий","en":"form the essence and purpose of these events","note":"'and purpose' has no Russian counterpart; minor."}
+],
+"ru_fixes": [],
+"en_fixes": [
+{"chapter":"4.4.XX","old":"Yes, Mary, He must....","new":"Yes, Mary, he must....","why":"Stray capital H after a comma."}
+],
+"ru_source_decisions": [],
+"captions": {
+"4.4.XVI": {"en":"Pierre hears of Andrew's last days","ru":"Пьер слушает о последних днях князя Андрея"},
+"4.4.XVII": {"en":"Pierre tells his story at supper","ru":"Рассказ Пьера за ужином"},
+"4.4.XVIII": {"en":"Pierre confides his love to Princess Mary","ru":"Пьер признается княжне Марье в любви"},
+"4.4.XIX": {"en":"Pierre's blissful madness of love","ru":"Счастливое безумие влюбленного Пьера"},
+"4.4.XX": {"en":"Natásha's awakening and Princess Mary's news","ru":"Пробуждение Наташи и разговор с княжной Марьей"},
+"5.1.I": {"en":"Historians and the reaction after 1812","ru":"Историки и реакция после 1812 года"},
+"5.1.II": {"en":"Chance, genius and the ultimate purpose","ru":"Случай, гений и конечная цель"}
+},
+"uncertain": [],
+"source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in these files. Alignment of all seven chapters is correct as given (merged/split groups such as 4.4.XVII G1, G19, 4.4.XVIII G40 are sound).",
+"coverage": "All seven chapters read in full, every group, both languages; no skimming."
+}

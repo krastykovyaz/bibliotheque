@@ -1,0 +1,37 @@
+{
+"alignment_fixes": [
+ {"chapter":"2.2.XXI","replace_groups_from_index":40,"replace_groups_to_index":40,
+  "new_groups":[{"ru":[40],"en":[41]},{"ru":[],"en":[42,43,44]}],
+  "why":"EN[42-44] ('In 1808 the Emperor Alexander went to Erfurt...', 'In 1809 the intimacy...', 'Life meanwhile...') are the translation of RU[0,1,2] of 2.3.I, i.e. the chapter cut was placed too late in the English. They have no Russian here."},
+ {"chapter":"2.3.I","replace_groups_from_index":0,"replace_groups_to_index":3,
+  "new_groups":[{"ru":[0,1,2],"en":[]},{"ru":[3],"en":[0,1]},{"ru":[4],"en":[2]},{"ru":[5],"en":[3]},{"ru":[6],"en":[4]},{"ru":[7],"en":[5]},{"ru":[8],"en":[6]},{"ru":[9],"en":[7]},{"ru":[10],"en":[8]}],
+  "why":"English of RU[0,1,2] sits at the end of 2.2.XXI (EN[42-44]), so every machine pairing in G0-G3 is shifted by three paragraphs (e.g. EN[0] 'Prince Andrew had spent two years in the country' is RU[3], not RU[0,1]). Corrected pairing is one-to-one from RU[3]. The paragraphs of 2.2.XXI EN[42,43,44] should be attached to RU[0,1,2] here if cross-chapter moves are possible."}
+],
+"differences": [
+ {"chapter":"2.3.I","ru_par":16,"en_par":14,"kind":"addition","ru":"Только он один не хотел подчиняться обаянию весны","en":"Only the dead-looking evergreen firs dotted about in the forest, and this oak, refused to yield to the charm of spring","note":"Maude adds the firs to the oak as those who refuse spring; the Russian says only the oak refused (the firs are mentioned in the oak's speech)."}
+],
+"ru_fixes": [
+ {"chapter":"2.2.XIX","old":"что всем он метает","new":"что всем он мешает","why":"typo: метает for мешает (next sentence: И действительно он мешал всем)"},
+ {"chapter":"2.2.XXI","old":"с андреевского лентой","new":"с андреевской лентой","why":"case agreement: ленто\u0439 is feminine, андреевской"}
+],
+"en_fixes": [
+ {"chapter":"2.2.XVIII","old":"interrupted him, went on reading his paper","new":"interrupted him, and went on reading his paper","why":"missing 'and'; RU: перебил Денисов и опять продолжал чтение"}
+],
+"ru_source_decisions": [],
+"captions": {
+ "2.2.XVIII":{"en":"Rostóv visits Denísov in hospital","ru":"Ростов навещает Денисова в госпитале"},
+ "2.2.XIX":{"en":"Rostóv meets Borís at Tilsit","ru":"Ростов у Бориса в Тильзите"},
+ "2.2.XX":{"en":"Rostóv tries to petition the Emperor","ru":"Ростов хочет подать прошение государю"},
+ "2.3.I" :{"en":"Prince Andrew and the old oak","ru":"Князь Андрей и старый дуб"},
+ "2.2.XXI":{"en":"Napoleon decorates Lázarev; Rostóv's doubts","ru":"Наполеон награждает Лазарева; сомнения Ростова"},
+ "2.3.II":{"en":"Prince Andrew overhears Natásha at night","ru":"Князь Андрей слышит ночью Наташу"},
+ "2.3.III":{"en":"The oak in leaf; Andrew's resolve","ru":"Расцветший дуб и решение князя Андрея"}
+},
+"uncertain": [
+ {"chapter":"2.2.XX","note":"EN[4] 'hand the letter to the Emperor myself so much the worse for Drubetskóy' lacks a stop/semicolon after 'myself' (RU has a colon). Possibly the original punctuation of the edition; left alone."},
+ {"chapter":"2.2.XXI","note":"RU[22] 'угащивать' (угощать) and RU[1] 'Аустерлице' vs 'Аустерлица' elsewhere look like old-orthography/printed forms; left alone."},
+ {"chapter":"2.2.XXI / 2.3.I","note":"Chapter boundary is wrong in the English: EN[42-44] at the end of 2.2.XXI belong to the start of 2.3.I (see alignment_fixes)."}
+],
+"source_notes": "Chapter break between 2.2.XXI and 2.3.I is misplaced in the machine English by three paragraphs (the Erfurt/1809/'Life meanwhile' paragraphs). Otherwise Maude is faithful and complete in these chapters; Denísov's 'w' speech defect is rendered by Maude in 2.2.XVIII and is original.",
+"coverage": "All seven chapters (2.2.XVIII-XXI, 2.3.I-III) read in full, every group, both languages."
+}

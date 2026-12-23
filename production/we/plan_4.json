@@ -1,0 +1,173 @@
+[
+ {
+  "part": "17",
+  "paragraph": 1,
+  "name": "401_wall_and_beast",
+  "func": "wall_and_beast",
+  "people": true,
+  "desc": "D-503 at the Green Wall, wild green wave and yellow-eyed beast behind the glass",
+  "minutes": 3.4
+ },
+ {
+  "part": "17",
+  "paragraph": 8,
+  "name": "402_old_woman_wormwood",
+  "func": "old_woman_wormwood",
+  "people": true,
+  "desc": "the old woman of the Ancient House strokes the wormwood; D-503 runs up",
+  "minutes": 3.2
+ },
+ {
+  "part": "17",
+  "paragraph": 18,
+  "name": "403_ancient_bedroom",
+  "func": "ancient_bedroom",
+  "people": false,
+  "desc": "Use we_common functions (from we_common import *) and artlib helpers; 1600x900; NO people at all; flat colour; no text. Interior of the bedroom of the Ancient House, afternoon, dim and still. Start from ancient_room() as a base of mood but make it a different room: dark-red brick walls with a worn plaster band, a wide unrumpled bed with a white sheet and a heavy brown blanket on the left, a tall old mirror on a stand in the middle, and on the right a dark wooden wardrobe whose mirror door is slightly ajar, with an old-fashioned ring-shaped key hanging in its keyhole, catching a gleam. In the right foreground a small white washbasin on a stand with a metal tap, a single drop falling from the tap into the white bowl. A shaft of warm yellow-orange sunlight from a high window falls across the bed and the floor boards; dust motes; the Buddha (buddha()) or a yellow lamp may stand in the corner. Colours: red-brown, ochre, cream, a touch of violet shadow. Mood: quiet, expectant, slightly uneasy.",
+  "minutes": 3.2
+ },
+ {
+  "part": "17",
+  "paragraph": 26,
+  "name": "404_stair_shadow",
+  "func": "stair_shadow",
+  "people": true,
+  "desc": "from above: D-503 at the banister, below the square shadow of a window and the head of S-4711 with pink ears",
+  "minutes": 3.0
+ },
+ {
+  "part": "17",
+  "paragraph": 33,
+  "name": "405_mephi_corridor",
+  "func": "mephi_corridor",
+  "people": false,
+  "desc": "Use we_common functions (from we_common import *) and artlib helpers; 1600x900; NO people at all; flat colour; no text. The ancient underground corridor seen after D-503 has fallen down a shaft. Base: tunnel(lamps=True) from we_common (arched brick tunnel in perspective, vanishing point (800,430)) but narrower, darker and more claustrophobic: rough dark brown and violet-black brick, round vaults, a long dotted line of tiny trembling yellow lamps along the vaults receding to a pinpoint, each lamp with a small soft glow. At the far end a heavy opaque grey iron door with a thin line of yellow light along its edge. On the left wall faint smears of dark red-brown (rust, not blood) where a hand scraped. Cold damp floor with a puddle reflecting the lamps. Add dust or mist near the vanishing point. Colours: violet-black, brown, small yellow lights. Mood: a thousand-pood silence, ancient, secret.",
+  "minutes": 3.3
+ },
+ {
+  "part": "17",
+  "paragraph": 42,
+  "name": "406_i330_saffron",
+  "func": "i330_saffron",
+  "people": true,
+  "desc": "I-330 in saffron yellow silk, eyes shut, smile-bite; D-503 trembling in front of her in the corridor; the doctor's shadow",
+  "minutes": 3.3
+ },
+ {
+  "part": "18",
+  "paragraph": 1,
+  "name": "407_green_morning_bed",
+  "func": "green_morning_bed",
+  "people": true,
+  "desc": "D-503 wakes in his glass room, a morning still green, a splinter of sun on the wardrobe door",
+  "minutes": 3.2
+ },
+ {
+  "part": "18",
+  "paragraph": 7,
+  "name": "408_wild_logic",
+  "func": "wild_logic",
+  "people": true,
+  "desc": "D-503 pacing the room, ghostly curves and bodies of irrational formulas, the wild jungle thought",
+  "minutes": 3.4
+ },
+ {
+  "part": "18",
+  "paragraph": 14,
+  "name": "409_empty_avenue",
+  "func": "empty_avenue",
+  "people": false,
+  "desc": "Use we_common functions (from we_common import *) and artlib helpers; 1600x900; NO people at all; flat colour; no text. An empty glass avenue at late afternoon, everyone is in the Auditoriums. Base: avenue(time='day') from we_common, but warmer and lonelier: the glass houses on both sides with long soft shadows, the sun low so that a pale pink-gold light starts to fall on the glass pavement, a few faint pink sparks of sun on the facades. Nobody anywhere; in the far distance at the vanishing point (800,400) the golden spire of the accumulator tower (a thin tall gold shape) and a small glimpse of the green line of the Wall on the horizon. Perhaps one glass lamp post (lamp_post) in the near right and a few leaves of dry paper blown on the pavement. Sky blue turning to pale pink at the bottom. Mood: rectilinear glass desert, solitude, a faint memory of the earth.",
+  "minutes": 3.2
+ },
+ {
+  "part": "18",
+  "paragraph": 16,
+  "name": "410_controller_letter",
+  "func": "controller_letter",
+  "people": true,
+  "desc": "in the vestibule at sunset U, the controller with fish-gill cheeks, hands D-503 a pink-ashed letter",
+  "minutes": 3.4
+ },
+ {
+  "part": "18",
+  "paragraph": 27,
+  "name": "411_o_letter_ash",
+  "func": "o_letter_ash",
+  "people": true,
+  "desc": "D-503 by the wall at sunset reading O's letter, dark-pink ash falling on his hands; the pink ticket-shape blot",
+  "minutes": 3.4
+ },
+ {
+  "part": "19",
+  "paragraph": 1,
+  "name": "412_integral_engine_test",
+  "func": "integral_engine_test",
+  "people": false,
+  "desc": "Use we_common functions (from we_common import *) and artlib helpers; 1600x900; NO people at all; flat colour; no text. The dock with the INTEGRAL in the morning, during the first test of its engine. Base: dock(ship=True) from we_common; the INTEGRAL (integral_ship) lies on its slip with its gantries; from the stern a huge jet of blue-white and orange flame and a billow of black soot-smoke (fire, smoke) bursts onto the glass floor behind the ship and rolls toward the right; on the glass floor in the right foreground a fan-shaped pale scorched mark with a few specks of ash, nothing more (no bodies, no gore). Hard bright daylight, long blue shadows of gantries, glints on the hull. Colours: steel blue, glass white, orange flame, dark smoke. Mood: pride of a machine, cold power.",
+  "minutes": 3.4
+ },
+ {
+  "part": "19",
+  "paragraph": 6,
+  "name": "413_lift_and_the_letter",
+  "func": "lift_and_letter",
+  "people": true,
+  "desc": "in the glass lift a strange number with a forehead clapped on askew thrusts an envelope with a pink ticket at D-503",
+  "minutes": 3.2
+ },
+ {
+  "part": "19",
+  "paragraph": 15,
+  "name": "414_lecture_old_woman",
+  "func": "lecture_child",
+  "people": true,
+  "desc": "in the 13th Auditorium D-503 and I-330 behind him, on the table of the platform a child seen like the little fist; the old-woman voice",
+  "minutes": 3.4
+ },
+ {
+  "part": "19",
+  "paragraph": 22,
+  "name": "415_o_at_the_table",
+  "func": "o_at_the_table",
+  "people": true,
+  "desc": "O-90 hangs like an empty dress beside the table covered with the manuscript and the crumpled pink ticket",
+  "minutes": 3.4
+ },
+ {
+  "part": "19",
+  "paragraph": 38,
+  "name": "416_accumulator_parapet",
+  "func": "accumulator_parapet",
+  "people": false,
+  "desc": "Use we_common functions (from we_common import *) and artlib helpers; 1600x900; NO people at all; flat colour; no text. A view from the topmost flight of the accumulator tower, looking DOWN over the glass parapet: in the foreground the transparent glass handrail and the edge of the platform (pale blue glass, steel posts) cut diagonally across the bottom of the picture, then a dizzying drop down along the tower's glass wall to the tiny glass city far below: a grid of avenues, rows of little glass cubes, the Green Wall as a green ring, tiny dots of light. Late golden afternoon light with long shadows, thin clouds below the viewer. No people (the tiny dots below are only lamps, not figures). Colours: blue, glass white, gold on the tower's metal, green ring. Mood: vertigo, the sweet temptation to jump.",
+  "minutes": 3.2
+ },
+ {
+  "part": "20",
+  "paragraph": 1,
+  "name": "417_the_quiet_after",
+  "func": "the_quiet_after",
+  "people": true,
+  "desc": "D-503 alone at the glass table in the very quiet empty room, the discharge over",
+  "minutes": 3.2
+ },
+ {
+  "part": "20",
+  "paragraph": 6,
+  "name": "418_scales_in_the_blue",
+  "func": "scales_in_the_blue",
+  "people": false,
+  "desc": "Use we_common functions (from we_common import *) and artlib helpers; 1600x900; NO people at all; flat colour; no text. A symbolic picture: the aero-height of pure thought. A deep clear blue sky with a few high thin white cirrus streaks and a small bright sun glow at the upper right. In the centre a huge pair of balance scales (gold/brass and glass, standing on nothing, floating in the sky, scale of about 700 px wide): on the left pan a tiny gram weight (a little glass bead) which sits HIGH, on the right pan a great heavy dark-iron block (a ton) which sits LOW, the beam tilted accordingly. Far below, a glimpse of the glass city and the circle of the Green Wall as small shapes under thin clouds. Colours: pure blue, white, brass gold, iron grey. Mood: cold clear logic, abstraction.",
+  "minutes": 3.2
+ },
+ {
+  "part": "20",
+  "paragraph": 9,
+  "name": "419_zero_cliff",
+  "func": "zero_cliff",
+  "people": false,
+  "desc": "Use we_common functions (from we_common import *) and artlib helpers; 1600x900; NO people at all; flat colour; no text. The Zero Cliff: a night sea of black ferocious shaggy darkness under a violet-black sky with a few stars. In the middle foreground a huge narrow knife-sharp cliff rising like a blade (a thin tall dark wedge with a razor-sharp pale edge catching a cold light, as thin as a knife), its left side lit faintly by a lilac glow and the right side black. On the dark water to the left a small ship with the shape of the INTEGRAL (integral_ship at small scale s about .45) sails round the cliff, with a trail of pale foam, a tiny line of lights. The far right horizon begins to show a thin line of pale gold dawn. Colours: black, violet, steel, a spark of gold. Mood: cosmic, knife-edge, the turning of the circle of history.",
+  "minutes": 3.4
+ }
+]

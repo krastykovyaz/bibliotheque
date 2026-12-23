@@ -1,0 +1,817 @@
+{
+ "splits": [
+  {
+   "chapter": "1.XIII",
+   "sentence": 113,
+   "cut_before": "and there was general laughter"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "1.XI",
+   "ru_from": 43,
+   "ru_to": 56,
+   "spans": [
+    [
+     "113",
+     "114"
+    ],
+    [],
+    [],
+    [
+     "115"
+    ],
+    [
+     "116",
+     "117",
+     "118",
+     "119"
+    ],
+    [
+     "120",
+     "121"
+    ],
+    [
+     "122",
+     "123",
+     "124"
+    ],
+    [],
+    [
+     "125",
+     "126"
+    ],
+    [],
+    [
+     "127",
+     "128"
+    ],
+    [
+     "129",
+     "130"
+    ],
+    [
+     "131",
+     "132",
+     "133",
+     "134",
+     "135",
+     "136",
+     "137",
+     "138",
+     "139",
+     "140",
+     "141"
+    ],
+    [
+     "142",
+     "143",
+     "144",
+     "145",
+     "146"
+    ]
+   ],
+   "why": "Martin merges/reorders the Gania-prince exchange; 142-146 is the prince's reply (RU 56), not Gania's long speech"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_from": 4,
+   "ru_to": 6,
+   "spans": [
+    [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ],
+    [
+     "16",
+     "17",
+     "18",
+     "19"
+    ],
+    [
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25"
+    ]
+   ],
+   "why": "general's reply (RU 4) was shifted: 8-15 are his speech, 16-19 the prince's request, 20-25 the general's answer"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_from": 0,
+   "ru_to": 4,
+   "spans": [
+    [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13"
+    ],
+    [
+     "14",
+     "15",
+     "16"
+    ],
+    [
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30",
+     "31",
+     "32",
+     "33",
+     "34",
+     "35"
+    ],
+    [
+     "36",
+     "37",
+     "38"
+    ]
+   ],
+   "why": "everything shifted by one paragraph after RU 0; 36 translates the first sentence of RU 4"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_from": 14,
+   "ru_to": 16,
+   "spans": [
+    [
+     "64",
+     "65",
+     "66",
+     "67"
+    ],
+    [
+     "68"
+    ],
+    [
+     "69",
+     "70"
+    ]
+   ],
+   "why": "verse line belongs to the verse paragraph RU 15; 'I am the ass' to RU 16"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_from": 36,
+   "ru_to": 40,
+   "spans": [
+    [
+     "112",
+     "113"
+    ],
+    [
+     "113b"
+    ],
+    [],
+    [
+     "114",
+     "115",
+     "116",
+     "117"
+    ],
+    [
+     "118",
+     "119",
+     "120",
+     "121"
+    ]
+   ],
+   "why": "'general laughter' is RU 37; Epanchin's speech (114-117) is RU 39; Ptitsin's RU 38 omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_from": 56,
+   "ru_to": 62,
+   "spans": [
+    [
+     "151"
+    ],
+    [],
+    [
+     "152"
+    ],
+    [],
+    [
+     "153",
+     "154"
+    ],
+    [
+     "155",
+     "156",
+     "157",
+     "158",
+     "159",
+     "160",
+     "161"
+    ],
+    [
+     "162",
+     "163",
+     "164",
+     "165",
+     "166",
+     "167"
+    ]
+   ],
+   "why": "block shifted: Ptitsin and Ferdishenko replies omitted by Martin; 153-154 are Nastasia's RU 60, 155-161 Ferdishenko's RU 61, 162-167 describe RU 62"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_from": 66,
+   "ru_to": 67,
+   "spans": [
+    [
+     "172"
+    ],
+    [
+     "173",
+     "174"
+    ]
+   ],
+   "why": "'Ladies are exempted' is Ferdishenko's RU 66"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_from": 0,
+   "ru_to": 8,
+   "spans": [
+    [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    [
+     "4",
+     "5",
+     "6"
+    ],
+    [
+     "7",
+     "8"
+    ],
+    [
+     "9"
+    ],
+    [],
+    [],
+    [],
+    [
+     "10",
+     "11"
+    ],
+    [
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30",
+     "31",
+     "32",
+     "33"
+    ]
+   ],
+   "why": "shifted by one: Ferdishenko's opening is RU 0; Nastasia's rebuke 10-11 is RU 7; Martin skips RU 4-6"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_from": 17,
+   "ru_to": 22,
+   "spans": [
+    [
+     "48",
+     "49",
+     "50"
+    ],
+    [
+     "51",
+     "52"
+    ],
+    [
+     "53"
+    ],
+    [
+     "54"
+    ],
+    [
+     "55"
+    ],
+    [
+     "56",
+     "57"
+    ]
+   ],
+   "why": "51-52 describe Nastasia's anger (RU 18); 55 is 'You don't care to oblige us?' (RU 21)"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_from": 31,
+   "ru_to": 36,
+   "spans": [
+    [
+     "115",
+     "116",
+     "117",
+     "118",
+     "119"
+    ],
+    [
+     "120",
+     "121",
+     "122",
+     "123",
+     "124",
+     "125",
+     "126",
+     "127",
+     "128",
+     "129",
+     "130",
+     "131",
+     "132",
+     "133",
+     "134",
+     "135",
+     "136",
+     "137",
+     "138",
+     "139",
+     "140",
+     "141",
+     "142",
+     "143",
+     "144",
+     "145",
+     "146",
+     "147",
+     "148",
+     "149",
+     "150",
+     "151",
+     "152",
+     "153",
+     "154",
+     "155",
+     "156",
+     "157",
+     "158",
+     "159",
+     "160",
+     "161",
+     "162",
+     "163",
+     "164",
+     "165",
+     "166",
+     "167",
+     "168",
+     "169",
+     "170",
+     "171",
+     "172",
+     "173",
+     "174",
+     "175",
+     "176",
+     "177",
+     "178",
+     "179",
+     "180",
+     "181",
+     "182",
+     "183",
+     "184",
+     "185",
+     "186",
+     "187",
+     "188",
+     "189",
+     "190",
+     "191",
+     "192",
+     "193",
+     "194"
+    ],
+    [
+     "195",
+     "196",
+     "197"
+    ],
+    [],
+    [],
+    [
+     "198",
+     "199"
+    ]
+   ],
+   "why": "Totski's introduction (115-119) is RU 31; end of his story 193-194 stays in RU 32; 195-197 are RU 33"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_from": 41,
+   "ru_to": 42,
+   "spans": [
+    [
+     "210"
+    ],
+    [
+     "211",
+     "212"
+    ]
+   ],
+   "why": "'a few seconds of dead silence' is RU 42"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.XI",
+   "ru_index": 7,
+   "kind": "other",
+   "ru": "драма Маскарад",
+   "en": "Lermontoff’s Bal Masque",
+   "note": "title of Lermontov's Masquerade changed to French"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 44,
+   "kind": "omitted",
+   "ru": "Ганя сильно пошевелился в сторону князя",
+   "en": "",
+   "note": "narration line omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 45,
+   "kind": "compressed",
+   "ru": "да и с чего бы я стал всю эту обузу принимать?",
+   "en": "Of course, you don’t know all",
+   "note": "Gania's retort merged into one line with RU 47 (115 is the prince's RU 46)"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 50,
+   "kind": "omitted",
+   "ru": "И с вами.",
+   "en": "",
+   "note": "prince's remark omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 51,
+   "kind": "compressed",
+   "ru": "Точно чином обойденный чиновник! ... либерально-прогрессивные вещи",
+   "en": "I’m not going to pretend anything",
+   "note": "Gania's long speech on Nastasia's vanity and the 'liberal' swindler reduced to two sentences"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 52,
+   "kind": "omitted",
+   "ru": "Неужели вы ее любили до этого?",
+   "en": "",
+   "note": "prince's question omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 53,
+   "kind": "omitted",
+   "ru": "Любил вначале ... Есть женщины, которые годятся только в любовницы",
+   "en": "",
+   "note": "Gania's 'loved her at first', 'only fit to be mistresses' omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 55,
+   "kind": "mistranslated",
+   "ru": "за валета бубнового считать",
+   "en": "make a sort of slave of me",
+   "note": "'knave of diamonds' (convict badge) lost; 'Кого люблю, того и бью' and 'чрезвычайно русская женщина' omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 60,
+   "kind": "compressed",
+   "ru": "Чуть только изменились обстоятельства ... точно порох сгорел",
+   "en": "he was a good deal worse than an innocent liar now",
+   "note": "reflection on how old respectable men decay is dropped"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 66,
+   "kind": "omitted",
+   "ru": "Смотрите же, не выдавайте.",
+   "en": "",
+   "note": "Gania's 'don't give me away' omitted; also 'У нас мало выдерживающих людей' omitted"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 66,
+   "kind": "other",
+   "ru": "Rira bien qui rira le dernier!",
+   "en": "He laughs most, who laughs last.",
+   "note": "French proverb translated, French lost"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 72,
+   "kind": "omitted",
+   "ru": "А заметили вы, что она сама ужасно неловка ... любят властвовать",
+   "en": "",
+   "note": "Gania's observation that Nastasia is awkward and loves to dominate omitted"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 4,
+   "kind": "mistranslated",
+   "ru": "я, наконец, прекратил сам, потому что не хочу поощрять неприличный союз",
+   "en": "I only pretended I had not",
+   "note": "general's boast changed; 'камелия' reduced to 'shameless woman'"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 10,
+   "kind": "added",
+   "ru": "",
+   "en": "Tableau!",
+   "note": "Martin's additions at the end of the speech (also 'No bad thing, eh?...')"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 55,
+   "kind": "other",
+   "ru": "pour passer le temps",
+   "en": "",
+   "note": "French phrase dropped"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 57,
+   "kind": "added",
+   "ru": "Это все говорят и везде пишут. Обличают.",
+   "en": "Everything is exposed to the public gaze, veils are thrown back",
+   "note": "Martin expands into a passage on 'orgy of scandalous revelations' not in Russian"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 57,
+   "kind": "mistranslated",
+   "ru": "капитанша-то, деньги от генерала получает",
+   "en": "the general keeps his mother",
+   "note": "captain's widow receives money from the general and lends it back at interest; Martin garbles"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 66,
+   "kind": "added",
+   "ru": "",
+   "en": "although I do not understand why you are here",
+   "note": "Colia's 'because I share all your convictions' turned into a non-sequitur"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "Аглая Епанчина",
+   "en": "Aglaya Ivanovna",
+   "note": "patronymic changed"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 1,
+   "kind": "compressed",
+   "ru": "батистового белья ... варварская смесь двух вкусов",
+   "en": "",
+   "note": "long analysis of Totski's failed education of Nastasia reduced to a few sentences"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 3,
+   "kind": "other",
+   "ru": "чрезвычайно красивая ... молодая дама",
+   "en": "a very pretty, well-dressed German lady",
+   "note": "'German' is added"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 3,
+   "kind": "compressed",
+   "ru": "Киндер, Трепалов, Бискуп",
+   "en": "there were several others engaged in beating up the money",
+   "note": "names of the moneylenders omitted; Ferdishenko's jester role also dropped"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 12,
+   "kind": "mistranslated",
+   "ru": "лягаю",
+   "en": "I return the injury sevenfold",
+   "note": "'kick' replaced by a biblical phrase"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 38,
+   "kind": "omitted",
+   "ru": "Да не кричите, Фердыщенко",
+   "en": "",
+   "note": "Ptitsin's remark omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 40,
+   "kind": "omitted",
+   "ru": "она спросила себе мантилью ... прибавить еще дров",
+   "en": "",
+   "note": "mantilla and fire omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 49,
+   "kind": "compressed",
+   "ru": "такое, что однажды только и происходило на свете, да и то не удалось",
+   "en": "a new and most delightful game",
+   "note": "'happened only once and failed' omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 57,
+   "kind": "omitted",
+   "ru": "Вещь совершенно невозможная и нелепая",
+   "en": "",
+   "note": "Ptitsin's objection omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 59,
+   "kind": "omitted",
+   "ru": "вышло скверно, всяк, действительно, кое-что рассказал",
+   "en": "",
+   "note": "Ferdishenko's account of the earlier game omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 62,
+   "kind": "compressed",
+   "ru": "Иные даже уверены были, что у ней тут какой-нибудь особый расчет",
+   "en": "",
+   "note": "some narration omitted"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_index": 77,
+   "kind": "omitted",
+   "ru": "Вы меня убеждаете и в том, господин Фердыщенко",
+   "en": "",
+   "note": "Totski's retort omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 4,
+   "kind": "omitted",
+   "ru": "А вы сами, князь, ничего не украли?",
+   "en": "",
+   "note": "question to the prince omitted (also RU 5, general, and RU 6, Darya)"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 8,
+   "kind": "other",
+   "ru": "Марью Семеновну ... Марьи Ивановны",
+   "en": "Maria Ivanovna",
+   "note": "Russian text itself is inconsistent; Martin uses one name"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 25,
+   "kind": "omitted",
+   "ru": "осмелился заметить всё еще несколько смущенный Фердыщенко",
+   "en": "",
+   "note": "Ferdishenko's sarcastic remark omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 27,
+   "kind": "compressed",
+   "ru": "горбатая и злая ... укусила за палец",
+   "en": "",
+   "note": "several details of the widow and of the general's reflections are shortened"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 27,
+   "kind": "compressed",
+   "ru": "завел, лет пятнадцать назад, двух ... старушонок ... завещав капитал",
+   "en": "put a couple of old women into an almshouse",
+   "note": "plan to endow it by will omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 31,
+   "kind": "compressed",
+   "ru": "немного лыс ... со вставными зубами",
+   "en": "",
+   "note": "description of Totski cut down"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 32,
+   "kind": "omitted",
+   "ru": "Все мужья таковы с сотворения… законного брака!",
+   "en": "",
+   "note": "Totski's cynical remark omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 32,
+   "kind": "mistranslated",
+   "ru": "на Кавказ отпросился ... в Крыму убит",
+   "en": "he went off to the Crimea, and there he was shot",
+   "note": "the Caucasus is lost"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 34,
+   "kind": "omitted",
+   "ru": "Надули Фердыщенка!",
+   "en": "",
+   "note": "Ferdishenko's outcry and Darya's retort (RU 35) omitted"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_index": 57,
+   "kind": "mistranslated",
+   "ru": "Половина двенадцатого",
+   "en": "half-past twelve",
+   "note": "time wrong, 11:30"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.XI",
+   "ru_index": 57,
+   "old": "Князь. увидал",
+   "new": "Князь увидал"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 21,
+   "old": "\"такого очаровательного",
+   "new": "такого очаровательного"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.XIII",
+   "sentence": 141,
+   "old": "game, added",
+   "new": "game,” added"
+  }
+ ],
+ "summary": "Alignment was good in 1.XI-1.XII except for the Gania talk (RU 43-56) and the general's reply in 1.XII, but 1.XIII and 1.XIV had several one-paragraph shifts (especially RU 0, 56-62 and RU 0-8, 31-36), now fixed. Martin is faithful in tone and keeps the main events, but compresses Gania's speeches, descriptions and sidelines, drops short remarks of minor characters, and has a few real errors (time, Caucasus, 'keeps his mother')."
+}

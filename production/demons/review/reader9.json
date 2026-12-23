@@ -1,0 +1,319 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "3.VIII",
+   "ru_par": 5,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "облегчение двумя степенями, а в ссылку снабдит деньгами",
+   "en": "a mitigation in the second degree of his sentence ... letters of introduction in Siberia",
+   "note": "Russian: mitigation by two degrees; 'Siberia' is Garnett's gloss for 'в ссылку' (exile)."
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_par": 23,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "Судите, до какой степени мне было легко и сколько я метался!",
+   "en": "You can judge how hard it has been for me",
+   "note": "'легко' = easy (ironic: it was easy for him, hence the tossing about); Garnett has 'hard'."
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_par": 11,
+   "en_par": 14,
+   "kind": "addition",
+   "ru": "Варвара Петровна по приезде остановилась в городском своем доме",
+   "en": "On her return from Ustyevo",
+   "note": "'from Ustyevo' not in the Russian (harmless gloss)."
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "other",
+   "ru": "находилась ... Ариной Прохоровной прислужница",
+   "en": "hired by Anna Prohorovna",
+   "note": "Name error in EN: Anna instead of Arina (used correctly elsewhere in the same paragraph)."
+  },
+  {
+   "chapter": "3.VIII",
+   "ru_par": 3,
+   "en_par": 5,
+   "kind": "reordering",
+   "ru": "Тело отыскали в пруде в тот же день к вечеру, по некоторым следам; на самом месте убийства найден был картуз Шатова",
+   "en": "What led to the discovery of it was the finding of Shatov's cap at the scene of the murder",
+   "note": "Russian: body found by 'some traces', cap found at the scene afterwards; EN makes the cap the cause of the discovery."
+  },
+  {
+   "chapter": "3.VII",
+   "ru_par": 212,
+   "en_par": 216,
+   "kind": "omission",
+   "ru": "О болезни его она еще не имела понятия.",
+   "en": "(missing; EN[216] ends 'set off post-haste for Ustyevo herself.')",
+   "note": "Last sentence of the paragraph omitted: she had as yet no idea of his illness."
+  },
+  {
+   "chapter": "3.VII",
+   "ru_par": 103,
+   "en_par": 103,
+   "kind": "mistranslation",
+   "ru": "у полной генеральши Ставрогиной",
+   "en": "with her excellency, the general's widow, the stout Madame Stavrogin",
+   "note": "'полная генеральша' = full general's wife (rank joke, cf. 'полный полковник' just below), not 'stout'."
+  },
+  {
+   "chapter": "3.VII",
+   "ru_par": 203,
+   "en_par": 204,
+   "kind": "addition",
+   "ru": "указ об отставке или что-то в этом роде",
+   "en": "the certificate of his having resigned his post at the university",
+   "note": "'at the university' not in the Russian."
+  },
+  {
+   "chapter": "3.VII",
+   "ru_par": 178,
+   "en_par": 174,
+   "kind": "omission",
+   "ru": "подставить другую... \"ланиту\"",
+   "en": "what is meant by... turning the other cheek",
+   "note": "The archaic word 'ланиту' (cheek, biblical) in quotes is not rendered; trivial."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.VIII",
+   "old": "не задумавшись, Ей, впрочем",
+   "new": "не задумавшись. Ей, впрочем",
+   "why": "stray comma/capital: sentence break"
+  },
+  {
+   "chapter": "3.VIII",
+   "old": "не выходила, И скончалась",
+   "new": "не выходила. И скончалась",
+   "why": "stray capital/comma"
+  },
+  {
+   "chapter": "3.VIII",
+   "old": "самоубийство Кириллов и его",
+   "new": "самоубийство Кириллова и его",
+   "why": "case ending"
+  },
+  {
+   "chapter": "3.VIII",
+   "old": "живу на шестой станции у смотрителя С ним",
+   "new": "живу на шестой станции у смотрителя. С ним",
+   "why": "missing period"
+  },
+  {
+   "chapter": "3.VIII",
+   "old": "А что мне теперь здесь делать?",
+   "new": "— А что мне теперь здесь делать?",
+   "why": "missing dash of direct speech"
+  },
+  {
+   "chapter": "3.VIII",
+   "old": "с очень внуши тельным видом",
+   "new": "с очень внушительным видом",
+   "why": "broken word"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "лихорадочней вереницей",
+   "new": "лихорадочной вереницей",
+   "why": "typo"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "Vive la grande route, a там",
+   "new": "Vive la grande route, а там",
+   "why": "Latin a instead of Cyrillic"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "Сзади y них к телеге",
+   "new": "Сзади у них к телеге",
+   "why": "Latin y instead of Cyrillic"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "comme èa qu'on",
+   "new": "comme ça qu'on",
+   "why": "OCR"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "\"действительная, жизнь\"",
+   "new": "\"действительная жизнь\"",
+   "why": "stray comma"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "с без жалостным любопытством",
+   "new": "с безжалостным любопытством",
+   "why": "broken word"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "улыбнулась Софья Матвеевна",
+   "new": "улыбнулась Софья Матвеевна.",
+   "why": "missing period"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "и не навистное воспоминание",
+   "new": "и ненавистное воспоминание",
+   "why": "broken word"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "обстановке Вся изба",
+   "new": "обстановке. Вся изба",
+   "why": "missing period"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "хотел вдруг в Спасов Степан Трофимович..",
+   "new": "хотел вдруг в Спасов Степан Трофимович.",
+   "why": "double period"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "incom parable",
+   "new": "incomparable",
+   "why": "broken word"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "Voyez- vous, désormais pous le",
+   "new": "Voyez-vous, désormais nous le",
+   "why": "stray space, typo"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "чго здесь пароход",
+   "new": "что здесь пароход",
+   "why": "typo"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "nous attendrons, a пока",
+   "new": "nous attendrons, а пока",
+   "why": "Latin a instead of Cyrillic"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "по вторил он",
+   "new": "повторил он",
+   "why": "broken word"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "une heure, a там",
+   "new": "une heure, а там",
+   "why": "Latin a instead of Cyrillic"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "в окно \"Tiens",
+   "new": "в окно. \"Tiens",
+   "why": "missing period"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "она Всю ночь",
+   "new": "она всю ночь",
+   "why": "stray capital"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "Ни когда не слыхала",
+   "new": "Никогда не слыхала",
+   "why": "split word"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "Да по-дож-ди- те же",
+   "new": "Да по-дож-ди-те же",
+   "why": "stray space"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "вздрагивавший губы",
+   "new": "вздрагивавшие губы",
+   "why": "agreement typo"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.VIII",
+   "old": "when, the police went",
+   "new": "when the police went",
+   "why": "stray comma"
+  },
+  {
+   "chapter": "3.VIII",
+   "old": "There there were three rooms",
+   "new": "There were three rooms",
+   "why": "doubled word"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "je ne m'avais jamais",
+   "new": "je ne l'avais jamais",
+   "why": "typo (RU has l'avais)"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "cela devien trop froid",
+   "new": "cela devient trop froid",
+   "why": "typo (RU has devient)"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "Bah, je deviens egoiste",
+   "new": "Bah, je deviens égoïste",
+   "why": "missing accents"
+  },
+  {
+   "chapter": "3.VII",
+   "old": "delirium be began",
+   "new": "delirium he began",
+   "why": "typo"
+  }
+ ],
+ "uncertain": [
+  {
+   "chapter": "3.VIII",
+   "note": "EN[0] 'hired by Anna Prohorovna' vs Arina elsewhere: probably in Garnett/Gutenberg itself; not changed, listed as difference."
+  },
+  {
+   "chapter": "3.VII",
+   "note": "EN[83] begins 'Et... mais je crois' where the Russian has 'Eh...'; possibly a scan error but unsure."
+  },
+  {
+   "chapter": "3.VII",
+   "note": "RU[300] 'sérémonie' vs EN 'cérémonie'; may be an original misspelling, left alone."
+  },
+  {
+   "chapter": "3.VII",
+   "note": "EN[164]: the closing quotation mark after 'ran about the meadows' is misplaced (quote runs on over the narrator's comment 'I dare not laugh'); probably original Gutenberg, left alone."
+  },
+  {
+   "chapter": "3.VII",
+   "note": "RU[198] 'неподклонно' (RU[310]) may be 'неподклонно' in the original; not touched."
+  }
+ ],
+ "source_notes": [
+  "No footnote markers in RU. EN[50] has a '*' marker and the Translator's note is split over two paragraphs EN[51] and EN[52] (the note 'February 19, 1861 ... is meant' is cut mid-sentence between them); both are placed in group G47 which is correct.",
+  "RU paragraphs split mid-sentence by page breaks: 3.VIII RU[20]/RU[21] ('пред Лизаветой / Николаевной') and RU[25]/RU[26] ('порядочного человека / и мне мерзило'); the groups themselves contain both parts and are right.",
+  "3.VII G158: EN[164]/EN[165] boundary lies inside RU[168] (EN[165] starts at 'Затем, в каком-то воспалительном состоянии'); and RU[165] last sentence plus RU[166],RU[167] are inside EN[164]. The group is right as a whole.",
+  "3.VII G275/G276: the English line 'Is there really no hope?' (end of EN[295]) renders RU[291], which is in G276; group-level pairing still fine, only the paragraph boundary differs.",
+  "Latin letters in Russian text (a, y) found by a script in 3.VII (3 'a', 1 'y'): fixed in ru_fixes. No Cyrillic letters inside English.",
+  "RU 3.VII has several broken words from page/line breaks ('внуши тельным', 'по вторил', 'без жалостным', 'не навистное', 'incom parable', 'Ни когда')."
+ ],
+ "coverage": "Both chapters (3.VII, all 200 groups, and 3.VIII, all 40 groups) were read in full in both languages; RU/EN comparison was careful for omissions, with lighter attention to stylistic differences in dialogue."
+}

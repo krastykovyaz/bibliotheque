@@ -1,0 +1,2660 @@
+{
+ "slug": "taras-bulba",
+ "prefix": "Taras_Bulba",
+ "lang": "en",
+ "title": "Taras Bulba",
+ "author": "Nikolai Gogol",
+ "author_ru": "Николай Гоголь",
+ "year": 1842,
+ "title_original": "Тарас Бульба",
+ "publication_note": "first printed in 1835 in the collection «Mirgorod»; Gogol rewrote and greatly enlarged it in 1842 for the second volume of his Collected Works, and this later text, in twelve chapters, is the one used here",
+ "source_note": "Russian text of the 1842 edition (Gogol’s revised text, prepared for the second volume of his Collected Works; not the shorter 1835 Mirgorod version): ru.wikisource.org (a copy of az.lib.ru, text_0040), compared word for word with az.lib.ru; fifteen obvious scan errors were corrected (restored letters and words, dashes, spaces), nothing was cut. Gogol’s chapters are numbered I-XII; their titles were made for this edition. The English translation was made for this edition, paragraph for paragraph. Content note: the tale contains battles, killing and executions, and it voices the ethnic and religious prejudices of its time and of its characters (against Poles, Jews and Tatars); the translation keeps them as Gogol wrote them.",
+ "translated_from": "the Russian original (1842 edition)",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII"
+ ],
+ "names": {
+  "I": "The Sons Come Home",
+  "II": "Across the Steppe",
+  "III": "The Sech",
+  "IV": "The Sech Goes to War",
+  "V": "The Siege of Dubno",
+  "VI": "The Underground Way",
+  "VII": "The Sortie",
+  "VIII": "The Parting Toast",
+  "IX": "Father and Son",
+  "X": "The Road to Warsaw",
+  "XI": "The Square in Warsaw",
+  "XII": "The Last Ride"
+ },
+ "art": {
+  "I": "01_homecoming",
+  "II": "14_steppe_green",
+  "III": "19_kuren_morning",
+  "IV": "27_rada_orator",
+  "V": "36_dubno_camp",
+  "VI": "45_ladys_house",
+  "VII": "55_town_rampart_crowd",
+  "VIII": "66_ladles_wagon",
+  "IX": "71_cossacks_charge",
+  "X": "85_yankel_uman",
+  "XI": "93_warsaw_dawn",
+  "XII": "103_fortress_cliff"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 11,
+   "art": "02_fistfight",
+   "caption": "Father and son",
+   "caption_ru": "Отец и сын"
+  },
+  {
+   "part": "I",
+   "after": 31,
+   "art": "07_mother_night",
+   "caption": "The mother’s night",
+   "caption_ru": "Ночь матери"
+  },
+  {
+   "part": "II",
+   "after": 1,
+   "art": "12_seminary_ostap",
+   "caption": "The Kiev seminary",
+   "caption_ru": "Киевская бурса"
+  },
+  {
+   "part": "II",
+   "after": 10,
+   "art": "16_dnieper_ferry",
+   "caption": "The ferry over the Dnieper",
+   "caption_ru": "Паром через Днепр"
+  },
+  {
+   "part": "III",
+   "after": 11,
+   "art": "20_sech_church_revel",
+   "caption": "The Sech at prayer and at play",
+   "caption_ru": "Сечь молится и гуляет"
+  },
+  {
+   "part": "III",
+   "after": 43,
+   "art": "23_election_crowd",
+   "caption": "The election of the Koshevoi",
+   "caption_ru": "Выборы кошевого"
+  },
+  {
+   "part": "IV",
+   "after": 51,
+   "art": "30_jews_seized",
+   "caption": "At the ferry",
+   "caption_ru": "У переправы"
+  },
+  {
+   "part": "V",
+   "after": 4,
+   "art": "34_abbey_fire",
+   "caption": "The abbey burns",
+   "caption_ru": "Горит монастырь"
+  },
+  {
+   "part": "V",
+   "after": 13,
+   "art": "38_apparition_tatar_woman",
+   "caption": "The Tatar woman",
+   "caption_ru": "Татарка"
+  },
+  {
+   "part": "VI",
+   "after": 4,
+   "art": "43_church_night",
+   "caption": "The church at night",
+   "caption_ru": "Церковь ночью"
+  },
+  {
+   "part": "VI",
+   "after": 21,
+   "art": "47_andriy_declares",
+   "caption": "Andriy and the lady",
+   "caption_ru": "Андрий и панночка"
+  },
+  {
+   "part": "VII",
+   "after": 54,
+   "art": "54_ambush_wood",
+   "caption": "The ambush in the wood",
+   "caption_ru": "Засада в лесу"
+  },
+  {
+   "part": "VIII",
+   "after": 1,
+   "art": "62_rada_pursuit",
+   "caption": "The council",
+   "caption_ru": "Рада"
+  },
+  {
+   "part": "VIII",
+   "after": 44,
+   "art": "67_ladles_toast",
+   "caption": "The ladles",
+   "caption_ru": "Ковши"
+  },
+  {
+   "part": "IX",
+   "after": 17,
+   "art": "75_fallen_flower",
+   "caption": "Kukubenko",
+   "caption_ru": "Кукубенко"
+  },
+  {
+   "part": "IX",
+   "after": 23,
+   "art": "78_taras_andriy_forest",
+   "caption": "In the forest",
+   "caption_ru": "В лесу"
+  },
+  {
+   "part": "X",
+   "after": 39,
+   "art": "87_cart_bricks",
+   "caption": "The cart of bricks",
+   "caption_ru": "Телега с кирпичом"
+  },
+  {
+   "part": "XI",
+   "after": 22,
+   "art": "92_count_disguise",
+   "caption": "The foreign count",
+   "caption_ru": "Иноземный граф"
+  },
+  {
+   "part": "XI",
+   "after": 47,
+   "art": "94_prison_gate",
+   "caption": "The prison gate",
+   "caption_ru": "У тюрьмы"
+  },
+  {
+   "part": "XI",
+   "after": 73,
+   "art": "97_ostap_procession",
+   "caption": "The procession",
+   "caption_ru": "Шествие"
+  },
+  {
+   "part": "XII",
+   "after": 5,
+   "art": "101_taras_farewell",
+   "caption": "Taras and the hetman",
+   "caption_ru": "Тарас и гетьман"
+  },
+  {
+   "part": "XII",
+   "after": 19,
+   "art": "104_cossack_leap",
+   "caption": "The leap",
+   "caption_ru": "Прыжок"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_homecoming"
+  },
+  {
+   "id": 19,
+   "art": "02_fistfight"
+  },
+  {
+   "id": 46,
+   "art": "03_best_room"
+  },
+  {
+   "id": 50,
+   "art": "04_feast_captains"
+  },
+  {
+   "id": 70,
+   "art": "05_bulba_porch"
+  },
+  {
+   "id": 75,
+   "art": "06_sech_dream"
+  },
+  {
+   "id": 80,
+   "art": "07_mother_night"
+  },
+  {
+   "id": 86,
+   "art": "08_dawn_departure"
+  },
+  {
+   "id": 103,
+   "art": "10_farewell_gate"
+  },
+  {
+   "id": 106,
+   "art": "11_steppe_riders"
+  },
+  {
+   "id": 107,
+   "art": "12_seminary_ostap"
+  },
+  {
+   "id": 108,
+   "art": "13_andriy_kiev"
+  },
+  {
+   "id": 109,
+   "art": "14_steppe_green"
+  },
+  {
+   "id": 116,
+   "art": "15_steppe_rest"
+  },
+  {
+   "id": 122,
+   "art": "16_dnieper_ferry"
+  },
+  {
+   "id": 126,
+   "art": "17_sleeping_zaporozhian"
+  },
+  {
+   "id": 131,
+   "art": "18_sech_square"
+  },
+  {
+   "id": 151,
+   "art": "19_kuren_morning"
+  },
+  {
+   "id": 165,
+   "art": "20_sech_church_revel"
+  },
+  {
+   "id": 168,
+   "art": "21_taras_koshevoi"
+  },
+  {
+   "id": 193,
+   "art": "22_kettledrums_rada"
+  },
+  {
+   "id": 210,
+   "art": "23_election_crowd"
+  },
+  {
+   "id": 254,
+   "art": "25_new_koshevoi"
+  },
+  {
+   "id": 256,
+   "art": "26_taras_kirdyaga_plan"
+  },
+  {
+   "id": 267,
+   "art": "27_rada_orator"
+  },
+  {
+   "id": 286,
+   "art": "28_ferry_refugees"
+  },
+  {
+   "id": 313,
+   "art": "29_crowd_roars"
+  },
+  {
+   "id": 330,
+   "art": "30_jews_seized"
+  },
+  {
+   "id": 360,
+   "art": "31_koshevoi_speech_wagons"
+  },
+  {
+   "id": 364,
+   "art": "32_sech_empties"
+  },
+  {
+   "id": 375,
+   "art": "33_villages_burning"
+  },
+  {
+   "id": 387,
+   "art": "34_abbey_fire"
+  },
+  {
+   "id": 389,
+   "art": "35_dubno_march"
+  },
+  {
+   "id": 391,
+   "art": "36_dubno_camp"
+  },
+  {
+   "id": 397,
+   "art": "37_andriy_night_camp"
+  },
+  {
+   "id": 400,
+   "art": "38_apparition_tatar_woman"
+  },
+  {
+   "id": 423,
+   "art": "39_andriy_tells_wagons"
+  },
+  {
+   "id": 440,
+   "art": "40_andriy_with_sacks"
+  },
+  {
+   "id": 447,
+   "art": "40_andriy_with_sacks"
+  },
+  {
+   "id": 456,
+   "art": "41_tunnel_light"
+  },
+  {
+   "id": 461,
+   "art": "42_iron_door_church"
+  },
+  {
+   "id": 464,
+   "art": "43_church_night"
+  },
+  {
+   "id": 470,
+   "art": "44_starving_town"
+  },
+  {
+   "id": 476,
+   "art": "45_ladys_house"
+  },
+  {
+   "id": 481,
+   "art": "46_bread_tatar_woman"
+  },
+  {
+   "id": 489,
+   "art": "47_andriy_declares"
+  },
+  {
+   "id": 497,
+   "art": "48_lady_grief"
+  },
+  {
+   "id": 500,
+   "art": "49_andriy_renounces"
+  },
+  {
+   "id": 518,
+   "art": "50_cossack_rada_morning"
+  },
+  {
+   "id": 534,
+   "art": "51_koshevoi_orders"
+  },
+  {
+   "id": 538,
+   "art": "52_taras_yankel_camp"
+  },
+  {
+   "id": 565,
+   "art": "52_taras_yankel_camp"
+  },
+  {
+   "id": 587,
+   "art": "53_yankel_tells"
+  },
+  {
+   "id": 605,
+   "art": "54_ambush_wood"
+  },
+  {
+   "id": 608,
+   "art": "55_town_rampart_crowd"
+  },
+  {
+   "id": 615,
+   "art": "56_prisoners_rampart"
+  },
+  {
+   "id": 636,
+   "art": "57_grapeshot_smoke"
+  },
+  {
+   "id": 640,
+   "art": "58_sortie_melee"
+  },
+  {
+   "id": 648,
+   "art": "59_borodaty_spoil"
+  },
+  {
+   "id": 652,
+   "art": "60_ostap_thanks"
+  },
+  {
+   "id": 670,
+   "art": "61_supper_circles"
+  },
+  {
+   "id": 673,
+   "art": "62_rada_pursuit"
+  },
+  {
+   "id": 684,
+   "art": "62_rada_pursuit"
+  },
+  {
+   "id": 694,
+   "art": "63_taras_speaks"
+  },
+  {
+   "id": 706,
+   "art": "64_army_divides"
+  },
+  {
+   "id": 716,
+   "art": "65_parting_kisses"
+  },
+  {
+   "id": 720,
+   "art": "66_ladles_wagon"
+  },
+  {
+   "id": 743,
+   "art": "67_ladles_toast"
+  },
+  {
+   "id": 744,
+   "art": "68_town_army_out"
+  },
+  {
+   "id": 745,
+   "art": "69_taras_comradeship"
+  },
+  {
+   "id": 749,
+   "art": "70_polish_army_marches"
+  },
+  {
+   "id": 756,
+   "art": "71_cossacks_charge"
+  },
+  {
+   "id": 758,
+   "art": "72_mosiy_shilo"
+  },
+  {
+   "id": 768,
+   "art": "73_battle_dust"
+  },
+  {
+   "id": 779,
+   "art": "74_kurens_fall"
+  },
+  {
+   "id": 782,
+   "art": "75_fallen_flower"
+  },
+  {
+   "id": 789,
+   "art": "76_cossacks_surge"
+  },
+  {
+   "id": 796,
+   "art": "77_hussars_gate"
+  },
+  {
+   "id": 801,
+   "art": "78_taras_andriy_forest"
+  },
+  {
+   "id": 813,
+   "art": "79_andriy_lies"
+  },
+  {
+   "id": 833,
+   "art": "80_forest_surrounded"
+  },
+  {
+   "id": 846,
+   "art": "81_taras_wakes"
+  },
+  {
+   "id": 867,
+   "art": "82_ride_to_sech"
+  },
+  {
+   "id": 869,
+   "art": "83_boats_gather"
+  },
+  {
+   "id": 872,
+   "art": "84_taras_resolves"
+  },
+  {
+   "id": 883,
+   "art": "85_yankel_uman"
+  },
+  {
+   "id": 900,
+   "art": "86_yankel_coin"
+  },
+  {
+   "id": 911,
+   "art": "87_cart_bricks"
+  },
+  {
+   "id": 920,
+   "art": "88_road_to_warsaw"
+  },
+  {
+   "id": 924,
+   "art": "89_taras_jews_plead"
+  },
+  {
+   "id": 940,
+   "art": "90_jewish_street"
+  },
+  {
+   "id": 945,
+   "art": "91_mardokhai"
+  },
+  {
+   "id": 957,
+   "art": "92_count_disguise"
+  },
+  {
+   "id": 960,
+   "art": "93_warsaw_dawn"
+  },
+  {
+   "id": 994,
+   "art": "94_prison_gate"
+  },
+  {
+   "id": 1026,
+   "art": "95_yankel_pays"
+  },
+  {
+   "id": 1045,
+   "art": "96_execution_square"
+  },
+  {
+   "id": 1053,
+   "art": "97_ostap_procession"
+  },
+  {
+   "id": 1059,
+   "art": "98_scaffold_smoke"
+  },
+  {
+   "id": 1066,
+   "art": "99_cossack_host"
+  },
+  {
+   "id": 1068,
+   "art": "100_potocki_camp"
+  },
+  {
+   "id": 1071,
+   "art": "101_taras_farewell"
+  },
+  {
+   "id": 1084,
+   "art": "102_taras_roams_fires"
+  },
+  {
+   "id": 1090,
+   "art": "103_fortress_cliff"
+  },
+  {
+   "id": 1107,
+   "art": "104_cossack_leap"
+  },
+  {
+   "id": 1111,
+   "art": "105_taras_pyre"
+  }
+ ],
+ "art_alt": {
+  "01_homecoming": "In the yard of a Ukrainian farmstead old Bulba in a sheepskin cap looks over his two sons in long seminary cassocks, their horses behind them and the mother in the doorway",
+  "02_fistfight": "In the yard old Bulba and his elder son square up to wrestle while the mother rushes toward them with raised hands and the servants watch",
+  "03_best_room": "Bulba leads his sons into the best room of the cottage while two serving-girls in red beads slip out past the laden table",
+  "04_feast_captains": "Bulba stands at the head of a long table and presents his sons to the grey-moustached captains of hundreds and the chief men of the regiment",
+  "05_bulba_porch": "Old Bulba, restless and stubborn, stands on the porch of his farmstead with a pipe at sunset, his horse at the post",
+  "06_sech_dream": "Taras sits smoking by the window and in his thoughts, pale in the glow, Zaporozhian horsemen ride along the Dnieper toward the Sech",
+  "07_mother_night": "At night the mother bends over her two sleeping sons, stroking their hair, while Bulba sleeps sprawled on a bench in the moonlit cottage",
+  "08_dawn_departure": "At dawn Bulba rouses the sons in the yard, the horses saddled and the servants bringing out bundles under a pink sky",
+  "100_potocki_camp": "Beside the river the hetman Potocki and his colonels stand grim and silent before a tent in the Polish camp",
+  "101_taras_farewell": "Taras holds up a sabre and breaks his words over it as the Cossacks gather in a circle around him by a fire at the roadside",
+  "102_taras_roams_fires": "Taras and his regiment ride across Poland in the dark while burning farms and monasteries glow on the horizon behind them",
+  "103_fortress_cliff": "An old broken fortress stands on a steep cliff above the Dniester, its ruined wall lit by the last evening light, the Cossacks halted below",
+  "104_cossack_leap": "At the cliff edge the Cossacks whistle and their horses leap out over the abyss, stretched like snakes against the dusk sky above the Dniester",
+  "105_taras_pyre": "Under a full moon a tall pyre-post burns against the black sky, the old ataman a small dark silhouette on it, while far below the Cossacks row away in boats on the Dniester",
+  "10_farewell_gate": "The mother rushes to her younger son's horse at the gate, clinging to the stirrup as the three riders set out",
+  "11_steppe_riders": "Three riders, old Taras and his two sons, cross the green steppe under a wide blue sky",
+  "12_seminary_ostap": "In the Kiev seminary school pupils in long cassocks sit at benches under the master, and the sturdy Ostap holds his place in the back row",
+  "13_andriy_kiev": "In a Kiev street the young Andriy stands beneath a balcony and gazes up at a lady in white framed by flowers, the golden domes behind",
+  "14_steppe_green": "The rich green sea of the steppe: three riders vanish into grass so tall that only the red top of a cap shows above it",
+  "15_steppe_rest": "At midday the three travellers rest in the grass beside a small fire and a pot of kulish, their horses grazing at the side",
+  "16_dnieper_ferry": "A ferry crowded with carts and people lies at the bank of the broad Dnieper while the three travellers wait among quarrelling passengers",
+  "17_sleeping_zaporozhian": "A Zaporozhian in wide red trousers lies sprawled asleep across the road like a lion, and Taras and his sons pull up to look at him",
+  "18_sech_square": "The great square of the Sech: Zaporozhians dance and drink among the turf-roofed kurens, a new arrival and Taras with his sons at the edge",
+  "19_kuren_morning": "Morning in the Sech: Ostap and Andriy, new in the camp, stand before a long turf-roofed kuren among Zaporozhians waking, washing and drinking",
+  "20_sech_church_revel": "Outside the wooden Sech church the host prays on the grass, while in the square beside it Cossacks dance the hopak and drink and sing",
+  "21_taras_koshevoi": "Taras Bulba, impatient, argues with the stubborn old Koshevoi who sits smoking his little pipe in front of his kuren",
+  "22_kettledrums_rada": "At Taras's secret work the kettledrums boom and the drunken Cossacks pour into the square with their elders, the old Koshevoi standing before them",
+  "23_election_crowd": "Cossacks shout names for Koshevoi, men shoving and arguing with raised fists on the open square while Taras whispers to those nearby",
+  "25_new_koshevoi": "Kirdyaga, a grey old Cossack, accepts the mace as new Koshevoi and bows to the four sides while the host cheers and caps fly up",
+  "26_taras_kirdyaga_plan": "Next morning in a kuren doorway Taras Bulba and the new Koshevoi Kirdyaga lean together over the question of how to break the peace without breaking the oath",
+  "27_rada_orator": "A Cossack orator stands on the barrel before the whole assembled host and speaks of wasted strength, the elders listening at the front and Taras nodding",
+  "28_ferry_refugees": "A big flat ferry crosses the Dnieper to the Sech landing, crowded with ragged Ukrainians and wounded Cossacks, their wagons and bundles piled up",
+  "29_crowd_roars": "Cossacks crowd round a story of Polish wrongs against the Orthodox faith, their faces turned up, fists clenched and caps thrown down in anger",
+  "30_jews_seized": "At the river bank an angry crowd of Cossacks rushes at the gathered Jews in black kaftans, gripping their shoulders in a cloud of dust, with Taras and Yankel in the middle",
+  "31_koshevoi_speech_wagons": "The Koshevoi speaks to the host in the square, telling them to mend the wagons, grease the wheels, fill the powder and stores, while wagons stand ready behind",
+  "32_sech_empties": "The Sech empties at dusk: wagons and riders file out of the camp toward the open steppe while a few old men and women watch from the huts",
+  "33_villages_burning": "The Cossack host sweeps through the Polish south-west: farmsteads burn under a red sky and small carts of fleeing villagers vanish into the smoke",
+  "34_abbey_fire": "A great Gothic abbey stands wrapped in flame and smoke against the night while small silhouettes of Cossacks ride before it",
+  "35_dubno_march": "The Cossack army marches across the open steppe toward the town of Dubno, banners flying over the long column",
+  "36_dubno_camp": "The Cossacks lay siege to Dubno: wagons ring the camp, fires burn and the town ramparts rise in the dusk beyond the field",
+  "37_andriy_night_camp": "At night in the camp Andriy lies awake on a wagon heaped with straw, his sleepless face turned to the stars while the fires burn low and the Cossacks sleep",
+  "38_apparition_tatar_woman": "A figure with a torch appears out of the dark before Andriy: the Tatar servant of the Polish lady, her finger raised to her lips, a pale lady's face in the glow behind",
+  "39_andriy_tells_wagons": "Beside the wagons of the kuren the Tatar woman whispers to Andriy that the lady asks for a piece of bread, while the camp sleeps beneath a starry sky",
+  "40_andriy_with_sacks": "Andriy heaves sacks of bread onto his back among the wagons and steps over the sleeping Cossacks, the Tatar woman beside him in the starlight",
+  "41_tunnel_light": "In a narrow earthen passage under the town wall a Tatar woman with a torch leads Andriy, who carries sacks of bread, toward a distant glimmer of light",
+  "42_iron_door_church": "At the end of the passage a small iron door opens into a stone chapel lit by a single lamp, where Andriy and the Tatar woman stop",
+  "43_church_night": "Inside a vast Catholic church at night Andriy and the Tatar woman slip past candle-lit altars and black-robed monks at the organ",
+  "44_starving_town": "A hungry besieged town at dusk: thin grey townspeople sit and stand in a narrow street of timber houses while Andriy and the Tatar woman pass with sacks of bread",
+  "45_ladys_house": "Evening in a street of Dubno: a fine house with a balcony and one lit window, and the Tatar woman leading Andriy to the door",
+  "46_bread_tatar_woman": "In a lamplit chamber the Polish lady, pale and thin, takes a piece of bread from Andriy while the Tatar woman watches",
+  "47_andriy_declares": "Andriy kneels before the pale lady in her moonlit chamber and pours out his heart, a hand pressed to his chest",
+  "48_lady_grief": "The lady, her long hair loose, sits and weeps over her lot while Andriy stands listening, deeply moved",
+  "49_andriy_renounces": "Andriy stands tall by the window and declares that his homeland is wherever she is, the Cossack camp glowing far off beyond the town wall",
+  "50_cossack_rada_morning": "At dawn the Zaporozhian camp is in uproar: crowds of Cossacks gather before the kurens to learn what happened in the night",
+  "51_koshevoi_orders": "The Koshevoi stands on a wagon with his mace before the assembled Zaporozhians, who bow to him to the waist as he gives his orders for the sortie",
+  "52_taras_yankel_camp": "By a night fire in the camp wagons old Taras, grim and anxious, sits listening to the frightened Yankel",
+  "53_yankel_tells": "In daylight Yankel, hands raised, tells Taras what he saw in the town, the white walls of Dubno and the camp wagons behind them",
+  "54_ambush_wood": "At dawn Taras leads his regiment into a wood beside the road to the town and waits in ambush among the trunks",
+  "55_town_rampart_crowd": "Crowds of Poles in bright coats and caps pour onto the rampart of Dubno to watch the Cossack ranks standing quietly below the walls",
+  "56_prisoners_rampart": "On the rampart Poles lead out captured Zaporozhians tied with ropes, the Cossack ranks watching in silence from below",
+  "57_grapeshot_smoke": "Cannon thunder from the rampart: clouds of smoke roll over the field and the Cossack riders scatter across the dust",
+  "58_sortie_melee": "The Cossacks strike from all sides at the Polish horsemen in a whirl of dust, smoke and banners seen from afar, Kukubenko's kuren in the thick of it",
+  "59_borodaty_spoil": "Borodaty, a dark silhouette, bends from his saddle toward a gleaming suit of armour lying on the field while a lone Polish rider gallops in",
+  "60_ostap_thanks": "Ostap, cap in hand, bows to the ranks of Cossack comrades after being chosen kuren ataman, old Taras beaming at one side",
+  "61_supper_circles": "At dusk the kurens sit in circles on the grass round their fires at supper and recount the day's deeds, a bandura player among them",
+  "62_rada_pursuit": "The Zaporozhian council in a ring on the Sech square: the Koshevoi with his mace speaks before the kettledrums while the kurens listen",
+  "63_taras_speaks": "Taras Bulba stands before the Cossacks with his arm raised, speaking to the council as they listen with bowed heads",
+  "64_army_divides": "The host divides: one half crosses to the right with banners to ride in pursuit, the other half stays on the left, a clear gap between them",
+  "65_parting_kisses": "The Cossacks who stay and those who ride away embrace and kiss each other in farewell beside the wagons in the evening light",
+  "66_ladles_wagon": "Taras has his servants unpack a wagon: great barrels of old mead and wine stand in the grass while Cossacks gather round with ladles",
+  "67_ladles_toast": "Cossacks in a ring raise their ladles of old drink in a toast at evening, Taras in the middle, a camp fire and wagons behind",
+  "68_town_army_out": "The Polish town's walls stand quiet beyond the Cossack wagon camp while a dust cloud on the horizon marks the half of the host that has ridden away",
+  "69_taras_comradeship": "Taras Bulba speaks of Cossack comradeship before his kurens, arm raised, among the wagons under a bright sky",
+  "70_polish_army_marches": "The Polish army marches out of the town gate with kettledrums, banners and cannon, a French engineer pointing the guns at the Cossack camp",
+  "71_cossacks_charge": "Cossack riders gallop out from behind the wagons, a wave of dust and banners rushing at the enemy ranks across the field",
+  "72_mosiy_shilo": "Mosiy Shilo, a strong Cossack with a long moustache, steps forward before the ranks while dust and the melee rage far behind him",
+  "73_battle_dust": "The fight rages far across the steppe in a cloud of dust and smoke, riders in silhouette and banners above, seen from a mound",
+  "74_kurens_fall": "As the battle drags on at dusk the line of Cossack banners wavers in heavy smoke, one standard bowed low among the riders",
+  "75_fallen_flower": "At dusk at the edge of the field Cossacks stand with bowed heads round a still figure covered with a cloak beneath a lowered banner",
+  "76_cossacks_surge": "The Cossacks surge forward again, raising their banners and sabres high above the dust as if no one had fallen",
+  "77_hussars_gate": "The town gate opens and a regiment of winged hussars in silver armour rides out in ranks, the pride of the Polish cavalry",
+  "78_taras_andriy_forest": "In a forest clearing old Taras, a dark silhouette with a long gun at his shoulder, faces his son Andriy who stands with bowed head beside his horse",
+  "79_andriy_lies": "Taras stands alone and silent in the quiet clearing at dusk looking down, a dark low shape in the grass, Ostap riding up at the far edge of the trees",
+  "80_forest_surrounded": "The enemy's force closes round the wood on all sides; Taras and Ostap fight on among the trees, silhouettes, sabres, smoke and dust between the trunks",
+  "81_taras_wakes": "Taras wakes sitting in a wagon on the steppe at dawn, Tovkach beside him with a finger raised for silence, the Cossacks' camp behind",
+  "82_ride_to_sech": "Tovkach rides day and night across the steppe with the wounded Taras lying in a litter slung between horses toward the Sech",
+  "83_boats_gather": "On the Dnieper bank two hundred long Cossack boats are launched for the sea expedition while Taras sits apart, brooding, on a mound",
+  "84_taras_resolves": "A week later armed Taras rides alone into the Ukrainian town of Uman and stops at a small dirty house with a tiny window",
+  "85_yankel_uman": "In a poor tavern room at Uman Taras and the tall Jew Yankel, now a leaseholder, talk with the door locked",
+  "86_yankel_coin": "Yankel turns a gold chervonets in his fingers by the light of a candle while Taras pours coins from a leather purse onto the table",
+  "87_cart_bricks": "A cart loaded with bricks drives out of Uman behind two thin nags with Yankel walking beside it; Taras is hidden underneath the bricks",
+  "88_road_to_warsaw": "The cart with bricks rolls along a road lined with new fortifications and carts of stone, toward the towers of Warsaw in the distance",
+  "89_taras_jews_plead": "In a bare Jewish room Taras, an ecstatic look on his face, speaks to a group of Jews who whisper among themselves",
+  "90_jewish_street": "Through a small window Taras looks out on a narrow, crowded Jewish street of Warsaw where men in black wait and murmur",
+  "91_mardokhai": "The old Warsaw Jew Mardokhai, wise as Solomon, pats Taras on the shoulder while Yankel and the other Jews look on in a dim room",
+  "92_count_disguise": "Taras, his moustache and brows blackened, stands dressed as a rich foreign count in gold-trimmed clothes and a small dark cap while Yankel looks on",
+  "93_warsaw_dawn": "Dawn in the still-sleeping streets of Warsaw: Taras and Yankel walk toward a huge dark building with a tower like a stork's neck",
+  "94_prison_gate": "At the iron-barred door of the prison building the count and Yankel speak to a haiduk guard with a long moustache",
+  "95_yankel_pays": "Beside a dark wall Yankel counts gold coins into the haiduk's hand while Taras in his count's clothes insists impatiently",
+  "96_execution_square": "A crowded Warsaw square seen from behind the crowd: tall houses, soldiers in lines, a distant scaffold against the sky, old Taras's grey head in the foreground",
+  "97_ostap_procession": "Captive Cossacks with bare heads and long forelocks walk in a slow file between two lines of halberdiers, Ostap upright at the head, seen from afar",
+  "98_scaffold_smoke": "The scaffold stands in black silhouette against smoke and a dim sky above the heads of the crowd while old Taras, grave and grey-moustached, watches from the corner",
+  "99_cossack_host": "A hundred and twenty thousand Cossacks appear on the borders of Ukraine: a great host of riders and banners spreads over the green steppe"
+ },
+ "focus": {
+  "01_homecoming": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.28,
+    0.62
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "02_fistfight": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.22,
+    0.65
+   ],
+   [
+    0.8,
+    0.62
+   ]
+  ],
+  "03_best_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.35
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "04_feast_captains": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "05_bulba_porch": [
+   [
+    0.42,
+    0.55
+   ],
+   [
+    0.75,
+    0.5
+   ],
+   [
+    0.15,
+    0.7
+   ]
+  ],
+  "06_sech_dream": [
+   [
+    0.28,
+    0.6
+   ],
+   [
+    0.72,
+    0.4
+   ],
+   [
+    0.7,
+    0.65
+   ]
+  ],
+  "07_mother_night": [
+   [
+    0.4,
+    0.62
+   ],
+   [
+    0.68,
+    0.7
+   ],
+   [
+    0.15,
+    0.45
+   ]
+  ],
+  "08_dawn_departure": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.22,
+    0.65
+   ],
+   [
+    0.8,
+    0.62
+   ]
+  ],
+  "100_potocki_camp": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.8,
+    0.5
+   ]
+  ],
+  "101_taras_farewell": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "102_taras_roams_fires": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.5
+   ],
+   [
+    0.8,
+    0.4
+   ]
+  ],
+  "103_fortress_cliff": [
+   [
+    0.4,
+    0.45
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.2,
+    0.7
+   ]
+  ],
+  "104_cossack_leap": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.75,
+    0.7
+   ]
+  ],
+  "105_taras_pyre": [
+   [
+    0.4,
+    0.4
+   ],
+   [
+    0.7,
+    0.85
+   ],
+   [
+    0.55,
+    0.15
+   ]
+  ],
+  "10_farewell_gate": [
+   [
+    0.32,
+    0.62
+   ],
+   [
+    0.6,
+    0.55
+   ],
+   [
+    0.85,
+    0.6
+   ]
+  ],
+  "11_steppe_riders": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_seminary_ostap": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.82,
+    0.62
+   ],
+   [
+    0.2,
+    0.55
+   ]
+  ],
+  "13_andriy_kiev": [
+   [
+    0.68,
+    0.3
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.5,
+    0.2
+   ]
+  ],
+  "14_steppe_green": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.7,
+    0.5
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "15_steppe_rest": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "16_dnieper_ferry": [
+   [
+    0.6,
+    0.55
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.85,
+    0.5
+   ]
+  ],
+  "17_sleeping_zaporozhian": [
+   [
+    0.45,
+    0.72
+   ],
+   [
+    0.75,
+    0.55
+   ],
+   [
+    0.2,
+    0.6
+   ]
+  ],
+  "18_sech_square": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.3,
+    0.66
+   ],
+   [
+    0.75,
+    0.62
+   ]
+  ],
+  "19_kuren_morning": [
+   [
+    0.55,
+    0.62
+   ],
+   [
+    0.25,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "20_sech_church_revel": [
+   [
+    0.25,
+    0.5
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.5,
+    0.8
+   ]
+  ],
+  "21_taras_koshevoi": [
+   [
+    0.7,
+    0.55
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "22_kettledrums_rada": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "23_election_crowd": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "25_new_koshevoi": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "26_taras_kirdyaga_plan": [
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "27_rada_orator": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "28_ferry_refugees": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "29_crowd_roars": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.78,
+    0.65
+   ]
+  ],
+  "30_jews_seized": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.75,
+    0.65
+   ]
+  ],
+  "31_koshevoi_speech_wagons": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "32_sech_empties": [
+   [
+    0.6,
+    0.62
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.85,
+    0.55
+   ]
+  ],
+  "33_villages_burning": [
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.85,
+    0.7
+   ]
+  ],
+  "34_abbey_fire": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.75,
+    0.65
+   ]
+  ],
+  "35_dubno_march": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.85,
+    0.5
+   ]
+  ],
+  "36_dubno_camp": [
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "37_andriy_night_camp": [
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.8,
+    0.45
+   ]
+  ],
+  "38_apparition_tatar_woman": [
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.75,
+    0.4
+   ]
+  ],
+  "39_andriy_tells_wagons": [
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "40_andriy_with_sacks": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "41_tunnel_light": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.62,
+    0.7
+   ]
+  ],
+  "42_iron_door_church": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "43_church_night": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.78,
+    0.65
+   ]
+  ],
+  "44_starving_town": [
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.25,
+    0.75
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "45_ladys_house": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.72,
+    0.4
+   ]
+  ],
+  "46_bread_tatar_woman": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_andriy_declares": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.7,
+    0.5
+   ]
+  ],
+  "48_lady_grief": [
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.78,
+    0.7
+   ]
+  ],
+  "49_andriy_renounces": [
+   [
+    0.4,
+    0.45
+   ],
+   [
+    0.75,
+    0.35
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "50_cossack_rada_morning": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "51_koshevoi_orders": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.25,
+    0.75
+   ],
+   [
+    0.78,
+    0.75
+   ]
+  ],
+  "52_taras_yankel_camp": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "53_yankel_tells": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "54_ambush_wood": [
+   [
+    0.55,
+    0.65
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.82,
+    0.55
+   ]
+  ],
+  "55_town_rampart_crowd": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.25,
+    0.4
+   ],
+   [
+    0.75,
+    0.8
+   ]
+  ],
+  "56_prisoners_rampart": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.8,
+    0.45
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "57_grapeshot_smoke": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.82,
+    0.65
+   ]
+  ],
+  "58_sortie_melee": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "59_borodaty_spoil": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.8,
+    0.6
+   ],
+   [
+    0.25,
+    0.4
+   ]
+  ],
+  "60_ostap_thanks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "61_supper_circles": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "62_rada_pursuit": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.75,
+    0.68
+   ]
+  ],
+  "63_taras_speaks": [
+   [
+    0.55,
+    0.45
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "64_army_divides": [
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.75,
+    0.6
+   ],
+   [
+    0.5,
+    0.72
+   ]
+  ],
+  "65_parting_kisses": [
+   [
+    0.4,
+    0.62
+   ],
+   [
+    0.65,
+    0.62
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "66_ladles_wagon": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "67_ladles_toast": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.25,
+    0.62
+   ],
+   [
+    0.78,
+    0.62
+   ]
+  ],
+  "68_town_army_out": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "69_taras_comradeship": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "70_polish_army_marches": [
+   [
+    0.3,
+    0.5
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "71_cossacks_charge": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "72_mosiy_shilo": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "73_battle_dust": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "74_kurens_fall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "75_fallen_flower": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.75,
+    0.55
+   ]
+  ],
+  "76_cossacks_surge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.78,
+    0.65
+   ]
+  ],
+  "77_hussars_gate": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "78_taras_andriy_forest": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "79_andriy_lies": [
+   [
+    0.4,
+    0.5
+   ],
+   [
+    0.6,
+    0.85
+   ],
+   [
+    0.85,
+    0.6
+   ]
+  ],
+  "80_forest_surrounded": [
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.5,
+    0.4
+   ]
+  ],
+  "81_taras_wakes": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.75,
+    0.62
+   ]
+  ],
+  "82_ride_to_sech": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.28,
+    0.6
+   ],
+   [
+    0.75,
+    0.55
+   ]
+  ],
+  "83_boats_gather": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.15,
+    0.78
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "84_taras_resolves": [
+   [
+    0.4,
+    0.62
+   ],
+   [
+    0.78,
+    0.55
+   ],
+   [
+    0.22,
+    0.4
+   ]
+  ],
+  "85_yankel_uman": [
+   [
+    0.55,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.7
+   ]
+  ],
+  "86_yankel_coin": [
+   [
+    0.55,
+    0.62
+   ],
+   [
+    0.35,
+    0.45
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "87_cart_bricks": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.78,
+    0.55
+   ]
+  ],
+  "88_road_to_warsaw": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.85,
+    0.4
+   ],
+   [
+    0.2,
+    0.7
+   ]
+  ],
+  "89_taras_jews_plead": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "90_jewish_street": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.22,
+    0.3
+   ],
+   [
+    0.75,
+    0.65
+   ]
+  ],
+  "91_mardokhai": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "92_count_disguise": [
+   [
+    0.4,
+    0.4
+   ],
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.25,
+    0.75
+   ]
+  ],
+  "93_warsaw_dawn": [
+   [
+    0.72,
+    0.4
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.55,
+    0.6
+   ]
+  ],
+  "94_prison_gate": [
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.85,
+    0.5
+   ]
+  ],
+  "95_yankel_pays": [
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.35,
+    0.6
+   ],
+   [
+    0.85,
+    0.5
+   ]
+  ],
+  "96_execution_square": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.25,
+    0.78
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "97_ostap_procession": [
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "98_scaffold_smoke": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.2,
+    0.85
+   ],
+   [
+    0.75,
+    0.75
+   ]
+  ],
+  "99_cossack_host": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.85,
+    0.65
+   ]
+  ]
+ },
+ "fx": {
+  "03_best_room": "flicker",
+  "04_feast_captains": "flicker",
+  "06_sech_dream": "flicker",
+  "07_mother_night": "flicker",
+  "101_taras_farewell": "flicker",
+  "102_taras_roams_fires": "flicker",
+  "105_taras_pyre": "flicker",
+  "15_steppe_rest": "flicker",
+  "33_villages_burning": "flicker",
+  "34_abbey_fire": "flicker",
+  "36_dubno_camp": "flicker",
+  "37_andriy_night_camp": "flicker",
+  "38_apparition_tatar_woman": "flicker",
+  "39_andriy_tells_wagons": "flicker",
+  "40_andriy_with_sacks": "flicker",
+  "41_tunnel_light": "flicker",
+  "42_iron_door_church": "flicker",
+  "43_church_night": "flicker",
+  "45_ladys_house": "flicker",
+  "46_bread_tatar_woman": "flicker",
+  "47_andriy_declares": "flicker",
+  "48_lady_grief": "flicker",
+  "49_andriy_renounces": "flicker",
+  "52_taras_yankel_camp": "flicker",
+  "61_supper_circles": "flicker",
+  "67_ladles_toast": "flicker",
+  "85_yankel_uman": "flicker",
+  "86_yankel_coin": "flicker",
+  "89_taras_jews_plead": "flicker",
+  "91_mardokhai": "flicker",
+  "92_count_disguise": "flicker",
+  "94_prison_gate": "flicker",
+  "95_yankel_pays": "flicker"
+ },
+ "glossary": [
+  [
+   "Sech",
+   "the fortified camp of the Zaporozhian Cossacks on the Dnieper, their capital and military republic."
+  ],
+  [
+   "Zaporozhye",
+   "the land \"beyond the rapids\" of the Dnieper where the free Zaporozhian Cossacks lived; also used for the Cossack brotherhood itself."
+  ],
+  [
+   "Cossack",
+   "a free warrior of the steppe borderlands of Ukraine, bound by no lord; here the Orthodox Cossacks of the 15th-17th century."
+  ],
+  [
+   "kuren",
+   "a Cossack unit and its long house in the Sech; also a Cossack settlement in the borderlands."
+  ],
+  [
+   "esaul",
+   "a Cossack officer, the colonel's aide who carried orders and raised men."
+  ],
+  [
+   "hetman",
+   "the elected commander of the Cossack host."
+  ],
+  [
+   "colonel",
+   "the commander of a Cossack regiment (polkovnik)."
+  ],
+  [
+   "captain of a hundred",
+   "the officer commanding a company (sotnik) of a Cossack regiment."
+  ],
+  [
+   "registered Cossacks",
+   "those entered on the Polish king's pay list, who served for a chervonets and were called to war."
+  ],
+  [
+   "chervonets",
+   "a gold coin; as pay, a single gold piece."
+  ],
+  [
+   "svitka",
+   "a long outer coat of coarse cloth worn by Ukrainians."
+  ],
+  [
+   "kazakin",
+   "a short fitted coat worn by Cossacks."
+  ],
+  [
+   "kaftan",
+   "a long coat worn over the other clothes."
+  ],
+  [
+   "kulish",
+   "a thin millet gruel cooked on the steppe."
+  ],
+  [
+   "horilka",
+   "Ukrainian spirits (vodka), often flavoured."
+  ],
+  [
+   "bandura",
+   "a many-stringed Ukrainian instrument played by blind minstrels."
+  ],
+  [
+   "duma",
+   "a Ukrainian sung epic about the Cossacks and their wars."
+  ],
+  [
+   "forelock",
+   "the long lock of hair (chub, oseledets) left on a shaven head, the mark of a Cossack."
+  ],
+  [
+   "sazhen",
+   "an old Russian measure, about 2.1 metres; \"a sazhen tall\" means very tall."
+  ],
+  [
+   "pood",
+   "an old Russian weight, about 16 kilograms."
+  ],
+  [
+   "verst",
+   "an old Russian measure of distance, a little over a kilometre."
+  ],
+  [
+   "arshin",
+   "an old Russian measure, about 71 centimetres."
+  ],
+  [
+   "the Union",
+   "the Union of Brest (1596), by which part of the Orthodox Church came under Rome; the cause of fierce strife in Ukraine."
+  ],
+  [
+   "Orthodox",
+   "the Eastern Christian faith of the Cossacks and Ukrainians, defended against Catholic Poland."
+  ],
+  [
+   "Lyakh",
+   "the Cossack word for a Pole."
+  ],
+  [
+   "pan",
+   "a Polish gentleman, a noble; \"pans\" are such nobles; \"panove\" is the Cossack form of address \"gentlemen\"."
+  ],
+  [
+   "voivode",
+   "the Polish governor of a province."
+  ],
+  [
+   "archimandrite",
+   "the head of a large monastery; here the head of the Kiev seminary."
+  ],
+  [
+   "bursa (seminary)",
+   "the old Kiev school of the Orthodox church; its pupils were called seminarians."
+  ],
+  [
+   "consul and lictor",
+   "the senior pupils who watched over the others and the ones who flogged them, names borrowed from ancient Rome."
+  ],
+  [
+   "Khortitsa",
+   "the great island in the Dnieper where the Sech then stood."
+  ],
+  [
+   "Tsargrad",
+   "the Slavs' name for Constantinople, the Turkish capital."
+  ],
+  [
+   "Little Russian",
+   "an old name for Ukrainian."
+  ],
+  [
+   "hopak, tropak, kozachok",
+   "Ukrainian Cossack dances."
+  ],
+  [
+   "Koshevoi",
+   "the elected chief of the Sech and of the host, whose power is absolute in war and ends when the host decides."
+  ],
+  [
+   "batko",
+   "“father”, the title by which men called their kuren ataman."
+  ],
+  [
+   "ataman",
+   "a Cossack leader; the kuren ataman commands one kuren."
+  ],
+  [
+   "mace",
+   "the staff (булава, палица) that the Koshevoi carries as the sign of his authority."
+  ],
+  [
+   "kettledrums",
+   "the great drums kept in the square of the Sech and beaten to summon the whole host."
+  ],
+  [
+   "council (rada)",
+   "the general assembly of the Cossacks, which elected and deposed leaders and decided war and peace."
+  ],
+  [
+   "infidel",
+   "the Cossacks’ word (busurman) for a Muslim, a Turk or Tatar."
+  ],
+  [
+   "Easter bread (paska)",
+   "the bread blessed at Easter, which the Jewish lease-holder is said to have a right to mark."
+  ],
+  [
+   "brazen bull",
+   "an ancient instrument of torture, a hollow bronze bull in which a man was roasted or boiled."
+  ],
+  [
+   "salamata",
+   "a thick Cossack porridge of flour and water."
+  ],
+  [
+   "kasha",
+   "porridge of buckwheat or millet."
+  ],
+  [
+   "chaika",
+   "a light Cossack boat, “seagull”, used on the Dnieper and the Black Sea."
+  ],
+  [
+   "Anatolia",
+   "the Turkish shore of Asia Minor, a favourite Cossack raiding ground."
+  ],
+  [
+   "Dubno",
+   "a fortified town in Volhynia."
+  ],
+  [
+   "balka",
+   "a steppe ravine or gully."
+  ],
+  [
+   "arquebus (pishchal)",
+   "an early long firearm."
+  ],
+  [
+   "matchlock gun",
+   "an old gun fired with a burning wick."
+  ],
+  [
+   "tar-pot",
+   "the pot of tar hung from a cart for greasing the wheels."
+  ],
+  [
+   "grapeshot",
+   "a charge of small iron balls fired from a cannon."
+  ],
+  [
+   "Gerardo della notte",
+   "The Italian name of the Dutch painter Gerrit van Honthorst, famous for night scenes lit by a single lamp or candle."
+  ],
+  [
+   "Madonna",
+   "In Catholic churches, an image of the Virgin Mary; Andriy sees one in the underground chapel and later in the church."
+  ],
+  [
+   "boyar",
+   "A noble of the old Slavic aristocracy; the lady speaks of “boyars’ wives”, meaning noble ladies."
+  ],
+  [
+   "standard-bearer",
+   "The Polish rank khorunzhy: an officer who carries the banner of a unit."
+  ],
+  [
+   "farmstead",
+   "The Ukrainian khutor: a landowner’s separate holding with house, fields and stock."
+  ],
+  [
+   "sabre, broadsword",
+   "The Cossack’s main weapons; the broadsword (palash) is the heavier, straight blade."
+  ],
+  [
+   "raw spirit (sivukha)",
+   "Cheap, strong, badly distilled spirit, sold by tavern-keepers."
+  ],
+  [
+   "the Diet (seim)",
+   "The Polish parliament, where noblemen met."
+  ],
+  [
+   "Jews, Jewess",
+   "Gogol’s and his characters’ ordinary word for them; the story shows the prejudices of its time."
+  ],
+  [
+   "guelder-rose (kalyna)",
+   "A red-berried shrub, a favourite Ukrainian symbol; a hero’s blood is likened to its berries."
+  ],
+  [
+   "acting ataman (nakaznoy ataman)",
+   "a commander appointed to lead a detachment while the Koshevoi is away."
+  ],
+  [
+   "Perekop",
+   "the narrow isthmus joining Crimea to the mainland, the Tatars’ gateway."
+  ],
+  [
+   "murza",
+   "a Tatar noble or chieftain."
+  ],
+  [
+   "sequin (tsekhin)",
+   "a Venetian gold coin, widely used in the east; Cossack booty is counted in sequins."
+  ],
+  [
+   "oseledets / forelock",
+   "the long lock of hair left on a shaved head, the mark of a Zaporozhian."
+  ],
+  [
+   "hussars",
+   "the Polish heavy cavalry, the pride of the Polish army."
+  ],
+  [
+   "Intercession Church",
+   "the Zaporozhian church of the Protection of the Virgin (Pokrov) in the Sech."
+  ],
+  [
+   "Uman",
+   "a town in Ukraine where Yankel now keeps a tavern."
+  ],
+  [
+   "leaseholder",
+   "a Jew who rented estates, mills and taverns from Polish landowners and collected their dues."
+  ],
+  [
+   "haiduk",
+   "a Polish or Hungarian armed servant, here a gaoler or guard."
+  ],
+  [
+   "leventar",
+   "a warder of the prison."
+  ],
+  [
+   "Mardokhai",
+   "a Warsaw Jew whom the others consult; Gogol calls him a Solomon."
+  ],
+  [
+   "Dirty Street",
+   "the Jewish quarter of Warsaw."
+  ],
+  [
+   "kuntush",
+   "a Polish nobleman’s outer coat with hanging sleeves."
+  ],
+  [
+   "pani, panna",
+   "a Polish lady; a young unmarried Polish lady."
+  ],
+  [
+   "Potocki",
+   "the Polish crown hetman, commander of the Polish army."
+  ],
+  [
+   "Dniester",
+   "a river on the south-western border of Ukraine."
+  ]
+ ],
+ "thumb_art": "11_steppe_riders",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A COSSACK EPIC<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#2a0f12",
+  "#150809"
+ ],
+ "summary": "Two sons come home from the Kiev seminary, and old Taras Bulba takes them to the Zaporozhian Sech to become Cossacks. A war against Poland, a love across the walls of a besieged town, a father’s terrible judgment and a last ride across the steppe: Gogol’s epic of the Cossack brotherhood.",
+ "site_description": "Two stout young seminarians ride home to their father’s farmstead in Ukraine, and old Taras Bulba, a Cossack colonel who cannot bear peace, takes them off within the week to the Zaporozhian Sech, the free brotherhood beyond the Dnieper rapids. There the Cossacks are stirred to war against the Poles; the elder son Ostap grows into a leader of men, the younger, Andriy, is lost for the sake of a beautiful Polish lady in the besieged town of Dubno, and the father has to decide what he owes to his faith, his comrades and his own blood. Gogol’s Cossack epic, in a new English translation of the 1842 edition, read by a full cast. Content note: the tale contains battles, killing and executions, and it voices the ethnic and religious prejudices of its time and of its characters (against Poles, Jews and Tatars); the translation keeps them as Gogol wrote them.",
+ "tags": [
+  "Gogol",
+  "Nikolai Gogol",
+  "Taras Bulba",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "Cossacks",
+  "historical novel",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Gogol #TarasBulba #audiobook #classicliterature #russianliterature #Cossacks #publicdomain",
+ "episodes": [
+  {
+   "title": "The Sons Come Home",
+   "from_part": "I",
+   "to_part": "II",
+   "thumb_art": "11_steppe_riders",
+   "blurb": "Two stout seminarians come home to their father’s farmstead; old Bulba will not leave them there a week, and with their mother’s blessing the three ride out over the steppe to the Zaporozhian Sech.",
+   "title_ru": "Сыновья едут на Сечь",
+   "blurb_ru": "Два дюжих бурсака возвращаются на хутор к отцу; старый Бульба не даёт им прогостить и недели, и с материнским благословением трое едут степью на Запорожскую Сечь."
+  },
+  {
+   "title": "The Sech",
+   "from_part": "III",
+   "to_part": "IV",
+   "thumb_art": "18_sech_square",
+   "blurb": "On the Sech Taras finds the Cossacks idle under an oath of peace. He gets the old Koshevoi turned out, a new one elected, and by the news from Ukraine drives the whole host to war against the Poles.",
+   "title_ru": "Сечь",
+   "blurb_ru": "На Сечи Тарас застаёт козаков без дела, связанных клятвой мира. Он добивается, чтобы сменили кошевого, и вестями с Украины поднимает всё войско на ляхов."
+  },
+  {
+   "title": "The Siege of Dubno",
+   "from_part": "V",
+   "to_part": "VI",
+   "thumb_art": "36_dubno_camp",
+   "blurb": "The Cossack army burns its way through the Polish south-west and besieges Dubno. In the night Andriy follows a Tatar woman through an underground passage into the starving town, and meets the lady he once saw in Kiev.",
+   "title_ru": "Осада Дубна",
+   "blurb_ru": "Козацкое войско выжигает польский юго-запад и осаждает Дубно. Ночью Андрий идёт за татаркой подземным ходом в голодающий город и встречает панночку, которую видел в Киеве."
+  },
+  {
+   "title": "The Sortie and the Parting",
+   "from_part": "VII",
+   "to_part": "VIII",
+   "thumb_art": "58_sortie_melee",
+   "blurb": "The Cossacks learn where Andriy is, and ride out in a sortie against the Poles. Then the Tatars fall on the empty Sech, half the host divides and rides away, and Taras treats his kurens to a last toast.",
+   "title_ru": "Вылазка и прощальный ковш",
+   "blurb_ru": "Козаки узнают, где Андрий, и выходят на вылазку против ляхов. Потом татары нападают на пустую Сечь, войско делится надвое, и Тарас угощает свои курени прощальным ковшом."
+  },
+  {
+   "title": "Father and Son",
+   "from_part": "IX",
+   "to_part": "X",
+   "thumb_art": "69_taras_comradeship",
+   "blurb": "Under the walls of Dubno the Cossacks fight the Poles, and Taras meets his son Andriy in the wood. Wounded, he is carried home to the Sech, wakes, and goes to look for the captured Ostap.",
+   "title_ru": "Отец и сын",
+   "blurb_ru": "Под стенами Дубна козаки бьются с ляхами, и Тарас встречает в лесу сына Андрия. Раненого, его увозят на Сечь; очнувшись, он идёт искать пленного Остапа."
+  },
+  {
+   "title": "Warsaw",
+   "from_part": "XI",
+   "to_part": "XII",
+   "thumb_art": "99_cossack_host",
+   "blurb": "Disguised as a foreign count, Taras comes to Warsaw to see his son once more on the scaffold. The Cossack host rises, and old Taras meets the end that was prepared for him.",
+   "title_ru": "Варшава",
+   "blurb_ru": "Переодетый иноземным графом, Тарас приходит в Варшаву, чтобы ещё раз увидеть сына на помосте. Поднимается козацкое войско, и старого Тараса настигает уготованный ему конец."
+  }
+ ],
+ "ru": {
+  "title": "Тарас Бульба",
+  "author": "Николай Гоголь",
+  "names": {
+   "I": "Сыновья возвращаются",
+   "II": "Степью на Сечь",
+   "III": "Сечь",
+   "IV": "Сечь идёт на войну",
+   "V": "Осада Дубна",
+   "VI": "Подземный ход",
+   "VII": "Вылазка",
+   "VIII": "Прощальный ковш",
+   "IX": "Отец и сын",
+   "X": "Дорога на Варшаву",
+   "XI": "Площадь в Варшаве",
+   "XII": "Последний поход"
+  },
+  "note": "Повесть, редакция 1842 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст редакции 1842 года (переработанный Гоголем текст для второго тома Сочинений, а не краткая миргородская редакция 1835 года): ru.wikisource.org (копия az.lib.ru, text_0040), сверенный слово в слово с az.lib.ru; исправлены пятнадцать очевидных ошибок распознавания (восстановлены буквы и слова, тире, пробелы), ничего не сокращено. Главы у Гоголя пронумерованы I-XII; названия глав сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем. Предупреждение: в повести есть сражения, убийства и казни, а также предрассудки своего времени и своих героев (против поляков, евреев и татар); перевод сохраняет их такими, как у Гоголя.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Два дюжих бурсака возвращаются на хутор к отцу, и старый козацкий полковник Тарас Бульба не выдерживает мира: через неделю он увозит сыновей на Запорожскую Сечь, вольное братство за днепровскими порогами. Козаков поднимают на войну против ляхов; старший, Остап, становится вождём, младший, Андрий, гибнет из-за прекрасной полячки в осаждённом Дубне, а отцу приходится решать, чем он обязан вере, товариществу и собственной крови. Козацкая эпопея Гоголя, редакция 1842 года, в исполнении полного состава. Предупреждение: в повести есть сражения, убийства и казни, а также предрассудки своего времени и своих героев (против поляков, евреев и татар); перевод сохраняет их такими, как у Гоголя.",
+  "thumb_sub": "КОЗАЦКАЯ ЭПОПЕЯ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Гоголь #ТарасБульба #аудиокнига #русскаяклассика #козаки #общественноедостояние",
+  "tags": [
+   "Гоголь",
+   "Николай Гоголь",
+   "Тарас Бульба",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "козаки",
+   "слушать книгу"
+  ]
+ }
+}

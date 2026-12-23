@@ -1,0 +1,996 @@
+{
+ "map": {
+  "0": [
+   0,
+   1
+  ],
+  "1": [
+   2,
+   2
+  ],
+  "2": [
+   3,
+   4
+  ],
+  "3": [
+   5,
+   5
+  ],
+  "4": [
+   6,
+   8
+  ],
+  "5": [
+   9,
+   10
+  ],
+  "6": [
+   11,
+   12
+  ],
+  "7": null,
+  "8": [
+   14,
+   14
+  ],
+  "9": [
+   15,
+   19
+  ],
+  "10": [
+   20,
+   20
+  ],
+  "11": [
+   21,
+   22
+  ],
+  "12": [
+   23,
+   23
+  ],
+  "13": [
+   24,
+   29
+  ],
+  "14": [
+   30,
+   31
+  ],
+  "15": [
+   32,
+   33
+  ],
+  "16": [
+   34,
+   35
+  ],
+  "17": null,
+  "18": [
+   37,
+   37
+  ],
+  "19": null,
+  "20": [
+   39,
+   39
+  ],
+  "21": [
+   40,
+   40
+  ],
+  "22": [
+   41,
+   44
+  ],
+  "23": [
+   45,
+   45
+  ],
+  "24": [
+   46,
+   49
+  ],
+  "25": [
+   50,
+   53
+  ],
+  "26": [
+   54,
+   55
+  ],
+  "27": [
+   56,
+   56
+  ],
+  "28": [
+   57,
+   57
+  ],
+  "29": [
+   58,
+   60
+  ],
+  "30": [
+   61,
+   62
+  ],
+  "31": [
+   63,
+   63
+  ],
+  "32": [
+   64,
+   65
+  ],
+  "33": [
+   66,
+   66
+  ],
+  "34": [
+   67,
+   67
+  ],
+  "35": null,
+  "36": [
+   69,
+   70
+  ],
+  "37": [
+   71,
+   71
+  ],
+  "38": [
+   72,
+   72
+  ],
+  "39": null,
+  "40": null,
+  "41": [
+   74,
+   74
+  ],
+  "42": null,
+  "43": [
+   76,
+   77
+  ],
+  "44": [
+   78,
+   78
+  ],
+  "45": [
+   79,
+   80
+  ],
+  "46": [
+   81,
+   83
+  ],
+  "47": [
+   84,
+   84
+  ],
+  "48": [
+   85,
+   88
+  ],
+  "49": null,
+  "50": null,
+  "51": [
+   90,
+   90
+  ],
+  "52": [
+   91,
+   92
+  ],
+  "53": [
+   93,
+   94
+  ],
+  "54": [
+   95,
+   97
+  ],
+  "55": [
+   98,
+   99
+  ],
+  "56": [
+   100,
+   101
+  ],
+  "57": [
+   102,
+   102
+  ],
+  "58": [
+   103,
+   103
+  ],
+  "59": [
+   104,
+   104
+  ],
+  "60": [
+   105,
+   105
+  ],
+  "61": [
+   106,
+   108
+  ],
+  "62": [
+   109,
+   109
+  ],
+  "63": [
+   110,
+   110
+  ],
+  "64": [
+   111,
+   111
+  ],
+  "65": [
+   112,
+   112
+  ],
+  "66": [
+   113,
+   113
+  ],
+  "67": [
+   114,
+   114
+  ],
+  "68": [
+   116,
+   117
+  ],
+  "69": [
+   118,
+   118
+  ],
+  "70": null,
+  "71": [
+   120,
+   124
+  ],
+  "72": [
+   125,
+   125
+  ],
+  "73": [
+   126,
+   127
+  ],
+  "74": [
+   128,
+   128
+  ],
+  "75": [
+   129,
+   129
+  ],
+  "76": [
+   130,
+   130
+  ],
+  "77": null,
+  "78": null,
+  "79": [
+   132,
+   135
+  ],
+  "80": [
+   136,
+   137
+  ],
+  "81": [
+   138,
+   138
+  ],
+  "82": [
+   139,
+   144
+  ],
+  "83": [
+   145,
+   145
+  ],
+  "84": [
+   146,
+   151
+  ],
+  "85": [
+   152,
+   152
+  ],
+  "86": [
+   153,
+   155
+  ],
+  "87": [
+   156,
+   161
+  ],
+  "88": [
+   162,
+   163
+  ],
+  "89": [
+   164,
+   164
+  ],
+  "90": [
+   165,
+   169
+  ],
+  "91": [
+   170,
+   170
+  ],
+  "92": [
+   171,
+   172
+  ],
+  "93": [
+   173,
+   174
+  ],
+  "94": [
+   175,
+   175
+  ],
+  "95": [
+   176,
+   177
+  ],
+  "96": [
+   178,
+   178
+  ],
+  "97": [
+   179,
+   181
+  ],
+  "98": null,
+  "99": [
+   183,
+   183
+  ],
+  "100": [
+   184,
+   184
+  ],
+  "101": [
+   185,
+   185
+  ],
+  "102": [
+   186,
+   186
+  ],
+  "103": [
+   187,
+   187
+  ],
+  "104": [
+   188,
+   188
+  ],
+  "105": [
+   189,
+   190
+  ],
+  "106": [
+   191,
+   193
+  ],
+  "107": [
+   194,
+   194
+  ],
+  "108": [
+   195,
+   195
+  ],
+  "109": [
+   196,
+   197
+  ],
+  "110": [
+   198,
+   199
+  ],
+  "111": [
+   200,
+   205
+  ],
+  "112": [
+   206,
+   206
+  ],
+  "113": [
+   207,
+   210
+  ],
+  "114": [
+   211,
+   211
+  ],
+  "115": [
+   212,
+   214
+  ],
+  "116": [
+   215,
+   215
+  ],
+  "117": [
+   216,
+   217
+  ],
+  "118": [
+   218,
+   218
+  ],
+  "119": [
+   219,
+   222
+  ],
+  "120": [
+   223,
+   223
+  ],
+  "121": null,
+  "122": null,
+  "123": [
+   225,
+   225
+  ],
+  "124": [
+   226,
+   226
+  ],
+  "125": [
+   227,
+   227
+  ],
+  "126": [
+   228,
+   228
+  ],
+  "127": [
+   230,
+   230
+  ],
+  "128": [
+   231,
+   231
+  ],
+  "129": [
+   232,
+   236
+  ],
+  "130": [
+   237,
+   237
+  ],
+  "131": [
+   238,
+   239
+  ],
+  "132": [
+   240,
+   240
+  ],
+  "133": [
+   241,
+   241
+  ],
+  "134": [
+   242,
+   245
+  ],
+  "135": [
+   246,
+   249
+  ],
+  "136": [
+   250,
+   250
+  ]
+ },
+ "splits": [
+  {
+   "s": 13,
+   "ru": [
+    7,
+    8
+   ],
+   "at": "\"From up there"
+  },
+  {
+   "s": 36,
+   "ru": [
+    17,
+    18
+   ],
+   "at": "\"It is nothing."
+  },
+  {
+   "s": 38,
+   "ru": [
+    19,
+    20
+   ],
+   "at": "\"Close the door!"
+  },
+  {
+   "s": 68,
+   "ru": [
+    34,
+    35
+   ],
+   "at": "The gravediggers slapped"
+  },
+  {
+   "s": 73,
+   "ru": [
+    39,
+    40
+   ],
+   "at": "\"Don't you dare"
+  },
+  {
+   "s": 75,
+   "ru": [
+    41,
+    42
+   ],
+   "at": "\"Will those frogs"
+  },
+  {
+   "s": 89,
+   "ru": [
+    49,
+    50
+   ],
+   "at": "\"Varia"
+  },
+  {
+   "s": 115,
+   "ru": [
+    67,
+    68
+   ],
+   "at": "\"Oh, my poor"
+  },
+  {
+   "s": 119,
+   "ru": [
+    69,
+    70
+   ],
+   "at": "\"I must run!\""
+  },
+  {
+   "s": 131,
+   "ru": [
+    77,
+    78
+   ],
+   "at": "\"I'll give you"
+  },
+  {
+   "s": 182,
+   "ru": [
+    97,
+    98
+   ],
+   "at": "\"More!\""
+  },
+  {
+   "s": 224,
+   "ru": [
+    121,
+    122
+   ],
+   "at": "They kissed"
+  },
+  {
+   "s": 229,
+   "ru": [
+    126,
+    127
+   ],
+   "at": "\"You are a chip"
+  }
+ ],
+ "fixes": [
+  {
+   "s": 79,
+   "old": "• ••••••• ",
+   "new": "",
+   "why": "ocr"
+  },
+  {
+   "s": 88,
+   "old": "un familiar",
+   "new": "unfamiliar",
+   "why": "ocr"
+  },
+  {
+   "s": 89,
+   "old": "softly \"Varia",
+   "new": "softly, \"Varia",
+   "why": "ocr"
+  },
+  {
+   "s": 90,
+   "old": "stirrec",
+   "new": "stirred",
+   "why": "ocr"
+  },
+  {
+   "s": 91,
+   "old": "to rm mother",
+   "new": "to my mother",
+   "why": "ocr"
+  },
+  {
+   "s": 91,
+   "old": "cau tiously",
+   "new": "cautiously",
+   "why": "ocr"
+  },
+  {
+   "s": 92,
+   "old": "sh< was",
+   "new": "she was",
+   "why": "ocr"
+  },
+  {
+   "s": 92,
+   "old": "intelligible, am seemed",
+   "new": "intelligible, and seemed",
+   "why": "ocr"
+  },
+  {
+   "s": 93,
+   "old": "mothe with",
+   "new": "mother with",
+   "why": "ocr"
+  },
+  {
+   "s": 98,
+   "old": "dressec",
+   "new": "dressed",
+   "why": "ocr"
+  },
+  {
+   "s": 98,
+   "old": "grand mother",
+   "new": "grandmother",
+   "why": "ocr"
+  },
+  {
+   "s": 98,
+   "old": "t( place",
+   "new": "to place",
+   "why": "ocr"
+  },
+  {
+   "s": 99,
+   "old": "sh< bore",
+   "new": "she bore",
+   "why": "ocr"
+  },
+  {
+   "s": 99,
+   "old": "out stretched",
+   "new": "outstretched",
+   "why": "ocr"
+  },
+  {
+   "s": 99,
+   "old": "coulc",
+   "new": "could",
+   "why": "ocr"
+  },
+  {
+   "s": 99,
+   "old": "cabir",
+   "new": "cabin",
+   "why": "ocr"
+  },
+  {
+   "s": 99,
+   "old": "uncer tainty",
+   "new": "uncertainty",
+   "why": "ocr"
+  },
+  {
+   "s": 100,
+   "old": "impa tiently",
+   "new": "impatiently",
+   "why": "ocr"
+  },
+  {
+   "s": 101,
+   "old": "the] both",
+   "new": "they both",
+   "why": "ocr"
+  },
+  {
+   "s": 101,
+   "old": "cabii",
+   "new": "cabin",
+   "why": "ocr"
+  },
+  {
+   "s": 127,
+   "old": "to?'",
+   "new": "to?\"",
+   "why": "ocr"
+  },
+  {
+   "s": 205,
+   "old": "wings'?",
+   "new": "wings?",
+   "why": "ocr"
+  },
+  {
+   "s": 234,
+   "old": "very, quiet",
+   "new": "very quiet",
+   "why": "ocr"
+  }
+ ],
+ "add": {},
+ "supplement": [
+  {
+   "par": 32,
+   "after": "down to the bottom.",
+   "text": "The water squelched as the frogs sprang off the coffin."
+  },
+  {
+   "par": 134,
+   "after": "pervaded the whole place.",
+   "text": "Children darted about everywhere like a flock of thievish sparrows."
+  }
+ ],
+ "replace": [
+  {
+   "s": 13,
+   "text": "She answered: \"From up there, from Nijni; but I did not walk here, I came by boat.",
+   "why": "reordered so that paragraphs 7 and 8 can be separated"
+  },
+  {
+   "s": 15,
+   "text": "This was ludicrous, incomprehensible, and untrue; upstairs there lived bearded, dyed Persians, and in the cellar an old, yellow Kalmuck who sold sheepskins.",
+   "why": "several Persians, with dyed hair, not one gaudy Persian"
+  },
+  {
+   "s": 24,
+   "text": "My mother overwhelmed me; her tears and howling created in me a strange feeling of disquietude.",
+   "why": "the Russian says the mother overwhelms him, not that she pressed him to her"
+  },
+  {
+   "s": 28,
+   "text": "Her hair, which had always lain so neatly about her head, like a large, bright cap, was tumbled about her bare shoulders, fell over her face, and part of it which remained plaited, trailed across my father's sleeping face.",
+   "why": "the cap is her hair itself, not a trimmed headdress"
+  },
+  {
+   "s": 61,
+   "text": "At the graveside were myself, grandmother, a drenched policeman, and two cross gravediggers with shovels.",
+   "why": "budochnik is a policeman, not a sexton"
+  },
+  {
+   "s": 63,
+   "text": "\"Fill in the grave,\" commanded the policeman, moving away.",
+   "why": "budochnik is a policeman, not a sexton"
+  },
+  {
+   "s": 68,
+   "text": "The grave was filled in, yet still she stood there. The gravediggers slapped the earth with their shovels with a hollow sound, and a breeze suddenly arose and died away, scattering the raindrops; then she took me by the hand and led me to a church some distance away, by a path which lay between a number of dark crosses.",
+   "why": "the men beat the mound with their shovels; they did not throw them down"
+  },
+  {
+   "s": 73,
+   "text": "This greatly surprised me, because I seldom cried, and when I did it was only from wounded feelings, never from pain; moreover, my father used to laugh at my tears, while my mother would exclaim, \"Don't you dare to cry!\"",
+   "why": "hurt feelings versus pain, not anger versus sorrow"
+  },
+  {
+   "s": 83,
+   "text": "Now and then it leapt up and licked the glass, and I involuntarily jumped down to the floor.",
+   "why": "the water did not splash him"
+  },
+  {
+   "s": 128,
+   "text": "\"I don't know.\"",
+   "why": "the boy himself answers that he does not know"
+  },
+  {
+   "s": 143,
+   "text": "Lifting it up from the floor with one hand and holding it with difficulty, she introduced a wide-toothed wooden comb into its thick strands.",
+   "why": "wide-toothed, not almost toothless"
+  },
+  {
+   "s": 159,
+   "text": "What spoiled her was her spongy nose, with its distended nostrils and red tip. She took snuff from a black snuff-box mounted with silver.",
+   "why": "red nose tip, not red lips; nothing about drink"
+  },
+  {
+   "s": 182,
+   "text": "I would listen and beg: \"More!\"",
+   "why": "restores the dialogue of paragraphs 97-98"
+  },
+  {
+   "s": 183,
+   "text": "\"And here is what else happened: under the stove there sits an old house goblin; once he got a noodle splinter into his paw, and rocked to and fro whimpering, 'Oh, little mice, it hurts very much; oh, little mice, I can't bear it!'\"",
+   "why": "restores the opening of paragraph 99 and the noodle splinter"
+  },
+  {
+   "s": 212,
+   "text": "When the boat stopped opposite the beautiful town, in the middle of the river, which was crowded with vessels and bristling with hundreds of slender masts, a large boat containing many people was drawn alongside it.",
+   "why": "middle of the crowded river, not between two rivers"
+  },
+  {
+   "s": 216,
+   "text": "\"Well, silly?",
+   "why": "the old man calls her a fool and crows over her"
+  },
+  {
+   "s": 217,
+   "text": "Aha! So that's how it is.... Ech, you-u!...\"",
+   "why": "\"What's the matter with you\" is not in the Russian"
+  },
+  {
+   "s": 224,
+   "text": "\"Are you quite well, Mother?\" They kissed each other three times.",
+   "why": "separates paragraphs 121 and 122"
+  },
+  {
+   "s": 229,
+   "text": "Grandfather turned to my mother, but without waiting for an answer, pushed me aside and said: \"You are a chip of the old block.",
+   "why": "he pushed the boy aside, not shook him"
+  },
+  {
+   "s": 236,
+   "text": "Pale and blue-eyed, with an enormous belly, she frequently stood still, panting and whispering:",
+   "why": "she is heavily pregnant, not merely stout"
+  },
+  {
+   "s": 241,
+   "text": "Most of all I disliked my grandfather; I felt at once that he was my enemy, and I was conscious of a certain feeling of cautious curiosity towards him.",
+   "why": "grandfather, not uncle"
+  },
+  {
+   "s": 248,
+   "text": "It was strewn with large, wet cloths and lumbered with tubs, all containing thick water of various colors, in which other cloths lay soaking.",
+   "why": "many-colored water, not muddy water of one hue"
+  }
+ ],
+ "differences": [
+  {
+   "par": 7,
+   "kind": "other",
+   "note": "Paragraphs 7 and 8 are fused and reordered in the English"
+  },
+  {
+   "par": 9,
+   "kind": "mistranslation",
+   "note": "Several dyed Persians became one gaudy Persian"
+  },
+  {
+   "par": 13,
+   "kind": "mistranslation",
+   "note": "\"Мать подавляет меня\" became \"pressed me to her\"; hair \"cap\" read as a real cap"
+  },
+  {
+   "par": 14,
+   "kind": "other",
+   "note": "\"черные мужики\" rendered as gravediggers"
+  },
+  {
+   "par": 30,
+   "kind": "mistranslation",
+   "note": "Policeman (будочник) called a sexton, also par. 31"
+  },
+  {
+   "par": 32,
+   "kind": "omission",
+   "note": "Squelching water and frogs jumping off the coffin omitted"
+  },
+  {
+   "par": 35,
+   "kind": "mistranslation",
+   "note": "Shovels slapping earth became shovels thrown down"
+  },
+  {
+   "par": 39,
+   "kind": "mistranslation",
+   "note": "Hurt feelings/pain became anger/sorrow"
+  },
+  {
+   "par": 46,
+   "kind": "mistranslation",
+   "note": "Water licking the glass became splashing him"
+  },
+  {
+   "par": 62,
+   "kind": "condensed",
+   "note": "\"темная, обрывистая\" (dark, steep) partly lost"
+  },
+  {
+   "par": 74,
+   "kind": "mistranslation",
+   "note": "\"I don't know\" became \"No one knew\""
+  },
+  {
+   "par": 82,
+   "kind": "mistranslation",
+   "note": "Wide-toothed comb became almost toothless"
+  },
+  {
+   "par": 87,
+   "kind": "mistranslation",
+   "note": "Red nose tip became red lips; fondness for drink is added by the translator"
+  },
+  {
+   "par": 99,
+   "kind": "omission",
+   "note": "Noodle splinter and opening words dropped"
+  },
+  {
+   "par": 105,
+   "kind": "omission",
+   "note": "Melon dropped (watermelon only)"
+  },
+  {
+   "par": 106,
+   "kind": "other",
+   "note": "\"светлых волос\" (fair hair) rendered \"shining hair\""
+  },
+  {
+   "par": 111,
+   "kind": "other",
+   "note": "Peasant exclamation \"батюшка... богов\" loosely rendered; churches in the singular"
+  },
+  {
+   "par": 115,
+   "kind": "mistranslation",
+   "note": "Middle of the river became \"between two rivers\""
+  },
+  {
+   "par": 117,
+   "kind": "mistranslation",
+   "note": "Grandfather's taunt replaced by \"What's the matter with you?\""
+  },
+  {
+   "par": 129,
+   "kind": "mistranslation",
+   "note": "Huge belly became \"stout\""
+  },
+  {
+   "par": 133,
+   "kind": "mistranslation",
+   "note": "Grandfather became uncle"
+  },
+  {
+   "par": 134,
+   "kind": "omission",
+   "note": "Children like thievish sparrows omitted"
+  },
+  {
+   "par": 135,
+   "kind": "mistranslation",
+   "note": "Many-colored water became muddy water"
+  }
+ ],
+ "coverage": "All 137 Russian paragraphs and all 251 English sentences were read side by side; page images were not consulted because the OCR damage was readable from context."
+}

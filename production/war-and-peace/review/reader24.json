@@ -1,0 +1,36 @@
+{
+  "alignment_fixes": [
+    {"chapter": "2.2.XI", "replace_groups_from_index": 38, "replace_groups_to_index": 38,
+     "new_groups": [{"ru": [39], "en": [44, 45]}, {"ru": [40, 41, 42], "en": [46]}],
+     "why": "RU[39] (the reply and 'they sat down on the porch') matches EN[44]+EN[45]; the Russian arguing speech RU[40-42] is all one speech and matches EN[46]."}
+  ],
+  "differences": [
+    {"chapter": "2.2.XI", "ru_par": 7, "en_par": 10, "kind": "mistranslation",
+     "ru": "но взгляд этот и морщинка на лбу, выражавшие долгое сосредоточение",
+     "en": "what amazed and estranged Pierre ... were his inertia and a wrinkle on his brow",
+     "note": "The Russian says 'this look' (взгляд), the English says 'inertia'. Maude's own wording; minor."}
+  ],
+  "ru_fixes": [
+    {"chapter": "2.2.IX", "old": "queV. M. soit", "new": "que V. M. soit", "why": "missing space"},
+    {"chapter": "2.2.IX", "old": "Gomme il s’est trouvé", "new": "Comme il s’est trouvé", "why": "obvious OCR error G for C"},
+    {"chapter": "2.2.X", "old": "в каждом имени должны", "new": "в каждом имении должны", "why": "typo (имени for имении)"}
+  ],
+  "en_fixes": [
+    {"chapter": "2.2.X", "old": "peasants in that villages", "new": "peasants in that village", "why": "number typo"}
+  ],
+  "ru_source_decisions": [
+    {"chapter": "2.2.IX", "ru_par": 8, "decision": "ws", "note": "Only difference: WS 'перевозок' vs AZ 'перевязок' (and quote marks). Maude has 'previous journeys', which fits 'перевозок'; the quoted wording of Kutuzov's/Kamensky's letter is 'перевозок'. WS kept."},
+    {"chapter": "2.2.IX", "ru_par": 11, "decision": "ws", "note": "Differences are only quote style, 'что́' vs 'чтò', AZ has a Latin 'o' in 'Сo времени' (Cyrillic С + Latin o) and a typo 'commenèons' where WS has the correct 'commençons'. WS is right."}
+  ],
+  "captions": {
+    "2.2.IX": {"en": "Bilíbin's letter; the child's fever breaks", "ru": "Письмо Билибина; ребёнку лучше"},
+    "2.2.X": {"en": "Pierre's reforms on his Kiev estates", "ru": "Реформы Пьера в киевских имениях"},
+    "2.2.XI": {"en": "Pierre visits Prince Andrew at Boguchárovo", "ru": "Пьер у князя Андрея в Богучарове"}
+  },
+  "uncertain": [
+    "2.2.IX RU[6]: 'par lui-mème' has a grave accent (mème for même); possibly Tolstoy's printed form, left alone.",
+    "2.2.XI EN[58]: 'Yúkhnovna' for Юхнов and 'paymaster's clerk' for протоколист look like Maude's own choices; left alone."
+  ],
+  "source_notes": "In 2.2.IX the French and Russian halves of Bilíbin's letter in RU[11] both present in WS and AZ; AZ has Cyrillic/Latin mixing ('Сo') and accent-style differences only. Maude's chapter IX and XI boundaries align cleanly with the Russian.",
+  "coverage": "All three chapters (2.2.IX, X, XI) read in full, every group in both languages; the long Bilibin letter in IX was compared with the English paragraph by paragraph at sentence level."
+}

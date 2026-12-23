@@ -1,0 +1,536 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "5.I",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      2,
+      3
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      12
+     ]
+    }
+   ],
+   "why": "Machine groups drift by one paragraph from group 1 on: RU1 'Ошибка была еще...' = EN2+EN3 (EN1 is the end of RU0), EN4 = RU2, EN5 = RU3+RU4 (both), EN6..EN9 = RU5..RU8, EN10 = RU9 (Какие поминки), EN11 = RU10, EN12 = RU11."
+  },
+  {
+   "chapter": "5.I",
+   "replace_groups_from_index": 36,
+   "replace_groups_to_index": 39,
+   "new_groups": [
+    {
+     "ru": [
+      43
+     ],
+     "en": [
+      43
+     ]
+    },
+    {
+     "ru": [
+      44
+     ],
+     "en": [
+      44
+     ]
+    },
+    {
+     "ru": [
+      45,
+      46
+     ],
+     "en": [
+      45
+     ]
+    },
+    {
+     "ru": [
+      47
+     ],
+     "en": [
+      46
+     ]
+    },
+    {
+     "ru": [
+      48
+     ],
+     "en": [
+      47
+     ]
+    },
+    {
+     "ru": [
+      49
+     ],
+     "en": [
+      48
+     ]
+    },
+    {
+     "ru": [
+      50
+     ],
+     "en": [
+      49
+     ]
+    },
+    {
+     "ru": [
+      51
+     ],
+     "en": [
+      50
+     ]
+    },
+    {
+     "ru": [
+      52
+     ],
+     "en": [
+      51
+     ]
+    },
+    {
+     "ru": [
+      53
+     ],
+     "en": [
+      52
+     ]
+    }
+   ],
+   "why": "EN45 merges RU45+RU46; EN46 = RU47 (Pyotr Petrovitch laughed heartily); EN47 = RU48; EN48..EN51 = RU49..RU52 (machine attached EN47-50 to RU47-48 and left RU53 without English); EN52 = RU53 (Sonia comes in)."
+  },
+  {
+   "chapter": "5.II",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 13,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      12,
+      13
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      23
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      24
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      25,
+      26
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      27,
+      28
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      29
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   ],
+   "why": "Machine left RU0 without English (EN0 is its translation) and then shifted everything by one: RU1 = EN1-6, RU2 = EN7, RU3 = EN8, RU4 = EN9 (cough), RU5 = EN10, RU6 = EN11, RU7 = EN12+EN13 (Sonia's seat/dress + news about Pyotr Petrovitch), RU8 = EN14, RU9 = EN15 (deaf old man), RU10 = EN16, RU11..RU19 = EN17..EN26 (fond-of-drink / cock / hair-pulling exchange), RU20 = EN27+EN28 (Raskolnikov listening, Sonia's worry, Amalia's Karl story), RU21 = EN29, RU22 = EN30-39 (school plans, the whole quarrel, Luzhin enters)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "5.I",
+   "ru_par": 30,
+   "en_par": 30,
+   "kind": "omission",
+   "ru": "Если бы встал из гроба Добролюбов, я бы с ним поспорил. А уж Белинского закатал бы!",
+   "en": "(none)",
+   "note": "Lebeziatnikov's boast about Dobrolyubov and Belinsky is dropped; the text jumps from 'We reject more!' to 'meanwhile I'm still developing Sofya Semyonovna'."
+  },
+  {
+   "chapter": "5.I",
+   "ru_par": 41,
+   "en_par": 41,
+   "kind": "softening",
+   "ru": "Ну а как тот или та заняты в ту минуту необходимыми потребностями",
+   "en": "It might be at an inconvenient moment, he-he!",
+   "note": "Luzhin's crude hint at bodily needs becomes a vague 'inconvenient moment'."
+  },
+  {
+   "chapter": "5.I",
+   "ru_par": 43,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "А вы всё об этом, об этих проклятых \"потребностях\"! ... упомянул вам тогда преждевременно об этих проклятых потребностях",
+   "en": "You are always thinking of something unpleasant ... referred prematurely to the question of personal privacy",
+   "note": "'потребности' (natural functions, linked to the cesspool talk) turned into 'something unpleasant' and 'personal privacy'; the sense of the joke is lost."
+  },
+  {
+   "chapter": "5.I",
+   "ru_par": 61,
+   "en_par": 61,
+   "kind": "omission",
+   "ru": "не буду у вас на блинах... то есть на поминках",
+   "en": "shall not be at the dinner",
+   "note": "Luzhin's slip 'на блинах... то есть на поминках' (blini, the funeral food) is dropped."
+  },
+  {
+   "chapter": "5.I",
+   "ru_par": 88,
+   "en_par": 88,
+   "kind": "softening",
+   "ru": "в вашем гражданском браке я не хочу рогов носить",
+   "en": "in your free marriage to be made a fool of",
+   "note": "'рогов носить' (be a cuckold) softened to 'made a fool of'."
+  },
+  {
+   "chapter": "5.I",
+   "ru_par": 89,
+   "en_par": 90,
+   "kind": "mistranslation",
+   "ru": "Мы поговорим о детях после, а теперь займемся рогами! ... Да и что такое рога? ... Какие рога? Зачем рога?",
+   "en": "now as to the question of honour ... What does it mean indeed? It's nonsense, there will be no deception in a free marriage!",
+   "note": "The whole 'horns' (cuckoldry) motif is replaced with 'honour' and 'deception'; also 'если бы меня выдали замуж' is dropped ('if I were to be married' only). 'Pushkin' hussar word is kept but its referent (рога) is gone."
+  },
+  {
+   "chapter": "5.II",
+   "ru_par": 1,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "но оказалось, что он \"без задних ног\" еще со вчерашнего утра",
+   "en": "it appeared that he had been 'not himself' for the last two days",
+   "note": "'без задних ног' (dead drunk) softened to 'not himself'; 'since yesterday morning' becomes 'last two days'."
+  },
+  {
+   "chapter": "5.II",
+   "ru_par": 3,
+   "en_par": 8,
+   "kind": "omission",
+   "ru": "Посмотрите на этого с нечистым лицом: это какая-то сопля на двух ногах!",
+   "en": "Look at that one with the spotty face.",
+   "note": "Katerina Ivanovna's coarse insult ('snot on two legs') is cut. Same for '(сопляк!)' in RU21 / EN29, which is also missing."
+  },
+  {
+   "chapter": "5.II",
+   "ru_par": 5,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "что она в пятьдесят пять лет сурмится, белится и румянится",
+   "en": "because at fifty she paints her face",
+   "note": "Age 55 given as 'fifty'; the three kinds of make-up are merged."
+  },
+  {
+   "chapter": "5.III",
+   "ru_par": 30,
+   "en_par": 32,
+   "kind": "mistranslation",
+   "ru": "Чтоб ты взяла!",
+   "en": "you took it!",
+   "note": "Katerina Ivanovna says 'You, take it? (impossible)', Garnett's 'you took it!' reads as an accusation and reverses the sense (she says 'I don't believe it' just before)."
+  },
+  {
+   "chapter": "5.III",
+   "ru_par": 68,
+   "en_par": 72,
+   "kind": "softening",
+   "ru": "ее легче погубить, чем кого бы то ни было",
+   "en": "she could be ill-treated more easily than anyone",
+   "note": "'погубить' (to ruin/destroy) softened to 'ill-treated'. Minor; not certain it counts."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "5.I",
+   "old": "случае \" надеялся",
+   "new": "случае надеялся",
+   "why": "stray quotation mark in the middle of the sentence (the paragraph has an odd number of quotes)"
+  },
+  {
+   "chapter": "5.I",
+   "old": "приглашали?— вдруг",
+   "new": "приглашали? — вдруг",
+   "why": "missing space before the dash"
+  },
+  {
+   "chapter": "5.II",
+   "old": "то ость запугать",
+   "new": "то есть запугать",
+   "why": "typo 'ость' for 'есть'"
+  },
+  {
+   "chapter": "5.II",
+   "old": "и. т. д.",
+   "new": "и т. д.",
+   "why": "stray full stop after 'и' (the preceding 'и т. д.' is written normally)"
+  }
+ ],
+ "en_fixes": [],
+ "uncertain": [
+  "5.I RU0 'не разлилась ли желчь' vs EN 'afraid that he had jaundice': acceptable rendering, not listed.",
+  "5.II RU2 'дочь надворного советника и кавалера' vs EN 'rank of a major, and also a companion of an order': Garnett gives the military equivalent; not listed.",
+  "5.III RU68 'погубить' vs 'ill-treated' listed as a minor softening only; may be judged ordinary free phrasing.",
+  "EN scan: only 'had had' (5.I 8) and 'that that' (5.I 21, 43; 5.II 10), all legitimate English; no transcription errors found in the three chapters. 5.III alignment of the machine is correct as is (74 groups checked)."
+ ],
+ "coverage": "Read in full, group by group, both languages, with showal.py: 5.I (91 RU / 92 EN paragraphs, 76 groups), 5.II (23 RU / 40 EN, 14 groups), 5.III (74 RU / 79 EN, 74 groups). Alignment checked paragraph by paragraph; 5.I groups 0-5 and 36-39 and all of 5.II are wrong (shifted) and replaced; 5.III is correct. Scripts checked doubled words, Latin/Cyrillic mixes, odd spacing/quotes in RU and EN of these chapters. Fix coverage equality verified by script."
+}

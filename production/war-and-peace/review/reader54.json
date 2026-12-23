@@ -1,0 +1,213 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.3.XXV",
+   "replace_groups_from_index": 9,
+   "replace_groups_to_index": 9,
+   "new_groups": [
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      11,
+      12,
+      13
+     ]
+    }
+   ],
+   "why": "Adjutant's speech and Rostopchin's reply/thoughts are separate Russian paragraphs matching separate English paragraphs."
+  },
+  {
+   "chapter": "3.3.XXV",
+   "replace_groups_from_index": 51,
+   "replace_groups_to_index": 52,
+   "new_groups": [
+    {
+     "ru": [
+      54,
+      55,
+      56
+     ],
+     "en": [
+      64,
+      65,
+      66,
+      67
+     ]
+    },
+    {
+     "ru": [
+      57,
+      58
+     ],
+     "en": [
+      68
+     ]
+    }
+   ],
+   "why": "RU[57] 'У Яузского моста всё еще теснилось войско. Было жарко.' corresponds to the first sentences of EN[68], not to EN[64-67]."
+  },
+  {
+   "chapter": "3.3.XXVI",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 14,
+   "new_groups": [
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      14,
+      15
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      17
+     ]
+    }
+   ],
+   "why": "Three Russian paragraphs map one-to-one onto the English paragraphs (RU15 = EN14+15)."
+  },
+  {
+   "chapter": "3.3.XXVIII",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      18,
+      19
+     ],
+     "en": [
+      17
+     ]
+    }
+   ],
+   "why": "RU[18] 'Brigand, tu me la payeras' and RU[19] are both in EN[17]; machine attached RU[18] to the preceding paragraph."
+  },
+  {
+   "chapter": "3.3.XXVIII",
+   "replace_groups_from_index": 18,
+   "replace_groups_to_index": 18,
+   "new_groups": [
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      19,
+      20
+     ]
+    }
+   ],
+   "why": "EN[18] covers RU[20-21]; EN[19-20] are RU[22]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.3.XXV",
+   "ru_par": 56,
+   "en_par": 66,
+   "kind": "other",
+   "ru": "«Руби его, вы головой ответите мне!»",
+   "en": "“Cut him down! I command it....”",
+   "note": "Russian recalls a different phrase than the one spoken earlier in the Russian text (Руби! Я приказываю); English harmonises with the earlier line. Minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.3.XXV",
+   "old": "то-то народ!., сказывают",
+   "new": "то-то народ!.. сказывают",
+   "why": "stray comma in ellipsis"
+  },
+  {
+   "chapter": "3.3.XXV",
+   "old": "куда изволите?., сюда",
+   "new": "куда изволите?.. сюда",
+   "why": "stray comma in ellipsis"
+  },
+  {
+   "chapter": "3.3.XXVII",
+   "old": "(к чему Пьер был чувствителен, )",
+   "new": "(к чему Пьер был чувствителен)",
+   "why": "stray comma and space before closing bracket"
+  },
+  {
+   "chapter": "3.3.XXVIII",
+   "old": "mais je l'аі manqué",
+   "new": "mais je l'ai manqué",
+   "why": "Cyrillic а and і inside French word"
+  },
+  {
+   "chapter": "3.3.XXVIII",
+   "old": "mais nous ne pardonnons pas aux traîres",
+   "new": "mais nous ne pardonnons pas aux traîtres",
+   "why": "missing t in French traîtres"
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "3.3.XXV": {
+   "en": "Rostopchín and the death of Vereshchágin",
+   "ru": "Растопчин и убийство Верещагина"
+  },
+  "3.3.XXVI": {
+   "en": "The French enter Moscow",
+   "ru": "Французы входят в Москву"
+  },
+  "3.3.XXVII": {
+   "en": "Pierre's plan to kill Napoleon",
+   "ru": "Замысел Пьера убить Наполеона"
+  },
+  "3.3.XXVIII": {
+   "en": "Pierre and Captain Ramballe",
+   "ru": "Пьер и капитан Рамбаль"
+  }
+ },
+ "uncertain": [
+  "3.3.XXVIII RU[31]: the printed bracket translation covers both RU[30] and RU[31] (source quirk), left alone.",
+  "3.3.XXVIII RU[22] \"m-r Ramball'я\" and RU[16] \"за-ворот\" look like original Tolstoy forms, left alone."
+ ],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS in these four chapters. Maude is complete; no omissions found.",
+ "coverage": "All four chapters (3.3.XXV-XXVIII) read in full, every group both languages, plus a scripted scan for mixed-script words, doubled words and stray punctuation."
+}

@@ -1,0 +1,28 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"3.1.XVI","ru_par":1,"en_par":1,"kind":"addition","ru":"мнимые излечители, ворожеи, гомеопаты","en":"pseudo-healers, wise women, homeopaths, and allopaths","note":"Maude adds 'allopaths'; harmless, original Maude."},
+{"chapter":"3.1.XVII","ru_par":1,"en_par":1,"kind":"addition","ru":"когда он боялся, чтобы что-нибудь в разговоре не навело Наташу на тяжелые воспоминания","en":"especially when he wanted to do something to please her, or feared that something they spoke of would awaken memories","note":"Maude adds 'wanted to do something to please her'; minor."}
+],
+"ru_fixes": [
+{"chapter":"3.1.XV","old":"По пока Николай перерабатывал","new":"Но пока Николай перерабатывал","why":"typo: 'По пока' for 'Но пока'"},
+{"chapter":"3.1.XV","old":"ясного отчета в том. чтό так смутило","new":"ясного отчета в том, чтό так смутило","why":"period instead of comma"},
+{"chapter":"3.1.XV","old":"мучило его. как раскаяние","new":"мучило его, как раскаяние","why":"period instead of comma"},
+{"chapter":"3.1.XVI","old":"была так серьезна, что. к счастию","new":"была так серьезна, что, к счастию","why":"period instead of comma"},
+{"chapter":"3.1.XVI","old":"но пропустить часы, в которые","new":"не пропустить часы, в которые","why":"typo: 'но' for 'не'"},
+{"chapter":"3.1.XVII","old":"поплевала, о веселым лицом","new":"поплевала, с веселым лицом","why":"typo: 'о' for 'с'"}
+],
+"en_fixes": [],
+"ru_source_decisions": [],
+"captions": {
+"3.1.XII":{"en":"Rostóv in the retreat; a rainy night","ru":"Ростов в отступлении; дождливая ночь"},
+"3.1.XIII":{"en":"Night in the tavern with the doctor's wife","ru":"Ночь в корчме у докторши"},
+"3.1.XIV":{"en":"Morning march toward Ostróvna","ru":"Утренний поход к Островне"},
+"3.1.XV":{"en":"Rostóv's charge and the captured Frenchman","ru":"Атака Ростова и пленный француз"},
+"3.1.XVI":{"en":"Natásha's illness and the doctors","ru":"Болезнь Наташи и доктора"},
+"3.1.XVII":{"en":"Natásha prepares for Communion","ru":"Наташа говеет и причащается"}
+},
+"uncertain": ["3.1.XIV: RU 'команда дивизионера' rendered 'regimental commander' by Maude; left as is."],
+"source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in these six files. XV, XVI, XVII contain a few stray-punctuation typos in the Russian base text (fixed above). Old orthography (ушибено, ранжевыми, итти) left untouched.",
+"coverage": "All six chapters read in full, every group, both languages."
+}

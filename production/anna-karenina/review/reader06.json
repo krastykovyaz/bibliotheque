@@ -1,0 +1,148 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.XX",
+   "replace_groups_from_index": 33,
+   "replace_groups_to_index": 33,
+   "new_groups": [
+    {
+     "ru": [
+      34
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      35
+     ],
+     "en": [
+      33
+     ]
+    },
+    {
+     "ru": [
+      36
+     ],
+     "en": [
+      34
+     ]
+    }
+   ],
+   "why": "Machine group lumps R34-R36 with E33-E34, but Garnett has no equivalent of R34 ('Так что ж пить? — говорил он, держа рюмку и морщась'); E33 = R35 (Yashvin's brandy/seltzer advice), E34 = R36."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.XVI",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "пятьсот рублей за десятину",
+   "en": "a hundred and fifty roubles the acre",
+   "note": "Figure changed (500 rub per desyatina -> 150 per acre); Garnett's own conversion, not in the Russian."
+  },
+  {
+   "chapter": "2.XVI",
+   "ru_par": 8,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "не больше тридцати сажен на десятину, а он дал мне по двести рублей",
+   "en": "twenty-five yards of fagots per acre ... seventy roubles the acre",
+   "note": "Quantity and price both altered (30 sazhen/200 rub per desyatina)."
+  },
+  {
+   "chapter": "2.XVI",
+   "ru_par": 9,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "Обидной, станет тридцать сажен.",
+   "en": "‘Timber, run to so many yards the acre.’",
+   "note": "The mocked country words (обидной = timber-quality wood, 'станет' ... сажен) are blurred; the specific 'thirty sazhen' is lost."
+  },
+  {
+   "chapter": "2.XVI",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "mistranslation",
+   "ru": "стоит пятьсот рублей чистыми деньгами, а он тебе дал двести в рассрочку",
+   "en": "a hundred and fifty roubles an acre paid down, while he’s giving you sixty by installments",
+   "note": "Figures changed (500/200 -> 150/60); the total of thirty thousand is kept."
+  },
+  {
+   "chapter": "2.XVII",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "отдают купцу в аренду за рубль десятину земли, которая стоит десять рублей",
+   "en": "a merchant will get three acres of land, worth ten roubles, as security for the loan of one rouble",
+   "note": "Lease of a desyatina worth ten roubles for one rouble is turned into a loan with land as security."
+  },
+  {
+   "chapter": "2.XVIII",
+   "ru_par": 5,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "порочная или не порочная",
+   "en": "lasting or passing",
+   "note": "'vicious or not vicious' is rendered as 'lasting or passing'; moral term lost."
+  },
+  {
+   "chapter": "2.XIX",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "вес его как раз равнялся положенным четырем пудам с половиною",
+   "en": "he had very quickly been brought down to the required light weight",
+   "note": "Exact weight (4.5 poods) omitted; sentence rephrased with an invented 'very quickly'."
+  },
+  {
+   "chapter": "2.XX",
+   "ru_par": 34,
+   "en_par": null,
+   "kind": "omission",
+   "ru": "— Так что ж пить? — говорил он, держа рюмку и морщась.",
+   "en": "",
+   "note": "Petritsky's line is left out entirely."
+  },
+  {
+   "chapter": "2.XXIII",
+   "ru_par": 21,
+   "en_par": 21,
+   "kind": "mistranslation",
+   "ru": "Я несчастлива? Нет, вот мое счастье…",
+   "en": "I unhappy? No, this is my unhappiness....",
+   "note": "'счастье' (happiness) rendered as 'unhappiness'; reverses Anna's point."
+  },
+  {
+   "chapter": "2.XXIV",
+   "ru_par": 5,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "в оранжевой с синим попоне",
+   "en": "in a blue forage horsecloth",
+   "note": "The orange colour of Gladiator's horsecloth is dropped."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.XVI",
+   "old": "с удивленим",
+   "new": "с удивлением",
+   "why": "typo, missing letter"
+  },
+  {
+   "chapter": "2.XX",
+   "old": "Петрипкий",
+   "new": "Петрицкий",
+   "why": "typo in name (п for ц)"
+  },
+  {
+   "chapter": "2.XXV",
+   "old": "и вместо им обоим",
+   "new": "и вместе им обоим",
+   "why": "typo: 'вместе им обоим' (to both together)"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read every machine group of all ten chapters (2.XVI-2.XXV) of group 5 in full, RU against EN, paragraph by paragraph. Also ran automated scans for doubled words, mixed Latin/Cyrillic words, digits in words, odd punctuation, and RU/EN words occurring once in the whole text, then checked the hits by hand. Alignment: all groups are sound except 2.XX group 33 (one RU paragraph with no English). Differences listed are the substantive ones I noticed; Garnett's unit conversions (versts/miles, arshins/feet) were treated as normal and not listed except where the figures themselves changed in the timber-sale talk (2.XVI). I may have missed small softenings in the long descriptive paragraphs (e.g. 2.XXI R14, 2.XXV R17). I found no clear English scan errors and left old dialect forms like 'времю' and 'оченно' (Ryabinin's speech) untouched."
+}

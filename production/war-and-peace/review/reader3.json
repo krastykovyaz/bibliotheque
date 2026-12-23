@@ -1,0 +1,48 @@
+{
+  "alignment_fixes": [
+    {"chapter": "1.1.VI", "replace_groups_from_index": 36, "replace_groups_to_index": 37,
+     "new_groups": [{"ru": [36, 37], "en": [36]}, {"ru": [38], "en": [37]}],
+     "why": "RU[37] 'Он энергически махнул рукой.' is the end of Andrew's speech and is translated at the end of EN[36] ('and he waved his arm'); EN[37] (Pierre took off his spectacles) matches RU[38] only."},
+    {"chapter": "1.1.VI", "replace_groups_from_index": 56, "replace_groups_to_index": 57,
+     "new_groups": [{"ru": [57], "en": [56]}, {"ru": [58, 59], "en": [57, 58]}],
+     "why": "RU[58] ('Хорошо бы было поехать к Курагину' + remembering the promise) is split in English: its first sentence is EN[57], its second begins EN[58], which also carries RU[59]."},
+    {"chapter": "1.1.VII", "replace_groups_from_index": 3, "replace_groups_to_index": 4,
+     "new_groups": [{"ru": [3, 4], "en": [3]}, {"ru": [5], "en": [4]}, {"ru": [6], "en": [5]}, {"ru": [7], "en": [6]}, {"ru": [8], "en": [7]}],
+     "why": "RU[5] (the footman announces Márya Lvóvna Karágina) belongs with EN[4], not with the count's speech; the machine groups also lump RU[6],[7],[8] against EN[4..7]. Paragraph-for-paragraph: RU5=EN4, RU6=EN5, RU7=EN6, RU8=EN7 (RU[4] 'Ну, ну, Митенька' is the end of EN[3])."}
+  ],
+  "differences": [
+    {"chapter": "1.1.VI", "ru_par": 109, "en_par": 107, "kind": "mistranslation",
+     "ru": "решительным и пьяным жестом ударяя по стулу",
+     "en": "banging the table with a determined and drunken gesture",
+     "note": "Russian: strikes a chair, not a table (minor; Maude's own wording)."}
+  ],
+  "ru_fixes": [
+    {"chapter": "1.1.VI", "old": "Ha-днях, у Апраксиных", "new": "На-днях, у Апраксиных", "why": "Latin H and a instead of Cyrillic Н and а"},
+    {"chapter": "1.1.VI", "old": "и y Анны Павловны меня", "new": "и у Анны Павловны меня", "why": "Latin y instead of Cyrillic у"},
+    {"chapter": "1.1.VI", "old": "сказала князь Андрей еще", "new": "сказал князь Андрей еще", "why": "wrong verb ending; the speaker is Prince Andrew"},
+    {"chapter": "1.1.VI", "old": "провести о тобою вечер", "new": "провести с тобою вечер", "why": "typo: 'о' for 'с'"},
+    {"chapter": "1.1.VI", "old": "С этого жизнью я ничего", "new": "С этою жизнью я ничего", "why": "typo: 'этого' for 'этою' (agreement with 'жизнью')"},
+    {"chapter": "1.1.VI", "old": "Пьер, улыбался, весело глядя", "new": "Пьер улыбался, весело глядя", "why": "stray comma between subject and verb"},
+    {"chapter": "1.1.VII", "old": "короткими поклонам говорил", "new": "короткими поклонами говорил", "why": "typo: instrumental plural 'поклонами'"},
+    {"chapter": "1.1.VIII", "old": "балуешь, El\u0456\u0435, ", "new": "балуешь, Elie, ", "why": "name Elie typed with Cyrillic і and е mixed into Latin letters"}
+  ],
+  "en_fixes": [],
+  "ru_source_decisions": [
+    {"chapter": "1.1.VII", "ru_par": 8, "decision": "ws", "note": "AZ has Cyrillic 'у' in 'il у a' (and straight quotes); WS 'il y a' is the correct French. No change."},
+    {"chapter": "1.1.VIII", "ru_par": 3, "decision": "ws", "note": "AZ has Cyrillic 'у' in 'il у a un temps'; WS 'il y a' is correct. The mixed-script 'Elie' is present in both sources and is fixed separately in ru_fixes."}
+  ],
+  "captions": {
+    "1.1.VI": {"en": "Marriage advice, then Dólokhov's wager", "ru": "Совет не жениться; пари Долохова"},
+    "1.1.VII": {"en": "Name day at the Rostóvs'", "ru": "Именины у Ростовых"},
+    "1.1.VIII": {"en": "Natásha bursts in with her doll", "ru": "Наташа вбегает с куклой"},
+    "1.1.IX": {"en": "Visitors discuss Nicholas and the children", "ru": "Разговор гостей о Николае и детях"},
+    "1.1.X": {"en": "Natásha and Borís in the conservatory", "ru": "Наташа и Борис в цветочной"}
+  },
+  "uncertain": [
+    "1.1.VII RU[26] 'троюродным дядей по матери' vs EN[25] 'my mother's second cousin': kinship term rendered loosely; left as Maude's choice.",
+    "1.1.IX RU[15] '— Да, сказала графиня' lacks the dash before 'сказала' (as in several editions); not changed.",
+    "1.1.IX EN[8] 'a government clerk.—I don't know how to hide' has an odd '.—' (period plus dash) where Russian has a semicolon-like pause; probably in Maude's printed text, not changed."
+  ],
+  "source_notes": "In 1.1.VI the two WS/AZ-independent Latin-for-Cyrillic slips ('Ha-днях', 'y Анны') are in the base text; no WS/AZ disagreement block exists for that chapter, so they were fixed as plain scan errors. The Russian division of 1.1.VII ends the visitors' talk mid-scene and 1.1.VIII picks up with silence; no cross-chapter paragraph misplacement was seen in my five chapters.",
+  "coverage": "All five chapters (1.1.VI-1.1.X) read in full, every group in both languages; differences and scan errors checked paragraph by paragraph, with a script check for Latin/Cyrillic mixing in the Russian."
+}

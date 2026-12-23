@@ -1,0 +1,694 @@
+{
+ "map": {
+  "0": [
+   0,
+   2
+  ],
+  "1": [
+   3,
+   6
+  ],
+  "2": [
+   7,
+   8
+  ],
+  "3": [
+   9,
+   12
+  ],
+  "4": [
+   13,
+   13
+  ],
+  "5": [
+   14,
+   15
+  ],
+  "6": [
+   16,
+   16
+  ],
+  "7": [
+   17,
+   17
+  ],
+  "8": [
+   18,
+   19
+  ],
+  "9": [
+   20,
+   20
+  ],
+  "10": null,
+  "11": [
+   21,
+   25
+  ],
+  "12": [
+   26,
+   26
+  ],
+  "13": [
+   27,
+   27
+  ],
+  "14": [
+   28,
+   35
+  ],
+  "15": null,
+  "16": [
+   37,
+   38
+  ],
+  "17": [
+   39,
+   44
+  ],
+  "18": [
+   45,
+   47
+  ],
+  "19": [
+   48,
+   50
+  ],
+  "20": [
+   51,
+   55
+  ],
+  "21": null,
+  "22": [
+   57,
+   62
+  ],
+  "23": [
+   63,
+   63
+  ],
+  "24": [
+   64,
+   64
+  ],
+  "25": [
+   65,
+   70
+  ],
+  "26": [
+   71,
+   72
+  ],
+  "27": [
+   73,
+   75
+  ],
+  "28": [
+   76,
+   76
+  ],
+  "29": [
+   77,
+   78
+  ],
+  "30": [
+   79,
+   79
+  ],
+  "31": [
+   80,
+   80
+  ],
+  "32": [
+   81,
+   84
+  ],
+  "33": [
+   85,
+   89
+  ],
+  "34": null,
+  "35": null,
+  "36": null,
+  "37": null,
+  "38": [
+   91,
+   91
+  ],
+  "39": [
+   92,
+   92
+  ],
+  "40": null,
+  "41": null,
+  "42": null,
+  "43": [
+   94,
+   94
+  ],
+  "44": null,
+  "45": null,
+  "46": null,
+  "47": null,
+  "48": null,
+  "49": null,
+  "50": null,
+  "51": [
+   97,
+   102
+  ],
+  "52": [
+   103,
+   105
+  ],
+  "53": [
+   106,
+   106
+  ],
+  "54": [
+   107,
+   108
+  ],
+  "55": [
+   109,
+   110
+  ],
+  "56": [
+   111,
+   112
+  ],
+  "57": [
+   113,
+   113
+  ],
+  "58": [
+   114,
+   115
+  ],
+  "59": [
+   116,
+   116
+  ],
+  "60": [
+   117,
+   118
+  ],
+  "61": [
+   119,
+   119
+  ],
+  "62": [
+   120,
+   120
+  ],
+  "63": [
+   121,
+   122
+  ],
+  "64": [
+   123,
+   124
+  ],
+  "65": [
+   125,
+   125
+  ],
+  "66": [
+   126,
+   130
+  ],
+  "67": [
+   131,
+   131
+  ],
+  "68": null,
+  "69": [
+   133,
+   133
+  ],
+  "70": [
+   134,
+   134
+  ],
+  "71": [
+   135,
+   137
+  ],
+  "72": [
+   138,
+   138
+  ],
+  "73": [
+   139,
+   139
+  ],
+  "74": [
+   140,
+   140
+  ],
+  "75": [
+   141,
+   145
+  ],
+  "76": [
+   146,
+   146
+  ],
+  "77": [
+   147,
+   147
+  ],
+  "78": [
+   148,
+   149
+  ],
+  "79": [
+   150,
+   150
+  ],
+  "80": [
+   151,
+   153
+  ],
+  "81": [
+   154,
+   155
+  ],
+  "82": [
+   156,
+   160
+  ],
+  "83": [
+   161,
+   163
+  ],
+  "84": [
+   164,
+   164
+  ],
+  "85": [
+   165,
+   166
+  ],
+  "86": [
+   167,
+   167
+  ],
+  "87": [
+   168,
+   170
+  ],
+  "88": [
+   171,
+   172
+  ],
+  "89": [
+   173,
+   175
+  ],
+  "90": [
+   176,
+   176
+  ],
+  "91": [
+   177,
+   177
+  ],
+  "92": [
+   178,
+   178
+  ],
+  "93": [
+   179,
+   179
+  ],
+  "94": [
+   180,
+   183
+  ],
+  "95": [
+   184,
+   187
+  ],
+  "96": [
+   188,
+   188
+  ],
+  "97": [
+   189,
+   191
+  ],
+  "98": [
+   192,
+   192
+  ],
+  "99": [
+   193,
+   193
+  ],
+  "100": [
+   194,
+   194
+  ],
+  "101": [
+   195,
+   197
+  ],
+  "102": [
+   198,
+   198
+  ],
+  "103": [
+   199,
+   199
+  ],
+  "104": [
+   200,
+   200
+  ]
+ },
+ "splits": [
+  {
+   "s": 36,
+   "ru": [
+    15,
+    16
+   ],
+   "at": "\"Run upstairs"
+  },
+  {
+   "s": 56,
+   "ru": [
+    20,
+    21
+   ],
+   "at": "I ran downstairs"
+  },
+  {
+   "s": 90,
+   "ru": [
+    34,
+    35
+   ],
+   "at": "All the gold"
+  },
+  {
+   "s": 90,
+   "ru": [
+    35,
+    36
+   ],
+   "at": "Thou canst never cover"
+  },
+  {
+   "s": 90,
+   "ru": [
+    36,
+    37
+   ],
+   "at": "Thy nakedness"
+  },
+  {
+   "s": 93,
+   "ru": [
+    40,
+    41
+   ],
+   "at": "Not for myself"
+  },
+  {
+   "s": 93,
+   "ru": [
+    41,
+    42
+   ],
+   "at": "I do it"
+  },
+  {
+   "s": 95,
+   "ru": [
+    44,
+    45
+   ],
+   "at": "Thou bane"
+  },
+  {
+   "s": 95,
+   "ru": [
+    45,
+    46
+   ],
+   "at": "But go"
+  },
+  {
+   "s": 95,
+   "ru": [
+    46,
+    47
+   ],
+   "at": "Thine is"
+  },
+  {
+   "s": 96,
+   "ru": [
+    48,
+    49
+   ],
+   "at": "Go through the forests"
+  },
+  {
+   "s": 96,
+   "ru": [
+    49,
+    50
+   ],
+   "at": "Go through the steppes"
+  },
+  {
+   "s": 132,
+   "ru": [
+    67,
+    68
+   ],
+   "at": "\"Where are"
+  }
+ ],
+ "fixes": [
+  {
+   "s": 39,
+   "old": "invasion of my turbulent uncles",
+   "new": "invasion of my turbulent uncle",
+   "why": "transl: one uncle"
+  },
+  {
+   "s": 79,
+   "old": "a low voice",
+   "new": "a deep voice",
+   "why": "transl: bass"
+  },
+  {
+   "s": 89,
+   "old": "robber-chief tainess",
+   "new": "robber-chieftainess",
+   "why": "ocr"
+  },
+  {
+   "s": 98,
+   "old": "in the sheds",
+   "new": "in the entry",
+   "why": "transl: passage of the house"
+  },
+  {
+   "s": 182,
+   "old": "him'?",
+   "new": "him?",
+   "why": "ocr"
+  },
+  {
+   "s": 185,
+   "old": "beast\"?",
+   "new": "beast?",
+   "why": "ocr"
+  },
+  {
+   "s": 186,
+   "old": "in the cellar",
+   "new": "in the shed",
+   "why": "transl: shed"
+  }
+ ],
+ "add": {
+  "10": "\"But I came to protect you...\""
+ },
+ "supplement": [],
+ "replace": [
+  {
+   "s": 15,
+   "text": "Here, take that!\"",
+   "why": "a gesture and jeer, not 'that's what it is'"
+  },
+  {
+   "s": 16,
+   "text": "And he thrust a fig — his thumb stuck between his fingers — under my uncle's nose; my uncle sprang back, offended.",
+   "why": "the coarse gesture was turned into a laugh"
+  },
+  {
+   "s": 25,
+   "text": "Now, Jaakov Vassilev, when your brother breaks in, strike him down, and let it be on my head!\"",
+   "why": "'kill him before my eyes' is wrong"
+  },
+  {
+   "s": 35,
+   "text": "Strike now — him or me, you can take your choice!\"",
+   "why": "strike, not kill me"
+  },
+  {
+   "s": 41,
+   "text": "On the right, about three houses away, Syenia Square opened out broadly, closed in by the yellow building of the convict companies and by the leaden-colored fire-tower, round whose look-out gallery the watchman circled like a dog on a chain.",
+   "why": "garbled"
+  },
+  {
+   "s": 42,
+   "text": "The whole square was cut up by gullies; at the bottom of one stood a greenish slime, and, more to the right, lay the stagnant Dinka Pond, into which, so grandmother used to tell the story, my uncles had thrown my father one winter, with the intention of drowning him.",
+   "why": "gullies and slime, not a thicket"
+  },
+  {
+   "s": 44,
+   "text": "If you looked straight ahead you saw roofs, like boats turned upside down on the green waves of the gardens.",
+   "why": "roofs of the houses, not of the church"
+  },
+  {
+   "s": 46,
+   "text": "They pressed close to one another, like beggars in the church porch, and, like me, they seemed to be waiting for some one, their windows staring suspiciously.",
+   "why": "windows staring, not half-closed"
+  },
+  {
+   "s": 52,
+   "text": "He had pulled his cap down on to his ears, which made them stick out.",
+   "why": "meaning"
+  },
+  {
+   "s": 55,
+   "text": "I ought to have run downstairs to say that he had come, but I could not tear myself away from the window, and I saw my uncle cross the road cautiously, as if he were afraid of soiling his gray boots with the dust.",
+   "why": "garbled"
+  },
+  {
+   "s": 56,
+   "text": "I heard the door of the wineshop creak, and its glass panels rattle as he opened it. I ran downstairs and knocked at grandfather's door.",
+   "why": "split to match the Russian paragraphs"
+  },
+  {
+   "s": 69,
+   "text": "I recognized it as belonging to the beggar cripple, Nikitoushka — a bearded ancient, with a live red coal of a socket where his right eye should be, and the left eye tightly closed.",
+   "why": "no glass eye"
+  },
+  {
+   "s": 90,
+   "text": "\"Thou canst never gather, O grasping slave, All the gold and silver the wide earth gave; Thou canst never cover, O greedy soul, Thy nakedness, though thou hadst the whole.\"",
+   "why": "verse says something else"
+  },
+  {
+   "s": 95,
+   "text": "\"Ah, Maroushka, thou of Tartar blood, Thou bane and sorrow of Christian men! But go, go thou upon thy way — Thine is the path and thine the tears!",
+   "why": "verse says something else"
+  },
+  {
+   "s": 96,
+   "text": "Only do not touch the Russian folk; Go through the forests and plunder the Mordva, Go through the steppes and drive the Kalmuck!...\"",
+   "why": "verse"
+  },
+  {
+   "s": 109,
+   "text": "\"O Lord! hadst Thou not good sense enough to spare for me and for my children?",
+   "why": "she asks for sense, not compassion"
+  },
+  {
+   "s": 139,
+   "text": "\"Missed!\" howled grandfather, and he laughed, or else he cried.",
+   "why": "he says the brick missed"
+  },
+  {
+   "s": 149,
+   "text": "I snatched the brick from the table and ran to the window with it, but grandmother seized me in time, and flinging me into a corner, hissed:",
+   "why": "she threw the boy, not the brick"
+  },
+  {
+   "s": 176,
+   "text": "\"Ah, Mother!\" howled grandfather in a terrible voice.",
+   "why": "he does not ask where she is"
+  },
+  {
+   "s": 187,
+   "text": "Well, he is a vicious one! Whom does he take after, I wonder?\"",
+   "why": "mistranslated"
+  }
+ ],
+ "differences": [
+  {
+   "par": 6,
+   "kind": "mistranslation",
+   "note": "fig gesture censored into a laugh"
+  },
+  {
+   "par": 10,
+   "kind": "omission",
+   "note": "'But I came to protect you' missing"
+  },
+  {
+   "par": 11,
+   "kind": "mistranslation",
+   "note": "'strike him, on my head' became 'kill him before my eyes'"
+  },
+  {
+   "par": 17,
+   "kind": "mistranslation",
+   "note": "Hay Square, convict companies, gullies and roofs garbled"
+  },
+  {
+   "par": 20,
+   "kind": "mistranslation",
+   "note": "uncle's cautious crossing garbled"
+  },
+  {
+   "par": 34,
+   "kind": "mistranslation",
+   "note": "spiritual verse freely rewritten (paragraphs 34-37)"
+  },
+  {
+   "par": 44,
+   "kind": "mistranslation",
+   "note": "verse condensed and rewritten (paragraphs 44-50)"
+  },
+  {
+   "par": 51,
+   "kind": "condensed",
+   "note": "Melyan the Cheremis becomes 'funny-looking bartender'"
+  },
+  {
+   "par": 55,
+   "kind": "mistranslation",
+   "note": "'good sense' became 'compassion'"
+  },
+  {
+   "par": 73,
+   "kind": "mistranslation",
+   "note": "'Missed!' became 'Why don't you aim straight?'"
+  },
+  {
+   "par": 78,
+   "kind": "mistranslation",
+   "note": "grandmother throws the boy, not the brick"
+  },
+  {
+   "par": 90,
+   "kind": "mistranslation",
+   "note": "grandfather's cry turned into a question"
+  },
+  {
+   "par": 95,
+   "kind": "mistranslation",
+   "note": "'whom does he take after' became an admission of guilt"
+  }
+ ],
+ "coverage": "Read every Russian paragraph and English sentence of the chapter and compared them paragraph by paragraph; page images were not consulted."
+}

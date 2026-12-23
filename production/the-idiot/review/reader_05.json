@@ -1,0 +1,777 @@
+{
+ "splits": [
+  {
+   "chapter": "2.II",
+   "sentence": 32,
+   "cut_before": "and the cook turned"
+  },
+  {
+   "chapter": "2.II",
+   "sentence": 38,
+   "cut_before": "“Pardon to show respect!... he-he!”"
+  },
+  {
+   "chapter": "2.II",
+   "sentence": 326,
+   "cut_before": "replied the clerk"
+  },
+  {
+   "chapter": "2.II",
+   "sentence": 373,
+   "cut_before": "remarked:"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "1.XV",
+   "ru_from": 5,
+   "ru_to": 6,
+   "spans": [
+    [
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25"
+    ],
+    [
+     "26",
+     "27",
+     "28",
+     "29",
+     "30"
+    ]
+   ],
+   "why": "[26] 'But Nastasia interrupted him' introduces her reply (RU 6)"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_from": 5,
+   "ru_to": 14,
+   "spans": [
+    [],
+    [
+     "14",
+     "15"
+    ],
+    [
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29"
+    ],
+    [
+     "30",
+     "31",
+     "32",
+     "33",
+     "34",
+     "35",
+     "36",
+     "37",
+     "38",
+     "39"
+    ],
+    [],
+    [
+     "40",
+     "41"
+    ],
+    [
+     "42",
+     "43",
+     "44"
+    ],
+    [
+     "45"
+    ],
+    [
+     "46"
+    ],
+    [
+     "47",
+     "48",
+     "49",
+     "50",
+     "51",
+     "52",
+     "53",
+     "54",
+     "55",
+     "56",
+     "57",
+     "58",
+     "59"
+    ]
+   ],
+   "why": "Martin merges the two Hurrahs (RU5/6 swapped); [38]-[39] end Nastasia's speech RU8 (Daria's RU9 line omitted); [45] belongs to RU12, [46] to RU13, [47]-[50] to RU14"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_from": 39,
+   "ru_to": 43,
+   "spans": [
+    [
+     "143",
+     "144",
+     "145"
+    ],
+    [],
+    [
+     "146",
+     "147",
+     "148",
+     "149",
+     "150",
+     "151",
+     "152",
+     "153",
+     "154",
+     "155",
+     "156",
+     "157",
+     "158",
+     "159"
+    ],
+    [
+     "160",
+     "161",
+     "162",
+     "163",
+     "164"
+    ],
+    []
+   ],
+   "why": "[146] 'I am very proud' answers/continues RU41 (RU40 'Неужели!' omitted); [162]-[164] are Rogojin's 'wine' cry (RU42), RU43 omitted"
+  },
+  {
+   "chapter": "2.I",
+   "ru_from": 0,
+   "ru_to": 13,
+   "spans": [
+    [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16"
+    ],
+    [
+     "17",
+     "18"
+    ],
+    [
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25"
+    ],
+    [
+     "26",
+     "27",
+     "28",
+     "29",
+     "30"
+    ],
+    [
+     "31",
+     "32",
+     "33",
+     "34",
+     "35",
+     "36"
+    ],
+    [
+     "37",
+     "38",
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44"
+    ],
+    [
+     "45",
+     "46",
+     "47",
+     "48"
+    ],
+    [
+     "49",
+     "50",
+     "51",
+     "52",
+     "53"
+    ],
+    [
+     "54",
+     "55",
+     "56"
+    ],
+    [
+     "57",
+     "58",
+     "59",
+     "60",
+     "61"
+    ],
+    [
+     "62",
+     "63",
+     "64",
+     "65",
+     "66"
+    ],
+    [
+     "67",
+     "68",
+     "69",
+     "70",
+     "71"
+    ],
+    [
+     "72",
+     "73",
+     "74",
+     "75",
+     "76",
+     "77",
+     "78",
+     "79",
+     "80",
+     "81"
+    ],
+    [
+     "82",
+     "83",
+     "84",
+     "85",
+     "86",
+     "87",
+     "88",
+     "89",
+     "90",
+     "91",
+     "92"
+    ]
+   ],
+   "why": "whole block shifted by one paragraph: RU0 had no English although [0]-[16] translate it; boundaries redrawn paragraph by paragraph"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 0,
+   "ru_to": 1,
+   "spans": [
+    [
+     "0",
+     "1",
+     "2"
+    ],
+    [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ]
+   ],
+   "why": "[2] 'In a couple of days...' ends RU0"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 4,
+   "ru_to": 7,
+   "spans": [
+    [
+     "19",
+     "20",
+     "21"
+    ],
+    [
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27"
+    ],
+    [
+     "28",
+     "29",
+     "30",
+     "31",
+     "32"
+    ],
+    [
+     "32b"
+    ]
+   ],
+   "why": "[21] is the cook's reply (RU4); [32] ends with the cook leaving (RU7)"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 10,
+   "ru_to": 11,
+   "spans": [
+    [
+     "36",
+     "37",
+     "38"
+    ],
+    [
+     "38b"
+    ]
+   ],
+   "why": "Lebedeff's 'Pardon to show respect... he-he' is RU11"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 25,
+   "ru_to": 26,
+   "spans": [
+    [
+     "70",
+     "71",
+     "72",
+     "73",
+     "74"
+    ],
+    [
+     "75",
+     "76"
+    ]
+   ],
+   "why": "[74] repeats 'God bless her' (end of RU25); RU26 starts at [75]"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 34,
+   "ru_to": 35,
+   "spans": [
+    [
+     "91",
+     "92",
+     "93",
+     "94",
+     "95"
+    ],
+    [
+     "96"
+    ]
+   ],
+   "why": "[96] is Lebedeff's interjection (RU35)"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 59,
+   "ru_to": 60,
+   "spans": [
+    [
+     "204",
+     "205",
+     "206",
+     "207",
+     "208",
+     "209",
+     "210",
+     "211",
+     "212",
+     "213",
+     "214",
+     "215"
+    ],
+    [
+     "216",
+     "217",
+     "218",
+     "219",
+     "220"
+    ]
+   ],
+   "why": "[216]-[217] start Lebedeff's reply (RU60)"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 79,
+   "ru_to": 80,
+   "spans": [
+    [
+     "264",
+     "265",
+     "266"
+    ],
+    [
+     "267",
+     "268",
+     "269",
+     "270",
+     "271"
+    ]
+   ],
+   "why": "[266] 'But come-let us go into the garden' is the end of RU79"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 103,
+   "ru_to": 105,
+   "spans": [
+    [
+     "324"
+    ],
+    [
+     "325",
+     "326"
+    ],
+    [
+     "326b"
+    ]
+   ],
+   "why": "'I am not drunk' is RU104; 'replied the clerk, preparing to listen' is RU105"
+  },
+  {
+   "chapter": "2.II",
+   "ru_from": 117,
+   "ru_to": 119,
+   "spans": [
+    [
+     "368",
+     "369",
+     "370",
+     "371",
+     "372"
+    ],
+    [
+     "373"
+    ],
+    [
+     "373b"
+    ]
+   ],
+   "why": "[372] ends RU117; [373] merges RU118 with RU119 'You are not interested?'"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.XV",
+   "ru_index": 5,
+   "kind": "mistranslated",
+   "ru": "Один лишь генерал Епанчин... обидеться",
+   "en": "General Epanchin alone determined to depart... as though he had condescended",
+   "note": "garbled: Russian says he cannot leave out of duty/rank-pride issues, Martin invents decision to depart and misreads the sentence"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 5,
+   "kind": "compressed",
+   "ru": "старичек-учитель... Афанасий Иванович... решился досидеть до конца",
+   "en": "The old professor did not in the least understand",
+   "note": "long analysis of each guest cut down; Gania's 'позорный столб' reduced to 'chained to a pillory'"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 12,
+   "kind": "compressed",
+   "ru": "слогом Марлинского... чистейшим западником",
+   "en": "(not rendered)",
+   "note": "Marlinsky's style, 'Westernizer' joke and rival-boxer details cut; text shortened"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 13,
+   "kind": "other",
+   "ru": "Киндерами и Бискупами",
+   "en": "(not rendered)",
+   "note": "names of the money-lenders Kinder and Biskup dropped"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 14,
+   "kind": "compressed",
+   "ru": "Один только Лебедев... свода законов",
+   "en": "Lebedeff... Civil Code",
+   "note": "shortened; minor details of their fear omitted"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 15,
+   "kind": "mistranslated",
+   "ru": "Биржевые Ведомости; вершка три... вершка четыре",
+   "en": "old newspaper; six or seven inches... eight or nine",
+   "note": "newspaper title lost; vershok sizes converted too large"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 28,
+   "kind": "omitted",
+   "ru": "Сам ребенок, а уж лезет в ростовщики!",
+   "en": "(not rendered)",
+   "note": "omits the 'child turned usurer' sentence"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 30,
+   "kind": "mistranslated",
+   "ru": "мой табельный день, мой высокосный день",
+   "en": "it's my birthday!",
+   "note": "'gala day / leap day' rendered as 'birthday'"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 32,
+   "kind": "compressed",
+   "ru": "А веришь, иль нет, я, года четыре тому назад",
+   "en": "I had some thoughts of marrying Totski, four years ago",
+   "note": "long monologue cut by about a third; 'Меня и Фердыщенко не возьмет' kept"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 2,
+   "kind": "omitted",
+   "ru": "Все опять разинули рты.",
+   "en": "(none)",
+   "note": "sentence omitted"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 5,
+   "kind": "other",
+   "ru": "Ай да последний в роде князь Мышкин! — завопил Фердыщенко",
+   "en": "Hurrah for the last of the Muishkins!",
+   "note": "Ferdishenko's cry merged with Lebedeff's 'Hurrah', speaker lost"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 9,
+   "kind": "omitted",
+   "ru": "Да и с богом, матушка, пора!",
+   "en": "(not rendered)",
+   "note": "Daria Alexeyevna's line omitted"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 11,
+   "kind": "omitted",
+   "ru": "а цыганок из таборов берут",
+   "en": "(not rendered)",
+   "note": "whispered remarks of the crowd about princes marrying gypsy girls cut"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 39,
+   "kind": "other",
+   "ru": "Это Содом, Содом!",
+   "en": "This is too horrible",
+   "note": "'Sodom' lost"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 40,
+   "kind": "omitted",
+   "ru": "Неужели! — простонал князь, ломая руки.",
+   "en": "(not rendered)",
+   "note": "prince's exclamation omitted"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 43,
+   "kind": "omitted",
+   "ru": "Припасай вина, я пить буду. А музыка будет?",
+   "en": "(not rendered)",
+   "note": "Nastasia's question about music omitted"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 2,
+   "kind": "mistranslated",
+   "ru": "канканерке в Шато-де-Флёр; сжег... на семьсот тысяч билетов лотерейного займа",
+   "en": "French ballet dancer; burned seventy thousand roubles",
+   "note": "cancan dancer at Château des Fleurs becomes ballet dancer; 700,000 in lottery bonds becomes 70,000 roubles"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 7,
+   "kind": "compressed",
+   "ru": "«старуха Белоконская»... от часу до двух",
+   "en": "(not rendered)",
+   "note": "details of the princess's letter and Varvara/Ptitsin knowing more are dropped"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 11,
+   "kind": "added",
+   "ru": "Варвара Ардалионовна, впрочем, все-таки навещала девиц",
+   "en": "Varia, however, informed the girls of what had happened",
+   "note": "Martin adds that Varia brought the news from Ptitsin; also 'confirmatory news from the princess' not in Russian"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 16,
+   "kind": "compressed",
+   "ru": "ценой тысячи на две; дом Тарасова",
+   "en": "(not rendered)",
+   "note": "debt amount and prison house name dropped; Ferdishenko's fate shortened"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 18,
+   "kind": "compressed",
+   "ru": "второй раз... чижиков",
+   "en": "One day... woman question",
+   "note": "two quarrels merged into one; the siskin quarrel omitted"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 42,
+   "kind": "mistranslated",
+   "ru": "место в двадцать пять рублей",
+   "en": "twenty-four roubles a month",
+   "note": "number changed"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 42,
+   "kind": "added",
+   "ru": "Я курса не кончил",
+   "en": "I am at the University",
+   "note": "'university' added"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 57,
+   "kind": "other",
+   "ru": "«ma cousine»",
+   "en": "'Ma chère cousine'",
+   "note": "French phrase altered"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 59,
+   "kind": "other",
+   "ru": "Encore un moment, monsieur le bourreau",
+   "en": "Wait a moment! wait a moment, monsieur!",
+   "note": "French exclamation not kept; 'Ты знаешь ли, что значит слово мизер?' also cut"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 78,
+   "kind": "other",
+   "ru": "в гостинице «Весы»",
+   "en": "the hotel close by",
+   "note": "hotel name lost"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 87,
+   "kind": "mistranslated",
+   "ru": "борзою сукой",
+   "en": "a bloodhound",
+   "note": "borzoi bitch rendered as bloodhound"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 113,
+   "kind": "mistranslated",
+   "ru": "конь бледный",
+   "en": "white horse",
+   "note": "'pale horse' of the Apocalypse becomes 'white'"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 125,
+   "kind": "compressed",
+   "ru": "и бонтонно, и музыкально",
+   "en": "good music",
+   "note": "list of virtues of Pavlovsk shortened"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.XV",
+   "ru_index": 5,
+   "old": "\"скрасить вечер",
+   "new": "скрасить вечер"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 7,
+   "old": "'в припадке",
+   "new": "в припадке"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_index": 47,
+   "old": "семьдесят тысяч отдали",
+   "new": "семьдесят пять тысяч отдали"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 8,
+   "old": "на Дарья Алексеевну",
+   "new": "на Дарью Алексеевну"
+  },
+  {
+   "chapter": "1.XVI",
+   "ru_index": 80,
+   "old": "егоза рукав",
+   "new": "его за рукав"
+  },
+  {
+   "chapter": "2.II",
+   "ru_index": 4,
+   "old": "ткнул пальцем",
+   "new": "ткнув пальцем"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.II",
+   "sentence": 255,
+   "old": "Oh I if only",
+   "new": "Oh! if only"
+  },
+  {
+   "chapter": "2.II",
+   "sentence": 324,
+   "old": "Lebedeff I want",
+   "new": "Lebedeff, I want"
+  }
+ ],
+ "summary": "Aligner was good in 1.XV and 1.XVI (small boundary shifts, Ferdishenko/Lebedeff Hurrahs swapped, a few omitted lines) but 2.I is shifted by one paragraph for most of the chapter and 2.II needs several sentence splits where Martin merges short dialogue paragraphs. Martin is fairly faithful in dialogue but compresses descriptive narration heavily (guest descriptions, Rogojin's gang, the Epanchin chronicle in 2.I) and drops a few names, French phrases and short replies; a few numbers/details are wrong (lottery bonds, 25 roubles, pale horse, borzoi)."
+}

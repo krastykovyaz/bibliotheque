@@ -1,0 +1,43 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "6.X",
+   "old": "Ей, охотники!",
+   "new": "Эй, охотники!",
+   "why": "interjection misscanned (Ей for Эй); lib.ru has 'эй'"
+  },
+  {
+   "chapter": "6.XXXII",
+   "old": "надо будеть ехать",
+   "new": "надо будет ехать",
+   "why": "typo 'будеть'; lib.ru has 'будет'"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "330 entries reviewed (full read of all; rare-word frequency filter plus manual pass). Approx (a)=2 (Ей->Эй in 6.X, будеть->будет in 6.XXXII), (b)=about 75 (lib.ru OCR: киши, одна, половой, участливом, попере, оши балась, прав и лами, зта, ооратилась, всь, обший, лицшм, на бывало, из сам, бытьестественней, commt/lage/cest-type French mangling, н а, etc.), (c)=about 253 (edition variants: Варенька/Васенька, подле/возле, чтоб/чтобы, ё/орthography, short forms, French accents, word order, small omissions/insertions). Undecided/left as legitimate Wikisource reading: 'длинны ногти' (6.VIII, plausible Tolstoy short form), 'Опухтин' vs 'апухтин' (6.XXX), 'пожалуйства', 'с спокойным' (6.XXIV). Entries 7, 153/155, 132, 138 (lib.ru lacks a French phrase) are wording variants.",
+ "variants": {
+  "kinds_count": {
+   "a": 2,
+   "b": 75,
+   "c": 253
+  },
+  "examples": [
+   "подле/возле",
+   "Сергея Ивановича разумели/разумелся (6.II)",
+   "чтоб/чтобы",
+   "презренье/презрение",
+   "свое именье/своего именья",
+   "необычное/необычайное",
+   "слезную/слезливую",
+   "съедят/поедят"
+  ],
+  "passages": [
+   "6.XIII: Wikisource has 'mais c'était délicieux' + 'похвалил Весловский съеденную им говядину', absent in lib.ru",
+   "6.XIV: Wikisource 'но Костя, ты веришь что я не виновата' differs from lib.ru 'ты не видишь разве, что не я виновата' (wording variant)",
+   "6.I: lib.ru 'я очень счастлива буду' vs Wikisource 'но я могу быть еще счастливее' (variant)",
+   "6.XXIV: lib.ru has 'мысль ... передуманную' (singular) vs Wikisource plural (variant)"
+  ]
+ }
+}

@@ -1,0 +1,191 @@
+[
+ {
+  "part": "7",
+  "paragraph": 1,
+  "name": "201_dream_juice",
+  "func": "dream_juice",
+  "people": false,
+  "desc": "Night dream of D-503, no people. Base: ancient_room() (green wall, orange curtain, red piano on the right, yellow lamp, yellow dress on its screen) darkened with a deep blue-violet night overlay (rect, opacity .35) so that green, orange and blue fight each other. In the centre, much enlarged (buddha(800, 700, 2.6) or bigger), the copper-gold Buddha with half-raised heavy eyelids; thick amber-orange juice pours from it in long glossy streams and drips onto the floor and the red piano; juice drops run down a tall mirror on the left wall and from the yellow dress (use yellow_dress). The rest of the room swims: wavy, slightly tilted shapes, floating drops (circles, orange/amber with white glints), glow(...) halos in orange. Mood: sticky, feverish, surreal, 'deathly-sweet horror'.",
+  "minutes": 3.5
+ },
+ {
+  "part": "7",
+  "paragraph": 8,
+  "name": "202_s4711_train",
+  "func": "s4711_train",
+  "people": true,
+  "desc": "S-4711 sits down beside D-503 on the underground train, gimlet eyes",
+  "minutes": 3.6
+ },
+ {
+  "part": "7",
+  "paragraph": 23,
+  "name": "203_lilies_avenue",
+  "func": "lilies_avenue",
+  "people": true,
+  "desc": "O-90 offers lilies of the valley on the avenue, D-503 snaps at her",
+  "minutes": 3.5
+ },
+ {
+  "part": "7",
+  "paragraph": 41,
+  "name": "204_problem_book",
+  "func": "problem_book",
+  "people": true,
+  "desc": "O-90 over the old problem-book in D's glass room, curtains open, evening",
+  "minutes": 1.2
+ },
+ {
+  "part": "8",
+  "paragraph": 1,
+  "name": "205_plapa_school",
+  "func": "plapa_school",
+  "people": true,
+  "desc": "school hall, boys, Plapa the robot teacher, boy howling about root of minus one",
+  "minutes": 1.4
+ },
+ {
+  "part": "8",
+  "paragraph": 3,
+  "name": "206_bureau_queue",
+  "func": "bureau_queue",
+  "people": true,
+  "desc": "D-503 frozen before the glass wall of the Bureau of Guardians; R-13 and O-90 behind him",
+  "minutes": 3.3
+ },
+ {
+  "part": "8",
+  "paragraph": 19,
+  "name": "207_r13_room",
+  "func": "r13_room",
+  "people": true,
+  "desc": "R-13's room in the sun, O-90 on his knees, D-503 warming up",
+  "minutes": 3.1
+ },
+ {
+  "part": "8",
+  "paragraph": 31,
+  "name": "208_r13_silence",
+  "func": "r13_silence",
+  "people": true,
+  "desc": "R-13 turns away and stares through the wall, awkward silence",
+  "minutes": 1.8
+ },
+ {
+  "part": "8",
+  "paragraph": 39,
+  "name": "209_curtained_houses",
+  "func": "curtained_houses",
+  "people": false,
+  "desc": "Looking up from the far side of the avenue at a bright sun-drenched glass apartment block (no people). Base: avenue('day') is too deep; instead draw your own: sky('day'), a tall glass house facade filling the right two-thirds of the picture seen slightly from below, a grid of glass cells on ~10 floors; most cells are transparent and sunlit, but here and there a cell has its grey-blue opaque curtain lowered (rect UNIF_L / UNIF_D colours with a soft white edge) -- about 12 curtained cells scattered; on the seventh floor one curtained cell is picked out by a faint gold glow(). Glass pavement (pavement()) and a lamp_post() or two in front, sun glints, a few long reflected light streaks. Mood: bright, orderly, rhythmic and slightly lonely. Afternoon, golden light.",
+  "minutes": 1.1
+ },
+ {
+  "part": "9",
+  "paragraph": 1,
+  "name": "210_cube_square",
+  "func": "cube_square_day",
+  "people": true,
+  "desc": "Cube Square, tribunes, condemned on the steps, Benefactor's huge hands",
+  "minutes": 3.9
+ },
+ {
+  "part": "9",
+  "paragraph": 12,
+  "name": "211_machine_ray",
+  "func": "machine_ray",
+  "people": true,
+  "desc": "R-13 pale, the Benefactor at the Machine, ray, haze, puddle of water",
+  "minutes": 4.0
+ },
+ {
+  "part": "10",
+  "paragraph": 1,
+  "name": "212_vestibule_letter",
+  "func": "vestibule_letter",
+  "people": true,
+  "desc": "controller U with fish-gill cheeks, inky smile, D-503 and the letter",
+  "minutes": 2.2
+ },
+ {
+  "part": "10",
+  "paragraph": 8,
+  "name": "213_white_night",
+  "func": "white_night",
+  "people": false,
+  "desc": "The white night of the city, no people. A thin, brittle, greenish glass shell: base glass_city(time='dusk') or night_city() recoloured with a pale green-white wash (a vgrad from #cfe9d8 at the top to #7fb8a0, and a rect overlay of #b8e8d0 at opacity .3), a very large pale elderly moon low in the sky that has a thin curved 'inky smile' (a dark curved path across it), from the horizon ghostly translucent domes of the Auditoriums rising in slow round smokes (ellipses with white opacity .25 and faint smoke curves). In the glass pavement foreground faint swirling crimson reflections, as if something spins and hums beneath. In the left foreground a glass door with golden numbers glow (use glass_door() with a small gold glow). Many windows with curtains lowered (grey-blue rectangles). Mood: eerie, anxious, brittle.",
+  "minutes": 2.2
+ },
+ {
+  "part": "10",
+  "paragraph": 13,
+  "name": "214_office_ticket",
+  "func": "office_ticket",
+  "people": true,
+  "desc": "I-330 writing at her table, D-503 holds out the pink ticket, X of her face; curtains",
+  "minutes": 3.4
+ },
+ {
+  "part": "10",
+  "paragraph": 29,
+  "name": "215_yellow_dress",
+  "func": "yellow_dress_scene",
+  "people": true,
+  "desc": "I-330 in saffron dress, green flask, smoke, ash on the pink ticket, D-503 stunned",
+  "minutes": 3.1
+ },
+ {
+  "part": "10",
+  "paragraph": 46,
+  "name": "216_kiss_chair",
+  "func": "kiss_chair",
+  "people": true,
+  "desc": "I-330 behind D-503's chair, her arm around his neck, tipping the glass; silhouette",
+  "minutes": 1.6
+ },
+ {
+  "part": "10",
+  "paragraph": 52,
+  "name": "217_crimson_glass",
+  "func": "crimson_glass",
+  "people": false,
+  "desc": "The vision of the glass shell over a crimson sea of fire, no people. View from above at an angle: a thin transparent glass floor/shell (pale blue-white translucent panels with white grid lines and glints, pavement() style) fills the upper half, with the faint outline of glass cubes on it; under it, filling the lower two thirds and glowing through, a seething crimson-orange sea of fire with swirling waves (many wavy paths in #e0301a, #ff7a20, #ffd060 and dark #7a0f10), and a few long cracks spreading across the glass from the centre (white lines with a dark edge) while shaggy dark-brown furry paw-like shapes (dark irregular blobs with claw lines, brown #3a2418) begin to push up through one crack. Mood: terrifying revelation, red-hot light. Use glow() generously.",
+  "minutes": 2.6
+ },
+ {
+  "part": "10",
+  "paragraph": 67,
+  "name": "218_badge_pavement",
+  "func": "badge_pavement",
+  "people": false,
+  "desc": "Night, an empty glass avenue after the curfew, no people. Base: avenue(time='dusk') darkened by a deep blue-green night overlay (rect #0c1a3a opacity .55) with lamp_post() lights glowing along both sides; the glass houses lit with some yellow windows. In the foreground bottom centre on the glass pavement lies a small round gold badge (BADGE colour, drawn as a circle with a tiny 'D-503' text is not needed -- just a gold disc with a darker ring) with a bright glint and a soft glow, large (radius ~28) so that it reads. In the distance, at the corner of the left house, a long thin curved shadow (a stooped S-shaped dark silhouette cast on the pavement and wall, no person visible) stretches toward the badge. Mood: tense, hushed, chase at 22.29.",
+  "minutes": 1.8
+ },
+ {
+  "part": "11",
+  "paragraph": 1,
+  "name": "219_mirror_morning",
+  "func": "mirror_morning",
+  "people": true,
+  "desc": "D-503 at the mirror sees a stranger with straight brows, misty evening",
+  "minutes": 2.9
+ },
+ {
+  "part": "11",
+  "paragraph": 7,
+  "name": "220_paradise_poem",
+  "func": "paradise_poem",
+  "people": true,
+  "desc": "R-13 reciting the paradise poem in D's room, spraying words, Adam and Eve",
+  "minutes": 3.6
+ },
+ {
+  "part": "11",
+  "paragraph": 20,
+  "name": "221_r13_leaves",
+  "func": "r13_leaves",
+  "people": true,
+  "desc": "R-13 leaves, book thrown on the table, D-503 alone in the armchair, evening mist",
+  "minutes": 3.7
+ }
+]

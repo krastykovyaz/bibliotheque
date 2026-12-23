@@ -1,0 +1,800 @@
+{
+ "boundaries": {
+  "1.VIII": {
+   "en": "1.V:0",
+   "note": "EN 1.V:0-1 both translate RU 1.VIII:0 (one long RU paragraph split in two)"
+  },
+  "1.IX": {
+   "en": "1.V:72",
+   "note": "EN 1.V:71 is a '* * *' separator; chapter starts at EN 1.V:72 ('They spoke in the village about the socialists...')"
+  },
+  "1.X": {
+   "en": "1.VI:0",
+   "note": "EN chapter VI starts here; RU 1.X:0 = EN 1.VI:0"
+  },
+  "1.XI": {
+   "en": "1.VII:0",
+   "note": "EN 1.VII:0-1 together translate RU 1.XI:0-1 ('Were you afraid, Fedya?' in 1.VII:1)"
+  },
+  "1.XII": {
+   "en": "1.VIII:0",
+   "note": "EN 1.VIII:0 translates RU 1.XII:0-1 together"
+  },
+  "1.XIII": {
+   "en": "1.VIII:117",
+   "note": "mid-chapter in EN; 'Pavel walked down and stood at the side of his mother' also contains RU 1.XIII:1; the paragraph before (115-116, crowd shouts) belongs to the end of RU 1.XII"
+  },
+  "1.XIV": {
+   "en": "1.IX:13",
+   "note": "mid-chapter in EN; EN 1.IX:13 ('Beyond the window, the dense, cold rain...') translates RU 1.XIV:0 (the 'slowly passed a day' beginning is only implied); EN 1.IX:12 translates the end of RU 1.XIII (50-52)"
+  }
+ },
+ "anchors": [
+  [
+   "1.VIII:39",
+   "1.V:41"
+  ],
+  [
+   "1.VIII:40",
+   "1.V:42"
+  ],
+  [
+   "1.VIII:41",
+   "1.V:43"
+  ],
+  [
+   "1.VIII:42",
+   "1.V:44"
+  ],
+  [
+   "1.VIII:43",
+   "1.V:45"
+  ],
+  [
+   "1.VIII:44",
+   "1.V:46"
+  ],
+  [
+   "1.VIII:45",
+   "1.V:47"
+  ],
+  [
+   "1.VIII:46",
+   "1.V:52"
+  ],
+  [
+   "1.VIII:48",
+   "1.V:53"
+  ],
+  [
+   "1.VIII:60",
+   "1.V:68"
+  ],
+  [
+   "1.VIII:61",
+   "1.V:69"
+  ],
+  [
+   "1.VIII:62",
+   "1.V:70"
+  ],
+  [
+   "1.IX:0",
+   "1.V:72"
+  ],
+  [
+   "1.IX:1",
+   "1.V:73"
+  ],
+  [
+   "1.IX:3",
+   "1.V:74"
+  ],
+  [
+   "1.IX:5",
+   "1.V:75"
+  ],
+  [
+   "1.IX:7",
+   "1.V:76"
+  ],
+  [
+   "1.IX:8",
+   "1.V:77"
+  ],
+  [
+   "1.IX:9",
+   "1.V:78"
+  ],
+  [
+   "1.IX:10",
+   "1.V:79"
+  ],
+  [
+   "1.IX:11",
+   "1.V:80"
+  ],
+  [
+   "1.IX:12",
+   "1.V:81"
+  ],
+  [
+   "1.IX:13",
+   "1.V:82"
+  ],
+  [
+   "1.IX:19",
+   "1.V:89"
+  ],
+  [
+   "1.IX:20",
+   "1.V:90"
+  ],
+  [
+   "1.IX:21",
+   "1.V:91"
+  ],
+  [
+   "1.IX:22",
+   "1.V:92"
+  ],
+  [
+   "1.IX:44",
+   "1.V:115"
+  ],
+  [
+   "1.X:33",
+   "1.VI:33"
+  ],
+  [
+   "1.X:34",
+   "1.VI:34"
+  ],
+  [
+   "1.X:53",
+   "1.VI:50"
+  ],
+  [
+   "1.X:54",
+   "1.VI:51"
+  ],
+  [
+   "1.X:55",
+   "1.VI:52"
+  ],
+  [
+   "1.X:58",
+   "1.VI:55"
+  ],
+  [
+   "1.X:59",
+   "1.VI:56"
+  ],
+  [
+   "1.X:60",
+   "1.VI:57"
+  ],
+  [
+   "1.X:61",
+   "1.VI:58"
+  ],
+  [
+   "1.X:62",
+   "1.VI:60"
+  ],
+  [
+   "1.X:63",
+   "1.VI:61"
+  ],
+  [
+   "1.X:67",
+   "1.VI:66"
+  ],
+  [
+   "1.X:68",
+   "1.VI:67"
+  ],
+  [
+   "1.X:70",
+   "1.VI:70"
+  ],
+  [
+   "1.X:71",
+   "1.VI:71"
+  ],
+  [
+   "1.X:72",
+   "1.VI:72"
+  ],
+  [
+   "1.X:73",
+   "1.VI:73"
+  ],
+  [
+   "1.X:77",
+   "1.VI:78"
+  ],
+  [
+   "1.X:80",
+   "1.VI:80"
+  ],
+  [
+   "1.X:83",
+   "1.VI:85"
+  ],
+  [
+   "1.X:84",
+   "1.VI:86"
+  ],
+  [
+   "1.X:89",
+   "1.VI:89"
+  ],
+  [
+   "1.X:90",
+   "1.VI:90"
+  ],
+  [
+   "1.X:91",
+   "1.VI:91"
+  ],
+  [
+   "1.X:92",
+   "1.VI:92"
+  ],
+  [
+   "1.X:93",
+   "1.VI:93"
+  ],
+  [
+   "1.X:94",
+   "1.VI:94"
+  ],
+  [
+   "1.X:97",
+   "1.VI:95"
+  ],
+  [
+   "1.X:98",
+   "1.VI:96"
+  ],
+  [
+   "1.X:99",
+   "1.VI:97"
+  ],
+  [
+   "1.X:100",
+   "1.VI:98"
+  ],
+  [
+   "1.X:101",
+   "1.VI:99"
+  ],
+  [
+   "1.X:102",
+   "1.VI:100"
+  ],
+  [
+   "1.X:103",
+   "1.VI:101"
+  ],
+  [
+   "1.X:104",
+   "1.VI:102"
+  ],
+  [
+   "1.X:105",
+   "1.VI:103"
+  ],
+  [
+   "1.X:106",
+   "1.VI:104"
+  ],
+  [
+   "1.X:107",
+   "1.VI:105"
+  ],
+  [
+   "1.XI:1",
+   "1.VII:1"
+  ],
+  [
+   "1.XI:10",
+   "1.VII:11"
+  ],
+  [
+   "1.XI:11",
+   "1.VII:12"
+  ],
+  [
+   "1.XI:20",
+   "1.VII:20"
+  ],
+  [
+   "1.XI:21",
+   "1.VII:21"
+  ],
+  [
+   "1.XI:23",
+   "1.VII:22"
+  ],
+  [
+   "1.XI:24",
+   "1.VII:23"
+  ],
+  [
+   "1.XI:25",
+   "1.VII:24"
+  ],
+  [
+   "1.XI:26",
+   "1.VII:25"
+  ],
+  [
+   "1.XI:34",
+   "1.VII:31"
+  ],
+  [
+   "1.XI:35",
+   "1.VII:32"
+  ],
+  [
+   "1.XI:36",
+   "1.VII:33"
+  ],
+  [
+   "1.XI:37",
+   "1.VII:34"
+  ],
+  [
+   "1.XI:38",
+   "1.VII:35"
+  ],
+  [
+   "1.XI:70",
+   "1.VII:61"
+  ],
+  [
+   "1.XI:78",
+   "1.VII:68"
+  ],
+  [
+   "1.XI:79",
+   "1.VII:69"
+  ],
+  [
+   "1.XI:80",
+   "1.VII:70"
+  ],
+  [
+   "1.XII:13",
+   "1.VIII:13"
+  ],
+  [
+   "1.XII:14",
+   "1.VIII:14"
+  ],
+  [
+   "1.XII:15",
+   "1.VIII:15"
+  ],
+  [
+   "1.XII:18",
+   "1.VIII:19"
+  ],
+  [
+   "1.XII:19",
+   "1.VIII:20"
+  ],
+  [
+   "1.XII:20",
+   "1.VIII:21"
+  ],
+  [
+   "1.XII:21",
+   "1.VIII:22"
+  ],
+  [
+   "1.XII:22",
+   "1.VIII:23"
+  ],
+  [
+   "1.XII:27",
+   "1.VIII:28"
+  ],
+  [
+   "1.XII:28",
+   "1.VIII:29"
+  ],
+  [
+   "1.XII:29",
+   "1.VIII:30"
+  ],
+  [
+   "1.XII:30",
+   "1.VIII:31"
+  ],
+  [
+   "1.XII:31",
+   "1.VIII:33"
+  ],
+  [
+   "1.XII:33",
+   "1.VIII:34"
+  ],
+  [
+   "1.XII:54",
+   "1.VIII:53"
+  ],
+  [
+   "1.XII:55",
+   "1.VIII:54"
+  ],
+  [
+   "1.XII:56",
+   "1.VIII:55"
+  ],
+  [
+   "1.XII:65",
+   "1.VIII:63"
+  ],
+  [
+   "1.XII:66",
+   "1.VIII:64"
+  ],
+  [
+   "1.XII:67",
+   "1.VIII:65"
+  ],
+  [
+   "1.XII:68",
+   "1.VIII:66"
+  ],
+  [
+   "1.XII:70",
+   "1.VIII:68"
+  ],
+  [
+   "1.XII:71",
+   "1.VIII:69"
+  ],
+  [
+   "1.XII:72",
+   "1.VIII:71"
+  ],
+  [
+   "1.XII:73",
+   "1.VIII:72"
+  ],
+  [
+   "1.XII:74",
+   "1.VIII:73"
+  ],
+  [
+   "1.XII:76",
+   "1.VIII:75"
+  ],
+  [
+   "1.XII:77",
+   "1.VIII:76"
+  ],
+  [
+   "1.XII:78",
+   "1.VIII:77"
+  ],
+  [
+   "1.XII:79",
+   "1.VIII:78"
+  ],
+  [
+   "1.XII:80",
+   "1.VIII:79"
+  ],
+  [
+   "1.XII:81",
+   "1.VIII:80"
+  ],
+  [
+   "1.XII:82",
+   "1.VIII:81"
+  ],
+  [
+   "1.XII:83",
+   "1.VIII:82"
+  ],
+  [
+   "1.XII:84",
+   "1.VIII:83"
+  ],
+  [
+   "1.XII:85",
+   "1.VIII:84"
+  ],
+  [
+   "1.XII:110",
+   "1.VIII:106"
+  ],
+  [
+   "1.XII:111",
+   "1.VIII:108"
+  ],
+  [
+   "1.XIII:3",
+   "1.VIII:119"
+  ],
+  [
+   "1.XIII:4",
+   "1.VIII:121"
+  ],
+  [
+   "1.XIII:5",
+   "1.VIII:122"
+  ],
+  [
+   "1.XIII:6",
+   "1.VIII:125"
+  ],
+  [
+   "1.XIII:7",
+   "1.VIII:126"
+  ],
+  [
+   "1.XIII:9",
+   "1.VIII:127"
+  ],
+  [
+   "1.XIII:10",
+   "1.VIII:128"
+  ],
+  [
+   "1.XIII:11",
+   "1.VIII:129"
+  ],
+  [
+   "1.XIII:14",
+   "1.VIII:130"
+  ],
+  [
+   "1.XIII:29",
+   "1.VIII:131"
+  ],
+  [
+   "1.XIII:46",
+   "1.IX:8"
+  ],
+  [
+   "1.XIII:47",
+   "1.IX:9"
+  ],
+  [
+   "1.XIII:48",
+   "1.IX:10"
+  ],
+  [
+   "1.XIV:0",
+   "1.IX:13"
+  ],
+  [
+   "1.XIV:1",
+   "1.IX:14"
+  ],
+  [
+   "1.XIV:2",
+   "1.IX:15"
+  ],
+  [
+   "1.XIV:3",
+   "1.IX:16"
+  ],
+  [
+   "1.XIV:4",
+   "1.IX:17"
+  ],
+  [
+   "1.XIV:5",
+   "1.IX:18"
+  ],
+  [
+   "1.XIV:6",
+   "1.IX:19"
+  ],
+  [
+   "1.XIV:7",
+   "1.IX:20"
+  ],
+  [
+   "1.XIV:8",
+   "1.IX:21"
+  ],
+  [
+   "1.XIV:16",
+   "1.IX:29"
+  ],
+  [
+   "1.XIV:17",
+   "1.IX:30"
+  ],
+  [
+   "1.XIV:18",
+   "1.IX:31"
+  ],
+  [
+   "1.XIV:19",
+   "1.IX:32"
+  ],
+  [
+   "1.XIV:20",
+   "1.IX:33"
+  ],
+  [
+   "1.XIV:21",
+   "1.IX:34"
+  ],
+  [
+   "1.XIV:22",
+   "1.IX:35"
+  ],
+  [
+   "1.XIV:51",
+   "1.IX:65"
+  ],
+  [
+   "1.XIV:52",
+   "1.IX:66"
+  ],
+  [
+   "1.XIV:53",
+   "1.IX:67"
+  ],
+  [
+   "1.XIV:66",
+   "1.X:0"
+  ]
+ ],
+ "differences": [
+  {
+   "kind": "en_adds",
+   "ru": "1.VIII:43-48",
+   "en": "1.V:48-51",
+   "note": "EN adds an extra exchange: Pavel quotes Alexey Ivanovich about living a complete life, 'That's not for us...', 'That's hard for a man!', 'What else can be done? Think!'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.VIII:48",
+   "en": "1.V:54",
+   "note": "EN adds 'I ask you, what else can we do?'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.VIII:26",
+   "en": "1.V:28",
+   "note": "EN adds a one-word answer 'Yes!'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.IX:0",
+   "en": "1.V:71",
+   "note": "'* * *' separator before the leaflets chapter"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.X:67",
+   "en": "1.VI:65",
+   "note": "EN adds a line by the Little Russian: 'In this business, mother, you've got to take your heart between your teeth' (RU has Rybin's 'Не горячись, мать' later, 1.X:72, which is also translated at 1.VI:72)"
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.X:108-110",
+   "en": "",
+   "note": "end of chapter X not translated: mother's question about torture ('А может, они пытают людей?') and Pavel's answer 'Они душу ломают...'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XI:24",
+   "en": "1.VII:23",
+   "note": "number differs: RU 'Девятнадцать' leaflets, EN 'twelve'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XIV:14",
+   "en": "1.IX:27",
+   "note": "number differs: RU 'Два месяца и одиннадцать дней', EN 'Five months and eleven days'"
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.XI:46-49",
+   "en": "1.VII:40",
+   "note": "four RU paragraphs (the mother intervenes, her thought, her speech about God) are merged into one EN paragraph"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XI:39",
+   "en": "1.VII:36",
+   "note": "EN says Pavel spoke about God, the Czar, the authorities (RU: about the authorities, the factory, and workers abroad)"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XI:70",
+   "en": "1.VII:61",
+   "note": "EN has a long extra passage (heart severed from mind, God makes things round, sharp angles are the work of men); RU 1.XI:70 is only 'Так! Значит — бог в сердце и в разуме, а не в церкви! Церковь — могила бога.'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XII:17",
+   "en": "1.VIII:18",
+   "note": "EN adds 'Yes,' said Pavel, smiling kindly"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XII:30",
+   "en": "1.VIII:32",
+   "note": "EN adds 'Pavel was seized and pushed forward, and the mother was left alone'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XII:62",
+   "en": "1.VIII:61",
+   "note": "EN adds the shout 'No, don't; it's not necessary!'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XII:110",
+   "en": "1.VIII:107",
+   "note": "EN adds the shout 'We ought to do it!'"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XII:117",
+   "en": "1.VIII:115-116",
+   "note": "EN adds crowd shouts about three rubles sixty kopecks a year to the mosquitoes ('All of us would have to give it!')"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XIII:3",
+   "en": "1.VIII:119-120",
+   "note": "EN expands: workmen praise Pavel's speech but doubt a strike (119), and a long passage of Pavel's disappointment and self-blame (120)"
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.XIII:13",
+   "en": "",
+   "note": "Rybin's last line 'Не поверят люди голому слову, страдать надо, в крови омыть слово...' is not translated (EN 1.VIII:123 instead has Pavel: 'It's time we lived and were guided by reason' - not in RU)"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XIII:13",
+   "en": "1.VIII:123",
+   "note": "EN adds Pavel's line 'It's time we lived and were guided by reason'"
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.XIII:15-28",
+   "en": "1.VIII:130",
+   "note": "the whole evening scene (Pavel's headache, 'Молод, слабосилен я', mother's comfort, 'Ты, мать, хороший человек') is omitted; EN 1.VIII:130 only has one sentence that Pavel felt ill at ease"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.XIII:48",
+   "en": "1.IX:10",
+   "note": "EN extends Rybin's reply with a long speech about the masters, nails in the hearts, and extracting the iron spikes"
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.XIV:66",
+   "en": "1.X:0",
+   "note": "the end of RU chapter XIV ('Разговор кончился тем...') is the first paragraph of EN chapter X"
+  }
+ ],
+ "source_errors": [
+  {
+   "key": "1.XII:22",
+   "old": "прибежал Федя Мазям",
+   "new": "прибежал Федя Мазин"
+  },
+  {
+   "key": "1.XII:74",
+   "old": "прошел мимо матеры",
+   "new": "прошел мимо матери"
+  }
+ ]
+}

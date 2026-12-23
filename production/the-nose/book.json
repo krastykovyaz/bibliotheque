@@ -1,0 +1,481 @@
+{
+ "slug": "the-nose",
+ "prefix": "The_Nose",
+ "lang": "en",
+ "title": "The Nose",
+ "author": "Nikolai Gogol",
+ "author_ru": "Николай Гоголь",
+ "year": 1836,
+ "title_original": "Нос",
+ "publication_note": "written between 1832 and 1836, first published in Pushkin's journal «Современник» (The Contemporary), 1836",
+ "source_note": "Russian text from ru.wikisource.org, checked against ilibrary.ru. The three parts are Gogol's; their titles belong to this edition.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III"
+ ],
+ "names": {
+  "I": "Something in the Bread",
+  "II": "The Major and His Nose",
+  "III": "Back in Its Place"
+ },
+ "art": {
+  "I": "02_nose_in_loaf",
+  "II": "09_nose_carriage",
+  "III": "31_nose_is_back"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 10,
+   "art": "03_wife_scolds",
+   "caption": "“Where have you been cutting off noses, you brute?”",
+   "caption_ru": "«Где это ты, зверь, отрезал нос?»"
+  },
+  {
+   "part": "I",
+   "after": 17,
+   "art": "05_on_the_bridge",
+   "caption": "Stealthily he flung away the rag with the nose in it.",
+   "caption_ru": "И швырнул потихоньку тряпку с носом."
+  },
+  {
+   "part": "II",
+   "after": 17,
+   "art": "11_talk_with_nose",
+   "caption": "“Why, you are my very own nose!”",
+   "caption_ru": "«Ведь вы мой собственный нос!»"
+  },
+  {
+   "part": "II",
+   "after": 59,
+   "art": "15c_poodle_treasurer",
+   "caption": "The poodle in question was a treasurer.",
+   "caption_ru": "Пудель-то этот был казначей."
+  },
+  {
+   "part": "II",
+   "after": 67,
+   "art": "16_flat_as_pancake",
+   "caption": "“Like a freshly baked pancake.”",
+   "caption_ru": "«Как будто бы только что выпеченный блин»."
+  },
+  {
+   "part": "II",
+   "after": 81,
+   "art": "19_ivan_ceiling",
+   "caption": "Ivan, lying on his back and spitting at the ceiling.",
+   "caption_ru": "Иван, лежа на спине, плевал в потолок."
+  },
+  {
+   "part": "II",
+   "after": 96,
+   "art": "23_stagecoach",
+   "caption": "“He was just getting into the stagecoach, meaning to leave for Riga.”",
+   "caption_ru": "«Он уже садился в дилижанс и хотел уехать в Ригу»."
+  },
+  {
+   "part": "II",
+   "after": 111,
+   "art": "25_will_not_stick",
+   "caption": "“Come! come on now! get on there, you fool!”",
+   "caption_ru": "«Ну! ну же! полезай, дурак!»"
+  },
+  {
+   "part": "II",
+   "after": 128,
+   "art": "29_crowd_junker",
+   "caption": "Outside Junker's there arose such a crowd and crush.",
+   "caption_ru": "Возле Юнкера такая сделалась толпа и давка."
+  },
+  {
+   "part": "III",
+   "after": 12,
+   "art": "32_barber_shaves",
+   "caption": "Without holding on by the smelling part of the body.",
+   "caption_ru": "Без придержки за нюхательную часть тела."
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_hot_bread"
+  },
+  {
+   "id": 10,
+   "art": "02_nose_in_loaf"
+  },
+  {
+   "id": 15,
+   "art": "03_wife_scolds"
+  },
+  {
+   "id": 26,
+   "art": "04_dropped_bundle"
+  },
+  {
+   "id": 34,
+   "art": "05_on_the_bridge"
+  },
+  {
+   "id": 45,
+   "art": "06_hand_mirror"
+  },
+  {
+   "id": 46,
+   "art": "07_major_nevsky"
+  },
+  {
+   "id": 54,
+   "art": "08_confectioners"
+  },
+  {
+   "id": 64,
+   "art": "09_nose_carriage"
+  },
+  {
+   "id": 68,
+   "art": "10_kazan_cathedral"
+  },
+  {
+   "id": 73,
+   "art": "11_talk_with_nose"
+  },
+  {
+   "id": 94,
+   "art": "12_young_lady"
+  },
+  {
+   "id": 96,
+   "art": "12b_nevsky_crowd"
+  },
+  {
+   "id": 97,
+   "art": "13_cab_chase"
+  },
+  {
+   "id": 121,
+   "art": "14_newspaper_office"
+  },
+  {
+   "id": 131,
+   "art": "15_queue_notices"
+  },
+  {
+   "id": 143,
+   "art": "15b_mr_nosov"
+  },
+  {
+   "id": 155,
+   "art": "15c_poodle_treasurer"
+  },
+  {
+   "id": 166,
+   "art": "16_flat_as_pancake"
+  },
+  {
+   "id": 180,
+   "art": "17_snuffbox"
+  },
+  {
+   "id": 188,
+   "art": "18_police_inspector"
+  },
+  {
+   "id": 193,
+   "art": "19_ivan_ceiling"
+  },
+  {
+   "id": 196,
+   "art": "20_armchair_lament"
+  },
+  {
+   "id": 202,
+   "art": "21_scheming"
+  },
+  {
+   "id": 204,
+   "art": "22_officer_returns"
+  },
+  {
+   "id": 214,
+   "art": "23_stagecoach"
+  },
+  {
+   "id": 218,
+   "art": "24_nose_in_paper"
+  },
+  {
+   "id": 230,
+   "art": "25_will_not_stick"
+  },
+  {
+   "id": 237,
+   "art": "26_doctor"
+  },
+  {
+   "id": 244,
+   "art": "26b_doctor_advice"
+  },
+  {
+   "id": 254,
+   "art": "27_letter"
+  },
+  {
+   "id": 259,
+   "art": "28_podtochina_reads"
+  },
+  {
+   "id": 268,
+   "art": "29_crowd_junker"
+  },
+  {
+   "id": 269,
+   "art": "30_tauride_garden"
+  },
+  {
+   "id": 271,
+   "art": "31_nose_is_back"
+  },
+  {
+   "id": 282,
+   "art": "32_barber_shaves"
+  },
+  {
+   "id": 296,
+   "art": "33_chocolate"
+  },
+  {
+   "id": 307,
+   "art": "34_author_wonders"
+  }
+ ],
+ "art_alt": {
+  "01_hot_bread": "A kitchen in the morning: the barber's wife takes hot loaves from the stove while her husband dozes in bed",
+  "02_nose_in_loaf": "The barber stares in astonishment at a loaf cut in two, with a neat little nose lying in it",
+  "03_wife_scolds": "The barber's wife, rolling pin raised, scolds her shrinking husband",
+  "05_on_the_bridge": "The barber drops a small bundle from a bridge over the Neva while a police officer watches from the far end",
+  "09_nose_carriage": "A nose in a gold-embroidered uniform and plumed hat steps from his carriage; behind him a major without a nose stares in horror",
+  "11_talk_with_nose": "Under the cathedral columns the noseless major humbly addresses the Nose, who frowns down at him",
+  "15c_poodle_treasurer": "A black poodle in spectacles sits beside a cash box and heaps of coins",
+  "16_flat_as_pancake": "A clerk with a magnifying glass inspects the perfectly smooth middle of the major's face",
+  "19_ivan_ceiling": "The servant lies on a leather sofa spitting at one spot on the ceiling as his master comes in",
+  "23_stagecoach": "A police officer in spectacles stops the Nose, travelling bag in hand, beside the stagecoach",
+  "25_will_not_stick": "The major before a mirror as his nose drops onto the table",
+  "29_crowd_junker": "A crowd on tiptoe before a shop window that holds only a jersey and a picture",
+  "30_tauride_garden": "The Nose takes a dignified stroll in a park while students and a lady with children look on",
+  "31_nose_is_back": "The major, his nose back on his face, dances barefoot in the morning sun",
+  "32_barber_shaves": "The barber, razor in hand, shaves the lathered major without daring to touch his nose",
+  "33_chocolate": "The major, nose and all, takes a grand pinch of snuff in front of two ladies on a sunny street"
+ },
+ "focus": {
+  "02_nose_in_loaf": [
+   [
+    0.56,
+    0.65
+   ],
+   [
+    0.4,
+    0.3
+   ],
+   [
+    0.74,
+    0.68
+   ],
+   [
+    0.36,
+    0.7
+   ]
+  ],
+  "09_nose_carriage": [
+   [
+    0.56,
+    0.55
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.85,
+    0.6
+   ],
+   [
+    0.56,
+    0.38
+   ]
+  ],
+  "15c_poodle_treasurer": [
+   [
+    0.63,
+    0.4
+   ],
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.9,
+    0.7
+   ]
+  ],
+  "16_flat_as_pancake": [
+   [
+    0.65,
+    0.55
+   ],
+   [
+    0.4,
+    0.45
+   ],
+   [
+    0.3,
+    0.55
+   ]
+  ]
+ },
+ "fx": {
+  "10_kazan_cathedral": "flicker",
+  "20_armchair_lament": "flicker",
+  "21_scheming": "flicker",
+  "22_officer_returns": "flicker",
+  "24_nose_in_paper": "flicker",
+  "27_letter": "flicker",
+  "34_author_wonders": "flicker"
+ },
+ "glossary": [
+  [
+   "Also Lets Blood",
+   "barbers of the time also bled patients and said so on their signs."
+  ],
+  [
+   "collegiate assessor",
+   "a civil servant of the eighth of the fourteen ranks; in the army it matched a major."
+  ],
+  [
+   "Caucasian assessor",
+   "one who got the rank by serving in the Caucasus, without the examination otherwise required."
+  ],
+  [
+   "state councillor",
+   "the fifth rank: three whole steps above Kovalyov."
+  ],
+  [
+   "executive officer",
+   "the official in charge of order and housekeeping in a government office."
+  ],
+  [
+   "boston",
+   "a card game."
+  ],
+  [
+   "red and blue notes",
+   "banknotes of ten and five roubles."
+  ],
+  [
+   "Board of Public Order",
+   "the city's police administration."
+  ],
+  [
+   "house serf",
+   "a bonded servant, who could be hired out, advertised or reported as a runaway."
+  ],
+  [
+   "Northern Bee",
+   "a popular Petersburg newspaper."
+  ],
+  [
+   "Berezinsky, rappee",
+   "a cheap Russian snuff and a fine French one."
+  ],
+  [
+   "eyebrow and eye",
+   "a Russian saying for a remark that hits home."
+  ],
+  [
+   "Nosov",
+   "nos is Russian for nose, so the clerk hears a surname."
+  ],
+  [
+   "out of joint",
+   "in the Russian, “to leave someone with a nose” means to refuse or to fool them."
+  ],
+  [
+   "magnetism",
+   "mesmerism, then in fashion."
+  ],
+  [
+   "dancing chairs",
+   "a real Petersburg rumour of the winter of 1833."
+  ],
+  [
+   "Junker's",
+   "a fashionable shop on Nevsky Prospect."
+  ],
+  [
+   "Khozrev-Mirza",
+   "a Persian prince who stayed in Petersburg in 1829."
+  ],
+  [
+   "trepak",
+   "a lively Russian dance."
+  ]
+ ],
+ "thumb_art": "09_nose_carriage",
+ "thumb_position": "90% 50%",
+ "thumb_sub": "A TALE<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#1f2c58",
+  "#4a3844"
+ ],
+ "summary": "One March morning a Petersburg barber finds a nose in his breakfast loaf, and Collegiate Assessor Kovalyov finds a smooth spot where his own used to be. Soon he meets it in the street, in a gold-embroidered uniform, outranking him.",
+ "site_description": "On the twenty-fifth of March an extraordinarily strange thing happened in Petersburg. The barber Ivan Yakovlevich cut open a hot loaf and found a nose in it. Across town Major Kovalyov woke to a perfectly smooth place in the middle of his face, and then saw his nose stepping out of a carriage, dressed as a state councillor and far too important to talk to him. The police, the newspaper office and the doctor are no help at all. Gogol's wonderfully deadpan comedy of 1836, complete, in a new English translation with original illustrations.",
+ "tags": [
+  "Gogol",
+  "Nikolai Gogol",
+  "The Nose",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook",
+  "Petersburg Tales"
+ ],
+ "hashtags": "#Gogol #audiobook #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "Нос",
+  "author": "Николай Гоголь",
+  "names": {
+   "I": "Находка в хлебе",
+   "II": "Майор и его нос",
+   "III": "На своем месте"
+  },
+  "note": "Повесть, напечатанная в 1836 году в «Современнике». Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с ru.wikisource.org, сверен с ilibrary.ru. Деление на три части принадлежит Гоголю; названия частей даны в этом издании.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Марта 25 числа в Петербурге случилось необыкновенно странное происшествие. Цирюльник Иван Яковлевич разрезал горячий хлеб и нашел в нем нос. А коллежский асессор Ковалев, проснувшись, увидел на месте своего носа совершенно гладкое место, а потом встретил собственный нос на улице: в шитом золотом мундире, в чине статского советника. Ни полиция, ни газетная экспедиция, ни доктор помочь не могут. Самая невозмутимо смешная из петербургских повестей Гоголя, полный текст.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Гоголь #аудиокнига #русскаяклассика #нос #общественноедостояние",
+  "tags": [
+   "Гоголь",
+   "Николай Гоголь",
+   "Нос",
+   "повесть Нос",
+   "майор Ковалев",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "Петербургские повести",
+   "слушать книгу"
+  ]
+ }
+}

@@ -1,0 +1,996 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.XXVIII",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      12,
+      13
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      14,
+      15,
+      16
+     ],
+     "en": [
+      13,
+      14
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      17,
+      18
+     ]
+    },
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      19
+     ]
+    }
+   ],
+   "why": "Aligner left R3 (portrait of the mother) without English and then shifted every later group by one or two EN paragraphs: E3-E4 translate R3, E5=R4, E6=R5-6, E7=R7, E8=R8 ... E13-14=R14-16, E19=R20."
+  },
+  {
+   "chapter": "1.XXXI",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      12,
+      13
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      14,
+      15
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "E8 already contains Maslova's 'Penal servitude' (R13), so R13 belongs with R12."
+  },
+  {
+   "chapter": "1.XXXI",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 14,
+   "new_groups": [
+    {
+     "ru": [
+      22,
+      23
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      17
+     ]
+    }
+   ],
+   "why": "E15 = R22-23, E16 = R24, E17 = R25."
+  },
+  {
+   "chapter": "1.XXXII",
+   "replace_groups_from_index": 17,
+   "replace_groups_to_index": 18,
+   "new_groups": [
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      20
+     ]
+    }
+   ],
+   "why": "E19 ('No one's speaking to you') translates R21, E20 translates R22; E18 only R20."
+  },
+  {
+   "chapter": "1.XXXII",
+   "replace_groups_from_index": 39,
+   "replace_groups_to_index": 39,
+   "new_groups": [
+    {
+     "ru": [
+      46
+     ],
+     "en": [
+      41
+     ]
+    },
+    {
+     "ru": [
+      47
+     ],
+     "en": [
+      42
+     ]
+    },
+    {
+     "ru": [
+      48
+     ],
+     "en": [
+      43
+     ]
+    },
+    {
+     "ru": [
+      49
+     ],
+     "en": [
+      44
+     ]
+    }
+   ],
+   "why": "Four 1:1 pairs."
+  },
+  {
+   "chapter": "1.XXXIII",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      8
+     ]
+    }
+   ],
+   "why": "E5=R3, E6-E7=R4-R5, E8=R6."
+  },
+  {
+   "chapter": "1.XXXIII",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      23
+     ]
+    }
+   ],
+   "why": "Aligner shifted the dialogue by one: E19=R20-21, E20=R22, E21=R23, E22=R24, E23=R25."
+  },
+  {
+   "chapter": "1.XXXIII",
+   "replace_groups_from_index": 23,
+   "replace_groups_to_index": 23,
+   "new_groups": [
+    {
+     "ru": [
+      31
+     ],
+     "en": [
+      29,
+      30
+     ]
+    },
+    {
+     "ru": [
+      32,
+      33,
+      34
+     ],
+     "en": [
+      31
+     ]
+    }
+   ],
+   "why": "E29-30 are R31; E31 holds R32-R34."
+  },
+  {
+   "chapter": "1.XXXIV",
+   "replace_groups_from_index": 5,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      16,
+      17
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      21,
+      22
+     ],
+     "en": [
+      11
+     ]
+    }
+   ],
+   "why": "E7=R15, E8=R16-17, E9=R18, E10=R19-20, E11=R21-22."
+  },
+  {
+   "chapter": "1.XXXV",
+   "replace_groups_from_index": 12,
+   "replace_groups_to_index": 14,
+   "new_groups": [
+    {
+     "ru": [
+      12,
+      13,
+      14
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      16
+     ]
+    }
+   ],
+   "why": "Maude has no counterpart of R12-R13 as separate lines: E13 ('Because I betrayed her') renders R14; E14=R15, E15=R16, E16=R17."
+  },
+  {
+   "chapter": "1.XXXVI",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      2
+     ]
+    }
+   ],
+   "why": "E1 is the short rendering of R1; E2 = R2-R3."
+  },
+  {
+   "chapter": "1.XXXVII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1,
+      2
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    }
+   ],
+   "why": "E1 already contains the R2 content (Katusha's pregnancy); E2 = R3."
+  },
+  {
+   "chapter": "1.XXXVIII",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11
+     ],
+     "en": [
+      10
+     ]
+    }
+   ],
+   "why": "E7-E9 are all R9; E10 holds R10 and R11."
+  },
+  {
+   "chapter": "1.XXXIX",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2,
+      3
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      4
+     ]
+    }
+   ],
+   "why": "E2-E3 are R2; E4 holds R3-R4."
+  },
+  {
+   "chapter": "1.XXXIX",
+   "replace_groups_from_index": 5,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "E7 holds R8 and the start of R9, E8 its end; E9=R10."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.XXVII",
+   "ru_par": 21,
+   "en_par": 15,
+   "kind": "mistranslation",
+   "ru": "учении Дарвина",
+   "en": "teaching of Lombroso",
+   "note": "Name differs (Darwin vs Lombroso); probably an edition difference, but the two texts disagree."
+  },
+  {
+   "chapter": "1.XXVII",
+   "ru_par": 25,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "новую вещь Шумана",
+   "en": "a new piece by Grieg",
+   "note": "Composer differs (Schumann vs Grieg)."
+  },
+  {
+   "chapter": "1.XXVIII",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "за пять тысяч рублей",
+   "en": "for 800 roubles",
+   "note": "Price differs (5000 vs 800)."
+  },
+  {
+   "chapter": "1.XXVIII",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "softened",
+   "ru": "Художник... с особенным стараньем выписал грудь, промежуток между двумя грудями и ослепительные по красоте плечи и шею. Это было уже совсем стыдно и гадко.",
+   "en": "",
+   "note": "The description of the painted bosom and the cleavage is omitted entirely."
+  },
+  {
+   "chapter": "1.XXVIII",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "omission",
+   "ru": "наполнявшая мучительно тяжелым запахом... не только всю комнату, но и весь дом. Ему казалось, что он и теперь слышал этот запах.",
+   "en": "lay this same woman, dried up to a mummy",
+   "note": "The smell of the dying mother and the sentence about hearing it again are omitted; also 'сильную белую руку'."
+  },
+  {
+   "chapter": "1.XXVIII",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "addition",
+   "ru": "",
+   "en": "His soul needed cleansing as a watch does.",
+   "note": "Sentence not in the Russian."
+  },
+  {
+   "chapter": "1.XXIX",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "softened",
+   "ru": "Небось не отвертелась, шлюха подлая.",
+   "en": "",
+   "note": "The abuse 'шлюха подлая' is dropped."
+  },
+  {
+   "chapter": "1.XXIX",
+   "ru_par": 1,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "Ей хотелось теперь только одного: покурить.",
+   "en": "She wanted only two things now—tobacco and strong drink.",
+   "note": "Drink is added; Russian names only smoking (R1)."
+  },
+  {
+   "chapter": "1.XXIX",
+   "ru_par": 12,
+   "en_par": 8,
+   "kind": "addition",
+   "ru": "все мысли ее сосредоточились на этом желании покурить",
+   "en": "all her thoughts centred on the one desire to smoke and drink. She longed for spirits so that she tasted them",
+   "note": "Drink/spirits passage added."
+  },
+  {
+   "chapter": "1.XXIX",
+   "ru_par": 12,
+   "en_par": 8,
+   "kind": "omission",
+   "ru": "Несколько и молодых и старых людей заходили и после суда взглянуть на нее, что-то шепча друг другу.",
+   "en": "",
+   "note": "Last two sentences of R12 omitted."
+  },
+  {
+   "chapter": "1.XXIX",
+   "ru_par": 13,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "передала им двадцать копеек",
+   "en": "she gave them 50 copecks",
+   "note": "Sum differs (20 vs 50 copecks)."
+  },
+  {
+   "chapter": "1.XXIX",
+   "ru_par": 16,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "некоторые с измененными похотью лицами подходили к ней",
+   "en": "some came up to her and brushed her",
+   "note": "'Faces altered by lust' dropped."
+  },
+  {
+   "chapter": "1.XXX",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "девять аршин длины и семь ширины ... За дверью налево",
+   "en": "21 feet long and 10 feet broad ... By the door to the right",
+   "note": "Dimensions do not match (9x7 arshins = 21x16 ft) and left/right is reversed."
+  },
+  {
+   "chapter": "1.XXX",
+   "ru_par": 3,
+   "en_par": 2,
+   "kind": "softened",
+   "ru": "громко кричала в окно хриплым голосом неприличные слова",
+   "en": "She shouted something in a loud, raucous voice",
+   "note": "The obscenity is not stated."
+  },
+  {
+   "chapter": "1.XXX",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "addition",
+   "ru": "",
+   "en": "because her husband would give her no peace",
+   "note": "Motive for the poisoning not in the Russian."
+  },
+  {
+   "chapter": "1.XXX",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "держала в больших рабочих руках иголку по-крестьянски... с волосатой бородавкой на щеке",
+   "en": "",
+   "note": "Small physical details omitted."
+  },
+  {
+   "chapter": "1.XXXII",
+   "ru_par": 5,
+   "en_par": 3,
+   "kind": "omission",
+   "ru": "передразнивая прокурора",
+   "en": "",
+   "note": "Her mimicking of the prosecutor is omitted; 'i.e., how all the men had followed her' is added gloss."
+  },
+  {
+   "chapter": "1.XXXII",
+   "ru_par": 47,
+   "en_par": 42,
+   "kind": "omission",
+   "ru": "Хотела она утешиться, вспомнив свою первую любовь к фабричному, Федьке Молодёнкову... мазнул ее купоросом по самому чувствительному месту",
+   "en": "",
+   "note": "The story of her first lover and the vitriol is cut out."
+  },
+  {
+   "chapter": "1.XXXIII",
+   "ru_par": 5,
+   "en_par": 7,
+   "kind": "addition",
+   "ru": "",
+   "en": "Concerning money matters he resolved this morning to arrange them in accord with his conviction, that the holding of landed property was unlawful... not deceiving himself or others.",
+   "note": "Sentences with no counterpart in the Russian text (R5-R6)."
+  },
+  {
+   "chapter": "1.XXXIII",
+   "ru_par": 20,
+   "en_par": 19,
+   "kind": "softened",
+   "ru": "в старых глазах ее зажглись игривые огоньки. Она знала историю с Катюшей.",
+   "en": "",
+   "note": "Agraphena's knowing, playful look and her knowledge of the Katusha affair are omitted."
+  },
+  {
+   "chapter": "1.XXXIII",
+   "ru_par": 23,
+   "en_par": 21,
+   "kind": "omission",
+   "ru": "сдерживая улыбку",
+   "en": "",
+   "note": "Her suppressed smile omitted."
+  },
+  {
+   "chapter": "1.XXXIV",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "зависит от прокурора ... Прокурора теперь и нет еще",
+   "en": "depended on the president ... The president is not even here",
+   "note": "Prosecutor rendered as president (twice)."
+  },
+  {
+   "chapter": "1.XXXIV",
+   "ru_par": 9,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "У меня и грыжа и ревматизмы.",
+   "en": "I have been suffering from rheumatism for the last seven years.",
+   "note": "Hernia omitted; 'seven years' added."
+  },
+  {
+   "chapter": "1.XXXIV",
+   "ru_par": 8,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "очевидно желчный человек",
+   "en": "evidently a rich old man",
+   "note": "'Bilious, ill-tempered' becomes 'rich'."
+  },
+  {
+   "chapter": "1.XXXIV",
+   "ru_par": 16,
+   "en_par": 8,
+   "kind": "omission",
+   "ru": "и все мы, все те, которые, зная меня таким, каков я есмь, не только не презирали, но уважали меня?",
+   "en": "We are not dangerous.",
+   "note": "Clause about those who respected him knowing what he is omitted."
+  },
+  {
+   "chapter": "1.XXXIV",
+   "ru_par": 22,
+   "en_par": 11,
+   "kind": "addition",
+   "ru": "хотим поправить дело тем, что будем казнить этого мальчика",
+   "en": "dressed in good clothes and fine uniforms, in a splendid apartment, to mock this unfortunate brother of ours whom we ourselves have ruined",
+   "note": "Rhetorical expansion that is not in the Russian."
+  },
+  {
+   "chapter": "1.XXXV",
+   "ru_par": 12,
+   "en_par": 13,
+   "kind": "omission",
+   "ru": "Для того, что она невинна и приговорена к каторге. Виновник же всего я ... — Каким же это образом?",
+   "en": "",
+   "note": "R12-R13 have no English; E13 renders R14 only."
+  },
+  {
+   "chapter": "1.XXXV",
+   "ru_par": 16,
+   "en_par": 15,
+   "kind": "addition",
+   "ru": "",
+   "en": "whether I succeed or not in getting the sentence changed ... and at the same time pleased to see the effect he produced on the Procureur",
+   "note": "Phrases not in the Russian (R16 only says tears came to his eyes)."
+  },
+  {
+   "chapter": "1.XXXVI",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "Прокурор забыл, что месяцев шесть тому назад жандармами... возбуждено раздутое до последней степени политическое дело, и все места ... были захвачены студентами, врачами, рабочими, курсистками и фельдшерицами.",
+   "en": "Yes, Katerina Maslova was there.",
+   "note": "The political-case explanation is cut: possible censorship."
+  },
+  {
+   "chapter": "1.XXXVII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "Вспоминала она о драке с рыжей и жалела ее; вспоминала о булочнике, выславшем ей лишний калач.",
+   "en": "",
+   "note": "Two memories omitted; 'now was bald' and 'Katusha then knew her condition' are added."
+  },
+  {
+   "chapter": "1.XXXVII",
+   "ru_par": 13,
+   "en_par": 11,
+   "kind": "softened",
+   "ru": "полюбилась с мужчиной",
+   "en": "or, better still, drink",
+   "note": "Sexual 'have a lover' replaced by 'drink'."
+  },
+  {
+   "chapter": "1.XXXVII",
+   "ru_par": 12,
+   "en_par": 10,
+   "kind": "softened",
+   "ru": "бросил ее, насладившись ею и надругавшись над ее чувствами",
+   "en": "had thrown her away; had abused her love",
+   "note": "'Насладившись ею' (having enjoyed her) is dropped."
+  },
+  {
+   "chapter": "1.XXXVIII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "«Каторжная», — с ужасом подумала Маслова",
+   "en": "Oh, dear! life again",
+   "note": "The thought 'convict' is rendered 'life again'."
+  },
+  {
+   "chapter": "1.XXXVIII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "Бунтовщица развешивала ... тряпки",
+   "en": "The watchman's wife was hanging up the rags",
+   "note": "The woman (the rioter) is misidentified."
+  },
+  {
+   "chapter": "1.XXXVIII",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "Опять ругательства, крики, жалобы…",
+   "en": "",
+   "note": "Last sentence omitted."
+  },
+  {
+   "chapter": "1.XXXIX",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "причем объявил, что тот, кто не поверит, погибнет",
+   "en": "and the priest added that if any one did not believe this he would perish",
+   "note": "In Mark it is Christ who says this; Maude attributes it to the priest."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.XXVII",
+   "old": "щелком и бархатом",
+   "new": "шелком и бархатом",
+   "why": "typo, шелк"
+  },
+  {
+   "chapter": "1.XXXII",
+   "old": "довила зубами",
+   "new": "ловила зубами",
+   "why": "typo (E: trying to catch with her teeth)"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.XXXI",
+   "old": "said Norableva",
+   "new": "said Korableva",
+   "why": "name misspelt"
+  },
+  {
+   "chapter": "1.XXXI",
+   "old": "Norableva says",
+   "new": "Korableva says",
+   "why": "name misspelt"
+  },
+  {
+   "chapter": "1.XXXI",
+   "old": "because see did not approve",
+   "new": "because she did not approve",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.XXXI",
+   "old": "meaning less obscene",
+   "new": "meaningless obscene",
+   "why": "word split"
+  },
+  {
+   "chapter": "1.XXXII",
+   "old": "asked Khoroshevka",
+   "new": "asked Khoroshavka",
+   "why": "name inconsistent"
+  },
+  {
+   "chapter": "1.XXXIII",
+   "old": "to-morrow he taken to Siberia",
+   "new": "to-morrow be taken to Siberia",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.XXXIV",
+   "old": "in variably ejected",
+   "new": "invariably ejected",
+   "why": "word split"
+  },
+  {
+   "chapter": "1.XXXVI",
+   "old": "strike his car",
+   "new": "strike his ear",
+   "why": "typo"
+  }
+ ],
+ "coverage": "Read every machine group of all 13 chapters, RU against EN, in full. Checked lib.ru diff candidates for these chapters; only two plain typos in our RU found. EN scanned by reading and a dictionary pass. Limits: Maude's minor wording differences and small free renderings not listed; prayer text of 1.XXXIX R9 not compared word by word."
+}

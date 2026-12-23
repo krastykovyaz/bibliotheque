@@ -1,0 +1,9 @@
+# Pictures for «История одного города» (Saltykov-Shchedrin), reading edition
+
+Folder: this one. Flat-colour vector scenes, 1600x900, SVG written by Python with artlib.py (read it first; props.py has more props). Satirical, warm and slightly grotesque, like a good illustrated satire; a Russian provincial town of the late 18th - early 19th century (wooden houses, bell tower, sentry boxes, uniforms with epaulettes, tricorns, kaftans, sarafans). No text, letters or captions inside the pictures. Nothing gory: flogging, deaths and the headless governor are shown tactfully (a shut door, an empty uniform, a box on a desk).
+The source is source_clean.json / translation_en.json; tr/NN.en.txt has numbered paragraphs "[n] ..." (NN = 01..15 = parts I..XV).
+
+Deliver:
+1. make_art_<yourletter>.py, which writes art/<name>.svg for your pictures (name = the given names) and art_meta_<yourletter>.json: a list of {"name", "part": "V", "para": n, "figure": true/false, "alt": "one plain English sentence, max 170 chars", "caption": "max 6 words", "caption_ru": "..."}. For the part-opening pictures figure=false, para=1. For figures, figure=true and para = the number n in tr/NN.en.txt of the paragraph AFTER which the picture goes (the moment it shows). Start the script with sys.dont_write_bytecode = True and set artlib._ids[0] = 0 before each picture; wrap bodies with artlib.svg(body).
+2. Render: ../pipeline/.venv/bin/python render.py (renders every changed art/*.svg to art/png; others draw at the same time, so an error on someone else's file is not yours; you may instead copy its Chrome call for your own files). LOOK at every PNG of yours with Read and fix defects (floating figures, wrong scale, overlaps, empty areas).
+Edit only your own files. No git. Reply in at most 6 lines: pictures done, anything weak.

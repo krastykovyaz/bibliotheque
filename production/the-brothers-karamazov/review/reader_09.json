@@ -1,0 +1,18 @@
+{"splits":[{"chapter":"6.II","sentence":460,"cut_before":"—he had just been complaining"}],
+"realign":[{"chapter":"6.II","ru_from":16,"ru_to":17,"spans":[["459","460"],["460b"]],"why":"sentence 460 holds the end of RU 16 and all of RU 17"}],
+"differences":[
+{"chapter":"6.II","ru_index":2,"kind":"compressed","ru":"купленные на имя знакомого нам помещика","en":"all serfs","note":"detail that the serfs were bought in a landowner acquaintance's name is dropped"},
+{"chapter":"6.II","ru_index":7,"kind":"mistranslated","ru":"поручик","en":"ensign","note":"second's rank (lieutenant) rendered as ensign"},
+{"chapter":"6.II","ru_index":14,"kind":"compressed","ru":"хотя бы даже в чине юродивого","en":"his conduct seems to be crazy","note":"holy-fool role softened"},
+{"chapter":"6.II","ru_index":59,"kind":"omitted","ru":"В первый раз мне ты сказал.","en":"","note":"narrator's remark that he addressed him with ty is left out"}
+],
+"ru_fixes":[
+{"chapter":"6.II","ru_index":2,"old":"уже лома","new":"уже дома"},
+{"chapter":"6.II","ru_index":5,"old":"мне л увидишь","new":"мне и увидишь"}
+],
+"en_fixes":[
+{"chapter":"6.II","sentence":299,"old":"hid this face","new":"hid his face"},
+{"chapter":"6.II","sentence":149,"old":"my hearts sings","new":"my heart sings"},
+{"chapter":"6.II","sentence":336,"old":"All this as rational","new":"All this is rational"}
+],
+"summary":"Alignment was very good: all paragraphs of 6.I and 6.II are correctly matched, only one sentence (460) needed a split between two short Russian paragraphs. Garnett is faithful here and keeps almost everything, with only tiny compressions and one small omission; a few typos in both texts were noted."}

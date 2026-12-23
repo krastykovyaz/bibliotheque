@@ -1,0 +1,35 @@
+{
+"realign": [
+ {"egid": 2165, "ru_from": 7944, "ru_to": 7951, "why": "R7952 ('Ты упадешь с обрыва...') is rendered by E2166, not E2165; overlap"},
+ {"egid": 2362, "ru_from": 8308, "ru_to": 8309, "why": "R8310 (Vera's absent reply) is rendered by E2363; E2362 ends with 'ran over a list' = R8309"}
+],
+"diff_fixes": [
+ {"id": 463, "action": "edit", "kind": "condensed", "note": "Her long plea (his own words 'love, passion is beautiful', his earlier request, 'you did everything a mother could') condensed; the English has 'Torn', no typo"},
+ {"id": 474, "action": "delete", "why": "The omitted dialogue R8055-R8060 is already visible as an omitted stretch"},
+ {"id": 483, "action": "delete", "why": "The omitted orders R8148-R8149 are already visible as an omitted stretch"},
+ {"id": 492, "action": "delete", "why": "Vera's whisper 'Великодушный друг... рыцарь' is R8237 (E2320), not E2319; re-added under E2320"},
+ {"id": 493, "action": "delete", "why": "The omitted passage R8240-R8242 is already visible as an omitted stretch"}
+],
+"differences_add": [
+ {"egid": 2219, "ru": [8027, 8027], "kind": "mistranslated", "ru_text": "я останусь еще в этом болоте", "en_text": "I will no longer wander in this morass", "note": "Sense reversed: Mark says he will stay a while longer in the swamp; the English says he will not. Also 'I name it by your name' dropped."},
+ {"egid": 2236, "ru": [8051, 8051], "kind": "mistranslated", "ru_text": "пойдем вместе туда, на гору, в сад... Завтра здесь никого не будет счастливее нас", "en_text": "Let us go to-morrow up the hill into the garden", "note": "Time shifted: Vera asks to go up to the garden together now; 'tomorrow' belongs to the happiness sentence."},
+ {"egid": 2287, "ru": [8171, 8171], "kind": "mistranslated", "ru_text": "двадцать три года", "en_text": "two and twenty years", "note": "Number changed: 23 years in the source."},
+ {"egid": 2320, "ru": [8237, 8237], "kind": "omitted", "ru_text": "Великодушный друг... \"рыцарь\"... — прошептала она", "en_text": "(none)", "note": "Vera's whispered words on seeing Raisky at the window dropped (moved here from DIFF#492)."},
+ {"egid": 2330, "ru": [8266, 8266], "kind": "mistranslated", "ru_text": "Так застала ее бабушка, неодетую", "en_text": "she tearfully sought her aunt", "note": "Grandmother finds Marfenka (not she seeking her); English also says 'aunt' for babushka."},
+ {"egid": 2364, "ru": [8311, 8312], "kind": "mistranslated", "ru_text": "Еще букет! ... что это он на полу валяется?", "en_text": "For whom? How lovely!", "note": "Marfenka's question why the bouquet lies on the floor replaced by an invented admiration; Vera turning pale dropped."},
+ {"egid": 2200, "ru": [8003, 8003], "kind": "mistranslated", "ru_text": "платить взаимно остальную жизнь", "en_text": "retribution will be exacted", "note": "Source: pay for the best years of happiness mutually with the rest of life (duty); English makes it a retribution."}
+],
+"ru_fixes": [
+ {"gid": 8044, "old": "Вы на дорожили", "new": "Вы не дорожили"},
+ {"gid": 8133, "old": "эта мая статуя", "new": "эта моя статуя"},
+ {"gid": 8206, "old": "холил по двору", "new": "ходил по двору"},
+ {"gid": 8193, "old": "вижю", "new": "вижу"},
+ {"gid": 8257, "old": "открыта самый маленький", "new": "открыла самый маленький"},
+ {"gid": 8261, "old": "открыта самый большой", "new": "открыла самый большой"}
+],
+"en_fixes": [
+ {"egid": 2175, "old": "conversation Happiness", "new": "conversation. Happiness"},
+ {"egid": 2249, "old": "Will you decide!", "new": "Will you decide?"}
+],
+"summary": "Alignment of this chunk is very reliable: 2 minor range overlaps corrected (E2165 and E2362 each swallowed a paragraph belonging to the next English paragraph), no shifts. Five first-aligner DIFFs were deleted or fixed (duplicates of visible omitted stretches, one misplaced, one false typo claim); 7 differences added (reversed 'morass', time shift 'to-morrow', 22 vs 23 years, wrong Marfenka line at the end); 6 Russian scan typos and 2 English typos found."
+}

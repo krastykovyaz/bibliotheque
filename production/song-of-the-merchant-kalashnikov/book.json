@@ -1,0 +1,571 @@
+{
+  "slug": "song-of-the-merchant-kalashnikov",
+  "prefix": "Song_of_the_Merchant_Kalashnikov",
+  "lang": "en",
+  "title": "The Song of the Merchant Kalashnikov",
+  "author": "Mikhail Lermontov",
+  "author_ru": "Михаил Лермонтов",
+  "year": 1837,
+  "title_original": "Песня про царя Ивана Васильевича, молодого опричника и удалого купца Калашникова",
+  "publication_note": "a poem in the manner of a folk epic, written in 1837, first published in 1838",
+  "source_note": "English translation made with AI (Claude) for this edition from the Russian original, line for line. Russian text from ru.wikisource.org, after M. Yu. Lermontov, Complete Poems in 2 volumes (Leningrad: Sovetsky Pisatel, 1989), vol. 2, pp. 397-410.",
+  "translated_from": "the Russian original",
+  "text_note": "An unrhymed English translation made with AI (Claude) from the Russian original, line for line. It has not been revised by a human translator. The names of the parts were made for this edition.",
+  "parts": [
+    "I",
+    "II",
+    "III"
+  ],
+  "names": {
+    "I": "The Tsar’s Feast",
+    "II": "The Merchant’s House",
+    "III": "The Fight on the Moskva River"
+  },
+  "art": {
+    "I": "2_feast",
+    "II": "6_shop",
+    "III": "11_dawn"
+  },
+  "figures": [
+    {
+      "part": "I",
+      "after": 1,
+      "art": "1_gusli",
+      "caption": "The singers and their gusli.",
+      "caption_ru": "Гусляры поют свою песню."
+    },
+    {
+      "part": "I",
+      "after": 5,
+      "art": "3_staff",
+      "caption": "“And only then did the good youth come to himself.”",
+      "caption_ru": "«И очнулся тогда добрый молодец»."
+    },
+    {
+      "part": "I",
+      "after": 12,
+      "art": "4_ride",
+      "caption": "“Only one does not look, does not admire.”",
+      "caption_ru": "«Лишь одна не глядит, не любуется»."
+    },
+    {
+      "part": "II",
+      "after": 6,
+      "art": "8_return",
+      "caption": "“There before him stands his young wife.”",
+      "caption_ru": "«Перед ним стоит молода жена»."
+    },
+    {
+      "part": "II",
+      "after": 16,
+      "art": "10_brothers",
+      "caption": "“And we will never forsake you, our own.”",
+      "caption_ru": "«А уж мы тебя, родного, не выдадим»."
+    },
+    {
+      "part": "III",
+      "after": 4,
+      "art": "13_faceoff",
+      "caption": "“He takes his stand there facing him.”",
+      "caption_ru": "«Супротив него он становится»."
+    },
+    {
+      "part": "III",
+      "after": 10,
+      "art": "16_judgment",
+      "caption": "“Answer me by truth and by conscience.”",
+      "caption_ru": "«Отвечай мне по правде, по совести»."
+    },
+    {
+      "part": "III",
+      "after": 16,
+      "art": "18_grave",
+      "caption": "“A young man passes, and he draws himself up.”",
+      "caption_ru": "«Пройдет мо́лодец — приосанится»."
+    }
+  ],
+  "scenes": [
+    {
+      "id": 2,
+      "art": "1_gusli"
+    },
+    {
+      "id": 3,
+      "art": "2_feast"
+    },
+    {
+      "id": 6,
+      "art": "3_staff"
+    },
+    {
+      "id": 14,
+      "art": "4_ride"
+    },
+    {
+      "id": 18,
+      "art": "5_gifts"
+    },
+    {
+      "id": 22,
+      "art": "6_shop"
+    },
+    {
+      "id": 24,
+      "art": "7_home"
+    },
+    {
+      "id": 28,
+      "art": "8_return"
+    },
+    {
+      "id": 32,
+      "art": "9_street"
+    },
+    {
+      "id": 37,
+      "art": "10_brothers"
+    },
+    {
+      "id": 43,
+      "art": "11_dawn"
+    },
+    {
+      "id": 44,
+      "art": "12_ring"
+    },
+    {
+      "id": 48,
+      "art": "13_faceoff"
+    },
+    {
+      "id": 54,
+      "art": "14_fight"
+    },
+    {
+      "id": 58,
+      "art": "15_pine"
+    },
+    {
+      "id": 59,
+      "art": "16_judgment"
+    },
+    {
+      "id": 63,
+      "art": "17_farewell"
+    },
+    {
+      "id": 66,
+      "art": "18_grave"
+    },
+    {
+      "id": 67,
+      "art": "1_gusli"
+    }
+  ],
+  "art_alt": {
+    "1_gusli": "Three gusli players sing in a candlelit hall before a boyar and his lady, who holds out a silver platter",
+    "2_feast": "Tsar Ivan the Terrible sits in a golden crown at a long feast table between boyars in tall fur hats and oprichniks in black",
+    "3_staff": "The dread Tsar rises and drives his iron-tipped staff into the oak floor while the young oprichnik stands with bowed head",
+    "4_ride": "Kiribeyevich rides through a snowy Moscow street while women admire him from the gates and Alyona hides her face in a striped veil",
+    "5_gifts": "The laughing Tsar holds out a ruby ring and a string of pearls to the young oprichnik for his courting",
+    "6_shop": "At dusk the merchant Kalashnikov stands behind his counter of bright silks while rich lords walk past without looking",
+    "7_home": "Kalashnikov comes home to a bare table, a candle barely glimmering by the icon, an old servant and his two weeping children",
+    "8_return": "The door stands open on the blizzard and Alyona stands pale, her hair unbraided and sprinkled with snow, as her husband turns to her",
+    "9_street": "In the snowy evening street Alyona runs from a long dark shadow; her figured kerchief and veil lie in the snow and neighbours watch from a gate",
+    "10_brothers": "By one candle in the frosty night Kalashnikov tells his two younger brothers of the dishonour, and they pledge to stand by him",
+    "11_dawn": "A scarlet dawn rises over the golden domes and white stone walls of the Kremlin and the frozen Moskva River",
+    "12_ring": "On the frozen river the Tsar presides over a ring fenced with a silver chain while the herald calls the fighters out",
+    "13_faceoff": "Kalashnikov and the oprichnik stand face to face in the ring of silver chain, the merchant drawing on his fighting gauntlets",
+    "14_fight": "The two fighters swing their gauntleted fists in the swirling snow before the hushed crowd",
+    "15_pine": "A young pine, hewn at the root, lies on the cold snow of a quiet forest, and a scarlet cap rests beside it",
+    "16_judgment": "Kalashnikov stands bareheaded and upright before the frowning Tsar and his guards",
+    "17_farewell": "While the great bell tolls and the people gather, Kalashnikov embraces his two brothers for the last time; the high place stands far off",
+    "18_grave": "A mound with a maple cross where three roads meet in the open field; an old man, a young man, a maiden and a gusli player come by"
+  },
+  "focus": {
+    "1_gusli": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.76,
+        0.58
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "2_feast": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.2,
+        0.6
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "3_staff": [
+      [
+        0.34,
+        0.45
+      ],
+      [
+        0.7,
+        0.45
+      ],
+      [
+        0.42,
+        0.82
+      ]
+    ],
+    "4_ride": [
+      [
+        0.36,
+        0.5
+      ],
+      [
+        0.82,
+        0.65
+      ],
+      [
+        0.62,
+        0.3
+      ]
+    ],
+    "5_gifts": [
+      [
+        0.35,
+        0.45
+      ],
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.52,
+        0.6
+      ]
+    ],
+    "6_shop": [
+      [
+        0.32,
+        0.55
+      ],
+      [
+        0.78,
+        0.62
+      ],
+      [
+        0.65,
+        0.2
+      ]
+    ],
+    "7_home": [
+      [
+        0.28,
+        0.55
+      ],
+      [
+        0.74,
+        0.65
+      ],
+      [
+        0.52,
+        0.3
+      ]
+    ],
+    "8_return": [
+      [
+        0.7,
+        0.45
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.55,
+        0.7
+      ]
+    ],
+    "9_street": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.56,
+        0.82
+      ],
+      [
+        0.84,
+        0.6
+      ]
+    ],
+    "10_brothers": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.22,
+        0.55
+      ],
+      [
+        0.78,
+        0.55
+      ]
+    ],
+    "11_dawn": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.7,
+        0.75
+      ]
+    ],
+    "12_ring": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.2,
+        0.65
+      ],
+      [
+        0.8,
+        0.65
+      ]
+    ],
+    "13_faceoff": [
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.7,
+        0.45
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "14_fight": [
+      [
+        0.4,
+        0.45
+      ],
+      [
+        0.62,
+        0.45
+      ],
+      [
+        0.5,
+        0.75
+      ]
+    ],
+    "15_pine": [
+      [
+        0.55,
+        0.7
+      ],
+      [
+        0.74,
+        0.82
+      ],
+      [
+        0.25,
+        0.4
+      ]
+    ],
+    "16_judgment": [
+      [
+        0.35,
+        0.42
+      ],
+      [
+        0.72,
+        0.48
+      ],
+      [
+        0.55,
+        0.7
+      ]
+    ],
+    "17_farewell": [
+      [
+        0.42,
+        0.6
+      ],
+      [
+        0.82,
+        0.25
+      ],
+      [
+        0.78,
+        0.65
+      ]
+    ],
+    "18_grave": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.2,
+        0.75
+      ],
+      [
+        0.8,
+        0.72
+      ]
+    ]
+  },
+  "fx": {
+    "1_gusli": "flicker",
+    "2_feast": "flicker",
+    "3_staff": "flicker",
+    "4_ride": "snow",
+    "5_gifts": "flicker",
+    "6_shop": "snow",
+    "7_home": "flicker",
+    "8_return": "flicker",
+    "9_street": "snow",
+    "10_brothers": "flicker",
+    "11_dawn": "snow",
+    "12_ring": "snow",
+    "13_faceoff": "snow",
+    "14_fight": "snow",
+    "15_pine": "snow",
+    "16_judgment": "snow",
+    "17_farewell": "snow",
+    "18_grave": "leaves"
+  },
+  "glossary": [
+    [
+      "Tsar Ivan Vasilyevich",
+      "Ivan IV, “the Terrible”, who ruled Russia from 1547 to 1584."
+    ],
+    [
+      "oprichnik",
+      "a member of Ivan’s personal guard and instrument of terror, set apart from the rest of the realm."
+    ],
+    [
+      "gusli",
+      "an old Russian stringed instrument held on the knees; its players sang tales."
+    ],
+    [
+      "boyar, boyarynya",
+      "a great nobleman of old Russia, and his wife."
+    ],
+    [
+      "Skuratovs, Malyuta",
+      "the family of Malyuta Skuratov, the most feared of Ivan’s oprichniks."
+    ],
+    [
+      "kaftan",
+      "a long outer coat belted with a sash."
+    ],
+    [
+      "argamak",
+      "a costly, swift horse of eastern breed."
+    ],
+    [
+      "Circassian saddle",
+      "a saddle of the Caucasus, prized for its fine work."
+    ],
+    [
+      "Bukhara veil",
+      "a veil of cloth brought from Bukhara, in Central Asia."
+    ],
+    [
+      "half a span",
+      "about nine centimetres, three and a half inches."
+    ],
+    [
+      "fathom",
+      "the Russian sazhen, a little over two metres."
+    ],
+    [
+      "fist fight",
+      "a traditional holiday sport on the frozen river, fought in gauntlets by set rules."
+    ],
+    [
+      "requiem",
+      "the church service sung for the dead."
+    ],
+    [
+      "high place of execution",
+      "the Lobnoye Mesto, a round stone platform on Red Square."
+    ]
+  ],
+  "thumb_art": "13_faceoff",
+  "thumb_position": "50% 50%",
+  "thumb_sub": "A POEM OF OLD MOSCOW<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#1d2a55",
+    "#d4ddee"
+  ],
+  "summary": "At the feast of Ivan the Terrible a young guardsman confesses that he loves a merchant’s wife. Her husband, Stepan Kalashnikov, answers the insult with his bare fists on the frozen Moskva River, before the Tsar himself. Lermontov’s poem in the manner of a folk epic.",
+  "site_description": "Tsar Ivan the Terrible is feasting, and only one of his guardsmen will not drink: young Kiribeyevich has set his heart on Alyona Dmitrevna, who is already a merchant’s wife. When he disgraces her in the open street, her husband Stepan Kalashnikov resolves to meet him in the holiday fist fight on the frozen Moskva River, where the Tsar will be watching. Lermontov’s poem of 1837, sung as by old gusli players, in an English translation made with AI (Claude) that follows the Russian line for line.",
+  "tags": [
+    "Lermontov",
+    "Mikhail Lermontov",
+    "The Song of the Merchant Kalashnikov",
+    "Merchant Kalashnikov",
+    "Ivan the Terrible",
+    "narrative poem",
+    "folk epic",
+    "audiobook",
+    "full cast audiobook",
+    "classic literature",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Lermontov #audiobook #poetry #russianliterature #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "ru": {
+    "title": "Песня про купца Калашникова",
+    "author": "Михаил Лермонтов",
+    "names": {
+      "I": "Царский пир",
+      "II": "Купеческий дом",
+      "III": "Бой на Москве-реке"
+    },
+    "note": "«Песня про царя Ивана Васильевича, молодого опричника и удалого купца Калашникова». Поэма в издании для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org, по изданию: М. Ю. Лермонтов, Полное собрание стихотворений в 2 томах (Л.: Советский писатель, 1989), т. 2, с. 397—410.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст поэмы находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания.",
+    "description": "На пиру у Ивана Грозного молодой опричник Кирибеевич не пьёт вина: он полюбил красавицу Алёну Дмитревну, а она мужняя жена. Опозоренный купец Степан Парамонович Калашников выходит против царского любимца на кулачный бой на Москве-реке, при самом царе. Поэма Лермонтова 1837 года в духе народных былин и песен, о чести и правде.",
+    "thumb_sub": "ПОЭМА О СТАРОЙ МОСКВЕ<br>АУДИОКНИГА",
+    "hashtags": "#Лермонтов #аудиокнига #поэзия #русскаяклассика #КупецКалашников",
+    "tags": [
+      "Лермонтов",
+      "Михаил Лермонтов",
+      "Песня про купца Калашникова",
+      "купец Калашников",
+      "Иван Грозный",
+      "поэма",
+      "аудиокнига",
+      "русская классика",
+      "школьная программа"
+    ]
+  }
+}

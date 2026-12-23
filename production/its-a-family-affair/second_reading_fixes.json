@@ -1,0 +1,35 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "more carefully than a straw in the eye",
+   "new": "more carefully than a straw",
+   "why": "'in the eye' is invented; RU is 'берегла пуще соломинки'",
+   "severity": "minor"
+  },
+  {
+   "old": "wear your hand in",
+   "new": "get your hand in",
+   "why": "broken idiom ('руку набьешь')",
+   "severity": "minor"
+  },
+  {
+   "old": "since we met, sir and madam!",
+   "new": "since we met, ma’am!",
+   "why": "'sir and madam' invented; -с is addressed to one woman",
+   "severity": "minor"
+  },
+  {
+   "old": "marry an officer, miss and madam.",
+   "new": "marry an officer, ma’am.",
+   "why": "'miss and madam' invented for -с",
+   "severity": "minor"
+  },
+  {
+   "old": "So you’ve got it, eh! You’ve got it!",
+   "new": "What did you gain by it, eh! What did you gain!",
+   "why": "'Что, взял!' is a jeer meaning 'what did you gain!'",
+   "severity": "minor"
+  }
+ ]
+}

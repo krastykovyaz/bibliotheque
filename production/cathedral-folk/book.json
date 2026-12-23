@@ -1,0 +1,9143 @@
+{
+ "slug": "cathedral-folk",
+ "prefix": "Cathedral_Folk",
+ "lang": "en",
+ "title": "Cathedral Folk",
+ "author": "Nikolai Leskov",
+ "author_ru": "Николай Лесков",
+ "year": 1872,
+ "title_original": "Соборяне",
+ "publication_note": "a chronicle in five parts, written in 1866-1872 and first published in 1872 in the magazine «Русский вестник»",
+ "source_note": "Russian text from az.lib.ru (the 1989 Pravda edition, in modern spelling), compared word for word with the 1902-1903 collected works on ru.wikisource.org (old spelling); the differences between the two editions are left as published, and only plain scanning errors are corrected, eight in all, each restoring a word and none removing one. The chronicle has five parts and eighty-five chapters; the chapters are numbered afresh in every part, so they are marked here as I.1 to V.20. The English translation was made for this edition, paragraph for paragraph; French, Latin and Church Slavonic phrases are kept as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I.1",
+  "I.2",
+  "I.3",
+  "I.4",
+  "I.5",
+  "I.6",
+  "I.7",
+  "I.8",
+  "I.9",
+  "I.10",
+  "I.11",
+  "I.12",
+  "I.13",
+  "I.14",
+  "I.15",
+  "I.16",
+  "I.17",
+  "II.1",
+  "II.2",
+  "II.3",
+  "II.4",
+  "II.5",
+  "II.6",
+  "II.7",
+  "II.8",
+  "II.9",
+  "II.10",
+  "II.11",
+  "II.12",
+  "II.13",
+  "III.1",
+  "III.2",
+  "III.3",
+  "III.4",
+  "III.5",
+  "III.6",
+  "III.7",
+  "III.8",
+  "III.9",
+  "III.10",
+  "III.11",
+  "III.12",
+  "III.13",
+  "III.14",
+  "III.15",
+  "III.16",
+  "III.17",
+  "III.18",
+  "III.19",
+  "III.20",
+  "III.21",
+  "III.22",
+  "III.23",
+  "IV.1",
+  "IV.2",
+  "IV.3",
+  "IV.4",
+  "IV.5",
+  "IV.6",
+  "IV.7",
+  "IV.8",
+  "IV.9",
+  "IV.10",
+  "IV.11",
+  "IV.12",
+  "V.1",
+  "V.2",
+  "V.3",
+  "V.4",
+  "V.5",
+  "V.6",
+  "V.7",
+  "V.8",
+  "V.9",
+  "V.10",
+  "V.11",
+  "V.12",
+  "V.13",
+  "V.14",
+  "V.15",
+  "V.16",
+  "V.17",
+  "V.18",
+  "V.19",
+  "V.20"
+ ],
+ "names": {
+  "I.1": "Three Men of the Cathedral",
+  "I.2": "The Quarter and the Walking-Sticks",
+  "I.3": "The Deacon's Confession",
+  "I.4": "A Summer Night in Stargorod",
+  "I.5": "The Demikoton Diary",
+  "I.6": "The Bathers of Stargorod",
+  "I.7": "The Deacon Declares War",
+  "I.8": "The Skeleton Goes Missing",
+  "I.9": "Over the Fence",
+  "I.10": "Varnava's Grief",
+  "I.11": "The Secret Police",
+  "I.12": "The Battle on the Bank",
+  "I.13": "The Lady behind the Cherry Bush",
+  "I.14": "The Prosphora-Woman's Troubles",
+  "I.15": "The Renunciation",
+  "I.16": "The Procession of Bones",
+  "I.17": "The Stone and the Skull",
+  "II.1": "The Crocodile Beneath the Water",
+  "II.2": "Guests in Little",
+  "II.3": "The Dwarf's Tale",
+  "II.4": "The Miniature Specimen",
+  "II.5": "Saint for Every Need",
+  "II.6": "The Political Lady",
+  "II.7": "The Ruffe and the Centaur",
+  "II.8": "The Newcomers Arrive",
+  "II.9": "The Photographs on the Wall",
+  "II.10": "The Grey Wolf and the Prince",
+  "II.11": "The Teacher Is Shown Out",
+  "II.12": "A Petition Signed by Force",
+  "II.13": "A Wild Troika",
+  "III.1": "Two Old Friends Disagree",
+  "III.2": "A Blessing for the Stranger",
+  "III.3": "The Bishop's Dinner",
+  "III.4": "Deep Calleth Unto Deep",
+  "III.5": "The Dance with the Deacon",
+  "III.6": "The Lampopo",
+  "III.7": "A Smell of Smoke",
+  "III.8": "The Gypsy and the Envelope",
+  "III.9": "The Summons Returned",
+  "III.10": "The Denunciation Composed",
+  "III.11": "The Bait for the Postmistress",
+  "III.12": "The Second Line",
+  "III.13": "A Letter to Cousin Nina",
+  "III.14": "The Scoundrel's Testimonial",
+  "III.15": "The Price of Silence",
+  "III.16": "A Long Noose",
+  "III.17": "The Storm at the Spring",
+  "III.18": "The Oak Struck Down",
+  "III.19": "After the Storm",
+  "III.20": "A Note to the Police Captain",
+  "III.21": "The Raven and the Oak",
+  "III.22": "The Sermon and the Riot",
+  "III.23": "The Archpriest Is Summoned",
+  "IV.1": "The Deacon on the Porch",
+  "IV.2": "The Old Hare",
+  "IV.3": "The Postmistress's Plan",
+  "IV.4": "The Name-Day Morning",
+  "IV.5": "Exiles in the Pantry",
+  "IV.6": "Akhilla's Crime",
+  "IV.7": "Verses and Many Years",
+  "IV.8": "The Tug at the Whisker",
+  "IV.9": "The Postmistress's Knife",
+  "IV.10": "The Mistake in the Dark",
+  "IV.11": "A Note on the Plaid",
+  "IV.12": "Half of Everything",
+  "V.1": "The Petition in His Bosom",
+  "V.2": "The Demanded Petition",
+  "V.3": "Kakvas the Dog",
+  "V.4": "Akhilla's Letters",
+  "V.5": "The Last Confession",
+  "V.6": "The Sleepless Vigil",
+  "V.7": "Reading Over the Dead",
+  "V.8": "The Burial",
+  "V.9": "The Deacon Stricken",
+  "V.10": "A Monument for Thirty-Two Roubles",
+  "V.11": "The Eaten Banknotes",
+  "V.12": "The Pyramid and the Three Sisters",
+  "V.13": "The Devil of Stargorod",
+  "V.14": "Night at the Cemetery",
+  "V.15": "The Devil in the Ditch",
+  "V.16": "The Devil Before the Police",
+  "V.17": "The Devil Unmasked",
+  "V.18": "The Prisoner of the Deacon",
+  "V.19": "The Deacon's Last Hour",
+  "V.20": "The Last Full Stop"
+ },
+ "art": {
+  "I.1": "101_tuberozov_portrait",
+  "I.2": "106_blue_house",
+  "I.3": "118_cain_window",
+  "I.4": "121_bridge_night",
+  "I.5": "207_pizonsky_sowing",
+  "I.6": "415_cliff_statue",
+  "I.7": "420_five_on_rock",
+  "I.8": "503_road_to_cathedral",
+  "I.9": "506_churchyard_hens",
+  "I.10": "509_hens_shoo_mother",
+  "I.11": "514_night_capor_run",
+  "I.12": "516_mother_grave",
+  "I.13": "518_cherry_bush",
+  "I.14": "519_prosvirnya_complains",
+  "I.15": "522_plates_smash",
+  "I.16": "602_trough_parade",
+  "I.17": "604_boulder",
+  "II.1": "606_akhilla_drags_danilka",
+  "II.2": "612_dwarfs_enter",
+  "II.3": "614_marfa_knitting",
+  "II.4": "701_dwarf_tells",
+  "II.5": "708_finger_count",
+  "II.6": "714_parlor_despair",
+  "II.7": "717_guests_arrive",
+  "II.8": "718_vase_falls",
+  "II.9": "803_hanging_portraits",
+  "II.10": "806_grey_wolf",
+  "II.11": "809_bizyukina_rooms_dressed",
+  "II.12": "812_danilka_petition",
+  "II.13": "815_dusk_to_police_chief",
+  "III.1": "816_tuberozov_tuganov",
+  "III.2": "817_rout_blessing",
+  "III.3": "818_pure_russian_blood",
+  "III.4": "901_hall_argument",
+  "III.5": "903_supper_toast",
+  "III.6": "905_lampopo_arbor",
+  "III.7": "909_bedroom_talk",
+  "III.8": "912_gypsy_pipes",
+  "III.9": "914_deacon_bruise",
+  "III.10": "916_desk_letters",
+  "III.11": "917_post_parlour",
+  "III.12": "918_post_shame",
+  "III.13": "919_secret_letter",
+  "III.14": "1001_locked_room_laugh",
+  "III.15": "1002_dictated_confession",
+  "III.16": "1004_tarantass_morning",
+  "III.17": "1008_knight_legend",
+  "III.18": "1010_lightning_spring",
+  "III.19": "1012_after_the_storm",
+  "III.20": "1013_yard_return",
+  "III.21": "1014_night_notes",
+  "III.22": "1015_sermon",
+  "III.23": "1016_parting",
+  "IV.1": "1019_night_rider",
+  "IV.2": "1021_old_hare",
+  "IV.3": "1022_estate_mordokonaki",
+  "IV.4": "1101_morning_snack",
+  "IV.5": "1103_pantry_exiles",
+  "IV.6": "1104_ferry_hut",
+  "IV.7": "1106_poverdovnya_verses",
+  "IV.8": "1111_chair_whisker",
+  "IV.9": "1113_kitchen_knife",
+  "IV.10": "1114_dark_office",
+  "IV.11": "1117_note_in_bed",
+  "IV.12": "1118_dying",
+  "V.1": "1121_funeral",
+  "V.2": "1201_cemetery_ninth_day",
+  "V.3": "1206_town_from_hill",
+  "V.4": "1213_prostrations_snow",
+  "V.5": "1215_sickbed",
+  "V.6": "1218_house_of_the_dead",
+  "V.7": "1219_reading_gospel",
+  "V.8": "1222_cemetery_gate",
+  "V.9": "1302_plank_bed",
+  "V.10": "1305_altar_curtain",
+  "V.11": "1308_eaten_bills",
+  "V.12": "1310_cherub_crowd",
+  "V.13": "1313_thaw_river",
+  "V.14": "1315_cemetery_gate",
+  "V.15": "1317_spirit_wagons",
+  "V.16": "1318_devil_in_office",
+  "V.17": "1320_unmasking",
+  "V.18": "1321_danilka_questioned",
+  "V.19": "1324_confession",
+  "V.20": "1326_easter_graves"
+ },
+ "figures": [
+  {
+   "part": "I.1",
+   "after": 2,
+   "art": "101_tuberozov_portrait",
+   "caption": "Archpriest Savely Tuberozov",
+   "caption_ru": "Протопоп Савелий Туберозов"
+  },
+  {
+   "part": "I.1",
+   "after": 12,
+   "art": "104_choir_wounded",
+   "caption": "Akhilla sings his 'wounded' in the bishop's choir",
+   "caption_ru": "Ахилла поет «уязвлен» в архиерейском хоре"
+  },
+  {
+   "part": "I.2",
+   "after": 4,
+   "art": "107_hen_house",
+   "caption": "The house of Father Zakhary",
+   "caption_ru": "Дом отца Захарии"
+  },
+  {
+   "part": "I.2",
+   "after": 9,
+   "art": "109_esperansa_roof",
+   "caption": "Esperansa on the roof",
+   "caption_ru": "Эсперанса на крыше"
+  },
+  {
+   "part": "I.2",
+   "after": 56,
+   "art": "113_tea_guests",
+   "caption": "Tea at the archpriest's",
+   "caption_ru": "Чай у протопопа"
+  },
+  {
+   "part": "I.2",
+   "after": 83,
+   "art": "116_stick_locked",
+   "caption": "The deacon's stick is locked in the wardrobe",
+   "caption_ru": "Дьяконова палка заперта в шкаф"
+  },
+  {
+   "part": "I.3",
+   "after": 6,
+   "art": "118_cain_window",
+   "caption": "'Go to sleep, you raving Cain!'",
+   "caption_ru": "«Спи, неистовый Каин!»"
+  },
+  {
+   "part": "I.4",
+   "after": 14,
+   "art": "123_window_peace",
+   "caption": "Peace at the window",
+   "caption_ru": "Мир у окна"
+  },
+  {
+   "part": "I.4",
+   "after": 37,
+   "art": "125_blessing",
+   "caption": "The old couple bless each other",
+   "caption_ru": "Супруги благословляют друг друга"
+  },
+  {
+   "part": "I.5",
+   "after": 5,
+   "art": "203_bishop_audience",
+   "caption": "Father Savely before the bishop",
+   "caption_ru": "Отец Савелий у владыки"
+  },
+  {
+   "part": "I.5",
+   "after": 29,
+   "art": "207_pizonsky_sowing",
+   "caption": "Old Pizonsky sows for the hungry and the orphaned",
+   "caption_ru": "Старый Пизонский сеет за голодного и сиротного"
+  },
+  {
+   "part": "I.5",
+   "after": 33,
+   "art": "210_orphan_question",
+   "caption": "Natalya Nikolaevna: perhaps there is some little orphan",
+   "caption_ru": "Наталья Николаевна: не найдётся ли где сиротка"
+  },
+  {
+   "part": "I.5",
+   "after": 43,
+   "art": "213_dispute_solomon",
+   "caption": "Who is the cleverest of all?",
+   "caption_ru": "Кто всех умнее?"
+  },
+  {
+   "part": "I.5",
+   "after": 63,
+   "art": "218_marfa_audience",
+   "caption": "Marfa Andrevna Plodomasova kisses the priest's hand",
+   "caption_ru": "Марфа Андревна Плодомасова целует руку священнику"
+  },
+  {
+   "part": "I.5",
+   "after": 136,
+   "art": "302_ice_hole",
+   "caption": "Epiphany: Marfa Andrevna plunges into the ice-hole",
+   "caption_ru": "Крещение: Марфа Андревна окунается в прорубь"
+  },
+  {
+   "part": "I.5",
+   "after": 163,
+   "art": "306_governor_quarrel",
+   "caption": "The archpriest answers the governor",
+   "caption_ru": "Протопоп отвечает губернатору"
+  },
+  {
+   "part": "I.5",
+   "after": 196,
+   "art": "312_doctor_on_cupboard",
+   "caption": "The doctor on the cupboard, Akhilla in the armchair",
+   "caption_ru": "Лекарь на шкафу, Ахилла в кресле"
+  },
+  {
+   "part": "I.5",
+   "after": 208,
+   "art": "315_circus_wrestling",
+   "caption": "Akhilla wrestles the circus strongman",
+   "caption_ru": "Ахилла борется с силачом"
+  },
+  {
+   "part": "I.5",
+   "after": 210,
+   "art": "402_varnava_arrives",
+   "caption": "Varnava Preepotensky comes home from the seminary",
+   "caption_ru": "Варнава Препотенский приезжает из семинарии"
+  },
+  {
+   "part": "I.5",
+   "after": 218,
+   "art": "404_zakhary_tears",
+   "caption": "Father Zakhary in tears before the sick archpriest",
+   "caption_ru": "Отец Захария в слезах перед больным протопопом"
+  },
+  {
+   "part": "I.5",
+   "after": 236,
+   "art": "409_governor_ball",
+   "caption": "Tuganov praises the new governor at the nobles' ball",
+   "caption_ru": "Туганов хвалит нового губернатора на дворянском балу"
+  },
+  {
+   "part": "I.6",
+   "after": 2,
+   "art": "415_cliff_statue",
+   "caption": "The ‘statue’ on the cliff at dawn",
+   "caption_ru": "«Статуя» на обрыве на рассвете"
+  },
+  {
+   "part": "I.7",
+   "after": 15,
+   "art": "420_five_on_rock",
+   "caption": "The bathers on the rock in the river",
+   "caption_ru": "Купальщики на камне посреди реки"
+  },
+  {
+   "part": "I.7",
+   "after": 68,
+   "art": "423_dunking",
+   "caption": "Deacon Akhilla begins his campaign against free-thinking",
+   "caption_ru": "Дьякон Ахилла начинает искоренение вольномыслия"
+  },
+  {
+   "part": "I.8",
+   "after": 11,
+   "art": "501_tilbury_window",
+   "caption": "Serbolova's tilbury stops under the archpriest's window.",
+   "caption_ru": "Тюльбюри Серболовой у окна протопопа."
+  },
+  {
+   "part": "I.9",
+   "after": 10,
+   "art": "507_fence_garden_bones",
+   "caption": "Daryanov looks over the fence at Varnava and his bones.",
+   "caption_ru": "Дарьянов смотрит через забор на Варнаву и его кости."
+  },
+  {
+   "part": "I.10",
+   "after": 20,
+   "art": "509_hens_shoo_mother",
+   "caption": "\"Shoo, shoo!\" the old mother claps her hands at her son.",
+   "caption_ru": "«Кш-ш-шь!» — хлопает мать в ладони перед носом сына."
+  },
+  {
+   "part": "I.11",
+   "after": 28,
+   "art": "514_night_capor_run",
+   "caption": "Varnava runs home through the night with the bones in a bonnet.",
+   "caption_ru": "Варнава бежит ночью с костями в капоре."
+  },
+  {
+   "part": "I.13",
+   "after": 4,
+   "art": "518_cherry_bush",
+   "caption": "Serbolova laughs behind the cherry bushes.",
+   "caption_ru": "Серболова смеётся за вишнёвыми кустами."
+  },
+  {
+   "part": "I.14",
+   "after": 12,
+   "art": "520_holy_water_kitchen",
+   "caption": "The old mother and her charmed water.",
+   "caption_ru": "Просвирня и наговорная вода."
+  },
+  {
+   "part": "I.15",
+   "after": 18,
+   "art": "522_plates_smash",
+   "caption": "The two treasured plates break on the floor.",
+   "caption_ru": "Две заветные тарелки разбились вдребезги."
+  },
+  {
+   "part": "I.16",
+   "after": 13,
+   "art": "602_trough_parade",
+   "caption": "The teacher marches past the porch with the trough of bones on his head.",
+   "caption_ru": "Учитель шествует мимо крыльца с ночвами, полными костей."
+  },
+  {
+   "part": "I.17",
+   "after": 11,
+   "art": "604_boulder",
+   "caption": "\"Drop it!\" Tuberozov stops the deacon's stone.",
+   "caption_ru": "«Брось!» Туберозов останавливает дьякона с камнем."
+  },
+  {
+   "part": "II.1",
+   "after": 14,
+   "art": "606_akhilla_drags_danilka",
+   "caption": "Akhilla hauls the sceptic Danilka to the archpriest.",
+   "caption_ru": "Ахилла тащит вольнодумца Данилку к протопопу."
+  },
+  {
+   "part": "II.1",
+   "after": 58,
+   "art": "608_pipes_and_canary",
+   "caption": "\"I do not smoke with the shop clerks!\"",
+   "caption_ru": "«А не с приказчиками же-с я ее у лавок курю!»"
+  },
+  {
+   "part": "II.2",
+   "after": 12,
+   "art": "612_dwarfs_enter",
+   "caption": "The dwarfs of the Plodomasov house arrive for the name-day.",
+   "caption_ru": "Плодомасовские карлики приехали на именины."
+  },
+  {
+   "part": "II.3",
+   "after": 12,
+   "art": "614_marfa_knitting",
+   "caption": "Little Nikolai knits at the feet of Marfa Andrevna.",
+   "caption_ru": "Карлик Николай вяжет у ног Марфы Андревны."
+  },
+  {
+   "part": "II.3",
+   "after": 44,
+   "art": "618_reading_letters",
+   "caption": "Marfa Andrevna reads her son's letter aloud.",
+   "caption_ru": "Марфа Андревна читает вслух письмо сына."
+  },
+  {
+   "part": "II.4",
+   "after": 8,
+   "art": "702_orangery_rock",
+   "caption": "The dwarf on the artificial rock under the Chinese palm, as the Emperor walks toward him",
+   "caption_ru": "Карлик на искусственной скале под пальмой; к нему идёт государь"
+  },
+  {
+   "part": "II.4",
+   "after": 35,
+   "art": "705_bear_costumes",
+   "caption": "The two dwarfs wrestle in bear suits while their mistresses drink coffee",
+   "caption_ru": "Карлики в медвежьих платьицах борются на ковре, пока госпожи пьют кофе"
+  },
+  {
+   "part": "II.5",
+   "after": 52,
+   "art": "709_dwarf_on_palm",
+   "caption": "Akhilla lifts Nikolai Afanasyevich on his palm",
+   "caption_ru": "Ахилла сажает Николая Афанасьевича на ладонь"
+  },
+  {
+   "part": "II.6",
+   "after": 53,
+   "art": "716_song_school",
+   "caption": "Bizyukina teaches the street boys a song",
+   "caption_ru": "Бизюкина учит уличных мальчишек песне"
+  },
+  {
+   "part": "II.8",
+   "after": 29,
+   "art": "720_lecture",
+   "caption": "Termosesov explains to the stunned hostess what is to be done",
+   "caption_ru": "Термосесов объясняет оторопевшей хозяйке, что к чему"
+  },
+  {
+   "part": "II.9",
+   "after": 30,
+   "art": "803_hanging_portraits",
+   "caption": "Termosesov hangs the ministers' portraits on Bizyukina's wall",
+   "caption_ru": "Термосесов развешивает портреты министров на стене у Бизюкиной"
+  },
+  {
+   "part": "II.10",
+   "after": 36,
+   "art": "806_grey_wolf",
+   "caption": "The Grey Wolf whispers to his Ivan Tsarevich",
+   "caption_ru": "Серый Волк нашёптывает своему Иван-царевичу"
+  },
+  {
+   "part": "II.12",
+   "after": 56,
+   "art": "812_danilka_petition",
+   "caption": "Danilka is made to sign the petition",
+   "caption_ru": "Данилку заставляют подписать жалобу"
+  },
+  {
+   "part": "III.2",
+   "after": 8,
+   "art": "817_rout_blessing",
+   "caption": "Termosesov asks the archpriest's blessing at the police chief's party",
+   "caption_ru": "Термосесов просит благословения у протопопа на вечере у исправника"
+  },
+  {
+   "part": "III.3",
+   "after": 49,
+   "art": "820_faith_a_luxury",
+   "caption": "Tuberozov and the teacher quarrel about faith",
+   "caption_ru": "Спор Туберозова с учителем о вере"
+  },
+  {
+   "part": "III.4",
+   "after": 20,
+   "art": "901_hall_argument",
+   "caption": "The teacher corners old Tuganov in the hall, and everyone talks at once.",
+   "caption_ru": "Учитель налетает на Туганова, и все говорят разом."
+  },
+  {
+   "part": "III.6",
+   "after": 18,
+   "art": "905_lampopo_arbor",
+   "caption": "Termosesov brews his lampopo in the garden arbor.",
+   "caption_ru": "Термосесов стряпает лампопо в беседке."
+  },
+  {
+   "part": "III.8",
+   "after": 13,
+   "art": "912_gypsy_pipes",
+   "caption": "The archpriest gives the gypsy woman what he does not need: his pipes.",
+   "caption_ru": "Протопоп отдает цыганке то, что ему не надо: свои трубки."
+  },
+  {
+   "part": "III.9",
+   "after": 16,
+   "art": "914_deacon_bruise",
+   "caption": "Tuberozov lifts the deacon's hair to look for the bruise.",
+   "caption_ru": "Туберозов приподнимает волосы дьякона, ища ушиб."
+  },
+  {
+   "part": "III.13",
+   "after": 13,
+   "art": "919_secret_letter",
+   "caption": "In the post room the postmistress hands over the letter.",
+   "caption_ru": "В почтовой конторе почтмейстерша показывает письмо."
+  },
+  {
+   "part": "III.15",
+   "after": 5,
+   "art": "1002_dictated_confession",
+   "caption": "“Scoundrel Termosesov”: the dictated note",
+   "caption_ru": "«Подлец Термосесов»: продиктованная записка"
+  },
+  {
+   "part": "III.17",
+   "after": 12,
+   "art": "1008_knight_legend",
+   "caption": "The legend of the Thundering Spring",
+   "caption_ru": "Предание о Гремучем ключе"
+  },
+  {
+   "part": "III.18",
+   "after": 4,
+   "art": "1010_lightning_spring",
+   "caption": "The lightning over the spring",
+   "caption_ru": "Молния над родником"
+  },
+  {
+   "part": "III.23",
+   "after": 8,
+   "art": "1016_parting",
+   "caption": "Tuberozov bows to the people",
+   "caption_ru": "Туберозов кланяется народу"
+  },
+  {
+   "part": "IV.1",
+   "after": 39,
+   "art": "1019_night_rider",
+   "caption": "The deacon rides by night",
+   "caption_ru": "Дьякон скачет ночью"
+  },
+  {
+   "part": "IV.4",
+   "after": 14,
+   "art": "1101_morning_snack",
+   "caption": "The name-day morning: Akhilla's prosphora and Zakhary's tea.",
+   "caption_ru": "Именинное утро: просфора Ахиллы и чай отца Захарии."
+  },
+  {
+   "part": "IV.5",
+   "after": 8,
+   "art": "1103_pantry_exiles",
+   "caption": "The exiles in the pantry philosophise by one candle.",
+   "caption_ru": "Изгнанники в кладовой философствуют при одной свече."
+  },
+  {
+   "part": "IV.7",
+   "after": 14,
+   "art": "1106_poverdovnya_verses",
+   "caption": "Captain Poverdovnya reads his verses to the guest from Petersburg.",
+   "caption_ru": "Капитан Повердовня читает стихи петербургской гостье."
+  },
+  {
+   "part": "IV.7",
+   "after": 44,
+   "art": "1108_many_years",
+   "caption": "Akhilla's Many Years makes the whole house tremble.",
+   "caption_ru": "Ахиллино «Многая лета» сотрясает весь дом."
+  },
+  {
+   "part": "IV.8",
+   "after": 16,
+   "art": "1111_chair_whisker",
+   "caption": "The trial of courage: Varnava before the captain's whisker.",
+   "caption_ru": "Испытание храбрости: Варнава перед усом капитана."
+  },
+  {
+   "part": "IV.10",
+   "after": 20,
+   "art": "1115_boots_dawn",
+   "caption": "Varnava puts on his boots in the dawn street.",
+   "caption_ru": "Варнава обувается на рассветной улице."
+  },
+  {
+   "part": "IV.12",
+   "after": 6,
+   "art": "1118_dying",
+   "caption": "Natalya Nikolaevna in the exile's yellow little room.",
+   "caption_ru": "Наталья Николаевна в жёлтенькой комнатке ссыльного."
+  },
+  {
+   "part": "IV.12",
+   "after": 10,
+   "art": "1119_altar_dream",
+   "caption": "Natalya's dream: the altar of the huge pillars.",
+   "caption_ru": "Сон Натальи Николаевны: алтарь с огромными столпами."
+  },
+  {
+   "part": "V.1",
+   "after": 4,
+   "art": "1121_funeral",
+   "caption": "Natalya Nikolaevna's funeral in the slush.",
+   "caption_ru": "Похороны Натальи Николаевны по слякоти."
+  },
+  {
+   "part": "V.2",
+   "after": 44,
+   "art": "1203_demanded_petition",
+   "caption": "Tuberozov writes the \"Demanded Most Humble Petition\"",
+   "caption_ru": "Туберозов пишет «Требуемую покорнейшую просьбу»"
+  },
+  {
+   "part": "V.3",
+   "after": 32,
+   "art": "1207_gate_embrace",
+   "caption": "At the gate: Akhilla and Tuberozov embrace in the britzka",
+   "caption_ru": "У ворот: Ахилла и Туберозов обнялись в бричке"
+  },
+  {
+   "part": "V.4",
+   "after": 82,
+   "art": "1213_prostrations_snow",
+   "caption": "Night prostrations in the snow of the kitchen garden",
+   "caption_ru": "Ночные поклоны на снегу огорода"
+  },
+  {
+   "part": "V.5",
+   "after": 34,
+   "art": "1217_death",
+   "caption": "The death of Archpriest Tuberozov",
+   "caption_ru": "Кончина протопопа Туберозова"
+  },
+  {
+   "part": "V.8",
+   "after": 8,
+   "art": "1223_graveside_speech",
+   "caption": "Akhilla's word at the grave",
+   "caption_ru": "Слово Ахиллы над могилой"
+  },
+  {
+   "part": "V.9",
+   "after": 17,
+   "art": "1302_plank_bed",
+   "caption": "Akhilla lies in the dark closet: wounded by the death of the archpriest",
+   "caption_ru": "Ахилла лежит в тёмном чуланчике: уязвлён кончиной протопопа"
+  },
+  {
+   "part": "V.10",
+   "after": 2,
+   "art": "1305_altar_curtain",
+   "caption": "Ears to the altar curtain: Akhilla and Zakhary listen to the new archpriest",
+   "caption_ru": "Ухо к завесе: Ахилла и Захария слушают нового протопопа"
+  },
+  {
+   "part": "V.11",
+   "after": 18,
+   "art": "1308_eaten_bills",
+   "caption": "I ate them! Akhilla and the flatbread with the banknote",
+   "caption_ru": "Я их съел! Ахилла и лепёшка с ассигнацией"
+  },
+  {
+   "part": "V.12",
+   "after": 9,
+   "art": "1310_cherub_crowd",
+   "caption": "The pyramid for Savely comes to town on nine sledges",
+   "caption_ru": "Пирамида для Савелия приехала в город на девяти санях"
+  },
+  {
+   "part": "V.12",
+   "after": 44,
+   "art": "1312_dwarf_funeral",
+   "caption": "The last burial of the dwarf Nikolai Afanasyevich",
+   "caption_ru": "Похороны карлика Николая Афанасьевича"
+  },
+  {
+   "part": "V.14",
+   "after": 4,
+   "art": "1315_cemetery_gate",
+   "caption": "Night at the cemetery trench",
+   "caption_ru": "Ночью у кладбищенского рва"
+  },
+  {
+   "part": "V.15",
+   "after": 6,
+   "art": "1317_spirit_wagons",
+   "caption": "The carters pull the deacon and the 'devil' out of the ditch",
+   "caption_ru": "Обозчики вытаскивают дьякона и «черта» изо рва"
+  },
+  {
+   "part": "V.16",
+   "after": 2,
+   "art": "1318_devil_in_office",
+   "caption": "The gentry of Starogorod over the shivering devil",
+   "caption_ru": "Старогородская аристократия над дрожащим чертом"
+  },
+  {
+   "part": "V.17",
+   "after": 4,
+   "art": "1320_unmasking",
+   "caption": "Strip, and show who you are",
+   "caption_ru": "Раздевайся и покажи, кто ты такой"
+  },
+  {
+   "part": "V.19",
+   "after": 23,
+   "art": "1324_confession",
+   "caption": "Forgive me, for Christ's sake",
+   "caption_ru": "Простите меня, Христа ради"
+  },
+  {
+   "part": "V.20",
+   "after": 3,
+   "art": "1326_easter_graves",
+   "caption": "Easter morning at the old cemetery",
+   "caption_ru": "Светлое утро на старом кладбище"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "101_tuberozov_portrait"
+  },
+  {
+   "id": 2,
+   "art": "102_zakhary_portrait"
+  },
+  {
+   "id": 3,
+   "art": "103_akhilla_expelled"
+  },
+  {
+   "id": 14,
+   "art": "104_choir_wounded"
+  },
+  {
+   "id": 22,
+   "art": "105_porch_wounded"
+  },
+  {
+   "id": 27,
+   "art": "106_blue_house"
+  },
+  {
+   "id": 29,
+   "art": "107_hen_house"
+  },
+  {
+   "id": 31,
+   "art": "108_akhilla_cottage"
+  },
+  {
+   "id": 32,
+   "art": "109_esperansa_roof"
+  },
+  {
+   "id": 45,
+   "art": "110_doubtfulness"
+  },
+  {
+   "id": 53,
+   "art": "111_cart_staff"
+  },
+  {
+   "id": 89,
+   "art": "112_galloping_deacon"
+  },
+  {
+   "id": 113,
+   "art": "113_tea_guests"
+  },
+  {
+   "id": 119,
+   "art": "114_knob_eye"
+  },
+  {
+   "id": 136,
+   "art": "115_akhilla_laughs"
+  },
+  {
+   "id": 154,
+   "art": "116_stick_locked"
+  },
+  {
+   "id": 163,
+   "art": "117_akhilla_weeps"
+  },
+  {
+   "id": 170,
+   "art": "118_cain_window"
+  },
+  {
+   "id": 173,
+   "art": "119_lament"
+  },
+  {
+   "id": 184,
+   "art": "120_threat"
+  },
+  {
+   "id": 188,
+   "art": "121_bridge_night"
+  },
+  {
+   "id": 194,
+   "art": "122_bed_made"
+  },
+  {
+   "id": 204,
+   "art": "123_window_peace"
+  },
+  {
+   "id": 235,
+   "art": "124_returns"
+  },
+  {
+   "id": 239,
+   "art": "125_blessing"
+  },
+  {
+   "id": 249,
+   "art": "126_pacing"
+  },
+  {
+   "id": 257,
+   "art": "127_blue_book"
+  },
+  {
+   "id": 260,
+   "art": "201_desk_calendar"
+  },
+  {
+   "id": 266,
+   "art": "202_consistory_chancery"
+  },
+  {
+   "id": 268,
+   "art": "203_bishop_audience"
+  },
+  {
+   "id": 270,
+   "art": "204_dinner_story"
+  },
+  {
+   "id": 286,
+   "art": "205_chapel_wrecked"
+  },
+  {
+   "id": 290,
+   "art": "206_governor_chancery"
+  },
+  {
+   "id": 293,
+   "art": "207_pizonsky_sowing"
+  },
+  {
+   "id": 294,
+   "art": "208_sermon_transfiguration"
+  },
+  {
+   "id": 296,
+   "art": "209_threshold_lilies"
+  },
+  {
+   "id": 297,
+   "art": "210_orphan_question"
+  },
+  {
+   "id": 304,
+   "art": "211_ink_blot_diary"
+  },
+  {
+   "id": 306,
+   "art": "212_garden_swing"
+  },
+  {
+   "id": 307,
+   "art": "213_dispute_solomon"
+  },
+  {
+   "id": 310,
+   "art": "214_fish_soup_wait"
+  },
+  {
+   "id": 313,
+   "art": "215_plodomasovo_manor"
+  },
+  {
+   "id": 314,
+   "art": "216_droshky_dwarf"
+  },
+  {
+   "id": 324,
+   "art": "217_round_room"
+  },
+  {
+   "id": 327,
+   "art": "218_marfa_audience"
+  },
+  {
+   "id": 362,
+   "art": "219_loneliness"
+  },
+  {
+   "id": 383,
+   "art": "220_gifts"
+  },
+  {
+   "id": 389,
+   "art": "221_cassock_gift"
+  },
+  {
+   "id": 393,
+   "art": "301_dwarf_at_manor"
+  },
+  {
+   "id": 400,
+   "art": "302_ice_hole"
+  },
+  {
+   "id": 402,
+   "art": "303_kvass_cellar"
+  },
+  {
+   "id": 403,
+   "art": "304_regulation_book"
+  },
+  {
+   "id": 408,
+   "art": "305_cathedral_royal_day"
+  },
+  {
+   "id": 427,
+   "art": "306_governor_quarrel"
+  },
+  {
+   "id": 429,
+   "art": "307_organ_and_siskin"
+  },
+  {
+   "id": 444,
+   "art": "308_bizyukina_insult"
+  },
+  {
+   "id": 445,
+   "art": "309_marfa_grave"
+  },
+  {
+   "id": 451,
+   "art": "310_name_day_feast"
+  },
+  {
+   "id": 455,
+   "art": "311_akhilla_arrives"
+  },
+  {
+   "id": 460,
+   "art": "312_doctor_on_cupboard"
+  },
+  {
+   "id": 462,
+   "art": "313_temperance_desk"
+  },
+  {
+   "id": 468,
+   "art": "314_spurs_broken"
+  },
+  {
+   "id": 472,
+   "art": "315_circus_wrestling"
+  },
+  {
+   "id": 473,
+   "art": "401_nettle_danilka"
+  },
+  {
+   "id": 474,
+   "art": "402_varnava_arrives"
+  },
+  {
+   "id": 480,
+   "art": "403_dissection_class"
+  },
+  {
+   "id": 482,
+   "art": "404_zakhary_tears"
+  },
+  {
+   "id": 485,
+   "art": "405_lyalin_shop"
+  },
+  {
+   "id": 496,
+   "art": "408_pavel_walks_home"
+  },
+  {
+   "id": 500,
+   "art": "409_governor_ball"
+  },
+  {
+   "id": 503,
+   "art": "411_tuganov_plodomasovo"
+  },
+  {
+   "id": 507,
+   "art": "412_night_diary"
+  },
+  {
+   "id": 509,
+   "art": "413_window_prayer"
+  },
+  {
+   "id": 512,
+   "art": "415_cliff_statue"
+  },
+  {
+   "id": 537,
+   "art": "416_white_commander"
+  },
+  {
+   "id": 538,
+   "art": "417_akhilla_horse"
+  },
+  {
+   "id": 546,
+   "art": "418_bathers_rock"
+  },
+  {
+   "id": 565,
+   "art": "419_bench_undress"
+  },
+  {
+   "id": 583,
+   "art": "420_five_on_rock"
+  },
+  {
+   "id": 603,
+   "art": "421_pizonsky_echo"
+  },
+  {
+   "id": 661,
+   "art": "423_dunking"
+  },
+  {
+   "id": 663,
+   "art": "501_tilbury_window"
+  },
+  {
+   "id": 671,
+   "art": "502_akhilla_confesses"
+  },
+  {
+   "id": 679,
+   "art": "503_road_to_cathedral"
+  },
+  {
+   "id": 717,
+   "art": "504_vestibule_bier"
+  },
+  {
+   "id": 720,
+   "art": "505_noon_street"
+  },
+  {
+   "id": 722,
+   "art": "506_churchyard_hens"
+  },
+  {
+   "id": 724,
+   "art": "507_fence_garden_bones"
+  },
+  {
+   "id": 740,
+   "art": "508_bench_tale"
+  },
+  {
+   "id": 760,
+   "art": "509_hens_shoo_mother"
+  },
+  {
+   "id": 764,
+   "art": "510_school_room"
+  },
+  {
+   "id": 768,
+   "art": "511_danilka_evening"
+  },
+  {
+   "id": 775,
+   "art": "512_empty_room_mother"
+  },
+  {
+   "id": 796,
+   "art": "513_bizyukina_parlour"
+  },
+  {
+   "id": 802,
+   "art": "514_night_capor_run"
+  },
+  {
+   "id": 810,
+   "art": "515_stripped_room"
+  },
+  {
+   "id": 814,
+   "art": "516_mother_grave"
+  },
+  {
+   "id": 818,
+   "art": "517_akhilla_fence_night"
+  },
+  {
+   "id": 823,
+   "art": "518_cherry_bush"
+  },
+  {
+   "id": 851,
+   "art": "519_prosvirnya_complains"
+  },
+  {
+   "id": 865,
+   "art": "520_holy_water_kitchen"
+  },
+  {
+   "id": 887,
+   "art": "521_dinner_table"
+  },
+  {
+   "id": 910,
+   "art": "522_plates_smash"
+  },
+  {
+   "id": 919,
+   "art": "523_shards_door"
+  },
+  {
+   "id": 936,
+   "art": "601_shed_bones"
+  },
+  {
+   "id": 953,
+   "art": "602_trough_parade"
+  },
+  {
+   "id": 964,
+   "art": "603_akhilla_meets_teacher"
+  },
+  {
+   "id": 978,
+   "art": "604_boulder"
+  },
+  {
+   "id": 992,
+   "art": "605_morning_after"
+  },
+  {
+   "id": 1008,
+   "art": "606_akhilla_drags_danilka"
+  },
+  {
+   "id": 1032,
+   "art": "607_tea_table"
+  },
+  {
+   "id": 1059,
+   "art": "608_pipes_and_canary"
+  },
+  {
+   "id": 1074,
+   "art": "609_zakhary_house"
+  },
+  {
+   "id": 1105,
+   "art": "610_street_danilka"
+  },
+  {
+   "id": 1126,
+   "art": "611_captain_house_hill"
+  },
+  {
+   "id": 1138,
+   "art": "612_dwarfs_enter"
+  },
+  {
+   "id": 1164,
+   "art": "613_dwarf_sister_table"
+  },
+  {
+   "id": 1204,
+   "art": "614_marfa_knitting"
+  },
+  {
+   "id": 1231,
+   "art": "615_name_day_church"
+  },
+  {
+   "id": 1235,
+   "art": "616_rubles_porch"
+  },
+  {
+   "id": 1236,
+   "art": "617_three_carts"
+  },
+  {
+   "id": 1246,
+   "art": "618_reading_letters"
+  },
+  {
+   "id": 1256,
+   "art": "619_empty_knitting_room"
+  },
+  {
+   "id": 1287,
+   "art": "620_ladies_plead"
+  },
+  {
+   "id": 1295,
+   "art": "701_dwarf_tells"
+  },
+  {
+   "id": 1308,
+   "art": "702_orangery_rock"
+  },
+  {
+   "id": 1322,
+   "art": "703_emperor_hand"
+  },
+  {
+   "id": 1348,
+   "art": "704_ladies_bargain"
+  },
+  {
+   "id": 1354,
+   "art": "705_bear_costumes"
+  },
+  {
+   "id": 1362,
+   "art": "706_petrovka_carriage"
+  },
+  {
+   "id": 1383,
+   "art": "707_prayer_table"
+  },
+  {
+   "id": 1397,
+   "art": "708_finger_count"
+  },
+  {
+   "id": 1436,
+   "art": "709_dwarf_on_palm"
+  },
+  {
+   "id": 1453,
+   "art": "710_old_church"
+  },
+  {
+   "id": 1461,
+   "art": "711_dust_on_hill"
+  },
+  {
+   "id": 1491,
+   "art": "712_camellias"
+  },
+  {
+   "id": 1504,
+   "art": "713_bizyukin_house"
+  },
+  {
+   "id": 1505,
+   "art": "714_parlor_despair"
+  },
+  {
+   "id": 1508,
+   "art": "715_stripped_study"
+  },
+  {
+   "id": 1551,
+   "art": "716_song_school"
+  },
+  {
+   "id": 1576,
+   "art": "717_guests_arrive"
+  },
+  {
+   "id": 1585,
+   "art": "718_vase_falls"
+  },
+  {
+   "id": 1604,
+   "art": "719_peas_urchins"
+  },
+  {
+   "id": 1620,
+   "art": "720_lecture"
+  },
+  {
+   "id": 1647,
+   "art": "721_lovesick"
+  },
+  {
+   "id": 1655,
+   "art": "801_study_door_towel"
+  },
+  {
+   "id": 1661,
+   "art": "802_yes_on_the_sofa"
+  },
+  {
+   "id": 1701,
+   "art": "803_hanging_portraits"
+  },
+  {
+   "id": 1734,
+   "art": "804_name_the_enemies"
+  },
+  {
+   "id": 1762,
+   "art": "805_guest_room_night"
+  },
+  {
+   "id": 1794,
+   "art": "806_grey_wolf"
+  },
+  {
+   "id": 1812,
+   "art": "807_archpriest_house_night"
+  },
+  {
+   "id": 1834,
+   "art": "808_lowing_cattle"
+  },
+  {
+   "id": 1842,
+   "art": "809_bizyukina_rooms_dressed"
+  },
+  {
+   "id": 1871,
+   "art": "810_varnava_shoved_out"
+  },
+  {
+   "id": 1901,
+   "art": "811_reconciling_varnava"
+  },
+  {
+   "id": 1942,
+   "art": "812_danilka_petition"
+  },
+  {
+   "id": 1975,
+   "art": "813_pen_on_the_floor"
+  },
+  {
+   "id": 1994,
+   "art": "814_danilka_kicked_out"
+  },
+  {
+   "id": 2001,
+   "art": "815_dusk_to_police_chief"
+  },
+  {
+   "id": 2004,
+   "art": "816_tuberozov_tuganov"
+  },
+  {
+   "id": 2032,
+   "art": "817_rout_blessing"
+  },
+  {
+   "id": 2046,
+   "art": "818_pure_russian_blood"
+  },
+  {
+   "id": 2076,
+   "art": "819_bishop_dinner_table"
+  },
+  {
+   "id": 2111,
+   "art": "820_faith_a_luxury"
+  },
+  {
+   "id": 2137,
+   "art": "901_hall_argument"
+  },
+  {
+   "id": 2199,
+   "art": "902_six_horses"
+  },
+  {
+   "id": 2245,
+   "art": "903_supper_toast"
+  },
+  {
+   "id": 2268,
+   "art": "904_night_street"
+  },
+  {
+   "id": 2270,
+   "art": "905_lampopo_arbor"
+  },
+  {
+   "id": 2314,
+   "art": "906_varnava_out"
+  },
+  {
+   "id": 2366,
+   "art": "907_garden_gate"
+  },
+  {
+   "id": 2393,
+   "art": "908_night_house"
+  },
+  {
+   "id": 2394,
+   "art": "909_bedroom_talk"
+  },
+  {
+   "id": 2413,
+   "art": "910_study_dawn"
+  },
+  {
+   "id": 2419,
+   "art": "911_window_pipes"
+  },
+  {
+   "id": 2427,
+   "art": "912_gypsy_pipes"
+  },
+  {
+   "id": 2448,
+   "art": "913_the_paper"
+  },
+  {
+   "id": 2456,
+   "art": "914_deacon_bruise"
+  },
+  {
+   "id": 2479,
+   "art": "915_cathedral_morning"
+  },
+  {
+   "id": 2484,
+   "art": "916_desk_letters"
+  },
+  {
+   "id": 2498,
+   "art": "917_post_parlour"
+  },
+  {
+   "id": 2536,
+   "art": "918_post_shame"
+  },
+  {
+   "id": 2556,
+   "art": "919_secret_letter"
+  },
+  {
+   "id": 2587,
+   "art": "920_evening_fields"
+  },
+  {
+   "id": 2588,
+   "art": "921_locked_door"
+  },
+  {
+   "id": 2597,
+   "art": "1001_locked_room_laugh"
+  },
+  {
+   "id": 2649,
+   "art": "1002_dictated_confession"
+  },
+  {
+   "id": 2668,
+   "art": "1003_promissory_note"
+  },
+  {
+   "id": 2705,
+   "art": "1004_tarantass_morning"
+  },
+  {
+   "id": 2708,
+   "art": "1005_forest_road_walk"
+  },
+  {
+   "id": 2714,
+   "art": "1006_korolkov_verkh"
+  },
+  {
+   "id": 2718,
+   "art": "1007_sleep_by_spring"
+  },
+  {
+   "id": 2726,
+   "art": "1008_knight_legend"
+  },
+  {
+   "id": 2736,
+   "art": "1009_storm_gathers"
+  },
+  {
+   "id": 2739,
+   "art": "1010_lightning_spring"
+  },
+  {
+   "id": 2743,
+   "art": "1011_felled_oak_raven"
+  },
+  {
+   "id": 2745,
+   "art": "1012_after_the_storm"
+  },
+  {
+   "id": 2758,
+   "art": "1013_yard_return"
+  },
+  {
+   "id": 2781,
+   "art": "1014_night_notes"
+  },
+  {
+   "id": 2792,
+   "art": "1015_sermon"
+  },
+  {
+   "id": 2807,
+   "art": "1016_parting"
+  },
+  {
+   "id": 2819,
+   "art": "1017_akhilla_moves_in"
+  },
+  {
+   "id": 2834,
+   "art": "1018_dwarf_at_tub"
+  },
+  {
+   "id": 2855,
+   "art": "1019_night_rider"
+  },
+  {
+   "id": 2872,
+   "art": "1020_akhilla_tells"
+  },
+  {
+   "id": 2895,
+   "art": "1021_old_hare"
+  },
+  {
+   "id": 2909,
+   "art": "1022_estate_mordokonaki"
+  },
+  {
+   "id": 2916,
+   "art": "1101_morning_snack"
+  },
+  {
+   "id": 2948,
+   "art": "1102_name_day_evening"
+  },
+  {
+   "id": 2949,
+   "art": "1103_pantry_exiles"
+  },
+  {
+   "id": 2985,
+   "art": "1104_ferry_hut"
+  },
+  {
+   "id": 2994,
+   "art": "1105_sherry_table"
+  },
+  {
+   "id": 3014,
+   "art": "1106_poverdovnya_verses"
+  },
+  {
+   "id": 3042,
+   "art": "1107_goblet_poem"
+  },
+  {
+   "id": 3059,
+   "art": "1108_many_years"
+  },
+  {
+   "id": 3102,
+   "art": "1109_choirmaster_boast"
+  },
+  {
+   "id": 3125,
+   "art": "1110_colonel_whisker"
+  },
+  {
+   "id": 3134,
+   "art": "1111_chair_whisker"
+  },
+  {
+   "id": 3162,
+   "art": "1112_panic_lamp"
+  },
+  {
+   "id": 3165,
+   "art": "1113_kitchen_knife"
+  },
+  {
+   "id": 3180,
+   "art": "1114_dark_office"
+  },
+  {
+   "id": 3203,
+   "art": "1115_boots_dawn"
+  },
+  {
+   "id": 3217,
+   "art": "1116_skeleton_stand"
+  },
+  {
+   "id": 3221,
+   "art": "1117_note_in_bed"
+  },
+  {
+   "id": 3232,
+   "art": "1118_dying"
+  },
+  {
+   "id": 3246,
+   "art": "1119_altar_dream"
+  },
+  {
+   "id": 3277,
+   "art": "1120_moon_window"
+  },
+  {
+   "id": 3288,
+   "art": "1121_funeral"
+  },
+  {
+   "id": 3294,
+   "art": "1122_petition_tea"
+  },
+  {
+   "id": 3327,
+   "art": "1201_cemetery_ninth_day"
+  },
+  {
+   "id": 3346,
+   "art": "1202_dwarf_sickbed"
+  },
+  {
+   "id": 3374,
+   "art": "1203_demanded_petition"
+  },
+  {
+   "id": 3378,
+   "art": "1204_road_home"
+  },
+  {
+   "id": 3394,
+   "art": "1205_akhilla_at_window"
+  },
+  {
+   "id": 3411,
+   "art": "1206_town_from_hill"
+  },
+  {
+   "id": 3419,
+   "art": "1207_gate_embrace"
+  },
+  {
+   "id": 3425,
+   "art": "1208_empty_bed"
+  },
+  {
+   "id": 3443,
+   "art": "1209_petersburg_street"
+  },
+  {
+   "id": 3447,
+   "art": "1210_editorial_office"
+  },
+  {
+   "id": 3453,
+   "art": "1211_samovar_talk"
+  },
+  {
+   "id": 3493,
+   "art": "1212_flact_dispute"
+  },
+  {
+   "id": 3531,
+   "art": "1213_prostrations_snow"
+  },
+  {
+   "id": 3550,
+   "art": "1214_garden_dawn"
+  },
+  {
+   "id": 3564,
+   "art": "1215_sickbed"
+  },
+  {
+   "id": 3595,
+   "art": "1216_last_confession"
+  },
+  {
+   "id": 3610,
+   "art": "1217_death"
+  },
+  {
+   "id": 3613,
+   "art": "1218_house_of_the_dead"
+  },
+  {
+   "id": 3616,
+   "art": "1219_reading_gospel"
+  },
+  {
+   "id": 3635,
+   "art": "1220_dawn_coffin"
+  },
+  {
+   "id": 3673,
+   "art": "1221_funeral_procession"
+  },
+  {
+   "id": 3676,
+   "art": "1222_cemetery_gate"
+  },
+  {
+   "id": 3677,
+   "art": "1223_graveside_speech"
+  },
+  {
+   "id": 3687,
+   "art": "1301_empty_house"
+  },
+  {
+   "id": 3697,
+   "art": "1302_plank_bed"
+  },
+  {
+   "id": 3728,
+   "art": "1303_forget"
+  },
+  {
+   "id": 3771,
+   "art": "1304_selling"
+  },
+  {
+   "id": 3794,
+   "art": "1305_altar_curtain"
+  },
+  {
+   "id": 3805,
+   "art": "1306_subscription"
+  },
+  {
+   "id": 3828,
+   "art": "1307_october_road"
+  },
+  {
+   "id": 3835,
+   "art": "1308_eaten_bills"
+  },
+  {
+   "id": 3878,
+   "art": "1309_stoneyard"
+  },
+  {
+   "id": 3887,
+   "art": "1310_cherub_crowd"
+  },
+  {
+   "id": 3912,
+   "art": "1311_melancholy"
+  },
+  {
+   "id": 3931,
+   "art": "1312_dwarf_funeral"
+  },
+  {
+   "id": 3938,
+   "art": "1313_thaw_river"
+  },
+  {
+   "id": 3940,
+   "art": "1314_night_street"
+  },
+  {
+   "id": 3946,
+   "art": "1315_cemetery_gate"
+  },
+  {
+   "id": 3959,
+   "art": "1316_devil_struggle"
+  },
+  {
+   "id": 3963,
+   "art": "1317_spirit_wagons"
+  },
+  {
+   "id": 3970,
+   "art": "1318_devil_in_office"
+  },
+  {
+   "id": 3985,
+   "art": "1319_stones_window"
+  },
+  {
+   "id": 3988,
+   "art": "1320_unmasking"
+  },
+  {
+   "id": 4005,
+   "art": "1321_danilka_questioned"
+  },
+  {
+   "id": 4028,
+   "art": "1322_doorposts"
+  },
+  {
+   "id": 4034,
+   "art": "1323_hospital_ward"
+  },
+  {
+   "id": 4066,
+   "art": "1324_confession"
+  },
+  {
+   "id": 4089,
+   "art": "1325_last_night"
+  },
+  {
+   "id": 4096,
+   "art": "1326_easter_graves"
+  }
+ ],
+ "art_alt": {
+  "101_tuberozov_portrait": "Illustration: tuberozov portrait",
+  "102_zakhary_portrait": "Illustration: zakhary portrait",
+  "103_akhilla_expelled": "Illustration: akhilla expelled",
+  "104_choir_wounded": "Illustration: choir wounded",
+  "105_porch_wounded": "Illustration: porch wounded",
+  "106_blue_house": "Illustration: blue house",
+  "107_hen_house": "Illustration: hen house",
+  "108_akhilla_cottage": "Illustration: akhilla cottage",
+  "109_esperansa_roof": "Illustration: esperansa roof",
+  "110_doubtfulness": "Illustration: doubtfulness",
+  "111_cart_staff": "Illustration: cart staff",
+  "112_galloping_deacon": "Illustration: galloping deacon",
+  "113_tea_guests": "Illustration: tea guests",
+  "114_knob_eye": "Illustration: knob eye",
+  "115_akhilla_laughs": "Illustration: akhilla laughs",
+  "116_stick_locked": "Illustration: stick locked",
+  "117_akhilla_weeps": "Illustration: akhilla weeps",
+  "118_cain_window": "Illustration: cain window",
+  "119_lament": "Illustration: lament",
+  "120_threat": "Illustration: threat",
+  "121_bridge_night": "Illustration: bridge night",
+  "122_bed_made": "Illustration: bed made",
+  "123_window_peace": "Illustration: window peace",
+  "124_returns": "Illustration: returns",
+  "125_blessing": "Illustration: blessing",
+  "126_pacing": "Illustration: pacing",
+  "127_blue_book": "Illustration: blue book",
+  "201_desk_calendar": "Illustration: desk calendar",
+  "202_consistory_chancery": "Illustration: consistory chancery",
+  "203_bishop_audience": "Illustration: bishop audience",
+  "204_dinner_story": "Illustration: dinner story",
+  "205_chapel_wrecked": "Illustration: chapel wrecked",
+  "206_governor_chancery": "Illustration: governor chancery",
+  "207_pizonsky_sowing": "Illustration: pizonsky sowing",
+  "208_sermon_transfiguration": "Illustration: sermon transfiguration",
+  "209_threshold_lilies": "Illustration: threshold lilies",
+  "210_orphan_question": "Illustration: orphan question",
+  "211_ink_blot_diary": "Illustration: ink blot diary",
+  "212_garden_swing": "Illustration: garden swing",
+  "213_dispute_solomon": "Illustration: dispute solomon",
+  "214_fish_soup_wait": "Illustration: fish soup wait",
+  "215_plodomasovo_manor": "Illustration: plodomasovo manor",
+  "216_droshky_dwarf": "Illustration: droshky dwarf",
+  "217_round_room": "Illustration: round room",
+  "218_marfa_audience": "Illustration: marfa audience",
+  "219_loneliness": "Illustration: loneliness",
+  "220_gifts": "Illustration: gifts",
+  "221_cassock_gift": "Illustration: cassock gift",
+  "301_dwarf_at_manor": "Illustration: dwarf at manor",
+  "302_ice_hole": "Illustration: ice hole",
+  "303_kvass_cellar": "Illustration: kvass cellar",
+  "304_regulation_book": "Illustration: regulation book",
+  "305_cathedral_royal_day": "Illustration: cathedral royal day",
+  "306_governor_quarrel": "Illustration: governor quarrel",
+  "307_organ_and_siskin": "Illustration: organ and siskin",
+  "308_bizyukina_insult": "Illustration: bizyukina insult",
+  "309_marfa_grave": "Illustration: marfa grave",
+  "310_name_day_feast": "Illustration: name day feast",
+  "311_akhilla_arrives": "Illustration: akhilla arrives",
+  "312_doctor_on_cupboard": "Illustration: doctor on cupboard",
+  "313_temperance_desk": "Illustration: temperance desk",
+  "314_spurs_broken": "Illustration: spurs broken",
+  "315_circus_wrestling": "Illustration: circus wrestling",
+  "401_nettle_danilka": "Illustration: nettle danilka",
+  "402_varnava_arrives": "Illustration: varnava arrives",
+  "403_dissection_class": "Illustration: dissection class",
+  "404_zakhary_tears": "Illustration: zakhary tears",
+  "405_lyalin_shop": "Illustration: lyalin shop",
+  "408_pavel_walks_home": "Illustration: pavel walks home",
+  "409_governor_ball": "Illustration: governor ball",
+  "411_tuganov_plodomasovo": "Illustration: tuganov plodomasovo",
+  "412_night_diary": "Illustration: night diary",
+  "413_window_prayer": "Illustration: window prayer",
+  "415_cliff_statue": "Illustration: cliff statue",
+  "416_white_commander": "Illustration: white commander",
+  "417_akhilla_horse": "Illustration: akhilla horse",
+  "418_bathers_rock": "Illustration: bathers rock",
+  "419_bench_undress": "Illustration: bench undress",
+  "420_five_on_rock": "Illustration: five on rock",
+  "421_pizonsky_echo": "Illustration: pizonsky echo",
+  "423_dunking": "Illustration: dunking",
+  "501_tilbury_window": "Illustration: tilbury window",
+  "502_akhilla_confesses": "Illustration: akhilla confesses",
+  "503_road_to_cathedral": "Illustration: road to cathedral",
+  "504_vestibule_bier": "Illustration: vestibule bier",
+  "505_noon_street": "Illustration: noon street",
+  "506_churchyard_hens": "Illustration: churchyard hens",
+  "507_fence_garden_bones": "Illustration: fence garden bones",
+  "508_bench_tale": "Illustration: bench tale",
+  "509_hens_shoo_mother": "Illustration: hens shoo mother",
+  "510_school_room": "Illustration: school room",
+  "511_danilka_evening": "Illustration: danilka evening",
+  "512_empty_room_mother": "Illustration: empty room mother",
+  "513_bizyukina_parlour": "Illustration: bizyukina parlour",
+  "514_night_capor_run": "Illustration: night capor run",
+  "515_stripped_room": "Illustration: stripped room",
+  "516_mother_grave": "Illustration: mother grave",
+  "517_akhilla_fence_night": "Illustration: akhilla fence night",
+  "518_cherry_bush": "Illustration: cherry bush",
+  "519_prosvirnya_complains": "Illustration: prosvirnya complains",
+  "520_holy_water_kitchen": "Illustration: holy water kitchen",
+  "521_dinner_table": "Illustration: dinner table",
+  "522_plates_smash": "Illustration: plates smash",
+  "523_shards_door": "Illustration: shards door",
+  "601_shed_bones": "Illustration: shed bones",
+  "602_trough_parade": "Illustration: trough parade",
+  "603_akhilla_meets_teacher": "Illustration: akhilla meets teacher",
+  "604_boulder": "Illustration: boulder",
+  "605_morning_after": "Illustration: morning after",
+  "606_akhilla_drags_danilka": "Illustration: akhilla drags danilka",
+  "607_tea_table": "Illustration: tea table",
+  "608_pipes_and_canary": "Illustration: pipes and canary",
+  "609_zakhary_house": "Illustration: zakhary house",
+  "610_street_danilka": "Illustration: street danilka",
+  "611_captain_house_hill": "Illustration: captain house hill",
+  "612_dwarfs_enter": "Illustration: dwarfs enter",
+  "613_dwarf_sister_table": "Illustration: dwarf sister table",
+  "614_marfa_knitting": "Illustration: marfa knitting",
+  "615_name_day_church": "Illustration: name day church",
+  "616_rubles_porch": "Illustration: rubles porch",
+  "617_three_carts": "Illustration: three carts",
+  "618_reading_letters": "Illustration: reading letters",
+  "619_empty_knitting_room": "Illustration: empty knitting room",
+  "620_ladies_plead": "Illustration: ladies plead",
+  "701_dwarf_tells": "Illustration: dwarf tells",
+  "702_orangery_rock": "Illustration: orangery rock",
+  "703_emperor_hand": "Illustration: emperor hand",
+  "704_ladies_bargain": "Illustration: ladies bargain",
+  "705_bear_costumes": "Illustration: bear costumes",
+  "706_petrovka_carriage": "Illustration: petrovka carriage",
+  "707_prayer_table": "Illustration: prayer table",
+  "708_finger_count": "Illustration: finger count",
+  "709_dwarf_on_palm": "Illustration: dwarf on palm",
+  "710_old_church": "Illustration: old church",
+  "711_dust_on_hill": "Illustration: dust on hill",
+  "712_camellias": "Illustration: camellias",
+  "713_bizyukin_house": "Illustration: bizyukin house",
+  "714_parlor_despair": "Illustration: parlor despair",
+  "715_stripped_study": "Illustration: stripped study",
+  "716_song_school": "Illustration: song school",
+  "717_guests_arrive": "Illustration: guests arrive",
+  "718_vase_falls": "Illustration: vase falls",
+  "719_peas_urchins": "Illustration: peas urchins",
+  "720_lecture": "Illustration: lecture",
+  "721_lovesick": "Illustration: lovesick",
+  "801_study_door_towel": "Illustration: study door towel",
+  "802_yes_on_the_sofa": "Illustration: yes on the sofa",
+  "803_hanging_portraits": "Illustration: hanging portraits",
+  "804_name_the_enemies": "Illustration: name the enemies",
+  "805_guest_room_night": "Illustration: guest room night",
+  "806_grey_wolf": "Illustration: grey wolf",
+  "807_archpriest_house_night": "Illustration: archpriest house night",
+  "808_lowing_cattle": "Illustration: lowing cattle",
+  "809_bizyukina_rooms_dressed": "Illustration: bizyukina rooms dressed",
+  "810_varnava_shoved_out": "Illustration: varnava shoved out",
+  "811_reconciling_varnava": "Illustration: reconciling varnava",
+  "812_danilka_petition": "Illustration: danilka petition",
+  "813_pen_on_the_floor": "Illustration: pen on the floor",
+  "814_danilka_kicked_out": "Illustration: danilka kicked out",
+  "815_dusk_to_police_chief": "Illustration: dusk to police chief",
+  "816_tuberozov_tuganov": "Illustration: tuberozov tuganov",
+  "817_rout_blessing": "Illustration: rout blessing",
+  "818_pure_russian_blood": "Illustration: pure russian blood",
+  "819_bishop_dinner_table": "Illustration: bishop dinner table",
+  "820_faith_a_luxury": "Illustration: faith a luxury",
+  "901_hall_argument": "Illustration: hall argument",
+  "902_six_horses": "Illustration: six horses",
+  "903_supper_toast": "Illustration: supper toast",
+  "904_night_street": "Illustration: night street",
+  "905_lampopo_arbor": "Illustration: lampopo arbor",
+  "906_varnava_out": "Illustration: varnava out",
+  "907_garden_gate": "Illustration: garden gate",
+  "908_night_house": "Illustration: night house",
+  "909_bedroom_talk": "Illustration: bedroom talk",
+  "910_study_dawn": "Illustration: study dawn",
+  "911_window_pipes": "Illustration: window pipes",
+  "912_gypsy_pipes": "Illustration: gypsy pipes",
+  "913_the_paper": "Illustration: the paper",
+  "914_deacon_bruise": "Illustration: deacon bruise",
+  "915_cathedral_morning": "Illustration: cathedral morning",
+  "916_desk_letters": "Illustration: desk letters",
+  "917_post_parlour": "Illustration: post parlour",
+  "918_post_shame": "Illustration: post shame",
+  "919_secret_letter": "Illustration: secret letter",
+  "920_evening_fields": "Illustration: evening fields",
+  "921_locked_door": "Illustration: locked door",
+  "1001_locked_room_laugh": "Illustration: locked room laugh",
+  "1002_dictated_confession": "Illustration: dictated confession",
+  "1003_promissory_note": "Illustration: promissory note",
+  "1004_tarantass_morning": "Illustration: tarantass morning",
+  "1005_forest_road_walk": "Illustration: forest road walk",
+  "1006_korolkov_verkh": "Illustration: korolkov verkh",
+  "1007_sleep_by_spring": "Illustration: sleep by spring",
+  "1008_knight_legend": "Illustration: knight legend",
+  "1009_storm_gathers": "Illustration: storm gathers",
+  "1010_lightning_spring": "Illustration: lightning spring",
+  "1011_felled_oak_raven": "Illustration: felled oak raven",
+  "1012_after_the_storm": "Illustration: after the storm",
+  "1013_yard_return": "Illustration: yard return",
+  "1014_night_notes": "Illustration: night notes",
+  "1015_sermon": "Illustration: sermon",
+  "1016_parting": "Illustration: parting",
+  "1017_akhilla_moves_in": "Illustration: akhilla moves in",
+  "1018_dwarf_at_tub": "Illustration: dwarf at tub",
+  "1019_night_rider": "Illustration: night rider",
+  "1020_akhilla_tells": "Illustration: akhilla tells",
+  "1021_old_hare": "Illustration: old hare",
+  "1022_estate_mordokonaki": "Illustration: estate mordokonaki",
+  "1101_morning_snack": "Illustration: morning snack",
+  "1102_name_day_evening": "Illustration: name day evening",
+  "1103_pantry_exiles": "Illustration: pantry exiles",
+  "1104_ferry_hut": "Illustration: ferry hut",
+  "1105_sherry_table": "Illustration: sherry table",
+  "1106_poverdovnya_verses": "Illustration: poverdovnya verses",
+  "1107_goblet_poem": "Illustration: goblet poem",
+  "1108_many_years": "Illustration: many years",
+  "1109_choirmaster_boast": "Illustration: choirmaster boast",
+  "1110_colonel_whisker": "Illustration: colonel whisker",
+  "1111_chair_whisker": "Illustration: chair whisker",
+  "1112_panic_lamp": "Illustration: panic lamp",
+  "1113_kitchen_knife": "Illustration: kitchen knife",
+  "1114_dark_office": "Illustration: dark office",
+  "1115_boots_dawn": "Illustration: boots dawn",
+  "1116_skeleton_stand": "Illustration: skeleton stand",
+  "1117_note_in_bed": "Illustration: note in bed",
+  "1118_dying": "Illustration: dying",
+  "1119_altar_dream": "Illustration: altar dream",
+  "1120_moon_window": "Illustration: moon window",
+  "1121_funeral": "Illustration: funeral",
+  "1122_petition_tea": "Illustration: petition tea",
+  "1201_cemetery_ninth_day": "Illustration: cemetery ninth day",
+  "1202_dwarf_sickbed": "Illustration: dwarf sickbed",
+  "1203_demanded_petition": "Illustration: demanded petition",
+  "1204_road_home": "Illustration: road home",
+  "1205_akhilla_at_window": "Illustration: akhilla at window",
+  "1206_town_from_hill": "Illustration: town from hill",
+  "1207_gate_embrace": "Illustration: gate embrace",
+  "1208_empty_bed": "Illustration: empty bed",
+  "1209_petersburg_street": "Illustration: petersburg street",
+  "1210_editorial_office": "Illustration: editorial office",
+  "1211_samovar_talk": "Illustration: samovar talk",
+  "1212_flact_dispute": "Illustration: flact dispute",
+  "1213_prostrations_snow": "Illustration: prostrations snow",
+  "1214_garden_dawn": "Illustration: garden dawn",
+  "1215_sickbed": "Illustration: sickbed",
+  "1216_last_confession": "Illustration: last confession",
+  "1217_death": "Illustration: death",
+  "1218_house_of_the_dead": "Illustration: house of the dead",
+  "1219_reading_gospel": "Illustration: reading gospel",
+  "1220_dawn_coffin": "Illustration: dawn coffin",
+  "1221_funeral_procession": "Illustration: funeral procession",
+  "1222_cemetery_gate": "Illustration: cemetery gate",
+  "1223_graveside_speech": "Illustration: graveside speech",
+  "1301_empty_house": "Illustration: empty house",
+  "1302_plank_bed": "Illustration: plank bed",
+  "1303_forget": "Illustration: forget",
+  "1304_selling": "Illustration: selling",
+  "1305_altar_curtain": "Illustration: altar curtain",
+  "1306_subscription": "Illustration: subscription",
+  "1307_october_road": "Illustration: october road",
+  "1308_eaten_bills": "Illustration: eaten bills",
+  "1309_stoneyard": "Illustration: stoneyard",
+  "1310_cherub_crowd": "Illustration: cherub crowd",
+  "1311_melancholy": "Illustration: melancholy",
+  "1312_dwarf_funeral": "Illustration: dwarf funeral",
+  "1313_thaw_river": "Illustration: thaw river",
+  "1314_night_street": "Illustration: night street",
+  "1315_cemetery_gate": "Illustration: cemetery gate",
+  "1316_devil_struggle": "Illustration: devil struggle",
+  "1317_spirit_wagons": "Illustration: spirit wagons",
+  "1318_devil_in_office": "Illustration: devil in office",
+  "1319_stones_window": "Illustration: stones window",
+  "1320_unmasking": "Illustration: unmasking",
+  "1321_danilka_questioned": "Illustration: danilka questioned",
+  "1322_doorposts": "Illustration: doorposts",
+  "1323_hospital_ward": "Illustration: hospital ward",
+  "1324_confession": "Illustration: confession",
+  "1325_last_night": "Illustration: last night",
+  "1326_easter_graves": "Illustration: easter graves"
+ },
+ "focus": {
+  "101_tuberozov_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "102_zakhary_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "103_akhilla_expelled": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "104_choir_wounded": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "105_porch_wounded": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "106_blue_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "107_hen_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "108_akhilla_cottage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "109_esperansa_roof": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "110_doubtfulness": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "111_cart_staff": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "112_galloping_deacon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "113_tea_guests": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "114_knob_eye": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "115_akhilla_laughs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "116_stick_locked": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "117_akhilla_weeps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "118_cain_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "119_lament": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "120_threat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "121_bridge_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "122_bed_made": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "123_window_peace": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "124_returns": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "125_blessing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "126_pacing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "127_blue_book": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "201_desk_calendar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "202_consistory_chancery": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "203_bishop_audience": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "204_dinner_story": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "205_chapel_wrecked": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "206_governor_chancery": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "207_pizonsky_sowing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "208_sermon_transfiguration": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "209_threshold_lilies": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "210_orphan_question": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "211_ink_blot_diary": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "212_garden_swing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "213_dispute_solomon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "214_fish_soup_wait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "215_plodomasovo_manor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "216_droshky_dwarf": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "217_round_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "218_marfa_audience": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "219_loneliness": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "220_gifts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "221_cassock_gift": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "301_dwarf_at_manor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "302_ice_hole": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "303_kvass_cellar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "304_regulation_book": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "305_cathedral_royal_day": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "306_governor_quarrel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "307_organ_and_siskin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "308_bizyukina_insult": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "309_marfa_grave": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "310_name_day_feast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "311_akhilla_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "312_doctor_on_cupboard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "313_temperance_desk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "314_spurs_broken": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "315_circus_wrestling": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "401_nettle_danilka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "402_varnava_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "403_dissection_class": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "404_zakhary_tears": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "405_lyalin_shop": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "408_pavel_walks_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "409_governor_ball": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "411_tuganov_plodomasovo": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "412_night_diary": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "413_window_prayer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "415_cliff_statue": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "416_white_commander": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "417_akhilla_horse": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "418_bathers_rock": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "419_bench_undress": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "420_five_on_rock": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "421_pizonsky_echo": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "423_dunking": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "501_tilbury_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "502_akhilla_confesses": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "503_road_to_cathedral": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "504_vestibule_bier": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "505_noon_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "506_churchyard_hens": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "507_fence_garden_bones": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "508_bench_tale": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "509_hens_shoo_mother": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "510_school_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "511_danilka_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "512_empty_room_mother": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "513_bizyukina_parlour": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "514_night_capor_run": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "515_stripped_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "516_mother_grave": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "517_akhilla_fence_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "518_cherry_bush": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "519_prosvirnya_complains": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "520_holy_water_kitchen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "521_dinner_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "522_plates_smash": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "523_shards_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "601_shed_bones": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "602_trough_parade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "603_akhilla_meets_teacher": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "604_boulder": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "605_morning_after": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "606_akhilla_drags_danilka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "607_tea_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "608_pipes_and_canary": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "609_zakhary_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "610_street_danilka": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "611_captain_house_hill": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "612_dwarfs_enter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "613_dwarf_sister_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "614_marfa_knitting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "615_name_day_church": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "616_rubles_porch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "617_three_carts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "618_reading_letters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "619_empty_knitting_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "620_ladies_plead": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "701_dwarf_tells": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "702_orangery_rock": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "703_emperor_hand": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "704_ladies_bargain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "705_bear_costumes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "706_petrovka_carriage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "707_prayer_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "708_finger_count": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "709_dwarf_on_palm": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "710_old_church": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "711_dust_on_hill": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "712_camellias": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "713_bizyukin_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "714_parlor_despair": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "715_stripped_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "716_song_school": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "717_guests_arrive": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "718_vase_falls": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "719_peas_urchins": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "720_lecture": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "721_lovesick": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "801_study_door_towel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "802_yes_on_the_sofa": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "803_hanging_portraits": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "804_name_the_enemies": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "805_guest_room_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "806_grey_wolf": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "807_archpriest_house_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "808_lowing_cattle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "809_bizyukina_rooms_dressed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "810_varnava_shoved_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "811_reconciling_varnava": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "812_danilka_petition": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "813_pen_on_the_floor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "814_danilka_kicked_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "815_dusk_to_police_chief": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "816_tuberozov_tuganov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "817_rout_blessing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "818_pure_russian_blood": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "819_bishop_dinner_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "820_faith_a_luxury": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "901_hall_argument": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "902_six_horses": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "903_supper_toast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "904_night_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "905_lampopo_arbor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "906_varnava_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "907_garden_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "908_night_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "909_bedroom_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "910_study_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "911_window_pipes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "912_gypsy_pipes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "913_the_paper": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "914_deacon_bruise": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "915_cathedral_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "916_desk_letters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "917_post_parlour": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "918_post_shame": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "919_secret_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "920_evening_fields": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "921_locked_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1001_locked_room_laugh": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1002_dictated_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1003_promissory_note": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1004_tarantass_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1005_forest_road_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1006_korolkov_verkh": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1007_sleep_by_spring": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1008_knight_legend": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1009_storm_gathers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1010_lightning_spring": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1011_felled_oak_raven": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1012_after_the_storm": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1013_yard_return": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1014_night_notes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1015_sermon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1016_parting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1017_akhilla_moves_in": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1018_dwarf_at_tub": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1019_night_rider": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1020_akhilla_tells": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1021_old_hare": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1022_estate_mordokonaki": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1101_morning_snack": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1102_name_day_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1103_pantry_exiles": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1104_ferry_hut": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1105_sherry_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1106_poverdovnya_verses": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1107_goblet_poem": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1108_many_years": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1109_choirmaster_boast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1110_colonel_whisker": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1111_chair_whisker": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1112_panic_lamp": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1113_kitchen_knife": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1114_dark_office": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1115_boots_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1116_skeleton_stand": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1117_note_in_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1118_dying": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1119_altar_dream": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1120_moon_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1121_funeral": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1122_petition_tea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1201_cemetery_ninth_day": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1202_dwarf_sickbed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1203_demanded_petition": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1204_road_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1205_akhilla_at_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1206_town_from_hill": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1207_gate_embrace": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1208_empty_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1209_petersburg_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1210_editorial_office": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1211_samovar_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1212_flact_dispute": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1213_prostrations_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1214_garden_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1215_sickbed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1216_last_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1217_death": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1218_house_of_the_dead": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1219_reading_gospel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1220_dawn_coffin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1221_funeral_procession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1222_cemetery_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1223_graveside_speech": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1301_empty_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1302_plank_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1303_forget": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1304_selling": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1305_altar_curtain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1306_subscription": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1307_october_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1308_eaten_bills": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1309_stoneyard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1310_cherub_crowd": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1311_melancholy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1312_dwarf_funeral": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1313_thaw_river": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1314_night_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1315_cemetery_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1316_devil_struggle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1317_spirit_wagons": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1318_devil_in_office": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1319_stones_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1320_unmasking": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1321_danilka_questioned": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1322_doorposts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1323_hospital_ward": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1324_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1325_last_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "1326_easter_graves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "118_cain_window": "flicker",
+  "121_bridge_night": "flicker",
+  "123_window_peace": "flicker",
+  "412_night_diary": "flicker",
+  "413_window_prayer": "flicker",
+  "501_tilbury_window": "flicker",
+  "511_danilka_evening": "flicker",
+  "514_night_capor_run": "flicker",
+  "517_akhilla_fence_night": "flicker",
+  "805_guest_room_night": "flicker",
+  "807_archpriest_house_night": "flicker",
+  "904_night_street": "flicker",
+  "905_lampopo_arbor": "flicker",
+  "908_night_house": "flicker",
+  "911_window_pipes": "flicker",
+  "920_evening_fields": "flicker",
+  "1008_knight_legend": "flicker",
+  "1009_storm_gathers": "rain",
+  "1012_after_the_storm": "rain",
+  "1014_night_notes": "flicker",
+  "1019_night_rider": "flicker",
+  "1102_name_day_evening": "flicker",
+  "1112_panic_lamp": "flicker",
+  "1120_moon_window": "flicker",
+  "1205_akhilla_at_window": "flicker",
+  "1213_prostrations_snow": "snow",
+  "1314_night_street": "flicker",
+  "1319_stones_window": "flicker",
+  "1325_last_night": "flicker"
+ },
+ "glossary": [
+  [
+   "Свят Господь Бог наш",
+   "\"Holy is the Lord our God\": the verse sung three times at the vigil (Akhilla sings it four times)"
+  ],
+  [
+   "и скорбьми уязвлен",
+   "\"and wounded with sorrows\": words of the communion concerto; Akhilla's solo; later rendered \"wounded\" in English (the Russian \"уязвлен\" is drawn out in letters, \"у-й-я-з-в-л-е-н\")"
+  ],
+  [
+   "Бог иде же хощет, побеждается естества чин",
+   "Church Slavonic: \"where God wills, the order of nature is overcome\""
+  ],
+  [
+   "многолетие / the Many Years",
+   "the hymn of long life, which Akhilla can never end in time"
+  ],
+  [
+   "Phidias's Zeus",
+   "the colossal ivory-and-gold statue of Zeus at Olympia, a standard of majestic white-haired beauty"
+  ],
+  [
+   "silver worked with niello",
+   "\"серебро с чернью\": silver inlaid with a black alloy"
+  ],
+  [
+   "Akhilla's \"doubtfulness\"",
+   "the Russian says \"сомнение\" (doubt) where he means something like \"perplexity\"; he turns it into a comic technical term"
+  ],
+  [
+   "Akhilla's \"same-standingness\"",
+   "Russian \"одностойность\", Akhilla's invented learned word for \"equal standing, parity\"; repeated throughout the staff scene"
+  ],
+  [
+   "Akhilla's \"politicize\"",
+   "Russian \"сполитикует\", his coinage from \"политика\" for \"play a cunning game\""
+  ],
+  [
+   "Akhilla's \"rulerly cudgel\"",
+   "Russian \"линейкой палю\", garbled word-sounds for \"a stick/cudgel\"; he mixes up \"посох\" (staff) and \"палка\" (club)"
+  ],
+  [
+   "Akhilla's \"superexaltation\"",
+   "Russian \"превозвышение\": an overblown word for \"exaltation\""
+  ],
+  [
+   "Akhilla's \"stubbornosity\"",
+   "Russian \"стропотность\" for \"строптивость\" (stubbornness)"
+  ],
+  [
+   "Akhilla's \"axioses\"",
+   "Russian \"аксиосы\": he uses the Greek \"axios\" (\"worthy\", cried at ordination) as a comic noun for something he winds round his fist; meaning unclear"
+  ],
+  [
+   "Akhilla's \"spirituated\"",
+   "Russian \"наспиртуозили\" (from \"спирт\" with a learned ending)"
+  ],
+  [
+   "ho-ho, ho-sauterne, ho-margaux",
+   "Russian \"го-го, го-сотерн да го-марго\": Haut-Sauternes and Haut-Margaux, mangled by the drunk Akhilla"
+  ],
+  [
+   "\"Aaron's rod hath blossomed\"",
+   "\"Жезл Ааронов расцвел\": Numbers 17, Aaron's dry rod bore blossoms; the inscription on Tuberozov's stick"
+  ],
+  [
+   "\"He gave a staff into his hand\"",
+   "\"Даде в руку его посох\": Slavonic, Zakhary's inscription; Akhilla makes a joke of it by reading it as \"a club was given into the paw\""
+  ],
+  [
+   "curly-headed ram",
+   "\"баран кучерявый\": a ram is a fool in Russian; Akhilla's hair is curly"
+  ],
+  [
+   "mene, tekel, phares",
+   "the writing on the wall at Belshazzar's feast (Daniel 5); the Russian has \"мани факел фарес\", where \"факел\" = torch"
+  ],
+  [
+   "\"I am a king, I am a slave, I am a worm, I am a god!\"",
+   "the famous line from Derzhavin's ode \"God\""
+  ],
+  [
+   "Cain, Abel",
+   "Bizyukina's Byronic reading of Cain (Byron's drama \"Cain\", given as \"Biron\"); Akhilla gets drunk and wants to be Cain"
+  ],
+  [
+   "Biron",
+   "Byron (as the Russian says \"Бирон\", the name of a notorious favourite of Empress Anna)"
+  ],
+  [
+   "Danka Nephalimka",
+   "Russian \"Данка Нефалимка\": Akhilla's coinage for Bizyukina (Dan and Naphtali, tribes of Israel; Danka is a pet form of a name)"
+  ],
+  [
+   "scolde-moi",
+   "Russian \"пробире-муа\": Akhilla mangles a French-sounding phrase from \"пробирать\" (to scold); the joke is \"in French\" and \"gave him a dressing-down\""
+  ],
+  [
+   "Akhilla's \"Savely! our great priest!\"",
+   "the Russian rhymes \"Савелий, едет наш поп велий\" (велий = Slavonic \"great\"); the English rhyme is a free equivalent"
+  ],
+  [
+   "Evgeny's Calendar",
+   "\"Евгениевский Календарь\": the church year-book with interleaved pages that Tuberozov uses as a notebook"
+  ],
+  [
+   "a kopeck candle burned Moscow",
+   "Russian proverb: \"Moscow burned from a kopeck candle\", a small cause, great effect"
+  ],
+  [
+   "Hill side / Nagornaya",
+   "\"Нагорная сторона\": the upper, hill part of Stargorod across the river from Zarechye"
+  ],
+  [
+   "Karelian birch",
+   "a prized, figured, pale wood for furniture"
+  ],
+  [
+   "kamilavka",
+   "the cylindrical clerical hat of an Orthodox priest"
+  ],
+  [
+   "Peshnosha, venerable Methodius",
+   "St Methodius of Peshnosha, commemorated on the 4th of June"
+  ],
+  [
+   "Preepotensky",
+   "\"Препотенский\": from \"prepotent\" (overpowering); Varnava, the teacher, the prosphora-woman's son"
+  ],
+  [
+   "\"Go to the devil\" (Esperansa, провались)",
+   "literally \"fall through!\", Akhilla's thunderous dismissal"
+  ],
+  [
+   "He is coming! Savely! He is coming, our priest, Savely the Great!",
+   "Akhilla's shout rhymes in the Russian (\"Савелий! едет наш поп велий!\": Savely / velii, \"great\"); the English keeps only the sense and the grandeur."
+  ],
+  [
+   "ex promptu",
+   "Latin: off the cuff, without preparation"
+  ],
+  [
+   "skachy, vrazhe, yak pan kazhe",
+   "Little Russian proverb: \"jump, you wretch, as the master says\" (do as you are told by your betters)"
+  ],
+  [
+   "Vladyka",
+   "the bishop, in address and reference (Russian \"владыка\")"
+  ],
+  [
+   "Consistory",
+   "the diocesan church administration, a bureaucratic body that controlled the parish clergy"
+  ],
+  [
+   "schism / Old Believers",
+   "the raskol: those who broke from the official Church over the reforms of the seventeenth century"
+  ],
+  [
+   "vinedresser's sons",
+   "Matthew 21:28-31, the parable of the two sons, one who says \"I will not\" and goes, one who says \"I will\" and does not"
+  ],
+  [
+   "Ham uncovering his father's nakedness",
+   "Genesis 9:22: Ham, who saw Noah naked and was cursed; the Consistory's insult for a priest who speaks ill of the Church"
+  ],
+  [
+   "Tatishchev",
+   "Vasily Tatishchev, eighteenth-century historian and statesman, quoted for a saying on the hungry patriarch"
+  ],
+  [
+   "There is a drubbing for the patriarch as well",
+   "Russian \"вот и патриарху на орехи\": a jocular \"that is a hard nut / a drubbing for the patriarch too\"; Tuberozov's wry comment"
+  ],
+  [
+   "On the Imitation of Christ",
+   "Thomas a Kempis's devotional book, recommended to starving priests as consolation in poverty"
+  ],
+  [
+   "it is easier for the poor man to enter into the kingdom of God",
+   "the secretary's gibe at Matthew 19:24 (the camel and the needle's eye turned around)"
+  ],
+  [
+   "sitting on fish-soup without the fish",
+   "Russian \"сидение на ухе без рыбы\": waiting for days on bare broth; also sets up \"dumb as a fish\" in the same entry"
+  ],
+  [
+   "whited sepulchre",
+   "Matthew 23:27, \"гроб повапленный\": a tomb outwardly fair, inwardly foul"
+  ],
+  [
+   "strategos",
+   "Greek for general; here the \"exalted general\" held up as a model of strength"
+  ],
+  [
+   "frishtik",
+   "German Frühstück, a light breakfast, as the Russian provincial said it (\"фриштик\")"
+  ],
+  [
+   "consolation of Israel, little Benjamin",
+   "Luke 2:25 and Genesis 44: the longed-for child, here the child Tuberozov and his wife lack"
+  ],
+  [
+   "Fatezh",
+   "a small town of the Kursk province, the home of Natalya Nikolaevna's father"
+  ],
+  [
+   "Kotin the beggar",
+   "the Russian text names \"Котин\" where the sense is Pizonsky; kept as in the source"
+  ],
+  [
+   "Natasha's handkerchief",
+   "the jest of the handkerchief tugged by a thread under the door: her wifely \"coquetry\""
+  ],
+  [
+   "Solomon was the wisest... \"was\" and \"quoth\"",
+   "Russian \"бе, рече, пене\": the Church Slavonic \"was\" (бе) and \"said\" (рече); Natasha's joke is that the \"was\" was written before Father Savely was born, so it proves nothing; the English \"was / quoth / whereunto\" keeps the pedantry"
+  ],
+  [
+   "Each other, each other, other's",
+   "Russian \"друг, друг, друга!\": Tuberozov fumbles the phrase \"умнее друг друга\" (\"cleverer than each other\") into a stammer"
+  ],
+  [
+   "button for a nose",
+   "Russian \"пуговица\": a humble nose like a button, as against an \"obstinate\" nose that meddles with reasoning"
+  ],
+  [
+   "Dormition",
+   "the 15th of August, the feast of the Dormition of the Mother of God"
+  ],
+  [
+   "Mohyla, Dimitry of Rostov",
+   "Peter Mohyla (Kievan metropolitan) and Saint Dimitry of Rostov, great preachers and Church writers of the seventeenth and eighteenth centuries"
+  ],
+  [
+   "boyarina",
+   "\"боярыня\": a great lady of the old boyar stock; kept as the Russian title of Marfa Andrevna"
+  ],
+  [
+   "Pugachev",
+   "Yemelyan Pugachev, leader of the great Cossack and peasant rising of 1773-1775"
+  ],
+  [
+   "the year twelve",
+   "1812, the invasion by Napoleon"
+  ],
+  [
+   "droshky",
+   "light open carriage"
+  ],
+  [
+   "kazakin",
+   "short fitted coat"
+  ],
+  [
+   "axamite (velvet)",
+   "rendered as velvet; \"аксамит\" is a rich old velvet"
+  ],
+  [
+   "kuma",
+   "\"кума\": sponsor at a baptism, hence \"co-godmother\" with the child's parents"
+  ],
+  [
+   "Lafertovo mushroom",
+   "Russian \"гриб лафертовский\": an old dried-up crone, after a Moscow district known from a witch's tale; her self-description as a withered mushroom"
+  ],
+  [
+   "Petrusha the warrior",
+   "Peter the Great, whose reforms the Old Believers opposed; \"if they had swatted him\""
+  ],
+  [
+   "almandine",
+   "a dark red garnet, \"альмантин\""
+  ],
+  [
+   "gros de Naples",
+   "French: a heavy corded silk fabric, \"гроденапль\""
+  ],
+  [
+   "Buy yourself a hovel and grow a pumpkin",
+   "Marfa's note: settle in your own small house and tend a kitchen garden, so as not to depend on charity"
+  ],
+  [
+   "the year 1833, the wolves' wedding",
+   "\"волчья свадьба\": a pack of wolves in the rutting season, dangerous to travellers"
+  ],
+  [
+   "masaka colour",
+   "\"масака цвет\": an unidentified shade of silk, apparently a deep colour worn by the provincial protodeacon; kept as written"
+  ],
+  [
+   "a commissary cannot go without his trousers",
+   "Russian \"нельзя же комиссару и без штанов\": a joking saying that a man of position must keep up appearances"
+  ],
+  [
+   "the Tsar favours but his huntsman does not",
+   "Russian proverb \"царь жалует, да псарь не жалует\": the great bestow favours, their underlings withhold them"
+  ],
+  [
+   "Pizonsky's prayer",
+   "the old man's blessing over the sown seed for every person, hungry or thankless, which moves Tuberozov"
+  ],
+  [
+   "Alexei",
+   "Father Alexei, the Plodomasovo village priest ordained from freed serfs"
+  ],
+  [
+   "Благослови венец благости Твоея, Господи",
+   "\"Bless the crown of Thy goodness, O Lord\" (Ps. 65:11, Church Slavonic, sung at the New Year); Tuberozov adds \"and to the priest Savely a new journey to the provincial capital\""
+  ],
+  [
+   "живота просише у тебе",
+   "\"he asked life of thee\" (Ps. 21:4, in the Orthodox wedding service); живот also means \"belly\", which Chemernitsky exploits to mock"
+  ],
+  [
+   "Nunquam de republica desperandum",
+   "Latin: \"one must never despair of the state (res publica)\"; the chancery clerk took it as \"never despair of the republic\""
+  ],
+  [
+   "пыжики (the \"tiddlers\")",
+   "Karlik Nikola's word for small, undersized folk: Marfa Andrevna wanted to breed dwarfs; rendered \"tiddlers\""
+  ],
+  [
+   "мовничать (\"taking her mov\")",
+   "dialect word for bathing, here for plunging into the Epiphany ice-hole in full clothes"
+  ],
+  [
+   "Деевская молельная",
+   "the Old Believers' prayer-house of the Deevo community; its books were kept by Tuberozov"
+  ],
+  [
+   "Духовный регламент (Spiritual Regulation)",
+   "Peter the Great's 1721 ordinance reorganising the Church under the Holy Synod; the quotations are from it"
+  ],
+  [
+   "кутейное сердце (\"kutya-fed heart\")",
+   "contemptuous seminarians' word for clergy; kutya is the funeral wheat-and-honey porridge"
+  ],
+  [
+   "квасная квасы квасить",
+   "alliterative: sent to the seminary kvass-room to \"sour the kvass\", a punishment chore"
+  ],
+  [
+   "ляше правителю (\"thou Pole, chief of the chancery\")",
+   "Slavonic vocative of \"Lyakh\", the old name for a Pole, here hurled as an insult at the chief of the bishop's chancery (\"правитель канцелярии\")"
+  ],
+  [
+   "Мрачковский (Mrachkovsky)",
+   "from мрак, \"murk, gloom\"; the text itself says the name derives from the word for darkness"
+  ],
+  [
+   "фрыштык (fryshtyk)",
+   "German-derived word for a late breakfast"
+  ],
+  [
+   "«Ты помнишь ли, товарищ славы бранной?»",
+   "opening line of an old military-patriotic song: \"Do you remember, comrade of battle-glory?\""
+  ],
+  [
+   "«Ах, мороз, морозец, молодец ты русский!»",
+   "a folk-style patriotic song: \"Oh, frost, little frost, you Russian lad!\""
+  ],
+  [
+   "Много ли это! (Is that many!)",
+   "the Pole mocks the deacon's \"Многая лета\" (Many Years): he plays on многолетие, the hymn wishing long life"
+  ],
+  [
+   "Charlotte Corday d'Armont",
+   "Charlotte Corday (executed 1793 for killing Marat); the quoted letter is attributed to her"
+  ],
+  [
+   "Укатали сивку крутые горки",
+   "proverb: \"the steep hills have worn out the old grey horse\", i.e. age and trouble have tamed him"
+  ],
+  [
+   "против рожна прати",
+   "Slavonic (Acts 26:14): \"to kick against the pricks\""
+  ],
+  [
+   "Колокол (The Bell)",
+   "Herzen's (Iskander's) Russian émigré newspaper, published abroad; banned in Russia"
+  ],
+  [
+   "сребреники",
+   "silver pieces, the Old Believers' bribes at the gates; an echo of Judas"
+  ],
+  [
+   "пребольшущий нос (a monstrous great nose)",
+   "idiom: to be sent a \"nose\" is to be given a sharp rebuff"
+  ],
+  [
+   "Сарриных лет (Sarah's years)",
+   "Sarah bore Isaac in old age; Natalya Nikolaevna has reached great age"
+  ],
+  [
+   "яко на водах повесих",
+   "Akhilla blends \"we hanged our harps upon the willows by the waters of Babylon\" (Ps. 136) with hanging the doctor on the cupboard"
+  ],
+  [
+   "министр юстиции",
+   "Akhilla's non sequitur: he crows that the doctor must now admit the archpriest is clever, \"a Minister of Justice\""
+  ],
+  [
+   "удобоносителен (\"bearable\")",
+   "seminary phrase meaning \"tolerable\"; Akhilla takes it literally as \"able to carry\", hence carrying vodka"
+  ],
+  [
+   "Кирилл Белозерский",
+   "St Kirill of Belozersk (15th century), whose saying about peasants drinking themselves away Tuberozov quotes"
+  ],
+  [
+   "Игнатий Лойола (Ignatius Loyola)",
+   "founder of the Jesuits; Tuberozov means \"by intrigue, as the Jesuits do\""
+  ],
+  [
+   "откупщики (tax-farmers)",
+   "those who bought from the state the monopoly of liquor sales and profited from the people's drinking"
+  ],
+  [
+   "скуфья / набедренник / камилавка",
+   "skufia, hip-cloth and kamilavka: successive clerical awards, in rising order"
+  ],
+  [
+   "крест св. Анны",
+   "the Cross of St Anne, a state order bestowed on the clergy"
+  ],
+  [
+   "Николай Угодник (Nicholas the Wonderworker)",
+   "Saint Nicholas, favourite saint of peasants; the governor's jibe makes him a grain merchant"
+  ],
+  [
+   "Колокол",
+   "\"The Bell\" (Kolokol), Herzen's banned émigré newspaper, published in London"
+  ],
+  [
+   "ad patres",
+   "\"to the fathers\", i.e. to die"
+  ],
+  [
+   "angina",
+   "the throat illness (quinsy); Tuberozov uses the Latin-medical word"
+  ],
+  [
+   "рецидивная angina",
+   "a relapsing sore throat; the doctor's Latin word, left as in the Russian"
+  ],
+  [
+   "суррогат",
+   "\"surrogate\", a substitute for the real thing; the governor does not know the word and takes it for a trick"
+  ],
+  [
+   "в просе виноград возят",
+   "\"grapes are carried in millet\" - the governor's gaffe: he knows millet only as packing for grapes"
+  ],
+  [
+   "Николай Угодник овсом промышляет",
+   "\"St Nicholas the Wonderworker deals in oats\" - a Russian anecdote of a German who misheard the saint's name as that of an oats merchant; here a joke on foreigners' ignorance"
+  ],
+  [
+   "Санхе-Панса",
+   "Sancho Panza (Cervantes), who asks to govern an island/kingdom"
+  ],
+  [
+   "Тристрам Шанди",
+   "\"Tristram Shandy\", Laurence Sterne's novel; \"shandyism\" is the playful, whimsical mood"
+  ],
+  [
+   "шандиизм",
+   "\"Shandyism\", a mood of laughing at everything, Tuberozov's coinage"
+  ],
+  [
+   "Иоанн Воин",
+   "John the Warrior, military saint; his wonder-working icon with a crown is stolen in the diary story"
+  ],
+  [
+   "Декабристы / Павла, Александра, Кондратья",
+   "the Decembrist officers (Pavel Pestel, Alexander Bestuzhev, Kondraty Ryleyev), whom the note named for the requiem"
+  ],
+  [
+   "Многая лета / много ли это",
+   "\"Many Years\" hymn / \"Is that many?\" - the mocking mispronunciation sung by Chemernitsky's circle"
+  ],
+  [
+   "Комиссар",
+   "Danilka's nickname \"the Commissar\""
+  ],
+  [
+   "скорбноглавый",
+   "\"sorrowful-headed\" - a nickname of Father Troadius, a pun on \"dull-witted\""
+  ],
+  [
+   "Гряди, плешиве!",
+   "\"Come up, thou bald one!\" (Slavonic form of 2 Kings 2:23, 'Go up, thou bald head'); the doctor calls Pizonsky"
+  ],
+  [
+   "фараон",
+   "\"Pharaoh\", the doctor's nickname for Akhilla riding his horse through the water"
+  ],
+  [
+   "astragelus",
+   "\"astragalus\", the Latin name for the ankle bone; Akhilla hears an insult in the unknown word"
+  ],
+  [
+   "хвостик",
+   "\"little tail\" - Akhilla calls the leftover ankle bone a tail; the doctor's jibe that people have tails"
+  ],
+  [
+   "Командор",
+   "the Commendatore, the stone statue in Don Giovanni / Pushkin's \"Stone Guest\""
+  ],
+  [
+   "Феб",
+   "Phoebus, the sun god's chariot"
+  ],
+  [
+   "сонное царство",
+   "\"the sleepy kingdom\" - a set phrase for a town fast asleep"
+  ],
+  [
+   "масаковый",
+   "\"masak-coloured\" - an obscure colour name of the dressing-gown, left as in the Russian"
+  ],
+  [
+   "\"я не аристократ, чтобы на меня орать сто крат\"",
+   "Akhilla's rhyme; rhymed in the English \"I am no aristocrat, to be yelled at like that\""
+  ],
+  [
+   "\"талия моя позволяет\"",
+   "Akhilla says \"my waistline allows it\"; rendered \"my waistline gives me the weight for it\""
+  ],
+  [
+   "анамеднешнему",
+   "Komar's folk form of \"намедни\" (\"the other day\"), rendered \"t'other day\""
+  ],
+  [
+   "Фараон / Фелиси",
+   "the doctor and Felisata's address forms"
+  ],
+  [
+   "Цыть",
+   "\"Hush!\", Akhilla's coarse command"
+  ],
+  [
+   "Старгород",
+   "Stargorod, the town"
+  ],
+  [
+   "Заречье",
+   "Zarechye, the quarter beyond the river"
+  ],
+  [
+   "меценат",
+   "\"Maecenas\", patron of learning; mocking name for the chief of police who allowed the corpse for science"
+  ],
+  [
+   "выводной кнут",
+   "a long \"leading-whip\" used when driving horses in hand"
+  ],
+  [
+   "astragalus",
+   "Latin/Greek term for the ankle bone; the deacon had taken the doctor's word for the skeleton's bone as an insult, and the archpriest corrects him"
+  ],
+  [
+   "Aaron's rod hath blossomed",
+   "inscription on Tuberozov's staff, from Numbers 17: the sign of Aaron's priesthood"
+  ],
+  [
+   "Akhilla's \"breathen\"",
+   "the Russian says \"дыхать\" (a non-word, a mangled \"дышать\", to breathe) next to \"сопеть\"; the deacon's folk-clumsy speech is imitated by a made-up English verb"
+  ],
+  [
+   "Akhilla's \"bestest\"",
+   "the Russian has the nonstandard \"найлучше\" for \"наилучше\"; rendered with an English double superlative"
+  ],
+  [
+   "dream that comes true",
+   "\"сон в руку\", a Russian saying: a dream that comes true; the narrator's foreboding about the coming fight"
+  ],
+  [
+   "Macduff",
+   "in Shakespeare's Macbeth, Macduff, \"from his mother's womb untimely ripped\", is the one man not \"born of woman\" who can kill Macbeth; Daryanov jokes on Varnava's complaint of being born of his mother"
+  ],
+  [
+   "Lutheran Bibles",
+   "Varnava names Spain as a land where Lutheran Bibles are forbidden: a nihilist's casual comparison"
+  ],
+  [
+   "thirteen days / twelve",
+   "the Julian calendar of Russia ran 12 days behind the Western (Gregorian) one in the 19th century; Varnava exaggerates and Daryanov corrects him"
+  ],
+  [
+   "physics",
+   "Tuberozov's threat \"someone will get at your physics\" plays on the Russian \"физика\" (also the slang \"physiognomy\", the face): a threat of a beating"
+  ],
+  [
+   "Reval",
+   "the Baltic town (Tallinn) called \"Chukhonian\" (a period term for Finnish and Estonian peoples); the newspaper tale of a body undecayed for a hundred years"
+  ],
+  [
+   "Varnashenkas and Devilashenkas",
+   "Russian \"Варнашенек да Черташенек\": the pet form of Varnava is made worse by a pun on \"chert\", the devil"
+  ],
+  [
+   "he is anointed",
+   "the old mother thinks a deacon is \"anointed\" by ordination and so is the authorities; Varnava mocks her"
+  ],
+  [
+   "sniffed up",
+   "the mother says the dog \"нанюхала\" (a coined prefixed verb, sniffing something onto); Varnava mocks the illiterate verb"
+  ],
+  [
+   "horse ham",
+   "smoked colt ribs; eating horse flesh is a taboo and an outrage to the old pious woman"
+  ],
+  [
+   "endlessly",
+   "the mother's verbal tic \"до бесконечности\" (\"to infinity\") attached to every clause; rendered as \"endlessly\""
+  ],
+  [
+   "Saint Simeon, expound my dream",
+   "a folk formula of the prosphora-woman's, a rhyming spell in Russian (\"Святой Симеон, разгадай мой сон\")"
+  ],
+  [
+   "sung prosphora",
+   "the \"петая просфора\" is the prosphora over which the liturgy has been sung, used for the commemoration of the living and the dead"
+  ],
+  [
+   "Dread Week",
+   "\"Страшная неделя\", Holy Week, in which fasting is at its strictest; Varnava eats meat and milk even then"
+  ],
+  [
+   "Domashnyaya Beseda",
+   "\"Домашняя беседа\", a pious periodical of the 1860s read by clergy families"
+  ],
+  [
+   "Tashkent",
+   "the place of exile in Central Asia; the archpriest jokes that Varnava ought to be sent there"
+  ],
+  [
+   "Akhilla the Warrior",
+   "\"Ахилла-воин\": Akhilla plays on his name (Achilles) and calls himself a warrior in place of \"deacon\""
+  ],
+  [
+   "the white glove",
+   "Akhilla's \"белая рукавица\" is the supposed mark of a gendarme (the sky-blue uniform and white gloves); he bluffs that he is one"
+  ],
+  [
+   "Cossack page",
+   "\"казачок\", a boy-servant in a rich household, dressed as a Cossack"
+  ],
+  [
+   "Nain widow",
+   "«вдовица Наинская»: the widow of Nain whose son Christ raised (Luke 7); Tuberozov jokingly calls the teacher's mother so, as a widow with a \"risen\" learned son."
+  ],
+  [
+   "Commissar Danilka",
+   "the Stargorod town crier and idler; \"комиссар\" is his mocking nickname."
+  ],
+  [
+   "astragaluses",
+   "Akhilla's \"астрагелюсы\" for the ankle bones (astragalus) of the skeleton; he uses the learned word half-remembered; rendered as a plural of \"astragalus\"."
+  ],
+  [
+   "Madam Councillor",
+   "\"советница\": Akhilla's title for Bizyukina, wife of a councillor of the excise; the narrator calls her \"the councillor's lady\"."
+  ],
+  [
+   "six-pood bomb",
+   "a pood is about 16 kg, so the stone weighs about 96 kg: Akhilla's boast of strength."
+  ],
+  [
+   "vershok",
+   "a measure, about 4.4 cm."
+  ],
+  [
+   "esses",
+   "\"эсы\": Tuberozov's cane traces S-shaped angry curves on the road."
+  ],
+  [
+   "Methodius of Pesnosha",
+   "St Methodius of Pesnosha, the saint's day (14 May) that closed the first part of the chronicle."
+  ],
+  [
+   "jottings",
+   "«нотатки»: Tuberozov's diary notes (Ukrainian word), written in chapter I.5."
+  ],
+  [
+   "Zhukov tobacco",
+   "\"жуковский вакштаф\": a brand of pipe tobacco (Zhukov's); \"vakshtaf\" is Leskov's old trade word."
+  ],
+  [
+   "no men / many people",
+   "Tuberozov's retort \"Народу много, а людей нет\": there are crowds but no real human beings (a proverbial complaint)."
+  ],
+  [
+   "достоин делатель мзды своея",
+   "\"the labourer is worthy of his hire\" (Luke 10:7, Church Slavonic form), twisted by Tuberozov into a verdict on Danilka's beating."
+  ],
+  [
+   "Saint Nicholas ... Arius",
+   "legend says St Nicholas of Myra struck the heretic Arius on the cheek at the Council of Nicaea; Akhilla cites it as his precedent."
+  ],
+  [
+   "довлеет тебе яко вороне знать свое кра",
+   "Tuberozov's mock-Slavonic: \"it behoves thee as a crow to know thy caw\"; the English keeps the mock-Slavonic tone."
+  ],
+  [
+   "dromedary",
+   "\"дромадер\": Tuberozov's scornful name for the huge deacon."
+  ],
+  [
+   "powder-mantle",
+   "Akhilla's \"пудромантель\" (a barber's powder-cape) for a head-washing, a scolding; English builds a mantle that pairs with the soap on his head."
+  ],
+  [
+   "tipple-dont",
+   "Akhilla's \"опрокидонтик/опрокидонт\": a comic Latin-like coinage from \"опрокинуть\" (to knock back a drink); English \"tipple-dont\"."
+  ],
+  [
+   "Minister of Justice",
+   "Akhilla's nickname for Tuberozov as the stern judge of the clergy."
+  ],
+  [
+   "Akhilla's \"Holy Scripture\"",
+   "the Russian \"бытописание\" is Akhilla's garble: a word for \"Genesis\" (Бытие) and for a chronicle; he uses it where an educated man would say \"Scripture\"."
+  ],
+  [
+   "impolitic",
+   "Akhilla's \"неполитично\": clumsy use of \"politic\" for \"tactless\"."
+  ],
+  [
+   "the police chief's hall",
+   "\"в сенях у исправника\": Danilka had aped the archpriest in the police chief's entry, putting on a vestment and sprinkling holy water."
+  ],
+  [
+   "justice of the peace",
+   "\"мировой судья\": a new institution of 1864; Tuberozov refers to the \"new court\"."
+  ],
+  [
+   "three roubles for the children's homes",
+   "a typical justice-of-the-peace fine for a brawl."
+  ],
+  [
+   "Peter's Fast",
+   "\"Петровки\": the fast before 29 June (the feast of Sts Peter and Paul), early summer."
+  ],
+  [
+   "troika droshky",
+   "\"троечные дрожки гитарой\": a long guitar-shaped open carriage drawn by three horses."
+  ],
+  [
+   "vis-a-vis",
+   "Uhlan cornets looking for a partner opposite, as in a dance; French as in the Russian text."
+  ],
+  [
+   "gros-de-naples",
+   "\"гроденапль\": a heavy silk fabric; in the Russian \"гроденаплевый\"."
+  ],
+  [
+   "broderie anglaise",
+   "\"бродери англез\": English openwork embroidery, in the Russian transliterated \"бродери англез\"; here left as the English words."
+  ],
+  [
+   "Nikolai Afanasyevich's \"batushka\"",
+   "the dwarf says \"батушка\" for \"батюшка\", dropping the soft sound; the English keeps \"batushka\" in his speech where the Russian does and otherwise the plain \"Father\"."
+  ],
+  [
+   "embittered",
+   "\"ожесточился\": in the old sense of being driven to frenzy by too much kindness; Nikolai Afanasyevich was \"hardened\" in tears by his mistress's gift of freedom to his family."
+  ],
+  [
+   "manumission",
+   "\"отпускная\": the written deed of release from serfdom."
+  ],
+  [
+   "Marfa Andrevna",
+   "the dwarf's late mistress, Marfa Andrevna Plodomasova, \"consoler\" (утешительница) and \"amuser\" (забавница): Akhilla's slip."
+  ],
+  [
+   "Scaredy-hare",
+   "\"Трусь! трусь!\": a pun on \"трус\" (coward) and the hare; Akhilla teases the dwarf called \"заяц\" (hare) by his mistress."
+  ],
+  [
+   "Wooden block",
+   "\"деревяшка\": Marfa Andrevna's name for the dull sister, the \"wood\" echoed later in \"wooden\"."
+  ],
+  [
+   "the Miserly Knight",
+   "Pushkin's little tragedy \"The Miserly Knight\"; the ex-butler performs scenes from it for the merchants for pennies."
+  ],
+  [
+   "Militrisa Kirbityevna",
+   "\"Милитриса Кирбитьевна\": a folk-tale princess; Marfa Andrevna uses the name for fussy, gossiping chambermaids."
+  ],
+  [
+   "under the green baize",
+   "\"под сукно\": to shelve a matter, the way clerks put papers under the cloth on the table."
+  ],
+  [
+   "Old-style civil terms",
+   "\"камлотовая шинель\", \"масаковый салоп\": camlet overcoat and a cloak of mulberry colour; period clothing words kept in plain English."
+  ],
+  [
+   "sprinkler",
+   "\"кропило\": the brush for sprinkling holy water."
+  ],
+  [
+   "prosphora",
+   "\"просфора\": the small loaf of communion bread; Tuberozov brings the one he received at the liturgy home in his pocket."
+  ],
+  [
+   "Bravo, mon petit sujet fidele",
+   "Bravo, my little faithful subject"
+  ],
+  [
+   "Klopstock (Akhilla's oath)",
+   "Akhilla swears \"клопштос\", from the German poet Klopstock, with a comic echo of клоп, \"bedbug\"; he uses it as an all-purpose booming exclamation"
+  ],
+  [
+   "Nikolavra",
+   "Akhilla's pet twist of \"Nikolai\" (his familiar, teasing name for the dwarf)"
+  ],
+  [
+   "Zacchaeus the Publican",
+   "the tax collector who climbed a tree to see Christ (Luke 19), hence the dwarf on the little rock"
+  ],
+  [
+   "Prince Golitsyn",
+   "Aleksandr Golitsyn, Alexander I's courtier and minister (here only \"Prince Golitsyn\")"
+  ],
+  [
+   "Vagankovo cemetery",
+   "the Moscow cemetery where Marfa Andrevna came near to being buried"
+  ],
+  [
+   "Krasnaya Gorka",
+   "the Sunday after Easter (Thomas Sunday), the \"Red Hill\", the traditional time for weddings"
+  ],
+  [
+   "blue note (синенькая)",
+   "the blue five-rouble banknote, a bribe"
+  ],
+  [
+   "ward police officer (квартальный)",
+   "the police officer of one ward of the city"
+  ],
+  [
+   "Iberian Mother of God",
+   "the famous wonder-working icon in its chapel at the Iberian Gate, Moscow"
+  ],
+  [
+   "Petrovka",
+   "a main street in Moscow"
+  ],
+  [
+   "John the Warrior",
+   "saint invoked (in popular belief) against thieves and for the finding of runaways; the joke is the dispute over which saint the thanksgiving prayer should go to"
+  ],
+  [
+   "Theodore Tiron",
+   "Theodore the Recruit (Tyro), martyr; in the church list, invoked for the recovery of stolen goods and runaway slaves"
+  ],
+  [
+   "the tablet at the churchwarden's place",
+   "the printed list of \"which saint for which need\", pasted by the churchwarden's seat"
+  ],
+  [
+   "Venerable Mar, Great Martyr Artemius, Roman the Wonderworker, Nifon, Fomais, Moses the Hungarian, Boniface, Moses the Ethiopian (Murin), Cyprian, Justina",
+   "saints of the popular \"specialists' list\": ague, hernia, barrenness, devils, lust, drunkenness, enchantment"
+  ],
+  [
+   "ague sickness; gnawing sickness",
+   "the printed list says \"otryasovichnaya\" (shaking fever, ague) and \"ogryznaya\" (gnawing, a folk name for hernia); I kept the odd archaic forms"
+  ],
+  [
+   "duplicates (Akhilla)",
+   "the saints are listed twice, so both disputants were right; Akhilla \"forgot the duplicates\""
+  ],
+  [
+   "the cap on the head, and I search for the cap",
+   "proverb: hunting for what is already in your hand (or on your head)"
+  ],
+  [
+   "Whom do people value by weight? A rake",
+   "Russian pun po vesu \"by weight\" / povesu \"to a rake (scapegrace)\"; no English equivalent, sense kept"
+  ],
+  [
+   "Moscow Governor Count Klenykhin",
+   "an invented/obscure count whom Akhilla remembers as having called him \"fool\"; he only repeats the rudeness"
+  ],
+  [
+   "Karolina Karlovna",
+   "the German general's lady Vikhiorova; \"of the Germans\" = of German origin, thrifty and unyielding in a bargain"
+  ],
+  [
+   "cuttlefish (каракатица)",
+   "Marfa Andrevna's rude name for the rival's woman dwarf"
+  ],
+  [
+   "subtile (сюбтильный)",
+   "Leskov's spelling of French \"subtil\" for \"slender\"; kept as a fussy gallicism"
+  ],
+  [
+   "Marshal of the Nobility",
+   "elected head of the district's nobility"
+  ],
+  [
+   "Living Soul (Живая душа)",
+   "the novel by Marko Vovchok (1868), whose \"clever Masha\" breaks with her fiance; Bizyukina half-quotes it"
+  ],
+  [
+   "beshmet",
+   "a quilted Caucasian-style jacket worn by a houseboy"
+  ],
+  [
+   "the Odyssey: \"each gets his name as a sweet gift\"",
+   "Tuberozov's loose paraphrase of Homer, to underline that names matter"
+  ],
+  [
+   "plokhandros",
+   "Termosesov's coined slang: plokho \"bad\" with a Greek-sounding ending; \"rather poor\""
+  ],
+  [
+   "fruit (фруктик)",
+   "Termosesov's slang word for \"a little fellow, a character\""
+  ],
+  [
+   "prix fixe (прификс)",
+   "the French term, mangled by Termosesov, \"fixed price\", meaning the going tariff of bribes"
+  ],
+  [
+   "red cockerels (красные петухи)",
+   "the arsonists' traditional \"red rooster\"; Termosesov means foolish radicals"
+  ],
+  [
+   "Vera Pavlovna",
+   "heroine of Chernyshevsky's What Is To Be Done?, who runs a sewing workshop; \"the workshops\" are the novel's cooperatives"
+  ],
+  [
+   "Celadon",
+   "the languishing lover of French pastoral romance, here a soft husband"
+  ],
+  [
+   "Danka",
+   "pet name of Bizyukina (Daria Nikolaevna), used by the narrator"
+  ],
+  [
+   "Petersburg fortress",
+   "the Peter and Paul Fortress, where political prisoners sat"
+  ],
+  [
+   "sack-coat; Suvorov boots; riding-frock",
+   "a wide loose coat; knee-high boots named after Field Marshal Suvorov; a riding-style short frock coat"
+  ],
+  [
+   "ruffe",
+   "a small spiny freshwater fish; \"a sleepy ruffe\" is a dull, slimy, spineless person"
+  ],
+  [
+   "Stargorod (the chronicle)",
+   "\"old town\": both Stargorod and Old Town in the Russian; kept Stargorod"
+  ],
+  [
+   "égalité",
+   "French: \"equality\", the revolutionary watchword; \"princes of égalité\" mocks aristocrats who played at radicalism"
+  ],
+  [
+   "Montagnards",
+   "the radical \"Mountain\" faction of the French Revolution; here, old-style revolutionaries"
+  ],
+  [
+   "Не уявися",
+   "Church Slavonic-flavoured quip: \"do not appear/be manifest\", i.e. what will be will not be revealed"
+  ],
+  [
+   "Сей дух… ничем же изымается…",
+   "Church Slavonic, Matthew 17:21 adapted: \"This kind goeth not out but by prayer and fasting\""
+  ],
+  [
+   "demi-monde",
+   "French: the half-world of kept women, women of doubtful reputation"
+  ],
+  [
+   "Herodias",
+   "Slavonic \"Irodiada\": the temptress who demanded John the Baptist's head; Termosesov quotes a romantic line to Bizyukina and casts her as accomplice against the archpriest"
+  ],
+  [
+   "Maximilian of Mexico",
+   "Emperor Maximilian, shot by Mexican republicans in 1867; Termosesov jokes that Bizyukina's black nails are mourning for a monarch"
+  ],
+  [
+   "Gorchakov",
+   "Prince A. M. Gorchakov, Russian Chancellor and foreign minister (served until 1882)"
+  ],
+  [
+   "Count Muravyov",
+   "M. N. Muravyov, \"the Hangman\", who crushed the Polish rising of 1863; nihilists hated him, conservatives praised him"
+  ],
+  [
+   "Nekrasov's muse",
+   "Nekrasov wrote a flattering poem to Muravyov at a banquet in 1866 (a notorious episode)"
+  ],
+  [
+   "Ivan Tsarevich and the Grey Wolf",
+   "Russian fairy tale: the prince is helped by a Grey Wolf to win the firebird, golden-maned horse and the tsar-maiden"
+  ],
+  [
+   "tsar-maidens, firebirds",
+   "fairy-tale prizes in the Grey Wolf tale"
+  ],
+  [
+   "Machiavelli, Metternich",
+   "Termosesov flatters Bornovolokov with great names of statecraft"
+  ],
+  [
+   "sweeter than myrrh and wine; melt together in a kiss",
+   "Termosesov mouths pseudo-romantic phrases (echoes of the Song of Songs and of poetic cliches)"
+  ],
+  [
+   "Tuberculov",
+   "Termosesov deliberately garbles \"Tuberozov\" into \"Tuberculov\" (tubercle, tuberculosis) as an insult"
+  ],
+  [
+   "Gog and Magog",
+   "the biblical armies of the last battle (Revelation 20, Ezekiel 38): the narrator's mock-epic comparison of the coming clash"
+  ],
+  [
+   "sole-thick lips",
+   "Russian says \"podoshvennye guby\", lips like shoe soles"
+  ],
+  [
+   "\"My mother, sir, is no swine, she's Aksinya, and mine\"",
+   "Ermoshka's rhyme: Russian \"moya mat-s ne svinya, a Aksinya\" (swinya / Aksinya)"
+  ],
+  [
+   "tea-head / desperate head",
+   "Russian pun: \"ya golova ne chaynaya, a otchayannaya\": chaynaya (tea) and otchayannaya (desperate)"
+  ],
+  [
+   "Yoo are tooo bowld",
+   "Termosesov mimics Bizyukina's affected lisping (\"vi slis'kom del'ski\") when she says \"too bold\""
+  ],
+  [
+   "Allez, marchons",
+   "French military \"forward march\" in Cyrillic transcription (\"Ale marshir\"), rendered as ordinary command"
+  ],
+  [
+   "thrice-anathematised",
+   "\"treanafemsky\": a church-flavoured curse, \"thrice-cursed\""
+  ],
+  [
+   "the Sadovaya",
+   "the Garden Ring road in Moscow"
+  ],
+  [
+   "unchopped heads",
+   "Akhilla's saying about Swedes: \"nerublenye golovy\" (stubborn, unhewn skulls)"
+  ],
+  [
+   "came out in the second class",
+   "seminary graduates were ranked by classes; Akhilla jibes that Zakhary graduated in the second (lower) class"
+  ],
+  [
+   "\"milk\"",
+   "Preepotensky's jab at a work by the bishop, apparently on the \"milk\" for babes (1 Cor 3:2)"
+  ],
+  [
+   "bursak",
+   "a seminary (bursa) student, proverbially rough and combative"
+  ],
+  [
+   "Not thrashing your crony, no peace-cup",
+   "folk saying: \"ne pobivshi kuma, ne pit' mirovoy\": no reconciliation without a beating first"
+  ],
+  [
+   "ensign",
+   "Tuganov's proverb: \"get a fig and be made an ensign\", i.e. reap nothing for your pains"
+  ],
+  [
+   "liquor farms (otkup)",
+   "the tax-farming of vodka, abolished in 1863; economists held that cheap vodka reduces drinking"
+  ],
+  [
+   "joy of Rus'",
+   "Prince Vladimir's reputed saying that \"drinking is the joy of Rus'\""
+  ],
+  [
+   "Rus'",
+   "old name for Russia"
+  ],
+  [
+   "the police-master",
+   "the chief of the town police"
+  ],
+  [
+   "snuffers",
+   "candle-snuffers (hasilniki), church implements for putting out candles"
+  ],
+  [
+   "doublure",
+   "pink lining fabric for the curtains"
+  ],
+  [
+   "hearse-cart",
+   "\"drogi\": a long low cart; the comic troika draws one"
+  ],
+  [
+   "Akhilla's \"lanpopo\"",
+   "Akhilla says \"ланпопо\" for Termosesov's \"лампопо\" (lampopo, a made-up cocktail of beer and mead); the English keeps the one-letter slip lanpopo/lampopo"
+  ],
+  [
+   "Akhilla's \"overturnodont\"",
+   "the Russian \"опрокидонт\" is Akhilla's pseudo-learned coinage from \"опрокидывать\" (to overturn) with a Greek-sounding ending, as if the drink were a drug"
+  ],
+  [
+   "Akhilla's \"beer-mead\"",
+   "\"пивомедие\": the funeral-feast drink of beer and mead, named with a mock-learned ending"
+  ],
+  [
+   "Varnava's \"favourite corn\"",
+   "the Russian says \"любимая мозоль\" (favourite corn) for \"больная мозоль\" (sore point/corn); a stock slip, repeated by Termosesov"
+  ],
+  [
+   "Varnava's \"the educated seminary\"",
+   "\"семинария воспитанского\" for \"семинарского воспитания\": noun and adjective swapped"
+  ],
+  [
+   "Varnava's \"Lemona Ivanovna, give me a little Matrena\"",
+   "the Russian transposes \"Матрена Ивановна, лимончика\" into \"Лимона Ивановна, матренчика\"; the English swaps Matrena and lemon the same way"
+  ],
+  [
+   "Varnava's \"my aead heaches\"",
+   "the Russian \"болова голит\" for \"голова болит\" (my head aches): the syllables are shuffled; the English shuffles \"head aches\""
+  ],
+  [
+   "Varnava's \"Face-iliar, but where I remember you, I cannot see\"",
+   "the Russian \"Знако лицомое, а где вас помнил, не увижу\" scrambles \"лицо знакомое, а где вас видел, не помню\""
+  ],
+  [
+   "deep calleth unto deep",
+   "Psalm 41:7 (Vulgate 42); Varnava's joke is that the Russian \"бездна бездну призывает\" (abyss calls to abyss) sounds like \"поп попа в гости зовет\" (a priest invites a priest to visit); the English carries it as \"one priest invites another to dinner\""
+  ],
+  [
+   "Turgenev's \"Smoke\" (Дым)",
+   "Turgenev's novel of 1867, in which Potugin says everything in Russia is smoke; Varnava quotes it, and Tuberozov's anecdote of \"there is a smell of smoke\" answers it"
+  ],
+  [
+   "tipple",
+   "Termosesov's \"питра\" (slang for a drinking bout); rendered \"tipple\""
+  ],
+  [
+   "lampopo",
+   "a fictitious drink made from beer and mead, named by Termosesov; the word is made to sound like a nonsense-cocktail"
+  ],
+  [
+   "pitra",
+   "see tipple (slang for a drinking party)"
+  ],
+  [
+   "Dionysius, tyrant of Syracuse",
+   "Akhilla, drunk, names a tyrant from his seminary reading; he means Termosesov"
+  ],
+  [
+   "Black Hundreds",
+   "\"люди черных сотен\": in the old usage, the taxpaying common townsfolk; here Termosesov includes them in his disdain"
+  ],
+  [
+   "Vakshtaf",
+   "\"вакштафный\" tobacco: a strong grade of tobacco (from \"Wachstaff\", the brand)"
+  ],
+  [
+   "grivna",
+   "a ten-kopeck copper coin, applied cold to a bruise"
+  ],
+  [
+   "kibitka",
+   "a covered travelling wagon of the clergy; the archpriest's carriage"
+  ],
+  [
+   "Panin",
+   "Nikita Panin, Catherine's minister; the quoted saying is that Russia is governed by the mercy of God and the stupidity of the people"
+  ],
+  [
+   "caliph for an hour",
+   "Russian saying \"халиф на час\" for a short-lived ruler"
+  ],
+  [
+   "Galicia",
+   "the Austrian Polish-Ukrainian province whose Uniate clergy led a national movement; Termosesov's denunciation hints that the Stargorod clergy imitate it"
+  ],
+  [
+   "zemshchina",
+   "\"земщина\": the landed gentry and the land generally, as against the central bureaucracy"
+  ],
+  [
+   "Alexander the Blessed",
+   "Alexander I, who dreamed of emancipation but never freed the serfs"
+  ],
+  [
+   "Baltic barons",
+   "the German landowners of the Baltic provinces, where serfdom was abolished earlier but landless"
+  ],
+  [
+   "Ты прости, прощай, волюшка",
+   "(in the text rendered \"Farewell, farewell, my freedom\") a folk song of a man giving up bachelor freedom"
+  ],
+  [
+   "Circassian manner",
+   "Varnava's notion that Caucasian mountain men spare an enemy who throws himself on their mercy"
+  ],
+  [
+   "the Marshal",
+   "\"предводитель\" Tuganov, Marshal of the Nobility; he is called \"the Marshal\" in this block"
+  ],
+  [
+   "Termosesov's letter to \"Nikolai Ivanovich Ivanov\"",
+   "the nonexistent friend; the letter exists only to be opened by the postmistress, who steams letters open"
+  ],
+  [
+   "Your Lordship (Bornovolokov)",
+   "Termosesov's mock title \"ваше сиятельство\" for Bornovolokov"
+  ],
+  [
+   "the delivery book",
+   "\"разносная книга\": a book in which the recipient signs for a letter delivered by hand"
+  ],
+  [
+   "Voulez-vous",
+   "the Russian writes вуле-ву in Cyrillic, \"voulez-vous\" (will you / if you will); rendered in French as the playful phrase"
+  ],
+  [
+   "лампопо",
+   "lampopo: nonsense word for the previous night's prank, kept as written"
+  ],
+  [
+   "Подлец Термосесов",
+   "the sentence Termosesov makes Bornovolokov write, \"Scoundrel Termosesov\""
+  ],
+  [
+   "еже писах — писах",
+   "Pilate's \"what I have written, I have written\" (John 19:22)"
+  ],
+  [
+   "Боже, суд Твой Цареви даждь и правду Твою сыну Цареву",
+   "\"O God, give the king Thy judgments and Thy righteousness unto the king's son\" (Psalm 71/72:1)"
+  ],
+  [
+   "Ныне отпущаеши раба твоего",
+   "\"Lord, now lettest Thou Thy servant depart\" (Nunc dimittis, Luke 2:29); Termosesov uses it for \"I am leaving you\""
+  ],
+  [
+   "Peter's cross",
+   "Петров крест: the cross-shaped mark on the bark, folk sign of a place where lightning has struck"
+  ],
+  [
+   "Корольков верх",
+   "place name \"Korolkov Top\""
+  ],
+  [
+   "Гремучий ключ",
+   "\"the Thundering Spring\"; the legend gives the thunderbolt origin"
+  ],
+  [
+   "Ратай веры",
+   "\"the Husbandman of the faith\": a Slavonic epithet of Christ the sower"
+  ],
+  [
+   "благое «житие»",
+   "жизнь (life) vs житие (the saint's Life, hagiography): Tuberozov means that his earthly life is over and the \"Life\" of a martyr begins"
+  ],
+  [
+   "Иннокентий Херсонский",
+   "Innokenty of Kherson (Borisov), a famous preacher and archbishop; Tuberozov refers to his exposition"
+  ],
+  [
+   "Ровоам",
+   "Rehoboam, who took the counsel of his young friends (1 Kings 12:10-14; the text says \"11, 12\")"
+  ],
+  [
+   "Данилка",
+   "Danilka: the townsman who lodged the complaint against Akhilla"
+  ],
+  [
+   "Ахилла «ковер-самолет, сапоги-скороходы, шапка-невидимка»",
+   "fairy-tale magic carpet, seven-league boots and invisibility cap"
+  ],
+  [
+   "скорописною смертию",
+   "rumour that Bornovolokov died \"a shorthand death\": a quick, sudden death (comic jargon of the clerks)"
+  ],
+  [
+   "Казак на север держит путь…",
+   "lines from Pushkin's Poltava (Kochubey's denunciation of Mazepa to Peter the Great); Akhilla recites them as an \"allegory\", adding \"and in my cap\" because he carries the letter in his cap"
+  ],
+  [
+   "Кочубей",
+   "Kochubey, Ukrainian noble who denounced Hetman Mazepa to Peter the Great"
+  ],
+  [
+   "Album verse",
+   "the rhyme \"от нас / не вырвало бы вас\" ends with a rude pun: \"may it not make you vomit\"; Termosesov insults the postmistress"
+  ],
+  [
+   "Akhilla's \"poof\"",
+   "Russian \"тю-тю\": child's expression for \"gone\""
+  ],
+  [
+   "Akhilla's \"Nikolavra\"",
+   "Akhilla's pet name for Nikolai Afanasyevich, fusing Nikola and Lavra, a monastery"
+  ],
+  [
+   "бунт",
+   "\"riot\": Termosesov's joy that the mob has thrown Danilka off the bridge gives him a pretext to report a revolt"
+  ],
+  [
+   "estafette",
+   "эстафета: a special mounted courier"
+  ],
+  [
+   "консистория",
+   "the Consistory, the diocesan church court"
+  ],
+  [
+   "паремии",
+   "paremiae: Old Testament readings at vespers"
+  ],
+  [
+   "часы",
+   "the hours: short services read by clerks"
+  ],
+  [
+   "квартальный",
+   "police ward-officer"
+  ],
+  [
+   "Мордоконаки",
+   "Mordokonaki: Greek-sounding surname of an ex-tax-farmer"
+  ],
+  [
+   "откупщик",
+   "tax-farmer: private contractor with a monopoly (e.g. on vodka)"
+  ],
+  [
+   "now begins the Life",
+   "Tuberozov plays on \"жизнь\" (life) and \"житие\" (the Life of a saint, hagiography): his earthly life is ended and the saint's Life, eternal life, begins."
+  ],
+  [
+   "Богородичная-с",
+   "\"The Mother of God's one, sir\": Akhilla offers the prosphora cut in honour of the Mother of God; the comedy is that both he and Zakhary bring one, and the doctor's quiz about whether there are one or two is a silly provocation."
+  ],
+  [
+   "петая просфора",
+   "Akhilla says \"sung prosphora\" (петая) where the correct word is \"taken-out\" (вынутая) prosphora; he is dodging the doctor and talking nonsense."
+  ],
+  [
+   "ксересу (here \"ksherry\")",
+   "Zakhary says \"ksheres\" for \"xeres\" (sherry), a prim mispronunciation of the Spanish wine name; the English \"ksherry\" copies it."
+  ],
+  [
+   "для политики",
+   "\"for the sake of politeness/policy\": Akhilla's malapropism-like use of \"politics\" for tact; English keeps \"for politics\"."
+  ],
+  [
+   "Мазепа",
+   "Mazepa, the Ukrainian hetman who sided with Sweden against Peter the Great; he was anathematised annually on Orthodoxy Sunday."
+  ],
+  [
+   "Гришка Отрепьев",
+   "Grishka Otrepyev, the monk (a former deacon) who posed as the dead Tsarevich Dimitri, the False Dimitri; anathematised on Orthodoxy Sunday."
+  ],
+  [
+   "православия день",
+   "Orthodoxy Sunday (first Sunday of Lent), on which the Church proclaims anathema on heretics and traitors."
+  ],
+  [
+   "семь тысяч триста лет",
+   "\"seven thousand three hundred years\": Akhilla's drunken exaggeration of how long the anathema would last (years of the Church's reckoning from the Creation are in the 7000s)."
+  ],
+  [
+   "Франц-Венецыян",
+   "Franz Venetsian (Frants Venetsian), hero of a popular chapbook tale of a Venetian king; Akhilla names him with Mahmud as a made-up royal pretender."
+  ],
+  [
+   "отец Махмуд",
+   "\"Father Mahmud\": the gendarme colonel's joke, calling Akhilla after a Turkish sultan's name as a pretender."
+  ],
+  [
+   "косушка",
+   "kosushka: a small vodka measure, a quarter of a \"shtof\"; kept as \"kosushka\"."
+  ],
+  [
+   "арихметчик",
+   "Akhilla's \"arithmetickian\" for \"arithmetician\" (арифметчик), a rustic mangling of the word."
+  ],
+  [
+   "строка",
+   "\"scribbled line\": Akhilla's insult to the clerk, a scribbler; English \"you scribbled line\"."
+  ],
+  [
+   "приказные",
+   "the clerks and officials, \"the pen-pushers\", despised by Akhilla."
+  ],
+  [
+   "Альберт Казимирович",
+   "Albert Kazimirovich, the gendarme colonel of Polish descent, which explains Akhilla's \"a Pole is a good man\"."
+  ],
+  [
+   "Многая лета",
+   "\"Many years\": the Church Slavonic acclamation sung at the end of services or at celebrations; kept in Cyrillic."
+  ],
+  [
+   "всей палате и воинству",
+   "\"to the whole Chamber and the Host\": the Town Head's wish, Treasury Chamber and the army, to be given a Many Years toast."
+  ],
+  [
+   "Благоденствие и мирное житие, здравие же и спасение...",
+   "the opening of the Many Years prayer: \"Prosperity and peaceful life, health and salvation, in all things good speed, and victory and overthrow over enemies\"; translated, as it is longer than a short formula."
+  ],
+  [
+   "уездный комендант",
+   "\"the district commandant\": jokingly grand title for Poverdovnya, an invalid captain."
+  ],
+  [
+   "городской голова",
+   "the Town Head, the elected head of the town council."
+  ],
+  [
+   "Парольдонер",
+   "\"Paroledonair\": the Cyrillic mangled spelling of the French parole d'honneur; written by Poverdovnya, as a word of honour."
+  ],
+  [
+   "supplement",
+   "the Latin-letters word in the Russian text, here a joking \"supplement\" to the plaid."
+  ],
+  [
+   "Bon Dieu, voila la veritable Russie!",
+   "\"Good God, this is the real Russia!\" (Mordokonaki's thought, in French)."
+  ],
+  [
+   "Господи, ими же веси путями спаси!",
+   "\"Lord, save by the ways that Thou knowest!\": a Church Slavonic short prayer."
+  ],
+  [
+   "Обер-протопресвитер Бажанов",
+   "Ober-Protopresbyter Bazhanov: Vasily Bazhanov, chief priest of the court clergy under Nicholas I and Alexander II, so a very high church authority."
+  ],
+  [
+   "сибирка",
+   "siberka: a short, fitted men's coat of the merchant and townsman class."
+  ],
+  [
+   "вершок",
+   "vershok: an old Russian measure, about 4.4 cm."
+  ],
+  [
+   "преферанс",
+   "preference: a card game, preferred by officers."
+  ],
+  [
+   "просвирня",
+   "the prosphora-woman, Varnava's mother, who bakes the communion bread."
+  ],
+  [
+   "Буди воля господня о мне",
+   "\"The Lord's will be done upon me\" (Church Slavonic, Acts 21:14 style)"
+  ],
+  [
+   "Радоватися",
+   "\"Rejoice\" (Church Slavonic greeting; Akhilla opens his letter with it)"
+  ],
+  [
+   "Боже, очисти мя грешного и помилуй мя",
+   "\"God, cleanse me a sinner and have mercy on me\" (Slavonic penitential prayer)"
+  ],
+  [
+   "Боже, не вниди в суд с рабом твоим",
+   "\"O God, enter not into judgment with thy servant\" (Ps. 143)"
+  ],
+  [
+   "Благо мне, яко смирил мя еси",
+   "\"It is good for me that Thou hast humbled me\" (Ps. 119:71, Slavonic)"
+  ],
+  [
+   "Мир ти",
+   "\"Peace be to thee\" (Slavonic)"
+  ],
+  [
+   "В мире бе, и мир его не позна",
+   "\"He was in the world, and the world knew him not\" (John 1:10, Slavonic)"
+  ],
+  [
+   "И возрят нань его же прободоша",
+   "\"And they shall look on him whom they pierced\" (John 19:37, Slavonic)"
+  ],
+  [
+   "В начале бе Слово и Слово бе к Богу и Бог бе Слово",
+   "\"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1)"
+  ],
+  [
+   "Святый Бессмертный, помилуй нас",
+   "\"Holy Immortal One, have mercy on us\" (part of the Trisagion sung at funerals)"
+  ],
+  [
+   "Се дух Савелиев бе на нем",
+   "\"Behold, the spirit of Savely was upon him\" (Zakhary's Slavonic-flavoured remark)"
+  ],
+  [
+   "Kakvas (Каквас)",
+   "The dog's name sounds like \"как вас\" (\"what do you [formal] ...?\") and like \"как квас\" (\"like kvass\"); Akhilla hears it as an insulting address to himself, \"like you\", hence his rage."
+  ],
+  [
+   "Akhilla's \"flact\"",
+   "the Russian says \"хвакт\" for \"факт\" (fact); Akhilla then makes it the flea (блоха), so the English \"flact\" = \"fact\" mangled towards \"flea\"."
+  ],
+  [
+   "Akhilla's \"poppycock\"",
+   "the Russian \"ерунда\" is the new fashionable word; Tuberozov scornfully makes it \"герунда\" (\"gerund\"); English: poppycock / \"poppycockus\", with the pitch that the old native word \"nonsense, rubbish\" (чепуха) is better."
+  ],
+  [
+   "Akhilla's \"combynation\"",
+   "the Russian \"комбынация\" for \"комбинация\", the deacon leaning on the \"ы\"; the English mispronounces the \"y\" likewise."
+  ],
+  [
+   "Akhilla's \"zhe voo perdoo, sugar-doodoo\"",
+   "the Russian \"же ву пердю, сахар дюдю\": mangled French (je vous perds, \"I lose you\") plus nonsense rhyme."
+  ],
+  [
+   "Akhilla's \"strugle for exisstence\"",
+   "the Russian \"борба за сушшествование\" (struggle for existence) with the soft sign dropped and the sibilants thickened."
+  ],
+  [
+   "Akhilla's \"literates\"",
+   "the Russian \"литераты\" for \"литераторы\" (men of letters); English: \"literates\" (the opposite of illiterates)."
+  ],
+  [
+   "Akhilla's \"exisstence\", \"baptised name\"",
+   "Akhilla's anger at \"Kakvas\": \"my name is a baptised one\" he says, taking the dog's name as a mocking reference to himself."
+  ],
+  [
+   "Fanny, Charlotte, Zhuzhu, Bijou, Katanya, Milord, Barbos",
+   "traditional dog names (the Russian lists them by breed)."
+  ],
+  [
+   "сей Каквас / Kakvas, \"the dogs ate my father\"",
+   "the pun on \"батюшка\" (father): \"I am not a father but a deacon, the dogs ate my father.\""
+  ],
+  [
+   "I am a man under the law",
+   "Tuberozov plays on \"подзаконный\" (under the law / legal) in his refusal to apologise."
+  ],
+  [
+   "\"demanded petition\"",
+   "\"Требованное всепокорнейшее прошение\": Tuberozov's insistence on logic: he was told it was \"demanded\", so he writes \"demanded\"; the authorities punish him for the word."
+  ],
+  [
+   "half-imperial",
+   "\"пол-империал\": a coach or omnibus with an open upper deck (imperial); Akhilla travels on its roof."
+  ],
+  [
+   "Gostiny Ряд / the Arcade",
+   "the covered shopping arcade of Petersburg."
+  ],
+  [
+   "Kutuzov",
+   "Prince Mikhail Kutuzov, general of 1812, buried in the Kazan Cathedral, Petersburg."
+  ],
+  [
+   "Isaakievsky / St Isaac's",
+   "the marble cathedral in Petersburg."
+  ],
+  [
+   "A Life for the Tsar",
+   "Glinka's opera of 1836."
+  ],
+  [
+   "sticharion",
+   "the deacon's tunic-like vestment (\"стихарь\")."
+  ],
+  [
+   "orarion",
+   "the deacon's long stole (\"орарь\")."
+  ],
+  [
+   "epitrachelion",
+   "the priest's stole."
+  ],
+  [
+   "Bunyan",
+   "John Bunyan, English author of The Pilgrim's Progress, read by Tuberozov."
+  ],
+  [
+   "\"another shall gird thee\"",
+   "cf. John 21:18, quoted by Tuberozov."
+  ],
+  [
+   "отходная",
+   "the prayer service for the departing soul."
+  ],
+  [
+   "«иной его препоясал»",
+   "\"another shall gird thee\" (John 21:18, Christ's words to Peter on his coming death); Tuberozov had applied it to Akhilla"
+  ],
+  [
+   "\"уязвлен\"",
+   "Akhilla's Biblical-Slavonic word \"wounded/stricken\" repeated stubbornly; Zakhary's replies lose themselves in solemn phrases"
+  ],
+  [
+   "\"мачтаб\"",
+   "Akhilla says \"мачтаб\" for \"масштаб\" (scale); English \"scalage\" keeps the mangling"
+  ],
+  [
+   "\"за грош пистолет\"",
+   "proverb: a \"pistol for a groat\", i.e. a cheap, worthless thing"
+  ],
+  [
+   "\"не согрешивый не покается\"",
+   "Church-flavoured proverb: \"he who has not sinned will not repent\"; Akhilla uses it to say a bad man is better than a good one to complain about"
+  ],
+  [
+   "\"как молоко в коровий след\"",
+   "Russian folk phrase about thin, trifling recollection; kept literally"
+  ],
+  [
+   "\"не цыганская лошадь\"",
+   "a Gypsy horse-dealer puffs up his horse before selling; Akhilla means: no need to praise him"
+  ],
+  [
+   "\"возвышенная чувствительность\"",
+   "\"exalted sensibility\": Pugovkin's fashionable phrase, which Akhilla seizes on and repeats"
+  ],
+  [
+   "Akhilla's \"three sisters\"",
+   "\"дьякон\" personifies dejection, boredom and sorrow as three sisters; a folk figure of speech"
+  ],
+  [
+   "\"Благоразумного уже поздно искать: он похоронен\"",
+   "wordplay: \"the prudent\" (neuter) is made to sound like a person who is buried; English \"the prudent course: it is buried\""
+  ],
+  [
+   "\"жадники\"",
+   "the peasant term for starving men who overeat and die; rendered \"greedy ones\""
+  ],
+  [
+   "\"не просиживают зобов\"",
+   "the folk phrase for men who do not let their crops settle (do not wait for the food to settle); kept as \"do not let their crops settle\""
+  ],
+  [
+   "\"свой\"",
+   "\"friend\": the sentry's password-answer (\"one of ours\"); the devil answers like a soldier"
+  ],
+  [
+   "\"Да воскреснет Бог и расточатся врази Его\"",
+   "Let God arise and let His enemies be scattered (Psalm 68); the words on the copper cross"
+  ],
+  [
+   "\"гевальдигер\" (old gevaldiger)",
+   "from German Gewaldiger, a provost-sergeant of the old army; rendered \"old provost\""
+  ],
+  [
+   "\"социалист\"",
+   "Gratsiansky's insult for anyone who pleads for the poor; period word"
+  ],
+  [
+   "\"классы исторгали\"",
+   "the apostles plucked ears of corn (Matthew 12:1); Akhilla's phrase \"класы восторгали\" first mangles it"
+  ],
+  [
+   "\"питки\"",
+   "child's word for \"drinks\": English \"drinkies\""
+  ],
+  [
+   "\"наш орган дорогой\"",
+   "the Town Head calls Akhilla \"our dear organ\" for his huge voice"
+  ],
+  [
+   "\"огустел\"",
+   "Akhilla's word for \"grown thick/dense\" all over; kept as \"gone all thick\""
+  ],
+  [
+   "\"понтера и сетера\"",
+   "pointers and setters, with Akhilla's mangled plural; English \"pointerers and setterers\""
+  ],
+  [
+   "\"предместность\"",
+   "Akhilla's invention for \"предмет\" (subject, object); English \"objectitude\""
+  ],
+  [
+   "Akhilla's \"Какваска\"",
+   "the name of his dead dog (killed by a mail-coach), kept as \"Kakvaska\""
+  ],
+  [
+   "\"аркебузир\"",
+   "arquebusier: a delirious word in the dying deacon's mouth"
+  ],
+  [
+   "\"огнелицый\"",
+   "\"fiery-faced one\": the figure Akhilla sees in his last agony"
+  ],
+  [
+   "\"Светлое Воскресение\"",
+   "Easter Sunday: Zakhary dies in the middle of the Easter service"
+  ],
+  [
+   "\"поповка\"",
+   "the clergy quarter of the town, whose \"renewal\" ends the chronicle"
+  ],
+  [
+   "\"закон о чудовищах и уродцах\"",
+   "the Russian law that required monsters and freaks to be sent to the capital for the Emperor's cabinet"
+  ],
+  [
+   "\"Пирамида с херувимами\"",
+   "the monument itself: a flattened pyramid, gilded cherubim and cross, ordered by Akhilla"
+  ],
+  [
+   "\"бурлаки\"",
+   "bargemen, hauling and loading river barges; the \"greedy ones\" are hired hands who starve and overeat"
+  ]
+ ],
+ "thumb_art": "101_tuberozov_portrait",
+ "thumb_position": "50% 45%",
+ "thumb_sub": "A CHRONICLE<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#2a3a5a",
+  "#d88a6a"
+ ],
+ "summary": "Leskov's 1872 chronicle of a provincial cathedral town: the stern Archpriest Tuberozov, meek Father Zakhary and the giant Deacon Akhilla against the petty tyrants and new men of Stargorod.",
+ "site_description": "Stargorod, a provincial town of old Russia, in the 1860s. Its cathedral has three men: the Archpriest Savely Tuberozov, a stern, learned, lion-like old man who keeps a secret diary and cannot be silent before a lie; Father Zakhary Benefaktov, small and meek and wise in his own way; and Deacon Akhilla Desnitsyn, a giant with a child's heart, who rides, fights, weeps at sermons and murders long words. Around them: the lady of the district and her dwarf, a freethinking schoolteacher, a police captain, a fashionable excise officer's wife, and the clever, soulless intriguers sent from the capital who set out to remove the old Archpriest. Nikolai Leskov's Cathedral Folk (1872) is the first great chronicle of the Russian clergy, with comedy, tenderness, a famous diary and a great deal of Russian speech. In five parts and eighty-five chapters, with the English translation made for this edition, a full cast of voices and a picture for every scene.",
+ "tags": [
+  "Leskov",
+  "Nikolai Leskov",
+  "Cathedral Folk",
+  "Soborjane",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "public domain",
+  "English audiobook",
+  "Russian clergy"
+ ],
+ "hashtags": "#Leskov #CathedralFolk #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "Three Walking-Sticks",
+   "from_part": "I.1",
+   "to_part": "I.3",
+   "thumb_art": "101_tuberozov_portrait",
+   "blurb": "In the clergy quarter of Stargorod live the archpriest Savely Tuberozov, the gentle priest Zakhary Benefaktov and the enormous, enthusiastic Deacon Akhilla Desnitsyn. A gift of three canes from the Marshal of the Nobility sets off a small quarrel over rank, engraved inscriptions and a deacon's pride, and leaves Akhilla longing to regain Tuberozov's good will.",
+   "title_ru": "Три палки",
+   "blurb_ru": "В соборной слободе Старгорода живут протопоп Савелий Туберозов, кроткий священник Захария Бенефактов и огромный, увлекающийся дьякон Ахилла Десницын. Подарок предводителя дворянства, три палки, вызывает маленькую ссору из-за чинов, надписей на набалдашниках и дьяконской гордости, и Ахилла томится по утраченному расположению Туберозова.",
+   "chapters": [
+    [
+     "I.1",
+     1,
+     "I.1 Three Men of the Cathedral"
+    ],
+    [
+     "I.2",
+     1,
+     "I.2 The Quarter and the Walking-Sticks"
+    ],
+    [
+     "I.3",
+     1,
+     "I.3 The Deacon's Confession"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.1",
+     1,
+     "I.1 Три соборных лица"
+    ],
+    [
+     "I.2",
+     1,
+     "I.2 Поповка и трости"
+    ],
+    [
+     "I.3",
+     1,
+     "I.3 Исповедь дьякона"
+    ]
+   ]
+  },
+  {
+   "title": "The Archpriest's Notebook",
+   "from_part": "I.4",
+   "to_part": "I.5",
+   "thumb_art": "121_bridge_night",
+   "blurb": "On a June night Akhilla boasts at the archpriest's window that the teacher Varnava has boiled a drowned man's body for a skeleton, and swears to punish him. Tuberozov comes home and opens his old notebook. Its first pages record his arrival in Stargorod, his quarrels over the Old Believers and the authorities, and the tender, humorous scenes of his marriage to Natalya Nikolaevna.",
+   "title_ru": "Тетрадь протопопа",
+   "blurb_ru": "Июньской ночью Ахилла хвастается под окном протопопа, что учитель Варнава сварил тело утопленника на скелет, и обещает его проучить. Туберозов возвращается домой и раскрывает старую тетрадь. Её первые страницы рассказывают о приезде в Старгород, ссорах из-за раскольников и начальства и о нежных, смешных сценах его жизни с Натальей Николаевной.",
+   "to_paragraph": 41,
+   "chapters": [
+    [
+     "I.4",
+     1,
+     "I.4 A Summer Night in Stargorod"
+    ],
+    [
+     "I.5",
+     1,
+     "I.5 The Demikoton Diary"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.4",
+     1,
+     "I.4 Летний вечер в Старгороде"
+    ],
+    [
+     "I.5",
+     1,
+     "I.5 Демикотонная книга"
+    ]
+   ]
+  },
+  {
+   "title": "The Lady of Plodomasovo",
+   "from_part": "I.5",
+   "to_part": "I.5",
+   "thumb_art": "212_garden_swing",
+   "blurb": "The diary continues through Tuberozov's early years in Stargorod. The great lady Marfa Andrevna Plodomasova sends her dwarf Nikolai Afanasyevich to summon the priest, talks with him sharply about Russia and the Poles, and sends gifts. Meanwhile gossip, reprimands from the Consistory and a stay under supervision show how costly an honest word can be.",
+   "title_ru": "Барыня Плодомасова",
+   "blurb_ru": "Дневник продолжается, рассказывая о первых годах Туберозова в Старгороде. Великая барыня Марфа Андревна Плодомасова присылает за священником своего карлика Николая Афанасьевича, резко беседует с ним о России и поляках и делает подарки. А слухи, выговоры консистории и епитимья показывают, как дорого стоит честное слово.",
+   "from_paragraph": 42,
+   "to_paragraph": 163,
+   "chapters": [
+    [
+     "I.5",
+     42,
+     "I.5 The Demikoton Diary"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.5",
+     42,
+     "I.5 Демикотонная книга"
+    ]
+   ]
+  },
+  {
+   "title": "The Barrel-Organ and the Siskin",
+   "from_part": "I.5",
+   "to_part": "I.5",
+   "thumb_art": "307_organ_and_siskin",
+   "blurb": "The diary moves from 1841 into the 1860s. Tuberozov, removed from the deanship, passes the long years of waiting with a barrel-organ and a siskin. We read of exiled Poles, new police chiefs, the arrival of Deacon Akhilla, and the teacher Varnava Preepotensky, whose lessons and mockery of faith bring a stern reprimand to the archpriest himself.",
+   "title_ru": "Органчик и чижик",
+   "blurb_ru": "Дневник переходит из 1841 года в шестидесятые. Туберозов, лишённый благочиния, коротает долгие годы с органчиком и чижиком. Мы читаем о ссыльных поляках, новых исправниках, появлении дьякона Ахиллы и об учителе Варнаве Препотенском, чьи уроки и насмешки над верой навлекают выговор на самого протопопа.",
+   "from_paragraph": 164,
+   "to_paragraph": 228,
+   "chapters": [
+    [
+     "I.5",
+     164,
+     "I.5 The Demikoton Diary"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.5",
+     164,
+     "I.5 Демикотонная книга"
+    ]
+   ]
+  },
+  {
+   "title": "The Bathers of the Turitsa",
+   "from_part": "I.5",
+   "to_part": "I.7",
+   "thumb_art": "408_pavel_walks_home",
+   "blurb": "The diary closes with Tuberozov's resolve to speak plainly, and morning comes. At the river Turitsa the town's bathers gather: the police chief Porokhontsev, carried in by his servant, the doctor, Deacon Akhilla on his horse. Talk turns to the skeleton Akhilla took from Varnava, and a joke about an ankle-bone ends with the doctor thrown into the deep.",
+   "title_ru": "Купальщики на Турице",
+   "blurb_ru": "Дневник кончается решимостью Туберозова говорить прямо, и наступает утро. У реки Турицы собираются городские купальщики: исправник Порохонцев, которого вводят в воду слуги, доктор, дьякон Ахилла на коне. Разговор заходит о скелете, который Ахилла отнял у Варнавы, и шутка о косточке кончается тем, что доктор брошен в глубину.",
+   "from_paragraph": 229,
+   "chapters": [
+    [
+     "I.5",
+     229,
+     "I.5 The Demikoton Diary"
+    ],
+    [
+     "I.6",
+     1,
+     "I.6 The Bathers of Stargorod"
+    ],
+    [
+     "I.7",
+     1,
+     "I.7 The Deacon Declares War"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.5",
+     229,
+     "I.5 Демикотонная книга"
+    ],
+    [
+     "I.6",
+     1,
+     "I.6 Купальщики Старгорода"
+    ],
+    [
+     "I.7",
+     1,
+     "I.7 Дьякон объявляет войну"
+    ]
+   ]
+  },
+  {
+   "title": "The Lost Bones",
+   "from_part": "I.8",
+   "to_part": "I.14",
+   "thumb_art": "503_road_to_cathedral",
+   "blurb": "Akhilla confesses to Tuberozov that he stole Varnava's skeleton and then lost it. The teacher, sure that the clergy are spies, tells his troubles to his visitor Daryanov: his mother has buried the bones and prays for their unnamed owner. Alexandra Ivanovna Serbolova joins them for dinner, while the old prosphora-woman weeps for her son.",
+   "title_ru": "Пропавшие кости",
+   "blurb_ru": "Ахилла признаётся Туберозову, что украл у Варнавы скелет и потерял его. Учитель, убеждённый, что духовенство состоит на тайной службе, жалуется своему гостю Дарьянову: мать закопала кости и молится за их безымянного хозяина. К обеду присоединяется Александра Ивановна Серболова, а старая просвирня плачет о сыне.",
+   "chapters": [
+    [
+     "I.8",
+     1,
+     "I.8 The Skeleton Goes Missing"
+    ],
+    [
+     "I.9",
+     1,
+     "I.9 Over the Fence"
+    ],
+    [
+     "I.10",
+     1,
+     "I.10 Varnava's Grief"
+    ],
+    [
+     "I.11",
+     1,
+     "I.11 The Secret Police"
+    ],
+    [
+     "I.12",
+     1,
+     "I.12 The Battle on the Bank"
+    ],
+    [
+     "I.13",
+     1,
+     "I.13 The Lady behind the Cherry Bush"
+    ],
+    [
+     "I.14",
+     1,
+     "I.14 The Prosphora-Woman's Troubles"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.8",
+     1,
+     "I.8 Пропавший скелет"
+    ],
+    [
+     "I.9",
+     1,
+     "I.9 Через забор"
+    ],
+    [
+     "I.10",
+     1,
+     "I.10 Горе Варнавы"
+    ],
+    [
+     "I.11",
+     1,
+     "I.11 Тайная полиция"
+    ],
+    [
+     "I.12",
+     1,
+     "I.12 Бой на берегу"
+    ],
+    [
+     "I.13",
+     1,
+     "I.13 Дама за вишней"
+    ],
+    [
+     "I.14",
+     1,
+     "I.14 Беды просвирни"
+    ]
+   ]
+  },
+  {
+   "title": "A Trough of Bones",
+   "from_part": "I.15",
+   "to_part": "II.2",
+   "thumb_art": "522_plates_smash",
+   "blurb": "At dinner Varnava renounces his mother, then carries the bones through the town on a trough. Deacon Akhilla gives chase and, provoked at the excise officer Bizyukin's window, seizes a stone until Tuberozov stops him. The next day Akhilla drags the townsman Danilka by the ear for denying the power of prayer, and the Plodomasov dwarfs arrive at a name-day party.",
+   "title_ru": "Корыто с костями",
+   "blurb_ru": "За обедом Варнава отрекается от матери, а потом несёт кости по городу на корыте. Дьякон Ахилла гонится за ним и, раздражённый у окна акцизного Бизюкина, хватает камень, пока его не останавливает Туберозов. На другой день Ахилла ведёт за ухо мещанина Данилку, усомнившегося в силе молебна, а на именины приезжают карлики Плодомасовы.",
+   "chapters": [
+    [
+     "I.15",
+     1,
+     "I.15 The Renunciation"
+    ],
+    [
+     "I.16",
+     1,
+     "I.16 The Procession of Bones"
+    ],
+    [
+     "I.17",
+     1,
+     "I.17 The Stone and the Skull"
+    ],
+    [
+     "II.1",
+     1,
+     "II.1 The Crocodile Beneath the Water"
+    ],
+    [
+     "II.2",
+     1,
+     "II.2 Guests in Little"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I.15",
+     1,
+     "I.15 Отречение"
+    ],
+    [
+     "I.16",
+     1,
+     "I.16 Шествие с костями"
+    ],
+    [
+     "I.17",
+     1,
+     "I.17 Камень и череп"
+    ],
+    [
+     "II.1",
+     1,
+     "II.1 Крокодил под водой"
+    ],
+    [
+     "II.2",
+     1,
+     "II.2 Маленькие гости"
+    ]
+   ]
+  },
+  {
+   "title": "The Dwarf's Story",
+   "from_part": "II.3",
+   "to_part": "II.5",
+   "thumb_art": "614_marfa_knitting",
+   "blurb": "At the police chief's name-day party Nikolai Afanasyevich tells of his life as a serf of the late lady Marfa Andrevna Plodomasova: her stern kindness, a rouble given and a father's carts bought free, and a brief meeting with the Emperor. Afterwards two strangers drive into Stargorod: Prince Bornovolokov, an inspector, and his secretary Termosesov.",
+   "title_ru": "Рассказ карлика",
+   "blurb_ru": "На именинах у исправницы Николай Афанасьевич рассказывает о жизни крепостного покойной барыни Марфы Андревны Плодомасовой: о её строгой доброте, о подаренном рубле и выкупленных отцовских подводах и о краткой встрече с императором. После этого в Старгород въезжают двое незнакомцев: ревизор князь Борноволоков и его секретарь Термосесов.",
+   "chapters": [
+    [
+     "II.3",
+     1,
+     "II.3 The Dwarf's Tale"
+    ],
+    [
+     "II.4",
+     1,
+     "II.4 The Miniature Specimen"
+    ],
+    [
+     "II.5",
+     1,
+     "II.5 Saint for Every Need"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.3",
+     1,
+     "II.3 Рассказ карлика"
+    ],
+    [
+     "II.4",
+     1,
+     "II.4 Миниатюрный экземпляр"
+    ],
+    [
+     "II.5",
+     1,
+     "II.5 Святой на всякую нужду"
+    ]
+   ]
+  },
+  {
+   "title": "Guests from the Capital",
+   "from_part": "II.6",
+   "to_part": "II.10",
+   "thumb_art": "714_parlor_despair",
+   "blurb": "Daria Nikolaevna Bizyukina, who wants to pass for a woman of advanced ideas, hurries to prepare her house and a school of urchins for the visitors. Termosesov arrives, overbearing and quick, and wins her at once. She names Akhilla and Tuberozov as her enemies, and at night Termosesov presses his chief to strike at the Church through the archpriest.",
+   "title_ru": "Гости из столицы",
+   "blurb_ru": "Дария Николаевна Бизюкина, желающая слыть дамой передовых взглядов, спешит приготовить дом и школу из уличных мальчишек к приезду гостей. Появляется напористый, быстрый Термосесов и сразу покоряет её. Она называет своими врагами Ахиллу и Туберозова, а ночью Термосесов уговаривает начальника ударить по Церкви через протопопа.",
+   "chapters": [
+    [
+     "II.6",
+     1,
+     "II.6 The Political Lady"
+    ],
+    [
+     "II.7",
+     1,
+     "II.7 The Ruffe and the Centaur"
+    ],
+    [
+     "II.8",
+     1,
+     "II.8 The Newcomers Arrive"
+    ],
+    [
+     "II.9",
+     1,
+     "II.9 The Photographs on the Wall"
+    ],
+    [
+     "II.10",
+     1,
+     "II.10 The Grey Wolf and the Prince"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.6",
+     1,
+     "II.6 Политическая дама"
+    ],
+    [
+     "II.7",
+     1,
+     "II.7 Ерш и кентавр"
+    ],
+    [
+     "II.8",
+     1,
+     "II.8 Столичные гости"
+    ],
+    [
+     "II.9",
+     1,
+     "II.9 Портреты на стене"
+    ],
+    [
+     "II.10",
+     1,
+     "II.10 Серый Волк и князь"
+    ]
+   ]
+  },
+  {
+   "title": "The Evening at the Police Chief's",
+   "from_part": "II.11",
+   "to_part": "III.5",
+   "thumb_art": "809_bizyukina_rooms_dressed",
+   "blurb": "Bizyukina turns Varnava out of her house, and Termosesov wins him over, then forces the townsman Danilka to sign a complaint against Akhilla. At the police chief's evening Tuberozov talks earnestly with the Marshal Tuganov, Varnava quarrels about faith and freedom, and Tuberozov answers him sharply. Termosesov befriends Akhilla over supper.",
+   "title_ru": "Вечер у исправника",
+   "blurb_ru": "Бизюкина выгоняет Варнаву из дома, Термосесов привлекает его на свою сторону и затем силой заставляет мещанина Данилку подписать жалобу на Ахиллу. На вечере у исправника Туберозов серьёзно беседует с предводителем Тугановым, Варнава спорит о вере и свободе, а Туберозов резко отвечает ему. За ужином Термосесов сходится с Ахиллой.",
+   "chapters": [
+    [
+     "II.11",
+     1,
+     "II.11 The Teacher Is Shown Out"
+    ],
+    [
+     "II.12",
+     1,
+     "II.12 A Petition Signed by Force"
+    ],
+    [
+     "II.13",
+     1,
+     "II.13 A Wild Troika"
+    ],
+    [
+     "III.1",
+     1,
+     "III.1 Two Old Friends Disagree"
+    ],
+    [
+     "III.2",
+     1,
+     "III.2 A Blessing for the Stranger"
+    ],
+    [
+     "III.3",
+     1,
+     "III.3 The Bishop's Dinner"
+    ],
+    [
+     "III.4",
+     1,
+     "III.4 Deep Calleth Unto Deep"
+    ],
+    [
+     "III.5",
+     1,
+     "III.5 The Dance with the Deacon"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II.11",
+     1,
+     "II.11 Учителя выставляют вон"
+    ],
+    [
+     "II.12",
+     1,
+     "II.12 Просьба, подписанная силой"
+    ],
+    [
+     "II.13",
+     1,
+     "II.13 Лихая тройка"
+    ],
+    [
+     "III.1",
+     1,
+     "III.1 Беседа без согласия"
+    ],
+    [
+     "III.2",
+     1,
+     "III.2 Благословение пришельцу"
+    ],
+    [
+     "III.3",
+     1,
+     "III.3 Архиерейский обед"
+    ],
+    [
+     "III.4",
+     1,
+     "III.4 Бездна бездну призывает"
+    ],
+    [
+     "III.5",
+     1,
+     "III.5 Танцы с дьяконом"
+    ]
+   ]
+  },
+  {
+   "title": "The Lampopo",
+   "from_part": "III.6",
+   "to_part": "III.13",
+   "thumb_art": "905_lampopo_arbor",
+   "blurb": "Termosesov takes Akhilla and Varnava to Bizyukina's arbour to drink his lampopo of beer and mead, and when Varnava refuses to write informing papers, a blow ends the evening. Tuberozov, troubled, gives his pipes away to a gypsy woman and receives a puzzling official paper. Termosesov meanwhile composes a denunciation and sets out to charm the postmistress.",
+   "title_ru": "Лампопо",
+   "blurb_ru": "Термосесов ведёт Ахиллу и Варнаву в беседку Бизюкиной пить своё лампопо из пива и мёда, и когда Варнава отказывается писать доносы, вечер заканчивается ударом. Встревоженный Туберозов отдаёт цыганке свои трубки и получает загадочную казённую бумагу. Термосесов же сочиняет донос и отправляется очаровывать почтмейстершу.",
+   "chapters": [
+    [
+     "III.6",
+     1,
+     "III.6 The Lampopo"
+    ],
+    [
+     "III.7",
+     1,
+     "III.7 A Smell of Smoke"
+    ],
+    [
+     "III.8",
+     1,
+     "III.8 The Gypsy and the Envelope"
+    ],
+    [
+     "III.9",
+     1,
+     "III.9 The Summons Returned"
+    ],
+    [
+     "III.10",
+     1,
+     "III.10 The Denunciation Composed"
+    ],
+    [
+     "III.11",
+     1,
+     "III.11 The Bait for the Postmistress"
+    ],
+    [
+     "III.12",
+     1,
+     "III.12 The Second Line"
+    ],
+    [
+     "III.13",
+     1,
+     "III.13 A Letter to Cousin Nina"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "III.6",
+     1,
+     "III.6 Лампопо"
+    ],
+    [
+     "III.7",
+     1,
+     "III.7 Дымом пахнет"
+    ],
+    [
+     "III.8",
+     1,
+     "III.8 Цыганка и конверт"
+    ],
+    [
+     "III.9",
+     1,
+     "III.9 Возвращённый вызов"
+    ],
+    [
+     "III.10",
+     1,
+     "III.10 Сочинённый донос"
+    ],
+    [
+     "III.11",
+     1,
+     "III.11 Наживка для почтмейстерши"
+    ],
+    [
+     "III.12",
+     1,
+     "III.12 Вторая удочка"
+    ],
+    [
+     "III.13",
+     1,
+     "III.13 Письмо к кузине Нине"
+    ]
+   ]
+  },
+  {
+   "title": "The Storm at the Spring",
+   "from_part": "III.14",
+   "to_part": "III.23",
+   "thumb_art": "1001_locked_room_laugh",
+   "blurb": "Termosesov forces Prince Bornovolokov to sign his denunciation, and a long noose is laid around Akhilla and Tuberozov. The archpriest, returning to Stargorod, sleeps by a famous spring and is overtaken by a great storm that strikes down an old oak. He writes a bold sermon, delivers it before the officials, and is taken away from the town under guard.",
+   "title_ru": "Гроза у ключа",
+   "blurb_ru": "Термосесов вынуждает князя Борноволокова подписать донос, и вокруг Ахиллы и Туберозова затягивается долгая петля. Протопоп, возвращаясь в Старгород, засыпает у знаменитого ключа, и его настигает сильная гроза, которая валит старый дуб. Он пишет смелую проповедь, произносит её перед чиновниками, и его увозят из города под стражей.",
+   "chapters": [
+    [
+     "III.14",
+     1,
+     "III.14 The Scoundrel's Testimonial"
+    ],
+    [
+     "III.15",
+     1,
+     "III.15 The Price of Silence"
+    ],
+    [
+     "III.16",
+     1,
+     "III.16 A Long Noose"
+    ],
+    [
+     "III.17",
+     1,
+     "III.17 The Storm at the Spring"
+    ],
+    [
+     "III.18",
+     1,
+     "III.18 The Oak Struck Down"
+    ],
+    [
+     "III.19",
+     1,
+     "III.19 After the Storm"
+    ],
+    [
+     "III.20",
+     1,
+     "III.20 A Note to the Police Captain"
+    ],
+    [
+     "III.21",
+     1,
+     "III.21 The Raven and the Oak"
+    ],
+    [
+     "III.22",
+     1,
+     "III.22 The Sermon and the Riot"
+    ],
+    [
+     "III.23",
+     1,
+     "III.23 The Archpriest Is Summoned"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "III.14",
+     1,
+     "III.14 Подлецу — аттестация"
+    ],
+    [
+     "III.15",
+     1,
+     "III.15 Цена молчания"
+    ],
+    [
+     "III.16",
+     1,
+     "III.16 Долгая петля"
+    ],
+    [
+     "III.17",
+     1,
+     "III.17 Гроза у ключа"
+    ],
+    [
+     "III.18",
+     1,
+     "III.18 Сраженный дуб"
+    ],
+    [
+     "III.19",
+     1,
+     "III.19 После грозы"
+    ],
+    [
+     "III.20",
+     1,
+     "III.20 Записка исправнику"
+    ],
+    [
+     "III.21",
+     1,
+     "III.21 Ворон и дуб"
+    ],
+    [
+     "III.22",
+     1,
+     "III.22 Проповедь и бунт"
+    ],
+    [
+     "III.23",
+     1,
+     "III.23 Протопопа увозят"
+    ]
+   ]
+  },
+  {
+   "title": "The Old Hare Rides Out",
+   "from_part": "IV.1",
+   "to_part": "IV.7",
+   "thumb_art": "1019_night_rider",
+   "blurb": "With the archpriest gone, Akhilla moves into his house to guard his wife, and with the dwarf Nikolai Afanasyevich tries to find help for him; Akhilla rides off secretly with a letter. The postmistress plots a name-day ball for a rich lady from Petersburg, and at the supper the deacon sings, brags of his courage and agrees to a trial.",
+   "title_ru": "Старый заяц в путь",
+   "blurb_ru": "Когда протопоп увезён, Ахилла поселяется в его доме, чтобы охранять попадью, и вместе с карликом Николаем Афанасьевичем ищет для него помощи; с письмом он тайно скачет в путь. Почтмейстерша затевает именинный бал для богатой петербургской дамы, а на ужине дьякон поёт, хвастает храбростью и принимает испытание.",
+   "chapters": [
+    [
+     "IV.1",
+     1,
+     "IV.1 The Deacon on the Porch"
+    ],
+    [
+     "IV.2",
+     1,
+     "IV.2 The Old Hare"
+    ],
+    [
+     "IV.3",
+     1,
+     "IV.3 The Postmistress's Plan"
+    ],
+    [
+     "IV.4",
+     1,
+     "IV.4 The Name-Day Morning"
+    ],
+    [
+     "IV.5",
+     1,
+     "IV.5 Exiles in the Pantry"
+    ],
+    [
+     "IV.6",
+     1,
+     "IV.6 Akhilla's Crime"
+    ],
+    [
+     "IV.7",
+     1,
+     "IV.7 Verses and Many Years"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "IV.1",
+     1,
+     "IV.1 Дьякон на крыльце"
+    ],
+    [
+     "IV.2",
+     1,
+     "IV.2 Старый заяц"
+    ],
+    [
+     "IV.3",
+     1,
+     "IV.3 Затея почтмейстерши"
+    ],
+    [
+     "IV.4",
+     1,
+     "IV.4 Утро именин"
+    ],
+    [
+     "IV.5",
+     1,
+     "IV.5 Изгнанники в чулане"
+    ],
+    [
+     "IV.6",
+     1,
+     "IV.6 Преступление Ахиллы"
+    ],
+    [
+     "IV.7",
+     1,
+     "IV.7 Стихи и многолетие"
+    ]
+   ]
+  },
+  {
+   "title": "The Tug at the Whisker",
+   "from_part": "IV.8",
+   "to_part": "V.3",
+   "thumb_art": "1111_chair_whisker",
+   "blurb": "A game of daring at the postmistress's ball ends in smoke, panic and a mistaken beating in the dark, after which Varnava leaves town. In an exile's small room Natalya Nikolaevna falls ill and dies. The dwarf travels to Tuberozov, who keeps the community's petition and refuses to hand it in; after a second journey and the archpriest's own written \"demanded petition\" he is released, and Akhilla meets him at home with his dog Kakvas.",
+   "title_ru": "Усы капитана",
+   "blurb_ru": "Игра на храбрость на балу у почтмейстерши кончается дымом, паникой и ошибочной расправой впотьмах, после чего Варнава уезжает из города. В тесной комнате ссылки Наталья Николаевна заболевает и умирает. Карлик едет к Туберозову, который хранит просьбу общества и отказывается её подавать; после второй поездки и собственного «требованного прошения» протопопа его освобождают, и Ахилла встречает его дома с собачкой Каквасом.",
+   "chapters": [
+    [
+     "IV.8",
+     1,
+     "IV.8 The Tug at the Whisker"
+    ],
+    [
+     "IV.9",
+     1,
+     "IV.9 The Postmistress's Knife"
+    ],
+    [
+     "IV.10",
+     1,
+     "IV.10 The Mistake in the Dark"
+    ],
+    [
+     "IV.11",
+     1,
+     "IV.11 A Note on the Plaid"
+    ],
+    [
+     "IV.12",
+     1,
+     "IV.12 Half of Everything"
+    ],
+    [
+     "V.1",
+     1,
+     "V.1 The Petition in His Bosom"
+    ],
+    [
+     "V.2",
+     1,
+     "V.2 The Demanded Petition"
+    ],
+    [
+     "V.3",
+     1,
+     "V.3 Kakvas the Dog"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "IV.8",
+     1,
+     "IV.8 Усы капитана"
+    ],
+    [
+     "IV.9",
+     1,
+     "IV.9 Нож почтмейстерши"
+    ],
+    [
+     "IV.10",
+     1,
+     "IV.10 Ошибка впотьмах"
+    ],
+    [
+     "IV.11",
+     1,
+     "IV.11 Записка на пледе"
+    ],
+    [
+     "IV.12",
+     1,
+     "IV.12 Все вполовину"
+    ],
+    [
+     "V.1",
+     1,
+     "V.1 Просьба за пазухой"
+    ],
+    [
+     "V.2",
+     1,
+     "V.2 Требованное прошение"
+    ],
+    [
+     "V.3",
+     1,
+     "V.3 Собачка Каквас"
+    ]
+   ]
+  },
+  {
+   "title": "The Prayer in the Garden",
+   "from_part": "V.4",
+   "to_part": "V.9",
+   "thumb_art": "1213_prostrations_snow",
+   "blurb": "Akhilla goes to Petersburg with the bishop, writing strange letters, and returns with half-learned doubts that Tuberozov answers with a prayer in the kitchen garden. Soon the old archpriest falls ill and dies, forgiving his enemies. Akhilla keeps vigil over the body, speaks at the grave, and then lies in a dark closet, stricken with grief.",
+   "title_ru": "Молитва на огороде",
+   "blurb_ru": "Ахилла ездит в Петербург при архиерее, пишет странные письма и возвращается с полузнакомыми сомнениями, на которые Туберозов отвечает молитвой на огороде. Вскоре старый протопоп заболевает и умирает, прощая врагов. Ахилла бдит над телом, говорит у могилы и затем лежит в тёмной каморке, сражённый горем.",
+   "chapters": [
+    [
+     "V.4",
+     1,
+     "V.4 Akhilla's Letters"
+    ],
+    [
+     "V.5",
+     1,
+     "V.5 The Last Confession"
+    ],
+    [
+     "V.6",
+     1,
+     "V.6 The Sleepless Vigil"
+    ],
+    [
+     "V.7",
+     1,
+     "V.7 Reading Over the Dead"
+    ],
+    [
+     "V.8",
+     1,
+     "V.8 The Burial"
+    ],
+    [
+     "V.9",
+     1,
+     "V.9 The Deacon Stricken"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "V.4",
+     1,
+     "V.4 Письма Ахиллы"
+    ],
+    [
+     "V.5",
+     1,
+     "V.5 Последняя исповедь"
+    ],
+    [
+     "V.6",
+     1,
+     "V.6 Ночь у гроба"
+    ],
+    [
+     "V.7",
+     1,
+     "V.7 Чтение над усопшим"
+    ],
+    [
+     "V.8",
+     1,
+     "V.8 Погребение"
+    ],
+    [
+     "V.9",
+     1,
+     "V.9 Дьякон уязвлен"
+    ]
+   ]
+  },
+  {
+   "title": "The Pyramid and the Devil",
+   "from_part": "V.10",
+   "to_part": "V.20",
+   "thumb_art": "1305_altar_curtain",
+   "blurb": "Ill at ease under the new archpriest Gratsiansky, Akhilla sells his belongings to raise a monument for Tuberozov, accidentally eats two banknotes, and with the Marshal Tuganov's help orders a pyramid. In the cold months a devil is seen in Stargorod and the monument is damaged. Akhilla goes out to the cemetery at night to catch him.",
+   "title_ru": "Пирамида и чёрт",
+   "blurb_ru": "Тяготясь новым протопопом Грацианским, Ахилла продаёт своё имущество, чтобы поставить памятник Туберозову, нечаянно съедает две ассигнации и с помощью предводителя Туганова заказывает пирамиду. В холодные месяцы в Старгороде появляется чёрт, и памятник повреждён. Ахилла ночью идёт на кладбище, чтобы его поймать.",
+   "chapters": [
+    [
+     "V.10",
+     1,
+     "V.10 A Monument for Thirty-Two Roubles"
+    ],
+    [
+     "V.11",
+     1,
+     "V.11 The Eaten Banknotes"
+    ],
+    [
+     "V.12",
+     1,
+     "V.12 The Pyramid and the Three Sisters"
+    ],
+    [
+     "V.13",
+     1,
+     "V.13 The Devil of Stargorod"
+    ],
+    [
+     "V.14",
+     1,
+     "V.14 Night at the Cemetery"
+    ],
+    [
+     "V.15",
+     1,
+     "V.15 The Devil in the Ditch"
+    ],
+    [
+     "V.16",
+     1,
+     "V.16 The Devil Before the Police"
+    ],
+    [
+     "V.17",
+     1,
+     "V.17 The Devil Unmasked"
+    ],
+    [
+     "V.18",
+     1,
+     "V.18 The Prisoner of the Deacon"
+    ],
+    [
+     "V.19",
+     1,
+     "V.19 The Deacon's Last Hour"
+    ],
+    [
+     "V.20",
+     1,
+     "V.20 The Last Full Stop"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "V.10",
+     1,
+     "V.10 Памятник за тридцать два рубля"
+    ],
+    [
+     "V.11",
+     1,
+     "V.11 Съеденные билеты"
+    ],
+    [
+     "V.12",
+     1,
+     "V.12 Пирамида и три сестрицы"
+    ],
+    [
+     "V.13",
+     1,
+     "V.13 Старогородский черт"
+    ],
+    [
+     "V.14",
+     1,
+     "V.14 Ночь на кладбище"
+    ],
+    [
+     "V.15",
+     1,
+     "V.15 Черт в канаве"
+    ],
+    [
+     "V.16",
+     1,
+     "V.16 Черт в полиции"
+    ],
+    [
+     "V.17",
+     1,
+     "V.17 Черт разоблачен"
+    ],
+    [
+     "V.18",
+     1,
+     "V.18 Пленник дьякона"
+    ],
+    [
+     "V.19",
+     1,
+     "V.19 Последний час дьякона"
+    ],
+    [
+     "V.20",
+     1,
+     "V.20 Последняя точка"
+    ]
+   ]
+  }
+ ],
+ "ru": {
+  "title": "Соборяне",
+  "author": "Николай Лесков",
+  "names": {
+   "I.1": "Три соборных лица",
+   "I.2": "Поповка и трости",
+   "I.3": "Исповедь дьякона",
+   "I.4": "Летний вечер в Старгороде",
+   "I.5": "Демикотонная книга",
+   "I.6": "Купальщики Старгорода",
+   "I.7": "Дьякон объявляет войну",
+   "I.8": "Пропавший скелет",
+   "I.9": "Через забор",
+   "I.10": "Горе Варнавы",
+   "I.11": "Тайная полиция",
+   "I.12": "Бой на берегу",
+   "I.13": "Дама за вишней",
+   "I.14": "Беды просвирни",
+   "I.15": "Отречение",
+   "I.16": "Шествие с костями",
+   "I.17": "Камень и череп",
+   "II.1": "Крокодил под водой",
+   "II.2": "Маленькие гости",
+   "II.3": "Рассказ карлика",
+   "II.4": "Миниатюрный экземпляр",
+   "II.5": "Святой на всякую нужду",
+   "II.6": "Политическая дама",
+   "II.7": "Ерш и кентавр",
+   "II.8": "Столичные гости",
+   "II.9": "Портреты на стене",
+   "II.10": "Серый Волк и князь",
+   "II.11": "Учителя выставляют вон",
+   "II.12": "Просьба, подписанная силой",
+   "II.13": "Лихая тройка",
+   "III.1": "Беседа без согласия",
+   "III.2": "Благословение пришельцу",
+   "III.3": "Архиерейский обед",
+   "III.4": "Бездна бездну призывает",
+   "III.5": "Танцы с дьяконом",
+   "III.6": "Лампопо",
+   "III.7": "Дымом пахнет",
+   "III.8": "Цыганка и конверт",
+   "III.9": "Возвращённый вызов",
+   "III.10": "Сочинённый донос",
+   "III.11": "Наживка для почтмейстерши",
+   "III.12": "Вторая удочка",
+   "III.13": "Письмо к кузине Нине",
+   "III.14": "Подлецу — аттестация",
+   "III.15": "Цена молчания",
+   "III.16": "Долгая петля",
+   "III.17": "Гроза у ключа",
+   "III.18": "Сраженный дуб",
+   "III.19": "После грозы",
+   "III.20": "Записка исправнику",
+   "III.21": "Ворон и дуб",
+   "III.22": "Проповедь и бунт",
+   "III.23": "Протопопа увозят",
+   "IV.1": "Дьякон на крыльце",
+   "IV.2": "Старый заяц",
+   "IV.3": "Затея почтмейстерши",
+   "IV.4": "Утро именин",
+   "IV.5": "Изгнанники в чулане",
+   "IV.6": "Преступление Ахиллы",
+   "IV.7": "Стихи и многолетие",
+   "IV.8": "Усы капитана",
+   "IV.9": "Нож почтмейстерши",
+   "IV.10": "Ошибка впотьмах",
+   "IV.11": "Записка на пледе",
+   "IV.12": "Все вполовину",
+   "V.1": "Просьба за пазухой",
+   "V.2": "Требованное прошение",
+   "V.3": "Собачка Каквас",
+   "V.4": "Письма Ахиллы",
+   "V.5": "Последняя исповедь",
+   "V.6": "Ночь у гроба",
+   "V.7": "Чтение над усопшим",
+   "V.8": "Погребение",
+   "V.9": "Дьякон уязвлен",
+   "V.10": "Памятник за тридцать два рубля",
+   "V.11": "Съеденные билеты",
+   "V.12": "Пирамида и три сестрицы",
+   "V.13": "Старогородский черт",
+   "V.14": "Ночь на кладбище",
+   "V.15": "Черт в канаве",
+   "V.16": "Черт в полиции",
+   "V.17": "Черт разоблачен",
+   "V.18": "Пленник дьякона",
+   "V.19": "Последний час дьякона",
+   "V.20": "Последняя точка"
+  },
+  "note": "Хроника 1872 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст по az.lib.ru (издание «Правды» 1989 года, в современной орфографии), сверенный слово в слово с собранием сочинений 1902-1903 годов в русской Викитеке (старая орфография); расхождения между изданиями оставлены как опубликованы, исправлены только явные ошибки распознавания, всего восемь, и каждая восстанавливает слово, ни одно не удалено. В хронике пять частей и восемьдесят пять глав; в каждой части главы нумеруются заново, поэтому здесь они обозначены как I.1 … V.20. Английский перевод сделан для этого издания, абзац за абзацем; французские, латинские и церковнославянские фразы оставлены как в оригинале и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Старгород, провинциальный городок старой России, 1860-е годы. В его соборе три лица: протопоп Савелий Туберозов, суровый, учёный старик с львиной гривой, который ведёт тайный дневник и не умеет молчать перед ложью; отец Захария Бенефактов, маленький, кроткий и по-своему мудрый; и дьякон Ахилла Десницын, великан с детским сердцем, который ездит верхом, дерётся, плачет над проповедями и коверкает длинные слова. Вокруг них: помещица и её карлик, вольнодумный учитель, исправник, модная акцизная дама и умные, бездушные интриганы, присланные из столицы, чтобы убрать старого протопопа. «Соборяне» Николая Лескова (1872) - первая большая хроника русского духовенства, с комедией, нежностью, знаменитым дневником и богатой русской речью. Пять частей и восемьдесят пять глав, английский перевод, сделанный для этого издания, полный состав голосов и картина к каждой сцене.",
+  "thumb_sub": "ХРОНИКА<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Лесков #Соборяне #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Лесков",
+   "Николай Лесков",
+   "Соборяне",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "хроника",
+   "слушать книгу"
+  ]
+ }
+}

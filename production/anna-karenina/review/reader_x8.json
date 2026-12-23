@@ -1,0 +1,37 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "8.X",
+   "old": "присутствие непогрешимого",
+   "new": "присутствие непогрешимого судьи, решившего, который из двух возможных поступков лучше и который хуже; и как только он поступал не так, как надо, он тотчас же чувствовал это.",
+   "why": "Wikisource paragraph breaks off mid-sentence after 'непогрешимого'; lib.ru has the continuation (судьи, решившего ... чувствовал это). Damaged/truncated text, not an edition variant."
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "102 entries in part 8. Nearly all checked against the sentence in source_clean.json. (a) 1 real case (8.X truncated sentence, a sentence-level omission in Wikisource). (b) about 28: lib.ru OCR/typos (лизие, глав ное, воп роса, всь x2, макушами, кати, ce nest pas tres bien/miseres/prostration complete without accents, большую Доллину, платками, etc.) plus lib.ru omission in 8.XI of a clause. (c) about 73: edition variants (и/уже, несчастия/несчастья, шутливостью/шутливостию, с голода/голоду, прислушившаяся/прислушиваясь, могут быть случаи, Сергей Иванович/Иваныч, Александр Николаевич/Александра Николаич, etc.). Entries 8.V 'риотичу' already fixed earlier (Wikisource now has Ристичу). 8.II 'Весловский' is Tolstoy's own spelling in both Wikisource spots, left alone. 8.II 'в длинном пальто и с широкими полями черной шляпе' (lib.ru: 'и в черной с широкими полями шляпе') is awkward in Wikisource but a legitimate reading of that edition, left alone. Nothing undecidable.",
+ "variants": {
+  "kinds_count": {
+   "a": 1,
+   "b": 28,
+   "c": 73
+  },
+  "examples": [
+   "8.I несчастия/несчастья (8.IV)",
+   "8.VI шутливостью/шутливостию",
+   "8.XIII с голода/с голоду",
+   "8.XV прислушившаяся/прислушиваясь",
+   "8.XV может быть случай/могут быть случаи",
+   "8.XVI Сергей Иванович/Иваныч",
+   "8.XV Александра Николаич/Александр Николаевич",
+   "8.XVII подол/низ платья"
+  ],
+  "passages": [
+   "8.X: Wikisource lacks 'судьи, решившего, который из двух возможных поступков лучше и который хуже; и как только он поступал не так, как надо, он тотчас же чувствовал это.' (fixed in ru_fixes)",
+   "8.XI: lib.ru lacks 'очень скоро, думал он, глядя на тяжело носящую брюхом и часто дышащую раздутыми ноздрями лошадь' (lib.ru omission, no change)",
+   "8.II: lib.ru 'в черной' before 'с широкими полями' absent in Wikisource word order (variant)",
+   "8.XVII: lib.ru 'как дым' order and 'прежде' / 'быть' small additions; 8.XV 'обижаемого', 'утвердительно' extra words in lib.ru (variants)"
+  ]
+ }
+}

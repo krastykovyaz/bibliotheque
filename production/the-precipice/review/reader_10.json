@@ -1,0 +1,28 @@
+{
+"realign": [],
+"diff_fixes": [
+ {"id": 399, "action": "edit", "kind": "condensed", "note": "long speech about freedom of both sides and 'whatever falls to our lot' cut; 'Sleep, my child' is in the Russian too (not an addition)"},
+ {"id": 416, "action": "edit", "kind": "mistranslated", "note": "Russian says three hundred, even two hundred and twenty; English has two hundred and fifty (also at E1895: 220 became 250)"}
+],
+"differences_add": [
+ {"egid": 1722, "ru": [6923,6923], "kind": "mistranslated", "ru_text": "верю, что вы не связываетесь с ними", "en_text": "I don't think they would have anything to do with me", "note": "sense garbled: Russian says 'I trust you do not associate with them', English turns it into the guests refusing him"},
+ {"egid": 1739, "ru": [6942,6942], "kind": "mistranslated", "ru_text": "с любопытством и иронией", "en_text": "but without irony", "note": "meaning reversed: Russian has curiosity AND irony"},
+ {"egid": 1788, "ru": [7014,7015], "kind": "mistranslated", "ru_text": "вспрыснуть живой водой мозги / живая вода", "en_text": "baptism of pure water / pureness of the water", "note": "'living water' rendered as 'pure water'"},
+ {"egid": 1812, "ru": [7041,7041], "kind": "added", "ru_text": "опять с горы потянуло мертвым воздухом", "en_text": "I can hear the old lady piping... You speak with her voice", "note": "translator adds the old lady and pointing at the house; Russian: dead air blowing from the hill again"},
+ {"egid": 1814, "ru": [7043,7043], "kind": "mistranslated", "ru_text": "вы барышня, замуж хотите! Это не любовь!.. Это скучно!", "en_text": "You are noble, and you naturally desire marriage", "note": "'барышня' (young miss) rendered as 'noble'; scornful 'it is boring' lost"},
+ {"egid": 1841, "ru": [7106,7107], "kind": "mistranslated", "ru_text": "Он указал на часовню", "en_text": "She glanced towards the chapel", "note": "who-does-it error: Raisky points to the chapel in Russian, Vera glances in English"},
+ {"egid": 1871, "ru": [7209,7209], "kind": "mistranslated", "ru_text": "Зачем не он говорит это!", "en_text": "why he did not speak like that", "note": "'he' is Mark (the one she loves); English reads as if about Raisky"},
+ {"egid": 1875, "ru": [7234,7237], "kind": "condensed", "ru_text": "Он стал писать дневник... Венера, одухотворенная", "en_text": "his very passion took artistic shape", "note": "diary and its long pages on honest woman, Voltaire, cat-Venus reduced to one sentence; Vera's letter said to cause it"},
+ {"egid": 1897, "ru": [7317,7317], "kind": "added", "ru_text": "Пошлю завтра ящик ... просит тот, у кого нет", "en_text": "apocryphal nature ... quite clear to Raisky", "note": "English states as certain that he knows the letter is false; Russian has him unsure, hence plans to ask her himself"},
+ {"egid": 1901, "ru": [7331,7331], "kind": "mistranslated", "ru_text": "верст полтораста", "en_text": "a hundred versts", "note": "150 versts became 100"},
+ {"egid": 1920, "ru": [7389,7389], "kind": "mistranslated", "ru_text": "прихожую, потом залу", "en_text": "ante-room into the dining-room", "note": "'зала' (drawing room/hall) rendered as dining-room"},
+ {"egid": 1923, "ru": [7395,7395], "kind": "mistranslated", "ru_text": "Завтра вечером я сменю вас", "en_text": "I am going to dismiss her to-morrow", "note": "Mark says he will relieve Raisky tomorrow evening; English invents dismissal of the cook"},
+ {"egid": 1930, "ru": [7401,7401], "kind": "omitted", "ru_text": "А вы все рисуетесь в жизни и рисуете жизнь!", "en_text": "(none)", "note": "Mark's retort about posing dropped; Raisky's reply about 'рисовка' in E1931 loses its point"}
+],
+"ru_fixes": [
+ {"gid": 7150, "old": "Тит Нилыч", "new": "Тит Никоныч"},
+ {"gid": 7305, "old": "слабость но мне", "new": "слабость ко мне"}
+],
+"en_fixes": [],
+"summary": "Chunk 10 (E1720-E1934) was very reliable: no realignments needed; ranges follow the Russian closely, only a few over-wide bridges (E1773, E1907) and one reordering (E1903 includes the letter-writing that sits at R7356). Two first-aligner diffs corrected (#399, #416), 13 missed mistranslations/additions added, two Russian scan errors fixed (Тит Нилыч, слабость но мне); a few DIFF notes are attached to the neighbouring English paragraph but are accurate."
+}

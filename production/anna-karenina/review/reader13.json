@@ -1,0 +1,165 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "4.XIV",
+   "ru_par": 21,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "Они спорили об отчислении каких-то сумм",
+   "en": "disputing about the misappropriation of certain sums",
+   "note": "отчисление = allocation/assignment of funds, not misappropriation; Garnett later says 'missing sums' for 'отчисленных сумм'"
+  },
+  {
+   "chapter": "4.XIV",
+   "ru_par": 38,
+   "en_par": 33,
+   "kind": "mistranslation",
+   "ru": "созвездия Возничего с желтовато-яркою Капеллой",
+   "en": "Charles’s Wain with the yellowish light of Capella",
+   "note": "Возничий = Auriga (the constellation of Capella), not the Plough/Charles's Wain; also 'ярко' star becomes 'stars' in the next sentence"
+  },
+  {
+   "chapter": "4.XV",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "softened",
+   "ru": "Левин выплюнул калач",
+   "en": "Levin, rejecting the roll",
+   "note": "spat out the roll becomes the neutral 'rejecting'"
+  },
+  {
+   "chapter": "4.XV",
+   "ru_par": 26,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "его мясистую руку",
+   "en": "his muscular hand",
+   "note": "мясистая = fleshy/plump, not muscular"
+  },
+  {
+   "chapter": "4.XVI",
+   "ru_par": 27,
+   "en_par": 26,
+   "kind": "mistranslation",
+   "ru": "надо занять денег",
+   "en": "offered to lend him money",
+   "note": "the brother says Levin must borrow money; the English reverses the direction"
+  },
+  {
+   "chapter": "4.XVII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "взяв Фрума",
+   "en": "taking the guidebook",
+   "note": "the named railway guide (Froom) is generalized"
+  },
+  {
+   "chapter": "4.XVII",
+   "ru_par": 10,
+   "en_par": 11,
+   "kind": "omission",
+   "ru": "Швейцар Петров, иначе Капитоныч",
+   "en": "The porter, Kapitonitch",
+   "note": "the surname Петров is dropped"
+  },
+  {
+   "chapter": "4.XVIII",
+   "ru_par": 6,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "«Заснуть! заснуть!» — повторял он себе",
+   "en": "“To sleep! To forget!” he repeated",
+   "note": "Russian repeats only 'Заснуть!'; 'To forget' is carried over from the earlier 'Заснуть! Забыть!'"
+  },
+  {
+   "chapter": "4.XVIII",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "«Отними руки», — говорит голос Анны",
+   "en": "“Take away his hands,” Anna’s voice says",
+   "note": "Anna addresses Vronsky: 'take your hands away'; the English third person is wrong, and the next sentence 'He takes away his hands' is a memory of the same moment"
+  },
+  {
+   "chapter": "4.XVIII",
+   "ru_par": 11,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "взял револьвер, оглянул его",
+   "en": "took a revolver, looked round him",
+   "note": "оглянул его = looked it over (examined the revolver), not looked around"
+  },
+  {
+   "chapter": "4.XIX",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "державшего белую ротонду из американской собаки",
+   "en": "holding a white fur cloak",
+   "note": "'американской собаки' (American dog fur) is dropped"
+  },
+  {
+   "chapter": "4.XIX",
+   "ru_par": 8,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "с вязаньем миньярдиз",
+   "en": "knitting a shawl",
+   "note": "миньярдиз (mignardise, a narrow lace/edging) rendered as 'shawl'"
+  },
+  {
+   "chapter": "4.XIX",
+   "ru_par": 35,
+   "en_par": 33,
+   "kind": "addition",
+   "ru": "в сизом платье с косыми резкими полосами",
+   "en": "in a blue dress with violet crossway stripes",
+   "note": "'violet' is not in the Russian; also 'сизый' is bluish-gray"
+  },
+  {
+   "chapter": "4.XXI",
+   "ru_par": 30,
+   "en_par": 30,
+   "kind": "mistranslation",
+   "ru": "я чувствую, что лечу головой вниз в какую-то пропасть",
+   "en": "I feel I’m lying head downwards in a sort of pit",
+   "note": "лечу = I am falling/flying head first into an abyss, not lying"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.XIII",
+   "old": "на нею с остановившеюся",
+   "new": "на него с остановившеюся",
+   "why": "typo: нею for него"
+  },
+  {
+   "chapter": "4.XIV",
+   "old": "встретилисъ",
+   "new": "встретились",
+   "why": "hard sign instead of soft sign (ъ for ь)"
+  },
+  {
+   "chapter": "4.XV",
+   "old": "мыщц",
+   "new": "мышц",
+   "why": "typo: щ for ш"
+  },
+  {
+   "chapter": "4.XV",
+   "old": "Mademoisellee Linon",
+   "new": "Mademoiselle Linon",
+   "why": "doubled letter"
+  },
+  {
+   "chapter": "4.XIX",
+   "old": "Кто здесь — спросил",
+   "new": "Кто здесь? — спросил",
+   "why": "missing question mark"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read all nine chapters of group 12 (4.XIII to 4.XXI) in full, every machine alignment group, comparing RU and EN paragraph by paragraph. Alignment: all machine groups look right (2:1 and 1:3 groupings in 4.XIV, 4.XV, 4.XVII and 4.XIX cover matching content), so no alignment fixes. Differences are only the substantive ones I noticed; Garnett is generally faithful in these chapters, and I skipped small stylistic changes (the 'ты' rendered as 'dear' in 4.XV, the repeated 'happiness is the matter' in 4.XIV which follows the Russian, 'balding' dropped in 4.XVII, 'plural baths' in 4.XIX). Not verified: 4.XVII 'Петр, останови карету' vs EN 'call a coach' looks odd but may be an edition reading, so I left it. ru_fixes were found by reading plus a regex scan for Latin/Cyrillic mixes and digits; the scan found only the items listed. The English had no obvious scan errors; I did not do a spelling-dictionary pass."
+}

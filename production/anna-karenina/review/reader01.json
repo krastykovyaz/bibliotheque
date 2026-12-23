@@ -1,0 +1,141 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.II",
+   "replace_groups_from_index": 17,
+   "replace_groups_to_index": 17,
+   "new_groups": [
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      18,
+      19
+     ],
+     "en": [
+      18
+     ]
+    }
+   ],
+   "why": "E18 'You want to try it on, Matvey understood, but he only said, Yes, sir' covers R18+R19; E17 is R17 alone"
+  },
+  {
+   "chapter": "1.IV",
+   "replace_groups_from_index": 26,
+   "replace_groups_to_index": 26,
+   "new_groups": [
+    {
+     "ru": [
+      27
+     ],
+     "en": [
+      26
+     ]
+    },
+    {
+     "ru": [
+      28
+     ],
+     "en": [
+      27
+     ]
+    }
+   ],
+   "why": "One-to-one: R27/E26 (she pulls herself together), R28/E27 (his thought); machine merged two separate pairs"
+  },
+  {
+   "chapter": "1.V",
+   "replace_groups_from_index": 6,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      8
+     ]
+    }
+   ],
+   "why": "E7 'And the sitting of the board began.' translates the end of R6 ('И присутствие началось'); machine attached it to R7 instead"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.I",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "mistranslation",
+   "ru": "рефлексы головного мозга",
+   "en": "reflex spinal action",
+   "note": "Tolstoy: cerebral reflexes (brain); Garnett has spinal."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "Он не мог раскаиваться теперь в том, в чем он раскаивался когда-то лет шесть тому назад, когда он сделал первую неверность жене.",
+   "en": "He could not at this date repent of the fact that he ... was not in love with his wife",
+   "note": "The sentence about his first infidelity six years ago and his repentance then is dropped; also 'тридцатичетырехлетний' reduced to 'of thirty-four' (ok) but the first-infidelity point is gone."
+  },
+  {
+   "chapter": "1.IV",
+   "ru_par": 19,
+   "en_par": 18,
+   "kind": "mistranslation",
+   "ru": "Ты помнишь детей, чтоб играть с ними",
+   "en": "You remember the children, Stiva, to play with them",
+   "note": "Dolly's 'ты' is rendered by adding 'Stiva'; R20 'Она сказала ему «ты»' becomes 'She had called him \"Stiva\"', changing the point (switch from formal вы to intimate ты)."
+  },
+  {
+   "chapter": "1.IV",
+   "ru_par": 34,
+   "en_par": 33,
+   "kind": "mistranslation",
+   "ru": "с Марьей в диванной",
+   "en": "with Darya in the sitting room",
+   "note": "Servant's name Marya rendered Darya (same as Dolly's first name, confusing)."
+  },
+  {
+   "chapter": "1.IX",
+   "ru_par": 51,
+   "en_par": 52,
+   "kind": "addition",
+   "ru": "До свидания.",
+   "en": "Good-bye till this evening.",
+   "note": "'till this evening' added (repeated in E55 and E59); Russian is only 'До свидания'."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.IV",
+   "old": "не своим, грудным голосом",
+   "new": "не своим, грудным голосом.",
+   "why": "missing final period of paragraph (R4)"
+  },
+  {
+   "chapter": "1.IX",
+   "old": "к нему, Отчаянно",
+   "new": "к нему. Отчаянно",
+   "why": "comma before capital letter; sentence break"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read in full, both languages, all 9 chapters of group 0 (1.I-1.IX) via show.py, plus a script scan of RU (Latin/Cyrillic mix, digits, doubled words, odd punctuation, missing paragraph ends) and EN (doubled words, digits, spacing). Alignment checked group by group; only three local fixes needed. Translation compared at reading level, so subtle word-level softenings may be missed; the text is a close, faithful Garnett. Note not fixable by ru_fixes: in 1.III, RU paragraphs R4 and R5 are one sentence broken mid-way ('...от кого и на кого и по' / 'какому случаю она была направлена'); the machine group already covers R4-R6 vs E4 so alignment is fine, but the RU paragraph break is a source split. No EN typos found."
+}

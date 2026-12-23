@@ -1,0 +1,565 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.II",
+   "replace_groups_from_index": 9,
+   "replace_groups_to_index": 10,
+   "new_groups": [
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      14,
+      15
+     ],
+     "en": [
+      14
+     ]
+    }
+   ],
+   "why": "R15 (the soldier with the girl stopped) has no English; E14 is Mary Pavlovna's request (R14), so R15 belongs with it as an omission."
+  },
+  {
+   "chapter": "3.V",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "why": "E3 translates R4+R5 (not R3); E6 is the start of R8; E7/E8 contain the end of R8 plus R9, so R9 is not an omission."
+  },
+  {
+   "chapter": "3.VII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 9,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      9,
+      10
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      15
+     ]
+    }
+   ],
+   "why": "Machine alignment was shifted by one from R6 on (E8 renders R6, E9 R7, E10 R8); R9 and R10 have no English. E0/E1 split R0 between them; E4 is the tail of R3."
+  },
+  {
+   "chapter": "3.VIII",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 16,
+   "new_groups": [
+    {
+     "ru": [
+      17,
+      18,
+      19
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      20
+     ]
+    }
+   ],
+   "why": "E18 ends with 'If you please' = R19; E19 ('Thank you; I should like to see') = R20; E20 = R21."
+  },
+  {
+   "chapter": "3.IX",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 10,
+   "new_groups": [
+    {
+     "ru": [
+      3,
+      4,
+      5
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      7,
+      8
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      15,
+      16
+     ],
+     "en": [
+      10
+     ]
+    }
+   ],
+   "why": "E5 = R7+R8; E6 = R9 (only the tub) + start of R12; R9-R11 (woman on the tub, prisoner's remark) cut; E8 = R13 and E9 = R14, R15 (convoy's remark) omitted."
+  },
+  {
+   "chapter": "3.X",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "E2 holds R2 and R3; E3 holds R4 and R5."
+  },
+  {
+   "chapter": "3.XV",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1,
+      2
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5,
+      6
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "E0+E1 render R0-R2; E2 renders R3 (machine had R3 as unmatched and E2 inside group 0)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.XLII",
+   "ru_par": 4,
+   "en_par": 7,
+   "kind": "omission",
+   "ru": "хоть на гвозди",
+   "en": "ready to go on indefinitely wherever they were ordered to go",
+   "note": "The workmen would sit 'even on nails' - the clause is dropped."
+  },
+  {
+   "chapter": "3.II",
+   "ru_par": 15,
+   "en_par": 14,
+   "kind": "omission",
+   "ru": "Конвойный солдат с девочкой остановился.",
+   "en": "",
+   "note": "The one-sentence paragraph is not translated."
+  },
+  {
+   "chapter": "3.V",
+   "ru_par": 5,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "с теми пятью мужчинами и четырьмя женщинами",
+   "en": "with three of the men and four of the women",
+   "note": "Five men in the Russian, three in English."
+  },
+  {
+   "chapter": "3.VI",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "Он знал, что это общее дело было революционное дело",
+   "en": "He did not know that this common cause was revolutionary",
+   "note": "Russian says he knew it was a revolutionary cause; English says the opposite."
+  },
+  {
+   "chapter": "3.VII",
+   "ru_par": 9,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "— А ночевать не оставляли? — спросил малый.",
+   "en": "",
+   "note": "The guide's question is not translated."
+  },
+  {
+   "chapter": "3.VII",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "omission",
+   "ru": "— Чоб тебе соскало, брехун! — крикнула она, смеясь. — Айда до села вместе, нас проводи.",
+   "en": "",
+   "note": "The woman's bantering reply and invitation is omitted (the next sentence 'The guide said something in answer' then refers to nothing)."
+  },
+  {
+   "chapter": "3.VII",
+   "ru_par": 5,
+   "en_par": 7,
+   "kind": "omission",
+   "ru": "Нехлюдов передал свою заготовленную карточку с запиской",
+   "en": "",
+   "note": "Handing over the card with the note is not mentioned (E7 only says he asked him to take a note)."
+  },
+  {
+   "chapter": "3.IX",
+   "ru_par": 9,
+   "en_par": 6,
+   "kind": "softened",
+   "ru": "женщина, сидевшая на краю кадки. Напротив нее — мужчина ... проговорил: — И царь воды не удоржит.",
+   "en": "The first thing Nekhludoff saw, on entering, was a large, stinking tub.",
+   "note": "The woman on the latrine tub, the prisoner's coarse remark and her lowering her robe (R11) are dropped, probably as indecent."
+  },
+  {
+   "chapter": "3.IX",
+   "ru_par": 11,
+   "en_par": 6,
+   "kind": "omission",
+   "ru": "Женщина же опустила полы халата и потупилась.",
+   "en": "",
+   "note": "Part of the cut tub scene."
+  },
+  {
+   "chapter": "3.IX",
+   "ru_par": 15,
+   "en_par": 10,
+   "kind": "omission",
+   "ru": "— Да дерутся все, — презрительно сказал конвойный.",
+   "en": "",
+   "note": "The convoy soldier's contemptuous remark is omitted."
+  },
+  {
+   "chapter": "3.IX",
+   "ru_par": 7,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "Послышался переливчатый звук цепей",
+   "en": "He heard the clatter of chairs",
+   "note": "Chains, not chairs (likely a misprint); see en_fixes."
+  },
+  {
+   "chapter": "3.XII",
+   "ru_par": 5,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "зерно в курицу",
+   "en": "the grain into a food",
+   "note": "'зерно в курицу' means grain into a hen; the English is vague/wrong."
+  },
+  {
+   "chapter": "3.XII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "передавая хлеб Масловой",
+   "en": "handed the bread to Rintzeva",
+   "note": "Name changed; Maslova had left the room, so Maude's correction looks deliberate, but it differs from the Russian text."
+  },
+  {
+   "chapter": "3.XV",
+   "ru_par": 3,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "Товарищи уважали его за его смелость и решительность",
+   "en": "His comrades respected but did not love him.",
+   "note": "'for his boldness and determination' is dropped."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.III",
+   "old": "поняла молитвы, руководившие",
+   "new": "поняла мотивы, руководившие",
+   "why": "OCR: 'молитвы' is nonsense here; English 'motives', lib.ru 'мотивы'."
+  },
+  {
+   "chapter": "3.VI",
+   "old": "прошли к нему, потому слышу шаги",
+   "new": "прошли к нему, потом слышу шаги",
+   "why": "'потому' impossible; sequence of events ('then I hear'), lib.ru 'потом'."
+  },
+  {
+   "chapter": "3.XII",
+   "old": "потребильное и производительное",
+   "new": "потребительное и производительное",
+   "why": "non-word 'потребильное'; English co-operative association."
+  },
+  {
+   "chapter": "3.XIII",
+   "old": "Новодворцев был влюблен",
+   "new": "Новодворов был влюблен",
+   "why": "misspelt name (Новодворов everywhere else)."
+  },
+  {
+   "chapter": "3.XV",
+   "old": "один их тех людей",
+   "new": "один из тех людей",
+   "why": "typo 'их' for 'из'."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.IX",
+   "old": "He heard the clatter of chairs and smelt",
+   "new": "He heard the clatter of chains and smelt",
+   "why": "Russian: звон цепей; 'chairs' is a misprint of 'chains'."
+  },
+  {
+   "chapter": "3.IX",
+   "old": "the clatter of the chairs, together",
+   "new": "the clatter of the chains, together",
+   "why": "same misprint."
+  },
+  {
+   "chapter": "3.XI",
+   "old": "than ever.. She",
+   "new": "than ever. She",
+   "why": "doubled full stop."
+  }
+ ],
+ "coverage": "Read every machine group of all 16 chapters in full, RU against EN. Alignment corrections in 3.II, 3.V, 3.VII, 3.VIII, 3.IX, 3.X, 3.XV; the rest of the groups were judged correct (including 3.I, whose Simonson/Katusha paragraphs are swapped in English order but contained in one group). Differences are limited to what I noticed on a close read; Maude's free phrasing and name romanisation not listed. RU fixes checked against raw/cmp_lib_diffs.json; other lib.ru differences judged edition or OCR variants."
+}

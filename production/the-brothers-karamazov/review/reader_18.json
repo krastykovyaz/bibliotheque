@@ -1,0 +1,147 @@
+{
+ "splits": [
+  {
+   "chapter": "11.VII",
+   "sentence": 167,
+   "cut_before": "“If it’s not Dmitri, but Smerdyakov"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "11.VII",
+   "ru_from": 56,
+   "ru_to": 59,
+   "spans": [
+    [
+     "142",
+     "143",
+     "144",
+     "145",
+     "146",
+     "147",
+     "148",
+     "149",
+     "150",
+     "151",
+     "152",
+     "153",
+     "154",
+     "155",
+     "156",
+     "157",
+     "158",
+     "159",
+     "160",
+     "161",
+     "162",
+     "163",
+     "164",
+     "165",
+     "166",
+     "167"
+    ],
+    [
+     "167b",
+     "168",
+     "169"
+    ],
+    [
+     "170",
+     "171",
+     "172",
+     "173",
+     "174",
+     "175",
+     "176",
+     "177",
+     "178",
+     "179",
+     "180",
+     "181",
+     "182",
+     "183",
+     "184",
+     "185",
+     "186",
+     "187",
+     "188",
+     "189",
+     "190",
+     "191",
+     "192",
+     "193",
+     "194"
+    ],
+    [
+     "195",
+     "196",
+     "197",
+     "198",
+     "199",
+     "200",
+     "201",
+     "202",
+     "203",
+     "204",
+     "205",
+     "206",
+     "207",
+     "208"
+    ]
+   ],
+   "why": "Ivan's aphorism (RU 57) was split off from sentence 167; Katerina's gesture (170) belongs to RU 58; the letter's 'P.S.' (195-198) opens RU 59"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "11.VII",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "даром ли проживал или за деньги",
+   "en": "whether as a friend or as a lodger",
+   "note": "free or paid lodging became friend or lodger"
+  },
+  {
+   "chapter": "11.VII",
+   "ru_index": 59,
+   "kind": "mistranslated",
+   "ru": "И тебя не любить",
+   "en": "And he doesn't love you",
+   "note": "'and not to love you' (intended outcome), not a statement"
+  },
+  {
+   "chapter": "11.VIII",
+   "ru_index": 3,
+   "kind": "other",
+   "ru": "Павел Федорович (то есть Смердяков)",
+   "en": "Smerdyakov",
+   "note": "his patronymic-name joke dropped"
+  },
+  {
+   "chapter": "11.VIII",
+   "ru_index": 43,
+   "kind": "omitted",
+   "ru": "слугой Личардой верным",
+   "en": "your faithful servant",
+   "note": "allusion to the faithful servant Lichard lost"
+  },
+  {
+   "chapter": "11.VIII",
+   "ru_index": 151,
+   "kind": "omitted",
+   "ru": "старуху отослал до завтра",
+   "en": "",
+   "note": "he sent the old woman away until morning is missing"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "11.VII",
+   "ru_index": 34,
+   "old": "ч двух рублей",
+   "new": "ни двух рублей"
+  }
+ ],
+ "en_fixes": [],
+ "summary": "Alignment is very good in 11.VI and 11.VIII (one paragraph per speech line, no errors found); only 11.VII has one error at the end, where Ivan's aphorism, Katerina's gesture and the start of Mitya's letter were shifted by a block, fixed with one split and one realign. Garnett is faithful here, with only tiny omissions and one or two small slips; one scan error in the Russian (ч двух)."
+}

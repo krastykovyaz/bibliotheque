@@ -1,0 +1,508 @@
+{
+ "slug": "diary-of-a-madman",
+ "prefix": "Diary_of_a_Madman",
+ "lang": "en",
+ "title": "Diary of a Madman",
+ "author": "Nikolai Gogol",
+ "author_ru": "Николай Гоголь",
+ "year": 1835,
+ "title_original": "Записки сумасшедшего",
+ "publication_note": "written in 1834, first published in Gogol's collection «Арабески» (Arabesques), 1835, as «Клочки из записок сумасшедшего»",
+ "source_note": "Russian text from ru.wikisource.org, checked against ilibrary.ru. The story has no chapters: the six parts and their titles belong to this edition; the dates are Gogol's.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI"
+ ],
+ "names": {
+  "I": "The Little Dog Speaks",
+  "II": "Pens for His Excellency",
+  "III": "The Dogs' Correspondence",
+  "IV": "The Throne of Spain",
+  "V": "Ferdinand the Eighth",
+  "VI": "Madrid"
+ },
+ "art": {
+  "I": "02_rain_street",
+  "II": "05_section_chief",
+  "III": "11_medji_writing",
+  "IV": "20_mirror_general",
+  "V": "23_year_2000",
+  "VI": "28b_moon_window"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 4,
+   "art": "04_study_quills",
+   "caption": "He mends all the pens in the director's study.",
+   "caption_ru": "В кабинете директора он перечинил все перья."
+  },
+  {
+   "part": "III",
+   "after": 13,
+   "art": "15_dog_window_spring",
+   "caption": "“Ah, my dear! how perceptible is the approach of spring.”",
+   "caption_ru": "«Ах, милая! как ощутительно приближение весны»."
+  },
+  {
+   "part": "V",
+   "after": 3,
+   "art": "26_mantle",
+   "caption": "The royal mantle, sewn from a new uniform coat.",
+   "caption_ru": "Королевская мантия из нового вицмундира."
+  },
+  {
+   "part": "VI",
+   "after": 3,
+   "art": "31_troika",
+   "caption": "“Give me a troika of horses swift as the whirlwind!”",
+   "caption_ru": "«Дайте мне тройку быстрых, как вихорь, коней!»"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_morning_boots"
+  },
+  {
+   "id": 5,
+   "art": "02_rain_street"
+  },
+  {
+   "id": 6,
+   "art": "02b_two_dogs"
+  },
+  {
+   "id": 17,
+   "art": "03_zverkov_house"
+  },
+  {
+   "id": 18,
+   "art": "04_study_quills"
+  },
+  {
+   "id": 22,
+   "art": "04b_handkerchief"
+  },
+  {
+   "id": 26,
+   "art": "05_section_chief"
+  },
+  {
+   "id": 32,
+   "art": "06_theatre"
+  },
+  {
+   "id": 36,
+   "art": "07_boudoir"
+  },
+  {
+   "id": 38,
+   "art": "08_nevsky_dogs"
+  },
+  {
+   "id": 39,
+   "art": "09_meshchanskaya"
+  },
+  {
+   "id": 43,
+   "art": "10_letters_candle"
+  },
+  {
+   "id": 45,
+   "art": "11_medji_writing"
+  },
+  {
+   "id": 51,
+   "art": "12_bones_table"
+  },
+  {
+   "id": 53,
+   "art": "13_director_ribbon"
+  },
+  {
+   "id": 57,
+   "art": "14_sophie_ball"
+  },
+  {
+   "id": 61,
+   "art": "15_dog_window_spring"
+  },
+  {
+   "id": 63,
+   "art": "16_teplov"
+  },
+  {
+   "id": 65,
+   "art": "17_turtle_clerk"
+  },
+  {
+   "id": 71,
+   "art": "18_wedding_news"
+  },
+  {
+   "id": 72,
+   "art": "19_torn_letters"
+  },
+  {
+   "id": 73,
+   "art": "20_mirror_general"
+  },
+  {
+   "id": 75,
+   "art": "21_newspapers_spain"
+  },
+  {
+   "id": 77,
+   "art": "22_broken_plates"
+  },
+  {
+   "id": 79,
+   "art": "23_year_2000"
+  },
+  {
+   "id": 81,
+   "art": "24_office_signature"
+  },
+  {
+   "id": 83,
+   "art": "25_nevsky_tsar"
+  },
+  {
+   "id": 85,
+   "art": "26_mantle"
+  },
+  {
+   "id": 87,
+   "art": "27_post_office"
+  },
+  {
+   "id": 89,
+   "art": "28_carriage_to_spain"
+  },
+  {
+   "id": 91,
+   "art": "28b_moon_window"
+  },
+  {
+   "id": 93,
+   "art": "29_cold_water"
+  },
+  {
+   "id": 95,
+   "art": "30_under_chair"
+  },
+  {
+   "id": 103,
+   "art": "31_troika"
+  }
+ ],
+ "art_alt": {
+  "02_rain_street": "A rainy Petersburg street: a clerk under an umbrella watches a young lady step from a carriage, her little dog beside her",
+  "04_study_quills": "A clerk mending a great fan of quill pens in a director's study lined with books",
+  "05_section_chief": "A section chief with a curled topknot and a gold chain scolds a clerk in an office",
+  "11_medji_writing": "A little dog sits on a cushion writing a letter by candlelight",
+  "15_dog_window_spring": "The little dog at a spring window, looking at the other dogs in the yard",
+  "20_mirror_general": "A clerk before a mirror in which he sees himself as a general with epaulettes and a blue ribbon",
+  "23_year_2000": "The clerk wearing a crown, while his old cook holds up a calendar leaf with the number 43",
+  "26_mantle": "The clerk by candlelight in a mantle roughly sewn from his uniform coat",
+  "28b_moon_window": "A bare room with a barred window; outside, the earth is coming down on a moon full of noses",
+  "31_troika": "A troika flying through the night sky above Russian huts and a forest"
+ },
+ "focus": {
+  "01_morning_boots": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.27,
+    0.65
+   ],
+   [
+    0.47,
+    0.25
+   ],
+   [
+    0.83,
+    0.65
+   ]
+  ],
+  "02_rain_street": [
+   [
+    0.55,
+    0.55
+   ],
+   [
+    0.17,
+    0.6
+   ],
+   [
+    0.45,
+    0.7
+   ],
+   [
+    0.72,
+    0.7
+   ]
+  ],
+  "02b_two_dogs": [
+   [
+    0.4,
+    0.65
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.58,
+    0.65
+   ],
+   [
+    0.76,
+    0.3
+   ]
+  ],
+  "03_zverkov_house": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.75,
+    0.65
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "04b_handkerchief": [
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.45,
+    0.35
+   ],
+   [
+    0.7,
+    0.78
+   ]
+  ],
+  "11_medji_writing": [
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.3,
+    0.5
+   ],
+   [
+    0.65,
+    0.55
+   ],
+   [
+    0.77,
+    0.28
+   ]
+  ],
+  "23_year_2000": [
+   [
+    0.46,
+    0.45
+   ],
+   [
+    0.46,
+    0.32
+   ],
+   [
+    0.77,
+    0.32
+   ]
+  ],
+  "28b_moon_window": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.5,
+    0.42
+   ],
+   [
+    0.18,
+    0.65
+   ],
+   [
+    0.62,
+    0.2
+   ]
+  ],
+  "31_troika": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.6,
+    0.45
+   ],
+   [
+    0.66,
+    0.84
+   ],
+   [
+    0.2,
+    0.2
+   ]
+  ]
+ },
+ "fx": {
+  "02_rain_street": "rain",
+  "02b_two_dogs": "rain",
+  "04_study_quills": "flicker",
+  "10_letters_candle": "flicker",
+  "11_medji_writing": "flicker",
+  "17_turtle_clerk": "flicker",
+  "18_wedding_news": "flicker",
+  "19_torn_letters": "flicker",
+  "21_newspapers_spain": "flicker",
+  "26_mantle": "flicker"
+ },
+ "glossary": [
+  [
+   "titular councillor",
+   "a civil servant of the ninth of the fourteen ranks: below the line that mattered."
+  ],
+  [
+   "court councillor",
+   "the seventh rank, two steps higher; the section chief's."
+  ],
+  [
+   "collegiate registrar",
+   "the fourteenth and lowest rank."
+  ],
+  [
+   "gentleman of the bedchamber",
+   "kammerjunker, a junior title at the imperial court."
+  ],
+  [
+   "that Jew",
+   "the original uses an insulting word, as Poprishchin does of whoever crosses him."
+  ],
+  [
+   "decatised",
+   "cloth steamed so that it neither shrinks nor shines."
+  ],
+  [
+   "Ruch",
+   "a fashionable Petersburg tailor."
+  ],
+  [
+   "Little Bee",
+   "“The Northern Bee”, a popular Petersburg newspaper."
+  ],
+  [
+   "Filatka",
+   "the simpleton hero of a popular stage farce."
+  ],
+  [
+   "Gorokhovaya, Meshchanskaya, Stolyarnaya",
+   "streets in central Petersburg, near the Kokushkin Bridge."
+  ],
+  [
+   "yat (ѣ)",
+   "an old Russian letter, a trap for poor spellers."
+  ],
+  [
+   "Finnish women",
+   "in the Russian, “Chukhonki”: Finnish women often worked in Petersburg as servants."
+  ],
+  [
+   "sliding hills",
+   "wooden ice-hills put up for holiday crowds."
+  ],
+  [
+   "donna",
+   "the Spanish succession quarrel of 1833: the throne passed to a child queen, Isabella II."
+  ],
+  [
+   "leases",
+   "profitable leases of state land, granted as a reward to officials."
+  ],
+  [
+   "Polignac",
+   "chief minister of France until the revolution of 1830."
+  ],
+  [
+   "Dey of Algiers",
+   "the ruler of Algiers, deposed by the French in 1830."
+  ]
+ ],
+ "thumb_art": "23_year_2000",
+ "thumb_position": "50% 50%",
+ "cover_bg": [
+  "#12163a",
+  "#171020"
+ ],
+ "summary": "A middle-aged copying clerk in Petersburg hears two little dogs talking, steals their letters, and learns from the newspapers that Spain has no king. Gogol's tale is wildly funny until it is unbearable.",
+ "site_description": "Aksenty Ivanovich Poprishchin, titular councillor, forty-two, mends quills for His Excellency and is hopelessly in love with His Excellency's daughter. One rainy morning he hears her little dog speak. He gets hold of the dog's letters, and what they say about him is more than he can bear. Soon the dates in his diary begin to slip: the year 2000, the 86th of Martober, a day without any date at all. Gogol's comic and heartbreaking story of 1835, in a new English translation with original illustrations. A book for adult readers.",
+ "tags": [
+  "Gogol",
+  "Nikolai Gogol",
+  "Diary of a Madman",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook",
+  "Petersburg Tales"
+ ],
+ "hashtags": "#Gogol #audiobook #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "Записки сумасшедшего",
+  "author": "Николай Гоголь",
+  "names": {
+   "I": "Собачонка заговорила",
+   "II": "Перья для его превосходительства",
+   "III": "Переписка собачонок",
+   "IV": "Испанский престол",
+   "V": "Фердинанд VIII",
+   "VI": "Мадрид"
+  },
+  "note": "Повесть, напечатанная в 1835 году. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с ru.wikisource.org, сверен с ilibrary.ru. Деление на шесть частей и их названия принадлежат этому изданию; даты — гоголевские.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Титулярный советник Аксентий Иванович Поприщин, сорока двух лет, чинит перья для его превосходительства и безнадежно влюблен в его дочь. Однажды дождливым утром он слышит, как заговорила ее собачонка. Он добывает переписку двух собачонок, а потом узнает из газет, что в Испании упразднен престол, и даты в его дневнике начинают путаться: год 2000, 86 мартобря, день без числа. Смешная и страшная повесть Гоголя из петербургского цикла. Книга для взрослых читателей.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Гоголь #аудиокнига #русскаяклассика #запискисумасшедшего #общественноедостояние",
+  "tags": [
+   "Гоголь",
+   "Николай Гоголь",
+   "Записки сумасшедшего",
+   "Поприщин",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "Петербургские повести",
+   "слушать книгу"
+  ]
+ }
+}

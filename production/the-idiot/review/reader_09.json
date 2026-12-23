@@ -1,0 +1,45 @@
+{
+"splits": [
+{"chapter": "3.I", "sentence": 73, "cut_before": "“She needs"},
+{"chapter": "3.I", "sentence": 298, "cut_before": "and she drew her workbox"},
+{"chapter": "3.II", "sentence": 81, "cut_before": "“Well, thank God"}
+],
+"realign": [
+{"chapter": "3.I", "ru_from": 0, "ru_to": 2, "spans": [[], ["0","1","2","3","4","5","6","7","8","9","10","11","12"], ["13","14","15","16","17","18","19","20","21","22","23","24","25"]], "why": "Martin skips RU0 and the first half of RU1; her opening 'The Epanchin family...' translates the end of RU1, incl. 11-12"},
+{"chapter": "3.I", "ru_from": 4, "ru_to": 6, "spans": [["41","42","43","44","45","46","47","48","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","65","66","67","68","69","70","71","72","73"], ["73b"], ["74","75"]], "why": "'She needs a husband!' is RU5 (Мужа надо!)"},
+{"chapter": "3.I", "ru_from": 55, "ru_to": 56, "spans": [["259","260","261","262","263","264","265","266"], ["267","268","269"]], "why": "'Prince S. was now no longer smiling' is the start of RU56"},
+{"chapter": "3.I", "ru_from": 63, "ru_to": 64, "spans": [["281","282","283","284","285"], ["286","287"]], "why": "'Now then, did you go down on your knees' ends RU63 (Стоял ты на коленках или нет?)"},
+{"chapter": "3.I", "ru_from": 69, "ru_to": 70, "spans": [["298"], ["298b"]], "why": "Sentence 298 contains RU69 (Правду сказал...) and RU70 (workbox)"},
+{"chapter": "3.II", "ru_from": 27, "ru_to": 28, "spans": [["77","78","79","80","81"], ["81b"]], "why": "'Well, thank God' is RU28 (Ну, слава богу)"},
+{"chapter": "3.II", "ru_from": 56, "ru_to": 58, "spans": [["183","184","185","186","187","188","189"], ["190","191","192","193","194","195","196","197","198"], ["199","200","201","202","203","204","205","206"]], "why": "189 ends RU56 (Разрешение тревоги...), 198 ends RU57 (кирпич готовился упасть)"},
+{"chapter": "3.III", "ru_from": 0, "ru_to": 1, "spans": [["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17"], ["18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"]], "why": "16-17 (prince hurrying after them) end RU0; RU1 begins with Ivan Fedorovitch meeting them (18)"},
+{"chapter": "3.III", "ru_from": 71, "ru_to": 74, "spans": [["282","283","284","285","286","287","288","289","290","291","292","293","294"], ["295","296","297"], ["298","299"], ["300","301","302","303","304","305"]], "why": "295 = start of RU72 (Скрип шагов); 298-299 = Rogojin's words RU73; 300 = start of RU74"}
+],
+"differences": [
+{"chapter": "3.I", "ru_index": 0, "kind": "omitted", "ru": "Поминутно жалуются, что у нас нет людей практических...", "en": "(none)", "note": "Whole opening digression on 'practical people', railways, stewards omitted."},
+{"chapter": "3.I", "ru_index": 1, "kind": "omitted", "ru": "служащие-то люди и есть самые непрактические... ломбард... нянек: «Будешь в золоте ходить»", "en": "The Epanchin family, or at least the more serious members...", "note": "Long satirical digression on practicality, generals' rank, lombard omitted; Martin starts at the Epanchins."},
+{"chapter": "3.I", "ru_index": 14, "kind": "added", "ru": "после того, что она ему написала", "en": "although she had written and forbidden him to come again", "note": "'forbidden him to come' is Martin's addition."},
+{"chapter": "3.I", "ru_index": 25, "kind": "omitted", "ru": "Я не в том смысле о русском помещике говорю... Сословие почтенное", "en": "(none)", "note": "Evgenie's reply is not translated; the text jumps to Alexandra's literature question."},
+{"chapter": "3.I", "ru_index": 58, "kind": "other", "ru": "в этом странном деле... Бурдовского, кажется", "en": "that claim upon your property, which you acknowledged a day or two since", "note": "Name Burdovsky dropped, paraphrased."},
+{"chapter": "3.I", "ru_index": 59, "kind": "compressed", "ru": "от самого-то главного, угреватого, помнишь, Александра?... товарища бросил, который его поджигал", "en": "that same claimant renounces his claim", "note": "Details (pimply ringleader, dropped instigator) lost; 'renounces his claim' is not in the Russian."},
+{"chapter": "3.I", "ru_index": 72, "kind": "compressed", "ru": "Если вы не захотите ему простить, так он и без вас помрет", "en": "Oh, you must forgive him the blank wall", "note": "Prince's reply summarised, meaning shifted."},
+{"chapter": "3.II", "ru_index": 68, "kind": "added", "ru": "(Он, кажется, был и прежде конфидентом Евгения Павловича)", "en": "and had doubtless heard of the carriage episode", "note": "'carriage episode' is Martin's invention."},
+{"chapter": "3.II", "ru_index": 69, "kind": "compressed", "ru": "боксер, автор знакомой читателю статьи и действительный член прежней рогожинской компании", "en": "The gentleman known as the 'boxer'", "note": "Reference to the article and Rogojin's old company cut."},
+{"chapter": "3.III", "ru_index": 14, "kind": "mistranslated", "ru": "стреляют обыкновенно с двенадцати шагов?", "en": "they generally shoot at twenty paces", "note": "Twelve paces became twenty."},
+{"chapter": "3.III", "ru_index": 20, "kind": "compressed", "ru": "целиться... в полчеловека", "en": "aim at the middle of the body", "note": "The 'half-man' phrase from the drill is lost."},
+{"chapter": "3.III", "ru_index": 38, "kind": "other", "ru": "насчет Капитона Алексеича", "en": "about Evgenie's uncle", "note": "Name Kapiton Alexeyevitch (Radomsky) is dropped in 38-40 and replaced by 'uncle'."},
+{"chapter": "3.III", "ru_index": 42, "kind": "omitted", "ru": "на рассвете... эпикуреец", "en": "A respected, eminent old man of seventy", "note": "'at dawn' and 'epicurean' omitted."},
+{"chapter": "3.III", "ru_index": 107, "kind": "added", "ru": "Я без тебя не хочу мою новую жизнь встречать", "en": "I don't wish to meet my new year without you", "note": "'new year' is added before 'new life'."}
+],
+"ru_fixes": [
+{"chapter": "3.II", "ru_index": 59, "old": "тяжелого» Тот", "new": "тяжелого. Тот"},
+{"chapter": "3.II", "ru_index": 59, "old": "Рогожину, Недоставало", "new": "Рогожину. Недоставало"},
+{"chapter": "3.III", "ru_index": 36, "old": "тут ость и интрига", "new": "тут есть и интрига"}
+],
+"en_fixes": [
+{"chapter": "3.I", "sentence": 220, "old": "seriously” inquired", "new": "seriously?” inquired"},
+{"chapter": "3.III", "sentence": 4, "old": "S.‘s", "new": "S.’s"},
+{"chapter": "3.III", "sentence": 251, "old": "yesterday-”", "new": "yesterday—”"}
+],
+"summary": "The aligner was mostly right, but about nine block fixes are needed, most seriously at the start of 3.I where Martin skips RU0 and half of RU1 and the English was shifted onto the wrong paragraphs. Other errors are one-sentence boundary slips and three sentences (73, 298, 81) that must be cut between two Russian paragraphs. Martin is fairly faithful in the dialogue of 3.I-3.III, with small compressions and a few name losses (Burdovsky, Kapiton Alexeyevitch) and one numeric slip (twelve paces became twenty)."
+}

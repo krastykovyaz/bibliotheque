@@ -1,0 +1,1218 @@
+{
+ "alignment_notes": [
+  "VII: all 122 rows already aligned correctly; no sentence moves needed.",
+  "VI: all 110 rows already aligned correctly; no sentence moves needed.",
+  "VIII: all 159 rows already aligned correctly; no sentence moves needed.",
+  "IX n=65/66: 'Hallo!' moved from row 65 to the start of row 66 (Garnett's 'Hallo! Kassyanushka!' = Russian 'А, Касьянушка!').",
+  "IX n=133/134: sentence 'Your coachman is a righteous man,' Kassyan answered thoughtfully. moved from row 133 to the start of row 134.",
+  "All other rows of VI, VII, VIII, IX are aligned correctly; no English without Russian counterpart except two Author's Note footnotes in VIII (rows 80, 83), kept in place."
+ ],
+ "en_fixes": [
+  {
+   "story": "VII",
+   "n": 8,
+   "old": "up? ‘I inquired",
+   "new": "up?’ I inquired"
+  },
+  {
+   "story": "VII",
+   "n": 9,
+   "old": "rest I sat down",
+   "new": "rest. I sat down"
+  },
+  {
+   "story": "VII",
+   "n": 14,
+   "old": "on the next; ‘Under",
+   "new": "on the next: ‘Under"
+  },
+  {
+   "story": "VII",
+   "n": 93,
+   "old": "What are they thinking of!”‘",
+   "new": "What are they thinking of!”’"
+  },
+  {
+   "story": "VII",
+   "n": 101,
+   "old": "also hindered the progress of our boat last we got",
+   "new": "also hindered the progress of our boat. At last we got"
+  },
+  {
+   "story": "VI",
+   "n": 1,
+   "old": "In the year ‘40",
+   "new": "In the year ’40"
+  },
+  {
+   "story": "VI",
+   "n": 17,
+   "old": "a regular army! ‘First they had",
+   "new": "a regular army! First they had"
+  },
+  {
+   "story": "VI",
+   "n": 34,
+   "old": "with fright! ‘What do you say",
+   "new": "with fright! What do you say"
+  },
+  {
+   "story": "VI",
+   "n": 54,
+   "old": "“What is the matter?”‘ “This is it:",
+   "new": "“What is the matter?” “This is it:"
+  },
+  {
+   "story": "VI",
+   "n": 54,
+   "old": "is nearest to his own skin.",
+   "new": "is nearest to his own skin.’"
+  },
+  {
+   "story": "VI",
+   "n": 80,
+   "old": "a hundred and eighty two-roubles and a half",
+   "new": "a hundred and eighty-two roubles and a half"
+  },
+  {
+   "story": "VI",
+   "n": 89,
+   "old": "une tendre mère’ But",
+   "new": "une tendre mère.’ But"
+  },
+  {
+   "story": "VI",
+   "n": 100,
+   "old": "je joue tous les instruments",
+   "new": "je joue de tous les instruments"
+  },
+  {
+   "story": "VIII",
+   "n": 22,
+   "old": "kept us. ‘Why,’ said he, “should you",
+   "new": "kept us. “Why,” said he, “should you"
+  },
+  {
+   "story": "VIII",
+   "n": 50,
+   "old": "“Chucky! chucky!”‘",
+   "new": "“Chucky! chucky!”’"
+  },
+  {
+   "story": "VIII",
+   "n": 59,
+   "old": "look for on the ground?”‘",
+   "new": "look for on the ground?”’"
+  },
+  {
+   "story": "VIII",
+   "n": 63,
+   "old": "away—away.”‘",
+   "new": "away—away.”’"
+  },
+  {
+   "story": "VIII",
+   "n": 65,
+   "old": "said Kosyta.",
+   "new": "said Kostya."
+  },
+  {
+   "story": "VIII",
+   "n": 83,
+   "old": "‘Who will eat now?’ she said; ‘the last day has come.’",
+   "new": "“Who will eat now?” she said; “the last day has come.”"
+  },
+  {
+   "story": "VIII",
+   "n": 86,
+   "old": "what he ‘s like",
+   "new": "what he’s like"
+  },
+  {
+   "story": "VIII",
+   "n": 86,
+   "old": "‘Perhaps’ says he, ‘the Enemy, the Destroyer of Souls, will spare the birds, at least.’",
+   "new": "“Perhaps,” says he, “the Enemy, the Destroyer of Souls, will spare the birds, at least.”"
+  },
+  {
+   "story": "VIII",
+   "n": 87,
+   "old": "never—resting",
+   "new": "never-resting"
+  },
+  {
+   "story": "VIII",
+   "n": 125,
+   "old": "Fell in, indeed! ... “There, he has crept in among the reeds,” he added",
+   "new": "Fell in, indeed! ... There, he has crept in among the reeds,’ he added"
+  },
+  {
+   "story": "VIII",
+   "n": 132,
+   "old": "Vasya? added Kostya",
+   "new": "Vasya?’ added Kostya"
+  },
+  {
+   "story": "VIII",
+   "n": 134,
+   "old": "replied Kostya,’ in this",
+   "new": "replied Kostya, ‘in this"
+  },
+  {
+   "story": "IX",
+   "n": 34,
+   "old": "he nourished his whip",
+   "new": "he flourished his whip"
+  },
+  {
+   "story": "IX",
+   "n": 145,
+   "old": "there there was open country",
+   "new": "there was open country"
+  },
+  {
+   "story": "IX",
+   "n": 164,
+   "old": "‘Show me, show me.... (She",
+   "new": "‘Show me, show me....’ (She"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "story": "VII",
+   "n": 103,
+   "old": "охотником у, зазевавшейся бабы",
+   "new": "охотником у зазевавшейся бабы",
+   "why": "stray comma after preposition"
+  },
+  {
+   "story": "VIII",
+   "n": 3,
+   "old": "Странно»! Теперь опять нужно вправо взять».",
+   "new": "Странно! Теперь опять нужно вправо взять.»",
+   "why": "misplaced closing guillemet after 'Странно'"
+  },
+  {
+   "story": "VIII",
+   "n": 10,
+   "old": "Всех мальчиков был пять",
+   "new": "Всех мальчиков было пять",
+   "why": "agreement misprint"
+  },
+  {
+   "story": "VIII",
+   "n": 57,
+   "old": "уродил он руку",
+   "new": "уронил он руку",
+   "why": "misprint (non-word in context)"
+  },
+  {
+   "story": "IX",
+   "n": 57,
+   "old": "рощу-то, ж контору",
+   "new": "рощу-то, и контору",
+   "why": "stray letter 'ж' (misprint for 'и')"
+  },
+  {
+   "story": "IX",
+   "n": 134,
+   "old": "Кучер твой справедливый человек",
+   "new": "— Кучер твой справедливый человек",
+   "why": "opening dash of the reply is missing at the start of the paragraph"
+  }
+ ],
+ "differences": [
+  {
+   "story": "VII",
+   "n": 3,
+   "type": "omission",
+   "ru": "по-орловскому — Майером",
+   "en": "",
+   "note": "Orel dialect name for the reeds (Maier) omitted"
+  },
+  {
+   "story": "VII",
+   "n": 3,
+   "type": "number",
+   "ru": "верст за пять",
+   "en": "Five miles",
+   "note": "versts rendered as miles (5 versts is about 3.3 miles)"
+  },
+  {
+   "story": "VII",
+   "n": 3,
+   "type": "other",
+   "ru": "болотистой речке Росоте",
+   "en": "the swampy little river Rossota ... wide swampy pond",
+   "note": "'swampy' added to the pond; river name spelt Rossota"
+  },
+  {
+   "story": "VII",
+   "n": 5,
+   "type": "mistranslation",
+   "ru": "панталонах цвета гри-де-лень или блё-д-амур",
+   "en": "pantaloons of a nondescript grey colour",
+   "note": "two fanciful French colour names (pigeon-grey / lovers' blue) flattened to 'nondescript grey'"
+  },
+  {
+   "story": "VII",
+   "n": 5,
+   "type": "mistranslation",
+   "ru": "длинные русые волосы",
+   "en": "long dark hair",
+   "note": "русые = light brown, rendered 'dark'"
+  },
+  {
+   "story": "VII",
+   "n": 5,
+   "type": "mistranslation",
+   "ru": "в синем сильно потертом сюртуке",
+   "en": "blue and much-worn greatcoat",
+   "note": "сюртук = frock coat, rendered greatcoat"
+  },
+  {
+   "story": "VII",
+   "n": 7,
+   "type": "other",
+   "ru": "Надо было видеть, с какой усмешкой Владимир говорил ему: «Вы-с...»",
+   "en": "The fine irony with which Vladimir used 'Sir' in his reply was worth seeing.",
+   "note": "'Вы-с' (polite -с particle) rendered 'Sir'; sentence recast"
+  },
+  {
+   "story": "VII",
+   "n": 7,
+   "type": "omission",
+   "ru": "ни дать ни взять / «тыкать»",
+   "en": "began to address him with coarse familiarity",
+   "note": "the 'ты' form of address is explained rather than translated"
+  },
+  {
+   "story": "VII",
+   "n": 9,
+   "type": "omission",
+   "ru": "Нет-с ... хороший человек-с ... ружье-с",
+   "en": "",
+   "note": "the servile -с particle (slovoers), a characteristic of Vladimir's speech, is dropped throughout the speech; also in rows 99"
+  },
+  {
+   "story": "VII",
+   "n": 9,
+   "type": "mistranslation",
+   "ru": "я лишился подбородка",
+   "en": "I lost half my chin",
+   "note": "'half' added"
+  },
+  {
+   "story": "VII",
+   "n": 14,
+   "type": "number",
+   "ru": "всего жития его было 62 года",
+   "en": "in the 62nd year of his age",
+   "note": "'lived 62 years in all' turned into 'in the 62nd year'"
+  },
+  {
+   "story": "VII",
+   "n": 15,
+   "type": "other",
+   "ru": "Под камнем сим лежит французский эмигрант",
+   "en": "Under this stone there lies from France an emigrant...",
+   "note": "verse inscription rendered as rhymed English; some lines paraphrased"
+  },
+  {
+   "story": "VII",
+   "n": 17,
+   "type": "addition",
+   "ru": "отставным дворовым",
+   "en": "discharged stray house-serf",
+   "note": "'stray' added"
+  },
+  {
+   "story": "VII",
+   "n": 58,
+   "type": "mistranslation",
+   "ru": "в запрошлом году умерла",
+   "en": "died last year",
+   "note": "в запрошлом году = the year before last"
+  },
+  {
+   "story": "VII",
+   "n": 89,
+   "type": "addition",
+   "ru": "Стряпают же бабы!",
+   "en": "Old women can cook.",
+   "note": "'Old' added"
+  },
+  {
+   "story": "VII",
+   "n": 100,
+   "type": "name",
+   "ru": "кучера Иегудиила",
+   "en": "my coachman",
+   "note": "coachman's name Yehudiil omitted here (given in the last row)"
+  },
+  {
+   "story": "VII",
+   "n": 101,
+   "type": "mistranslation",
+   "ru": "легко подраненные ныряли",
+   "en": "those who were slightly wounded swam away",
+   "note": "ныряли = dived"
+  },
+  {
+   "story": "VII",
+   "n": 102,
+   "type": "mistranslation",
+   "ru": "белые круглые облака",
+   "en": "curly white clouds",
+   "note": "'round' rendered 'curly'"
+  },
+  {
+   "story": "VII",
+   "n": 117,
+   "type": "omission",
+   "ru": "поднимались кверху, как говорится, «колом»",
+   "en": "rose up into the air",
+   "note": "the 'like a stake' idiom dropped"
+  },
+  {
+   "story": "VII",
+   "n": 117,
+   "type": "mistranslation",
+   "ru": "Сучок хлопал глазами",
+   "en": "Sutchok shut his eyes",
+   "note": "'blinked' rendered 'shut'"
+  },
+  {
+   "story": "VII",
+   "n": 122,
+   "type": "other",
+   "ru": "Солнце садилось",
+   "en": "The sun had set",
+   "note": "tense/state changed (was setting -> had set)"
+  },
+  {
+   "story": "VII",
+   "n": 122,
+   "type": "other",
+   "ru": "стоял у ворот",
+   "en": "at the entrance",
+   "note": ""
+  },
+  {
+   "story": "VI",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "Ферязь бы к нему пристала",
+   "en": "The national holiday dress would have suited him well.",
+   "note": "ферязь = a boyar's long robe; rendered as 'national holiday dress'"
+  },
+  {
+   "story": "VI",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "телята не выходят из гречихи",
+   "en": "his calves are wretchedly small",
+   "note": "meaning: calves are left to stray into the buckwheat (poor tending); changed"
+  },
+  {
+   "story": "VI",
+   "n": 1,
+   "type": "omission",
+   "ru": "в синеватом армяке и низкой бараньей шапке",
+   "en": "in a dark blue coat with a strap round the waist",
+   "note": "the low sheepskin cap omitted"
+  },
+  {
+   "story": "VI",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "повязанная коричневым шелковым платком",
+   "en": "always dressed in a cinnamon-coloured silk dress",
+   "note": "kerchief changed to a dress"
+  },
+  {
+   "story": "VI",
+   "n": 1,
+   "type": "omission",
+   "ru": "рысаком",
+   "en": "his good bay",
+   "note": "'trotter' dropped"
+  },
+  {
+   "story": "VI",
+   "n": 1,
+   "type": "other",
+   "ru": "Принеси господам чего-нибудь полакомиться",
+   "en": "bring the gentleman a little of something to eat",
+   "note": "plural 'gentlemen' made singular"
+  },
+  {
+   "story": "VI",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "рьяный битюк помчал его под гору к оврагу",
+   "en": "a spirited horse he was training bolted ... over a precipice",
+   "note": "'heavy draught horse' lost; 'training' added; ravine called precipice first"
+  },
+  {
+   "story": "VI",
+   "n": 6,
+   "type": "other",
+   "ru": "Перемелется — авось мука будет",
+   "en": "Where there are mills grinding there will be flour.",
+   "note": "proverb meaning 'it will all come out right' is given a different sense"
+  },
+  {
+   "story": "VI",
+   "n": 8,
+   "type": "name",
+   "ru": "от Чаплыгина к Малинину",
+   "en": "from Tchepligin to Malinina",
+   "note": "place names changed in form"
+  },
+  {
+   "story": "VI",
+   "n": 8,
+   "type": "other",
+   "ru": "Матушка, Марья Васильевна",
+   "en": "Gracious lady, Marya Vasilyevna",
+   "note": "'матушка' rendered as 'gracious lady'"
+  },
+  {
+   "story": "VI",
+   "n": 17,
+   "type": "mistranslation",
+   "ru": "Ведь вашего дедушки собака всех обскакала",
+   "en": "Your father's dog outran them all",
+   "note": "дедушка (grandfather) rendered 'father'"
+  },
+  {
+   "story": "VI",
+   "n": 19,
+   "type": "mistranslation",
+   "ru": "я не купец: тряпицы ненужной не продам",
+   "en": "I don't sell anything for filthy lucre",
+   "note": "meaning altered: 'I'm not a trader: I won't sell even a useless rag'"
+  },
+  {
+   "story": "VI",
+   "n": 23,
+   "type": "other",
+   "ru": "выпьет, поднимется и загогочет опять",
+   "en": "drank it up, got on his horse, and began to halloo",
+   "note": "'got on his horse' added; вина = wine, given as 'vodka'"
+  },
+  {
+   "story": "VI",
+   "n": 26,
+   "type": "mistranslation",
+   "ru": "Я, говорит, вашей репутации моей бурой кобыле не желаю",
+   "en": "I shouldn't like my chestnut mare to have your reputation",
+   "note": "бурая = brown/dun, rendered chestnut"
+  },
+  {
+   "story": "VI",
+   "n": 26,
+   "type": "number",
+   "ru": "за пять верст",
+   "en": "five miles",
+   "note": "versts rendered as miles"
+  },
+  {
+   "story": "VI",
+   "n": 26,
+   "type": "number",
+   "ru": "четырех десятин",
+   "en": "four acres",
+   "note": "десятина is about 2.7 acres; 'acres' used for десятины (also row 58)"
+  },
+  {
+   "story": "VI",
+   "n": 26,
+   "type": "omission",
+   "ru": "сто рублев ассигнациями",
+   "en": "a hundred roubles",
+   "note": "'in paper assignats' dropped"
+  },
+  {
+   "story": "VI",
+   "n": 26,
+   "type": "mistranslation",
+   "ru": "поскупился королёвскому приказчику сто рублев взнести",
+   "en": "had refused to buy over Korolyov's bailiff for a hundred roubles",
+   "note": "meaning (refused to pay the bailiff a 100-rouble bribe) blurred"
+  },
+  {
+   "story": "VI",
+   "n": 26,
+   "type": "addition",
+   "ru": "много воды утекло",
+   "en": "many a gallon of water has flowed down to the sea",
+   "note": "'gallon', 'to the sea' added"
+  },
+  {
+   "story": "VI",
+   "n": 30,
+   "type": "mistranslation",
+   "ru": "Что за притча?",
+   "en": "What is the proverb?",
+   "note": "'what a puzzle!' rendered as a request for a proverb"
+  },
+  {
+   "story": "VI",
+   "n": 30,
+   "type": "mistranslation",
+   "ru": "молодые господа больно мудрят",
+   "en": "the young are too theoretical",
+   "note": "'overclever / fanciful' rendered 'theoretical'"
+  },
+  {
+   "story": "VI",
+   "n": 34,
+   "type": "mistranslation",
+   "ru": "канты",
+   "en": "declaiming poetry aloud",
+   "note": "кант = a kind of song/hymn"
+  },
+  {
+   "story": "VI",
+   "n": 45,
+   "type": "omission",
+   "ru": "с бессрочными, с мещанами городскими да с дворниками на постоялых дворах",
+   "en": "with city tradesmen and inn-keepers",
+   "note": "'бессрочные' (soldiers on indefinite leave) omitted; дворники changed to inn-keepers"
+  },
+  {
+   "story": "VI",
+   "n": 45,
+   "type": "mistranslation",
+   "ru": "в ябедники пустился",
+   "en": "taken to litigation",
+   "note": "ябедник = pettifogging informer"
+  },
+  {
+   "story": "VI",
+   "n": 47,
+   "type": "addition",
+   "ru": "Ох ты, баловница!",
+   "en": "Fie! you spoil the boy!",
+   "note": "'the boy' added"
+  },
+  {
+   "story": "VI",
+   "n": 54,
+   "type": "other",
+   "ru": "Что, в самом деле? или уж нет нам расправы никакой?",
+   "en": "Come; after all, haven't we the courts of justice?",
+   "note": "'is there no justice for us at all?' rendered as a question about courts"
+  },
+  {
+   "story": "VI",
+   "n": 58,
+   "type": "mistranslation",
+   "ru": "земля ... крепостная",
+   "en": "they've been bound to it for ages",
+   "note": "'serf-owned/registered land' misread as 'bound to the land'"
+  },
+  {
+   "story": "VI",
+   "n": 58,
+   "type": "mistranslation",
+   "ru": "задние лопатки из вертлюгов повыдергаю",
+   "en": "I'll break every bone in that Mitya's body",
+   "note": "specific threat (pull his shoulder blades from their sockets) generalised"
+  },
+  {
+   "story": "VI",
+   "n": 58,
+   "type": "number",
+   "ru": "четыре десятины",
+   "en": "four acres",
+   "note": "десятина = about 2.7 acres"
+  },
+  {
+   "story": "VI",
+   "n": 65,
+   "type": "mistranslation",
+   "ru": "Шутка!",
+   "en": "That was all!",
+   "note": "'No small matter!' (sarcastic) rendered as 'that was all'"
+  },
+  {
+   "story": "VI",
+   "n": 71,
+   "type": "other",
+   "ru": "послали ему… ну, там, ты знаешь…",
+   "en": "But did you send him?’ ... pursued Ovsyanikov",
+   "note": "wording and quote marks scrambled; 'sent him (money?)' becomes a different construction"
+  },
+  {
+   "story": "VI",
+   "n": 89,
+   "type": "omission",
+   "ru": "тройкой саврасых вяток",
+   "en": "three roan horses",
+   "note": "'Vyatka' breed dropped; саврасый = light bay"
+  },
+  {
+   "story": "VI",
+   "n": 89,
+   "type": "other",
+   "ru": "в пустую сукновальню",
+   "en": "an empty cloth factory",
+   "note": "сукновальня = fulling mill"
+  },
+  {
+   "story": "VI",
+   "n": 103,
+   "type": "mistranslation",
+   "ru": "посиневшие и окоченелые члены",
+   "en": "his blue and benumbed shoulders",
+   "note": "'limbs' rendered 'shoulders'"
+  },
+  {
+   "story": "VI",
+   "n": 104,
+   "type": "other",
+   "ru": "французскому диалекту",
+   "en": "the French jargon",
+   "note": "'dialect' rendered 'jargon'"
+  },
+  {
+   "story": "VI",
+   "n": 108,
+   "type": "mistranslation",
+   "ru": "переселился сам на жительство в Орел",
+   "en": "settled himself on an estate in Orel",
+   "note": "moved to the town of Orel, not an estate"
+  },
+  {
+   "story": "VI",
+   "n": 2,
+   "type": "other",
+   "ru": "Четьи-Минеи",
+   "en": "the lives of the Saints",
+   "note": "gloss instead of the title"
+  },
+  {
+   "story": "VIII",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "словно бережно несомая свечка",
+   "en": "like a candle carried carelessly",
+   "note": "бережно = carefully"
+  },
+  {
+   "story": "VIII",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "пахнет полынью, сжатой рожью, гречихой",
+   "en": "rye in blossom",
+   "note": "сжатая рожь = reaped rye, not blossoming"
+  },
+  {
+   "story": "VIII",
+   "n": 1,
+   "type": "addition",
+   "ru": "вихри-круговороты ... гуляют по дорогам через пашню",
+   "en": "whirling eddies of dust",
+   "note": "'dust' added"
+  },
+  {
+   "story": "VIII",
+   "n": 1,
+   "type": "other",
+   "ru": "они почти не трогаются с места; далее, к небосклону, они сдвигаются",
+   "en": "farther down the heavens they are in movement",
+   "note": "'toward the horizon' rendered 'farther down the heavens'"
+  },
+  {
+   "story": "VIII",
+   "n": 2,
+   "type": "number",
+   "ru": "а с версту крюку я дал",
+   "en": "I have come a mile out of my way",
+   "note": "верста (1.07 km) rendered as mile"
+  },
+  {
+   "story": "VIII",
+   "n": 2,
+   "type": "addition",
+   "ru": "вся мокрая",
+   "en": "drenched with dew",
+   "note": "'dew' added"
+  },
+  {
+   "story": "VIII",
+   "n": 2,
+   "type": "mistranslation",
+   "ru": "неприятная, неподвижная сырость",
+   "en": "disagreeable clinging mist",
+   "note": "'still dampness' rendered 'clinging mist'"
+  },
+  {
+   "story": "VIII",
+   "n": 4,
+   "type": "other",
+   "ru": "побрел по полю межой",
+   "en": "along a field by the hedge",
+   "note": "межа = field boundary strip, not hedge"
+  },
+  {
+   "story": "VIII",
+   "n": 8,
+   "type": "mistranslation",
+   "ru": "в старых полушубках",
+   "en": "in old fur-capes",
+   "note": "полушубок = short sheepskin coat"
+  },
+  {
+   "story": "VIII",
+   "n": 9,
+   "type": "mistranslation",
+   "ru": "они спросили меня, откуда я, помолчали, посторонились",
+   "en": "were silent for a little and turned away",
+   "note": "посторонились = made room for me"
+  },
+  {
+   "story": "VIII",
+   "n": 9,
+   "type": "other",
+   "ru": "гнедая, с извилистой проточиной",
+   "en": "bay, with striped markings",
+   "note": "'winding blaze' generalised"
+  },
+  {
+   "story": "VIII",
+   "n": 22,
+   "type": "other",
+   "ru": "форма зашевелилась",
+   "en": "the net on one of the vats",
+   "note": "форма = paper-making mould/frame, rendered 'net'"
+  },
+  {
+   "story": "VIII",
+   "n": 41,
+   "type": "mistranslation",
+   "ru": "здесь место чистое, вольное",
+   "en": "this is a holy open place",
+   "note": "чистое = clean (free of evil spirits), not 'holy'"
+  },
+  {
+   "story": "VIII",
+   "n": 48,
+   "type": "mistranslation",
+   "ru": "буераки, овраги",
+   "en": "pits and quarries",
+   "note": "буераки = gullies/ravines"
+  },
+  {
+   "story": "VIII",
+   "n": 50,
+   "type": "mistranslation",
+   "ru": "Жутко ему стало",
+   "en": "Yermil the huntsman felt upset",
+   "note": "жутко = uncanny, frightened"
+  },
+  {
+   "story": "VIII",
+   "n": 50,
+   "type": "other",
+   "ru": "а псарь он хороший, всем взял",
+   "en": "he's a good huntsman, and everyone liked him",
+   "note": "'he has every good quality' rendered 'everyone liked him'"
+  },
+  {
+   "story": "VIII",
+   "n": 51,
+   "type": "name",
+   "ru": "Серый! Жучка!",
+   "en": "Hey Grey! Beetle!",
+   "note": "dog names translated; 'Hey' added"
+  },
+  {
+   "story": "VIII",
+   "n": 65,
+   "type": "mistranslation",
+   "ru": "в родительскую субботу",
+   "en": "on All Hallows' day",
+   "note": "родительская суббота = Saturday of commemoration of the dead, not All Hallows"
+  },
+  {
+   "story": "VIII",
+   "n": 68,
+   "type": "mistranslation",
+   "ru": "как будто собачка этак залает",
+   "en": "some dog kept whining",
+   "note": "залает = barks"
+  },
+  {
+   "story": "VIII",
+   "n": 80,
+   "type": "addition",
+   "ru": "",
+   "en": "[Footnote: This is what the peasants call an eclipse.—Author's Note.]",
+   "note": "footnote in English; no counterpart in this Russian text"
+  },
+  {
+   "story": "VIII",
+   "n": 83,
+   "type": "addition",
+   "ru": "",
+   "en": "[Footnote: The popular belief in Trishka is probably derived from some tradition of Antichrist.—Author's Note.]",
+   "note": "footnote in English; no counterpart in this Russian text"
+  },
+  {
+   "story": "VIII",
+   "n": 85,
+   "type": "addition",
+   "ru": "Сидни же у вас в деревне сидят",
+   "en": "You're a stay-at-home, one-eyed lot",
+   "note": "'one-eyed' added"
+  },
+  {
+   "story": "VIII",
+   "n": 86,
+   "type": "mistranslation",
+   "ru": "старостиха в подворотне застряла",
+   "en": "his wife stumbled on the door-board",
+   "note": "she got stuck under the gate"
+  },
+  {
+   "story": "VIII",
+   "n": 86,
+   "type": "mistranslation",
+   "ru": "вскочил в овес, присел",
+   "en": "ran into the oats, lay down there",
+   "note": "присел = crouched"
+  },
+  {
+   "story": "VIII",
+   "n": 87,
+   "type": "mistranslation",
+   "ru": "еще долго было ей лежать мягким пологом на заснувших полях",
+   "en": "the darkness still had long to lie in a soft curtain",
+   "note": "subject is the warmth (теплынь), not the darkness"
+  },
+  {
+   "story": "VIII",
+   "n": 93,
+   "type": "mistranslation",
+   "ru": "нашим орешником",
+   "en": "our walnut wood",
+   "note": "орешник = hazel thicket"
+  },
+  {
+   "story": "VIII",
+   "n": 93,
+   "type": "mistranslation",
+   "ru": "лужком пошел — там, где он сугибелью выходит",
+   "en": "then passed by a little pool",
+   "note": "лужок = little meadow; the 'pool' is not in the text; сугибель (a bend) rendered 'sharp turn down to the ravine'"
+  },
+  {
+   "story": "VIII",
+   "n": 94,
+   "type": "mistranslation",
+   "ru": "в запрошлом лете",
+   "en": "last summer",
+   "note": "запрошлое лето = the summer before last"
+  },
+  {
+   "story": "VIII",
+   "n": 102,
+   "type": "other",
+   "ru": "словно за деревом",
+   "en": "just like a tree",
+   "note": "'as if behind a tree' rendered 'like a tree'"
+  },
+  {
+   "story": "VIII",
+   "n": 109,
+   "type": "mistranslation",
+   "ru": "слегка картавя",
+   "en": "with a slight lisp",
+   "note": "картавить = burr the r"
+  },
+  {
+   "story": "VIII",
+   "n": 141,
+   "type": "mistranslation",
+   "ru": "Ей-Богу",
+   "en": "I don't know.",
+   "note": "'Honest to God' rendered 'I don't know'"
+  },
+  {
+   "story": "VIII",
+   "n": 148,
+   "type": "other",
+   "ru": "кулички",
+   "en": "curlews",
+   "note": "куличок = small wader (sandpiper); curlew is a different bird"
+  },
+  {
+   "story": "VIII",
+   "n": 156,
+   "type": "mistranslation",
+   "ru": "все так же великолепна",
+   "en": "as solemn and hushed as it had been",
+   "note": "'magnificent' rendered 'solemn and hushed'"
+  },
+  {
+   "story": "VIII",
+   "n": 158,
+   "type": "number",
+   "ru": "не успел я отойти двух верст",
+   "en": "Before I had walked two miles",
+   "note": "версты rendered as miles"
+  },
+  {
+   "story": "IX",
+   "n": 1,
+   "type": "number",
+   "ru": "всего каких-нибудь пять верст",
+   "en": "some five miles",
+   "note": "versts rendered as miles (also rows 61, 143, 192)"
+  },
+  {
+   "story": "IX",
+   "n": 2,
+   "type": "mistranslation",
+   "ru": "дьячок",
+   "en": "the deacon",
+   "note": "дьячок = parish clerk/sexton, not deacon"
+  },
+  {
+   "story": "IX",
+   "n": 2,
+   "type": "omission",
+   "ru": "нагнулся с облучка, посмотрел",
+   "en": "",
+   "note": "coachman leaning down from the box and looking is omitted"
+  },
+  {
+   "story": "IX",
+   "n": 6,
+   "type": "mistranslation",
+   "ru": "Ось сломалась… перегорела",
+   "en": "The axle is broken ... it caught fire",
+   "note": "перегорела = burnt through (from friction)"
+  },
+  {
+   "story": "IX",
+   "n": 6,
+   "type": "mistranslation",
+   "ru": "поправил вдруг шлею на пристяжной",
+   "en": "arranged the collar on the off-side horse",
+   "note": "шлея = breeching strap, not collar; пристяжная = side/trace horse"
+  },
+  {
+   "story": "IX",
+   "n": 17,
+   "type": "other",
+   "ru": "ухватился обеими руками за дугу",
+   "en": "seized the wooden yoke that passes over the horses' heads",
+   "note": "explanatory gloss added for дуга"
+  },
+  {
+   "story": "IX",
+   "n": 19,
+   "type": "mistranslation",
+   "ru": "тряхнул раза два дугой",
+   "en": "twice gave the back-strap a shake",
+   "note": "дуга (shaft-bow) rendered 'back-strap'"
+  },
+  {
+   "story": "IX",
+   "n": 39,
+   "type": "mistranslation",
+   "ru": "карлика лет пятидесяти",
+   "en": "a little creature of fifty years old",
+   "note": "'dwarf' softened"
+  },
+  {
+   "story": "IX",
+   "n": 39,
+   "type": "other",
+   "ru": "с маленьким, смуглым и сморщенным лицом",
+   "en": "with a little round wrinkled face",
+   "note": "'swarthy' omitted, 'round' added"
+  },
+  {
+   "story": "IX",
+   "n": 82,
+   "type": "mistranslation",
+   "ru": "ткнул ее третьим пальцем правой руки в шею",
+   "en": "tapped it disparagingly on the back",
+   "note": "neck rendered 'back'"
+  },
+  {
+   "story": "IX",
+   "n": 82,
+   "type": "mistranslation",
+   "ru": "заснула, ворона!",
+   "en": "it's asleep, the scare-crow!",
+   "note": "ворона (crow, i.e. dolt) rendered 'scare-crow'"
+  },
+  {
+   "story": "IX",
+   "n": 83,
+   "type": "other",
+   "ru": "лубочном дне",
+   "en": "warped wicker body",
+   "note": "лубок = bast/bark, not wicker"
+  },
+  {
+   "story": "IX",
+   "n": 93,
+   "type": "number",
+   "ru": "с версту",
+   "en": "about a mile",
+   "note": "версты rendered as miles"
+  },
+  {
+   "story": "IX",
+   "n": 93,
+   "type": "omission",
+   "ru": "«в мелочах»",
+   "en": "",
+   "note": "the local term 'in the small stuff' dropped"
+  },
+  {
+   "story": "IX",
+   "n": 94,
+   "type": "mistranslation",
+   "ru": "цветы Ивана-да-Марьи",
+   "en": "heart's-ease",
+   "note": "Иван-да-Марья = cow-wheat, not heart's-ease"
+  },
+  {
+   "story": "IX",
+   "n": 94,
+   "type": "number",
+   "ru": "сложены саженями",
+   "en": "laid in yard-lengths",
+   "note": "сажень (2.13 m) rendered 'yard'; аршин as 'yard' too"
+  },
+  {
+   "story": "IX",
+   "n": 94,
+   "type": "omission",
+   "ru": "красной мелкой травки",
+   "en": "fine bright grass",
+   "note": "'red' dropped"
+  },
+  {
+   "story": "IX",
+   "n": 97,
+   "type": "mistranslation",
+   "ru": "игру рыбьего плёса",
+   "en": "the motion of a fish on the line",
+   "note": "'a school of fish playing in the pool' rendered 'fish on the line'"
+  },
+  {
+   "story": "IX",
+   "n": 134,
+   "type": "mistranslation",
+   "ru": "а тоже не без греха",
+   "en": "I too am not without sin",
+   "note": "Kassyan says the coachman is not without sin; Garnett makes it Kassyan himself"
+  },
+  {
+   "story": "IX",
+   "n": 141,
+   "type": "name",
+   "ru": "Красивой Мечи",
+   "en": "Fair Springs",
+   "note": "place name translated and changed (Krasivaya Mecha = a river)"
+  },
+  {
+   "story": "IX",
+   "n": 145,
+   "type": "mistranslation",
+   "ru": "суглинок",
+   "en": "clay—good fat clay",
+   "note": "суглинок = loam"
+  },
+  {
+   "story": "IX",
+   "n": 147,
+   "type": "mistranslation",
+   "ru": "Человек я бессемейный, непосед",
+   "en": "I am a man without kin, without neighbours",
+   "note": "непосед = restless one who cannot sit still"
+  },
+  {
+   "story": "IX",
+   "n": 153,
+   "type": "number",
+   "ru": "лет восьми",
+   "en": "about seven years old",
+   "note": "eight rendered seven (also row 157)"
+  },
+  {
+   "story": "IX",
+   "n": 157,
+   "type": "mistranslation",
+   "ru": "она стояла к нему боком",
+   "en": "she took her stand at his side",
+   "note": "stood sideways to him"
+  },
+  {
+   "story": "IX",
+   "n": 172,
+   "type": "mistranslation",
+   "ru": "в первый раз употребляя слово «вы»",
+   "en": "for the first time using the formal 'sir'",
+   "note": "'вы' (polite you) rendered 'sir', and 'sir' added to his speech"
+  },
+  {
+   "story": "IX",
+   "n": 178,
+   "type": "mistranslation",
+   "ru": "Да уж это я знаю",
+   "en": "Oh, I can do that.",
+   "note": "meaning (I know that well) changed"
+  },
+  {
+   "story": "IX",
+   "n": 184,
+   "type": "mistranslation",
+   "ru": "в извоз ходил: они у него были троечные",
+   "en": "followed his uncle's business as a carrier—there were three of them in the business",
+   "note": "the uncles were troika owners; 'three of them' invented"
+  },
+  {
+   "story": "IX",
+   "n": 184,
+   "type": "omission",
+   "ru": "Этак важно — ничего, ничего.",
+   "en": "",
+   "note": "closing remark on his singing dropped"
+  },
+  {
+   "story": "IX",
+   "n": 191,
+   "type": "mistranslation",
+   "ru": "Аннушку-то свою грамоте учить вздумает",
+   "en": "he's managed to teach Annushka to read",
+   "note": "hypothetical (he might take it into his head) turned into a fact"
+  },
+  {
+   "story": "IX",
+   "n": 192,
+   "type": "number",
+   "ru": "на каких-нибудь десяти верстах",
+   "en": "during some eight miles",
+   "note": "10 versts (about 6.6 miles) rendered 8 miles"
+  },
+  {
+   "story": "IX",
+   "n": 139,
+   "type": "omission",
+   "ru": "видно, уж так пришлось",
+   "en": "",
+   "note": "clause dropped"
+  }
+ ]
+}

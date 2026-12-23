@@ -1,0 +1,17 @@
+# The Precipice (Обрыв, Goncharov, 1869): progress notes
+Slug the-precipice, prefix The_Precipice. Scope (lead): site-only reading edition; NO voice scripts, speakers, Gemini tables, video assets, cards, thumbnails, chain_ru.sh. Nothing committed/pushed/published.
+Sources
+- RU: ru.wikisource.org "Обрыв (Гончаров)", 102 chapters (Part I 18, II 22, III 23, IV 14, V 25), wikitext fetched by fetch_ws.py into raw/ws/ (polite, 1.5 s delay), parse_ws.py -> raw/ws_paras.json; 241,057 words / 9,964 paragraphs after clean_source.py. Keys 1.I .. 5.XXV.
+- Second RU source: az.lib.ru text_0030 (raw/az_obryv.html, parse_ru.py). It lacks the heading of 3.XXI and has wrong numerals in parts 2-3; compared word by word with cmp_sources.py -> raw/source_diffs.json (139 differences after dropping footnote glosses; nearly all are typos of the lib.ru text, wikisource kept).
+- EN: Project Gutenberg #7307 "The Precipice" (raw/pg7307.txt). The file itself says "TRANSLATED FROM THE ORIGINAL RUSSIAN; TRANSLATOR UNKNOWN {This text is condensed from the original.}" and the catalogue gives no translator and no year. The lead's "M. Bryant, 1915" could NOT be verified: not in the file, not in the catalogue page. 102,399 words, 37 chapters, 3,008 paragraphs (raw/en_paras.json; preface about Goncharov left out).
+Method: EN is a condensation (about 42% of RU words, retold, not translated sentence by sentence). Locators (work/locator_N.json) found where each EN chapter sits in the RU; aligners then align EN paragraphs to RU paragraph ranges; second readers check.
+
+Status (text work finished): source_clean.json (102 chapters, 241,058 words, 84 scan fixes in source_fixes.json), translation_en.json (102,396 EN words; paragraph n = Russian paragraph n, '' where the condensed English has nothing), alignment.json, review/differences_all.json (724 entries), review/coverage.json.
+Method done: 5 locators + 16 aligners (EN paragraph -> RU gid range) + 15 second readers (range corrections, differences, fixes); apply_alignment.py merges. Pictures: ART_BRIEF.md, chars.py, artlib.py (copied from the-idiot), 8 segments make_art_s01..s08.py. Left: art, book.json, PDFs.
+
+UPDATE 2026-12-22 (site package finished):
+- translation_en.json is now the lead's own complete AI translation (Claude) from the Russian (mt/assemble.py): 102 chapters, 306,445 EN words, paragraph n = Russian paragraph n, no empty paragraphs, no Cyrillic left. The older condensed Gutenberg #7307 text is kept only as translation_en_condensed.json (102,396 words); alignment_condensed.json and review/condensed/differences_condensed_version.json describe THAT text, not the edition. apply_alignment.py was NOT re-run.
+- Art: 70 pictures (art/*.svg, art/png), 5 part openers (1.I, 2.I, 3.I, 4.I, 5.I), 65 figures; make_art_s01..s08.py + art_meta_s*.json; covers via make_cover.py (art/cover.svg, cover_ru.svg).
+- book.json written by make_book_json.py (credit/notes say: English translated with AI (Claude) from the Russian for this edition, not revised by a human; no published translation used).
+- PDFs built by build_all.sh (run_pipe.py = Chrome-retry wrapper): The_Precipice_A5_reading(.pdf/_ru), A4_booklet(_ru), A4_booklet_duplex(_ru). EN 1142 pages, RU 1084 pages; contents run over 5 pages.
+- Not verified: no human read of the AI translation (33 paragraphs have English under 80% of the Russian word count, spot-check only); variant readings between wikisource and az.lib.ru left as in wikisource.

@@ -1,0 +1,674 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.IX",
+   "replace_groups_from_index": 11,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      16,
+      17,
+      18
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20,
+      21
+     ],
+     "en": [
+      12
+     ]
+    }
+   ],
+   "why": "R19-R21 (the Tsar hypothetical) correspond to E12; E11 ends with the soldier's 'Just so' (R18). Maude dropped R20 and the first half of R21."
+  },
+  {
+   "chapter": "2.IX",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 16,
+   "new_groups": [
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      26,
+      27
+     ],
+     "en": [
+      17
+     ]
+    }
+   ],
+   "why": "E16 translates R25 only; E17 holds R26 and R27."
+  },
+  {
+   "chapter": "2.IX",
+   "replace_groups_from_index": 24,
+   "replace_groups_to_index": 25,
+   "new_groups": [
+    {
+     "ru": [
+      36
+     ],
+     "en": [
+      25
+     ]
+    },
+    {
+     "ru": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ],
+     "en": [
+      26
+     ]
+    }
+   ],
+   "why": "E25 is R36 only. E26 holds R37 (fights) and then jumps to R43 ('not as simple as it looks'); R38-R42 (land quality, plots) are omitted by Maude, so R37-R43 go with E26."
+  },
+  {
+   "chapter": "2.IX",
+   "replace_groups_from_index": 32,
+   "replace_groups_to_index": 33,
+   "new_groups": [
+    {
+     "ru": [
+      51,
+      52
+     ],
+     "en": [
+      33
+     ]
+    },
+    {
+     "ru": [
+      53
+     ],
+     "en": [
+      34
+     ]
+    }
+   ],
+   "why": "E33 merges R51 (oven-builder) and R52 ('he had a head, this George'); E34 is R53."
+  },
+  {
+   "chapter": "2.X",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 1,
+   "new_groups": [
+    {
+     "ru": [
+      1,
+      2,
+      3
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "E1 covers R1, R2 and the first half of R3; E2 the rest of R3; E3 is R4."
+  },
+  {
+   "chapter": "2.XI",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      2,
+      3,
+      4
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6,
+      7
+     ],
+     "en": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "why": "Maude reorders: E2 'is this all?' is the end of R4 (R2-R3 omitted); E3 ('No; here I have a letter... a pipe') is R5+R6, E4-E5 are R7 (the sectarians' story). R7 was left unmatched by the machine."
+  },
+  {
+   "chapter": "2.XI",
+   "replace_groups_from_index": 12,
+   "replace_groups_to_index": 13,
+   "new_groups": [
+    {
+     "ru": [
+      15,
+      16
+     ],
+     "en": [
+      13,
+      14
+     ]
+    }
+   ],
+   "why": "The advocate's laugh in R15 is placed at the start of E14; R15 and R16 translate E13-E14 together."
+  },
+  {
+   "chapter": "2.XIII",
+   "replace_groups_from_index": 36,
+   "replace_groups_to_index": 37,
+   "new_groups": [
+    {
+     "ru": [
+      38,
+      39
+     ],
+     "en": [
+      37
+     ]
+    },
+    {
+     "ru": [
+      40
+     ],
+     "en": [
+      38
+     ]
+    },
+    {
+     "ru": [
+      41
+     ],
+     "en": [
+      39,
+      40
+     ]
+    },
+    {
+     "ru": [
+      42,
+      43
+     ],
+     "en": [
+      41,
+      42
+     ]
+    },
+    {
+     "ru": [
+      44
+     ],
+     "en": [
+      43,
+      44
+     ]
+    }
+   ],
+   "why": "Split into 1:1 stretches: E37=R38+R39, E38=R40, E39-40=R41, E41-42=R42+R43 (R43 continues in E42), E43-44=R44."
+  },
+  {
+   "chapter": "2.XV",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "en": [
+      2,
+      3
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      4
+     ]
+    }
+   ],
+   "why": "E0-E1 translate R0-R3; E2 is R4-R6 up to 'handed in in due form'; E3 is the end of R6 (petit comite) plus R7; E4 is R8 (Mariette), which the machine left empty."
+  },
+  {
+   "chapter": "2.XVI",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 1,
+   "new_groups": [
+    {
+     "ru": [
+      1,
+      2
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3,
+      4
+     ]
+    }
+   ],
+   "why": "E3-E4 are the clerks' speech R3; E1-E2 are R1+R2."
+  },
+  {
+   "chapter": "2.XVII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "en": [
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      5
+     ]
+    }
+   ],
+   "why": "E0 contains R0 and R1 together; E3 is only the first sentence of R4 (the rest of R4 is the start of E4); E4 then runs R4-R11 (Maude joins the dinner talk, the evening and Kiesewetter's sermon); E5 is R12 (the tears), which the machine left without English."
+  },
+  {
+   "chapter": "2.XVIII",
+   "replace_groups_from_index": 12,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      13,
+      14
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      15,
+      16
+     ],
+     "en": [
+      17
+     ]
+    }
+   ],
+   "why": "E16 = R13+R14; E17 = R15+R16."
+  },
+  {
+   "chapter": "2.XIX",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 1,
+   "new_groups": [
+    {
+     "ru": [
+      1,
+      2,
+      3
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      3,
+      4
+     ]
+    }
+   ],
+   "why": "R3 spans E1 and E2 (clock chimes, then the General at the saucer); R4 is E3-E4."
+  },
+  {
+   "chapter": "2.XIX",
+   "replace_groups_from_index": 27,
+   "replace_groups_to_index": 27,
+   "new_groups": [
+    {
+     "ru": [
+      31
+     ],
+     "en": [
+      32,
+      33
+     ]
+    },
+    {
+     "ru": [
+      32,
+      33,
+      34
+     ],
+     "en": [
+      34
+     ]
+    }
+   ],
+   "why": "E32-E33 are R31; E34 holds R32, R33 and R34."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.IX",
+   "ru_par": 6,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "— Одно средство — крылья подвязать — летать, — сказал старик с смеющимися глазами",
+   "en": "",
+   "note": "The old man's retort to the Spencer argument is missing; E1 goes from Nekhludoff's speech straight to 'That's true' (R7)."
+  },
+  {
+   "chapter": "2.IX",
+   "ru_par": 9,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "сказал хромой добродушный старик",
+   "en": "said the white-bearded old man",
+   "note": "The speaker is the lame kind old man in the white leg-wrappings, not the white-bearded joker (R6)."
+  },
+  {
+   "chapter": "2.IX",
+   "ru_par": 19,
+   "en_par": 12,
+   "kind": "omission",
+   "ru": "если бы царь сказал, чтобы землю отобрать от помещиков и раздать крестьянам… — А разве слушок есть? — Нет, от царя ничего нет. Я просто от себя говорю",
+   "en": "“Now, then, tell me how would you divide the land among the peasants if you had to do it?”",
+   "note": "The hypothetical Tsar's order and the peasants' question 'is there a rumour?' with the answer are dropped."
+  },
+  {
+   "chapter": "2.IX",
+   "ru_par": 38,
+   "en_par": 26,
+   "kind": "omission",
+   "ru": "Потом, как разделить землю по качеству... За что одним будет чернозем, а другим глина да песок? — А раздать делянками... Все захотят на хорошую землю.",
+   "en": "",
+   "note": "R38-R42 (the problem of good and bad land, the oven-builder's answer, Nekhludoff's reply) are absent from the English."
+  },
+  {
+   "chapter": "2.XI",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "— До государя? — спросил Нехлюдов. Адвокат засмеялся. — Это уж наивысшая — высочайшая инстанция. А высшая — значит секретаря при комиссии прошений или заведывающего.",
+   "en": "“You must try and get at some of the influential members of the Appeal Committee.”",
+   "note": "Nekhludoff's question 'To the Emperor?' and the advocate's laughing answer are cut."
+  },
+  {
+   "chapter": "2.XI",
+   "ru_par": 7,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "Следующее воскресенье опять собрались, тогда позвали урядника, составили акт... судебная палата утвердила обвинение... Товарищ прокурора обвинял, на столе были вещественные доказательства — Евангелие, и их приговорили в ссылку.",
+   "en": "a peasant who began to read the Gospels to the peasants in the village... the law courts committed him for trial.",
+   "note": "Maude summarises and changes the story: several villagers meeting to read the Gospel become one peasant; the trial, the Gospel as exhibit and the sentence of exile are missing."
+  },
+  {
+   "chapter": "2.XI",
+   "ru_par": 12,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "Хула на православную веру при народе и по статье сто девяносто шестой — ссылка на поселение.",
+   "en": "Blaming the Greek orthodox religion in the presence of the common people means, according to Statute . . . the mines.",
+   "note": "Article 196 and the penalty 'ссылка на поселение' (settlement in exile) are replaced by an unnumbered statute and 'the mines'."
+  },
+  {
+   "chapter": "2.XIII",
+   "ru_par": 55,
+   "en_par": 59,
+   "kind": "omission",
+   "ru": "не позволит ему сделать ее предметом своего великодушия",
+   "en": "would not let him make use of her spiritually as he had done physically.",
+   "note": "The clause 'would not let him make her the object of his magnanimity' is missing at the end of E59."
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_par": 17,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "Они препротивные. Я потом все мылась.",
+   "en": "They are terribly disgusting. After that I had to pray continually.",
+   "note": "'I kept washing myself afterwards' became 'I had to pray continually'."
+  },
+  {
+   "chapter": "2.XIV",
+   "ru_par": 21,
+   "en_par": 21,
+   "kind": "omission",
+   "ru": "Да, впрочем, он в департаменте дураков, — герольдии.",
+   "en": "but he is in the heraldry department",
+   "note": "The countess's jibe 'in the department of fools' is dropped."
+  },
+  {
+   "chapter": "2.XV",
+   "ru_par": 8,
+   "en_par": 4,
+   "kind": "softened",
+   "ru": "главное, слышал про его бессердечность к тем сотням и тысячам политических, мучать которых составляло его специальную обязанность, и Нехлюдову было, как всегда, мучительно тяжело то, что для того, чтобы помочь угнетенным, он должен становиться на сторону угнетающих... Дело ведь в том, что ему будет неловко, стыдно, неприятно у этой Mariette ... женщина будет выпущена",
+   "en": "whom Nekhludoff had heard badly spoken of; and, as usual, he felt it hard to ask a favour of a man he did not esteem.",
+   "note": "Political passage cut: Mariette's husband's heartlessness to hundreds of political prisoners, the dilemma of helping the oppressed by siding with the oppressors, and Nekhludoff's reasoning for asking anyway are all missing."
+  },
+  {
+   "chapter": "2.XVI",
+   "ru_par": 8,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "заплатил за сына двести тридцать рублей долга",
+   "en": "paid a debt of 250 roubles for his son",
+   "note": "Sum changed from 230 to 250 roubles."
+  },
+  {
+   "chapter": "2.XVIII",
+   "ru_par": 20,
+   "en_par": 21,
+   "kind": "mistranslation",
+   "ru": "— Граф Иван Михайлович говорил, что он хотел просить императрицу.",
+   "en": "“Count Ivan Michaelovitch was also going to speak about it.”",
+   "note": "The Empress is dropped; the next paragraph (the Baron's face changes at the words) depends on the mention of her."
+  },
+  {
+   "chapter": "2.XIX",
+   "ru_par": 31,
+   "en_par": 32,
+   "kind": "mistranslation",
+   "ru": "на потухшие глаза из-под седых бровей",
+   "en": "at the swollen eyelids under the grey brows",
+   "note": "'Dull/extinguished eyes' became 'swollen eyelids'."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.XV",
+   "old": "c’est un homme très comme il faul",
+   "new": "c’est un homme très comme il faut",
+   "why": "typo 'faul'; lib.ru and the English both have 'faut'."
+  },
+  {
+   "chapter": "2.XV",
+   "old": "Marietta была в большой шляпе",
+   "new": "Mariette была в большой шляпе",
+   "why": "name is Mariette everywhere else; lib.ru has Mariette."
+  },
+  {
+   "chapter": "2.XIII",
+   "old": "— Она сделала вид, что не заметила",
+   "new": "Она сделала вид, что не заметила",
+   "why": "stray dash before narrative text (the preceding speech 'Ну, так прощайте' is already closed)."
+  },
+  {
+   "chapter": "2.XIV",
+   "old": "—Так я оставлю en blanc",
+   "new": "— Так я оставлю en blanc",
+   "why": "missing space after the dash (the same dash style is used with a space elsewhere)."
+  },
+  {
+   "chapter": "2.XIV",
+   "old": "Elle est très gentille .",
+   "new": "Elle est très gentille.",
+   "why": "stray space before the full stop."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.XI",
+   "old": "to keep away froth the advocate’s",
+   "new": "to keep away from the advocate’s",
+   "why": "scan error 'froth'."
+  },
+  {
+   "chapter": "2.XIII",
+   "old": "if you the conditions of her former life",
+   "new": "if you take the conditions of her former life",
+   "why": "word missing."
+  },
+  {
+   "chapter": "2.XIII",
+   "old": "caressing with, her eyes",
+   "new": "caressing with her eyes",
+   "why": "stray comma."
+  },
+  {
+   "chapter": "2.XIV",
+   "old": "your prologues",
+   "new": "your protégées",
+   "why": "scan/typing error; Russian has 'protégées' (R61)."
+  },
+  {
+   "chapter": "2.XV",
+   "old": "tres comme ii faut",
+   "new": "tres comme il faut",
+   "why": "scan error 'ii' for 'il' (the same phrase later reads 'comme il faut')."
+  },
+  {
+   "chapter": "2.XV",
+   "old": "Terrible I The mother",
+   "new": "Terrible! The mother",
+   "why": "scan error 'I' for '!'."
+  },
+  {
+   "chapter": "2.XVI",
+   "old": "would he put a stop",
+   "new": "would be put a stop",
+   "why": "scan error 'he' for 'be'."
+  },
+  {
+   "chapter": "2.XVIII",
+   "old": "f’ai agi",
+   "new": "j’ai agi",
+   "why": "scan error 'f' for 'j'."
+  },
+  {
+   "chapter": "2.XVIII",
+   "old": "pout etre",
+   "new": "peut etre",
+   "why": "scan error 'pout'."
+  },
+  {
+   "chapter": "2.XIX",
+   "old": "behind his cars",
+   "new": "behind his ears",
+   "why": "scan error 'cars'."
+  },
+  {
+   "chapter": "2.XIX",
+   "old": "It is dull here, sir, he said, turning",
+   "new": "“It is dull here, sir,” he said, turning",
+   "why": "missing opening quote mark and closing mark around the speech."
+  }
+ ],
+ "coverage": "Read every machine group of 2.IX-2.XIX, RU against EN, in full (all paragraphs, no sampling). Alignment fixes checked by script for exact paragraph coverage. RU candidates taken from raw/cmp_lib_diffs.json (only plain typos kept; lib.ru's own variants, edition differences and French glosses ignored) plus a regex pass for doubled words, mixed alphabets and spacing. EN scan errors found by eye and a regex pass for odd characters/doubled words; French phrases in the English have lost accents throughout (Cest, tres, aupres, intercede, relaxee, etc.) and I corrected only the plain letter errors, not accents. Limits: differences list is judged by my own reading of the Russian, free paraphrase and Maude's English letters for Russian ones in the saucer scene (2.XIX) are not listed; the Russian '----' paragraphs at chapter ends (2.XIV R62, 2.XV R36, 2.XVIII R36) are separators with no English, left in place."
+}

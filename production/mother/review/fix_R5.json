@@ -1,0 +1,715 @@
+{
+ "boundaries": {
+  "1.XXIX": {
+   "en": "1.XX:54",
+   "note": ""
+  },
+  "2.I": {
+   "en": "2.I:0",
+   "note": "Start of Part Two; Part One ends at EN 1.XX:101."
+  },
+  "2.II": {
+   "en": "2.I:96",
+   "note": "English has no chapter break here: RU 2.II:0 continues English chapter I (EN 2.I:96); English chapter II starts at RU 2.II:6 (EN 2.II:0)."
+  },
+  "2.III": {
+   "en": "2.II:58",
+   "note": "EN 2.II:58 begins 'At four o'clock Nikolay appeared' (RU: 'К вечеру явился Николай'); it merges RU 2.III:0-1."
+  },
+  "2.IV": {
+   "en": "2.III:1",
+   "note": "EN 2.III:0 ('Three days passed in incessant conversations...') is an English transitional paragraph with no Russian counterpart; it belongs to the end of RU 2.III. RU 2.IV:0 'Через несколько дней...' = EN 2.III:1."
+  },
+  "2.V": {
+   "en": "2.III:29",
+   "note": "Clean start ('On the third day they arrived at the village'). English chapter break III/IV falls inside Russian 2.V (RU 2.V:113 = EN 2.IV:0)."
+  },
+  "2.VI": {
+   "en": "2.IV:1",
+   "note": "EN 2.IV:0 translates RU 2.V:113-115 (with extra sentences about ax blows); RU 2.VI:0-3 are merged into EN 2.IV:1 ('Awakened by their voices...')."
+  }
+ },
+ "anchors": [
+  [
+   "1.XXIX:0",
+   "1.XX:54"
+  ],
+  [
+   "1.XXIX:29",
+   "1.XX:77"
+  ],
+  [
+   "2.I:3",
+   "2.I:3"
+  ],
+  [
+   "2.I:10",
+   "2.I:9"
+  ],
+  [
+   "2.I:12",
+   "2.I:11"
+  ],
+  [
+   "2.I:15",
+   "2.I:12"
+  ],
+  [
+   "2.I:17",
+   "2.I:13"
+  ],
+  [
+   "2.I:26",
+   "2.I:22"
+  ],
+  [
+   "2.I:28",
+   "2.I:23"
+  ],
+  [
+   "2.I:31",
+   "2.I:24"
+  ],
+  [
+   "2.I:32",
+   "2.I:25"
+  ],
+  [
+   "2.I:33",
+   "2.I:26"
+  ],
+  [
+   "2.I:34",
+   "2.I:27"
+  ],
+  [
+   "2.I:35",
+   "2.I:28"
+  ],
+  [
+   "2.I:36",
+   "2.I:29"
+  ],
+  [
+   "2.I:37",
+   "2.I:30"
+  ],
+  [
+   "2.I:60",
+   "2.I:52"
+  ],
+  [
+   "2.I:62",
+   "2.I:53"
+  ],
+  [
+   "2.I:64",
+   "2.I:55"
+  ],
+  [
+   "2.I:66",
+   "2.I:57"
+  ],
+  [
+   "2.I:69",
+   "2.I:60"
+  ],
+  [
+   "2.I:70",
+   "2.I:65"
+  ],
+  [
+   "2.I:75",
+   "2.I:70"
+  ],
+  [
+   "2.I:78",
+   "2.I:75"
+  ],
+  [
+   "2.I:83",
+   "2.I:80"
+  ],
+  [
+   "2.I:87",
+   "2.I:84"
+  ],
+  [
+   "2.I:88",
+   "2.I:85"
+  ],
+  [
+   "2.I:90",
+   "2.I:87"
+  ],
+  [
+   "2.I:91",
+   "2.I:88"
+  ],
+  [
+   "2.I:96",
+   "2.I:93"
+  ],
+  [
+   "2.I:97",
+   "2.I:94"
+  ],
+  [
+   "2.I:98",
+   "2.I:95"
+  ],
+  [
+   "2.II:0",
+   "2.I:96"
+  ],
+  [
+   "2.II:6",
+   "2.II:0"
+  ],
+  [
+   "2.II:42",
+   "2.II:34"
+  ],
+  [
+   "2.II:44",
+   "2.II:37"
+  ],
+  [
+   "2.II:49",
+   "2.II:40"
+  ],
+  [
+   "2.II:50",
+   "2.II:41"
+  ],
+  [
+   "2.II:56",
+   "2.II:42"
+  ],
+  [
+   "2.II:60",
+   "2.II:45"
+  ],
+  [
+   "2.II:68",
+   "2.II:49"
+  ],
+  [
+   "2.II:69",
+   "2.II:50"
+  ],
+  [
+   "2.II:72",
+   "2.II:51"
+  ],
+  [
+   "2.II:75",
+   "2.II:54"
+  ],
+  [
+   "2.II:77",
+   "2.II:57"
+  ],
+  [
+   "2.III:0",
+   "2.II:58"
+  ],
+  [
+   "2.III:10",
+   "2.II:67"
+  ],
+  [
+   "2.III:22",
+   "2.II:77"
+  ],
+  [
+   "2.III:23",
+   "2.II:78"
+  ],
+  [
+   "2.III:26",
+   "2.II:85"
+  ],
+  [
+   "2.III:28",
+   "2.II:86"
+  ],
+  [
+   "2.III:30",
+   "2.II:88"
+  ],
+  [
+   "2.III:31",
+   "2.II:89"
+  ],
+  [
+   "2.III:32",
+   "2.II:91"
+  ],
+  [
+   "2.III:33",
+   "2.II:93"
+  ],
+  [
+   "2.III:34",
+   "2.II:96"
+  ],
+  [
+   "2.III:35",
+   "2.II:98"
+  ],
+  [
+   "2.III:36",
+   "2.II:99"
+  ],
+  [
+   "2.III:38",
+   "2.II:101"
+  ],
+  [
+   "2.III:39",
+   "2.II:103"
+  ],
+  [
+   "2.III:42",
+   "2.II:104"
+  ],
+  [
+   "2.III:43",
+   "2.II:105"
+  ],
+  [
+   "2.III:44",
+   "2.II:106"
+  ],
+  [
+   "2.III:49",
+   "2.II:107"
+  ],
+  [
+   "2.III:50",
+   "2.II:110"
+  ],
+  [
+   "2.III:51",
+   "2.II:111"
+  ],
+  [
+   "2.III:52",
+   "2.II:112"
+  ],
+  [
+   "2.IV:0",
+   "2.III:1"
+  ],
+  [
+   "2.IV:1",
+   "2.III:2"
+  ],
+  [
+   "2.IV:2",
+   "2.III:3"
+  ],
+  [
+   "2.IV:5",
+   "2.III:6"
+  ],
+  [
+   "2.IV:9",
+   "2.III:10"
+  ],
+  [
+   "2.IV:10",
+   "2.III:11"
+  ],
+  [
+   "2.IV:11",
+   "2.III:13"
+  ],
+  [
+   "2.IV:16",
+   "2.III:17"
+  ],
+  [
+   "2.IV:20",
+   "2.III:20"
+  ],
+  [
+   "2.IV:24",
+   "2.III:24"
+  ],
+  [
+   "2.IV:27",
+   "2.III:27"
+  ],
+  [
+   "2.IV:29",
+   "2.III:28"
+  ],
+  [
+   "2.V:0",
+   "2.III:29"
+  ],
+  [
+   "2.V:16",
+   "2.III:44"
+  ],
+  [
+   "2.V:31",
+   "2.III:62"
+  ],
+  [
+   "2.V:43",
+   "2.III:73"
+  ],
+  [
+   "2.V:44",
+   "2.III:74"
+  ],
+  [
+   "2.V:45",
+   "2.III:75"
+  ],
+  [
+   "2.V:47",
+   "2.III:77"
+  ],
+  [
+   "2.V:49",
+   "2.III:79"
+  ],
+  [
+   "2.V:50",
+   "2.III:80"
+  ],
+  [
+   "2.V:51",
+   "2.III:82"
+  ],
+  [
+   "2.V:72",
+   "2.III:103"
+  ],
+  [
+   "2.V:73",
+   "2.III:104"
+  ],
+  [
+   "2.V:74",
+   "2.III:105"
+  ],
+  [
+   "2.V:76",
+   "2.III:107"
+  ],
+  [
+   "2.V:80",
+   "2.III:111"
+  ],
+  [
+   "2.V:83",
+   "2.III:114"
+  ],
+  [
+   "2.V:84",
+   "2.III:115"
+  ],
+  [
+   "2.V:85",
+   "2.III:116"
+  ],
+  [
+   "2.V:91",
+   "2.III:122"
+  ],
+  [
+   "2.V:95",
+   "2.III:123"
+  ],
+  [
+   "2.V:96",
+   "2.III:124"
+  ],
+  [
+   "2.V:98",
+   "2.III:127"
+  ],
+  [
+   "2.V:99",
+   "2.III:128"
+  ],
+  [
+   "2.V:100",
+   "2.III:129"
+  ],
+  [
+   "2.V:103",
+   "2.III:130"
+  ],
+  [
+   "2.V:113",
+   "2.IV:0"
+  ],
+  [
+   "2.VI:0",
+   "2.IV:1"
+  ],
+  [
+   "2.VI:4",
+   "2.IV:2"
+  ],
+  [
+   "2.VI:5",
+   "2.IV:3"
+  ],
+  [
+   "2.VI:6",
+   "2.IV:4"
+  ],
+  [
+   "2.VI:7",
+   "2.IV:5"
+  ],
+  [
+   "2.VI:8",
+   "2.IV:7"
+  ],
+  [
+   "2.VI:9",
+   "2.IV:8"
+  ],
+  [
+   "2.VI:11",
+   "2.IV:9"
+  ],
+  [
+   "2.VI:13",
+   "2.IV:10"
+  ],
+  [
+   "2.VI:14",
+   "2.IV:11"
+  ],
+  [
+   "2.VI:15",
+   "2.IV:12"
+  ],
+  [
+   "2.VI:16",
+   "2.IV:14"
+  ],
+  [
+   "2.VI:17",
+   "2.IV:15"
+  ],
+  [
+   "2.VI:18",
+   "2.IV:16"
+  ],
+  [
+   "2.VI:20",
+   "2.IV:18"
+  ],
+  [
+   "2.VI:22",
+   "2.IV:19"
+  ],
+  [
+   "2.VI:23",
+   "2.IV:20"
+  ],
+  [
+   "2.VI:24",
+   "2.IV:21"
+  ],
+  [
+   "2.VI:25",
+   "2.IV:22"
+  ],
+  [
+   "2.VI:26",
+   "2.IV:23"
+  ],
+  [
+   "2.VI:27",
+   "2.IV:24"
+  ],
+  [
+   "2.VI:28",
+   "2.IV:25"
+  ],
+  [
+   "2.VI:29",
+   "2.IV:26"
+  ],
+  [
+   "2.VI:30",
+   "2.IV:31"
+  ],
+  [
+   "2.VI:65",
+   "2.IV:59"
+  ],
+  [
+   "2.VI:66",
+   "2.IV:60"
+  ],
+  [
+   "2.VI:75",
+   "2.IV:69"
+  ],
+  [
+   "2.VI:76",
+   "2.IV:70"
+  ],
+  [
+   "2.VI:79",
+   "2.IV:72"
+  ],
+  [
+   "2.VI:80",
+   "2.IV:73"
+  ],
+  [
+   "2.VI:82",
+   "2.IV:75"
+  ],
+  [
+   "2.VI:83",
+   "2.IV:76"
+  ],
+  [
+   "2.VI:84",
+   "2.IV:77"
+  ]
+ ],
+ "differences": [
+  {
+   "kind": "en_omits",
+   "ru": "2.I:16",
+   "en": "",
+   "note": "'На-ко, выкуси!' (Marya's whispered remark to the mother) is not translated as a separate line."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.I:27",
+   "en": "",
+   "note": "The officer's reaction to the signature ('Что ты написала? Зачем это?... Дикари...') is not translated."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.I:28-30",
+   "en": "2.I:23",
+   "note": "English merges RU 28-30 into one expanded paragraph (adds 'She felt no malice...', Marya's shout in English wording)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.I:61-64",
+   "note": "English adds the mother's reflection ('Once I was able to help Pavel...'), 'What could I do?' and Nikolay's technical explanation before RU 2.I:70."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.I:73-74",
+   "note": "English adds the picture of her son with the banner and a long speech ('Why should I lie idle when my son gives up his life...') between RU 2.I:77 and RU 2.I:78."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.I:73-82",
+   "en": "2.I:68-79",
+   "note": "English expands the mother's speeches (EN 68, 72, 77 are 2-3 times longer than RU 73, 77, 80) and adds 'Some day you will speak to them, I think!' (EN 79)."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.I:99-101",
+   "en": "",
+   "note": "The mother's afterthought 'Такой добрый — а не пожалел...' and her uncertainty whether it is unpleasant or surprising are not translated."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.II:36",
+   "note": "English duplicates the mother's question ('Did Pasha speak about me?') as its own paragraph (the Russian has it inside RU 2.II:43)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.II:55-56",
+   "note": "English adds a long continuation of the mother's speech and Sofya's reply ('A time will come when you'll understand everything...') before Sofya leaves (RU 2.II:77-78)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.II:81-84",
+   "note": "English adds Sofya looking at the mother, and Nikolay's remarks about listening to music ('They say that you should listen to music without...', 'I listened, and it seemed...') after RU 2.III:25."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.II:90,92",
+   "note": "English adds the mother's 'Childlike' and Sofya's story of Kostya's saying (EN 92, 925 characters) around RU 2.III:32."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.II:94-95,102",
+   "note": "English adds the mother's sadness at the music, Nikolay's 'In music one can hear everything', and a paragraph about Sofya playing a long time (around RU 2.III:38-39)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.II:108-109",
+   "note": "English adds the mother's 'What do you think I imagined?... treasure' and Sofya's 'Don't speak like that... You mustn't be ashamed.' after RU 2.III:49."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.III:0",
+   "note": "English adds a transition paragraph 'Three days passed in incessant conversations with Sofya and Nikolay...' before RU 2.IV:0."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "2.IV:7-8",
+   "en": "2.III:8-9",
+   "note": "English moves the spy episode into EN 9 ('And once, dressed as a nun...'); RU 2.IV:8 ('Не видно — спать легла, должно быть') is merged into EN 9."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.III:61",
+   "note": "English adds Rybin's reply 'I don't know. I suppose he did.' before 'He did,' said Sofya."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.V:79",
+   "en": "",
+   "note": "The mother's reproach to Rybin ('Видишь? ... А ты грубое говорил при ней...') is not translated."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.IV:0",
+   "note": "English adds sentences about the ax blows and echo in the forest to the translation of RU 2.V:113-115."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.VI:2",
+   "en": "",
+   "note": "The mother's 'Вы работали, а я, будто барыня, спала!' and Rybin's 'Прощается тебе!' are not translated as separate lines (RU 2.VI:1 and 3 are merged into EN 2.IV:1)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "2.IV:27-29",
+   "note": "English adds a short exchange between Yefim and Rybin about boasting of misfortune after RU 2.VI:28."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "2.VI:78",
+   "en": "",
+   "note": "The mother's prayer-thought «Помоги, господи!» is not translated separately."
+  }
+ ],
+ "source_errors": []
+}

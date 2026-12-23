@@ -1,0 +1,1854 @@
+{
+ "slug": "the-sealed-angel",
+ "prefix": "The_Sealed_Angel",
+ "lang": "en",
+ "title": "The Sealed Angel",
+ "author": "Nikolai Leskov",
+ "author_ru": "Николай Лесков",
+ "year": 1873,
+ "title_original": "Запечатленный ангел",
+ "publication_note": "first published in 1873 in the magazine «Russky Vestnik»; a Christmas tale told by a stonemason of the old faith, in sixteen chapters",
+ "source_note": "Russian text from ru.wikisource.org (the text of az.lib.ru, after the edition of 1973), compared word for word with the az.lib.ru copy; two stray capital letters inside words were put right, the editors’ footnotes were left out, and dialogue dashes and quotation marks are given in their usual form. The sixteen chapters are the author’s own numbered chapters. No English translation in the public domain could be found, so the English translation was made for this edition, paragraph for paragraph; the glossary is original.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16"
+ ],
+ "names": {
+  "1": "The Snowbound Inn",
+  "2": "The Artel and Its Angel",
+  "3": "The Bridge on the Dnieper",
+  "4": "The Steel Bolts and Pimen",
+  "5": "The Lady and the Substitute Icons",
+  "6": "Mikhailitsa’s Dream",
+  "7": "The Officials Land",
+  "8": "The Sealing of the Icons",
+  "9": "The Bishop and the Englishman",
+  "10": "The Road to Moscow",
+  "11": "The Hermit in the Forest",
+  "12": "The Painter Sevastyan",
+  "13": "The Plan",
+  "14": "The Night of the Chain",
+  "15": "The Vigil and the Bishop",
+  "16": "Dawn at the Inn"
+ },
+ "art": {
+  "1": "c01_inn_snowstorm",
+  "2": "c02_artel_and_its_faith",
+  "3": "c03_dnieper_view",
+  "4": "c04_bridge_chains",
+  "5": "c05_lady_sends_for_pimen",
+  "6": "c06_morning_work",
+  "7": "c07_official_and_the_jews",
+  "8": "c08_room_icons_seized",
+  "9": "c09_bishops_altar_window",
+  "10": "c10_road_to_moscow",
+  "11": "c11_following_old_man",
+  "12": "c12_building_site",
+  "13": "c13_thaw_river_bridge",
+  "14": "c14_sevastyan_returns",
+  "15": "c15_cathedral_window",
+  "16": "c16_frame_dawn"
+ },
+ "figures": [
+  {
+   "part": "1",
+   "after": 18,
+   "art": "c01_bearskin_and_redhead",
+   "caption": "The man in the corner begins his story",
+   "caption_ru": "Рассказчик в углу начинает"
+  },
+  {
+   "part": "2",
+   "after": 1,
+   "art": "c02_the_two_chosen_icons",
+   "caption": "The Mother of God and the Angel",
+   "caption_ru": "Богородица и Ангел"
+  },
+  {
+   "part": "3",
+   "after": 1,
+   "art": "c03_house_on_piles",
+   "caption": "The house on piles",
+   "caption_ru": "Дом на сваях"
+  },
+  {
+   "part": "4",
+   "after": 3,
+   "art": "c04_ladys_parlour",
+   "caption": "The lady and Pimen at tea",
+   "caption_ru": "Барыня и Пимен за чаем"
+  },
+  {
+   "part": "5",
+   "after": 14,
+   "art": "c05_the_lady_at_tea",
+   "caption": "The lady visits the artel",
+   "caption_ru": "Барыня в гостях у артели"
+  },
+  {
+   "part": "6",
+   "after": 29,
+   "art": "c06_marai_over_the_angel",
+   "caption": "Old Marai over the fallen Angel",
+   "caption_ru": "Дед Марой над упавшим Ангелом"
+  },
+  {
+   "part": "7",
+   "after": 16,
+   "art": "c07_landing_at_bridge",
+   "caption": "The officials land",
+   "caption_ru": "Чиновники высаживаются"
+  },
+  {
+   "part": "8",
+   "after": 6,
+   "art": "c08_the_threat_in_the_room",
+   "caption": "The room of icons",
+   "caption_ru": "Горница с иконами"
+  },
+  {
+   "part": "9",
+   "after": 40,
+   "art": "c09_masters_and_schools",
+   "caption": "Mark talks icon-painting with the engineer",
+   "caption_ru": "Марк рассказывает инженеру об иконописи"
+  },
+  {
+   "part": "9",
+   "after": 82,
+   "art": "c09_englishwoman_curtain",
+   "caption": "The Englishwoman behind the curtain",
+   "caption_ru": "Англичанка за занавеской"
+  },
+  {
+   "part": "10",
+   "after": 3,
+   "art": "c10_moscow_room",
+   "caption": "A rented room in Moscow",
+   "caption_ru": "Комната в Москве"
+  },
+  {
+   "part": "10",
+   "after": 65,
+   "art": "c10_forest_road",
+   "caption": "Through the forest",
+   "caption_ru": "Через лес"
+  },
+  {
+   "part": "11",
+   "after": 16,
+   "art": "c11_hermit_hut",
+   "caption": "The hermit’s hut",
+   "caption_ru": "Келья старца"
+  },
+  {
+   "part": "11",
+   "after": 42,
+   "art": "c11_morning_hut",
+   "caption": "Morning in the hut",
+   "caption_ru": "Утро в келье"
+  },
+  {
+   "part": "12",
+   "after": 24,
+   "art": "c12_small_icon",
+   "caption": "The tiny icon of the feasts",
+   "caption_ru": "Крохотная икона"
+  },
+  {
+   "part": "13",
+   "after": 18,
+   "art": "c13_flood_ice_despair",
+   "caption": "The thaw on the river",
+   "caption_ru": "Ледоход на реке"
+  },
+  {
+   "part": "13",
+   "after": 23,
+   "art": "c13_the_plan",
+   "caption": "The plan is made",
+   "caption_ru": "Замысел"
+  },
+  {
+   "part": "14",
+   "after": 9,
+   "art": "c14_night_boat",
+   "caption": "The night boat",
+   "caption_ru": "Ночная лодка"
+  },
+  {
+   "part": "14",
+   "after": 43,
+   "art": "c14_ice_comes",
+   "caption": "Waiting for the ice",
+   "caption_ru": "В ожидании льда"
+  },
+  {
+   "part": "15",
+   "after": 14,
+   "art": "c15_angel_loose_seal",
+   "caption": "The Angel and the seal",
+   "caption_ru": "Ангел и печать"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "c01_inn_snowstorm"
+  },
+  {
+   "id": 23,
+   "art": "c01_bearskin_and_redhead"
+  },
+  {
+   "id": 54,
+   "art": "c02_artel_and_its_faith"
+  },
+  {
+   "id": 55,
+   "art": "c02_the_two_icons"
+  },
+  {
+   "id": 56,
+   "art": "c02_the_two_chosen_icons"
+  },
+  {
+   "id": 57,
+   "art": "c02_artel_on_the_march"
+  },
+  {
+   "id": 58,
+   "art": "c02_foreboding"
+  },
+  {
+   "id": 61,
+   "art": "c03_dnieper_view"
+  },
+  {
+   "id": 62,
+   "art": "c03_house_on_piles"
+  },
+  {
+   "id": 63,
+   "art": "c03_two_chosen_vessels"
+  },
+  {
+   "id": 64,
+   "art": "c04_bridge_chains"
+  },
+  {
+   "id": 66,
+   "art": "c04_pimen_in_town"
+  },
+  {
+   "id": 67,
+   "art": "c04_ladys_parlour"
+  },
+  {
+   "id": 97,
+   "art": "c04_schoolboy_and_orders"
+  },
+  {
+   "id": 100,
+   "art": "c05_lady_sends_for_pimen"
+  },
+  {
+   "id": 126,
+   "art": "c05_the_lady_at_tea"
+  },
+  {
+   "id": 138,
+   "art": "c06_morning_work"
+  },
+  {
+   "id": 171,
+   "art": "c06_the_dream_and_the_lamb"
+  },
+  {
+   "id": 195,
+   "art": "c06_marai_over_the_angel"
+  },
+  {
+   "id": 225,
+   "art": "c07_official_and_the_jews"
+  },
+  {
+   "id": 258,
+   "art": "c07_official_locked_in"
+  },
+  {
+   "id": 278,
+   "art": "c07_the_lady_and_pimen"
+  },
+  {
+   "id": 291,
+   "art": "c07_pimen_red_in_the_corner"
+  },
+  {
+   "id": 298,
+   "art": "c07_landing_at_bridge"
+  },
+  {
+   "id": 299,
+   "art": "c08_room_icons_seized"
+  },
+  {
+   "id": 321,
+   "art": "c08_the_threat_in_the_room"
+  },
+  {
+   "id": 335,
+   "art": "c09_bishops_altar_window"
+  },
+  {
+   "id": 345,
+   "art": "c09_yakov_pleads_with_bishop"
+  },
+  {
+   "id": 363,
+   "art": "c09_engineer_study"
+  },
+  {
+   "id": 394,
+   "art": "c09_masters_and_schools"
+  },
+  {
+   "id": 414,
+   "art": "c09_the_notebook"
+  },
+  {
+   "id": 435,
+   "art": "c09_heavenly_ladder"
+  },
+  {
+   "id": 446,
+   "art": "c09_englishwoman_curtain"
+  },
+  {
+   "id": 470,
+   "art": "c10_road_to_moscow"
+  },
+  {
+   "id": 472,
+   "art": "c10_moscow_trade"
+  },
+  {
+   "id": 473,
+   "art": "c10_moscow_room"
+  },
+  {
+   "id": 500,
+   "art": "c10_joseph_lament"
+  },
+  {
+   "id": 513,
+   "art": "c10_room_plans"
+  },
+  {
+   "id": 536,
+   "art": "c10_forest_road"
+  },
+  {
+   "id": 561,
+   "art": "c10_tree_old_man"
+  },
+  {
+   "id": 566,
+   "art": "c11_following_old_man"
+  },
+  {
+   "id": 582,
+   "art": "c11_hermit_hut"
+  },
+  {
+   "id": 603,
+   "art": "c11_night_vigil"
+  },
+  {
+   "id": 609,
+   "art": "c11_morning_hut"
+  },
+  {
+   "id": 625,
+   "art": "c11_porch_bench"
+  },
+  {
+   "id": 637,
+   "art": "c11_forest_morning"
+  },
+  {
+   "id": 654,
+   "art": "c12_building_site"
+  },
+  {
+   "id": 678,
+   "art": "c12_small_icon"
+  },
+  {
+   "id": 679,
+   "art": "c12_engineers_room"
+  },
+  {
+   "id": 703,
+   "art": "c13_thaw_river_bridge"
+  },
+  {
+   "id": 709,
+   "art": "c13_waiting_for_icon"
+  },
+  {
+   "id": 716,
+   "art": "c13_englishman_angry"
+  },
+  {
+   "id": 728,
+   "art": "c13_flood_ice_despair"
+  },
+  {
+   "id": 733,
+   "art": "c13_the_plan"
+  },
+  {
+   "id": 758,
+   "art": "c13_marai_summoned"
+  },
+  {
+   "id": 785,
+   "art": "c14_sevastyan_returns"
+  },
+  {
+   "id": 800,
+   "art": "c14_night_boat"
+  },
+  {
+   "id": 812,
+   "art": "c14_swap_in_hut"
+  },
+  {
+   "id": 815,
+   "art": "c14_unsealing"
+  },
+  {
+   "id": 837,
+   "art": "c14_ice_comes"
+  },
+  {
+   "id": 858,
+   "art": "c14_the_chain"
+  },
+  {
+   "id": 867,
+   "art": "c15_cathedral_window"
+  },
+  {
+   "id": 884,
+   "art": "c15_angel_loose_seal"
+  },
+  {
+   "id": 907,
+   "art": "c16_frame_dawn"
+  }
+ ],
+ "art_alt": {
+  "c01_inn_snowstorm": "A dark crowded peasant inn at night: people sleep on the stove, the platforms and the floor while the innkeeper in a sheepskin hangs the key under the icon shelf.",
+  "c01_bearskin_and_redhead": "On the upper bench a gentleman in a bearskin coat sits up indignant, while a small red-haired man in the corner turns toward him.",
+  "c02_artel_and_its_faith": "Luka Kirilov leads a column of stonemasons along a dusty summer road, with young Mark and a cart behind.",
+  "c02_the_two_icons": "In a dim prayer-room, lamps burn before the icon of the Mother of God in the garden and the icon of the guardian angel.",
+  "c02_the_two_chosen_icons": "Close view of the two beloved icons on a table by a lamp: the Mother of God in the garden and the winged angel with a cross and a flaming sword.",
+  "c02_artel_on_the_march": "Summer meadows: Luka strides ahead with a notched measuring-rod, Mikhailitsa rides the cart holding an icon, the masons walk behind and a shepherd stands far off.",
+  "c02_foreboding": "At dusk the weary artel sits around a fire on the steppe while Luka stands apart with his hand on the pouch on his chest.",
+  "c03_dnieper_view": "The masons stand on the flat left bank of the broad Dnieper and look across at the city on its green hills with white churches and poplars.",
+  "c03_house_on_piles": "Inside the prayer-room on piles Luka reads from a book beside the lectern with the sealed angel icon while the masons stand singing under many lamps.",
+  "c03_two_chosen_vessels": "At the bridge site old Marai stands by his forge and anvil while small, rosy Pimen Ivanov smiles with his papers under his arm.",
+  "c04_bridge_chains": "Four granite piers carry iron chains while old Marai swings a sledge on a thick bolt at an anvil and English engineers look on beside a heap of snow.",
+  "c04_pimen_in_town": "On a riverside street Pimen Ivanov bows among merchants at a tea-table, with a ferry crossing the river behind.",
+  "c04_ladys_parlour": "In a drawing-room a fashionable young lady listens eagerly at her tea-table to Pimen Ivanov, who tilts his head with a honeyed look.",
+  "c04_schoolboy_and_orders": "In the drawing-room the lady hands money to Pimen while wax candles stand on the table and a lazy schoolboy lounges in the doorway.",
+  "c05_lady_sends_for_pimen": "In the prayer-room the masons hurry to swap the icons while Pimen wrings his hands and the lady in a wide crinoline sweeps in with a lorgnette and her small son.",
+  "c05_the_lady_at_tea": "A tall thin lady with a lorgnette sits stiffly at a tea-table with a samovar while broad masons and Mikhailitsa wait on her and the narrator shakes his head in the corner.",
+  "c06_morning_work": "Early morning at the Dnieper bridge works: masons among stone blocks and scaffolding, pale Luka arriving and young Mark watching him anxiously.",
+  "c06_the_dream_and_the_lamb": "Night in the little closet: Mikhailitsa sits up in bed, Luka sleeps, and a white lamb stands in the lit prayer-room doorway.",
+  "c06_marai_over_the_angel": "At dawn old Marai kneels before the angel icon laid on a pillar of twelve bricks while Luka and Mikhailitsa stand pale behind him.",
+  "c07_official_and_the_jews": "At night a stout official with a seal sits by one candle while small Jewish traders crowd at the door offering rolls of banknotes.",
+  "c07_official_locked_in": "The official sits alone with his head in his hands in a shut room, while through the window a crowd of traders gestures in the street.",
+  "c07_the_lady_and_pimen": "In a drawing-room a fashionable lady points sharply at little red-faced Pimen while her husband sits glum on a sofa before a window onto the river.",
+  "c07_pimen_red_in_the_corner": "In the artel's timber room Pimen blows his nose in a corner while Luka scolds him with a raised finger and masons look in from the door.",
+  "c07_landing_at_bridge": "Officials and gendarmes land from a big boat on the high bank while wet masons with crowbars climb from the river toward the house where Mark and Mikhailitsa stand.",
+  "c08_room_icons_seized": "In the candle-lit timber room officials and soldiers take old icons from the walls, calm old Marai stands bound and black-bearded Luka faces them.",
+  "c08_the_threat_in_the_room": "The official shouts at humble bare-headed Luka while soldiers carry strung icon boards to the door and Mikhailitsa edges toward the pantry.",
+  "c09_bishops_altar_window": "At evening in the cathedral altar the damaged angel icon with its dark smeared face stands on a windowsill with a small lamp while the bishop studies it, two servants behind him.",
+  "c09_yakov_pleads_with_bishop": "In the bishop's reception room the English engineer bows before the seated bishop, who raises a hand in refusal.",
+  "c09_engineer_study": "In the engineer's evening study Yakov Yakovlevich sits at a desk with bridge plans while Mark and Luka stand before him with caps in their hands.",
+  "c09_masters_and_schools": "Mark explains icon-painting with a raised hand, a small old icon on the desk, while the engineer listens with his notebook.",
+  "c09_the_notebook": "The engineer takes out his notebook as Mark tells of the old Russian masters; English framed pictures hang behind them.",
+  "c09_heavenly_ladder": "Mark describes the great icon of the heavenly ladder with outstretched hands while the engineer leans on his desk with a curious smile.",
+  "c09_englishwoman_curtain": "In the engineer's study the English lady rises from her armchair behind a green curtain and walks toward Mark and Luka with her hands held out, while the engineer holds out banknotes.",
+  "c10_road_to_moscow": "Mark and the boy Levonty walk a dusty autumn road with small packs toward an old town with a bell tower.",
+  "c10_moscow_trade": "A crowded back street of Moscow icon dealers with smoked boards and copper icons on benches, dealers haggling with country buyers.",
+  "c10_moscow_room": "A small rented room in Moscow at evening: one candle burns, the boy Levonty sits sadly by the window and Mark stands before him persuading.",
+  "c10_joseph_lament": "A dark room with a small lamp before an icon in the corner; the boy Levonty sits on his bed weeping and singing while Mark waits at the door with his hat in his hand.",
+  "c10_room_plans": "By candlelight Mark sits on the edge of the bed with his boots off, talking to the pale boy Levonty who lies on his pillow; a sabre hangs on a peg.",
+  "c10_forest_road": "Mark points ahead along a narrow track through huge dark autumn pine forest under a grey sky, with the boy Levonty quietly beside him.",
+  "c10_tree_old_man": "Night in the forest: Mark crouches on a pine branch holding a little sabre, while a small bent old man with firewood bends over the sick boy lying in the clearing.",
+  "c11_following_old_man": "At night a small old man leads through the dark forest, the dazed boy carries his bundle of firewood and Mark follows with a cudgel, toward a wall and gate with a glow of light.",
+  "c11_hermit_hut": "Inside a bare forest hut lit by one wax candle, the small old hermit stands with the candle, Mark whispers to him and the boy Levonty already lies on a straw mat.",
+  "c11_night_vigil": "A dark hut at night with thin light between the boards; Mark lies awake on the straw beside the sleeping boy.",
+  "c11_morning_hut": "Bright morning in the little hut: the old hermit sits on the floor plaiting a bast shoe and smiling while Mark half-risen from the straw looks at him in wonder; a cross of sticks and bast hangs on the wall.",
+  "c11_porch_bench": "On the quiet wooden porch of the hermitage the boy Levonty lies peacefully on a plank bench with folded hands, Mark kneels beside him and the old man stands in the doorway.",
+  "c11_forest_morning": "A misty forest at first light: the old hermit walks away along the path with an axe and firewood while Mark bows down to the ground behind him.",
+  "c12_building_site": "Night at the half-built bridge: Mark and the big-handed icon-painter Sevastyan arrive at the engineer's lit house, and the English engineer looks curiously at Sevastyan's huge hands.",
+  "c12_small_icon": "A close view of a span-sized icon board with four small gold-bordered nativity scenes, held in the large dark hands of the painter Sevastyan.",
+  "c12_engineers_room": "In the engineer's study the Englishman and his thin wife sit at a table while the icon-painter Sevastyan stands before them with folded arms and Mark waits in the doorway.",
+  "c13_thaw_river_bridge": "A grey thaw at dusk on the Dnieper: ice floes drift between seven stone piers hung with iron chains but no deck, and the masons' huts stand on the bank.",
+  "c13_waiting_for_icon": "On a bright winter day the artel in clean white shirts waits on the bank looking across the ice to the town, while the icon-painter prepares his boards by the hut window.",
+  "c13_englishman_angry": "At the Englishman's gate in the snowy dusk the engineer in a frock coat shouts at a huddle of bareheaded masons while Luka holds the small white bundle.",
+  "c13_flood_ice_despair": "In the dark thaw and heavy rain great ice floes grind against the bridge piers under hanging chains, and one lantern burns in a mason's hut window.",
+  "c13_the_plan": "In a plain lamp-lit room the English engineer sits at a table with a map and papers while the tall black-bearded Luka stands before him with his cap in hand.",
+  "c13_marai_summoned": "The delighted Englishman faces old white-bearded Marai, who stands unmoved in his black caftan with Luka beside him.",
+  "c14_sevastyan_returns": "On a cold morning masons row a big barge across the ice-fringed Dnieper to the town bank where the Englishman and Sevastyan board a carriage.",
+  "c14_night_boat": "On a pitch-dark winter night young Mark dozes at the oars of a small boat tied under the lit monastery wall while wet snow falls.",
+  "c14_swap_in_hut": "In a low lamp-lit hut the big icon-painter bends over the old icon held in a vice, working with a fine saw while the silent artel crowds around and Mikhailitsa waits by the stove with tongs.",
+  "c14_unsealing": "Sevastyan presses a hot iron through old felt over the small icon as smoke rises, while Mikhailitsa holds the tongs and Luka, Marai and the masons watch breathless.",
+  "c14_ice_comes": "At night on a wooden porch the tall English lady holds up a lantern, behind her the dark river thick with grinding ice and masons running to the empty bank.",
+  "c14_the_chain": "In a snowstorm at night Luka stands at the far end of an iron chain stretched over the roaring ice with an oar in his hands while the masons wait singing and Mark reaches after him.",
+  "c15_cathedral_window": "At night outside the monastery church a lit window shows the Englishman in his greatcoat, and below in the snowy yard old Marai waits with an axe and chisel at his feet.",
+  "c15_angel_loose_seal": "In the candle-lit sanctuary two deacons unvest the bishop in gold while Luka kneels at his feet with bowed head.",
+  "c16_frame_dawn": "At the grey end of the night in the snowbound inn travellers stir on benches, a gentleman in a bearskin coat rises on the top bench and the red-haired storyteller sits finishing his tale."
+ },
+ "focus": {
+  "c01_inn_snowstorm": [
+   [
+    0.52,
+    0.8
+   ],
+   [
+    0.68,
+    0.32
+   ],
+   [
+    0.82,
+    0.38
+   ]
+  ],
+  "c01_bearskin_and_redhead": [
+   [
+    0.27,
+    0.58
+   ],
+   [
+    0.47,
+    0.6
+   ],
+   [
+    0.8,
+    0.2
+   ]
+  ],
+  "c02_artel_and_its_faith": [
+   [
+    0.68,
+    0.8
+   ],
+   [
+    0.45,
+    0.78
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "c02_the_two_icons": [
+   [
+    0.55,
+    0.45
+   ],
+   [
+    0.27,
+    0.42
+   ],
+   [
+    0.2,
+    0.9
+   ]
+  ],
+  "c02_the_two_chosen_icons": [
+   [
+    0.65,
+    0.35
+   ],
+   [
+    0.25,
+    0.35
+   ],
+   [
+    0.5,
+    0.65
+   ]
+  ],
+  "c02_artel_on_the_march": [
+   [
+    0.74,
+    0.8
+   ],
+   [
+    0.47,
+    0.76
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "c02_foreboding": [
+   [
+    0.5,
+    0.82
+   ],
+   [
+    0.15,
+    0.8
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "c03_dnieper_view": [
+   [
+    0.5,
+    0.82
+   ],
+   [
+    0.72,
+    0.42
+   ],
+   [
+    0.4,
+    0.45
+   ]
+  ],
+  "c03_house_on_piles": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.82,
+    0.78
+   ]
+  ],
+  "c03_two_chosen_vessels": [
+   [
+    0.42,
+    0.75
+   ],
+   [
+    0.64,
+    0.8
+   ],
+   [
+    0.3,
+    0.62
+   ]
+  ],
+  "c04_bridge_chains": [
+   [
+    0.4,
+    0.8
+   ],
+   [
+    0.62,
+    0.8
+   ],
+   [
+    0.45,
+    0.32
+   ]
+  ],
+  "c04_pimen_in_town": [
+   [
+    0.4,
+    0.78
+   ],
+   [
+    0.63,
+    0.65
+   ],
+   [
+    0.78,
+    0.5
+   ]
+  ],
+  "c04_ladys_parlour": [
+   [
+    0.32,
+    0.65
+   ],
+   [
+    0.7,
+    0.7
+   ],
+   [
+    0.5,
+    0.58
+   ]
+  ],
+  "c04_schoolboy_and_orders": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.28,
+    0.78
+   ],
+   [
+    0.85,
+    0.65
+   ]
+  ],
+  "c05_lady_sends_for_pimen": [
+   [
+    0.43,
+    0.82
+   ],
+   [
+    0.83,
+    0.65
+   ],
+   [
+    0.3,
+    0.3
+   ]
+  ],
+  "c05_the_lady_at_tea": [
+   [
+    0.63,
+    0.75
+   ],
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.82,
+    0.3
+   ]
+  ],
+  "c06_morning_work": [
+   [
+    0.68,
+    0.7
+   ],
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.15,
+    0.78
+   ]
+  ],
+  "c06_the_dream_and_the_lamb": [
+   [
+    0.38,
+    0.7
+   ],
+   [
+    0.76,
+    0.65
+   ],
+   [
+    0.5,
+    0.78
+   ]
+  ],
+  "c06_marai_over_the_angel": [
+   [
+    0.35,
+    0.78
+   ],
+   [
+    0.47,
+    0.7
+   ],
+   [
+    0.7,
+    0.75
+   ]
+  ],
+  "c07_official_and_the_jews": [
+   [
+    0.42,
+    0.65
+   ],
+   [
+    0.7,
+    0.7
+   ],
+   [
+    0.48,
+    0.4
+   ]
+  ],
+  "c07_official_locked_in": [
+   [
+    0.32,
+    0.75
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.52,
+    0.7
+   ]
+  ],
+  "c07_the_lady_and_pimen": [
+   [
+    0.35,
+    0.72
+   ],
+   [
+    0.17,
+    0.8
+   ],
+   [
+    0.73,
+    0.78
+   ]
+  ],
+  "c07_pimen_red_in_the_corner": [
+   [
+    0.12,
+    0.75
+   ],
+   [
+    0.35,
+    0.72
+   ],
+   [
+    0.85,
+    0.75
+   ]
+  ],
+  "c07_landing_at_bridge": [
+   [
+    0.22,
+    0.8
+   ],
+   [
+    0.4,
+    0.88
+   ],
+   [
+    0.88,
+    0.62
+   ]
+  ],
+  "c08_room_icons_seized": [
+   [
+    0.2,
+    0.85
+   ],
+   [
+    0.4,
+    0.8
+   ],
+   [
+    0.7,
+    0.6
+   ]
+  ],
+  "c08_the_threat_in_the_room": [
+   [
+    0.52,
+    0.8
+   ],
+   [
+    0.33,
+    0.85
+   ],
+   [
+    0.8,
+    0.82
+   ]
+  ],
+  "c09_bishops_altar_window": [
+   [
+    0.5,
+    0.48
+   ],
+   [
+    0.3,
+    0.8
+   ],
+   [
+    0.76,
+    0.85
+   ]
+  ],
+  "c09_yakov_pleads_with_bishop": [
+   [
+    0.44,
+    0.75
+   ],
+   [
+    0.16,
+    0.8
+   ],
+   [
+    0.76,
+    0.35
+   ]
+  ],
+  "c09_engineer_study": [
+   [
+    0.48,
+    0.74
+   ],
+   [
+    0.2,
+    0.84
+   ],
+   [
+    0.62,
+    0.64
+   ]
+  ],
+  "c09_masters_and_schools": [
+   [
+    0.35,
+    0.78
+   ],
+   [
+    0.63,
+    0.5
+   ],
+   [
+    0.82,
+    0.8
+   ]
+  ],
+  "c09_the_notebook": [
+   [
+    0.62,
+    0.8
+   ],
+   [
+    0.29,
+    0.78
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "c09_heavenly_ladder": [
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.62,
+    0.77
+   ],
+   [
+    0.4,
+    0.3
+   ]
+  ],
+  "c09_englishwoman_curtain": [
+   [
+    0.44,
+    0.45
+   ],
+   [
+    0.68,
+    0.55
+   ],
+   [
+    0.82,
+    0.62
+   ]
+  ],
+  "c10_road_to_moscow": [
+   [
+    0.38,
+    0.84
+   ],
+   [
+    0.67,
+    0.34
+   ],
+   [
+    0.2,
+    0.4
+   ]
+  ],
+  "c10_moscow_trade": [
+   [
+    0.3,
+    0.85
+   ],
+   [
+    0.6,
+    0.85
+   ],
+   [
+    0.78,
+    0.82
+   ]
+  ],
+  "c10_moscow_room": [
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.47,
+    0.6
+   ],
+   [
+    0.32,
+    0.3
+   ]
+  ],
+  "c10_joseph_lament": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.85,
+    0.7
+   ],
+   [
+    0.18,
+    0.4
+   ]
+  ],
+  "c10_room_plans": [
+   [
+    0.4,
+    0.74
+   ],
+   [
+    0.65,
+    0.7
+   ],
+   [
+    0.18,
+    0.35
+   ]
+  ],
+  "c10_forest_road": [
+   [
+    0.55,
+    0.8
+   ],
+   [
+    0.62,
+    0.45
+   ],
+   [
+    0.2,
+    0.3
+   ]
+  ],
+  "c10_tree_old_man": [
+   [
+    0.33,
+    0.35
+   ],
+   [
+    0.62,
+    0.86
+   ],
+   [
+    0.8,
+    0.12
+   ]
+  ],
+  "c11_following_old_man": [
+   [
+    0.4,
+    0.8
+   ],
+   [
+    0.85,
+    0.7
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "c11_hermit_hut": [
+   [
+    0.46,
+    0.65
+   ],
+   [
+    0.17,
+    0.7
+   ],
+   [
+    0.72,
+    0.85
+   ]
+  ],
+  "c11_night_vigil": [
+   [
+    0.2,
+    0.85
+   ],
+   [
+    0.75,
+    0.3
+   ],
+   [
+    0.5,
+    0.6
+   ]
+  ],
+  "c11_morning_hut": [
+   [
+    0.5,
+    0.85
+   ],
+   [
+    0.2,
+    0.78
+   ],
+   [
+    0.3,
+    0.3
+   ]
+  ],
+  "c11_porch_bench": [
+   [
+    0.3,
+    0.74
+   ],
+   [
+    0.72,
+    0.82
+   ],
+   [
+    0.9,
+    0.78
+   ]
+  ],
+  "c11_forest_morning": [
+   [
+    0.4,
+    0.88
+   ],
+   [
+    0.65,
+    0.72
+   ],
+   [
+    0.75,
+    0.3
+   ]
+  ],
+  "c12_building_site": [
+   [
+    0.4,
+    0.85
+   ],
+   [
+    0.64,
+    0.85
+   ],
+   [
+    0.7,
+    0.45
+   ]
+  ],
+  "c12_small_icon": [
+   [
+    0.38,
+    0.35
+   ],
+   [
+    0.6,
+    0.62
+   ],
+   [
+    0.5,
+    0.85
+   ]
+  ],
+  "c12_engineers_room": [
+   [
+    0.72,
+    0.6
+   ],
+   [
+    0.42,
+    0.55
+   ],
+   [
+    0.9,
+    0.5
+   ]
+  ],
+  "c13_thaw_river_bridge": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.15,
+    0.85
+   ],
+   [
+    0.8,
+    0.9
+   ]
+  ],
+  "c13_waiting_for_icon": [
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.55,
+    0.9
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "c13_englishman_angry": [
+   [
+    0.68,
+    0.65
+   ],
+   [
+    0.45,
+    0.85
+   ],
+   [
+    0.3,
+    0.9
+   ]
+  ],
+  "c13_flood_ice_despair": [
+   [
+    0.2,
+    0.9
+   ],
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.5,
+    0.1
+   ]
+  ],
+  "c13_the_plan": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.6,
+    0.62
+   ],
+   [
+    0.45,
+    0.25
+   ]
+  ],
+  "c13_marai_summoned": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.28,
+    0.5
+   ],
+   [
+    0.67,
+    0.5
+   ]
+  ],
+  "c14_sevastyan_returns": [
+   [
+    0.48,
+    0.77
+   ],
+   [
+    0.8,
+    0.62
+   ],
+   [
+    0.15,
+    0.95
+   ]
+  ],
+  "c14_night_boat": [
+   [
+    0.52,
+    0.76
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.75,
+    0.62
+   ]
+  ],
+  "c14_swap_in_hut": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.15,
+    0.75
+   ],
+   [
+    0.8,
+    0.8
+   ]
+  ],
+  "c14_unsealing": [
+   [
+    0.53,
+    0.65
+   ],
+   [
+    0.45,
+    0.8
+   ],
+   [
+    0.12,
+    0.65
+   ]
+  ],
+  "c14_ice_comes": [
+   [
+    0.35,
+    0.45
+   ],
+   [
+    0.75,
+    0.85
+   ],
+   [
+    0.6,
+    0.55
+   ]
+  ],
+  "c14_the_chain": [
+   [
+    0.7,
+    0.55
+   ],
+   [
+    0.3,
+    0.9
+   ],
+   [
+    0.45,
+    0.72
+   ]
+  ],
+  "c15_cathedral_window": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.53,
+    0.88
+   ],
+   [
+    0.5,
+    0.2
+   ]
+  ],
+  "c15_angel_loose_seal": [
+   [
+    0.53,
+    0.5
+   ],
+   [
+    0.45,
+    0.9
+   ],
+   [
+    0.5,
+    0.2
+   ]
+  ],
+  "c16_frame_dawn": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.93,
+    0.95
+   ],
+   [
+    0.8,
+    0.3
+   ]
+  ]
+ },
+ "fx": {
+  "c01_inn_snowstorm": "flicker",
+  "c01_bearskin_and_redhead": "flicker",
+  "c02_the_two_icons": "flicker",
+  "c02_the_two_chosen_icons": "flicker",
+  "c02_foreboding": "flicker",
+  "c03_house_on_piles": "flicker",
+  "c04_schoolboy_and_orders": "flicker",
+  "c05_lady_sends_for_pimen": "flicker",
+  "c05_the_lady_at_tea": "flicker",
+  "c06_the_dream_and_the_lamb": "flicker",
+  "c07_official_and_the_jews": "flicker",
+  "c07_pimen_red_in_the_corner": "flicker",
+  "c08_room_icons_seized": "flicker",
+  "c08_the_threat_in_the_room": "flicker",
+  "c09_bishops_altar_window": "flicker",
+  "c09_engineer_study": "flicker",
+  "c09_masters_and_schools": "flicker",
+  "c09_the_notebook": "flicker",
+  "c09_heavenly_ladder": "flicker",
+  "c09_englishwoman_curtain": "flicker",
+  "c10_moscow_room": "flicker",
+  "c10_joseph_lament": "flicker",
+  "c10_room_plans": "flicker",
+  "c11_hermit_hut": "flicker",
+  "c12_building_site": "flicker",
+  "c13_thaw_river_bridge": "rain",
+  "c13_englishman_angry": "snow",
+  "c13_flood_ice_despair": "rain",
+  "c13_the_plan": "flicker",
+  "c13_marai_summoned": "flicker",
+  "c14_night_boat": "snow",
+  "c14_swap_in_hut": "flicker",
+  "c14_unsealing": "flicker",
+  "c14_the_chain": "snow",
+  "c15_cathedral_window": "snow",
+  "c15_angel_loose_seal": "flicker"
+ },
+ "glossary": [
+  [
+   "Christmastide",
+   "The twelve days from Christmas to Epiphany (svyatki), a time of folk gatherings, tales and fortune-telling."
+  ],
+  [
+   "St Basil's Eve",
+   "New Year's Eve in the old Russian calendar (Vasilyev vecher), the evening before the feast of St Basil on 1 January."
+  ],
+  [
+   "artel",
+   "A cooperative band of workmen, here masons, who travel together, share the pay and obey an elected head."
+  ],
+  [
+   "contractor",
+   "The ryadchik, the man who hired the workmen, arranged the job with the owner and led the artel."
+  ],
+  [
+   "Old Believers",
+   "Russians who kept the old rites after the 1650s church reform, and were for long persecuted as schismatics."
+  ],
+  [
+   "old Russian faith",
+   "The Old Believers, who kept the old rites and books after the church reform of the 1650s and were persecuted for it."
+  ],
+  [
+   "icon",
+   "A painted holy image, usually on wood, which Orthodox believers venerate with prayer and a lamp burning before it."
+  ],
+  [
+   "Stroganov",
+   "A school of very fine, small, richly detailed icon-painting named after the Stroganov merchant family, flourishing in the 16th-17th centuries."
+  ],
+  [
+   "Deisis",
+   "An icon showing Christ enthroned with the Virgin and John the Baptist praying to him on either side."
+  ],
+  [
+   "Not Made by Hands",
+   "The Saviour's face as it was believed to have been miraculously imprinted on a cloth, a favourite Old Believer image."
+  ],
+  [
+   "Indiction",
+   "A church-year icon for 1 September, the beginning of the Orthodox year; it is a many-figured picture with the feasts of the year."
+  ],
+  [
+   "Trinity of Abraham",
+   "The icon of the three angels who visited Abraham at the oak of Mamre, which stands for the Holy Trinity."
+  ],
+  [
+   "Palikhovo",
+   "A village known for centuries for its icon-painters, whose work was exported all over Russia."
+  ],
+  [
+   "tabernacle",
+   "The portable shrine of the Jews in the desert, to which Mark compares the artel's travelling box of icons."
+  ],
+  [
+   "Bezaleel",
+   "The craftsman who, in the Bible, made the Ark of the Covenant and the tabernacle."
+  ],
+  [
+   "Emmanuel",
+   "A name for the child Christ, shown on the angel's breast as a small youthful face."
+  ],
+  [
+   "Nachal",
+   "The Old Believers' opening prayer, started by the leader of the service and taken up by all."
+  ],
+  [
+   "iconostasis",
+   "A wall or screen of icons in tiers; the artel's is a folding one that can be set up anywhere."
+  ],
+  [
+   "singing from hooks",
+   "Old Russian church music was written in hook-like signs (znamenny chant), not in Western staff notation."
+  ],
+  [
+   "Marai",
+   "The old smith and a kind of holy fool or seer of the artel, simple and unlettered."
+  ],
+  [
+   "chain bridge",
+   "A bridge hung on iron chains laid across stone piers, a new engineering marvel for Russians then."
+  ],
+  [
+   "offering of oil and candles",
+   "Gifts to burn before icons in return for prayer; Pimen takes them as money for himself instead."
+  ],
+  [
+   "Jewish town",
+   "The Pale of Settlement: in Russia of the period Jews were by law confined to certain western provinces and towns, and the narrator uses a period view of them."
+  ],
+  [
+   "substitute icons",
+   "Cheap approved icons that the Old Believers kept on show to deceive officials, hiding their real icons."
+  ],
+  [
+   "second mother",
+   "Mark's word (vtororoditsa) for Mikhailitsa, who raised him as a son though he was an orphan."
+  ],
+  [
+   "Marochka",
+   "A pet name for Mark, as a mother would call him."
+  ],
+  [
+   "shushun",
+   "A short, quilted woman's jacket worn by Russian peasant women."
+  ],
+  [
+   "sazhen",
+   "A Russian measure of about two metres, used by masons as a measuring-rod."
+  ],
+  [
+   "prostration",
+   "A bow to the ground with the forehead touching the floor, as in Orthodox prayer."
+  ],
+  [
+   "raskolnik",
+   "\"Schismatic\", the official and contemptuous name for an Old Believer, which the soldier uses."
+  ],
+  [
+   "minstrel",
+   "Mark's mangled word (shpilman) for Pimen: in German a wandering player; Leskov uses it ironically for a slippery talker."
+  ],
+  [
+   "Herodias",
+   "the wife in the Gospel who got John the Baptist beheaded; Mark calls the grasping lady \"renewed Herodias\"."
+  ],
+  [
+   "khabar",
+   "an old slang word for a bribe, here put in the mouths of the Jewish traders."
+  ],
+  [
+   "holy things",
+   "the icons the artel guards; the officials may seize them as the property of a banned sect."
+  ],
+  [
+   "lectern",
+   "the analogion, the tall reading stand in the church or prayer room on which an icon or book rests."
+  ],
+  [
+   "drying oil",
+   "olifa: boiled linseed oil that is brushed over a finished icon as a protective varnish."
+  ],
+  [
+   "constable",
+   "the desyatsky, a peasant village policeman who served the authorities."
+  ],
+  [
+   "Sabaoth",
+   "God the Father shown as the Lord of Hosts, an old man enthroned among the angels."
+  ],
+  [
+   "Mstera and Palikhovo",
+   "villages where whole families painted icons for the Old Believers; each had its own recognisable style."
+  ],
+  [
+   "service book of Peter Mogila",
+   "The Kievan metropolitan's printed book of rites (1646); Mark treats it as the proper old rite for blessing an icon."
+  ],
+  [
+   "egg tempera",
+   "the old way of making paints by grinding pigment in egg yolk, which Mark contrasts with oil painting."
+  ],
+  [
+   "Saint Sophia of Kiev",
+   "the great cathedral of Kiev with ancient mosaics and wall paintings, the model Mark has in mind."
+  ],
+  [
+   "verst",
+   "a Russian measure of distance, a little over a kilometre; the travellers count their marches by it."
+  ],
+  [
+   "rouble",
+   "the Russian silver unit of money; forty roubles was a large sum for a village mason."
+  ],
+  [
+   "Remphan",
+   "A pagan star-god named in Acts 7:43; Mark scornfully claims church people steer by his star. He also jeers at \"Aristotle's Gates\", a banned book of apocryphal writings."
+  ],
+  [
+   "Joseph's lament",
+   "a spiritual verse sung by Old Believers about Joseph sold by his brothers, mourning for his mother Rachel."
+  ],
+  [
+   "skit",
+   "a small forest hermitage where a few monks or a single hermit live apart from a monastery."
+  ],
+  [
+   "anchorite",
+   "a holy man who withdraws alone from the world for prayer; here the elder Pamva."
+  ],
+  [
+   "bast shoe (lapot)",
+   "the plaited-bark shoe of the Russian peasant, the humblest footwear."
+  ],
+  [
+   "ruling church",
+   "the official Orthodox church, as the Old Believers called it, the one that accepted the seventeenth-century reforms."
+  ],
+  [
+   "arshin",
+   "an old Russian measure of about seventy centimetres."
+  ],
+  [
+   "span",
+   "the width of the outstretched hand, about twenty centimetres."
+  ],
+  [
+   "gesso (levkas)",
+   "the white chalk or alabaster ground laid on a board before painting an icon."
+  ],
+  [
+   "riza / oklad",
+   "a metal cover (often gilt silver) that covers an icon, leaving only the faces and hands visible."
+  ],
+  [
+   "icon-painter",
+   "izograf, a trained painter of icons, who works by tradition from a pattern-book (podlinnik) that fixes each saint's attributes."
+  ],
+  [
+   "pattern-book",
+   "the podlinnik, a manual that tells painters how to depict each saint, with his attributes, such as a lion for Gerasimus."
+  ],
+  [
+   "kvass",
+   "a sour drink of fermented bread; here it is used to thin the egg-tempera for painting."
+  ],
+  [
+   "table of oblation",
+   "the zhertvennik, a side table in the sanctuary where bread and wine are prepared before the liturgy."
+  ],
+  [
+   "knout",
+   "a heavy whip used for flogging convicts; being sent to hard labour was the usual punishment for theft."
+  ],
+  [
+   "all-night vigil",
+   "vsenoshchnaya, the long evening and night service before a great feast, divided by bell-peals; the third peal marks its last stage."
+  ],
+  [
+   "saffron",
+   "shafran, a yellow pigment used here to age and dull the bright new paint of the copy."
+  ],
+  [
+   "precentor",
+   "golovshchik, the lead singer of an old-faith choir."
+  ],
+  [
+   "sanctuary (altar)",
+   "the part of an Orthodox church behind the icon screen, where only clergy and a few others may enter."
+  ],
+  [
+   "absolution",
+   "the priest's or bishop's formal forgiveness of sins, spoken before communion."
+  ],
+  [
+   "schism",
+   "raskol, the great split in the Russian Church in the 17th century from which the Old Believers come; their opponents called them \"schismatics\"."
+  ],
+  [
+   "Saviour's Christmas",
+   "The Nativity of the Saviour, the feast of Christmas, here the season around it."
+  ],
+  [
+   "khalepa",
+   "A southern word for foul winter weather: sleet, wet snow and thaw."
+  ],
+  [
+   "evening star",
+   "Esper, the evening star, called by Leskov a December fixture of the clear southern sky."
+  ],
+  [
+   "silver plate (basma)",
+   "a thin embossed silver sheet pressed over an icon's background, hung on the painted image."
+  ],
+  [
+   "balancing pole",
+   "The long pole a rope-walker holds crosswise to keep his balance; the listener says the oar served Luka this way on the narrow chain."
+  ]
+ ],
+ "thumb_art": "c02_the_two_chosen_icons",
+ "thumb_position": "50% 50%",
+ "thumb_sub": "A TALE<br>OF THE OLD FAITH",
+ "cover_bg": [
+  "#0e1634",
+  "#26305e"
+ ],
+ "summary": "On New Year’s Eve, in a snowbound inn on the Volga steppe, a small red-haired man tells how his artel of Old Believer masons carried a beloved angel icon from job to job, saw it seized and sealed by officials, and risked everything to get it back. Leskov’s funniest and most tender tale of faith.",
+ "site_description": "On the eve of St Basil, a blizzard fills a lonely inn with travellers. A small red-haired man, kneeling in a corner, offers to tell a great and holy history: how his artel of Old Believer stonemasons, building the great bridge over the Dnieper at Kiev, lived by the guidance of a wonder-working icon of an angel, and how the vanity of one man and the zeal of the authorities brought the icon under official seals. The artel plots to steal back its sealed angel with the help of a kindly English engineer, a gifted painter and a hermit in the forest. Told in Leskov’s unmistakable skaz, the voice of a devout, sly, warm-hearted peasant storyteller, this 1873 Christmas tale is part comedy, part adventure and part meditation on faith and on the unity of Russia’s divided churches. No English translation in the public domain exists, so this edition gives the whole text in a new English translation made for the library, with a glossary of icon-painting and Old Believer terms.",
+ "tags": [
+  "Leskov",
+  "Nikolai Leskov",
+  "The Sealed Angel",
+  "reading edition",
+  "Russian literature",
+  "classic literature",
+  "novella",
+  "Christmas story",
+  "Old Believers",
+  "icons",
+  "public domain",
+  "English translation"
+ ],
+ "hashtags": "#Leskov #classicliterature #russianliterature #TheSealedAngel #publicdomain #ChristmasStory",
+ "episodes": [
+  {
+   "title": "The Angel and the Bridge",
+   "title_ru": "Ангел и мост",
+   "thumb_art": "c03_dnieper_view",
+   "from_part": "1",
+   "to_part": "6",
+   "blurb": "On a snowbound New Year’s Eve in a crowded inn, a small red-haired man tells how his artel of Old Believer masons carried an angel icon to a bridge at Kiev, and what a vain bookkeeper brought on them.",
+   "blurb_ru": "Новогодней метельной ночью на постоялом дворе рыжеватый человечек рассказывает, как его артель старообрядцев-каменщиков принесла икону ангела к мосту в Киеве и что навлёк на неё тщеславный писарь."
+  },
+  {
+   "title": "The Sealing of the Angel",
+   "title_ru": "Запечатление ангела",
+   "thumb_art": "c08_room_icons_seized",
+   "from_part": "7",
+   "to_part": "9",
+   "blurb": "Officials land on the bank, the icons are sealed with hot wax and carried off, and the artel looks for a way to win back its sealed angel.",
+   "blurb_ru": "Чиновники высаживаются на берег, иконы запечатывают и уносят, а артель ищет способ вернуть своего запечатленного ангела."
+  },
+  {
+   "title": "To Moscow and the Forest",
+   "title_ru": "В Москву и в лес",
+   "thumb_art": "c11_following_old_man",
+   "from_part": "10",
+   "to_part": "12",
+   "blurb": "Mark and the boy Levonty walk to Moscow and through the autumn forest, meet a strange hermit, and bring home the painter who can make a copy.",
+   "blurb_ru": "Марк и юный Левонтий идут в Москву и через осенний лес, встречают странного старца и приводят домой мастера, который может написать подмену."
+  },
+  {
+   "title": "The Night of the Chain",
+   "title_ru": "Ночь над цепью",
+   "thumb_art": "c14_the_chain",
+   "from_part": "13",
+   "to_part": "16",
+   "blurb": "In the winter thaw the artel puts its plan to work: the copy, the night boat, the chain across the Dnieper, the vigil in the cathedral and the end of the tale at dawn in the inn.",
+   "blurb_ru": "В зимнюю оттепель артель приводит в исполнение свой замысел: подмена, ночная лодка, цепь над Днепром, бдение в соборе и конец рассказа на рассвете в постоялом дворе."
+  }
+ ],
+ "ru": {
+  "title": "Запечатленный ангел",
+  "author": "Николай Лесков",
+  "names": {
+   "1": "Постоялый двор в метель",
+   "2": "Артель и её ангел",
+   "3": "Мост на Днепре",
+   "4": "Стальные болты и Пимен",
+   "5": "Барыня и заменные образа",
+   "6": "Сон Михайлицы",
+   "7": "Чиновники на берегу",
+   "8": "Печатание икон",
+   "9": "Архиерей и англичанин",
+   "10": "Дорога в Москву",
+   "11": "Старец в лесу",
+   "12": "Иконописец Севастьян",
+   "13": "Замысел",
+   "14": "Ночь над цепью",
+   "15": "Бдение и архиерей",
+   "16": "Рассвет на постоялом дворе"
+  },
+  "note": "Повесть 1873 года; издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст по ru.wikisource.org (текст az.lib.ru, по изданию 1973 года), сверенный слово в слово с копией az.lib.ru; исправлены две случайные заглавные буквы внутри слов, сноски издания опущены, тире и кавычки диалогов приведены к обычному виду. Шестнадцать глав — авторские, пронумерованные. Английский перевод в общественном достоянии найти не удалось, поэтому он сделан для этого издания, абзац за абзацем; глоссарий оригинальный.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "В канун Васильева вечера метель набивает одинокий постоялый двор на волжской степи. Маленький рыжеватый человечек, стоя в углу на коленях, берётся рассказать «целую большую историю»: как его артель старообрядцев-каменщиков, строившая большой мост через Днепр у Киева, жила под водительством чудотворной иконы ангела и как тщеславие одного человека и усердие начальства поставили икону под печать. Артель замышляет выкрасть своего запечатленного ангела с помощью доброго англичанина-инженера, искусного живописца и старца в лесу. Это рождественская повесть 1873 года, рассказанная неподражаемым лесковским сказом, голосом богомольного, лукавого и сердечного мужика: отчасти комедия, отчасти приключение, отчасти размышление о вере и о единении разделённой Руси.",
+  "thumb_sub": "ПОВЕСТЬ<br>О СТАРОЙ ВЕРЕ",
+  "hashtags": "#Лесков #русскаяклассика #ЗапечатленныйАнгел #общественноедостояние #рождественскийрассказ",
+  "tags": [
+   "Лесков",
+   "Николай Лесков",
+   "Запечатленный ангел",
+   "русская классика",
+   "повесть",
+   "рождественский рассказ",
+   "старообрядцы",
+   "иконы",
+   "читать онлайн"
+  ]
+ }
+}

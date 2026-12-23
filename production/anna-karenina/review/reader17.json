@@ -1,0 +1,126 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "5.XXIX",
+   "replace_groups_from_index": 35,
+   "replace_groups_to_index": 36,
+   "new_groups": [
+    {
+     "ru": [
+      39,
+      40
+     ],
+     "en": [
+      35,
+      36
+     ]
+    },
+    {
+     "ru": [
+      41
+     ],
+     "en": [
+      37,
+      38
+     ]
+    }
+   ],
+   "why": "End of RU 39 ('И Сережа расхохотался') is the start of EN 36 ('And Seryozha went off into a peal of laughter. She looked at him and smiled.'), which also holds RU 40; machine put RU 40 with EN 36-38."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "5.XXVII",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "подписании ста восемнадцати бумаг",
+   "en": "signing one hundred and eighty papers",
+   "note": "118 became 180."
+  },
+  {
+   "chapter": "5.XXVII",
+   "ru_par": 9,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "конец одного стиха на одинаком слове переставил к началу другого",
+   "en": "transposed the end of one verse and the beginning of another",
+   "note": "The detail that the verses ended on the same word (cause of the confusion) is dropped."
+  },
+  {
+   "chapter": "5.XXIX",
+   "ru_par": 7,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "вышла одна из извозчичьей кареты",
+   "en": "got out of a hired sledge",
+   "note": "Carriage rendered as sledge."
+  },
+  {
+   "chapter": "5.XXXI",
+   "ru_par": 23,
+   "en_par": 19,
+   "kind": "mistranslation",
+   "ru": "взяв его короткую руку",
+   "en": "taking his broad hand",
+   "note": "Short hand rendered as broad."
+  },
+  {
+   "chapter": "5.XXXII",
+   "ru_par": 9,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "ехать в абонемент Патти",
+   "en": "going to Patti's benefit",
+   "note": "Subscription performance rendered as a benefit performance."
+  },
+  {
+   "chapter": "5.XXXII",
+   "ru_par": 15,
+   "en_par": 15,
+   "kind": "mistranslation",
+   "ru": "будя ее, точно так же, как говорил ей когда-то ее муж",
+   "en": "appealing to her exactly as once her husband had done",
+   "note": "'будя' means rousing/waking her; the image is lost."
+  },
+  {
+   "chapter": "5.XXXIII",
+   "ru_par": 10,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "Красинского кресло возьми",
+   "en": "you can take Kruzin's stall",
+   "note": "Name differs (Krasinsky vs Kruzin); possibly an edition variant in the Russian."
+  },
+  {
+   "chapter": "5.XXXIII",
+   "ru_par": 25,
+   "en_par": 26,
+   "kind": "mistranslation",
+   "ru": "он тронул эксельбанты",
+   "en": "he touched his epaulets",
+   "note": "Aiguillettes rendered as epaulets."
+  },
+  {
+   "chapter": "6.I",
+   "ru_par": 18,
+   "en_par": 17,
+   "kind": "omission",
+   "ru": "я очень счастлива, но я могу быть еще счастливее, если случится одна вещь",
+   "en": "I should be very happy if a certain something were to happen",
+   "note": "'I am very happy, but could be happier' condensed to a conditional."
+  },
+  {
+   "chapter": "6.II",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "налила воды в клубнику и землянику",
+   "en": "put water with the strawberries",
+   "note": "Wild strawberries (земляника) not mentioned separately."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "coverage": "Read all nine chapters (5.XXVII to 6.II) in full, every group, RU against EN. Also ran a script over every RU and EN paragraph for mixed Latin/Cyrillic words, digits, doubled words, stray spaces and punctuation glitches; it found only legitimate repeats (had had, что что, in in), so no ru_fixes or en_fixes. One real misalignment found (5.XXIX groups 35-36). Differences are small mistranslations; Garnett is faithful overall, but I read at normal speed and may have missed tiny word-level softenings."
+}

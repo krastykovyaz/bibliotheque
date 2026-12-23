@@ -1,0 +1,206 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.2.XIV",
+   "replace_groups_from_index": 10,
+   "replace_groups_to_index": 11,
+   "new_groups": [
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      13
+     ]
+    }
+   ],
+   "why": "EN[13] 'NAPOLEON' is the signature of the letter and belongs with RU[11] ('Napoléon' plus the bracketed Russian rendering of the whole letter); machine left RU[11] without English."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.2.X",
+   "ru_par": 18,
+   "en_par": 19,
+   "kind": "addition",
+   "ru": "не чувствую никакой особенной радости...",
+   "en": "do not feel any need in token of my joy to give my Franz a thaler, or let him go with his Liebchen to the Prater... True, we have no Prater here...",
+   "note": "Maude has a longer joke about Franz, the thaler and the Prater that the 1937 Russian text lacks."
+  },
+  {
+   "chapter": "1.2.XI",
+   "ru_par": 13,
+   "en_par": 13,
+   "kind": "other",
+   "ru": "notre dépêche du 28 novembre",
+   "en": "our dispatch of November 18",
+   "note": "Date differs (28 vs 18) in the quoted French/English; Maude's reading, not a clear error in her text."
+  },
+  {
+   "chapter": "1.2.XIV",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "Кутузову надо было итти еще целые сутки ... удерживать в продолжение суток",
+   "en": "had still to march for some days ... detain for days",
+   "note": "Russian says a whole day (сутки); English says days."
+  },
+  {
+   "chapter": "1.2.XIV",
+   "ru_par": 7,
+   "en_par": "7-9",
+   "kind": "reordering",
+   "ru": "Au prince Murat. Schoenbrunn, 25 brumaire en 1805 à huit heures du matin.",
+   "en": "Schönbrunn, 25th Brumaire, 1805, / at eight o'clock in the morning / To PRINCE MURAT,",
+   "note": "Letter heading split into three paragraphs and the addressee moved after the date; content the same."
+  },
+  {
+   "chapter": "1.2.XIV",
+   "ru_par": 11,
+   "en_par": 13,
+   "kind": "other",
+   "ru": "[Принцу Мюрату. Шенбрюнн ... Наполеон.]",
+   "en": "NAPOLEON",
+   "note": "The bracketed Russian is the printed translation of the whole French letter; Maude translates the letter once in EN[10]-EN[12], so the bracket has no separate English counterpart (not an omission)."
+  },
+  {
+   "chapter": "1.2.XII",
+   "ru_par": 36,
+   "en_par": 36,
+   "kind": "other",
+   "ru": "Известие это было горестно и вместе с тем приятно князю Андрею.",
+   "en": "This news grieved him and yet he was pleased.",
+   "note": "This sentence opens RU[37] but Maude has it at the end of her preceding paragraph (EN[36]); paragraph boundary differs, not fixable by indexes."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.2.X",
+   "old": "victoire n est pas",
+   "new": "victoire n’est pas",
+   "why": "Missing apostrophe in French."
+  },
+  {
+   "chapter": "1.2.XI",
+   "old": "Курагиньм",
+   "new": "Курагиным",
+   "why": "Typo: soft sign instead of ы."
+  },
+  {
+   "chapter": "1.2.XI",
+   "old": "Билибин, y которого",
+   "new": "Билибин, у которого",
+   "why": "Latin y instead of Cyrillic у."
+  },
+  {
+   "chapter": "1.2.XII",
+   "old": "Ils Pont passé",
+   "new": "Ils l’ont passé",
+   "why": "Typo: 'Pont' for 'l’ont' (English: they have crossed it)."
+  },
+  {
+   "chapter": "1.2.XIV",
+   "old": "из Кремса в Ольмюд",
+   "new": "из Кремса в Ольмюц",
+   "why": "Typo: Ольмюд for Ольмюц (Olmütz)."
+  },
+  {
+   "chapter": "1.2.XIV",
+   "old": "la ditè convention",
+   "new": "la dite convention",
+   "why": "Stray accent in French."
+  },
+  {
+   "chapter": "1.2.XIV",
+   "old": "aide-decamp de l’Empereur",
+   "new": "aide-de-camp de l’Empereur",
+   "why": "Missing hyphen."
+  },
+  {
+   "chapter": "1.2.XIV",
+   "old": "не что? иное",
+   "new": "не что иное",
+   "why": "Stray question mark."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.2.XII",
+   "old": "[(2) That their fire",
+   "new": "[That their fire",
+   "why": "Stray footnote marker '(2)' left in the text."
+  },
+  {
+   "chapter": "1.2.XII",
+   "old": "enemy.](2) In spite",
+   "new": "enemy.] In spite",
+   "why": "Stray footnote marker '(2)' left in the text."
+  },
+  {
+   "chapter": "1.2.XII",
+   "old": "[The marshalls.]",
+   "new": "[The marshals.]",
+   "why": "Typo in footnote (marshalls)."
+  },
+  {
+   "chapter": "1.2.XIII",
+   "old": "where he was told who the commander",
+   "new": "where he was told the commander",
+   "why": "Stray word 'who' makes the sentence ungrammatical; Russian 'как ему сказали, находился главнокомандующий'."
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "1.2.XII",
+   "ru_par": 39,
+   "decision": "ws",
+   "note": "WS puts the printed translation after the French sentence 'qu’il n’y voit que du feu...' where it belongs; AZ misplaces that bracket before 'Наконец' (after the first tête de pont) and leaves the French sentence untranslated, and uses plain quotes and 'чтò'. Other wording identical. Keep WS."
+  }
+ ],
+ "captions": {
+  "1.2.X": {
+   "en": "Andrew and Bilíbin in Brünn",
+   "ru": "Князь Андрей у Билибина в Брюнне"
+  },
+  "1.2.XI": {
+   "en": "Bilíbin's diplomatic circle",
+   "ru": "Кружок дипломатов у Билибина"
+  },
+  "1.2.XII": {
+   "en": "Audience with the Emperor Francis",
+   "ru": "Аудиенция у императора Франца"
+  },
+  "1.2.XIII": {
+   "en": "Retreating army and Kutúzov",
+   "ru": "Отступающая армия и Кутузов"
+  },
+  "1.2.XIV": {
+   "en": "Murat's truce and Napoleon's letter",
+   "ru": "Перемирие Мюрата и письмо Наполеона"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "1.2.X",
+   "note": "EN[11] 'pour the Orthodox Russian army' mixes English into the French; looks like Maude's own rendering of the Russian-in-French phrase, left."
+  },
+  {
+   "chapter": "1.2.XII",
+   "note": "EN[54] 'reach your regiment' for 'до армии' (army): minor, left."
+  },
+  {
+   "chapter": "1.2.XIV",
+   "note": "RU[11] 'власти полномочия' looks odd but may be in the 1937 text; left."
+  }
+ ],
+ "source_notes": "Chapter 1.2.XII: the Russian source disagreement in RU[39] is only a bracket placement and quote style. Maude's footnote markers '(2)' survive in 1.2.XII. In 1.2.XIV the letter of Napoleon is French in Russian with a bracketed Russian translation of the whole letter in RU[11]; Maude gives English directly.",
+ "coverage": "All five chapters (1.2.X to 1.2.XIV) read completely, every group in both languages; word-level checks for mixed Cyrillic/Latin and doubled words were also run."
+}

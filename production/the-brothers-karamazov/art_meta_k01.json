@@ -1,0 +1,223 @@
+[
+ {
+  "name": "k01_town_and_house",
+  "part": "1.I",
+  "para": 1,
+  "alt": "The small provincial town on its river with the cathedral, and the Karamazov house behind a wooden fence in the late afternoon.",
+  "focus": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.28,
+    0.72
+   ],
+   [
+    0.75,
+    0.42
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "k01_lodge_kitchen",
+  "part": "1.III",
+  "para": 1,
+  "alt": "Old Grigory and Marfa in the lodge kitchen at night, a stove glowing, with two small boys at the table under a lamp.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.55,
+    0.6
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "Grigory raises the forgotten boys",
+   "caption_ru": "Григорий растит брошенных мальчиков"
+  }
+ },
+ {
+  "name": "k01_mothers_grave",
+  "part": "1.IV",
+  "para": 7,
+  "alt": "Young Alyosha stands bareheaded by his mother's grave among crosses and golden birches near the monastery wall.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.68,
+    0.9
+   ],
+   [
+    0.5,
+    0.85
+   ]
+  ],
+  "fx": "leaves",
+  "fig": {
+   "caption": "Alyosha at his mother's grave",
+   "caption_ru": "Алёша у могилы матери"
+  }
+ },
+ {
+  "name": "k01_elder_cell",
+  "part": "1.V",
+  "para": 4,
+  "alt": "In the elder's cell, Alyosha stands before the seated Zosima beside a window, with icons and a red lamp on the wall.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.55,
+    0.85
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "Alyosha and Elder Zosima",
+   "caption_ru": "Алёша и старец Зосима"
+  }
+ },
+ {
+  "name": "k01_monastery_arrival",
+  "part": "2.I",
+  "para": 1,
+  "alt": "Two carriages stand outside the monastery wall on a bright August day as Miusov, Fyodor Pavlovitch and Ivan walk toward the gate.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.55,
+    0.9
+   ],
+   [
+    0.5,
+    0.4
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "k01_gallery_women",
+  "part": "2.III",
+  "para": 1,
+  "alt": "Peasant women crowd below a wooden gallery in the hermitage wall while Zosima blesses them and a lady with her daughter waits above.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.25,
+    0.78
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "The elder blesses the people",
+   "caption_ru": "Старец благословляет народ"
+  }
+ },
+ {
+  "name": "k01_cell_gathering",
+  "part": "2.V",
+  "para": 1,
+  "alt": "The guests sit in the elder's cell around Zosima, Miusov, Ivan, Fyodor Pavlovitch and Father Paissy, in warm light from the window.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "The meeting in the cell",
+   "caption_ru": "Свидание в келье"
+  }
+ },
+ {
+  "name": "k01_dmitri_enters",
+  "part": "2.VI",
+  "para": 1,
+  "alt": "Dmitri Fyodorovitch strides in through the sunlit doorway of the elder's cell while the others turn to look.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "Dmitri enters the cell",
+   "caption_ru": "Дмитрий входит в келью"
+  }
+ },
+ {
+  "name": "k01_pine_wood_walk",
+  "part": "2.VII",
+  "para": 19,
+  "alt": "Alyosha and the seminarian Rakitin talk as they walk on a path through the pine wood of the hermitage at sunset.",
+  "focus": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.43,
+    0.85
+   ],
+   [
+    0.63,
+    0.85
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "Alyosha and Rakitin in the pines",
+   "caption_ru": "Алёша и Ракитин в сосняке"
+  }
+ }
+]

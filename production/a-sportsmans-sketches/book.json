@@ -1,0 +1,1403 @@
+{
+ "slug": "a-sportsmans-sketches",
+ "prefix": "A_Sportsmans_Sketches",
+ "lang": "en",
+ "title": "A Sportsman’s Sketches",
+ "author": "Ivan Turgenev",
+ "author_ru": "Иван Тургенев",
+ "year": 1852,
+ "title_original": "Записки охотника",
+ "publication_note": "the first sketches appeared in «Современник» (The Contemporary) from 1847; the first book edition, 21 stories, in 1852; three more stories were added in 1872–1874 and the Epilogue «Лес и степь» in 1880; 25 stories",
+ "source_note": "Russian text from ru.wikisource.org (the stories as printed in Turgenev’s collected works), checked word by word against az.lib.ru; the two sources differ in scan errors only, and the better reading was taken in each case (66 corrections of obvious scan errors). The author’s own footnotes and the editors’ translations of foreign phrases are left out. English translation by Constance Garnett (Project Gutenberg ebooks #8597 and #8744), complete: all 25 stories of the 1880 collection; her words are unchanged apart from 135 corrections of typographical slips, and her paragraphing was adapted to the Russian. Where she has no English for a Russian passage the page is left blank.",
+ "translated_from": "the Russian original, in Constance Garnett’s English translation (1895)",
+ "translation_credit": {
+  "translator": "Constance Garnett",
+  "year": 1895,
+  "gutenberg_ids": [
+   8597,
+   8744
+  ],
+  "edition": "A Sportsman’s Sketches, vols. 1 and 2 (Project Gutenberg ebooks #8597 and #8744; first printed London: Heinemann, 1895)",
+  "url": "https://www.gutenberg.org/ebooks/8597",
+  "status": "public domain (translator Constance Garnett, 1861–1946; her name is confirmed by the Project Gutenberg files and catalogue; the year 1895 is not stated in the files or in the catalogue and is given from general knowledge of her bibliography, not checked in this edition)"
+ },
+ "text_note": "Complete in Constance Garnett’s English (1895), aligned to the Russian original paragraph by paragraph. Where Garnett left out a passage the English page is blank; some names, numbers and words differ from the Russian.",
+ "toc_num_mm": 17,
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII",
+  "XXIV",
+  "XXV"
+ ],
+ "names": {
+  "I": "Hor and Kalinitch",
+  "II": "Yermolai and the Miller’s Wife",
+  "III": "Raspberry Spring",
+  "IV": "The District Doctor",
+  "V": "My Neighbour Radilov",
+  "VI": "The Peasant Proprietor Ovsyanikov",
+  "VII": "Lgov",
+  "VIII": "Byezhin Prairie",
+  "IX": "Kassyan of Fair Springs",
+  "X": "The Agent",
+  "XI": "The Counting-House",
+  "XII": "Biryuk",
+  "XIII": "Two Country Gentlemen",
+  "XIV": "Lebedyan",
+  "XV": "Tatyana Borissovna and Her Nephew",
+  "XVI": "Death",
+  "XVII": "The Singers",
+  "XVIII": "Piotr Petrovitch Karataev",
+  "XIX": "The Tryst",
+  "XX": "The Hamlet of the Shtchigri District",
+  "XXI": "Tchertop-hanov and Nedopyuskin",
+  "XXII": "The End of Tchertop-hanov",
+  "XXIII": "A Living Relic",
+  "XXIV": "The Rattling of Wheels",
+  "XXV": "Epilogue: The Forest and the Steppe"
+ },
+ "art": {
+  "I": "s01_khor_homestead",
+  "II": "s02_tyaga_dusk",
+  "III": "s03_august_heat",
+  "IV": "s04_inn_room",
+  "V": "s05_linden_garden",
+  "VI": "s06_ovsyannikov_chair",
+  "VII": "s07_lgov_village",
+  "VIII": "s08_july_day",
+  "IX": "s09_funeral_road",
+  "X": "s10_dining_hall",
+  "XI": "s11_pea_watchman",
+  "XII": "s12_storm_forest",
+  "XIII": "s13_two_landowners",
+  "XIV": "s14_horse_fair",
+  "XV": "s15_road_to_tatyana",
+  "XVI": "s16_riding_to_grouse",
+  "XVII": "s17_kolotovka",
+  "XVIII": "s18_post_station",
+  "XIX": "s19_birch_grove",
+  "XX": "s20_manor_dinner",
+  "XXI": "s21_chertopkhanov_enters",
+  "XXII": "s22_masha_leaves",
+  "XXIII": "s23_stubble_hunt",
+  "XXIV": "s24_hut_morning",
+  "XXV": "s25_forest_steppe"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 60,
+   "art": "s01_khor_kalinitch_song",
+   "caption": "Khor and Kalinitch sing",
+   "caption_ru": "Хорь и Калиныч поют"
+  },
+  {
+   "part": "II",
+   "after": 15,
+   "art": "s02_mill_night_fire",
+   "caption": "By the fire at the mill",
+   "caption_ru": "У костра возле мельницы"
+  },
+  {
+   "part": "III",
+   "after": 28,
+   "art": "s03_riverbank_fishers",
+   "caption": "Fishing in the August heat",
+   "caption_ru": "Рыбалка в августовский зной"
+  },
+  {
+   "part": "IV",
+   "after": 6,
+   "art": "s04_sickroom_night",
+   "caption": "A night at the sick girl's bed",
+   "caption_ru": "Ночь у постели больной"
+  },
+  {
+   "part": "V",
+   "after": 21,
+   "art": "s05_fyodor_dance",
+   "caption": "Fyodor Mikheich dances",
+   "caption_ru": "Пляска Федора Михеича"
+  },
+  {
+   "part": "VI",
+   "after": 48,
+   "art": "s06_mitya_tea",
+   "caption": "Mitya at the door",
+   "caption_ru": "Митя в дверях"
+  },
+  {
+   "part": "VI",
+   "after": 89,
+   "art": "s06_lezhen_frost",
+   "caption": "The Frenchman on the ice",
+   "caption_ru": "Француз на льду"
+  },
+  {
+   "part": "VII",
+   "after": 107,
+   "art": "s07_sunk_boat",
+   "caption": "The punt goes down",
+   "caption_ru": "Лодка тонет"
+  },
+  {
+   "part": "VIII",
+   "after": 11,
+   "art": "s08_boys_fire",
+   "caption": "The boys round the fire",
+   "caption_ru": "Мальчики у костра"
+  },
+  {
+   "part": "VIII",
+   "after": 156,
+   "art": "s08_bezhin_dawn",
+   "caption": "Dawn on the river",
+   "caption_ru": "Рассвет над рекой"
+  },
+  {
+   "part": "IX",
+   "after": 36,
+   "art": "s09_kasyan_yard",
+   "caption": "Kasyan asleep in the yard",
+   "caption_ru": "Касьян спит во дворе"
+  },
+  {
+   "part": "IX",
+   "after": 152,
+   "art": "s09_annushka_glade",
+   "caption": "Annushka with mushrooms",
+   "caption_ru": "Аннушка с грибами"
+  },
+  {
+   "part": "X",
+   "after": 49,
+   "art": "s10_antip_kneeling",
+   "caption": "Antip and his son kneel",
+   "caption_ru": "Антип с сыном на коленях"
+  },
+  {
+   "part": "XI",
+   "after": 111,
+   "art": "s11_bargaining",
+   "caption": "Bargaining in the office",
+   "caption_ru": "Торг в конторе"
+  },
+  {
+   "part": "XIII",
+   "after": 15,
+   "art": "s13_balcony_tea",
+   "caption": "Tea on the balcony",
+   "caption_ru": "Чай на балконе"
+  },
+  {
+   "part": "XIV",
+   "after": 64,
+   "art": "s14_dealer_yard",
+   "caption": "The dealer shows his horses",
+   "caption_ru": "Барышник показывает лошадей"
+  },
+  {
+   "part": "XV",
+   "after": 9,
+   "art": "s15_sketchbook",
+   "caption": "Andryusha's sketchbook",
+   "caption_ru": "Альбом Андрюши"
+  },
+  {
+   "part": "XVI",
+   "after": 23,
+   "art": "s16_maxim",
+   "caption": "Maxim by the felled ash",
+   "caption_ru": "Максим у срубленного ясеня"
+  },
+  {
+   "part": "XVII",
+   "after": 16,
+   "art": "s17_inn",
+   "caption": "The company at the Pritynny inn",
+   "caption_ru": "Общество в Притынном кабачке"
+  },
+  {
+   "part": "XVII",
+   "after": 69,
+   "art": "s17_yakov",
+   "caption": "Yakov sings",
+   "caption_ru": "Яков поёт"
+  },
+  {
+   "part": "XVIII",
+   "after": 68,
+   "art": "s18_sleigh",
+   "caption": "Matryona drives the sleigh",
+   "caption_ru": "Матрёна правит санками"
+  },
+  {
+   "part": "XIX",
+   "after": 21,
+   "art": "s19_akulina_victor",
+   "caption": "Akulina and Victor in the grove",
+   "caption_ru": "Акулина и Виктор в роще"
+  },
+  {
+   "part": "XX",
+   "after": 6,
+   "art": "s20_lupikhin",
+   "caption": "Lupikhin the wit",
+   "caption_ru": "Лупихин, остряк"
+  },
+  {
+   "part": "XX",
+   "after": 50,
+   "art": "s20_night_talk",
+   "caption": "The nightcap at midnight",
+   "caption_ru": "Колпак в полночь"
+  },
+  {
+   "part": "XX",
+   "after": 89,
+   "art": "s20_funeral",
+   "caption": "Sophia's funeral in spring",
+   "caption_ru": "Похороны Софьи весной"
+  },
+  {
+   "part": "XXI",
+   "after": 19,
+   "art": "s21_hare_hunt",
+   "caption": "The hare in the oats",
+   "caption_ru": "Заяц в овсах"
+  },
+  {
+   "part": "XXI",
+   "after": 77,
+   "art": "s21_venzor_lesson",
+   "caption": "Venzor and the bread",
+   "caption_ru": "Вензор и корка хлеба"
+  },
+  {
+   "part": "XXII",
+   "after": 96,
+   "art": "s22_malek_adel_yard",
+   "caption": "Malek-Adel in the yard",
+   "caption_ru": "Малек-Адель во дворе"
+  },
+  {
+   "part": "XXII",
+   "after": 143,
+   "art": "s22_empty_stable",
+   "caption": "The empty stable",
+   "caption_ru": "Пустая конюшня"
+  },
+  {
+   "part": "XXII",
+   "after": 257,
+   "art": "s22_ravine",
+   "caption": "At the ravine",
+   "caption_ru": "У оврага"
+  },
+  {
+   "part": "XXII",
+   "after": 282,
+   "art": "s22_deathbed",
+   "caption": "The last days",
+   "caption_ru": "Последние дни"
+  },
+  {
+   "part": "XXIII",
+   "after": 14,
+   "art": "s23_lukerya",
+   "caption": "Lukerya in her shed",
+   "caption_ru": "Лукерья в сарайчике"
+  },
+  {
+   "part": "XXIV",
+   "after": 55,
+   "art": "s24_ford",
+   "caption": "In the river at night",
+   "caption_ru": "Ночью посреди реки"
+  }
+ ],
+ "art_alt": {
+  "s01_khor_homestead": "Two hunters and a dog cross a sunny forest clearing toward Khor's lone homestead of log huts joined by fences, a young man smiling at the porch.",
+  "s01_khor_kalinitch_song": "In the lamplit hut Kalinitch plays the balalaika and sings while Khor, cheek on his hand and eyes shut, joins in sadly; Fedya laughs at the door.",
+  "s02_tyaga_dusk": "At sunset on the edge of a birch grove the sportsman and Yermolai stand with guns ready, a woodcock flying across the glowing sky.",
+  "s02_mill_night_fire": "Night at the mill pond: Yermolai tosses fir twigs on the fire while the miller's wife sits on a tub; the sportsman sleeps on the hay in the shed.",
+  "s03_august_heat": "A burning August noon: the sportsman rests in the bush shade with his gun leaning near, his dog lying with its tongue out, the oat fields shimmering.",
+  "s03_riverbank_fishers": "In the shade of a bush on a sultry day old Tuman and thin Stepushka fish beside the sportsman; across the river a yellow oat field, a horse knee-deep, and Vlas far off.",
+  "s04_inn_room": "Autumn evening in a town inn: the feverish sportsman sits in bed under a red blanket; the thin little district doctor takes snuff by a candle and tea.",
+  "s04_sickroom_night": "By night in a dim room the doctor sits by the bed where the sick girl lies, taking her wrist; her mother stands in the shadows near a candle and the icon lamp.",
+  "s05_linden_garden": "An old overgrown garden of golden lindens in autumn, a half-ruined outbuilding and a manor roof among them; the sportsman, Yermolai and the dog; a woodcock rises.",
+  "s05_fyodor_dance": "In Radilov's lamplit drawing room old Fyodor Mikheich dances with his fiddle held at the chest; Radilov sits watching and the frail old mother nods on the sofa.",
+  "s06_ovsyannikov_chair": "Old Ovsyannikov in a blue coat and lilac scarf sits in a big leather armchair with a church book on his knee and a grey cat on his shoulder.",
+  "s06_mitya_tea": "Evening tea round the samovar; the tall curly young nephew Mitya stands shyly in the lit doorway while old Ovsyannikov and his wife look on.",
+  "s06_lezhen_frost": "On a frozen pond at winter sunset peasants hold a half-frozen French drummer at the ice hole while a landowner's sleigh waits behind.",
+  "s07_lgov_village": "The big steppe village of Lgov with its old one-domed stone church and two mills on a marshy river; the sportsman, Yermolai and the dogs on the road.",
+  "s07_sunk_boat": "At sunset on the reedy pond the leaky punt has sunk; the hunters and old Suchok stand chest-deep in the water among the lily pads.",
+  "s08_july_day": "A fine July evening in the Tula country: soft clouds streaked with lilac, hayfields and a woodland edge, the hunter walking home with his dog.",
+  "s08_boys_fire": "Night on Bezhin Meadow: five peasant boys round a crackling fire with the pot of potatoes, two hounds, horses grazing in the dark and the narrator lying aside.",
+  "s08_bezhin_dawn": "Dawn over the smoking river: the boys sleep round the dying embers, the horse herd stands in mist, and the hunter walks away with his dog.",
+  "s09_funeral_road": "On a hot dusty road a burial procession passes the sportsman's cart with its broken axle: priest, bareheaded bearers and two women.",
+  "s09_kasyan_yard": "In a sunny yard of the hamlet Kasyan the dwarf sleeps face down under a coat; a thin horse stands in a lean-to and starlings sit in their box.",
+  "s09_annushka_glade": "In a sunny forest clearing among felled aspens, little Annushka in a blue sarafan shows her basket of mushrooms to old Kasyan.",
+  "s10_dining_hall": "In a bright dining room the landowner and the hunter breakfast at a table; a pale valet stands waiting, a heavy steward waits at the door.",
+  "s10_antip_kneeling": "Two peasants kneel in the mud before the barn; the landowner, the stout grey bailiff and the hunter stand over them.",
+  "s11_pea_watchman": "In autumn rain, a hunter with a dog bends over a very old, deaf watchman sitting in a pea field with his bread.",
+  "s11_bargaining": "Through a crack in the partition: a thin merchant in a long coat bargains across a desk with the fat head clerk, who holds an abacus.",
+  "s12_storm_forest": "Night storm in a dark forest; in a flash of lightning a tall forester with a gun stands on the road before a hunter huddled in his droshky.",
+  "s13_two_landowners": "On a summer lawn before a manor stand the tall stooped general with his ribbon and cane and the small, round, bald old landowner.",
+  "s13_balcony_tea": "At sunset on a balcony over an orchard, the round old landowner points angrily at hens and a scolded girl below, while the hunter has tea.",
+  "s14_horse_fair": "The great horse fair at Lebedyan: rows of carts, horses of every kind, stalls and crowds in the dust before a church with a green dome.",
+  "s14_dealer_yard": "In the dealer's sandy yard a boy leads out a black stallion; the bearded dealer and the hunter watch, white lap dogs and a goat nearby.",
+  "s15_road_to_tatyana": "A May road between green rye and birches; a tarantass with two horses drives toward a small manor with apple trees behind a pond.",
+  "s15_sketchbook": "At tea in a sunny room a plump gentleman in a white wig looks through a boy's sketchbook; the old aunt sits by the samovar.",
+  "s16_riding_to_grouse": "On a bright July morning two riders and two running dogs follow a track through rye toward a wood, going after black grouse.",
+  "s16_maxim": "In a forest clearing the contractor Maxim lies on the ground by a felled ash; peasants stand round with caps in hand, the squire and the narrator beside them.",
+  "s17_kolotovka": "The scorched village of Kolotovka under a white July sun, split by a great ravine; a lone inn with a blue board stands at its head.",
+  "s17_inn": "In the dim village inn the innkeeper stands behind the counter among the gathered men; young Yakov in a blue coat waits for the singing contest.",
+  "s17_yakov": "Pale Yakov, hand at his throat, sings in the light while the whole inn stands still and listens; the contractor leans on the wall.",
+  "s18_post_station": "A gloomy autumn post-house waiting room with rain at the window; the narrator waits at the table while the old superintendent mutters by the door.",
+  "s18_sleigh": "On a frosty clear winter evening a young woman in a red coat drives a sleigh with one horse over snow toward a distant village.",
+  "s19_birch_grove": "A September birch grove after rain, sun and cloud passing over white trunks and gold leaves; a hunter sits small among purple ferns with his dog.",
+  "s19_akulina_victor": "In the birch grove a peasant girl in a red kerchief offers cornflowers to a languid valet lying on the grass in a bronze coat and velvet cap.",
+  "s20_manor_dinner": "Evening arrival at a rich landowner's columned manor; carriages in the drive and guests in frock coats and uniforms climbing to the portico.",
+  "s20_lupikhin": "In a drawing room a small sharp-tongued man with a tuft of hair jests at a stout one-eyed landowner who shakes with laughter; card players behind.",
+  "s20_night_talk": "Night in a small green room with two beds: a man in a nightcap sits up and talks, his tall cap throwing a long shadow up the wall, while the narrator lies listening.",
+  "s20_funeral": "A spring funeral in a small old church: coffin under a faded lilac pall before the dark icons, candles, an old priest, and open windows with young birch leaves.",
+  "s21_chertopkhanov_enters": "On a hot day in a thicket a mounted little man in a Persian cap on a gaunt red horse with two borzois bursts upon the hunters and their cart.",
+  "s21_hare_hunt": "In the oat field Chertop-hanov, afoot among his hounds, raises his trophy and roars with triumph while his meek friend rides up on a small nag.",
+  "s21_venzor_lesson": "In a bare whitewashed room a landowner in a greasy robe and red skullcap holds a poodle's muzzle with a bread crust balanced on its nose.",
+  "s22_masha_leaves": "At sunset on a country road by a birch grove, Masha stands with crossed arms before the pursuing Chertop-hanov, her bundle on the ground.",
+  "s22_malek_adel_yard": "In the manor yard Chertop-hanov strokes the neck of the grey stallion Malek-Adel, while the small dark-clad horse dealer Leiba looks on.",
+  "s22_empty_stable": "Night: Chertop-hanov in his shirt runs with a lantern to the open stable door, where the stall is empty; a boy hurries behind him.",
+  "s22_ravine": "At dusk by the edge of an oak wood and a dark ravine, a grey horse waits on the road and a small figure stands apart on the slope.",
+  "s22_deathbed": "In a dim back room Chertop-hanov lies on a bare bed under a horse blanket, the whip in his hand, while the constable and the servant boy stand by.",
+  "s23_stubble_hunt": "On a hot day the Sportsman and Yermolai rest by a haystack in a golden stubble field, the dog panting beside them.",
+  "s23_lukerya": "In a dim wattle shed Lukerya lies frail and calm on a board bed beside a jar of flowers; the Sportsman bends toward her, light from the door.",
+  "s24_hut_morning": "In the village hut the Sportsman sits up on his cot as Yermolai reports at the door that the shot is gone; an empty pouch lies on the table.",
+  "s24_ford": "By moonlight a tarantass and its shaggy horse stand deep in the river at the lost ford, mist on the water and the driver silent on the box.",
+  "s25_forest_steppe": "A sunlit landscape: a wood of birch and oak on the left opens onto the wide strip-fields of the steppe; a tiny hunter with a dog walks the path."
+ },
+ "art_desc": {
+  "s01_khor_homestead": "Two hunters and a dog cross a sunny forest clearing toward Khor's lone homestead of log huts joined by fences, a young man smiling at the porch.",
+  "s01_khor_kalinitch_song": "In the lamplit hut Kalinitch plays the balalaika and sings while Khor, cheek on his hand and eyes shut, joins in sadly; Fedya laughs at the door.",
+  "s02_tyaga_dusk": "At sunset on the edge of a birch grove the sportsman and Yermolai stand with guns ready, a woodcock flying across the glowing sky.",
+  "s02_mill_night_fire": "Night at the mill pond: Yermolai tosses fir twigs on the fire while the miller's wife sits on a tub; the sportsman sleeps on the hay in the shed.",
+  "s03_august_heat": "A burning August noon: the sportsman rests in the bush shade with his gun leaning near, his dog lying with its tongue out, the oat fields shimmering.",
+  "s03_riverbank_fishers": "In the shade of a bush on a sultry day old Tuman and thin Stepushka fish beside the sportsman; across the river a yellow oat field, a horse knee-deep, and Vlas far off.",
+  "s04_inn_room": "Autumn evening in a town inn: the feverish sportsman sits in bed under a red blanket; the thin little district doctor takes snuff by a candle and tea.",
+  "s04_sickroom_night": "By night in a dim room the doctor sits by the bed where the sick girl lies, taking her wrist; her mother stands in the shadows near a candle and the icon lamp.",
+  "s05_linden_garden": "An old overgrown garden of golden lindens in autumn, a half-ruined outbuilding and a manor roof among them; the sportsman, Yermolai and the dog; a woodcock rises.",
+  "s05_fyodor_dance": "In Radilov's lamplit drawing room old Fyodor Mikheich dances with his fiddle held at the chest; Radilov sits watching and the frail old mother nods on the sofa.",
+  "s06_ovsyannikov_chair": "Old Ovsyannikov in a blue coat and lilac scarf sits in a big leather armchair with a church book on his knee and a grey cat on his shoulder.",
+  "s06_mitya_tea": "Evening tea round the samovar; the tall curly young nephew Mitya stands shyly in the lit doorway while old Ovsyannikov and his wife look on.",
+  "s06_lezhen_frost": "On a frozen pond at winter sunset peasants hold a half-frozen French drummer at the ice hole while a landowner's sleigh waits behind.",
+  "s07_lgov_village": "The big steppe village of Lgov with its old one-domed stone church and two mills on a marshy river; the sportsman, Yermolai and the dogs on the road.",
+  "s07_sunk_boat": "At sunset on the reedy pond the leaky punt has sunk; the hunters and old Suchok stand chest-deep in the water among the lily pads.",
+  "s08_july_day": "A fine July evening in the Tula country: soft clouds streaked with lilac, hayfields and a woodland edge, the hunter walking home with his dog.",
+  "s08_boys_fire": "Night on Bezhin Meadow: five peasant boys round a crackling fire with the pot of potatoes, two hounds, horses grazing in the dark and the narrator lying aside.",
+  "s08_bezhin_dawn": "Dawn over the smoking river: the boys sleep round the dying embers, the horse herd stands in mist, and the hunter walks away with his dog.",
+  "s09_funeral_road": "On a hot dusty road a burial procession passes the sportsman's cart with its broken axle: priest, bareheaded bearers and two women.",
+  "s09_kasyan_yard": "In a sunny yard of the hamlet Kasyan the dwarf sleeps face down under a coat; a thin horse stands in a lean-to and starlings sit in their box.",
+  "s09_annushka_glade": "In a sunny forest clearing among felled aspens, little Annushka in a blue sarafan shows her basket of mushrooms to old Kasyan.",
+  "s10_dining_hall": "In a bright dining room the landowner and the hunter breakfast at a table; a pale valet stands waiting, a heavy steward waits at the door.",
+  "s10_antip_kneeling": "Two peasants kneel in the mud before the barn; the landowner, the stout grey bailiff and the hunter stand over them.",
+  "s11_pea_watchman": "In autumn rain, a hunter with a dog bends over a very old, deaf watchman sitting in a pea field with his bread.",
+  "s11_bargaining": "Through a crack in the partition: a thin merchant in a long coat bargains across a desk with the fat head clerk, who holds an abacus.",
+  "s12_storm_forest": "Night storm in a dark forest; in a flash of lightning a tall forester with a gun stands on the road before a hunter huddled in his droshky.",
+  "s13_two_landowners": "On a summer lawn before a manor stand the tall stooped general with his ribbon and cane and the small, round, bald old landowner.",
+  "s13_balcony_tea": "At sunset on a balcony over an orchard, the round old landowner points angrily at hens and a scolded girl below, while the hunter has tea.",
+  "s14_horse_fair": "The great horse fair at Lebedyan: rows of carts, horses of every kind, stalls and crowds in the dust before a church with a green dome.",
+  "s14_dealer_yard": "In the dealer's sandy yard a boy leads out a black stallion; the bearded dealer and the hunter watch, white lap dogs and a goat nearby.",
+  "s15_road_to_tatyana": "A May road between green rye and birches; a tarantass with two horses drives toward a small manor with apple trees behind a pond.",
+  "s15_sketchbook": "At tea in a sunny room a plump gentleman in a white wig looks through a boy's sketchbook; the old aunt sits by the samovar.",
+  "s16_riding_to_grouse": "On a bright July morning two riders and two running dogs follow a track through rye toward a wood, going after black grouse.",
+  "s16_maxim": "In a forest clearing the contractor Maxim lies on the ground by a felled ash; peasants stand round with caps in hand, the squire and the narrator beside them.",
+  "s17_kolotovka": "The scorched village of Kolotovka under a white July sun, split by a great ravine; a lone inn with a blue board stands at its head.",
+  "s17_inn": "In the dim village inn the innkeeper stands behind the counter among the gathered men; young Yakov in a blue coat waits for the singing contest.",
+  "s17_yakov": "Pale Yakov, hand at his throat, sings in the light while the whole inn stands still and listens; the contractor leans on the wall.",
+  "s18_post_station": "A gloomy autumn post-house waiting room with rain at the window; the narrator waits at the table while the old superintendent mutters by the door.",
+  "s18_sleigh": "On a frosty clear winter evening a young woman in a red coat drives a sleigh with one horse over snow toward a distant village.",
+  "s19_birch_grove": "A September birch grove after rain, sun and cloud passing over white trunks and gold leaves; a hunter sits small among purple ferns with his dog.",
+  "s19_akulina_victor": "In the birch grove a peasant girl in a red kerchief offers cornflowers to a languid valet lying on the grass in a bronze coat and velvet cap.",
+  "s20_manor_dinner": "Evening arrival at a rich landowner's columned manor; carriages in the drive and guests in frock coats and uniforms climbing to the portico.",
+  "s20_lupikhin": "In a drawing room a small sharp-tongued man with a tuft of hair jests at a stout one-eyed landowner who shakes with laughter; card players behind.",
+  "s20_night_talk": "Night in a small green room with two beds: a man in a nightcap sits up and talks, his tall cap throwing a long shadow up the wall, while the narrator lies listening.",
+  "s20_funeral": "A spring funeral in a small old church: coffin under a faded lilac pall before the dark icons, candles, an old priest, and open windows with young birch leaves.",
+  "s21_chertopkhanov_enters": "On a hot day in a thicket a mounted little man in a Persian cap on a gaunt red horse with two borzois bursts upon the hunters and their cart.",
+  "s21_hare_hunt": "In the oat field Chertop-hanov, afoot among his hounds, raises his trophy and roars with triumph while his meek friend rides up on a small nag.",
+  "s21_venzor_lesson": "In a bare whitewashed room a landowner in a greasy robe and red skullcap holds a poodle's muzzle with a bread crust balanced on its nose.",
+  "s22_masha_leaves": "At sunset on a country road by a birch grove, Masha stands with crossed arms before the pursuing Chertop-hanov, her bundle on the ground.",
+  "s22_malek_adel_yard": "In the manor yard Chertop-hanov strokes the neck of the grey stallion Malek-Adel, while the small dark-clad horse dealer Leiba looks on.",
+  "s22_empty_stable": "Night: Chertop-hanov in his shirt runs with a lantern to the open stable door, where the stall is empty; a boy hurries behind him.",
+  "s22_ravine": "At dusk by the edge of an oak wood and a dark ravine, a grey horse waits on the road and a small figure stands apart on the slope.",
+  "s22_deathbed": "In a dim back room Chertop-hanov lies on a bare bed under a horse blanket, the whip in his hand, while the constable and the servant boy stand by.",
+  "s23_stubble_hunt": "On a hot day the Sportsman and Yermolai rest by a haystack in a golden stubble field, the dog panting beside them.",
+  "s23_lukerya": "In a dim wattle shed Lukerya lies frail and calm on a board bed beside a jar of flowers; the Sportsman bends toward her, light from the door.",
+  "s24_hut_morning": "In the village hut the Sportsman sits up on his cot as Yermolai reports at the door that the shot is gone; an empty pouch lies on the table.",
+  "s24_ford": "By moonlight a tarantass and its shaggy horse stand deep in the river at the lost ford, mist on the water and the driver silent on the box.",
+  "s25_forest_steppe": "A sunlit landscape: a wood of birch and oak on the left opens onto the wide strip-fields of the steppe; a tiny hunter with a dog walks the path."
+ },
+ "focus": {
+  "s01_khor_homestead": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.85
+   ],
+   [
+    0.62,
+    0.7
+   ]
+  ],
+  "s01_khor_kalinitch_song": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.62
+   ],
+   [
+    0.7,
+    0.6
+   ]
+  ],
+  "s02_tyaga_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.75
+   ],
+   [
+    0.55,
+    0.35
+   ]
+  ],
+  "s02_mill_night_fire": [
+   [
+    0.4,
+    0.8
+   ],
+   [
+    0.25,
+    0.85
+   ],
+   [
+    0.7,
+    0.4
+   ]
+  ],
+  "s03_august_heat": [
+   [
+    0.55,
+    0.65
+   ],
+   [
+    0.6,
+    0.85
+   ],
+   [
+    0.3,
+    0.45
+   ]
+  ],
+  "s03_riverbank_fishers": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.3,
+    0.8
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "s04_inn_room": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "s04_sickroom_night": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.88,
+    0.7
+   ]
+  ],
+  "s05_linden_garden": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.6,
+    0.85
+   ],
+   [
+    0.42,
+    0.78
+   ]
+  ],
+  "s05_fyodor_dance": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.58,
+    0.7
+   ],
+   [
+    0.82,
+    0.7
+   ]
+  ],
+  "s06_ovsyannikov_chair": [
+   [
+    0.45,
+    0.58
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.62,
+    0.8
+   ]
+  ],
+  "s06_mitya_tea": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.85,
+    0.5
+   ],
+   [
+    0.22,
+    0.65
+   ]
+  ],
+  "s06_lezhen_frost": [
+   [
+    0.57,
+    0.82
+   ],
+   [
+    0.2,
+    0.82
+   ],
+   [
+    0.74,
+    0.45
+   ]
+  ],
+  "s07_lgov_village": [
+   [
+    0.46,
+    0.62
+   ],
+   [
+    0.4,
+    0.95
+   ],
+   [
+    0.82,
+    0.82
+   ]
+  ],
+  "s07_sunk_boat": [
+   [
+    0.5,
+    0.86
+   ],
+   [
+    0.28,
+    0.3
+   ],
+   [
+    0.85,
+    0.78
+   ]
+  ],
+  "s08_july_day": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.55,
+    0.3
+   ],
+   [
+    0.2,
+    0.8
+   ]
+  ],
+  "s08_boys_fire": [
+   [
+    0.5,
+    0.8
+   ],
+   [
+    0.62,
+    0.8
+   ],
+   [
+    0.3,
+    0.82
+   ]
+  ],
+  "s08_bezhin_dawn": [
+   [
+    0.62,
+    0.75
+   ],
+   [
+    0.28,
+    0.9
+   ],
+   [
+    0.8,
+    0.42
+   ]
+  ],
+  "s09_funeral_road": [
+   [
+    0.7,
+    0.8
+   ],
+   [
+    0.18,
+    0.9
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "s09_kasyan_yard": [
+   [
+    0.33,
+    0.86
+   ],
+   [
+    0.82,
+    0.72
+   ],
+   [
+    0.65,
+    0.4
+   ]
+  ],
+  "s09_annushka_glade": [
+   [
+    0.55,
+    0.92
+   ],
+   [
+    0.62,
+    0.92
+   ],
+   [
+    0.2,
+    0.88
+   ]
+  ],
+  "s10_dining_hall": [
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.33,
+    0.62
+   ],
+   [
+    0.15,
+    0.62
+   ]
+  ],
+  "s10_antip_kneeling": [
+   [
+    0.35,
+    0.88
+   ],
+   [
+    0.62,
+    0.85
+   ],
+   [
+    0.74,
+    0.65
+   ]
+  ],
+  "s11_pea_watchman": [
+   [
+    0.57,
+    0.88
+   ],
+   [
+    0.35,
+    0.88
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "s11_bargaining": [
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.6,
+    0.62
+   ],
+   [
+    0.8,
+    0.25
+   ]
+  ],
+  "s12_storm_forest": [
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.64,
+    0.15
+   ],
+   [
+    0.25,
+    0.85
+   ]
+  ],
+  "s13_two_landowners": [
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.62,
+    0.78
+   ],
+   [
+    0.68,
+    0.4
+   ]
+  ],
+  "s13_balcony_tea": [
+   [
+    0.45,
+    0.8
+   ],
+   [
+    0.8,
+    0.78
+   ],
+   [
+    0.18,
+    0.45
+   ]
+  ],
+  "s14_horse_fair": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.48,
+    0.4
+   ],
+   [
+    0.2,
+    0.78
+   ]
+  ],
+  "s14_dealer_yard": [
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.82,
+    0.5
+   ]
+  ],
+  "s15_road_to_tatyana": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.8,
+    0.55
+   ],
+   [
+    0.3,
+    0.3
+   ]
+  ],
+  "s15_sketchbook": [
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.28,
+    0.52
+   ],
+   [
+    0.62,
+    0.5
+   ]
+  ],
+  "s16_riding_to_grouse": [
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.7,
+    0.5
+   ]
+  ],
+  "s16_maxim": [
+   [
+    0.55,
+    0.82
+   ],
+   [
+    0.3,
+    0.82
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "s17_kolotovka": [
+   [
+    0.55,
+    0.72
+   ],
+   [
+    0.45,
+    0.7
+   ],
+   [
+    0.7,
+    0.45
+   ]
+  ],
+  "s17_inn": [
+   [
+    0.2,
+    0.78
+   ],
+   [
+    0.55,
+    0.45
+   ],
+   [
+    0.8,
+    0.8
+   ]
+  ],
+  "s17_yakov": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.45,
+    0.4
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "s18_post_station": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.65,
+    0.35
+   ],
+   [
+    0.15,
+    0.5
+   ]
+  ],
+  "s18_sleigh": [
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.2,
+    0.35
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "s19_birch_grove": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.55,
+    0.3
+   ]
+  ],
+  "s19_akulina_victor": [
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.72,
+    0.7
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "s20_manor_dinner": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.2,
+    0.85
+   ],
+   [
+    0.78,
+    0.85
+   ]
+  ],
+  "s20_lupikhin": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.2,
+    0.55
+   ]
+  ],
+  "s20_night_talk": [
+   [
+    0.76,
+    0.6
+   ],
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "s20_funeral": [
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "s21_chertopkhanov_enters": [
+   [
+    0.74,
+    0.8
+   ],
+   [
+    0.5,
+    0.85
+   ],
+   [
+    0.22,
+    0.85
+   ]
+  ],
+  "s21_hare_hunt": [
+   [
+    0.52,
+    0.8
+   ],
+   [
+    0.17,
+    0.65
+   ],
+   [
+    0.85,
+    0.8
+   ]
+  ],
+  "s21_venzor_lesson": [
+   [
+    0.58,
+    0.78
+   ],
+   [
+    0.35,
+    0.8
+   ],
+   [
+    0.15,
+    0.4
+   ]
+  ],
+  "s22_masha_leaves": [
+   [
+    0.5,
+    0.82
+   ],
+   [
+    0.78,
+    0.5
+   ],
+   [
+    0.3,
+    0.5
+   ]
+  ],
+  "s22_malek_adel_yard": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.4,
+    0.75
+   ],
+   [
+    0.55,
+    0.55
+   ]
+  ],
+  "s22_empty_stable": [
+   [
+    0.45,
+    0.8
+   ],
+   [
+    0.58,
+    0.58
+   ],
+   [
+    0.75,
+    0.5
+   ]
+  ],
+  "s22_ravine": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.27,
+    0.74
+   ],
+   [
+    0.15,
+    0.5
+   ]
+  ],
+  "s22_deathbed": [
+   [
+    0.35,
+    0.62
+   ],
+   [
+    0.75,
+    0.78
+   ],
+   [
+    0.78,
+    0.35
+   ]
+  ],
+  "s23_stubble_hunt": [
+   [
+    0.52,
+    0.78
+   ],
+   [
+    0.35,
+    0.78
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "s23_lukerya": [
+   [
+    0.3,
+    0.64
+   ],
+   [
+    0.45,
+    0.8
+   ],
+   [
+    0.85,
+    0.4
+   ]
+  ],
+  "s24_hut_morning": [
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.9,
+    0.78
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "s24_ford": [
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.75,
+    0.7
+   ],
+   [
+    0.74,
+    0.25
+   ]
+  ],
+  "s25_forest_steppe": [
+   [
+    0.62,
+    0.82
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.8,
+    0.5
+   ]
+  ]
+ },
+ "fx": {
+  "s01_khor_kalinitch_song": "flicker",
+  "s02_mill_night_fire": "flicker",
+  "s04_inn_room": "flicker",
+  "s04_sickroom_night": "flicker",
+  "s05_linden_garden": "leaves",
+  "s05_fyodor_dance": "flicker",
+  "s06_lezhen_frost": "snow",
+  "s08_boys_fire": "flicker",
+  "s11_pea_watchman": "rain",
+  "s12_storm_forest": "rain",
+  "s19_birch_grove": "leaves",
+  "s19_akulina_victor": "leaves",
+  "s20_lupikhin": "flicker",
+  "s20_night_talk": "flicker",
+  "s20_funeral": "flicker"
+ },
+ "glossary": [
+  [
+   "verst, sazhen, arshin, vershok",
+   "Russian measures: a verst is about 1.07 km (two thirds of a mile), a sazhen 2.13 m (7 ft), an arshin 71 cm (28 in), a vershok 4.4 cm (1.75 in). Garnett often turns versts into miles; the numbers were not changed."
+  ],
+  [
+   "desyatina, pood, vedro",
+   "a desyatina is about 1.1 hectares (2.7 acres), a pood about 16 kg (36 lb), a vedro a bucket of about 12 litres."
+  ],
+  [
+   "serf, barshchina, obrok",
+   "a serf (krepostnoi) belonged to a landowner; he worked for the master (barshchina, labour service) or paid him a yearly rent (obrok, quit-rent). Serfdom was abolished in 1861."
+  ],
+  [
+   "barin, barynya",
+   "master and mistress, the landowner and his wife, as the peasants address them."
+  ],
+  [
+   "starosta, burmister, steward (agent)",
+   "the village elder; the burmister is the steward of a large estate (in Garnett, “the agent”)."
+  ],
+  [
+   "izba, kvass, kasha",
+   "the peasant log cottage with its great stove; kvass is a mildly fermented rye-bread drink; kasha a porridge of buckwheat or millet."
+  ],
+  [
+   "tarantass, droshky, telega, troika",
+   "the tarantass is a long, springless four-wheeled carriage; the droshky a light open carriage; the telega a peasant cart; a troika a team of three horses abreast."
+  ],
+  [
+   "Orel, Kaluga, Tula, Tambov",
+   "the provinces of central Russia where the sketches are set: black earth and forest, ravines and rivers (the Oka, the Zusha, the Bezhin meadow near Tula)."
+  ],
+  [
+   "the Sportsman",
+   "the unnamed narrator, a landowner with a gun, a dog and a hunting-guide (Yermolai), who walks, shoots and listens. The tales are told in the first person; he meets landowners, peasants, serfs and clerks."
+  ],
+  [
+   "hunting terms",
+   "woodcock, snipe, partridge, grouse and black grouse are shot over a pointer or setter; the evening “flight” (tyaga) is the time when woodcock fly over the clearings; the borzoi are used for hare."
+  ]
+ ],
+ "thumb_art": "s08_july_day",
+ "thumb_position": "50% 55%",
+ "thumb_sub": "TWENTY-FIVE STORIES",
+ "cover_bg": [
+  "#3a4a68",
+  "#24301c"
+ ],
+ "summary": "A gentleman with a gun and a dog walks the fields, woods and villages of central Russia and listens: to serfs and landowners, a boy on a night watch, a dying doctor’s patient, a singer in a tavern, a woman who lies in a shed. Turgenev’s book that helped to end serfdom, in twenty-five stories.",
+ "site_description": "“Give me your hand, gentle reader, and come along with me.” A hunter walks and rides through the Orel, Tula and Kaluga country in the 1840s, with his gun, his dog and his guide Yermolai, and meets the Russia of the serf estates: Hor and Kalinitch, the practical peasant and the dreaming one; the boys by the night fire on the Bezhin meadow telling of the house-spirit and the drowned; the tavern singing contest of Yakov the Turk; Chertop-hanov, the violent squire and his horse; and Lukerya, the “living relic”, a paralysed girl who sings in her shed. Ivan Turgenev’s Sportsman’s Sketches (1847–1880) made the peasant a person on the page, and it is said to have moved Alexander II to free the serfs. All twenty-five stories, complete, in Constance Garnett’s English translation (1895), with the Russian original beside it and 58 illustrations.",
+ "tags": [
+  "Turgenev",
+  "Ivan Turgenev",
+  "A Sportsman's Sketches",
+  "Hunter's Notes",
+  "Constance Garnett",
+  "Russian literature",
+  "classic literature",
+  "short stories",
+  "public domain",
+  "serfdom",
+  "English translation"
+ ],
+ "hashtags": "#Turgenev #classicliterature #russianliterature #publicdomain #shortstories",
+ "ru": {
+  "title": "Записки охотника",
+  "author": "Иван Тургенев",
+  "names": {
+   "I": "Хорь и Калиныч",
+   "II": "Ермолай и мельничиха",
+   "III": "Малиновая вода",
+   "IV": "Уездный лекарь",
+   "V": "Мой сосед Радилов",
+   "VI": "Однодворец Овсянников",
+   "VII": "Льгов",
+   "VIII": "Бежин луг",
+   "IX": "Касьян с Красивой Мечи",
+   "X": "Бурмистр",
+   "XI": "Контора",
+   "XII": "Бирюк",
+   "XIII": "Два помещика",
+   "XIV": "Лебедянь",
+   "XV": "Татьяна Борисовна и её племянник",
+   "XVI": "Смерть",
+   "XVII": "Певцы",
+   "XVIII": "Пётр Петрович Каратаев",
+   "XIX": "Свидание",
+   "XX": "Гамлет Щигровского уезда",
+   "XXI": "Чертопханов и Недопюскин",
+   "XXII": "Конец Чертопханова",
+   "XXIII": "Живые мощи",
+   "XXIV": "Стучит!",
+   "XXV": "Лес и степь"
+  },
+  "note": "Двадцать пять рассказов, 1847–1880. Полный текст для чтения с иллюстрациями.",
+  "source_note": "Русский текст с ru.wikisource.org, сверен слово в слово с az.lib.ru; источники расходятся только в опечатках распознавания, в каждом случае выбрано верное чтение (66 исправлений явных ошибок). Авторские примечания и редакторские переводы иностранных фраз опущены. Английский перевод Констанс Гарнетт (Project Gutenberg, № 8597 и № 8744): все 25 рассказов издания 1880 года; абзацы английского текста приведены в соответствие с русским.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "«Дайте мне руку, любезный читатель, и поедемте вместе со мной». Охотник с ружьём и собакой ездит и ходит по Орловским, Тульским и Калужским местам 1840-х годов и встречает Россию крепостной деревни: Хоря и Калиныча, мальчиков у ночного костра на Бежином лугу, певческое состязание Яшки-Турка, помещика Чертопханова и его коня, больную Лукерью — «живые мощи». Двадцать пять рассказов полностью; английский перевод Констанс Гарнетт (1895) рядом с русским текстом.",
+  "thumb_sub": "ДВАДЦАТЬ ПЯТЬ РАССКАЗОВ",
+  "hashtags": "#Тургенев #русскаяклассика #общественноедостояние #рассказы",
+  "tags": [
+   "Тургенев",
+   "Иван Тургенев",
+   "Записки охотника",
+   "русская классика",
+   "рассказы",
+   "читать онлайн"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "The girls made all the beauty",
+   "new": "The girls lent it all beauty",
+   "why": "'Всё дело девки красили'; current English is broken",
+   "severity": "minor"
+  },
+  {
+   "old": "The grandfather's warriors:",
+   "new": "What Grandfather said of warriors:",
+   "why": "'Про богатырство дедово' = grandfather's talk of being a warrior/hero; he had no 'warriors'",
+   "severity": "minor"
+  },
+  {
+   "old": "In the plough, like a gelding.",
+   "new": "At the harrow, like a gelding.",
+   "why": "'в бороне' = harrow, not plough",
+   "severity": "minor"
+  },
+  {
+   "old": "He knocks at the feet",
+   "new": "He bows to the feet",
+   "why": "'В ноги... стукнется' = bows down at the publican's feet; current English is wrong",
+   "severity": "minor"
+  },
+  {
+   "old": "§ Fig for you! Fig for you! Fig for you! Fig for you!",
+   "new": "“Fig for you! Fig for you! Fig for you!”",
+   "why": "a sung verse line carries the '§ ' heading marker, so it renders as a heading; Russian has three repetitions",
+   "severity": "minor"
+  }
+ ]
+}

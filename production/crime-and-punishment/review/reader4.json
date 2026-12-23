@@ -1,0 +1,147 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.VII",
+   "replace_groups_from_index": 107,
+   "replace_groups_to_index": 107,
+   "new_groups": [
+    {
+     "ru": [
+      109
+     ],
+     "en": [
+      112
+     ]
+    },
+    {
+     "ru": [
+      110
+     ],
+     "en": [
+      113
+     ]
+    },
+    {
+     "ru": [
+      111
+     ],
+     "en": [
+      114
+     ]
+    },
+    {
+     "ru": [
+      112
+     ],
+     "en": [
+      115
+     ]
+    }
+   ],
+   "why": "Group 107 lumps four paragraphs; RU 109/110/111/112 correspond one to one with EN 112/113/114/115 (arrival on bridge; 'Enough' speech start; continuation; 'servant Rodion' aside)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.VI",
+   "ru_par": 12,
+   "en_par": 13,
+   "kind": "omission",
+   "ru": "а ездил-то брат, а я дома сидел, так и не знаю-с... Уж простите",
+   "en": "(none)",
+   "note": "Garnett drops the fellow's explanation that his brother did the travelling and he stayed at home; keeps only the apology."
+  },
+  {
+   "chapter": "2.VI",
+   "ru_par": 49,
+   "en_par": 47,
+   "kind": "omission",
+   "ru": "\"Излер — Излер — Ацтеки — Ацтеки — Излер — Бартола — Массимо — Ацтеки — Излер... фу, черт!",
+   "en": "\"Oh, damn... these are the items of intelligence.",
+   "note": "The lists of theatre/show advertisements (Izler, Aztecs, Bartola, Massimo) that Raskolnikov skims past are cut; also the repeated \"Излер\" in the second run."
+  },
+  {
+   "chapter": "2.VI",
+   "ru_par": 108,
+   "en_par": 107,
+   "kind": "mistranslation",
+   "ru": "камень, этак в пуд или полтора весу",
+   "en": "some stone weighing a hundredweight or more",
+   "note": "A pood is about 36 lb, so \"a pood or a pood and a half\" is roughly 36-54 lb; a hundredweight (112 lb) is too heavy."
+  },
+  {
+   "chapter": "2.VI",
+   "ru_par": 163,
+   "en_par": 155,
+   "kind": "softening",
+   "ru": "Я хочу, говорит, Тит Васильич, отныне, впредь в полной вашей воле состоять",
+   "en": "‘I am ready to do anything to please you, Tit Vassilitch!’",
+   "note": "The woman offers to be wholly in his power (become his kept woman); Garnett renders it as a vague offer to please him."
+  },
+  {
+   "chapter": "2.VII",
+   "ru_par": 106,
+   "en_par": 109,
+   "kind": "mistranslation",
+   "ru": "сперва \"Богородицу\" прочитают",
+   "en": "First they repeat the ‘Ave Maria’",
+   "note": "The Orthodox prayer to the Mother of God (Bogoroditse), not the Catholic Ave Maria; Garnett has Latinised it."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 53,
+   "en_par": 50,
+   "kind": "softening",
+   "ru": "потому что он жид и фигляр",
+   "en": "because he is a skin-flint and a buffoon",
+   "note": "\"жид\" (a slur for Jew) is replaced by \"skin-flint\"; the ethnic insult is removed."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 35,
+   "en_par": 34,
+   "kind": "softening",
+   "ru": "Он воскресил уже брата",
+   "en": "He has saved Rodya already",
+   "note": "\"воскресил\" = \"has raised from the dead / resurrected\"; Garnett weakens it to \"saved\"."
+  },
+  {
+   "chapter": "3.I",
+   "ru_par": 41,
+   "en_par": 42,
+   "kind": "omission",
+   "ru": "всего, всего, всего, всего, всего еще в первом предуготовительном классе",
+   "en": "everything, everything, everything, we are still in the preparatory class",
+   "note": "Razumikhin's emphatic repetition has five \"всего\" in the Russian; Garnett has three \"everything\"."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.VI",
+   "old": "фальшивых Монетчиков",
+   "new": "фальшивых монетчиков",
+   "why": "Stray capital letter mid-sentence (scan error)."
+  },
+  {
+   "chapter": "3.I",
+   "old": "! —заторопился",
+   "new": "! — заторопился",
+   "why": "Missing space after dash."
+  },
+  {
+   "chapter": "3.I",
+   "old": "пробавляться— въелись",
+   "new": "пробавляться — въелись",
+   "why": "Missing space before dash."
+  }
+ ],
+ "en_fixes": [],
+ "uncertain": [
+  "2.VII RU par 3: 'люди ложь, и я то ж' -- Garnett renders 'Everyone could see I was going along just like everybody else'; the Russian idiom is obscure (probably 'people tell the truth/lie, and so do I' -- witnesses' word), so I did not flag it.",
+  "2.VII RU par 3: 'Пьяный свечки не поставит' (a drunk will not even light a candle, i.e. cannot be relied on) is rendered 'A drunken man can't walk straight'; free, not flagged.",
+  "2.VI RU par 66 ('...пишут...— Нет, я не про пожары') and RU par 92 ('...возможно?— Что руки-то дрогнули?') each contain two speakers' lines run together in one paragraph (a missing paragraph break in the Russian source, Garnett splits them); not fixable with a substring fix, so left alone.",
+  "2.VI EN par 11 'Zaraïsky' keeps a diaeresis; looks intentional (Garnett), not changed.",
+  "3.I EN par 78: 'it all began with that song; Now you’re a regular performer' has a semicolon followed by a capital N (probably Gutenberg quirk for a sentence break); left alone."
+ ],
+ "coverage": "Read in full, group by group, both languages (via showal.py): 2.VI (202 groups, RU 218 / EN 210 paragraphs), 2.VII (145 groups, RU 153 / EN 154), 3.I (88 groups, RU 93 / EN 89). Also ran a script over the three chapters for Latin/Cyrillic mixes, doubled words, odd spacing/punctuation in RU and EN. Alignment checked by script (coverage equality for the one fix)."
+}

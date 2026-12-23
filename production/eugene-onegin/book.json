@@ -1,0 +1,313 @@
+{
+  "slug": "eugene-onegin",
+  "prefix": "Eugene_Onegin",
+  "lang": "en",
+  "title": "Eugene Onegin",
+  "author": "Alexander Pushkin",
+  "author_ru": "Александр Пушкин",
+  "year": 1833,
+  "title_original": "Евгений Онегин. Роман в стихах",
+  "publication_note": "written 1823–1831 at Kishinev, Odessa, Mikhailovskoe and Boldino; the chapters appeared one by one from 1825 to 1832, the first complete edition in 1833, the final text in 1837",
+  "source_note": "Russian text from ru.wikisource.org (the text of A. S. Pushkin, Complete Works in 10 volumes, vol. 5, Leningrad: Nauka, 1977), the full novel in verse, eight chapters, without the poet's epigraphs and notes. English text: «Eugene Onéguine: A Romance of Russian Life in Verse», translated by Lieut.-Col. Henry Spalding (London: Macmillan, 1881), from Project Gutenberg, ebook #23997; in the public domain.",
+  "translated_from": "the English verse translation by Henry Spalding (1881)",
+  "translation": {
+    "translator": "Henry Spalding",
+    "translator_title": "Lieut.-Col.",
+    "year": 1881,
+    "publisher": "Macmillan and Co., London",
+    "source": "Project Gutenberg",
+    "gutenberg_id": 23997,
+    "gutenberg_url": "https://www.gutenberg.org/ebooks/23997",
+    "status": "public domain",
+    "verse": "rhymed, in the Onegin stanza of fourteen lines"
+  },
+  "text_note": "The English is Henry Spalding’s rhymed verse translation of 1881, in the public domain, with its Victorian spelling of names (Onéguine, Tattiana). It follows the Russian stanza by stanza; a few stanzas that exist in only one of the two texts are left out of both (see the notes).",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII"
+  ],
+  "names": {
+    "I": "The Spleen",
+    "II": "The Poet",
+    "III": "The Country Damsel",
+    "IV": "Rural Life",
+    "V": "The Name-Day",
+    "VI": "The Duel",
+    "VII": "Moscow",
+    "VIII": "The Great World"
+  },
+  "art": {
+    "I": "1_post_road",
+    "II": "2_manor",
+    "III": "3_nurse_night",
+    "IV": "4_alley",
+    "V": "5_bear_dream",
+    "VI": "6_duel",
+    "VII": "7_moscow_road",
+    "VIII": "8_ball"
+  },
+  "art_alt": {
+    "1_post_road": "A young man speeds in a post-coach along a dusty summer road between fields and birches to the bedside of a rich dying uncle",
+    "2_manor": "A country manor on a green hill above a pond, an old garden, a willow and fields; the young landowner walks up from the road",
+    "3_nurse_night": "A moonlit bedroom: restless Tatyana sits up by the open window in her nightdress while her old nurse sits beside her, a candle burning",
+    "4_alley": "An autumn avenue of lime trees: Onegin in a dark coat speaks gravely to Tatyana, who stands with bowed head among falling golden leaves",
+    "5_bear_dream": "Tatyana's dream: in a snowy forest at night she flees across a frail log over a roaring stream, and a huge shaggy bear reaches for her",
+    "6_duel": "Dawn at the old mill by the frozen stream: two men face each other with pistols while their seconds stand apart, mist on the snow",
+    "7_moscow_road": "A long train of laden sleighs and coaches crawls over the snow toward white-walled Moscow, with its golden domes and bell towers glowing on the horizon",
+    "8_ball": "A grand Petersburg ball: a tall, calm lady in a raspberry-coloured beret stands before a great chandeliered hall, a stunned traveller in the doorway"
+  },
+  "focus": {
+    "1_post_road": [
+      [
+        0.58,
+        0.62
+      ],
+      [
+        0.2,
+        0.5
+      ],
+      [
+        0.85,
+        0.4
+      ]
+    ],
+    "2_manor": [
+      [
+        0.55,
+        0.5
+      ],
+      [
+        0.2,
+        0.7
+      ],
+      [
+        0.85,
+        0.65
+      ]
+    ],
+    "3_nurse_night": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.72,
+        0.3
+      ],
+      [
+        0.5,
+        0.8
+      ]
+    ],
+    "4_alley": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.2,
+        0.4
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "5_bear_dream": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.72,
+        0.4
+      ],
+      [
+        0.2,
+        0.5
+      ]
+    ],
+    "6_duel": [
+      [
+        0.5,
+        0.58
+      ],
+      [
+        0.2,
+        0.5
+      ],
+      [
+        0.82,
+        0.4
+      ]
+    ],
+    "7_moscow_road": [
+      [
+        0.7,
+        0.4
+      ],
+      [
+        0.35,
+        0.65
+      ],
+      [
+        0.5,
+        0.78
+      ]
+    ],
+    "8_ball": [
+      [
+        0.62,
+        0.45
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.38,
+        0.75
+      ]
+    ]
+  },
+  "fx": {
+    "3_nurse_night": "flicker",
+    "4_alley": "leaves",
+    "5_bear_dream": "snow",
+    "7_moscow_road": "snow",
+    "8_ball": "flicker"
+  },
+  "glossary": [
+    [
+      "Onégin",
+      "Evgeny Onegin, the hero. The name comes from the river Onega in the far north."
+    ],
+    [
+      "Tattiana (Tatyana)",
+      "Spalding’s spelling of Tatyana Larina, the heroine."
+    ],
+    [
+      "Lenski",
+      "Vladimir Lensky, the young poet and Onegin’s neighbour."
+    ],
+    [
+      "Canto",
+      "a chapter of a long poem. Pushkin’s novel has eight."
+    ],
+    [
+      "Onegin stanza",
+      "Pushkin’s own form: fourteen lines of iambic tetrameter, rhymed ABAB CCDD EFFE GG."
+    ],
+    [
+      "Neva",
+      "the river of Saint Petersburg, where Onegin was born and grew up."
+    ],
+    [
+      "Ruslan and Liudmila",
+      "Pushkin’s earlier poem (1820); “friends of Liudmila and Ruslan” are its readers."
+    ],
+    [
+      "Svetlana",
+      "the heroine of a ballad by Zhukovsky, who dreams of her future husband; Tatyana’s dream echoes it."
+    ],
+    [
+      "Name-day",
+      "the feast of the saint a person is named after, celebrated like a birthday. Tatyana’s is on 12 January."
+    ],
+    [
+      "Mazurka",
+      "a lively Polish dance, the high point of every ball."
+    ],
+    [
+      "Kvass, samovar",
+      "a sour bread drink and the Russian tea-urn."
+    ],
+    [
+      "Barshtchina, obrok",
+      "serf labour on the master’s land, and the money rent that replaced it."
+    ],
+    [
+      "Guillot, Zaretsky",
+      "Lensky’s French and Russian seconds. Zaretsky is a former gambler and duellist."
+    ],
+    [
+      "Hymen",
+      "the Greek god of marriage."
+    ],
+    [
+      "Larine",
+      "the Larin family: Tatyana’s and Olga’s mother and father."
+    ],
+    [
+      "Moscow assembly",
+      "the Assembly of Nobles, a public ball where young ladies were shown to bridegrooms."
+    ],
+    [
+      "Childe Harold, Don Juan",
+      "heroes of Lord Byron’s poems, models for Onegin’s pose."
+    ]
+  ],
+  "thumb_art": "6_duel",
+  "thumb_position": "50% 55%",
+  "thumb_sub": "A NOVEL IN VERSE",
+  "cover_bg": [
+    "#1c1a3a",
+    "#7a5a78"
+  ],
+  "summary": "A bored Petersburg dandy, a young poet, a girl who writes the first letter, and a duel that cannot be undone. Pushkin’s novel in verse, in Henry Spalding’s rhymed English.",
+  "site_description": "Onegin, a bored young dandy from Petersburg, inherits a country estate from his uncle and meets the poet Lensky and the dreamy girl Tatyana, who writes him a passionate letter. He answers with a sermon, then kills his best friend in a duel he could have avoided. Years later he meets Tatyana again, a grand lady in Petersburg, and falls in love. Pushkin’s novel in verse, in fourteen-line stanzas, is the foundation of Russian literature.",
+  "tags": [
+    "Pushkin",
+    "Alexander Pushkin",
+    "Eugene Onegin",
+    "novel in verse",
+    "Russian poetry",
+    "Tatyana",
+    "Lensky",
+    "classic literature",
+    "Russian literature",
+    "public domain",
+    "English translation",
+    "Spalding"
+  ],
+  "hashtags": "#Pushkin #EugeneOnegin #poetry #russianliterature #publicdomain",
+  "ru": {
+    "title": "Евгений Онегин",
+    "author": "Александр Пушкин",
+    "names": {
+      "I": "Хандра",
+      "II": "Поэт",
+      "III": "Барышня",
+      "IV": "Деревня",
+      "V": "Именины",
+      "VI": "Поединок",
+      "VII": "Москва",
+      "VIII": "Большой свет"
+    },
+    "note": "Роман в стихах. Издание для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org (А. С. Пушкин, Полное собрание сочинений в 10 томах, т. 5, Л.: Наука, 1977), роман в стихах целиком, восемь глав, без эпиграфов и примечаний поэта.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст романа находится в общественном достоянии. Названия глав даны в этом издании; иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Скучающий петербургский щёголь Онегин получает в наследство деревню, знакомится с юным поэтом Ленским и мечтательной Татьяной, которая первой пишет ему о любви. Он отвечает ей нравоучением, а потом убивает лучшего друга на дуэли. Через годы он встречает Татьяну в Петербурге, уже светской дамой, и влюбляется сам. Роман в стихах Пушкина, «энциклопедия русской жизни».",
+    "thumb_sub": "РОМАН В СТИХАХ",
+    "hashtags": "#Пушкин #ЕвгенийОнегин #поэзия #русскаяклассика #школьнаяпрограмма",
+    "tags": [
+      "Пушкин",
+      "Александр Пушкин",
+      "Евгений Онегин",
+      "роман в стихах",
+      "Татьяна",
+      "Ленский",
+      "русская классика",
+      "школьная программа",
+      "поэзия"
+    ]
+  }
+}

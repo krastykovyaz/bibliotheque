@@ -1,0 +1,1285 @@
+{
+ "slug": "the-devil",
+ "prefix": "The_Devil",
+ "lang": "en",
+ "title": "The Devil",
+ "author": "Leo Tolstoy",
+ "author_ru": "Лев Толстой",
+ "year": 1911,
+ "title_original": "Дьявол",
+ "publication_note": "written in 1889, first published after the author’s death in 1911; for adult readers: an affair, jealousy and a violent end",
+ "source_note": "Russian text from ru.wikisource.org (Tolstoy, “The Devil”, written 1889, published 1911), compared word for word with lib.ru; only plain scan errors were mended, and the editors’ bracketed notes were left out. Tolstoy left two endings and the standard edition prints both: the first ending closes chapter XXI (here part XXI), and the second ending follows as a separate last part, marked XXI-B (“The Other Ending”). The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXI-B"
+ ],
+ "names": {
+  "I": "The Young Landowner",
+  "II": "The Hayfield",
+  "III": "The Ravine",
+  "IV": "The Thicket",
+  "V": "The Ball",
+  "VI": "Mother’s Plans",
+  "VII": "The Wedding",
+  "VIII": "Coffee on the Terrace",
+  "IX": "Housekeeping",
+  "X": "The Mothers Visit",
+  "XI": "The Estate Office",
+  "XII": "Trinity Day",
+  "XIII": "The Burning Finger",
+  "XIV": "The Fall in the Meadow",
+  "XV": "Hard Labour",
+  "XVI": "Rain",
+  "XVII": "The Uncle’s Confession",
+  "XVIII": "The Crimea",
+  "XIX": "The Elections",
+  "XX": "The Brooding",
+  "XXI": "Afterwards",
+  "XXI-B": "The Other Ending"
+ },
+ "art": {
+  "I": "01_manor_dusk",
+  "II": "03_haymaking_glance",
+  "III": "05_ravine_nettles",
+  "IV": "07_forest_thicket",
+  "V": "09_liza_ball",
+  "VI": "11_church_road",
+  "VII": "13b_wagonette_horse",
+  "VIII": "14_terrace_coffee",
+  "IX": "15_house_cleaning",
+  "X": "16_terrace_mothers",
+  "XI": "18_estate_office",
+  "XII": "19_trinity_roundelay",
+  "XIII": "20_match_finger",
+  "XIV": "22_meadow_fall",
+  "XV": "24_bedside_reading",
+  "XVI": "25_rain_village",
+  "XVII": "27b_uncle_confession",
+  "XVIII": "28_crimea_coast",
+  "XIX": "29_election_road",
+  "XX": "31_garden_brooding",
+  "XXI": "34_mourning_house",
+  "XXI-B": "35_icon_prayer"
+ },
+ "figures": [
+  {
+   "part": "III",
+   "after": 1,
+   "art": "04_forest_lodge",
+   "caption": "The forest lodge",
+   "caption_ru": "Лесная сторожка"
+  },
+  {
+   "part": "III",
+   "after": 25,
+   "art": "06_letter_desk",
+   "caption": "The letter",
+   "caption_ru": "Письмо"
+  },
+  {
+   "part": "IV",
+   "after": 6,
+   "art": "07b_broken_saplings",
+   "caption": "Broken saplings",
+   "caption_ru": "Сломанные деревца"
+  },
+  {
+   "part": "VI",
+   "after": 2,
+   "art": "10_mother_patience",
+   "caption": "Patience",
+   "caption_ru": "Пасьянс"
+  },
+  {
+   "part": "VII",
+   "after": 6,
+   "art": "13c_liza_window",
+   "caption": "At the window",
+   "caption_ru": "У окна"
+  },
+  {
+   "part": "IX",
+   "after": 6,
+   "art": "15b_doorway_pail",
+   "caption": "The doorway",
+   "caption_ru": "В дверях"
+  },
+  {
+   "part": "XII",
+   "after": 6,
+   "art": "19b_window_watching",
+   "caption": "From the window",
+   "caption_ru": "Из окна"
+  },
+  {
+   "part": "XIV",
+   "after": 26,
+   "art": "23_knitting_lamp",
+   "caption": "The night nurse",
+   "caption_ru": "Ночная няня"
+  },
+  {
+   "part": "XV",
+   "after": 6,
+   "art": "24c_hard_labour",
+   "caption": "The harvest",
+   "caption_ru": "Жатва"
+  },
+  {
+   "part": "XVI",
+   "after": 15,
+   "art": "26_hut_in_rain",
+   "caption": "Rain on the hut",
+   "caption_ru": "Дождь над шалашом"
+  },
+  {
+   "part": "XIX",
+   "after": 5,
+   "art": "30_threshing_barn",
+   "caption": "The threshing barn",
+   "caption_ru": "Молотильный сарай"
+  },
+  {
+   "part": "XXI-B",
+   "after": 3,
+   "art": "36_barn_threshing",
+   "caption": "The barn",
+   "caption_ru": "Сарай"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_manor_dusk"
+  },
+  {
+   "id": 7,
+   "art": "02_building_yard"
+  },
+  {
+   "id": 11,
+   "art": "03_haymaking_glance"
+  },
+  {
+   "id": 14,
+   "art": "04_forest_lodge"
+  },
+  {
+   "id": 48,
+   "art": "05_ravine_nettles"
+  },
+  {
+   "id": 57,
+   "art": "06_letter_desk"
+  },
+  {
+   "id": 73,
+   "art": "06b_gardeners_hothouse"
+  },
+  {
+   "id": 75,
+   "art": "07_forest_thicket"
+  },
+  {
+   "id": 85,
+   "art": "07b_broken_saplings"
+  },
+  {
+   "id": 88,
+   "art": "07c_village_husband"
+  },
+  {
+   "id": 97,
+   "art": "08_annensky_parlour"
+  },
+  {
+   "id": 101,
+   "art": "09_liza_ball"
+  },
+  {
+   "id": 107,
+   "art": "10_mother_patience"
+  },
+  {
+   "id": 122,
+   "art": "11_church_road"
+  },
+  {
+   "id": 126,
+   "art": "13_ledger_debts"
+  },
+  {
+   "id": 129,
+   "art": "13b_wagonette_horse"
+  },
+  {
+   "id": 132,
+   "art": "13c_liza_window"
+  },
+  {
+   "id": 137,
+   "art": "14_terrace_coffee"
+  },
+  {
+   "id": 138,
+   "art": "15_house_cleaning"
+  },
+  {
+   "id": 144,
+   "art": "15b_doorway_pail"
+  },
+  {
+   "id": 156,
+   "art": "16_terrace_mothers"
+  },
+  {
+   "id": 190,
+   "art": "17_study_smoking"
+  },
+  {
+   "id": 193,
+   "art": "18_estate_office"
+  },
+  {
+   "id": 218,
+   "art": "19_trinity_roundelay"
+  },
+  {
+   "id": 228,
+   "art": "19b_window_watching"
+  },
+  {
+   "id": 233,
+   "art": "20_match_finger"
+  },
+  {
+   "id": 238,
+   "art": "21_steward_tea"
+  },
+  {
+   "id": 264,
+   "art": "22_meadow_fall"
+  },
+  {
+   "id": 299,
+   "art": "22b_drawing_room_varvara"
+  },
+  {
+   "id": 311,
+   "art": "23_knitting_lamp"
+  },
+  {
+   "id": 324,
+   "art": "23b_bedside_hands"
+  },
+  {
+   "id": 334,
+   "art": "24_bedside_reading"
+  },
+  {
+   "id": 336,
+   "art": "24b_hazel_bush"
+  },
+  {
+   "id": 340,
+   "art": "24c_hard_labour"
+  },
+  {
+   "id": 342,
+   "art": "25_rain_village"
+  },
+  {
+   "id": 363,
+   "art": "26_hut_in_rain"
+  },
+  {
+   "id": 364,
+   "art": "27_liza_doorway"
+  },
+  {
+   "id": 371,
+   "art": "27b_uncle_confession"
+  },
+  {
+   "id": 394,
+   "art": "27c_rain_window"
+  },
+  {
+   "id": 410,
+   "art": "28_crimea_coast"
+  },
+  {
+   "id": 421,
+   "art": "29_election_road"
+  },
+  {
+   "id": 427,
+   "art": "30_threshing_barn"
+  },
+  {
+   "id": 431,
+   "art": "31_garden_brooding"
+  },
+  {
+   "id": 432,
+   "art": "31b_study_lamp"
+  },
+  {
+   "id": 443,
+   "art": "32_cabinet_door"
+  },
+  {
+   "id": 449,
+   "art": "33_wife_asks"
+  },
+  {
+   "id": 464,
+   "art": "34_mourning_house"
+  },
+  {
+   "id": 469,
+   "art": "35_icon_prayer"
+  },
+  {
+   "id": 475,
+   "art": "36_barn_threshing"
+  },
+  {
+   "id": 501,
+   "art": "37_prison_road"
+  }
+ ],
+ "art_alt": {
+  "01_manor_dusk": "Dusk at the manor of Semyonovskoe: Yevgeny in his dark coat before the cream-coloured house, lit windows and rooks over the garden",
+  "02_building_yard": "Yevgeny with a book among planks and a building frame; the steward and a carpenter talk and a horse and cart stand by",
+  "03_haymaking_glance": "A golden hayfield: Yevgeny stands under an apple tree and looks across at the women in bright kerchiefs raking",
+  "04_forest_lodge": "At the forest lodge Yevgeny speaks to the old forester beside a log hut and a bay horse",
+  "05_ravine_nettles": "A green ravine with nettles: Yevgeny on the path and a red-kerchiefed young woman among the trees",
+  "06_letter_desk": "Yevgeny at his desk by lamp and candle, a letter and an open book before him, a window with evening hills",
+  "06b_gardeners_hothouse": "By the glasshouse the gardener, the steward and a lad stand with the old mother in violet",
+  "07_forest_thicket": "A sunlit birch wood: the red-kerchiefed woman stands among the trunks, Yevgeny a little way off",
+  "07b_broken_saplings": "Young birch saplings broken in the grass; Yevgeny stands at the edge of the wood",
+  "07c_village_husband": "On the village street the peasant husband in a cap and blue coat speaks to Yevgeny in front of two huts",
+  "08_annensky_parlour": "The Annensky parlour: Liza on a sofa, Yevgeny, her mother with a white cap and the samovar lit",
+  "09_liza_ball": "A ball under chandeliers: Yevgeny and Liza in white dance among the couples",
+  "10_mother_patience": "Yevgeny’s mother lays out a game of patience at the card table while he sits opposite",
+  "11_church_road": "On the road to the village church: Yevgeny in a carriage, two women walking, one in red, the white church behind",
+  "13_ledger_debts": "Yevgeny at his desk with the account books, Liza in pale blue standing near the lamp",
+  "13b_wagonette_horse": "Autumn: Liza on a country cart with a brown horse, yellow trees round them",
+  "13c_liza_window": "Liza sits indoors with a letter; through the window, far off, Yevgeny walks in the garden",
+  "14_terrace_coffee": "Coffee on the glazed terrace: the two mothers, Liza, Yevgeny and the old uncle round the samovar",
+  "15_house_cleaning": "A carpet airing on a frame in the yard, a woman beating it, Yevgeny and a lad before the house",
+  "15b_doorway_pail": "A woman in a red kerchief with a pail stands in a bright doorway; Yevgeny turns his eyes away",
+  "16_terrace_mothers": "On the rainy terrace the two mothers, Liza and Yevgeny sit at the table",
+  "17_study_smoking": "Yevgeny smokes in his study; far out of the window a red kerchief passes in the garden",
+  "18_estate_office": "In the estate office the steward with a ledger, a clerk and Yevgeny stand by the samovar",
+  "19_trinity_roundelay": "Trinity Day: women in bright dresses dance a round in the meadow before the house, children and guests look on",
+  "19b_window_watching": "Yevgeny at the window watching the round dance on the green below",
+  "20_match_finger": "Yevgeny sits at night by a table and burns his finger on a match, smoke rising",
+  "21_steward_tea": "Tea at the steward’s: the steward, his wife and a guest at the samovar while Yevgeny stands in the doorway",
+  "22_meadow_fall": "In a meadow of wild flowers Liza has fallen and Yevgeny bends to her, a nurse far off",
+  "22b_drawing_room_varvara": "In the drawing room by lamplight Yevgeny talks with the old nurse Varvara, a door half open",
+  "23_knitting_lamp": "A moonlit bedroom: Yevgeny at the bedside while the old woman knits under a red lamp",
+  "23b_bedside_hands": "A close view of a baby sleeping in a cot and the father’s hands, in lamplight",
+  "24_bedside_reading": "Yevgeny sits reading by the bed where Liza lies asleep, a window with evening trees",
+  "24b_hazel_bush": "In a hazel wood women with baskets pick nuts, Yevgeny standing near",
+  "24c_hard_labour": "A golden wheat field: Yevgeny with a scythe, two labourers working behind him",
+  "25_rain_village": "Rain over the village: women drive cows between the huts under a grey sky",
+  "26_hut_in_rain": "Yevgeny sits under the roof of a hut and watches the rain pour down",
+  "27_liza_doorway": "Evening: Liza in white at an open door with a lamp, Yevgeny talking to her",
+  "27b_uncle_confession": "By a red lamp the grey-haired uncle sits with Yevgeny at a small round table",
+  "27c_rain_window": "Rain at the window: a woman’s figure far off in the downpour, Yevgeny and the uncle inside",
+  "28_crimea_coast": "The Crimean coast: Liza with a red parasol and Yevgeny in white, sailing boats and cypresses",
+  "29_election_road": "An autumn road: a peasant and a woman in red talk, Yevgeny rides by in a carriage",
+  "30_threshing_barn": "A threshing barn with a cart and straw: Yevgeny, the woman in red and two peasant women",
+  "31_garden_brooding": "An autumn garden: Yevgeny stands among yellow leaves, a lone figure far away on the lawn",
+  "31b_study_lamp": "Yevgeny sits in his study late at night under a red lamp, papers on the desk",
+  "32_cabinet_door": "A tall wardrobe stands closed in the study; Liza in white at the door asks him something",
+  "33_wife_asks": "Liza asks Yevgeny a question in the drawing room, a table with papers between them",
+  "34_mourning_house": "The manor at night under a moon, the windows lit, a small cart at the gate",
+  "35_icon_prayer": "Yevgeny stands praying before an icon with a small red lamp",
+  "36_barn_threshing": "In the barn the woman in red and Yevgeny face one another by the threshing machine, light slanting from above",
+  "37_prison_road": "A snowy road: a dark cart and a horse leave the manor, a woman in black stands before the house"
+ },
+ "focus": {
+  "01_manor_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.78,
+    0.7
+   ],
+   [
+    0.25,
+    0.5
+   ]
+  ],
+  "02_building_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_haymaking_glance": [
+   [
+    0.2,
+    0.5
+   ],
+   [
+    0.75,
+    0.6
+   ],
+   [
+    0.55,
+    0.65
+   ]
+  ],
+  "04_forest_lodge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_ravine_nettles": [
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.85,
+    0.55
+   ],
+   [
+    0.55,
+    0.8
+   ]
+  ],
+  "06_letter_desk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06b_gardeners_hothouse": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_forest_thicket": [
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "07b_broken_saplings": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07c_village_husband": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_annensky_parlour": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_liza_ball": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_mother_patience": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_church_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_ledger_debts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13b_wagonette_horse": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13c_liza_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_terrace_coffee": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_house_cleaning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15b_doorway_pail": [
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.85
+   ]
+  ],
+  "16_terrace_mothers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_study_smoking": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_estate_office": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_trinity_roundelay": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19b_window_watching": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_match_finger": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.6,
+    0.45
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "21_steward_tea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_meadow_fall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22b_drawing_room_varvara": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_knitting_lamp": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23b_bedside_hands": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "24_bedside_reading": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24b_hazel_bush": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24c_hard_labour": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_rain_village": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_hut_in_rain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27_liza_doorway": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27b_uncle_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27c_rain_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_crimea_coast": [
+   [
+    0.3,
+    0.45
+   ],
+   [
+    0.6,
+    0.65
+   ],
+   [
+    0.85,
+    0.5
+   ]
+  ],
+  "29_election_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_threshing_barn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_garden_brooding": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31b_study_lamp": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_cabinet_door": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.5,
+    0.4
+   ]
+  ],
+  "33_wife_asks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_mourning_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.82,
+    0.2
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "35_icon_prayer": [
+   [
+    0.25,
+    0.4
+   ],
+   [
+    0.75,
+    0.6
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "36_barn_threshing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_prison_road": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.85,
+    0.5
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ]
+ },
+ "fx": {
+  "25_rain_village": "rain",
+  "26_hut_in_rain": "rain",
+  "27c_rain_window": "rain",
+  "16_terrace_mothers": "rain",
+  "37_prison_road": "snow",
+  "29_election_road": "leaves",
+  "31_garden_brooding": "leaves",
+  "13b_wagonette_horse": "leaves",
+  "06_letter_desk": "flicker",
+  "20_match_finger": "flicker",
+  "23_knitting_lamp": "flicker",
+  "23b_bedside_hands": "flicker",
+  "27_liza_doorway": "flicker",
+  "27b_uncle_confession": "flicker",
+  "31b_study_lamp": "flicker",
+  "35_icon_prayer": "flicker",
+  "22b_drawing_room_varvara": "flicker"
+ },
+ "glossary": [
+  [
+   "Semyonovskoe",
+   "the estate Yevgeny inherits from his father, and the scene of the whole story."
+  ],
+  [
+   "marshal of nobility",
+   "the elected head of the nobility of a district; the elections of the later chapters are for this office."
+  ],
+  [
+   "Trinity Day",
+   "the Russian Whitsun, a spring feast kept with green boughs, round dances and a good deal of dressing up."
+  ],
+  [
+   "steward",
+   "the manager of an estate; here Danila and others run the farm for the master."
+  ],
+  [
+   "verst",
+   "an old Russian measure of distance, about a kilometre."
+  ],
+  [
+   "wagonette",
+   "a light open carriage with seats facing each other, drawn by one or two horses."
+  ],
+  [
+   "patience",
+   "the solitaire card game Yevgeny’s mother plays in the evenings."
+  ],
+  [
+   "samovar",
+   "a metal urn with a tap and a chimney in which water is kept hot for tea."
+  ],
+  [
+   "sazhen",
+   "an old Russian measure of about two metres."
+  ],
+  [
+   "the Crimea",
+   "the southern peninsula on the Black Sea where Yevgeny and Liza are sent for a rest."
+  ]
+ ],
+ "thumb_art": "07_forest_thicket",
+ "thumb_position": "50% 65%",
+ "thumb_sub": "A NOVELLA<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#12060a",
+  "#3a0f18"
+ ],
+ "summary": "A young landowner marries a good woman and swears off the peasant woman he once kept. But the old desire does not die, and it gradually takes his mind. Tolstoy’s short, merciless study of passion, written for himself and published after his death, in two endings.",
+ "site_description": "Yevgeny Irtenev inherits the family estate, ends his hidden affair with the peasant woman Stepanida and marries the gentle Liza. For a time all is well. Then a chance meeting in the fields, a glimpse in a doorway, and he finds that what he took for a finished sin is still alive. Tolstoy wrote this story in 1889 and kept it back; it appeared only after his death and is printed with two endings, both included here. Adult themes: sexual desire, jealousy, and a violent end.",
+ "tags": [
+  "Tolstoy",
+  "Leo Tolstoy",
+  "The Devil",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novella",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Tolstoy #audiobook #classicliterature #russianliterature #novella #publicdomain",
+ "episodes": [
+  {
+   "title": "The Young Landowner",
+   "from_part": "I",
+   "to_part": "VI",
+   "thumb_art": "07_forest_thicket",
+   "blurb": "Yevgeny comes home, takes the estate in hand, and puts an end to his affair with a village woman. He is introduced to the Annenskys and his mother’s plans move forward.",
+   "title_ru": "Молодой помещик",
+   "blurb_ru": "Евгений возвращается домой, берётся за хозяйство и порывает со связью с деревенской женщиной. Знакомство с Анненскими, и планы матери подвигаются вперёд."
+  },
+  {
+   "title": "Married Life",
+   "from_part": "VII",
+   "to_part": "XIV",
+   "thumb_art": "15b_doorway_pail",
+   "blurb": "The wedding and the first quiet year. Then a glimpse in a doorway, Trinity Day, a burnt finger, and a fall in the meadow: the old desire comes back.",
+   "title_ru": "Семейная жизнь",
+   "blurb_ru": "Свадьба и первый спокойный год. Потом мелькнувшее в дверях лицо, Троицын день, обожжённый палец и падение на лугу: старая страсть возвращается."
+  },
+  {
+   "title": "Two Endings",
+   "from_part": "XV",
+   "to_part": "XXI-B",
+   "thumb_art": "31b_study_lamp",
+   "blurb": "Work, rain, an uncle’s confession and the Crimea cannot cure him. Tolstoy’s first ending, and then the second, which he wrote as another way out.",
+   "title_ru": "Два конца",
+   "blurb_ru": "Работа, дожди, признание дяди и Крым не лечат его. Первый конец Толстого, а затем второй, написанный как другой выход."
+  }
+ ],
+ "ru": {
+  "title": "Дьявол",
+  "author": "Лев Толстой",
+  "names": {
+   "I": "Молодой помещик",
+   "II": "Покос",
+   "III": "Овраг",
+   "IV": "Чаща",
+   "V": "Бал",
+   "VI": "Планы матери",
+   "VII": "Свадьба",
+   "VIII": "Кофе на террасе",
+   "IX": "Хозяйство",
+   "X": "Приезд матерей",
+   "XI": "Контора",
+   "XII": "Троицын день",
+   "XIII": "Обожжённый палец",
+   "XIV": "Падение на лугу",
+   "XV": "Тяжёлая работа",
+   "XVI": "Дождь",
+   "XVII": "Признание дяди",
+   "XVIII": "Крым",
+   "XIX": "Выборы",
+   "XX": "Раздумья",
+   "XXI": "После",
+   "XXI-B": "Другой конец"
+  },
+  "note": "Повесть 1889 года, изданная в 1911-м после смерти автора. Для взрослых читателей. Издание для чтения с оригинальными иллюстрациями; оба конца повести напечатаны.",
+  "source_note": "Текст из русской Викитеки (Л. Н. Толстой, «Дьявол», написано в 1889, издано в 1911), сверенный слово в слово с lib.ru; исправлены только явные опечатки распознавания, примечания редакторов опущены. У Толстого два конца, и обычное издание печатает оба: первый заканчивает XXI главу (здесь часть XXI), второй идёт отдельной последней частью XXI-B («Другой конец»). Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Евгений Иртенев получает в наследство имение, прекращает тайную связь с крестьянкой Степанидой и женится на кроткой Лизе. Сначала всё хорошо. Но случайная встреча в поле, мелькнувшее в дверях лицо — и он видит, что то, что считал оконченным грехом, живо. Толстой написал повесть в 1889 году и не печатал; она вышла после его смерти с двумя концами, оба здесь. Для взрослых: страсть, ревность и насильственный конец.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Толстой #аудиокнига #русскаяклассика #повесть #общественноедостояние",
+  "tags": [
+   "Толстой",
+   "Лев Толстой",
+   "Дьявол",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть"
+  ]
+ }
+}

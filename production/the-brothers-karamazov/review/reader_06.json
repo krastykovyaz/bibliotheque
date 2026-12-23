@@ -1,0 +1,33 @@
+{
+"splits": [
+ {"chapter":"4.V","sentence":45,"cut_before":"“A minute!"},
+ {"chapter":"4.V","sentence":213,"cut_before":"he added, with a forced smile"},
+ {"chapter":"4.VII","sentence":197,"cut_before":"and Alyosha held out two new"},
+ {"chapter":"4.VII","sentence":280,"cut_before":"and showing him the two notes"}
+],
+"realign": [
+ {"chapter":"4.V","ru_from":0,"ru_to":2,"spans":[["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44"],["45"],["45b","46","47","48","49"]],"why":"sentences 43-44 end RU0; RU1 (Seeing Alyosha...) is the first half of sentence 45; RU2 starts at 'A minute!'"},
+ {"chapter":"4.V","ru_from":35,"ru_to":37,"spans":[["186","187","188","189","190","191","192","193","194","195","196","197","198","199","200","201","202","203","204","205","206","207","208","209","210","211","212"],["213"],["213b","214","215"]],"why":"'I shall forgive you later...' ends RU35; the Schiller line is RU36; 'he added...' belongs to RU37"},
+ {"chapter":"4.VII","ru_from":16,"ru_to":17,"spans":[["183","184","185","186","187","188","189","190","191","192","193","194","195","196","197"],["197b","198","199","200","201","202","203"]],"why":"the notes handed over ('Alyosha held out...') is the start of RU17"},
+ {"chapter":"4.VII","ru_from":31,"ru_to":33,"spans":[["277","278","279"],["280"],["280b"]],"why":"'Alyosha cried...alarmed' belongs to RU31; 'Why, look' is RU32; 'showing him the notes' is RU33"}
+],
+"differences": [
+ {"chapter":"4.VI","ru_index":14,"kind":"compressed","ru":"штабс-капитан Словоерсов","en":"Though I might not be one now","note":"The Slovoersov (word-sir) joke is lost; sentence 95 is garbled."},
+ {"chapter":"4.VI","ru_index":37,"kind":"omitted","ru":"позвольте выдержать направление","en":"Wait a little, Varvara!","note":"Phrase omitted."},
+ {"chapter":"4.VI","ru_index":8,"kind":"other","ru":"Варвара Николавна","en":"Varvara","note":"Patronymic dropped; also 'не угадали-с' omitted."},
+ {"chapter":"4.VII","ru_index":2,"kind":"added","ru":"тянет меня ... за мою бороденку","en":"I'd done nothing, he was in a towering rage","note":"Garnett adds a clause not in this Russian text."},
+ {"chapter":"5.I","ru_index":2,"kind":"compressed","ru":"«сосну, как со сна» ... слово глупое","en":"as in a dream","note":"The muddled pine/dream wordplay is cut; also 'и меня лечили' omitted."},
+ {"chapter":"5.I","ru_index":19,"kind":"mistranslated","ru":"Я не так выразился","en":"there isn't such an expression","note":"Alyosha admits misspeaking; Garnett turns it into a remark about the idiom."},
+ {"chapter":"5.I","ru_index":67,"kind":"mistranslated","ru":"как мое провидение","en":"my conscience","note":"'Providence' rendered as 'conscience'."}
+],
+"ru_fixes": [
+ {"chapter":"4.V","ru_index":61,"old":"Lise, y меня","new":"Lise, у меня"},
+ {"chapter":"4.V","ru_index":43,"old":"вывела сама, В прихожей","new":"вывела сама. В прихожей"},
+ {"chapter":"4.VII","ru_index":24,"old":"представивишуюся","new":"представившуюся"},
+ {"chapter":"5.I","ru_index":12,"old":"Я в от теперь","new":"Я вот теперь"},
+ {"chapter":"5.I","ru_index":63,"old":"скажут это, конечно","new":"скажу: это, конечно"},
+ {"chapter":"5.I","ru_index":67,"old":"во всем к на всю жизнь","new":"во всем и на всю жизнь"}
+],
+"en_fixes": [],
+"summary": "Chunk 06 (4.V-4.VII, 5.I, 255 Russian paragraphs) was aligned very well; only four boundaries needed correction, all where one English sentence straddles two Russian paragraphs (3 of 4 involve a dialogue-tag sentence) or the 'Seeing Alyosha' paragraph was attached to the wrong block. Garnett is very faithful here: almost no omissions, only the Slovoersov joke, the pine-tree wordplay, one added clause and two small mistranslations. Six likely scan errors in the Russian were found; no typos in the English."
+}

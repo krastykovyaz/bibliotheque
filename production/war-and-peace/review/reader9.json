@@ -1,0 +1,99 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "1.2.III",
+   "ru_par": 15,
+   "en_par": 15,
+   "kind": "mistranslation",
+   "ru": "не имеющего времени думать о впечатлении",
+   "en": "a man who has time to think of the impression he makes on others, but is occupied",
+   "note": "Negation lost: Russian says he has no time to think of the impression he makes (Maude: 'who has not time'). Likely a source-text slip; not edited since it changes content."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.2.II",
+   "old": "что-to на землю",
+   "new": "что-то на землю",
+   "why": "Latin letters 'to' inside Cyrillic word"
+  },
+  {
+   "chapter": "1.2.III",
+   "old": "которого вЫ сделали",
+   "new": "которого вы сделали",
+   "why": "stray capital Ы"
+  },
+  {
+   "chapter": "1.2.IV",
+   "old": "Вея кровь его",
+   "new": "Вся кровь его",
+   "why": "typo Вея"
+  },
+  {
+   "chapter": "1.2.IV",
+   "old": "ниже горда",
+   "new": "ниже горла",
+   "why": "typo горда"
+  },
+  {
+   "chapter": "1.2.IV",
+   "old": "толконув лошадь",
+   "new": "толкнув лошадь",
+   "why": "typo"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.2.III",
+   "old": "[(2) “It is all very well",
+   "new": "[“It is all very well",
+   "why": "stray footnote marker (2)"
+  },
+  {
+   "chapter": "1.2.III",
+   "old": "not for you.”](2) Only",
+   "new": "not for you.”] Only",
+   "why": "stray footnote marker (2)"
+  },
+  {
+   "chapter": "1.2.IV",
+   "old": "[(2) “Hurrah for the Austrians!",
+   "new": "[“Hurrah for the Austrians!",
+   "why": "stray footnote marker (2)"
+  },
+  {
+   "chapter": "1.2.IV",
+   "old": "Alexander!”](2) said he",
+   "new": "Alexander!”] said he",
+   "why": "stray footnote marker (2)"
+  },
+  {
+   "chapter": "1.2.IV",
+   "old": "seven hundred rubbles",
+   "new": "seven hundred roubles",
+   "why": "typo"
+  }
+ ],
+ "ru_source_decisions": [],
+ "captions": {
+  "1.2.II": {
+   "en": "Kutúzov reviews the Braunau regiment",
+   "ru": "Смотр Кутузова под Браунау"
+  },
+  "1.2.III": {
+   "en": "Mack's defeat reaches Kutúzov's headquarters",
+   "ru": "Разбитый Мак в штабе Кутузова"
+  },
+  "1.2.IV": {
+   "en": "Rostóv and the missing purse",
+   "ru": "Пропавший кошелек Денисова"
+  }
+ },
+ "uncertain": [
+  "1.2.III EN[56]: footnote bracket in 'Quarante mille...' passage was '[(2) “It is all...”](2)'; I removed the '(2)' markers keeping the brackets.",
+  "1.2.II EN[51] 'four miles' vs RU 'верст пять' and 1.2.IV EN[96] 'two miles' vs 'трех верстах': Maude's own rendering, left."
+ ],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS in these three chapters. English has stray footnote markers '(2)' around bracketed footnotes (seen in 1.2.III and 1.2.IV); probably more elsewhere.",
+ "coverage": "Read every group of 1.2.II, 1.2.III and 1.2.IV in both languages; alignment looked correct throughout."
+}

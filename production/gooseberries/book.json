@@ -1,0 +1,709 @@
+{
+ "slug": "gooseberries",
+ "prefix": "Gooseberries",
+ "lang": "en",
+ "title": "Gooseberries",
+ "author": "Anton Chekhov",
+ "author_ru": "Антон Чехов",
+ "year": 1898,
+ "title_original": "Крыжовник",
+ "publication_note": "first published in «Русская мысль», 1898, No. 8; the second story of the “little trilogy”, after The Man in a Case and before About Love",
+ "source_note": "Russian text from ru.wikisource.org, taken from ilibrary.ru (after the Complete Works in 30 volumes, vol. 10) and compared with it; one letter in a list is corrected. The author does not divide the story: the five parts and their titles were made for this edition.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V"
+ ],
+ "names": {
+  "I": "Rain over the Fields",
+  "II": "A Dream of Gooseberries",
+  "III": "The Landowner",
+  "IV": "The Man with a Little Hammer",
+  "V": "Rain All Night"
+ },
+ "art": {
+  "I": "01_grey_fields"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 7,
+   "art": "03_mill",
+   "caption": "Sofyino",
+   "caption_ru": "Софьино"
+  },
+  {
+   "part": "I",
+   "after": 18,
+   "art": "07_swimming",
+   "caption": "In the mill-pool",
+   "caption_ru": "На плёсе"
+  },
+  {
+   "part": "I",
+   "after": 21,
+   "art": "08_drawing_room",
+   "caption": "Upstairs, by lamplight",
+   "caption_ru": "Наверху, при лампе"
+  },
+  {
+   "part": "II",
+   "after": 3,
+   "art": "11_office",
+   "caption": "In the revenue office",
+   "caption_ru": "В казённой палате"
+  },
+  {
+   "part": "II",
+   "after": 5,
+   "art": "12_plan",
+   "caption": "The plan of the estate",
+   "caption_ru": "План имения"
+  },
+  {
+   "part": "II",
+   "after": 8,
+   "art": "14_chumbaroklov",
+   "caption": "Twenty gooseberry bushes",
+   "caption_ru": "Двадцать кустов крыжовника"
+  },
+  {
+   "part": "III",
+   "after": 1,
+   "art": "15_red_dog",
+   "caption": "“Alias Himalayskoye”",
+   "caption_ru": "«Гималайское тож»"
+  },
+  {
+   "part": "III",
+   "after": 8,
+   "art": "18_gooseberries",
+   "caption": "The first gooseberries",
+   "caption_ru": "Первый крыжовник"
+  },
+  {
+   "part": "IV",
+   "after": 2,
+   "art": "20_ditch",
+   "caption": "Beside the ditch",
+   "caption_ru": "Надо рвом"
+  },
+  {
+   "part": "IV",
+   "after": 3,
+   "art": "21_window",
+   "caption": "The man with a little hammer",
+   "caption_ru": "Человек с молоточком"
+  },
+  {
+   "part": "V",
+   "after": 1,
+   "art": "23_portraits",
+   "caption": "From their gilt frames",
+   "caption_ru": "Из золотых рам"
+  },
+  {
+   "part": "V",
+   "after": 7,
+   "art": "25_pipe_rain",
+   "caption": "The pipe on the table",
+   "caption_ru": "Трубочка на столе"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_grey_fields"
+  },
+  {
+   "id": 6,
+   "art": "02_rain_begins"
+  },
+  {
+   "id": 11,
+   "art": "03_mill"
+  },
+  {
+   "id": 13,
+   "art": "04_barn"
+  },
+  {
+   "id": 17,
+   "art": "05_pelageya"
+  },
+  {
+   "id": 24,
+   "art": "06_bathing"
+  },
+  {
+   "id": 32,
+   "art": "07_swimming"
+  },
+  {
+   "id": 38,
+   "art": "08_drawing_room"
+  },
+  {
+   "id": 39,
+   "art": "09_boyhood"
+  },
+  {
+   "id": 42,
+   "art": "10_whole_globe"
+  },
+  {
+   "id": 43,
+   "art": "11_office"
+  },
+  {
+   "id": 47,
+   "art": "12_plan"
+  },
+  {
+   "id": 48,
+   "art": "13_widow"
+  },
+  {
+   "id": 51,
+   "art": "14_chumbaroklov"
+  },
+  {
+   "id": 54,
+   "art": "15_red_dog"
+  },
+  {
+   "id": 55,
+   "art": "16_embrace"
+  },
+  {
+   "id": 58,
+   "art": "17_name_day"
+  },
+  {
+   "id": 63,
+   "art": "18_gooseberries"
+  },
+  {
+   "id": 67,
+   "art": "19_night"
+  },
+  {
+   "id": 68,
+   "art": "20_ditch"
+  },
+  {
+   "id": 73,
+   "art": "21_window"
+  },
+  {
+   "id": 76,
+   "art": "22_appeal"
+  },
+  {
+   "id": 81,
+   "art": "23_portraits"
+  },
+  {
+   "id": 86,
+   "art": "24_two_beds"
+  },
+  {
+   "id": 90,
+   "art": "25_pipe_rain"
+  }
+ ],
+ "art_alt": {
+  "01_grey_fields": "Two men with two dogs walking across mown fields under a grey sky, windmills, a river and a distant train",
+  "02_rain_begins": "The rain begins: a lean old man lights his pipe, his short bearded friend looks at the sky, the wet dogs wait",
+  "03_mill": "A mill-pool in the rain with a mill wheel, a bathing-house, a dam, carts and drooping horses",
+  "04_barn": "A big long-haired man in a dusty white shirt on the threshold of a barn, greeting two guests",
+  "05_pelageya": "A young maid in a blue dress meets the two wet guests in a vaulted room by the stairs",
+  "06_bathing": "Alyokhin on the step of the bathing-house soaping his hair, the water round him turning brown and dark blue",
+  "07_swimming": "Ivan Ivanych floating among white water-lilies, his face turned up to the rain",
+  "08_drawing_room": "A lamp-lit drawing room with portraits in gilt frames: the guests in dressing gowns, the maid with a tray of tea",
+  "09_boyhood": "Two boys fishing by a river in the open fields, horses grazing and flocks of thrushes over the village",
+  "10_whole_globe": "A man striding over the round of the whole earth, while a tiny fenced plot with a cross lies in the corner",
+  "11_office": "A clerk with closed eyes at his office desk, dreaming of a house, a pond with ducklings and gooseberry bushes",
+  "12_plan": "A hand-drawn plan of an estate lit by a candle: manor house, servants' quarters, kitchen garden and gooseberries",
+  "13_widow": "A thin clerk and his elderly wife at a bare table: an empty plate on her side, stacks of coins on his",
+  "14_chumbaroklov": "A stout new landowner planting gooseberry bushes by a coffee-coloured river between a brickworks and a bone factory",
+  "15_red_dog": "Ivan Ivanych arriving among fences and young firs, met by a fat ginger dog and a fat cook",
+  "16_embrace": "The brothers meeting: the landowner, grown fat, sitting up in bed under a quilt, holds out his arms",
+  "17_name_day": "A name day in the village: a pail of vodka on a table, peasants cheering and bowing before the stout landowner",
+  "18_gooseberries": "Evening tea: a heaped plate of gooseberries, the happy brother with a berry in his hand and a tear on his cheek",
+  "19_night": "At night the brother in his nightshirt takes one more gooseberry, while Ivan Ivanych lies awake",
+  "20_ditch": "A man standing beside a deep ditch at sunset, a road beyond it and the planks of a bridge not yet laid",
+  "21_window": "A happy family at tea behind a lit window, and at the door a man lifting a little hammer to knock",
+  "22_appeal": "Ivan Ivanych in a dressing gown seizing Alyokhin by the hands in the drawing room",
+  "23_portraits": "Three silent men in armchairs under the portraits of generals and ladies, the maid moving softly between them",
+  "24_two_beds": "A night room with two old wooden beds, an ivory crucifix, a lamp and rain at the window",
+  "25_pipe_rain": "A pipe lying on a table at night, the rain beating against the window"
+ },
+ "focus": {
+  "01_grey_fields": [
+   [
+    0.47,
+    0.75
+   ],
+   [
+    0.28,
+    0.48
+   ],
+   [
+    0.68,
+    0.5
+   ]
+  ],
+  "02_rain_begins": [
+   [
+    0.43,
+    0.52
+   ],
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.22,
+    0.85
+   ]
+  ],
+  "03_mill": [
+   [
+    0.75,
+    0.42
+   ],
+   [
+    0.22,
+    0.72
+   ],
+   [
+    0.38,
+    0.6
+   ]
+  ],
+  "04_barn": [
+   [
+    0.45,
+    0.45
+   ],
+   [
+    0.82,
+    0.65
+   ],
+   [
+    0.6,
+    0.6
+   ]
+  ],
+  "05_pelageya": [
+   [
+    0.6,
+    0.55
+   ],
+   [
+    0.31,
+    0.65
+   ],
+   [
+    0.82,
+    0.4
+   ]
+  ],
+  "06_bathing": [
+   [
+    0.49,
+    0.65
+   ],
+   [
+    0.13,
+    0.5
+   ],
+   [
+    0.88,
+    0.55
+   ]
+  ],
+  "07_swimming": [
+   [
+    0.47,
+    0.7
+   ],
+   [
+    0.84,
+    0.32
+   ],
+   [
+    0.2,
+    0.65
+   ]
+  ],
+  "08_drawing_room": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.23,
+    0.72
+   ],
+   [
+    0.74,
+    0.65
+   ]
+  ],
+  "09_boyhood": [
+   [
+    0.6,
+    0.78
+   ],
+   [
+    0.35,
+    0.67
+   ],
+   [
+    0.4,
+    0.2
+   ]
+  ],
+  "10_whole_globe": [
+   [
+    0.54,
+    0.4
+   ],
+   [
+    0.15,
+    0.82
+   ],
+   [
+    0.7,
+    0.7
+   ]
+  ],
+  "11_office": [
+   [
+    0.65,
+    0.35
+   ],
+   [
+    0.39,
+    0.7
+   ],
+   [
+    0.62,
+    0.55
+   ]
+  ],
+  "12_plan": [
+   [
+    0.28,
+    0.38
+   ],
+   [
+    0.65,
+    0.7
+   ],
+   [
+    0.87,
+    0.35
+   ]
+  ],
+  "13_widow": [
+   [
+    0.62,
+    0.66
+   ],
+   [
+    0.22,
+    0.7
+   ],
+   [
+    0.78,
+    0.65
+   ]
+  ],
+  "14_chumbaroklov": [
+   [
+    0.54,
+    0.65
+   ],
+   [
+    0.27,
+    0.82
+   ],
+   [
+    0.84,
+    0.3
+   ]
+  ],
+  "15_red_dog": [
+   [
+    0.63,
+    0.74
+   ],
+   [
+    0.33,
+    0.62
+   ],
+   [
+    0.82,
+    0.52
+   ]
+  ],
+  "16_embrace": [
+   [
+    0.68,
+    0.45
+   ],
+   [
+    0.46,
+    0.68
+   ],
+   [
+    0.22,
+    0.32
+   ]
+  ],
+  "17_name_day": [
+   [
+    0.72,
+    0.58
+   ],
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "18_gooseberries": [
+   [
+    0.51,
+    0.68
+   ],
+   [
+    0.82,
+    0.55
+   ],
+   [
+    0.16,
+    0.55
+   ]
+  ],
+  "19_night": [
+   [
+    0.66,
+    0.6
+   ],
+   [
+    0.8,
+    0.73
+   ],
+   [
+    0.14,
+    0.72
+   ]
+  ],
+  "20_ditch": [
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.82,
+    0.53
+   ],
+   [
+    0.6,
+    0.78
+   ]
+  ],
+  "21_window": [
+   [
+    0.33,
+    0.52
+   ],
+   [
+    0.86,
+    0.56
+   ],
+   [
+    0.6,
+    0.5
+   ]
+  ],
+  "22_appeal": [
+   [
+    0.49,
+    0.58
+   ],
+   [
+    0.15,
+    0.72
+   ],
+   [
+    0.8,
+    0.4
+   ]
+  ],
+  "23_portraits": [
+   [
+    0.5,
+    0.22
+   ],
+   [
+    0.16,
+    0.72
+   ],
+   [
+    0.61,
+    0.7
+   ]
+  ],
+  "24_two_beds": [
+   [
+    0.34,
+    0.72
+   ],
+   [
+    0.67,
+    0.74
+   ],
+   [
+    0.86,
+    0.3
+   ]
+  ],
+  "25_pipe_rain": [
+   [
+    0.49,
+    0.8
+   ],
+   [
+    0.5,
+    0.33
+   ],
+   [
+    0.84,
+    0.75
+   ]
+  ]
+ },
+ "fx": {
+  "02_rain_begins": "rain",
+  "03_mill": "rain",
+  "04_barn": "rain",
+  "07_swimming": "rain",
+  "08_drawing_room": "flicker",
+  "12_plan": "flicker",
+  "19_night": "flicker",
+  "22_appeal": "flicker",
+  "24_two_beds": "flicker",
+  "25_pipe_rain": "flicker"
+ },
+ "glossary": [
+  [
+   "Ivan Ivanych, Burkin",
+   "they first appear in The Man in a Case, at the end of which Ivan Ivanych is about to begin this story; their host tells the next one, About Love."
+  ],
+  [
+   "three arshins",
+   "an arshin is about 71 cm. Tolstoy's tale “How Much Land Does a Man Need?” answers: just enough for a grave."
+  ],
+  [
+   "dessiatine",
+   "about 1.1 hectares."
+  ],
+  [
+   "cantonist",
+   "a soldier's son, brought up from childhood in a military school."
+  ],
+  [
+   "revenue office",
+   "the provincial office of the treasury; a place for petty clerks."
+  ],
+  [
+   "ruff",
+   "a small, spiny freshwater fish."
+  ],
+  [
+   "lottery bonds",
+   "state bonds that also took part in prize drawings."
+  ],
+  [
+   "land captain",
+   "an official, appointed from the nobility, with wide powers over the peasants."
+  ],
+  [
+   "half a pail",
+   "the Russian pail, a measure for vodka, held a little over 12 litres."
+  ],
+  [
+   "name day",
+   "the feast of the saint after whom a person is named."
+  ],
+  [
+   "Pushkin",
+   "the line, quoted not quite exactly, is from his poem “The Hero” (1830)."
+  ]
+ ],
+ "thumb_art": "18_gooseberries",
+ "thumb_position": "86% 50%",
+ "thumb_sub": "A STORY<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#121c2c",
+  "#131b19"
+ ],
+ "summary": "Sheltering from the rain on a friend's estate, a veterinary surgeon tells how his brother saved and starved for years to own a little place with gooseberries, and what he felt on seeing a perfectly happy man.",
+ "site_description": "A day of settled rain over the fields. Ivan Ivanych and the schoolmaster Burkin take shelter with their neighbour Alyokhin, and after a bathe, in a warm drawing room under old portraits, Ivan Ivanych tells about his brother: a timid clerk who for twenty years dreamed of a country place of his own, with gooseberries, and got it. The fruit is hard and sour; the man is happy. Chekhov's story of 1898, the second of his “little trilogy”, asks what such happiness costs, and who should knock at its door.",
+ "tags": [
+  "Chekhov",
+  "Anton Chekhov",
+  "Gooseberries",
+  "little trilogy",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "short story",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Chekhov #audiobook #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "Крыжовник",
+  "author": "Антон Чехов",
+  "names": {
+   "I": "Дождь в поле",
+   "II": "Мечта о крыжовнике",
+   "III": "Помещик",
+   "IV": "Человек с молоточком",
+   "V": "Дождь всю ночь"
+  },
+  "note": "Рассказ 1898 года, второй в «маленькой трилогии». Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки, взятый с ilibrary.ru (по Полному собранию сочинений в 30 томах, т. 10), сверен с ним; исправлена одна буква в перечне. У автора рассказ не делится на части: пять частей и их названия сделаны для этого издания.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Обложной дождь в поле. Ветеринарный врач Иван Иваныч и учитель Буркин укрываются у соседа Алёхина, и после купальни, в тёплой гостиной под старыми портретами, Иван Иваныч рассказывает о брате: робком чиновнике, который много лет мечтал о собственной усадьбе с крыжовником и получил её. Ягоды жёсткие и кислые, а человек счастлив. Рассказ Чехова 1898 года, второй в «маленькой трилогии», спрашивает, чего стоит такое счастье и кто должен постучать в его дверь.",
+  "thumb_sub": "РАССКАЗ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Чехов #аудиокнига #русскаяклассика #крыжовник #общественноедостояние",
+  "tags": [
+   "Чехов",
+   "Антон Чехов",
+   "Крыжовник",
+   "маленькая трилогия",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "рассказ",
+   "слушать книгу"
+  ]
+ }
+}

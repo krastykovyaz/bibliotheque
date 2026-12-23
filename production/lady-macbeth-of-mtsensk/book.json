@@ -1,0 +1,633 @@
+{
+ "slug": "lady-macbeth-of-mtsensk",
+ "prefix": "Lady_Macbeth_of_Mtsensk",
+ "lang": "en",
+ "title": "Lady Macbeth of the Mtsensk District",
+ "author": "Nikolai Leskov",
+ "author_ru": "Николай Лесков",
+ "year": 1865,
+ "title_original": "Леди Макбет Мценского уезда",
+ "publication_note": "first published in the journal «Эпоха», 1865, No. 1, as «Леди Макбет нашего уезда»",
+ "source_note": "Text from ru.wikisource.org, after N. S. Leskov, Collected Works in 11 volumes, Moscow, 1956, vol. 1 (the author's 1889 text, with misprints corrected from the editions of 1865 and 1867).",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV"
+ ],
+ "names": {
+  "I": "The Merchant's House",
+  "II": "The Scales",
+  "III": "A Book to Read",
+  "IV": "The Storeroom",
+  "V": "Mushrooms",
+  "VI": "Under the Apple Tree",
+  "VII": "The Husband Comes Home",
+  "VIII": "Before Daybreak",
+  "IX": "The Heir",
+  "X": "The Eve of the Feast",
+  "XI": "The Knocking",
+  "XII": "The Sentence",
+  "XIII": "The Convict Road",
+  "XIV": "The Blue Stockings",
+  "XV": "The Ferry"
+ },
+ "art": {
+  "I": "01_house",
+  "II": "04_dam",
+  "III": "07_dusk_town",
+  "IV": "10_nights_cellar",
+  "V": "13_mushrooms",
+  "VI": "17_appletree_night",
+  "VII": "20_cat",
+  "VIII": "24_open_window",
+  "IX": "29_cart_monastery",
+  "X": "31_frost_yard",
+  "XI": "34_door_lamp",
+  "XII": "37_church_vigil",
+  "XIII": "41_gates_road",
+  "XIV": "46_blue_stockings",
+  "XV": "50_volga_ferry"
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_house"
+  },
+  {
+   "id": 3,
+   "art": "02_window_day"
+  },
+  {
+   "id": 6,
+   "art": "03_rooms"
+  },
+  {
+   "id": 8,
+   "art": "04_dam"
+  },
+  {
+   "id": 9,
+   "art": "05_garden_lattice"
+  },
+  {
+   "id": 14,
+   "art": "06_yard_scales"
+  },
+  {
+   "id": 61,
+   "art": "06b_gallery"
+  },
+  {
+   "id": 76,
+   "art": "07_dusk_town"
+  },
+  {
+   "id": 87,
+   "art": "08_bedroom_evening"
+  },
+  {
+   "id": 118,
+   "art": "09_watch"
+  },
+  {
+   "id": 126,
+   "art": "10_nights_cellar"
+  },
+  {
+   "id": 128,
+   "art": "11_post_night"
+  },
+  {
+   "id": 143,
+   "art": "12_storeroom"
+  },
+  {
+   "id": 164,
+   "art": "13_mushrooms"
+  },
+  {
+   "id": 165,
+   "art": "14_graveyard"
+  },
+  {
+   "id": 171,
+   "art": "15_noon_shutters"
+  },
+  {
+   "id": 187,
+   "art": "16_samovar"
+  },
+  {
+   "id": 225,
+   "art": "17_appletree_night"
+  },
+  {
+   "id": 242,
+   "art": "18_nightingale"
+  },
+  {
+   "id": 243,
+   "art": "18b_grass"
+  },
+  {
+   "id": 261,
+   "art": "18c_blossom"
+  },
+  {
+   "id": 281,
+   "art": "18d_yard_night"
+  },
+  {
+   "id": 297,
+   "art": "19_barns_moon"
+  },
+  {
+   "id": 300,
+   "art": "20_cat"
+  },
+  {
+   "id": 316,
+   "art": "21_gate_night"
+  },
+  {
+   "id": 339,
+   "art": "22_candle_room"
+  },
+  {
+   "id": 378,
+   "art": "23_silver_watch"
+  },
+  {
+   "id": 425,
+   "art": "23b_door"
+  },
+  {
+   "id": 449,
+   "art": "24_open_window"
+  },
+  {
+   "id": 458,
+   "art": "25_candlestick"
+  },
+  {
+   "id": 472,
+   "art": "26_cellar_hatch"
+  },
+  {
+   "id": 483,
+   "art": "27_dawn_lattice"
+  },
+  {
+   "id": 491,
+   "art": "28_gate_bench"
+  },
+  {
+   "id": 494,
+   "art": "29_cart_monastery"
+  },
+  {
+   "id": 513,
+   "art": "30_samovar_night"
+  },
+  {
+   "id": 527,
+   "art": "31_frost_yard"
+  },
+  {
+   "id": 543,
+   "art": "32_boy_book"
+  },
+  {
+   "id": 580,
+   "art": "33_empty_rooms_night"
+  },
+  {
+   "id": 600,
+   "art": "34_door_lamp"
+  },
+  {
+   "id": 638,
+   "art": "35_candle"
+  },
+  {
+   "id": 655,
+   "art": "36_crowd_fence"
+  },
+  {
+   "id": 657,
+   "art": "37_church_vigil"
+  },
+  {
+   "id": 661,
+   "art": "38_shutter_light"
+  },
+  {
+   "id": 682,
+   "art": "39_cold_house"
+  },
+  {
+   "id": 690,
+   "art": "40_prison"
+  },
+  {
+   "id": 695,
+   "art": "41_gates_road"
+  },
+  {
+   "id": 701,
+   "art": "42_corridor_lamp"
+  },
+  {
+   "id": 713,
+   "art": "43_two_scarves"
+  },
+  {
+   "id": 722,
+   "art": "44_halting_station"
+  },
+  {
+   "id": 749,
+   "art": "45_road_willows"
+  },
+  {
+   "id": 779,
+   "art": "45b_corridor"
+  },
+  {
+   "id": 799,
+   "art": "46_blue_stockings"
+  },
+  {
+   "id": 805,
+   "art": "47_sleet_gate"
+  },
+  {
+   "id": 827,
+   "art": "48_drum_column"
+  },
+  {
+   "id": 829,
+   "art": "49_black_mud"
+  },
+  {
+   "id": 854,
+   "art": "50_volga_ferry"
+  },
+  {
+   "id": 880,
+   "art": "51_waves"
+  }
+ ],
+ "art_alt": {
+  "01_house": "A merchant's house behind a high fence at night, one window lit under the roof",
+  "04_dam": "A watermill and a broken dam",
+  "07_dusk_town": "A small town at twilight, domes and lit windows",
+  "10_nights_cellar": "A bottle, two glasses and sweets on a table by candlelight",
+  "13_mushrooms": "A bowl of mushrooms and a candle on a table",
+  "17_appletree_night": "Two figures on a carpet under a blossoming apple tree at night",
+  "20_cat": "A big grey cat with shining eyes on a bed",
+  "24_open_window": "A window flung open on a moonlit night, the curtain blowing",
+  "29_cart_monastery": "An empty cart on the river bank below a monastery",
+  "31_frost_yard": "A child in a fur coat in a frosty yard",
+  "34_door_lamp": "A half-open door with lamplight behind it",
+  "37_church_vigil": "A lit church on a snowy evening, crowds at the doors",
+  "41_gates_road": "Prisoners with bundles leaving the prison gates",
+  "46_blue_stockings": "A pair of blue woollen stockings with red clocks",
+  "50_volga_ferry": "A ferry crowded with prisoners on the dark Volga in falling snow"
+ },
+ "focus": {
+  "01_house": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.6,
+    0.8
+   ]
+  ],
+  "06_yard_scales": [
+   [
+    0.45,
+    0.45
+   ],
+   [
+    0.24,
+    0.7
+   ],
+   [
+    0.72,
+    0.7
+   ]
+  ],
+  "09_watch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.4,
+    0.8
+   ]
+  ],
+  "11_post_night": [
+   [
+    0.62,
+    0.62
+   ],
+   [
+    0.87,
+    0.2
+   ],
+   [
+    0.16,
+    0.2
+   ]
+  ],
+  "17_appletree_night": [
+   [
+    0.55,
+    0.8
+   ],
+   [
+    0.57,
+    0.3
+   ],
+   [
+    0.18,
+    0.2
+   ]
+  ],
+  "20_cat": [
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.25,
+    0.25
+   ],
+   [
+    0.82,
+    0.28
+   ]
+  ],
+  "46_blue_stockings": [
+   [
+    0.4,
+    0.5
+   ],
+   [
+    0.6,
+    0.55
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "50_volga_ferry": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.84,
+    0.46
+   ],
+   [
+    0.3,
+    0.85
+   ]
+  ],
+  "37_church_vigil": [
+   [
+    0.48,
+    0.55
+   ],
+   [
+    0.5,
+    0.85
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "32_boy_book": [
+   [
+    0.4,
+    0.62
+   ],
+   [
+    0.16,
+    0.3
+   ],
+   [
+    0.77,
+    0.3
+   ]
+  ]
+ },
+ "fx": {
+  "31_frost_yard": "snow",
+  "36_crowd_fence": "snow",
+  "37_church_vigil": "snow",
+  "38_shutter_light": "snow",
+  "40_prison": "snow",
+  "47_sleet_gate": "snow",
+  "50_volga_ferry": "snow",
+  "51_waves": "snow",
+  "48_drum_column": "rain",
+  "49_black_mud": "rain",
+  "08_bedroom_evening": "flicker",
+  "09_watch": "flicker",
+  "10_nights_cellar": "flicker",
+  "12_storeroom": "flicker",
+  "13_mushrooms": "flicker",
+  "22_candle_room": "flicker",
+  "23_silver_watch": "flicker",
+  "23b_door": "flicker",
+  "26_cellar_hatch": "flicker",
+  "30_samovar_night": "flicker",
+  "32_boy_book": "flicker",
+  "33_empty_rooms_night": "flicker",
+  "34_door_lamp": "flicker",
+  "39_cold_house": "flicker",
+  "42_corridor_lamp": "flicker"
+ },
+ "episodes": [
+  {
+   "title": "The Merchant House",
+   "from_part": "I",
+   "to_part": "VI",
+   "thumb_art": "17_appletree_night",
+   "blurb": "Five years of silence in a rich merchant's house, and then a spring when the mill dam breaks and the master is away. Katerina Lvovna meets the new clerk Sergei.",
+   "title_ru": "Купеческий дом",
+   "blurb_ru": "Пять лет тишины в богатом купеческом доме, а потом весна, когда прорвало мельничную плотину и хозяин уехал. Катерина Львовна знакомится с новым приказчиком Сергеем."
+  },
+  {
+   "title": "Husband and Heir",
+   "from_part": "VII",
+   "to_part": "XI",
+   "thumb_art": "20_cat",
+   "blurb": "The husband comes home in the night. Later a boy arrives from Livny with a claim on the family money, and winter comes to the house.",
+   "title_ru": "Муж и наследник",
+   "blurb_ru": "Ночью возвращается муж. А потом из Ливен приезжает мальчик, у которого есть права на семейный капитал, и в дом приходит зима."
+  },
+  {
+   "title": "The Convict Road",
+   "from_part": "XII",
+   "to_part": "XV",
+   "thumb_art": "50_volga_ferry",
+   "blurb": "The town learns the truth. Katerina and Sergei set out with a convict party towards Siberia, by way of Nizhny and Kazan to the crossing of the Volga.",
+   "title_ru": "Этап",
+   "blurb_ru": "Город узнаёт правду. Катерина и Сергей идут по этапу в Сибирь, через Нижний и Казань, к переправе через Волгу."
+  }
+ ],
+ "glossary": [
+  [
+   "Mtsensk",
+   "a district town in the Oryol province, south of Moscow."
+  ],
+  [
+   "Ilvovna",
+   "the way the servants say the patronymic Lvovna."
+  ],
+  [
+   "Seryozha, Seryoga",
+   "familiar forms of the name Sergei."
+  ],
+  [
+   "clerk",
+   "here a merchant's hired man, who looks after barns, goods and workers."
+  ],
+  [
+   "pood, pound",
+   "Russian weights: a pood is 40 pounds, about 16 kilograms."
+  ],
+  [
+   "verst",
+   "about 1.07 kilometres (two thirds of a mile)."
+  ],
+  [
+   "Kiev Caves",
+   "the “Lives of the Fathers” of the Kiev monastery, a pious old book."
+  ],
+  [
+   "samovar",
+   "a metal urn that boils water for tea."
+  ],
+  [
+   "icon lamp",
+   "a small oil lamp kept burning before the holy images."
+  ],
+  [
+   "name day",
+   "the feast of the saint a person is named after."
+  ],
+  [
+   "quitrent bailiff",
+   "the manager of an estate whose peasants paid rent in money."
+  ],
+  [
+   "Epiphany water",
+   "water blessed at the feast of Epiphany, kept against evil."
+  ],
+  [
+   "Presentation",
+   "the Presentation of the Virgin in the Temple, a great feast late in November."
+  ],
+  [
+   "halting station",
+   "a prison house on the road where convict parties spent the night."
+  ],
+  [
+   "Old Believer",
+   "a member of the church that broke away over the reforms of the 17th century."
+  ]
+ ],
+ "thumb_art": "01_house",
+ "thumb_position": "50% 50%",
+ "cover_bg": [
+  "#10142e",
+  "#171020"
+ ],
+ "summary": "A young merchant's wife, bored to numbness in a locked house, falls in love with her husband's clerk, and will let nothing stand in the way. Leskov's tale of passion and crime in provincial Russia, told without mercy and without comment.",
+ "site_description": "Katerina Lvovna Izmailova has spent five childless years in a rich, silent merchant's house in the Mtsensk district, married to a man more than twice her age. When the mill dam breaks and her husband goes away, she meets the clerk Sergei. What begins as an escape from boredom becomes a passion that will stop at nothing, and ends on the convict road to Siberia. Leskov's dark masterpiece of 1865, the source of Shostakovich's opera. A book for adult readers: it contains murder, including the murder of a child.",
+ "tags": [
+  "Leskov",
+  "Nikolai Leskov",
+  "Lady Macbeth of Mtsensk",
+  "Lady Macbeth of the Mtsensk District",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Leskov #audiobook #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "Леди Макбет Мценского уезда",
+  "author": "Николай Лесков",
+  "names": {
+   "I": "Купеческий дом",
+   "II": "Весы",
+   "III": "Книжечку почитать",
+   "IV": "Кладовая",
+   "V": "Грибки",
+   "VI": "Под яблоней",
+   "VII": "Возвращение мужа",
+   "VIII": "До зари",
+   "IX": "Наследник",
+   "X": "Под праздник",
+   "XI": "Стук в окна",
+   "XII": "Приговор",
+   "XIII": "Этап",
+   "XIV": "Синие чулки",
+   "XV": "Паром"
+  },
+  "note": "Очерк, напечатанный в 1865 году. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с ru.wikisource.org, по изданию: Н. С. Лесков, Собрание сочинений в 11 томах, М.: Гослитиздат, 1956, т. 1.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Молодая купчиха Катерина Львовна Измайлова пять лет скучает в богатом и пустом доме за немолодым мужем. Когда муж уезжает на прорванную плотину, она сходится с приказчиком Сергеем, и ради этой любви уже не останавливается ни перед чем. Мрачный очерк Лескова 1865 года, по которому Шостакович написал оперу. Книга для взрослых: в ней есть убийства, в том числе убийство ребёнка.",
+  "thumb_sub": "ОЧЕРК<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Лесков #аудиокнига #русскаяклассика #ледимакбет #общественноедостояние",
+  "tags": [
+   "Лесков",
+   "Николай Лесков",
+   "Леди Макбет Мценского уезда",
+   "Катерина Измайлова",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

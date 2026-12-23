@@ -1,0 +1,198 @@
+{
+ "realign": [
+  {
+   "egid": 2798,
+   "ru_from": 9447,
+   "ru_to": 9448,
+   "why": "English ends before 'now his offer had become superfluous', which is E2799 (R9449); range overlapped"
+  },
+  {
+   "egid": 2947,
+   "ru_from": 9784,
+   "ru_to": 9786,
+   "why": "first sentence (trousseau taken across the Volga) is the end of R9784, not R9785 only; range started too late"
+  },
+  {
+   "egid": 2965,
+   "ru_from": 9888,
+   "ru_to": 9890,
+   "why": "English stops at 'keep those notes'; sculptor confession R9891-9897 (verse, Phidias, Praxiteles) not rendered"
+  },
+  {
+   "egid": 2999,
+   "ru_from": 9948,
+   "ru_to": 9948,
+   "why": "woman's second lie in the hall (R9949) is not rendered"
+  }
+ ],
+ "diff_fixes": [
+  {
+   "id": 588,
+   "action": "delete",
+   "why": "not a difference, English matches"
+  },
+  {
+   "id": 589,
+   "action": "edit",
+   "kind": "condensed",
+   "note": "Russian: next morning they ride off after tea and a heavy breakfast and board Tushin's ferry (паром); English says only 'crossed the river in Tushin's boat', not a river-less error"
+  },
+  {
+   "id": 596,
+   "action": "delete",
+   "why": "trivial, the dash is the same cut-off"
+  },
+  {
+   "id": 597,
+   "action": "edit",
+   "kind": "omitted",
+   "note": "Raisky's interjections 'Ужели что-нибудь вышло наружу?' and 'В кого же?' and Tatiana's turning away are dropped; the rest is a fair condensation"
+  },
+  {
+   "id": 598,
+   "action": "edit",
+   "kind": "omitted",
+   "note": "Russian: Ulyana Andreevna had hinted to Raisky about his fussing around Vera; English drops her and keeps only Paulina Karpovna noticing (which is in R9587), so no name error"
+  },
+  {
+   "id": 599,
+   "action": "delete",
+   "why": "English says Paulina Karpovna correctly; no error"
+  },
+  {
+   "id": 603,
+   "action": "delete",
+   "why": "trivial; E2863 renders R9605-9607 faithfully"
+  },
+  {
+   "id": 609,
+   "action": "delete",
+   "why": "Tatiana speaks of herself as grandmother; first person is a fair rendering"
+  },
+  {
+   "id": 611,
+   "action": "delete",
+   "why": "trivial"
+  },
+  {
+   "id": 617,
+   "action": "edit",
+   "kind": "other",
+   "note": "the request for air is kept in place (R9734) but Raisky's parenthetical thought 'enough invented?' becomes narration in E2915"
+  },
+  {
+   "id": 618,
+   "action": "edit",
+   "kind": "omitted",
+   "note": "Tiet Nikonich is Tit Nikonych Vatutin (same man), so the name is not changed; only the orangery (в оранжерее) is omitted"
+  },
+  {
+   "id": 620,
+   "action": "delete",
+   "why": "trivial"
+  },
+  {
+   "id": 624,
+   "action": "edit",
+   "kind": "mistranslated",
+   "note": "Russian: Ulyana wrote to the landlady of her lodging (хозяйке квартиры) to send the warm salop; English says 'housekeeper'"
+  },
+  {
+   "id": 627,
+   "action": "edit",
+   "kind": "mistranslated",
+   "note": "Russian 'Выдумал какую-то осмысленную и одухотворенную Венеру!' is Raisky mocking his past folly; English turns it into 'A Venus of living marble is born of my imagination' as a positive claim"
+  },
+  {
+   "id": 631,
+   "action": "delete",
+   "why": "R9940 is already listed as omitted"
+  },
+  {
+   "id": 637,
+   "action": "delete",
+   "why": "trivial"
+  },
+  {
+   "id": 638,
+   "action": "delete",
+   "why": "trivial"
+  }
+ ],
+ "differences_add": [
+  {
+   "egid": 2810,
+   "ru": [
+    9463,
+    9463
+   ],
+   "kind": "mistranslated",
+   "ru_text": "жалеет, что послала вас",
+   "en_text": "repents having sent this",
+   "note": "Russian: she regrets having sent Tushin; English 'sent this' (the note)"
+  },
+  {
+   "egid": 2944,
+   "ru": [
+    9776,
+    9776
+   ],
+   "kind": "mistranslated",
+   "ru_text": "другую драму, не опасную для ее героев",
+   "en_text": "another drama no less dangerous to those who took part",
+   "note": "meaning reversed: Russian says the old drama is no longer dangerous (forty years old)"
+  },
+  {
+   "egid": 3003,
+   "ru": [
+    9957,
+    9957
+   ],
+   "kind": "mistranslated",
+   "ru_text": "На дне швейцарских обрывов мелькал образ Веры",
+   "en_text": "saw once more before him the precipice overlooking the narrow plain of the Volga",
+   "note": "Russian: Vera's image flits at the bottom of Swiss precipices and over the rocks; the Volga precipice scene is the translator's addition"
+  },
+  {
+   "egid": 2795,
+   "ru": [
+    9443,
+    9443
+   ],
+   "kind": "omitted",
+   "ru_text": "А колебать бабушкину мораль я не нахожу нужным",
+   "en_text": "(none)",
+   "note": "Tushin's second sentence about not shaking Grandmother's morality is dropped"
+  },
+  {
+   "egid": 2878,
+   "ru": [
+    9655,
+    9655
+   ],
+   "kind": "added",
+   "ru_text": "Тот уезжает завтра или послезавтра",
+   "en_text": "he could not bring Mark's name over his lips",
+   "note": "translator's added psychological aside"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "gid": 9461,
+   "old": "покачал ель",
+   "new": "покачал головой"
+  },
+  {
+   "gid": 9511,
+   "old": "снисхожденм",
+   "new": "снисхождением"
+  },
+  {
+   "gid": 9517,
+   "old": "своем судьбы",
+   "new": "своей судьбы"
+  }
+ ],
+ "en_fixes": [],
+ "summary": "Alignment of chunk 15 was very reliable: only 4 range corrections (small overlaps/over-wide ends at E2798, E2947, E2965, E2999). Many first-aligner diffs were trivial or wrong (e.g. Tiet Nikonich = Vatutin, 'Paulina Markovna' not in the text, boat vs ferry) and were deleted or edited; I added 5 real differences (reversed 'no longer dangerous', Swiss precipices turned into the Volga, 'sent you' as 'sent this') and 3 Russian scan typos."
+}

@@ -1,0 +1,33 @@
+{
+"realign": [
+{"egid":1997,"ru_from":7559,"ru_to":7564,"why":"last English sentence (an inner voice told him Tatiana Markovna alone could do it) renders R7564 'Бабушка!' shown as omitted"},
+{"egid":2031,"ru_from":7641,"ru_to":7643,"why":"'as she saw how grimly he avoided her questioning glance' renders R7641 (shown as omitted)"},
+{"egid":2072,"ru_from":7767,"ru_to":7769,"why":"'Did you read them with him?' renders R7769 'С кем же читала, с Козловым?'; E2073 answers it"},
+{"egid":2109,"ru_from":7841,"ru_to":7843,"why":"'reminded her that she had a commission for him' renders R7843 'А что же поручение — какое?'"},
+{"egid":2110,"ru_from":7844,"ru_to":7846,"why":"last sentence (could you be up as early as eight o'clock on her birthday) renders the question in R7846"}
+],
+"diff_fixes": [
+{"id":431,"action":"delete","why":"misplaced duplicate of DIFF#432: R7482 has no Ayanov letter; the omitted letter stretch R7491-R7525 is covered by #432"},
+{"id":434,"action":"delete","why":"R7564 'Бабушка!' is rendered by E1997 after the realign"},
+{"id":446,"action":"delete","why":"'С кем же читала, с Козловым?' is rendered in E2072 ('Did you read them with him?')"},
+{"id":447,"action":"delete","why":"Raisky's question about Nikolai Ivanovich's view of Spinoza is rendered in E2086"},
+{"id":448,"action":"edit","kind":"mistranslated","note":"Vera's answer 'О неверующих' (I pray for unbelievers) is dropped; English makes Raisky's guess about her anxiety the only content, and Vera's reply is lost"},
+{"id":450,"action":"delete","why":"'Прошло два дня' = 'Two days had passed' is a plain rendering, not a difference"}
+],
+"differences_add": [
+{"egid":1987,"ru":[7526,7526],"kind":"added","ru_text":"Райский сунул письмо в ящик","en_text":"Raisky laughed as he went out into the garden","note":"English has Raisky laughing; Russian only has him put the letter away and go to the garden"},
+{"egid":2005,"ru":[7588,7588],"kind":"mistranslated","ru_text":"Мое вернее: твой идол — волк!","en_text":"I compare passion to a wolf","note":"Russian: your idol (the unnamed lover) is a wolf; English turns it into passion, losing the probing of the lover's identity"},
+{"egid":2021,"ru":[7621,7621],"kind":"condensed","ru_text":"Скажи мне, кого ты любишь, все обстоятельства, имя!","en_text":"(none)","note":"Vera's demand that he tell her whom she loves (name, circumstances) is dropped; English ends with the precipice remark"},
+{"egid":2084,"ru":[7787,7787],"kind":"mistranslated","ru_text":"Волохов раздавал эти же книги","en_text":"Volokov borrowed these books","note":"раздавал = handed out/lent; English says borrowed"},
+{"egid":2089,"ru":[7797,7797],"kind":"mistranslated","ru_text":"Вон там, указывая назад на церковь, где мы сейчас были!.. Я это до него знала","en_text":"she pointed to the little chapel now in sight","note":"Russian: she points back to the church they just left and says she knew this before him; English makes it the little chapel ahead and drops the last clause"}
+],
+"ru_fixes": [
+{"gid":7463,"old":"криви","new":"крови"}
+],
+"en_fixes": [
+{"egid":2087,"old":"He says.”","new":"He says,”"},
+{"egid":2133,"old":"last time.”","new":"last time,”"},
+{"egid":2061,"old":"sleeve “Come!”","new":"sleeve. “Come!”"}
+],
+"summary": "Chunk 11 (E1935-E2149, Russian R7408-R7923) was reliable: 5 realigns where an English sentence renders a paragraph the aligner had marked as omitted or outside the range. 5 first-aligner diffs deleted (one duplicate, three now covered by realigns or rendered, one trivial) and 1 edited; 5 differences added; 1 Russian scan error (криви -> крови) and 3 English punctuation typos."
+}

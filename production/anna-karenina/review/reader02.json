@@ -1,0 +1,177 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.XI",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": []
+    }
+   ],
+   "why": "R4 'Зачем мне знать Вронского?' в EN отсутствует; E3 соответствует только R3"
+  },
+  {
+   "chapter": "1.XIII",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      4
+     ]
+    }
+   ],
+   "why": "E3 покрывает R3+R4, E4 - R5 (монолог Кити)"
+  },
+  {
+   "chapter": "1.XVI",
+   "replace_groups_from_index": 4,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4,
+      5
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      7
+     ]
+    }
+   ],
+   "why": "E4+E5=R4, E6=R5 (размышление), E7=R6"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.X",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "под бронзовым бра",
+   "en": "under the bronze chandelier",
+   "note": "бра - настенный светильник, не люстра"
+  },
+  {
+   "chapter": "1.X",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "Да каплунов, что ли, ну и консервов.",
+   "en": "and capons, perhaps, and then sweets.",
+   "note": "консервов (консервированное/заготовки) переданы как sweets"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_par": 4,
+   "en_par": null,
+   "kind": "omission",
+   "ru": "— Зачем мне знать Вронского?",
+   "en": "",
+   "note": "реплика Левина пропущена, ответ Облонского склеен с предыдущим абзацем"
+  },
+  {
+   "chapter": "1.XIII",
+   "ru_par": 4,
+   "en_par": 3,
+   "kind": "softened",
+   "ru": "оскорбить человека, которого она любит",
+   "en": "to wound a man whom she liked",
+   "note": "любит - liked: смягчено"
+  },
+  {
+   "chapter": "1.XIV",
+   "ru_par": 66,
+   "en_par": null,
+   "kind": "omission",
+   "ru": "Старый князь иногда «ты», иногда «вы» говорил Левину.",
+   "en": "",
+   "note": "предложение опущено"
+  },
+  {
+   "chapter": "1.XV",
+   "ru_par": 13,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "вижу перепела, как этот щелкопер",
+   "en": "I see a peacock, like this feather-head",
+   "note": "перепел (quail) переведён как peacock"
+  },
+  {
+   "chapter": "1.XVII",
+   "ru_par": 26,
+   "en_par": 28,
+   "kind": "mistranslation",
+   "ru": "Поезд вышел",
+   "en": "The train's signaled",
+   "note": "поезд вышел (отправился со станции) - не сигнал"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.X",
+   "old": "оказал Степан",
+   "new": "сказал Степан",
+   "why": "опечатка: оказал вместо сказал"
+  },
+  {
+   "chapter": "1.X",
+   "old": "ужасно люблю Но, ради",
+   "new": "ужасно люблю. Но, ради",
+   "why": "пропущена точка"
+  },
+  {
+   "chapter": "1.X",
+   "old": "простить может..",
+   "new": "простить может.",
+   "why": "лишняя точка"
+  },
+  {
+   "chapter": "1.XV",
+   "old": "перебила княгиня. — то мы",
+   "new": "перебила княгиня, — то мы",
+   "why": "сломана пунктуация: точка вместо запятой перед маленькой буквой"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read all nine chapters (1.X-1.XVIII) of group 1 in full, every machine group RU against EN, by eye; the aligned pairs were checked for shifts (only three found). Substantive differences are few because Garnett is close to the original; I listed only clear omissions and mistranslations and left out free style choices and minor softenings. RU and EN were also scanned by script for digits, mixed Latin/Cyrillic, doubled words and broken punctuation; no EN scan errors found (ellipses with spaces are Garnett's style). Small things may have been missed in long paragraphs, e.g. 1.XII R5 and 1.XIV R19."
+}

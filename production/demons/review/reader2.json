@@ -1,0 +1,326 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.III",
+   "replace_groups_from_index": 305,
+   "replace_groups_to_index": 309,
+   "new_groups": [
+    {
+     "ru": [
+      315,
+      316
+     ],
+     "en": [
+      312,
+      313
+     ]
+    },
+    {
+     "ru": [
+      317,
+      318,
+      319,
+      320
+     ],
+     "en": [
+      314,
+      315,
+      316,
+      317,
+      318
+     ]
+    }
+   ],
+   "why": "Lebyadkin's quatrain: the four Russian verse lines RU[317-320] are rendered by Garnett as five English lines EN[314-318], but EN[314] was left in the group of the prose line RU[316] and the verse was shifted by one line after that. RU[321] correctly pairs with EN[319]."
+  },
+  {
+   "chapter": "1.III",
+   "replace_groups_from_index": 312,
+   "replace_groups_to_index": 313,
+   "new_groups": [
+    {
+     "ru": [
+      323
+     ],
+     "en": [
+      321,
+      322
+     ]
+    },
+    {
+     "ru": [
+      324
+     ],
+     "en": [
+      323
+     ]
+    }
+   ],
+   "why": "EN[322] 'A variation:' translates the tail 'Варьянт:' of RU[323], not the first verse line RU[324] ('И порхает звезда на коне' = EN[323] 'Among the Amazons a star,'). The verse lines RU[325-328] pair correctly with EN[324-327] already."
+  },
+  {
+   "chapter": "1.IV",
+   "replace_groups_from_index": 70,
+   "replace_groups_to_index": 80,
+   "new_groups": [
+    {
+     "ru": [
+      70,
+      71
+     ],
+     "en": [
+      75
+     ]
+    },
+    {
+     "ru": [
+      72
+     ],
+     "en": [
+      76
+     ]
+    },
+    {
+     "ru": [
+      73
+     ],
+     "en": [
+      77
+     ]
+    },
+    {
+     "ru": [
+      74
+     ],
+     "en": [
+      78
+     ]
+    },
+    {
+     "ru": [
+      75
+     ],
+     "en": [
+      79
+     ]
+    },
+    {
+     "ru": [
+      76
+     ],
+     "en": [
+      80
+     ]
+    },
+    {
+     "ru": [
+      77
+     ],
+     "en": [
+      81
+     ]
+    },
+    {
+     "ru": [
+      78
+     ],
+     "en": [
+      82
+     ]
+    },
+    {
+     "ru": [
+      79
+     ],
+     "en": [
+      83
+     ]
+    },
+    {
+     "ru": [
+      80
+     ],
+     "en": [
+      84
+     ]
+    },
+    {
+     "ru": [
+      81
+     ],
+     "en": [
+      85,
+      86,
+      87,
+      88
+     ]
+    }
+   ],
+   "why": "Lebyadkin's letter: the address 'Милостивая государыня, Елизавета Николаевна!' (RU[70],[71]) is one English line EN[75]; every verse line after it was paired one English line too late (RU[71]=EN[76] etc.), so the whole poem and the line 'Составил неученый за спором' (RU[80]) sit against the wrong English. Correct: RU[72..79] = EN[76..83] line by line, RU[80] = EN[84] 'Composed by an unlearned man...', RU[81] = EN[85-88] (prose of the letter; EN[87-88] is the signature couplet absent in the Russian copy)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.III",
+   "ru_par": 12,
+   "en_par": 12,
+   "kind": "mistranslation",
+   "ru": "о том, что все кричат о новых идеях и как это ко всем пристало",
+   "en": "how they were all in a hubbub over the new ideas, and how charmingly this suited him",
+   "note": "Liputin's remark is that the new ideas have caught on with everyone ('пристало ко всем'); Garnett turns it into a remark about Liputin himself being delighted. Minor."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 36,
+   "en_par": 34,
+   "kind": "other",
+   "ru": "Не заговаривайте и не напоминайте.",
+   "en": "Don't speak of me, don't mention me.—V. S.",
+   "note": "The English gives Varvara Petrovna's signature 'V. S.' after the first two notes (EN[34], EN[36]); the Russian copy has the signature only on the third note (RU[40] 'В. С.'). Probably the signatures dropped out of this Russian text (RU[36], RU[38]); not added."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 106,
+   "en_par": 100,
+   "kind": "mistranslation",
+   "ru": "прежде он только штабс-капитаном себя называл",
+   "en": "he used only to call himself a lieutenant before",
+   "note": "'штабс-капитан' (staff-captain) is rendered 'lieutenant'; the point is the step up from staff-captain to captain."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 100,
+   "en_par": 95,
+   "kind": "softening",
+   "ru": "Как? Как это вы сказали... ах черт!",
+   "en": "What! What's that you said? Ach, I say!",
+   "note": "Kirillov's 'ах черт!' (oh, devil!) softened to 'Ach, I say!'. Slight."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 45,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "отражать деспотизм великодушием",
+   "en": "to repel despotism by moral force",
+   "note": "'великодушием' (magnanimity) becomes 'moral force'. Minor."
+  },
+  {
+   "chapter": "1.III",
+   "ru_par": 206,
+   "en_par": 201,
+   "kind": "mistranslation",
+   "ru": "два ятагана накрест, а над ними настоящая черкесская шашка",
+   "en": "two crossed daggers and above them a genuine Circassian sabre",
+   "note": "yataghans rendered as 'daggers'. Minor."
+  },
+  {
+   "chapter": "1.IV",
+   "ru_par": 81,
+   "en_par": 87,
+   "kind": "addition",
+   "ru": "(the letter ends at 'Письмо от инфузории разуметь в стихах.')",
+   "en": "Captain Lebyadkin your most humble friend. / And he has time no end.",
+   "note": "The English has the signature couplet of the letter (EN[87],[88]) which is absent from this Russian copy (the original has it: 'Капитан Лебядкин, ваш нижайший друг и тем временем досуг имеет'). Looks like a gap in the Russian text, not an addition by Garnett; Russian not changed."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.III",
+   "old": "с каким- то особенным",
+   "new": "с каким-то особенным",
+   "why": "stray space after hyphen"
+  },
+  {
+   "chapter": "1.III",
+   "old": "Липутин позабыл хихикнуть,",
+   "new": "Липутин позабыл хихикнуть.",
+   "why": "paragraph ends with a comma before a new paragraph; should be a full stop"
+  },
+  {
+   "chapter": "1.III",
+   "old": "дома Филлиппова",
+   "new": "дома Филиппова",
+   "why": "doubled letter in the name Филиппов (spelled Филиппова everywhere else)"
+  },
+  {
+   "chapter": "1.IV",
+   "old": "Дарья Павловна с ней отправилсь",
+   "new": "Дарья Павловна с ней отправилась",
+   "why": "truncated word"
+  },
+  {
+   "chapter": "1.IV",
+   "old": "на Цыпочки",
+   "new": "на цыпочки",
+   "why": "stray capital letter"
+  },
+  {
+   "chapter": "1.IV",
+   "old": "Варвары Пет ровны",
+   "new": "Варвары Петровны",
+   "why": "word broken by a space"
+  },
+  {
+   "chapter": "1.IV",
+   "old": "под хватил ее лакей",
+   "new": "подхватил ее лакей",
+   "why": "word broken by a space"
+  },
+  {
+   "chapter": "1.IV",
+   "old": "голубчик shère cousine",
+   "new": "голубчик chère cousine",
+   "why": "typo: s for c in French chère"
+  },
+  {
+   "chapter": "1.IV",
+   "old": "Эксплуататор- хозяин",
+   "new": "Эксплуататор-хозяин",
+   "why": "stray space after hyphen"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.III",
+   "old": "with intense enjoyment,",
+   "new": "with intense enjoyment.",
+   "why": "paragraph ends with a comma before a new paragraph of dialogue"
+  },
+  {
+   "chapter": "1.III",
+   "old": "Dieu, Dieu.\" he",
+   "new": "Dieu, Dieu!\" he",
+   "why": "full stop in place of the exclamation mark (the Russian has an exclamation)"
+  },
+  {
+   "chapter": "1.III",
+   "old": "writing something, wasn't he?",
+   "new": "writing something, wasn't he?\"",
+   "why": "closing quotation mark missing"
+  },
+  {
+   "chapter": "1.III",
+   "old": "la societé humaine",
+   "new": "la société humaine",
+   "why": "missing/misplaced French accent (société)"
+  }
+ ],
+ "uncertain": [
+  "1.III EN[178] 'how they were transited' (RU 'как перевозят'): looks like a slip for 'transported' but may be Garnett's own wording; not changed.",
+  "1.IV EN[75] 'Gracious Lady \"Lizaveta Nikolaevna!' has a stray quotation mark in the middle of the line (Russian: 'Милостивая государыня, Елизавета Николаевна!'); the right correction (comma? remove the mark?) is not certain, not changed.",
+  "1.IV EN[340] \"Mais qu'avez vous donc, Lise?\" lacks the hyphen of 'avez-vous' (RU[317] has it); likely Garnett's own print, not changed.",
+  "1.IV RU[215] 'Вот я \"кошечке\" — то пуще всего': the particle looks like '\"кошечке\"-то' with a dash and spaces inserted; not changed.",
+  "1.III RU[36] and RU[38]: signature 'В. С.' missing after the first two notes (present in RU[40] and in the English); not added because it is content.",
+  "1.IV RU[81]: the closing couplet of the letter ('Капитан Лебядкин, ваш нижайший друг / И тем временем досуг имеет') is missing in the Russian copy while the English has it; not added."
+ ],
+ "source_notes": [
+  "1.IV: the Russian has 7 section markers (§ I at RU[0], § II RU[31], § III RU[107], § IV RU[135], § V RU[187], § VI RU[237], § VII RU[281]); the English has 6: the marker § V is missing in the English (EN[198], the Lebyadkins' rooms, begins section V without a marker, so the machine group G185 pairs RU[187] '§ V' + RU[188] with EN[198] alone). Alignment itself is correct there; EN has no marker to match.",
+  "1.III has 10 section markers in both texts (§ I ... § X), matching.",
+  "The Russian copy sometimes joins a short line of narration to the neighbouring speech in one paragraph (1.III RU[46-47] merged in EN[44], RU[218], RU[254], RU[269], RU[300]) where the English splits them: harmless, groups cover it.",
+  "In the Russian copy, Russian verse lines are one paragraph per line, as in the English; 1.III RU[317-321] and RU[324-328], 1.IV RU[72-79], RU[218-221], RU[242-251] are the verse passages (the first three were mis-paired by the machine).",
+  "English: no footnote markers, no stray page numbers found in these two chapters; Russian: no footnote markers either. A few OCR-like word breaks in the Russian of 1.IV (listed in ru_fixes).",
+  "Garnett's translation of these two chapters is complete; I found no omission of a sentence or more except the missing signature lines noted above."
+ ],
+ "coverage": "Read every group of 1.III (354 groups) and 1.IV (327 groups) in both languages, comparing the Russian and English paragraph by paragraph; the long monologues (Stepan Trofimovitch G337 in 1.III, Marya Timofyevna G203 and the cathedral scene in 1.IV) were read through but compared at a coarser level for small word-level slips, and the scan-error check was done by eye plus a script scan for mixed alphabets, stray spaces and doubled words."
+}

@@ -1,0 +1,22 @@
+{
+"alignment_fixes":[{"chapter":"4.4.X","replace_groups_from_index":0,"replace_groups_to_index":0,"new_groups":[{"ru":[0,1],"en":[0]},{"ru":[2],"en":[1]}],"why":"RU[0] breaks off mid-sentence and continues in RU[1] (one sentence); EN[0] covers RU[0-1], EN[1] covers RU[2]."}],
+"differences":[
+{"chapter":"4.4.X","ru_par":2,"en_par":1,"kind":"addition","ru":"требуемого Кутузовым образа действий","en":"the one Kutúzov and the general mass of the army demanded","note":"Maude adds 'and the general mass of the army' (Tolstoy's wording in other editions/Maude source); not in this Russian text."},
+{"chapter":"4.4.XIV","ru_par":8,"en_par":8,"kind":"addition","ru":"в Грановитую палату","en":"to the Faceted Palace in the Krémlin","note":"'in the Krémlin' is explanatory addition by Maude; trivial."}
+],
+"ru_fixes":[{"chapter":"4.4.XV","old":"на лицо дамы в черном платье и сказала?","new":"на лицо дамы в черном платье и сказала:","why":"question mark instead of colon before direct speech"}],
+"en_fixes":[],
+"ru_source_decisions":[],
+"captions":{
+"4.4.IX":{"en":"Rambal and Morel at the fire","ru":"Рамбаль и Морель у костра"},
+"4.4.X":{"en":"The Berëzina and Kutúzov at Vílna","ru":"Березина и Кутузов в Вильне"},
+"4.4.XI":{"en":"The Emperor and Kutúzov part ways","ru":"Государь и Кутузов расходятся"},
+"4.4.XII":{"en":"Pierre recovers in Orël","ru":"Пьер выздоравливает в Орле"},
+"4.4.XIII":{"en":"Pierre's new calm; journey to Moscow","ru":"Новый Пьер; дорога в Москву"},
+"4.4.XIV":{"en":"Moscow comes back to life","ru":"Москва возвращается к жизни"},
+"4.4.XV":{"en":"Pierre meets Natásha at Princess Mary's","ru":"Пьер встречает Наташу у княжны Марьи"}
+},
+"uncertain":["4.4.IX G21/G22: RU[25] ends '— И всё затихло.' and EN[27] begins 'They all grew silent.' before the stars sentence; one English paragraph covers the end of RU[25] and RU[26]; cannot be fixed by regrouping, left as is."],
+"source_notes":"No source disagreements in these chapters. Maude renders French songs/phrases in English; footnote translations in brackets match.",
+"coverage":"All seven chapters (4.4.IX-XV) read in full, every group both languages; no omissions of a sentence or more found."
+}

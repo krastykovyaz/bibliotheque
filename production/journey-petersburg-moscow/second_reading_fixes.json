@@ -1,0 +1,53 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "Who the devil is throttling me?",
+   "new": "Who the devil is it now?",
+   "why": "II.3: idiom 'кого черт давит' means 'who the devil is that', not that someone is being throttled",
+   "severity": "minor"
+  },
+  {
+   "old": "but they will not suffer not only a wish but even a thought to arise in us",
+   "new": "but they will suffer neither a wish nor even a thought to arise in us",
+   "why": "XVII.5: broken English (double negative construction)",
+   "severity": "minor"
+  },
+  {
+   "old": "the arrow of sickness and the sting of evil quivers, driven home",
+   "new": "the arrow of sickness and the sting of evil quiver, driven home",
+   "why": "XVII.5: subject-verb agreement",
+   "severity": "minor"
+  },
+  {
+   "old": "to obtain permission to establish a free printing press in that town",
+   "new": "to obtain permission to establish a free printing press in this town",
+   "why": "XVIII.0: 'в сем городе' is this town (Torzhok); 'that town' reads as Petersburg",
+   "severity": "minor"
+  },
+  {
+   "old": "are all great landed proprietors",
+   "new": "are great landed proprietors",
+   "why": "XIX.13: broken English, doubled 'all ... are all'",
+   "severity": "minor"
+  },
+  {
+   "old": " This recruit was being delivered from an economic village, one of those that had formerly belonged to the Church.",
+   "new": " This recruit was being delivered from an economic village.",
+   "why": "XXI.7: invented explanatory clause not in the Russian",
+   "severity": "minor"
+  },
+  {
+   "old": "You're not the only one whose nose she has wiped",
+   "new": "You're not the only one she's got the better of",
+   "why": "XIV.46: calque of idiom 'нос утерла' (to get the better of)",
+   "severity": "minor"
+  },
+  {
+   "old": "overgrown with dirt at least two inches thick",
+   "new": "overgrown with dirt at least a vershok thick",
+   "why": "XXIV.6: 'вершок' is about 1.75 inches, not two; vershoks used elsewhere",
+   "severity": "minor"
+  }
+ ]
+}

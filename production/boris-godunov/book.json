@@ -1,0 +1,1038 @@
+{
+  "slug": "boris-godunov",
+  "prefix": "Boris_Godunov",
+  "lang": "en",
+  "title": "Boris Godunov",
+  "author": "Alexander Pushkin",
+  "author_ru": "Александр Пушкин",
+  "year": 1825,
+  "title_original": "Борис Годунов",
+  "publication_note": "a verse drama in twenty-three scenes, written at Mikhailovskoye in 1825 and first printed in 1831",
+  "source_note": "Russian text from ilibrary.ru (ilibrary.ru/text/465), checked against A. S. Pushkin, Collected Works in 10 volumes (Moscow, 1959-1962), vol. 4 (rvb.ru).",
+  "translated_from": "the Russian original",
+  "text_note": "A new English translation from the Russian original, line for line, mostly in blank verse; the prose scenes are in prose. Pushkin’s Latin, French and German phrases are given in English. The play has no acts: its twenty-three scenes are the parts of this edition.",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+    "X",
+    "XI",
+    "XII",
+    "XIII",
+    "XIV",
+    "XV",
+    "XVI",
+    "XVII",
+    "XVIII",
+    "XIX",
+    "XX",
+    "XXI",
+    "XXII",
+    "XXIII"
+  ],
+  "names": {
+    "I": "Kremlin Chambers",
+    "II": "Red Square",
+    "III": "The Maiden’s Field. Novodevichy Convent",
+    "IV": "Kremlin Chambers",
+    "V": "Night. A Cell in the Miracles Monastery",
+    "VI": "The Patriarch’s Chambers",
+    "VII": "The Tsar’s Chambers",
+    "VIII": "An Inn on the Lithuanian Border",
+    "IX": "Moscow. Shuisky’s House",
+    "X": "The Tsar’s Chambers",
+    "XI": "Cracow. Vishnevetsky’s House",
+    "XII": "Mnishek’s Castle at Sambor",
+    "XIII": "Night. A Garden. A Fountain",
+    "XIV": "The Lithuanian Border",
+    "XV": "The Tsar’s Council",
+    "XVI": "A Plain near Novgorod-Seversky",
+    "XVII": "The Square before the Cathedral in Moscow",
+    "XVIII": "Sevsk",
+    "XIX": "A Forest",
+    "XX": "Moscow. The Tsar’s Chambers",
+    "XXI": "Headquarters",
+    "XXII": "The Lobnoye Mesto",
+    "XXIII": "The Kremlin. Boris’s House. A Guard at the Porch"
+  },
+  "art": {
+    "I": "01_chambers",
+    "II": "03_red_square",
+    "III": "04_maidens_field",
+    "IV": "05_boris_accepts",
+    "V": "06_pimen_lamp",
+    "VI": "10_patriarch",
+    "VII": "11_boris_alone",
+    "VIII": "12_tavern",
+    "IX": "15_shuisky_feast",
+    "X": "17_xenia_portrait",
+    "XI": "21_cracow",
+    "XII": "23_sambor_ball",
+    "XIII": "24_fountain_waiting",
+    "XIV": "28_border",
+    "XV": "29_duma",
+    "XVI": "31_battle",
+    "XVII": "32_holy_fool",
+    "XVIII": "33_prisoner",
+    "XIX": "34_forest_night",
+    "XX": "35_boris_basmanov",
+    "XXI": "37_pushkin_basmanov",
+    "XXII": "38_lobnoye",
+    "XXIII": "39_silent_people"
+  },
+  "figures": [
+    {
+      "part": "V",
+      "after": 11,
+      "art": "08_terrible_in_cell",
+      "caption": "“Pensive and quiet sat the Terrible among us.”",
+      "caption_ru": "«Задумчив, тих сидел меж нами Грозный»."
+    },
+    {
+      "part": "VIII",
+      "after": 63,
+      "art": "14_decree",
+      "caption": "“Then here is the tsar’s decree for you.”",
+      "caption_ru": "«Так вот тебе царский указ»."
+    },
+    {
+      "part": "X",
+      "after": 48,
+      "art": "19_boris_shuisky",
+      "caption": "“But answer: was it the tsarevich?”",
+      "caption_ru": "«Но отвечай: то был царевич?»"
+    },
+    {
+      "part": "XIII",
+      "after": 13,
+      "art": "26_confession",
+      "caption": "“So know that your Dimitri perished long ago.”",
+      "caption_ru": "«Так знай же: твой Димитрий давно погиб»."
+    },
+    {
+      "part": "XV",
+      "after": 6,
+      "art": "30_blind_shepherd",
+      "caption": "“And my eyes saw.”",
+      "caption_ru": "«Глаза мои прозрели»."
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "art": "01_chambers"
+    },
+    {
+      "id": 16,
+      "art": "02_window"
+    },
+    {
+      "id": 29,
+      "art": "03_red_square"
+    },
+    {
+      "id": 38,
+      "art": "04_maidens_field"
+    },
+    {
+      "id": 65,
+      "art": "05_boris_accepts"
+    },
+    {
+      "id": 79,
+      "art": "06_pimen_lamp"
+    },
+    {
+      "id": 90,
+      "art": "07_dream_tower"
+    },
+    {
+      "id": 94,
+      "art": "08_terrible_in_cell"
+    },
+    {
+      "id": 95,
+      "art": "09_uglich_bell"
+    },
+    {
+      "id": 101,
+      "art": "10_patriarch"
+    },
+    {
+      "id": 109,
+      "art": "11_boris_alone"
+    },
+    {
+      "id": 119,
+      "art": "12_tavern"
+    },
+    {
+      "id": 160,
+      "art": "13_bailiffs"
+    },
+    {
+      "id": 203,
+      "art": "14_decree"
+    },
+    {
+      "id": 236,
+      "art": "15_shuisky_feast"
+    },
+    {
+      "id": 244,
+      "art": "16_shuisky_pushkin"
+    },
+    {
+      "id": 269,
+      "art": "17_xenia_portrait"
+    },
+    {
+      "id": 277,
+      "art": "18_map"
+    },
+    {
+      "id": 300,
+      "art": "19_boris_shuisky"
+    },
+    {
+      "id": 334,
+      "art": "20_monomakh"
+    },
+    {
+      "id": 336,
+      "art": "21_cracow"
+    },
+    {
+      "id": 355,
+      "art": "22_followers"
+    },
+    {
+      "id": 372,
+      "art": "23_sambor_ball"
+    },
+    {
+      "id": 394,
+      "art": "24_fountain_waiting"
+    },
+    {
+      "id": 404,
+      "art": "25_marina_arrives"
+    },
+    {
+      "id": 412,
+      "art": "26_confession"
+    },
+    {
+      "id": 425,
+      "art": "27_marina_demands"
+    },
+    {
+      "id": 435,
+      "art": "28_border"
+    },
+    {
+      "id": 447,
+      "art": "29_duma"
+    },
+    {
+      "id": 454,
+      "art": "30_blind_shepherd"
+    },
+    {
+      "id": 465,
+      "art": "31_battle"
+    },
+    {
+      "id": 495,
+      "art": "32_holy_fool"
+    },
+    {
+      "id": 532,
+      "art": "33_prisoner"
+    },
+    {
+      "id": 577,
+      "art": "34_forest_night"
+    },
+    {
+      "id": 598,
+      "art": "35_boris_basmanov"
+    },
+    {
+      "id": 610,
+      "art": "36_boris_dying"
+    },
+    {
+      "id": 631,
+      "art": "37_pushkin_basmanov"
+    },
+    {
+      "id": 651,
+      "art": "38_lobnoye"
+    },
+    {
+      "id": 666,
+      "art": "39_silent_people"
+    }
+  ],
+  "art_alt": {
+    "01_chambers": "In a vaulted Kremlin chamber the princes Shuisky and Vorotynsky stand talking quietly while the empty city waits beyond the windows",
+    "02_window": "The two princes look out of a high window at the crowd flowing back from the convent; one lays a finger to his lip",
+    "03_red_square": "On the Red Square a crowd gathers below the red porch where a secretary reads the Duma's decision; domes glint behind",
+    "04_maidens_field": "Before the walls of the Novodevichy Convent a great crowd kneels in the field; a peasant woman with a child in her arms looks on",
+    "05_boris_accepts": "In a chamber of the Kremlin Boris Godunov, bareheaded, stands before the Patriarch and the boyars and says he will take the crown",
+    "06_pimen_lamp": "By the light of a small lamp the old monk Pimen writes the last page of his chronicle in a bare monastery cell at night",
+    "07_dream_tower": "Grigory wakes in the cell and tells of his dream: a steep stair up a tower, Moscow like an anthill below, the people laughing",
+    "08_terrible_in_cell": "In Pimen's memory Tsar Ivan the Terrible sits among the monks in this very cell, in a plain black habit, speaking quietly of repentance",
+    "09_uglich_bell": "At Uglich the alarm bell rings and townspeople run to the tsarina's court, where a mother's cry is heard; the child is not shown",
+    "10_patriarch": "The Patriarch in white robes questions the abbot of the Miracles Monastery about the runaway monk, his hand raised in anger",
+    "11_boris_alone": "Boris sits alone in his chamber, the crown beside him, his face tormented as he speaks of his conscience; the shadow of a small boy hangs on the wall",
+    "12_tavern": "In a roadside inn on the Lithuanian border the hostess brings wine to two tipsy wandering monks and a young man sitting apart in a plain coat",
+    "13_bailiffs": "Bailiffs with spears burst into the inn; the monks look up, the hostess wrings her hands and the young man edges toward the window",
+    "14_decree": "Grigory, reading the tsar's decree aloud, keeps one hand inside his coat; Varlaam peers over at the paper and the bailiffs lean in",
+    "15_shuisky_feast": "A boyar's feast ends: Shuisky's guests stand with their last cups while a boy reads the prayer for the sovereign",
+    "16_shuisky_pushkin": "After the guests have gone, Shuisky and Afanasy Pushkin talk in low voices by a single candle; one glances back toward the door",
+    "17_xenia_portrait": "Princess Xenia kisses the portrait of her dead bridegroom, a foreign prince; her nurse stands near and comforts her",
+    "18_map": "Boris and his son Fyodor bend over the young tsarevich's map of the Muscovite land, tracing the Volga with a finger",
+    "19_boris_shuisky": "Boris fixes Shuisky with a hard stare and demands the truth about the child found dead at Uglich; Semyon Godunov looks on",
+    "20_monomakh": "Alone again, Boris takes the heavy cap of Monomakh in both hands and sighs under its weight; the room is dark around him",
+    "21_cracow": "In Prince Vishnevetsky's house in Cracow the Pretender, in a Polish coat, speaks with a black-robed Jesuit priest before a stone arch",
+    "22_followers": "Russians fled from Moscow, Poles, a Cossack and a poet come to kneel to the Pretender, who receives them with his hand held out",
+    "23_sambor_ball": "In the lit halls of Mnishek's castle at Sambor couples dance a Polish polonaise; Marina and the Pretender lead, whispering",
+    "24_fountain_waiting": "Moonlit garden: the Pretender waits alone by the fountain in the lime avenue, tense and trembling, his cloak wrapped about him",
+    "25_marina_arrives": "Marina steps into the moonlight in a pale gown and tells the Pretender she has not come to hear sweet words but the truth",
+    "26_confession": "The Pretender confesses he is only a runaway monk: he flings out his hands before the fountain, Marina stiff and stunned beside him",
+    "27_marina_demands": "Marina, proud and cold, tells the kneeling Pretender to win Moscow first, then she will listen; he looks up at her from the ground",
+    "28_border": "Dawn at the Lithuanian border: the Pretender and Kurbsky ride at the head of a column of riders, a striped border post at their side",
+    "29_duma": "Boris on the throne among the boyars and the Patriarch in the royal council, listening grimly as the Patriarch tells his tale; sweat on his brow",
+    "30_blind_shepherd": "In the Patriarch's tale a blind old shepherd, led by his small grandson, kneels at a child's grave in the cathedral at Uglich and his sight returns",
+    "31_battle": "A battle near Novgorod-Seversky: Russian soldiers flee in disorder while two foreign captains in plumed hats shout at them to turn back",
+    "32_holy_fool": "On the cathedral square the holy fool in his iron cap sits singing, boys teasing him, as the tsar comes out of church",
+    "33_prisoner": "In the Pretender's camp at Sevsk a captured Russian nobleman stands before him, calm and plain-spoken, while Polish horsemen look on",
+    "34_forest_night": "Defeated and alone but cheerful, the Pretender sleeps in a night forest, his saddle under his head; beside him his dying horse and a watchful Pushkin",
+    "35_boris_basmanov": "In the Kremlin Boris, worn but upright, tells Basmanov he will abolish the old rank-books of birth; Basmanov nods in agreement",
+    "36_boris_dying": "Boris falls ill on the throne; courtiers rush in alarm. He sends all away but his son, and his family and the Patriarch gather around him",
+    "37_pushkin_basmanov": "In the army's headquarters Pushkin urges Basmanov to change sides; Basmanov listens, torn, his hand on his sword hilt",
+    "38_lobnoye": "On the round stone platform of the Lobnoye Mesto Pushkin addresses a huge Moscow crowd, who raise their caps and shout for Dimitri",
+    "39_silent_people": "The last scene: the doors of the house stand shut, Mosalsky on the porch before silent Moscow people who do not cheer"
+  },
+  "focus": {
+    "01_chambers": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.5
+      ]
+    ],
+    "02_window": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.75,
+        0.5
+      ]
+    ],
+    "03_red_square": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.55,
+        0.38
+      ],
+      [
+        0.4,
+        0.75
+      ]
+    ],
+    "04_maidens_field": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.22,
+        0.7
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "05_boris_accepts": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.5,
+        0.42
+      ],
+      [
+        0.2,
+        0.55
+      ]
+    ],
+    "06_pimen_lamp": [
+      [
+        0.4,
+        0.62
+      ],
+      [
+        0.65,
+        0.55
+      ],
+      [
+        0.2,
+        0.3
+      ]
+    ],
+    "07_dream_tower": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.7,
+        0.4
+      ],
+      [
+        0.82,
+        0.78
+      ]
+    ],
+    "08_terrible_in_cell": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.82,
+        0.6
+      ]
+    ],
+    "09_uglich_bell": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.2
+      ],
+      [
+        0.5,
+        0.78
+      ]
+    ],
+    "10_patriarch": [
+      [
+        0.55,
+        0.5
+      ],
+      [
+        0.62,
+        0.38
+      ],
+      [
+        0.25,
+        0.55
+      ]
+    ],
+    "11_boris_alone": [
+      [
+        0.45,
+        0.58
+      ],
+      [
+        0.45,
+        0.35
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "12_tavern": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.2,
+        0.55
+      ],
+      [
+        0.78,
+        0.55
+      ]
+    ],
+    "13_bailiffs": [
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.9,
+        0.35
+      ]
+    ],
+    "14_decree": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.45,
+        0.35
+      ],
+      [
+        0.75,
+        0.6
+      ]
+    ],
+    "15_shuisky_feast": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.3
+      ],
+      [
+        0.2,
+        0.6
+      ]
+    ],
+    "16_shuisky_pushkin": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.72,
+        0.5
+      ]
+    ],
+    "17_xenia_portrait": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.35,
+        0.35
+      ],
+      [
+        0.72,
+        0.55
+      ]
+    ],
+    "18_map": [
+      [
+        0.5,
+        0.58
+      ],
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.2,
+        0.5
+      ]
+    ],
+    "19_boris_shuisky": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.75,
+        0.5
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "20_monomakh": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.3
+      ],
+      [
+        0.2,
+        0.7
+      ]
+    ],
+    "21_cracow": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.5
+      ]
+    ],
+    "22_followers": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "23_sambor_ball": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.72,
+        0.55
+      ]
+    ],
+    "24_fountain_waiting": [
+      [
+        0.45,
+        0.65
+      ],
+      [
+        0.27,
+        0.55
+      ],
+      [
+        0.63,
+        0.7
+      ]
+    ],
+    "25_marina_arrives": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.27,
+        0.5
+      ],
+      [
+        0.72,
+        0.5
+      ]
+    ],
+    "26_confession": [
+      [
+        0.25,
+        0.5
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "27_marina_demands": [
+      [
+        0.35,
+        0.65
+      ],
+      [
+        0.68,
+        0.4
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "28_border": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "29_duma": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.5,
+        0.28
+      ],
+      [
+        0.15,
+        0.6
+      ]
+    ],
+    "30_blind_shepherd": [
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.5,
+        0.3
+      ],
+      [
+        0.75,
+        0.7
+      ]
+    ],
+    "31_battle": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.8,
+        0.45
+      ]
+    ],
+    "32_holy_fool": [
+      [
+        0.3,
+        0.62
+      ],
+      [
+        0.75,
+        0.45
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "33_prisoner": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "34_forest_night": [
+      [
+        0.6,
+        0.68
+      ],
+      [
+        0.25,
+        0.6
+      ],
+      [
+        0.8,
+        0.5
+      ]
+    ],
+    "35_boris_basmanov": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.72,
+        0.5
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "36_boris_dying": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.6,
+        0.55
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "37_pushkin_basmanov": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.75,
+        0.5
+      ]
+    ],
+    "38_lobnoye": [
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.5,
+        0.7
+      ],
+      [
+        0.15,
+        0.55
+      ]
+    ],
+    "39_silent_people": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.5,
+        0.75
+      ],
+      [
+        0.3,
+        0.55
+      ]
+    ]
+  },
+  "fx": {
+    "06_pimen_lamp": "flicker",
+    "07_dream_tower": "flicker",
+    "08_terrible_in_cell": "flicker",
+    "11_boris_alone": "flicker",
+    "12_tavern": "flicker",
+    "13_bailiffs": "flicker",
+    "14_decree": "flicker",
+    "15_shuisky_feast": "flicker",
+    "16_shuisky_pushkin": "flicker",
+    "20_monomakh": "flicker",
+    "23_sambor_ball": "flicker",
+    "30_blind_shepherd": "flicker",
+    "34_forest_night": "flicker",
+    "36_boris_dying": "flicker"
+  },
+  "episodes": [
+    {
+      "title": "The Crown and the Pretender",
+      "title_ru": "Венец и самозванец",
+      "from_part": "I",
+      "to_part": "X",
+      "thumb_art": "11_boris_alone",
+      "blurb": "Moscow, 1598: the people beg Boris Godunov to take the crown. In a cell at the Miracles Monastery an old monk finishes his chronicle, and a young one dreams of a tower. Soon a runaway friar crosses the border, and the tsar learns that a dead child is alive.",
+      "blurb_ru": "Москва, 1598 год: народ просит Бориса Годунова принять венец. В келье Чудова монастыря старый монах дописывает летопись, а молодой видит сон о башне. Вскоре беглый чернец уходит за литовскую границу, а царь узнает, что убитый царевич жив."
+    },
+    {
+      "title": "Marina and the Fall of Boris",
+      "title_ru": "Марина и конец Бориса",
+      "from_part": "XI",
+      "to_part": "XXIII",
+      "thumb_art": "24_fountain_waiting",
+      "blurb": "In Cracow and at Sambor the Pretender wins a king’s friendship and a proud woman’s promise; at the fountain he tells her the truth. Then he rides into Russia with an army, Boris dies, and the people of Moscow have their say.",
+      "blurb_ru": "В Кракове и в Самборе Самозванец находит покровителей и невесту, а у фонтана говорит ей правду. Потом он идет на Русь с войском, Борис умирает, и слово остается за московским народом."
+    }
+  ],
+  "glossary": [
+    [
+      "tsar, tsarevich",
+      "the ruler; his son. The child Dimitri, son of Ivan the Terrible, died at Uglich in 1591."
+    ],
+    [
+      "boyar, Duma",
+      "a nobleman of the highest rank; the Duma was the tsar’s council of boyars."
+    ],
+    [
+      "Patriarch",
+      "the head of the Russian Church."
+    ],
+    [
+      "Monomakh’s cap",
+      "the gold, fur-trimmed crown of the Moscow tsars."
+    ],
+    [
+      "Uglich",
+      "the town where the child Dimitri died; the play does not settle who was to blame."
+    ],
+    [
+      "Miracles Monastery",
+      "the Chudov monastery in the Kremlin, where Grigory Otrepyev lived."
+    ],
+    [
+      "schema",
+      "the strictest monastic vow, taken by the dying."
+    ],
+    [
+      "Saint George’s Day",
+      "the autumn day when peasants were free to change landlords; Boris’s laws took it away."
+    ],
+    [
+      "holy fool",
+      "a wanderer, half saint and half madman, believed free to tell tsars the truth."
+    ],
+    [
+      "kopeck",
+      "a small coin, a hundredth of a ruble."
+    ],
+    [
+      "Lithuania, Poles",
+      "the Polish-Lithuanian Commonwealth, where the Pretender found help; the Russian text says lyakhi."
+    ],
+    [
+      "Rank Books",
+      "registers of noble precedence by ancestry; Boris and Basmanov wish to burn them."
+    ],
+    [
+      "Lobnoye Mesto",
+      "the round stone platform in Red Square from which decrees were proclaimed."
+    ],
+    [
+      "Margeret, Rosen",
+      "captains in Boris’s service, speaking French and German; their lines are given in English."
+    ]
+  ],
+  "thumb_art": "20_monomakh",
+  "thumb_position": "50% 50%",
+  "thumb_sub": "A DRAMA IN VERSE<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#1a1230",
+    "#3a1a2c"
+  ],
+  "summary": "The crown, the dead child and the runaway friar: Pushkin’s great verse drama of Boris Godunov and the False Dimitri, in twenty-three scenes, with a full cast.",
+  "site_description": "In 1598 the people of Moscow beg Boris Godunov to take the crown, and a monk in a cell writes down what he knows about a murdered child. A young monk, Grigory, listens, runs away across the Lithuanian border and comes back as Dimitri, the tsarevich who was never dead. Pushkin’s Boris Godunov (1825) follows the tsar and the Pretender through the courts of Moscow and Cracow, a garden by moonlight, a battlefield and a silent square, in twenty-three scenes in verse and prose. The complete play in a new English translation that follows the Russian line for line.",
+  "tags": [
+    "Pushkin",
+    "Alexander Pushkin",
+    "Boris Godunov",
+    "False Dimitri",
+    "Time of Troubles",
+    "verse drama",
+    "audiobook",
+    "full cast audiobook",
+    "classic literature",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Pushkin #BorisGodunov #audiobook #russianliterature #publicdomain",
+  "ru": {
+    "title": "Борис Годунов",
+    "author": "Александр Пушкин",
+    "names": {
+      "I": "Кремлевские палаты",
+      "II": "Красная площадь",
+      "III": "Девичье поле. Новодевичий монастырь",
+      "IV": "Кремлевские палаты",
+      "V": "Ночь. Келья в Чудовом монастыре",
+      "VI": "Палаты патриарха",
+      "VII": "Царские палаты",
+      "VIII": "Корчма на литовской границе",
+      "IX": "Москва. Дом Шуйского",
+      "X": "Царские палаты",
+      "XI": "Краков. Дом Вишневецкого",
+      "XII": "Замок воеводы Мнишка в Самборе",
+      "XIII": "Ночь. Сад. Фонтан",
+      "XIV": "Граница литовская",
+      "XV": "Царская дума",
+      "XVI": "Равнина близ Новгорода-Северского",
+      "XVII": "Площадь перед собором в Москве",
+      "XVIII": "Севск",
+      "XIX": "Лес",
+      "XX": "Москва. Царские палаты",
+      "XXI": "Ставка",
+      "XXII": "Лобное место",
+      "XXIII": "Кремль. Дом Борисов. Стража у крыльца"
+    },
+    "note": "Драматическая трагедия в двадцати трех сценах, написанная в 1825 году. Издание для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ilibrary.ru (www.ilibrary.ru/text/465), сверен с изданием: А. С. Пушкин, Собрание сочинений в 10 томах (М.: ГИХЛ, 1959—1962), т. 4 (Русская виртуальная библиотека, rvb.ru).",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Пьеса не разделена на действия: двадцать три сцены стоят здесь на месте частей.",
+    "description": "В 1598 году москвичи молят Бориса Годунова принять венец, а старый монах в келье записывает то, что знает об убитом царевиче. Молодой чернец Григорий слушает его, бежит за литовскую границу и возвращается царевичем Димитрием. Пушкин в «Борисе Годунове» ведет царя и Самозванца через палаты Москвы и Кракова, лунный сад у фонтана, поле битвы и площадь, где народ безмолвствует: двадцать три сцены в стихах и в прозе. Полный текст, читают разные голоса.",
+    "thumb_sub": "ТРАГЕДИЯ В СТИХАХ<br>АУДИОКНИГА",
+    "hashtags": "#Пушкин #БорисГодунов #аудиокнига #русскаяклассика #школьнаяпрограмма",
+    "tags": [
+      "Пушкин",
+      "Александр Пушкин",
+      "Борис Годунов",
+      "Самозванец",
+      "Смутное время",
+      "аудиокнига",
+      "русская классика",
+      "школьная программа"
+    ]
+  }
+}

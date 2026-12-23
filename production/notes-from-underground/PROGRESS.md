@@ -1,0 +1,5 @@
+# Notes from Underground (Dostoevsky, 1864): progress notes (resume here)
+Slug notes-from-underground, prefix Notes_from_Underground. Source: ru.wikisource.org «Записки из подполья (Достоевский)/Часть 1|2/Глава n» (raw/p*c*.wiki), compared word for word with az.lib.ru text_0290 (raw/az_text_0290.html, PSS 1957): only az scan errors differ (compare_source.py); no fixes needed. Part keys I.1-I.11, II.1-II.10; author's note folded into I.1.
+Status: ALL LOCAL STEPS DONE via ./build_all.sh (build.log): source_clean.json, tr/*.txt, translation_en.json, voice scripts EN+RU (681 rows), voices_gemini*.json, 73 pictures (art_a..e.py via make_art.py) + covers, book.json (99 scenes, 6 episodes), PDFs A5/A4 plain/duplex EN+RU, video_assets(+_ru), episode thumbnails, series card.
+Scene plan: scene_targets.py (minute -> picture) -> scenes_plan.json -> build_inputs.py. Hand-set voices in voices_gemini*.json are never overwritten.
+Nothing uploaded, no audio/video, no git. Unused picture: 46_wall_clock_hurry.

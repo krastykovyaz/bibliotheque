@@ -1,0 +1,35 @@
+{
+"realign": [
+ {"egid":1079,"ru_from":4460,"ru_to":4462,"why":"R4463 (Raisky bows, sits down) is rendered only by E1080, not E1079"},
+ {"egid":1179,"ru_from":4685,"ru_to":4685,"why":"R4686 (Tychkov gone, Raisky approaches) is E1180's only; E1179 ends at 'slunk out'"},
+ {"egid":1189,"ru_from":4723,"ru_to":4726,"why":"second sentence (hiding that he is still occupied with her, wiping out memory of his rash declaration) renders end of R4726"},
+ {"egid":1280,"ru_from":4936,"ru_to":4936,"why":"R4937 (he plunges into reading, she looks out of window) not rendered by E1280"},
+ {"egid":1286,"ru_from":4944,"ru_to":4945,"why":"E1286 ends with 'too honest for that' = R4945; R4946-4947 are rendered by E1287"},
+ {"egid":1287,"ru_from":4946,"ru_to":4947,"why":"E1287 includes 'Now he seeks my friendship... Ah, if only he would go away' = R4947"}
+],
+"diff_fixes": [
+ {"id":243,"action":"delete","why":"English does name Tiet Nikonich and the councillors of the court; nothing condensed away"},
+ {"id":249,"action":"edit","kind":"omitted","note":"Raisky's affectionate 'a freak, only a good freak' and the clap on the shoulder omitted; Tatiana's errand to Paulina Karpovna kept"},
+ {"id":256,"action":"edit","kind":"condensed","note":"R4800-4803 condensed; 'another week passed', Mark's 'stupid prediction' and the suitcase R4804 dropped; 'month nearly over' is the English wording"},
+ {"id":257,"action":"delete","why":"not a difference: faithful rendering (Colonel = полковник)"},
+ {"id":261,"action":"delete","why":"English keeps the fear and notes the crossed-out lines ('am afraid (here some lines were crossed out)')"}
+],
+"differences_add": [
+ {"egid":1084,"ru":[4468,4468],"kind":"mistranslated","ru_text":"Татьяна Марковна наступила ему на ногу","en_text":"pressed his hand, enjoining silence","note":"stepped on his foot became a hand-pressing; 'enjoining silence' added"},
+ {"egid":1101,"ru":[4490,4490],"kind":"mistranslated","ru_text":"Был одет пестро","en_text":"I was unsuitably dressed","note":"'dressed gaudily' softened to 'unsuitably'"},
+ {"egid":1165,"ru":[4662,4662],"kind":"other","ru_text":"пятьдесят лет на службе","en_text":"forty years","note":"number changed (fifty to forty)"},
+ {"egid":1170,"ru":[4667,4667],"kind":"mistranslated","ru_text":"родную племянницу","en_text":"your own nieces","note":"one niece made plural"},
+ {"egid":1174,"ru":[4676,4677],"kind":"mistranslated","ru_text":"Меня шестьдесят пять лет Татьяной Марковной зовут... И поделом тебе","en_text":"You have your deserts. Why make so much noise about it?","note":"Tatiana's retort ('I have been called Tatiana Markovna sixty-five years. Well, how? Serves you right') is merged into Niel's shriek; speaker confused, age omitted"},
+ {"egid":1181,"ru":[4687,4687],"kind":"mistranslated","ru_text":"он не понял вашего величия (этот пень)","en_text":"I did not understand the majesty of your temperament","note":"Raisky says that stump (Tychkov) did not understand her majesty; English makes Raisky himself the one who failed to understand"},
+ {"egid":1193,"ru":[4733,4733],"kind":"mistranslated","ru_text":"обедывал у губернатора","en_text":"driving occasionally with the Governor","note":"dined at the Governor's became 'driving'"},
+ {"egid":1201,"ru":[4811,4811],"kind":"mistranslated","ru_text":"гражданское мужество","en_text":"bourgeois courage","note":"civic courage rendered as 'bourgeois'"},
+ {"egid":1206,"ru":[4819,4819],"kind":"mistranslated","ru_text":"Пожалуй, и денег опять — да теперь не о деньгах речь","en_text":"Money as far as I am concerned, but it is not of that I wish to speak","note":"'maybe money again, but that is not what it is about now' garbled"},
+ {"egid":1232,"ru":[4849,4849],"kind":"mistranslated","ru_text":"Где ему! он неудачник!","en_text":"He is only half a man","note":"'a failure' rendered as 'half a man'"},
+ {"egid":1287,"ru":[4946,4946],"kind":"mistranslated","ru_text":"свобода мыслей; Дашенька Семечкина","en_text":"original; Dashenka Sfemechkin","note":"'freedom of thought' became 'original'; surname Semechkina given as Sfemechkin"}
+],
+"ru_fixes": [],
+"en_fixes": [
+ {"egid":1124,"old":"pouring out time","new":"pouring out wine"}
+],
+"summary": "Alignment of chunk 07 was reliable: six small range corrections (mostly shared boundary paragraphs one range too wide, and E1189 too narrow), no major shifts. Several first-aligner DIFF entries were wrong or not differences (#243, #257, #261 deleted; #249, #256 edited). Added eleven translation differences (changed numbers, merged speakers in the Tychkov scene, misrendered idioms) and one English typo; no Russian text errors found."
+}

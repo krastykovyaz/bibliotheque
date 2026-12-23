@@ -1,0 +1,1045 @@
+{
+ "slug": "the-queen-of-spades",
+ "prefix": "The_Queen_of_Spades",
+ "lang": "en",
+ "title": "The Queen of Spades",
+ "author": "Alexander Pushkin",
+ "author_ru": "Александр Пушкин",
+ "year": 1834,
+ "title_original": "Пиковая дама",
+ "publication_note": "written in 1833, first published in 1834 in the magazine «Библиотека для чтения» and in «Повести, изданные Александром Пушкиным»",
+ "source_note": "Russian text from ilibrary.ru (Russian Virtual Library), checked against the Academy edition at feb-web.ru. The chapter titles belong to this edition; the epigraphs are Pushkin's.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII"
+ ],
+ "names": {
+  "I": "Three Cards",
+  "II": "The Countess and Her Ward",
+  "III": "The Bedchamber",
+  "IV": "The Meeting",
+  "V": "The Apparition",
+  "VI": "Faro",
+  "VII": "Conclusion"
+ },
+ "art": {
+  "I": "01_card_night",
+  "II": "08_dressing_room",
+  "III": "18_waiting_snow",
+  "IV": "23_liza_ball_dress",
+  "V": "28_funeral",
+  "VI": "32_salon",
+  "VII": "37_hospital"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 23,
+   "art": "06_versailles_faro",
+   "caption": "That very evening grandmother appeared at Versailles.",
+   "caption_ru": "В тот же самый вечер бабушка явилась в Версали."
+  },
+  {
+   "part": "II",
+   "after": 52,
+   "art": "12_officer_window",
+   "caption": "A young officer was standing on the same spot.",
+   "caption_ru": "Молодой офицер стоял на том же месте."
+  },
+  {
+   "part": "II",
+   "after": 59,
+   "art": "14_lit_house",
+   "caption": "“Whose house is that?”",
+   "caption_ru": "«Чей это дом?»"
+  },
+  {
+   "part": "III",
+   "after": 20,
+   "art": "22_kneeling",
+   "caption": "“Reveal to me your secret!”",
+   "caption_ru": "«Откройте мне вашу тайну!»"
+  },
+  {
+   "part": "V",
+   "after": 4,
+   "art": "30_apparition",
+   "caption": "“I have come to you against my will.”",
+   "caption_ru": "«Я пришла к тебе против своей воли»."
+  },
+  {
+   "part": "VI",
+   "after": 31,
+   "art": "36_queen_card",
+   "caption": "“Your queen is beaten.”",
+   "caption_ru": "«Дама ваша убита»"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_card_night"
+  },
+  {
+   "id": 15,
+   "art": "02_tomsky_tells"
+  },
+  {
+   "id": 29,
+   "art": "03_paris_court"
+  },
+  {
+   "id": 31,
+   "art": "04_husband_abacus"
+  },
+  {
+   "id": 33,
+   "art": "05_saint_germain"
+  },
+  {
+   "id": 38,
+   "art": "06_versailles_faro"
+  },
+  {
+   "id": 55,
+   "art": "08_dressing_room"
+  },
+  {
+   "id": 78,
+   "art": "09_embroidery_frame"
+  },
+  {
+   "id": 96,
+   "art": "10_reading_aloud"
+  },
+  {
+   "id": 137,
+   "art": "11_liza_room"
+  },
+  {
+   "id": 138,
+   "art": "12_officer_window"
+  },
+  {
+   "id": 143,
+   "art": "13_hermann_savings"
+  },
+  {
+   "id": 148,
+   "art": "14_lit_house"
+  },
+  {
+   "id": 153,
+   "art": "15_hermann_dream"
+  },
+  {
+   "id": 154,
+   "art": "16_note_carriage"
+  },
+  {
+   "id": 160,
+   "art": "17_liza_writing"
+  },
+  {
+   "id": 165,
+   "art": "17b_shop_girl"
+  },
+  {
+   "id": 185,
+   "art": "18_waiting_snow"
+  },
+  {
+   "id": 186,
+   "art": "19_bedchamber"
+  },
+  {
+   "id": 187,
+   "art": "20_countess_mirror"
+  },
+  {
+   "id": 190,
+   "art": "21_stranger"
+  },
+  {
+   "id": 210,
+   "art": "22_kneeling"
+  },
+  {
+   "id": 224,
+   "art": "23_liza_ball_dress"
+  },
+  {
+   "id": 227,
+   "art": "24_mazurka"
+  },
+  {
+   "id": 244,
+   "art": "25_hermann_enters"
+  },
+  {
+   "id": 262,
+   "art": "26_window_napoleon"
+  },
+  {
+   "id": 268,
+   "art": "27_secret_stair"
+  },
+  {
+   "id": 270,
+   "art": "28_funeral"
+  },
+  {
+   "id": 276,
+   "art": "30_apparition"
+  },
+  {
+   "id": 282,
+   "art": "31_three_seven_ace"
+  },
+  {
+   "id": 288,
+   "art": "32_salon"
+  },
+  {
+   "id": 294,
+   "art": "33_first_stake"
+  },
+  {
+   "id": 323,
+   "art": "34_second_night"
+  },
+  {
+   "id": 328,
+   "art": "35_third_night"
+  },
+  {
+   "id": 334,
+   "art": "36_queen_card"
+  },
+  {
+   "id": 341,
+   "art": "37_hospital"
+  }
+ ],
+ "art_alt": {
+  "01_card_night": "Officers at supper by candlelight after a long night of cards, the window growing pale, a young engineer standing apart",
+  "02_tomsky_tells": "A young officer with a long pipe tells a story to his friends beside a card table",
+  "03_paris_court": "A young beauty with a tall powdered coiffure surrounded by admirers in a Paris salon",
+  "04_husband_abacus": "A husband in a wig reckons on an abacus while his angry wife in a rose gown points at him",
+  "05_saint_germain": "A mysterious count in a violet coat by a candle and a glowing green flask",
+  "06_versailles_faro": "A card table at Versailles with three cards laid out and stacks of gold",
+  "08_dressing_room": "The old Countess in a yellow gown before her looking glass, three maids around her",
+  "09_embroidery_frame": "A young lady at her embroidery frame by the window talks with a young officer",
+  "10_reading_aloud": "The young ward reads aloud to the old Countess in her armchair",
+  "11_liza_room": "A poor little room with a screen, a chest of drawers and a tallow candle; a young woman in tears",
+  "12_officer_window": "From behind a window a young woman looks down at an officer standing motionless in the snowy street",
+  "13_hermann_savings": "An officer of engineers counts his savings by a single candle",
+  "14_lit_house": "A great house with every window lit, carriages at the door, and an officer watching from the snow",
+  "15_hermann_dream": "A dream of cards flying over a green table heaped with gold and banknotes",
+  "16_note_carriage": "As the old Countess is helped into her carriage, an officer slips a letter into the young ward's hand",
+  "17_liza_writing": "A young woman writes by candlelight, torn sheets at her feet",
+  "17b_shop_girl": "A milliner's girl with a hatbox hands the young ward a note",
+  "18_waiting_snow": "An officer under a street lamp in a snowstorm looks at his watch",
+  "19_bedchamber": "The Countess's bedchamber with icons, a lamp and two portraits; an intruder watches from behind the study door",
+  "20_countess_mirror": "The old Countess undressing before her mirror, her wig set aside, two old maids beside her",
+  "21_stranger": "At night a young officer stands before the old Countess in her armchair, his great shadow on the wall",
+  "22_kneeling": "The officer kneels before the old Countess and implores her",
+  "23_liza_ball_dress": "A young woman still in her white ball dress and flowers sits waiting by a candle",
+  "24_mazurka": "A mazurka under a chandelier",
+  "25_hermann_enters": "The door opens and the officer comes into the young woman's room",
+  "26_window_napoleon": "At dawn the officer sits on the window sill with folded arms; the candle has gone out",
+  "27_secret_stair": "The officer goes down a winding staircase with a candle, past the faint shape of a long-dead gallant",
+  "28_funeral": "A coffin on a high catafalque among tall candles and mourners in black",
+  "30_apparition": "A figure in white stands in a moonlit room while the officer rises from his bed",
+  "31_three_seven_ace": "The three as a great flower, the seven as a Gothic gateway, the ace as a huge spider",
+  "32_salon": "A rich gaming salon: a silver-haired banker deals at a long green table",
+  "33_first_stake": "On the green cloth a nine falls to one side and a three to the other; a hand rests by the staked three",
+  "34_second_night": "A knave and a seven on the green cloth, more banknotes and gold beside the staked seven",
+  "35_third_night": "A crowd presses round the table where the officer plays alone against the banker",
+  "36_queen_card": "The queen of spades, with the face of the old Countess, winking",
+  "37_hospital": "A bare hospital room with a barred window and a patient; three cards lie on the floor"
+ },
+ "focus": {
+  "01_card_night": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.28,
+    0.6
+   ],
+   [
+    0.72,
+    0.6
+   ],
+   [
+    0.9,
+    0.6
+   ]
+  ],
+  "02_tomsky_tells": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.72,
+    0.62
+   ],
+   [
+    0.8,
+    0.28
+   ]
+  ],
+  "03_paris_court": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.78,
+    0.62
+   ],
+   [
+    0.5,
+    0.2
+   ]
+  ],
+  "04_husband_abacus": [
+   [
+    0.52,
+    0.55
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.76,
+    0.55
+   ]
+  ],
+  "05_saint_germain": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.58,
+    0.62
+   ],
+   [
+    0.68,
+    0.62
+   ],
+   [
+    0.15,
+    0.4
+   ]
+  ],
+  "06_versailles_faro": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.35,
+    0.62
+   ],
+   [
+    0.75,
+    0.62
+   ],
+   [
+    0.5,
+    0.2
+   ]
+  ],
+  "08_dressing_room": [
+   [
+    0.28,
+    0.6
+   ],
+   [
+    0.48,
+    0.35
+   ],
+   [
+    0.72,
+    0.65
+   ],
+   [
+    0.12,
+    0.62
+   ]
+  ],
+  "09_embroidery_frame": [
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.58,
+    0.65
+   ],
+   [
+    0.38,
+    0.35
+   ],
+   [
+    0.82,
+    0.6
+   ]
+  ],
+  "10_reading_aloud": [
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.6,
+    0.62
+   ],
+   [
+    0.78,
+    0.3
+   ],
+   [
+    0.15,
+    0.85
+   ]
+  ],
+  "11_liza_room": [
+   [
+    0.55,
+    0.65
+   ],
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.18,
+    0.65
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "12_officer_window": [
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.75,
+    0.35
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "13_hermann_savings": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.31,
+    0.55
+   ],
+   [
+    0.6,
+    0.65
+   ],
+   [
+    0.2,
+    0.2
+   ]
+  ],
+  "14_lit_house": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.26,
+    0.8
+   ],
+   [
+    0.74,
+    0.75
+   ]
+  ],
+  "15_hermann_dream": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.4,
+    0.75
+   ],
+   [
+    0.68,
+    0.72
+   ],
+   [
+    0.2,
+    0.25
+   ]
+  ],
+  "16_note_carriage": [
+   [
+    0.85,
+    0.65
+   ],
+   [
+    0.4,
+    0.65
+   ],
+   [
+    0.65,
+    0.75
+   ],
+   [
+    0.18,
+    0.45
+   ]
+  ],
+  "17_liza_writing": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.8,
+    0.3
+   ],
+   [
+    0.5,
+    0.9
+   ]
+  ],
+  "17b_shop_girl": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.38,
+    0.55
+   ],
+   [
+    0.64,
+    0.55
+   ],
+   [
+    0.72,
+    0.78
+   ]
+  ],
+  "18_waiting_snow": [
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.31,
+    0.55
+   ],
+   [
+    0.55,
+    0.4
+   ],
+   [
+    0.78,
+    0.5
+   ]
+  ],
+  "19_bedchamber": [
+   [
+    0.22,
+    0.28
+   ],
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.68,
+    0.65
+   ],
+   [
+    0.92,
+    0.65
+   ]
+  ],
+  "20_countess_mirror": [
+   [
+    0.42,
+    0.6
+   ],
+   [
+    0.58,
+    0.35
+   ],
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "21_stranger": [
+   [
+    0.4,
+    0.62
+   ],
+   [
+    0.66,
+    0.65
+   ],
+   [
+    0.82,
+    0.4
+   ],
+   [
+    0.17,
+    0.25
+   ]
+  ],
+  "22_kneeling": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.6,
+    0.7
+   ],
+   [
+    0.82,
+    0.3
+   ]
+  ],
+  "23_liza_ball_dress": [
+   [
+    0.48,
+    0.62
+   ],
+   [
+    0.62,
+    0.65
+   ],
+   [
+    0.18,
+    0.65
+   ],
+   [
+    0.76,
+    0.3
+   ]
+  ],
+  "24_mazurka": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.22,
+    0.65
+   ],
+   [
+    0.78,
+    0.65
+   ],
+   [
+    0.5,
+    0.18
+   ]
+  ],
+  "25_hermann_enters": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.85,
+    0.6
+   ]
+  ],
+  "26_window_napoleon": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.28,
+    0.65
+   ],
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.8,
+    0.75
+   ]
+  ],
+  "27_secret_stair": [
+   [
+    0.7,
+    0.55
+   ],
+   [
+    0.3,
+    0.4
+   ],
+   [
+    0.55,
+    0.7
+   ]
+  ],
+  "28_funeral": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.52
+   ],
+   [
+    0.12,
+    0.72
+   ],
+   [
+    0.85,
+    0.72
+   ],
+   [
+    0.5,
+    0.22
+   ]
+  ],
+  "30_apparition": [
+   [
+    0.48,
+    0.55
+   ],
+   [
+    0.75,
+    0.65
+   ],
+   [
+    0.25,
+    0.3
+   ]
+  ],
+  "31_three_seven_ace": [
+   [
+    0.22,
+    0.45
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.78,
+    0.55
+   ]
+  ],
+  "32_salon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.07,
+    0.68
+   ],
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.25,
+    0.6
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "33_first_stake": [
+   [
+    0.33,
+    0.45
+   ],
+   [
+    0.67,
+    0.45
+   ],
+   [
+    0.5,
+    0.85
+   ],
+   [
+    0.4,
+    0.85
+   ]
+  ],
+  "34_second_night": [
+   [
+    0.33,
+    0.45
+   ],
+   [
+    0.67,
+    0.45
+   ],
+   [
+    0.5,
+    0.85
+   ],
+   [
+    0.72,
+    0.82
+   ]
+  ],
+  "35_third_night": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.28,
+    0.7
+   ],
+   [
+    0.72,
+    0.7
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "36_queen_card": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.15,
+    0.72
+   ],
+   [
+    0.84,
+    0.75
+   ]
+  ],
+  "37_hospital": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.78,
+    0.3
+   ],
+   [
+    0.82,
+    0.88
+   ]
+  ]
+ },
+ "fx": {
+  "14_lit_house": "snow",
+  "16_note_carriage": "snow",
+  "18_waiting_snow": "snow",
+  "01_card_night": "flicker",
+  "05_saint_germain": "flicker",
+  "11_liza_room": "flicker",
+  "13_hermann_savings": "flicker",
+  "17_liza_writing": "flicker",
+  "19_bedchamber": "flicker",
+  "20_countess_mirror": "flicker",
+  "22_kneeling": "flicker",
+  "23_liza_ball_dress": "flicker",
+  "27_secret_stair": "flicker",
+  "28_funeral": "flicker",
+  "33_first_stake": "flicker",
+  "34_second_night": "flicker"
+ },
+ "glossary": [
+  [
+   "French epigraphs",
+   "II: “It seems, sir, you decidedly prefer the lady's maids.” “What would you, madam? They are fresher.” III: “You write me, my angel, four-page letters faster than I can read them.” IV: “7 May 18**. A man with no morals and no religion!”"
+  ],
+  [
+   "faro, punt",
+   "a card game of pure chance. A punter stakes on a card of his own; the banker deals to right and left: right wins for the bank, left for the punter."
+  ],
+  [
+   "mirandole, routé",
+   "ways of staking: cautiously, in small unchanged sums; or again and again on a run of luck."
+  ],
+  [
+   "paroli, paroli-paix",
+   "leaving stake and winnings on the card for a bigger prize, shown by bending its corners."
+  ],
+  [
+   "on the first turn",
+   "in the Russian, “sonika”: a card that wins at once."
+  ],
+  [
+   "la Vénus moscovite",
+   "the Muscovite Venus."
+  ],
+  [
+   "au jeu de la Reine",
+   "at the Queen's card table."
+  ],
+  [
+   "Saint-Germain",
+   "an 18th-century adventurer who hinted that he was centuries old."
+  ],
+  [
+   "grand'maman, Paul",
+   "grandmamma; Tomsky's name, Pavel, in French."
+  ],
+  [
+   "vis-à-vis",
+   "a partner to make up the set in a quadrille."
+  ],
+  [
+   "oubli ou regret?",
+   "“forgetting or regret?”: ladies give each word to one of them, and the gentleman's choice picks his partner."
+  ],
+  [
+   "à l'oiseau royal",
+   "“royal bird” style: an 18th-century way of dressing a man's hair, with a crest."
+  ],
+  [
+   "une affectation",
+   "an affectation."
+  ],
+  [
+   "attendez",
+   "“wait”: a punter's call to the banker to stop dealing."
+  ],
+  [
+   "Lebrun, Leroy",
+   "a fashionable Paris woman painter and a famous Paris clockmaker."
+  ],
+  [
+   "Swedenborg",
+   "a Swedish mystic who reported conversations with spirits."
+  ],
+  [
+   "Obukhov Hospital",
+   "a Petersburg hospital with a ward for the insane."
+  ]
+ ],
+ "thumb_art": "36_queen_card",
+ "thumb_position": "50% 50%",
+ "thumb_sub": "A TALE<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#0e1230",
+  "#171024"
+ ],
+ "summary": "A frugal young officer who never touches a card hears that an old countess knows three that cannot lose. Pushkin's tale of greed and chance is as cool and sharp as a deal of faro.",
+ "site_description": "Hermann, a careful young engineer, sits up whole nights watching others gamble and never risks a rouble. Then he hears that the old Countess *** once learned the secret of three winning cards. To get it he courts her lonely ward, Lizaveta Ivanovna, and one winter night he steps into the old woman's bedroom. Pushkin's most famous prose tale, of 1834, with all its epigraphs and its short, cold conclusion, in a new English translation with original illustrations.",
+ "tags": [
+  "Pushkin",
+  "Alexander Pushkin",
+  "The Queen of Spades",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook",
+  "ghost story"
+ ],
+ "hashtags": "#Pushkin #audiobook #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "Пиковая дама",
+  "author": "Александр Пушкин",
+  "names": {
+   "I": "Три карты",
+   "II": "Графиня и воспитанница",
+   "III": "Спальня графини",
+   "IV": "Свидание",
+   "V": "Видение",
+   "VI": "Фараон",
+   "VII": "Заключение"
+  },
+  "note": "Повесть, напечатанная в 1834 году. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с ilibrary.ru (Русская виртуальная библиотека), сверен с академическим изданием на feb-web.ru. Названия глав принадлежат этому изданию; эпиграфы — пушкинские.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Молодой инженер Германн ночи напролет следит за чужой игрой, но сам не берет карты в руки: он расчетлив. Услышав, что старая графиня *** знает три карты, которые выигрывают сряду, он добивается внимания ее бедной воспитанницы Лизаветы Ивановны и однажды зимней ночью входит в спальню старухи. Повесть Пушкина 1834 года о расчете, случае и расплате, со всеми эпиграфами и заключением.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Пушкин #аудиокнига #русскаяклассика #пиковаядама #общественноедостояние",
+  "tags": [
+   "Пушкин",
+   "Александр Пушкин",
+   "Пиковая дама",
+   "Германн",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

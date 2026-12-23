@@ -1,0 +1,422 @@
+[
+ {
+  "chapter": "1.1.I",
+  "ru_par": 17,
+  "decision": "ws",
+  "note": "AZ has a Cyrillic i (і) inside Latin 'Morіo'; WS 'Morio' is correct. Only the apostrophe style differs otherwise."
+ },
+ {
+  "chapter": "1.1.IV",
+  "ru_par": 21,
+  "decision": "ws",
+  "note": "AZ has a Latin 'e' in 'Нeт' (wrong script); WS 'Нет' is correct."
+ },
+ {
+  "chapter": "1.1.V",
+  "ru_par": 25,
+  "decision": "other",
+  "note": "WS has a stray '?' in 'сто?ят'; AZ has 'стòят' (grave accent) and 'franèaises' (broken French). Right reading: 'стоят' and 'françaises' (WS French is correct). Fixed WS Russian to 'стоят'."
+ },
+ {
+  "chapter": "1.1.VII",
+  "ru_par": 8,
+  "decision": "ws",
+  "note": "AZ has Cyrillic 'у' in 'il у a' (and straight quotes); WS 'il y a' is the correct French. No change."
+ },
+ {
+  "chapter": "1.1.VIII",
+  "ru_par": 3,
+  "decision": "ws",
+  "note": "AZ has Cyrillic 'у' in 'il у a un temps'; WS 'il y a' is correct. The mixed-script 'Elie' is present in both sources and is fixed separately in ru_fixes."
+ },
+ {
+  "chapter": "1.1.XII",
+  "ru_par": 33,
+  "decision": "ws",
+  "note": "AZ has two unrelated footnotes (about Baron Funke and fireworks) wrongly inserted after 'C'est son filleuil'; WS matches Maude and the sense."
+ },
+ {
+  "chapter": "1.1.XII",
+  "ru_par": 38,
+  "decision": "ws",
+  "note": "AZ has a Cyrillic 'у' in 'il у va'; WS has the correct Latin 'y'."
+ },
+ {
+  "chapter": "1.1.XV",
+  "ru_par": 8,
+  "decision": "ws",
+  "note": "AZ has a Cyrillic 'у' in 'La balance у est'; WS correct."
+ },
+ {
+  "chapter": "1.1.XVII",
+  "ru_par": 25,
+  "decision": "az",
+  "note": "AZ is complete (narrative sentence, the quartet 'Ключ' and the whole song, matching Maude EN[25]-EN[28]); WS has only the first stanza. Fixed via two ru_fixes."
+ },
+ {
+  "chapter": "1.1.XVIII",
+  "ru_par": 75,
+  "decision": "ws",
+  "note": "AZ has a Cyrillic у in 'Nous у voilà'; WS (Latin y) is right."
+ },
+ {
+  "chapter": "1.1.XXII",
+  "ru_par": 31,
+  "decision": "az",
+  "note": "AZ has the closing signature 'Julie'; Maude also has JULIE. WS dropped it. Apply AZ reading (ru_fix)."
+ },
+ {
+  "chapter": "1.1.XXII",
+  "ru_par": 38,
+  "decision": "az",
+  "note": "AZ has the closing signature 'Marie'; Maude has MARY. WS dropped it. Apply AZ reading (ru_fix)."
+ },
+ {
+  "chapter": "1.1.XXIV",
+  "ru_par": 28,
+  "decision": "ws",
+  "note": "WS has Latin M in 'M-lle Bourienne' as elsewhere; AZ has a Cyrillic М and a straight apostrophe. WS is right."
+ },
+ {
+  "chapter": "1.1.XXV",
+  "ru_par": 21,
+  "decision": "ws",
+  "note": "AZ has stray inserted bracketed fragments ('[девушка,] [Господи, какое горячее нападение!]') that are not in Maude or the sense; WS is clean and matches the English."
+ },
+ {
+  "chapter": "1.2.VII",
+  "ru_par": 20,
+  "decision": "ws",
+  "note": "WS 'матушкỳ' keeps the stress mark on the last syllable (the sentence says the soldier stresses the last syllable); AZ 'матушкС' is a garbled accent character. WS is right."
+ },
+ {
+  "chapter": "1.2.XII",
+  "ru_par": 39,
+  "decision": "ws",
+  "note": "WS puts the printed translation after the French sentence 'qu’il n’y voit que du feu...' where it belongs; AZ misplaces that bracket before 'Наконец' (after the first tête de pont) and leaves the French sentence untranslated, and uses plain quotes and 'чтò'. Other wording identical. Keep WS."
+ },
+ {
+  "chapter": "1.3.XIII",
+  "ru_par": 43,
+  "decision": "az",
+  "note": "AZ keeps Napoleon's signature and the closing quote mark; Maude has the signature NAPOLEON as a separate paragraph, so WS is truncated."
+ },
+ {
+  "chapter": "1.3.XIX",
+  "ru_par": 43,
+  "decision": "ws",
+  "note": "AZ version contains scraped website footer junk (comments, ratings, site menu) appended after the bracketed translation; WS is the correct text."
+ },
+ {
+  "chapter": "2.2.I",
+  "ru_par": 3,
+  "decision": "az",
+  "note": "WS has stray 'b00000615.png' image name in the paragraph (page-break artifact); AZ clean. The page break also splits one paragraph into RU[3]/RU[4] in WS; Maude has it as one paragraph (EN[3]), so group G3 should be read as one paragraph."
+ },
+ {
+  "chapter": "2.2.VI",
+  "ru_par": 17,
+  "decision": "ws",
+  "note": "Only difference: AZ has a Latin 'c' in 'вcex' (Более вcех); WS is correct."
+ },
+ {
+  "chapter": "2.2.IX",
+  "ru_par": 8,
+  "decision": "ws",
+  "note": "Only difference: WS 'перевозок' vs AZ 'перевязок' (and quote marks). Maude has 'previous journeys', which fits 'перевозок'; the quoted wording of Kutuzov's/Kamensky's letter is 'перевозок'. WS kept."
+ },
+ {
+  "chapter": "2.2.IX",
+  "ru_par": 11,
+  "decision": "ws",
+  "note": "Differences are only quote style, 'что́' vs 'чтò', AZ has a Latin 'o' in 'Сo времени' (Cyrillic С + Latin o) and a typo 'commenèons' where WS has the correct 'commençons'. WS is right."
+ },
+ {
+  "chapter": "2.3.XIII",
+  "ru_par": 2,
+  "decision": "ws",
+  "note": "WS 'поцеловала ее под подбородок' is right (Maude: kissed her on the throat); AZ drops 'под' and is ungrammatical. No change."
+ },
+ {
+  "chapter": "2.3.XXVI",
+  "ru_par": 8,
+  "decision": "ws",
+  "note": "Only difference is тихонькая (WS) vs тихенькая (AZ); both fine, and the second Latin-c 'cвое' is identical in both. Left WS. The Latin-letter 'cboe' in the paragraph itself is fixed separately."
+ },
+ {
+  "chapter": "2.5.V",
+  "ru_par": 8,
+  "decision": "ws",
+  "note": "WS has Latin 'y' in 'Il y a'; AZ has Cyrillic 'у' (error). Only WS's 'là' is a typo, fixed in ru_fixes."
+ },
+ {
+  "chapter": "2.5.VII",
+  "ru_par": 5,
+  "decision": "ws",
+  "note": "AZ prints 'М-llе' with Cyrillic М and е and grave-accent 'чтò'; WS Latin 'M-lle' is correct."
+ },
+ {
+  "chapter": "2.5.VII",
+  "ru_par": 6,
+  "decision": "ws",
+  "note": "Same: AZ 'm-llе' has a Cyrillic е; WS correct."
+ },
+ {
+  "chapter": "2.5.VII",
+  "ru_par": 7,
+  "decision": "ws",
+  "note": "Same: AZ 'М-llе' with Cyrillic letters and 'чтò'; WS correct."
+ },
+ {
+  "chapter": "2.5.XXI",
+  "ru_par": 33,
+  "decision": "ws",
+  "note": "AZ contains pasted website junk (comments, ratings) inside the bracketed translation; WS is clean and matches Maude."
+ },
+ {
+  "chapter": "3.1.III",
+  "ru_par": 17,
+  "decision": "ws",
+  "note": "WS 'je reçois' is right; AZ 'reèois' is an encoding error. Both read 'franchis' (printed so)."
+ },
+ {
+  "chapter": "3.1.III",
+  "ru_par": 18,
+  "decision": "other",
+  "note": "WS lacks '(signé) Alexandre' and the translation bracket that AZ has; add them (ru_fix), without AZ's quotation marks and junk."
+ },
+ {
+  "chapter": "3.1.V",
+  "ru_par": 17,
+  "decision": "ws",
+  "note": "WS 'подвели' vs AZ 'подвезли' Балашева: both readable (Maude 'conducted'); no change."
+ },
+ {
+  "chapter": "3.1.VIII",
+  "ru_par": 17,
+  "decision": "ws",
+  "note": "WS has Latin M-lle (consistent with the rest); AZ has Cyrillic М. No change."
+ },
+ {
+  "chapter": "3.1.XI",
+  "ru_par": 2,
+  "decision": "ws",
+  "note": "AZ has typo 'еловека'; WS 'человека' right. Only the shared missing space after 'мнению,' is fixed."
+ },
+ {
+  "chapter": "3.1.XI",
+  "ru_par": 12,
+  "decision": "other",
+  "note": "WS has typo 'н часто'; AZ 'и часто' right, so WS fixed. Other differences are only accent marks and quote style."
+ },
+ {
+  "chapter": "3.1.XIX",
+  "ru_par": 5,
+  "decision": "ws",
+  "note": "WS ends the sentence at 'имеют следующее значение:' ; AZ appends the letter-number table inline as a flat run (a b c ... 1 2 3 ... 150). The table is already printed properly in Maude (EN[8]), so keep the WS text; no fix. (The edition may want the table typeset from EN[8], with the 160/z entry checked.)"
+ },
+ {
+  "chapter": "3.2.II",
+  "ru_par": 19,
+  "decision": "ws",
+  "note": "WS has Latin M-lle (correct, like the rest of the text); AZ has Cyrillic М and Latin ll mix, a scan error."
+ },
+ {
+  "chapter": "3.2.IV",
+  "ru_par": 65,
+  "decision": "az",
+  "note": "WS 'криков п треска' is a typo; AZ 'и треска' is right."
+ },
+ {
+  "chapter": "3.2.IV",
+  "ru_par": 85,
+  "decision": "az",
+  "note": "WS 'Написав п передав' is a typo; AZ 'и передав' is right."
+ },
+ {
+  "chapter": "3.2.V",
+  "ru_par": 0,
+  "decision": "az",
+  "note": "WS 'пехота оп щиколку' is a typo; AZ 'по щиколку' is right. (The accent mark in 'хлебà' in the disagreement display is not in the paragraph text and is not a difference worth fixing.)"
+ },
+ {
+  "chapter": "3.2.VI",
+  "ru_par": 0,
+  "decision": "az",
+  "note": "WS 'жизнь петербургского' is wrong; AZ 'жизнь петербургскую' is right."
+ },
+ {
+  "chapter": "3.2.VI",
+  "ru_par": 13,
+  "decision": "other",
+  "note": "WS has the correct Latin 'y' in 'il y voit' (AZ has a Cyrillic 'у' there, a scan error) but WS also repeats the bracketed translation after the second 'Allez, il y voit assez'; AZ has it once and Maude has the sense once. Keep WS spelling, drop the duplicate bracket."
+ },
+ {
+  "chapter": "3.2.VIII",
+  "ru_par": 2,
+  "decision": "ws",
+  "note": "'в самой тайне души своей' is right (Maude: 'in the depth of his soul'); AZ 'души всей' is a corruption."
+ },
+ {
+  "chapter": "3.2.IX",
+  "ru_par": 8,
+  "decision": "ws",
+  "note": "'Алпатыч, приехавший' agrees with the subject; AZ 'приехавшим' is wrong."
+ },
+ {
+  "chapter": "3.2.IX",
+  "ru_par": 18,
+  "decision": "ws",
+  "note": "'итти' vs 'идти' is only old versus modern spelling; WS keeps the original."
+ },
+ {
+  "chapter": "3.2.X",
+  "ru_par": 44,
+  "decision": "ws",
+  "note": "AZ has a stray 'ж' ('сомневалась в его преданности, ж что'); WS correct. (Both share the typo 'от просил', fixed in ru_fixes.)"
+ },
+ {
+  "chapter": "3.2.XI",
+  "ru_par": 2,
+  "decision": "ws",
+  "note": "AZ 'приедут ж поедем' is a typo; WS 'и поедем' is right."
+ },
+ {
+  "chapter": "3.2.XII",
+  "ru_par": 3,
+  "decision": "ws",
+  "note": "Differences are only quote style plus AZ typos (ейв, ж зарыдала, ока); WS is right."
+ },
+ {
+  "chapter": "3.2.XIII",
+  "ru_par": 9,
+  "decision": "az",
+  "note": "WS 'п редкими бородами' is a typo; AZ 'и редкими' is right (fixed via ru_fixes)."
+ },
+ {
+  "chapter": "3.2.XIV",
+  "ru_par": 9,
+  "decision": "ws",
+  "note": "AZ 'вит она и вся' is a typo; WS 'вот' is right."
+ },
+ {
+  "chapter": "3.2.XIV",
+  "ru_par": 37,
+  "decision": "ws",
+  "note": "AZ 'прикрои' is a typo; WS 'прикрой' is right."
+ },
+ {
+  "chapter": "3.3.V",
+  "ru_par": 6,
+  "decision": "ws",
+  "note": "Disagreement in the French verse and 'Т. е.': WS has the correct 'Français' and Cyrillic 'Т. е.'; AZ has 'Franèais' and Latin 'T. e.' (OCR errors). WS kept, no change. (The base text of RU[6] itself reads 'образа' where the displayed WS fragment shows 'образà'; the same accent is also in AZ; no action.)"
+ },
+ {
+  "chapter": "3.3.VII",
+  "ru_par": 14,
+  "decision": "az",
+  "note": "WS has the broken 'чтназывается'; AZ 'чтò называется' is right (the grave accent is Tolstoy's emphasis; fix gives plain 'что называется' keeping WS punctuation)."
+ },
+ {
+  "chapter": "3.3.VII",
+  "ru_par": 19,
+  "decision": "az",
+  "note": "WS has a stray 'ò' after 'священнику'; AZ is clean."
+ },
+ {
+  "chapter": "3.3.XI",
+  "ru_par": 8,
+  "decision": "ws",
+  "note": "AZ has Cyrillic 'у' in 'Nous у voilà'; WS Latin 'y' is right. Apostrophe style differs only."
+ },
+ {
+  "chapter": "3.3.XIV",
+  "ru_par": 0,
+  "decision": "ws",
+  "note": "WS has Latin 'M-me', AZ has Cyrillic 'М' before '-me'; Latin is right (French Madame), as elsewhere in the chapter."
+ },
+ {
+  "chapter": "3.3.XVI",
+  "ru_par": 26,
+  "decision": "ws",
+  "note": "WS 'боясь слабеть' vs AZ 'боясь ослабеть'; both read fine and Maude ('afraid of weakening') fits either; left unchanged."
+ },
+ {
+  "chapter": "4.1.I",
+  "ru_par": 6,
+  "decision": "ws",
+  "note": "AZ drags the bracketed translations of the next paragraphs (and a stray '880') into this footnote; WS is the correct, shorter version."
+ },
+ {
+  "chapter": "4.1.I",
+  "ru_par": 8,
+  "decision": "other",
+  "note": "AZ has a French line 'Oh, ce serait une perte terrible. C'est une femme ravissante.' before 'Vous parlez de la pauvre comtesse' (Maude EN[8] translates it); WS lacks it, though its translation sits in WS's bracket. WS footnote placement is kept, AZ's line added by ru_fix."
+ },
+ {
+  "chapter": "4.1.V",
+  "ru_par": 7,
+  "decision": "ws",
+  "note": "AZ has a Latin 'P' in Poстову (mixed alphabet); WS is correct."
+ },
+ {
+  "chapter": "4.1.VI",
+  "ru_par": 5,
+  "decision": "ws",
+  "note": "AZ has Cyrillic 'М-llе' with Cyrillic М and Latin l; WS 'M-lle' (Latin) is correct."
+ },
+ {
+  "chapter": "4.1.XII",
+  "ru_par": 5,
+  "decision": "ws",
+  "note": "WS 'Но только что' is right; AZ 'На только что' is a misprint."
+ },
+ {
+  "chapter": "4.1.XII",
+  "ru_par": 10,
+  "decision": "ws",
+  "note": "AZ has a stray 'за' before 'перегнулся'; WS is right."
+ },
+ {
+  "chapter": "4.1.XIV",
+  "ru_par": 9,
+  "decision": "ws",
+  "note": "Only accent marks/Latin vs Cyrillic letters differ (AZ 'М-llе' has Cyrillic letters); WS is fine."
+ },
+ {
+  "chapter": "4.2.II",
+  "ru_par": 8,
+  "decision": "az",
+  "note": "AZ is complete (dateline, signature, closing quote, bracketed Russian translation); WS truncates. AZ has a typo 'quej'ai' (WS 'que j’ai' is right), so only the missing ending is taken from AZ."
+ },
+ {
+  "chapter": "4.1.XVI",
+  "ru_par": 1,
+  "decision": "other",
+  "note": "WS has a paragraph consisting only of dots (a typographic break mark of the 1937 edition, also trailing RU[0]); AZ has nothing. Harmless, left unchanged; the editor may drop it."
+ },
+ {
+  "chapter": "4.2.IX",
+  "ru_par": 8,
+  "decision": "az",
+  "note": "AZ keeps the heading ПРОВОЗГЛАШЕНИЕ, which Maude renders as PROCLAMATION; WS lacks it."
+ },
+ {
+  "chapter": "4.2.XI",
+  "ru_par": 7,
+  "decision": "ws",
+  "note": "WS keeps Tolstoy's bracketed translation of the French phrase; AZ drops it. Maude translates the phrase; WS is right."
+ },
+ {
+  "chapter": "4.4.VIII",
+  "ru_par": 0,
+  "decision": "ws",
+  "note": "WS has the degree sign '18°'; AZ has Cyrillic 'о' as a degree substitute. WS is right."
+ },
+ {
+  "chapter": "5.1.IX",
+  "ru_par": 35,
+  "decision": "other",
+  "note": "Both sources corrupt the final letters of 'хорошу'/'милу' (WS: Latin y with grave; AZ: stray letter). Correct is Cyrillic у; fixed in WS text."
+ }
+]

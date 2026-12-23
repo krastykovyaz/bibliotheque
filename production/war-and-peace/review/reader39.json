@@ -1,0 +1,32 @@
+{
+"alignment_fixes":[{"chapter":"3.1.XI","replace_groups_from_index":0,"replace_groups_to_index":1,"new_groups":[{"ru":[0,1,2],"en":[0,1,2]},{"ru":[3],"en":[3,4]}],"why":"EN[3] (\"I am very glad to see you! Go in there...\") translates the opening of RU[3]; the machine put it in G0."}],
+"differences":[],
+"ru_fixes":[
+{"chapter":"3.1.VIII","old":"князь Андреи, раздражаясь","new":"князь Андрей, раздражаясь","why":"typo Андреи"},
+{"chapter":"3.1.VIII","old":"Чтобы духу твоего тут не было !..","new":"Чтобы духу твоего тут не было!..","why":"stray space before !"},
+{"chapter":"3.1.VIII","old":"Ока взглянула немного","new":"Она взглянула немного","why":"typo Ока"},
+{"chapter":"3.1.VIII","old":"закона неизменностн","new":"закона неизменности","why":"typo"},
+{"chapter":"3.1.VIII","old":"происходило в мпре","new":"происходило в мире","why":"typo"},
+{"chapter":"3.1.IX","old":"самая большая партии людей","new":"самая большая партия людей","why":"wrong case ending, typo"},
+{"chapter":"3.1.XI","old":"миллионов предложении","new":"миллионов предложений","why":"typo (missing final letter)"},
+{"chapter":"3.1.XI","old":"объяснял, князю Волконскому","new":"объяснял князю Волконскому","why":"stray comma"},
+{"chapter":"3.1.XI","old":"как бросает. математик","new":"как бросает математик","why":"stray period"},
+{"chapter":"3.1.XI","old":"по моему мнению,есть только","new":"по моему мнению, есть только","why":"missing space (both WS and AZ)"},
+{"chapter":"3.1.XI","old":"давно н часто приходившие","new":"давно и часто приходившие","why":"typo н for и in WS; AZ has и"}
+],
+"en_fixes":[{"chapter":"3.1.XI","old":"sychophants flatter","new":"sycophants flatter","why":"spelling typo"}],
+"ru_source_decisions":[
+{"chapter":"3.1.VIII","ru_par":17,"decision":"ws","note":"WS has Latin M-lle (consistent with the rest); AZ has Cyrillic М. No change."},
+{"chapter":"3.1.XI","ru_par":2,"decision":"ws","note":"AZ has typo 'еловека'; WS 'человека' right. Only the shared missing space after 'мнению,' is fixed."},
+{"chapter":"3.1.XI","ru_par":12,"decision":"other","note":"WS has typo 'н часто'; AZ 'и часто' right, so WS fixed. Other differences are only accent marks and quote style."}
+],
+"captions":{
+"3.1.VIII":{"en":"Andrew at Bald Hills again","ru":"Князь Андрей в Лысых Горах"},
+"3.1.IX":{"en":"The parties at Drissa headquarters","ru":"Партии при главной квартире"},
+"3.1.X":{"en":"Pfuel at Bennigsen's quarters","ru":"Пфуль в квартире Бенигсена"},
+"3.1.XI":{"en":"Council of war at Drissa","ru":"Военный совет у Дриссы"}
+},
+"uncertain":[],
+"source_notes":"Chapters are clean overall; Maude is complete here. Maude's 'sychophants' (typo) fixed. Russian 'Exellenz', 'nichts wahr', 'облического', 'противуположная', 'парализирует' left as original.",
+"coverage":"All four chapters (3.1.VIII-XI) read fully, every group in both languages."
+}

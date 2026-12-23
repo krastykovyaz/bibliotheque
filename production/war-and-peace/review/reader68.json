@@ -1,0 +1,123 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "5.1.IV",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4,
+      5
+     ]
+    }
+   ],
+   "why": "EN[4] 'That act is performed.' translates the first sentence of RU[4] 'Действие совершено.', not RU[3]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "5.1.VII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "Осенью 1814-го года",
+   "en": "In the winter of 1813",
+   "note": "Season and year differ from the Russian (autumn 1814); Maude's text has 1813 winter, which also clashes with the dates she gives later."
+  },
+  {
+   "chapter": "5.1.VII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "В три года",
+   "en": "Within four years",
+   "note": "Russian says three years (then 'еще через три года, к 1820-му'); English says four."
+  },
+  {
+   "chapter": "5.1.VII",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "а у него уже стояли одонья",
+   "en": "his (Nicholas') sheaves were already stacked",
+   "note": "'у него' is the peasant Matvei Ermishin, who had his stacks up before anyone else; Maude's gloss attributes it to Nicholas."
+  },
+  {
+   "chapter": "5.1.III",
+   "ru_par": 5,
+   "en_par": 4,
+   "kind": "addition",
+   "ru": "что это похоже на Кесаря и Александра Македонского",
+   "en": "it resembles Caesar and Alexander the Great and is therefore good",
+   "note": "English adds 'and is therefore good' (Maude's gloss)."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "5.1.III",
+   "old": "имеющие совершиться при этом движения",
+   "new": "имеющие совершиться при этом движении",
+   "why": "case ending typo"
+  },
+  {
+   "chapter": "5.1.III",
+   "old": "в двух днях перезда от Франции",
+   "new": "в двух днях переезда от Франции",
+   "why": "missing letter in 'переезда'"
+  },
+  {
+   "chapter": "5.1.III",
+   "old": "тоже колебание в середине пути",
+   "new": "то же колебание в середине пути",
+   "why": "'то же' (the same), parallel to the preceding 'то же' clauses"
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "5.1.III": {
+   "en": "Napoleon's rise and the march east",
+   "ru": "Возвышение Наполеона и поход на восток"
+  },
+  "5.1.IV": {
+   "en": "Alexander I and the purpose of lives",
+   "ru": "Александр I и цели человеческих жизней"
+  },
+  "5.1.V": {
+   "en": "Count Rostóv's death and Nicholas's debts",
+   "ru": "Смерть графа Ростова и долги Николая"
+  },
+  "5.1.VI": {
+   "en": "Princess Mary and Nicholas meet again",
+   "ru": "Княжна Марья и Николай вновь встречаются"
+  },
+  "5.1.VII": {
+   "en": "Nicholas as a landowner at Bald Hills",
+   "ru": "Николай-хозяин в Лысых Горах"
+  },
+  "5.1.VIII": {
+   "en": "Nicholas's temper and the household",
+   "ru": "Вспыльчивость Николая и жизнь семьи"
+  }
+ },
+ "uncertain": [
+  "5.1.VI G39/G40: RU[41] begins with 'Вы должны сказать.', which the English places at the end of EN[41] (paragraph break falls differently); not fixable by regrouping.",
+  "5.1.V G3: RU[3,4,5] are one English paragraph EN[3]; correct as a merge."
+ ],
+ "source_notes": [
+  "The year and duration discrepancies in 5.1.VII (winter 1813 vs autumn 1814; four vs three years) are in Maude's text itself, not alignment."
+ ],
+ "coverage": "All six chapters (5.1.III to 5.1.VIII) read in full, every group in both languages."
+}

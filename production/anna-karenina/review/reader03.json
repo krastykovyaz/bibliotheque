@@ -1,0 +1,155 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.XIX",
+   "replace_groups_from_index": 34,
+   "replace_groups_to_index": 34,
+   "new_groups": [
+    {
+     "ru": [
+      35,
+      36
+     ],
+     "en": [
+      34
+     ]
+    },
+    {
+     "ru": [
+      37
+     ],
+     "en": [
+      35,
+      36,
+      37
+     ]
+    }
+   ],
+   "why": "E34 covers R35+R36 (sobs; 'as of set design'); E35-E37 are the three pieces of R37."
+  },
+  {
+   "chapter": "1.XXIII",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 2,
+   "new_groups": [
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5
+     ],
+     "en": [
+      3
+     ]
+    }
+   ],
+   "why": "E2 contains R2 and R3 (the 'furthest end of the little drawing-room... butterfly' passage); E3 is R4+R5 ('perhaps I am wrong')."
+  },
+  {
+   "chapter": "1.XXVII",
+   "replace_groups_from_index": 10,
+   "replace_groups_to_index": 10,
+   "new_groups": [
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      10,
+      11
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      12
+     ]
+    }
+   ],
+   "why": "R10 is split by Garnett into E10 (another cup) and E11 (Laska); R11 ('Так-то и я') is E12."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.XX",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "называя его «ты», чего прежде не было",
+   "en": "addressed him as “Stiva,” as she had not done before",
+   "note": "The point is the switch to informal 'ты' (cf. 1.XXI), not a pet name."
+  },
+  {
+   "chapter": "1.XX",
+   "ru_par": 28,
+   "en_par": 28,
+   "kind": "mistranslation",
+   "ru": "весело и жутко входить в эту анфиладу",
+   "en": "delightful and alarming to enter the ballroom",
+   "note": "'анфилада' is a suite of rooms (image of the narrowing path), rendered as 'ballroom'."
+  },
+  {
+   "chapter": "1.XXVI",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "в неярком свете, падающем из окон станции",
+   "en": "in the dim light reflected by the station fires",
+   "note": "Light from the station windows, not fires."
+  },
+  {
+   "chapter": "1.XXVII",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "softened",
+   "ru": "пьет без просыпу и жену избил до смерти",
+   "en": "had beaten his wife till he’d half killed her",
+   "note": "'до смерти' (to death, idiom for savage beating) weakened to 'half killed'."
+  },
+  {
+   "chapter": "1.XXVII",
+   "ru_par": 6,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "Только не говорит",
+   "en": "There, who’d have thought it?",
+   "note": "Agafya says the dog 'only doesn't speak'; Garnett's exclamation drops this."
+  },
+  {
+   "chapter": "1.XXVIII",
+   "ru_par": 13,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "они смешные, твои skeletons, а не мрачные",
+   "en": "he’s amusing, anyway, your skeleton, and not depressing",
+   "note": "Plural 'skeletons' turned into a singular, personified 'he' (also in paragraphs 11, 14)."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.XXV",
+   "old": "— Да, сказала она, робко",
+   "new": "— Да, — сказала она, робко",
+   "why": "missing dash before the author's words"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.XXVII",
+   "old": "particulary",
+   "new": "particularly",
+   "why": "typo"
+  }
+ ],
+ "coverage": "Read the full text of all ten chapters of group 2 (1.XIX-1.XXVIII, RU and EN side by side) via show.py, plus ran scripts for mixed Latin/Cyrillic words, doubled words, stray digits, spacing/punctuation and an English word-list check. Machine alignment was nearly all correct; three shifted groups fixed (1.XIX g34, 1.XXIII g2, 1.XXVII g10). Garnett is close and complete here, so only a few substantive differences were found; subtle word-level softenings may have been missed. Notes: in 1.XXIV the RU paragraph break between R0 and R1 falls mid-sentence ('который / у него был в бумажнике'); I did not touch it as it is a paragraph boundary, not a text fix. In 1.XXVII Garnett puts 'He took up his book again' at the start of E5 while Tolstoy ends R4 with it; sentence-level, left as is. In 1.XXV E45 ends with a period where a question mark is expected; not fixed (Garnett's punctuation)."
+}

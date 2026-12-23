@@ -1,0 +1,549 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "E.I",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      10,
+      11
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      13,
+      14
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ],
+   "why": "Machine groups shifted from group 1 on: Garnett's EN[3] runs from the RU[2] sentence into the RU[3] extra circumstances (so RU[2,3]<->EN[3,4]); EN[5-8] are RU[4], EN[9]=RU[5], EN[10-11]=RU[6], EN[12]=RU[7], EN[13-14]=RU[8], EN[15]=RU[9], EN[16-19]=RU[10]."
+  },
+  {
+   "chapter": "E.II",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      11,
+      12
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      17,
+      18
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      21,
+      22,
+      23
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      26
+     ],
+     "en": [
+      23
+     ]
+    },
+    {
+     "ru": [
+      27
+     ],
+     "en": [
+      24
+     ]
+    },
+    {
+     "ru": [
+      28,
+      29
+     ],
+     "en": [
+      25
+     ]
+    },
+    {
+     "ru": [
+      30
+     ],
+     "en": [
+      26
+     ]
+    },
+    {
+     "ru": [
+      31
+     ],
+     "en": [
+      27
+     ]
+    },
+    {
+     "ru": [
+      32
+     ],
+     "en": [
+      28
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      29
+     ]
+    }
+   ],
+   "why": "Machine groups are offset by one throughout (EN[0] already holds RU[0] and RU[1]; EN[25] holds RU[28]+RU[29]; RU[19] is split over EN[17,18]; RU[21-23] are one EN paragraph EN[20]); the machine pairs almost every RU paragraph with the wrong EN."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "6.VII",
+   "ru_par": 4,
+   "en_par": 6,
+   "kind": "addition",
+   "ru": "вот и разгадка вещей!",
+   "en": "that's the solution of the mystery! Learned people are always like that.",
+   "note": "Garnett adds 'Learned people are always like that' (not in RU)."
+  },
+  {
+   "chapter": "6.VII",
+   "ru_par": 66,
+   "en_par": 66,
+   "kind": "softening",
+   "ru": "гадкую, зловредную вошь",
+   "en": "a vile noxious insect",
+   "note": "'louse' (вошь) generalised to 'insect'."
+  },
+  {
+   "chapter": "6.VII",
+   "ru_par": 71,
+   "en_par": 70,
+   "kind": "mistranslation",
+   "ru": "Боязнь эстетики есть первый признак бессилия",
+   "en": "The fear of appearances is the first symptom of impotence.",
+   "note": "'fear of aesthetics' rendered as 'fear of appearances'."
+  },
+  {
+   "chapter": "6.VII",
+   "ru_par": 74,
+   "en_par": 74,
+   "kind": "mistranslation",
+   "ru": "Это, говорят, для моего испытания нужно!",
+   "en": "They say it is necessary for me to suffer!",
+   "note": "'испытание' (trial/test) rendered 'suffer'; weak."
+  },
+  {
+   "chapter": "6.VII",
+   "ru_par": 77,
+   "en_par": 76,
+   "kind": "softening",
+   "ru": "каждый из них подлец и разбойник уже по натуре",
+   "en": "a scoundrel and a criminal at heart",
+   "note": "'разбойник' (brigand) rendered 'criminal'; same at 'называя себя ко всякому слову разбойником' -> 'a criminal'. Minor."
+  },
+  {
+   "chapter": "6.VIII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "softening",
+   "ru": "у Раскольникова две дороги — Владимирка или...",
+   "en": "Raskolnikov had two alternatives—Siberia or...",
+   "note": "'Владимирка' (the road to Siberia) replaced by 'Siberia'; sense kept, also 'заносчивость, самолюбие' merged into 'pride'."
+  },
+  {
+   "chapter": "6.VIII",
+   "ru_par": 44,
+   "en_par": 45,
+   "kind": "mistranslation",
+   "ru": "Шляпа есть блин, я ее у Циммермана куплю",
+   "en": "I can buy a hat as easily as I can a bun",
+   "note": "Zimmermann (hatter) omitted; 'блин' (pancake) as 'bun'; sense kept."
+  },
+  {
+   "chapter": "6.VIII",
+   "ru_par": 50,
+   "en_par": 53,
+   "kind": "omission",
+   "ru": "за стаканом шампанского или донского",
+   "en": "over a glass of champagne...",
+   "note": "'or Don wine' dropped."
+  },
+  {
+   "chapter": "6.VIII",
+   "ru_par": 56,
+   "en_par": 55,
+   "kind": "omission",
+   "ru": "застрелился-то на Петербургской?",
+   "en": "who shot himself?",
+   "note": "'on the Petersburg side' dropped."
+  },
+  {
+   "chapter": "6.VIII",
+   "ru_par": 83,
+   "en_par": 82,
+   "kind": "mistranslation",
+   "ru": "старуху-чиновницу",
+   "en": "the old pawnbroker woman",
+   "note": "'чиновница' (official's widow) replaced by 'pawnbroker'; elsewhere the texts call her процентщица. Minor."
+  },
+  {
+   "chapter": "E.I",
+   "ru_par": 3,
+   "en_par": 5,
+   "kind": "omission",
+   "ru": "мать умершей невесты Раскольникова, вдова Зарницына",
+   "en": "(none) / Raskolnikov's landlady bore witness",
+   "note": "Landlady identified in RU as mother of his dead fiancee, widow Zarnitsyn; omitted in EN (the name 'Zarnitsyn' appears nowhere)."
+  },
+  {
+   "chapter": "E.I",
+   "ru_par": 3,
+   "en_par": 4,
+   "kind": "omission",
+   "ru": "во уважение явки с повинною и некоторых облегчающих вину обстоятельств",
+   "en": "in consideration of extenuating circumstances",
+   "note": "'явка с повинною' dropped from this sentence (stated elsewhere)."
+  },
+  {
+   "chapter": "E.I",
+   "ru_par": 4,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "на границу России",
+   "en": "to a distant part of Russia",
+   "note": "'to the border of Russia' made vague; also 'по одному частному поручению' -> 'business commission'."
+  },
+  {
+   "chapter": "E.I",
+   "ru_par": 8,
+   "en_par": 14,
+   "kind": "omission",
+   "ru": "стала отделывать назначавшуюся ему комнату (свою собственную)",
+   "en": "began to do up her room for him",
+   "note": "'(свою собственную)' omitted in EN; EN[14] has 'her room for him'. Weak, probably fine."
+  },
+  {
+   "chapter": "E.II",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "softening",
+   "ru": "эти пустые щи с тараканами",
+   "en": "the thin cabbage soup with beetles floating in it",
+   "note": "'cockroaches' made 'beetles'."
+  },
+  {
+   "chapter": "E.II",
+   "ru_par": 6,
+   "en_par": 5,
+   "kind": "softening",
+   "ru": "возьмите за букву закона мою голову... и довольно!",
+   "en": "punish me for the letter of the law... and that's enough.",
+   "note": "'take my head' (execution) softened to 'punish me'."
+  },
+  {
+   "chapter": "E.II",
+   "ru_par": 6,
+   "en_par": 5,
+   "kind": "softening",
+   "ru": "должны бы были быть казнены при самых первых своих шагах",
+   "en": "ought to have been punished at their first steps",
+   "note": "'казнены' (executed) softened to 'punished'."
+  },
+  {
+   "chapter": "E.II",
+   "ru_par": 11,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "Казалось, он и они были разных наций.",
+   "en": "They seemed to be a different species",
+   "note": "'different nations' rendered 'different species'."
+  },
+  {
+   "chapter": "E.II",
+   "ru_par": 18,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "Появились какие-то новые трихины",
+   "en": "Some new sorts of microbes",
+   "note": "'трихины' (trichinae) rendered 'microbes'."
+  },
+  {
+   "chapter": "E.II",
+   "ru_par": 18,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "Но эти существа были духи, одаренные умом и волей. Люди, принявшие их в себя, становились тотчас же бесноватыми",
+   "en": "these microbes were endowed with intelligence and will. Men attacked by them became at once mad and furious",
+   "note": "'were spirits' omitted and 'бесноватые' (possessed) softened to 'mad'."
+  },
+  {
+   "chapter": "E.II",
+   "ru_par": 29,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "Вместо диалектики наступила жизнь",
+   "en": "Life had stepped into the place of theory",
+   "note": "'диалектики' (dialectics) rendered 'theory'."
+  },
+  {
+   "chapter": "E.II",
+   "ru_par": 32,
+   "en_par": 28,
+   "kind": "softening",
+   "ru": "заплатить за нее великим, будущим подвигом",
+   "en": "it would cost him great striving, great suffering",
+   "note": "'подвиг' (feat, ordeal) rendered generally."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "uncertain": [
+  "6.VII RU[68]: 'кровь пролил!— в отчаянии' has no space before the dash; probably the original typesetting, not fixed.",
+  "6.VIII RU[21]: 'Таварищество' is the intended misspelling on the sign (EN 'Campany' mirrors it); left alone.",
+  "6.VII: other loose renderings (e.g. 'просто прогоню' -> 'refuse to listen', 'ум' -> 'genius') are ordinary phrasing and not listed."
+ ],
+ "coverage": "Read in full, group by group via showal.py, both RU and EN: 6.VII (76 groups, 80 RU/78 EN paragraphs), 6.VIII (82 groups, 86 RU/85 EN), E.I (6 groups, 11 RU/20 EN), E.II (13 groups, 34 RU/30 EN). 6.VII and 6.VIII alignment is correct as it stands. E.I and E.II machine groups are shifted/wrong and replaced by alignment fixes. No clear scan or Gutenberg typos found."
+}

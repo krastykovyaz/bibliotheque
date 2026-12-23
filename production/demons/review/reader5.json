@@ -1,0 +1,110 @@
+{
+  "alignment_fixes": [
+    {
+      "chapter": "2.VI",
+      "replace_groups_from_index": 48,
+      "replace_groups_to_index": 71,
+      "new_groups": [
+        {"ru": [50], "en": [52, 53]},
+        {"ru": [51], "en": [54, 55]},
+        {"ru": [52, 53], "en": [56, 57]},
+        {"ru": [54, 55], "en": [58, 59]},
+        {"ru": [56, 57], "en": [60, 61]},
+        {"ru": [58], "en": [62]},
+        {"ru": [59, 60, 61], "en": [63, 64, 65]},
+        {"ru": [62, 63, 64, 65], "en": [66, 67]},
+        {"ru": [66, 67], "en": [68, 69]},
+        {"ru": [68, 69], "en": [70, 71]},
+        {"ru": [70, 71, 72, 73], "en": [72, 73, 74, 75]}
+      ],
+      "why": "The poem 'Svetlaya lichnost' is paired line by line (24 RU lines to 24 EN lines) but Garnett's rhymed version is shifted against the Russian lines (e.g. RU 'Он незнатной был породы' / 'Он возрос среди народа' = EN 'not of rank exalted / not of noble birth / bred among the people / In the breast of Mother Earth'). Re-grouped by sense in couplets/quatrains covering exactly the same RU[50..73] and EN[52..75] paragraphs (title groups G47 untouched)."
+    }
+  ],
+  "differences": [
+    {
+      "chapter": "2.VI", "ru_par": 105, "en_par": 108, "kind": "omission",
+      "ru": "печатайте за границей.",
+      "en": "print it abroad. \"Iv. Shatov.\"",
+      "note": "The signature of the note (Ив. Шатов) is in the English but missing in this Russian text; the original has it. Russian text file looks truncated here."
+    },
+    {
+      "chapter": "2.VI", "ru_par": 149, "en_par": 152, "kind": "omission",
+      "ru": "Ибо по чину вы так.",
+      "en": "Your excellency,—For such you are by rank.",
+      "note": "The anonymous letter's salutation 'Ваше превосходительство' is missing at the start of the Russian paragraph (present in English)."
+    },
+    {
+      "chapter": "2.VI", "ru_par": 150, "en_par": 153, "kind": "omission",
+      "ru": "Вашего превосходительства отчаянный человек.",
+      "en": "Your excellency's desperate servant falls at your feet. / \"Repentant free-thinker incognito.\"",
+      "note": "The Russian paragraph ends at 'отчаянный человек'; the closing phrase 'припадающий к стопам' and the signature 'Раскаявшийся вольнодумец incognito' are absent in the Russian file, so EN[153] has no Russian counterpart (EN[152] tail and EN[153] are unpaired). Source text truncated rather than a Garnett omission."
+    },
+    {
+      "chapter": "2.VI", "ru_par": 246, "en_par": 247, "kind": "mistranslation",
+      "ru": "какой это сюрприз вы готовите к балу послезавтра?",
+      "en": "what the surprise is that you are preparing for the ball to-morrow",
+      "note": "'послезавтра' (the day after tomorrow) rendered as 'to-morrow'."
+    },
+    {
+      "chapter": "2.VI", "ru_par": 261, "en_par": 262, "kind": "mistranslation",
+      "ru": "то вас довольно и высечь, но только не из чести, а больно, как мужика секут",
+      "en": "it would be enough for you to be flogged, not simply as a complement but to hurt, as they flog the peasants",
+      "note": "'не из чести' = not as an honour/for honour's sake (a gentleman's symbolic flogging); 'as a complement' is wrong (and probably a misprint of 'compliment'). The same phrase at RU[472] is rendered 'not simply as a form', which is closer."
+    },
+    {
+      "chapter": "2.VI", "ru_par": 441, "en_par": 439, "kind": "mistranslation",
+      "ru": "— Знаю ваш путь.",
+      "en": "\"Do I know your way?\"",
+      "note": "Stavrogin's reply is a flat statement ('I know your way'), turned into a question."
+    },
+    {
+      "chapter": "2.VI", "ru_par": 452, "en_par": 450, "kind": "mistranslation",
+      "ru": "первое, что ужасно действует, — это мундир. Нет ничего сильнее мундира.",
+      "en": "the first thing which has a tremendous effect is giving them titles. Nothing has more influence than a title.",
+      "note": "'мундир' (uniform) rendered as 'titles'; the next sentence ('ranks and duties') carries the idea of titles, but the uniform itself is lost."
+    },
+    {
+      "chapter": "2.VII", "ru_par": 37, "en_par": 40, "kind": "mistranslation",
+      "ru": "Но от женщин, но вот от современных этих разлетаек — нет-с, это боль моя!",
+      "en": "But to listen to these women, these nightly windmills—no, that makes me ache all over!",
+      "note": "'разлетайка' = flighty, loose-cloaked modern girl; 'nightly windmills' is a free (and odd) rendering; 'боль моя' (my sore point) also loosely rendered. Minor."
+    }
+  ],
+  "ru_fixes": [
+    {"chapter": "2.VI", "old": "sans faèon", "new": "sans façon", "why": "garbled ç (the English has 'sans façon')"},
+    {"chapter": "2.VI", "old": "sans que cela pa raisse", "new": "sans que cela paraisse", "why": "word broken by a space"},
+    {"chapter": "2.VI", "old": "Х-ской губернии по знакомился", "new": "Х-ской губернии познакомился", "why": "word broken by a space"},
+    {"chapter": "2.VI", "old": "Он бежал в чужие край", "new": "Он бежал в чужие краи", "why": "missing letter; the verse rhymes with 'начиная' (original 'краи')"},
+    {"chapter": "2.VI", "old": "выдвигал его о на подчиненное", "new": "выдвигал его на подчиненное", "why": "stray letter 'о'"},
+    {"chapter": "2.VI", "old": "на чал он тревожною скороговоркой", "new": "начал он тревожною скороговоркой", "why": "word broken by a space"},
+    {"chapter": "2.VI", "old": "указал Петру Стапановичу", "new": "указал Петру Степановичу", "why": "typo in the name"},
+    {"chapter": "2.VI", "old": "несколько глупым Уж не гений", "new": "несколько глупым. Уж не гений", "why": "missing full stop between sentences"},
+    {"chapter": "2.VI", "old": "Ведь уж во вcяком случае", "new": "Ведь уж во вс\u044fком случае", "why": "Latin letter 'c' inside a Cyrillic word (в-c-яком)"},
+    {"chapter": "2.VI", "old": "конечно, свободны почти с любезностию", "new": "конечно, свободны, \u2014 почти с любезностию", "why": "dash and comma before the author's remark were lost"},
+    {"chapter": "2.VII", "old": "принести ей пользу Ни за что", "new": "принести ей пользу. Ни за что", "why": "missing full stop"},
+    {"chapter": "2.VII", "old": "или удивления Некоторые из гостей", "new": "или удивления. Некоторые из гостей", "why": "missing full stop"},
+    {"chapter": "2.VII", "old": "отрезала хозяина и взыскательно", "new": "отрезала хозяйка и взыскательно", "why": "typo (хозяина for хозяйка; the speaker is the hostess)"},
+    {"chapter": "2.VII", "old": "провор чал чей-то голос", "new": "проворчал чей-то голос", "why": "word broken by a space"},
+    {"chapter": "2.VII", "old": "— Нег, я понимаю", "new": "— Нет, я понимаю", "why": "typo (Нег for Нет)"},
+    {"chapter": "2.VII", "old": "крикнул Верховенскии, наливая", "new": "крикнул Верховенский, наливая", "why": "typo (и for й)"},
+    {"chapter": "2.VII", "old": "как увейте ниже", "new": "как увидите ниже", "why": "garbled word"},
+    {"chapter": "2.VII", "old": "и тот час же принесла", "new": "и тотчас же принесла", "why": "word broken by a space"},
+    {"chapter": "2.VII", "old": "пропагандой вы зовете", "new": "пропагандой вызовете", "why": "word broken by a space (вы-зовете = вызовете; the English 'you will only promote emigration')"},
+    {"chapter": "2.VII", "old": "еще равно душнее, чем прежде", "new": "еще равнодушнее, чем прежде", "why": "word broken by a space"},
+    {"chapter": "2.VII", "old": "и поло жил ножницы", "new": "и положил ножницы", "why": "word broken by a space"},
+    {"chapter": "2.VII", "old": "Он вы сказался весь", "new": "Он высказался весь", "why": "word broken by a space"},
+    {"chapter": "2.VII", "old": "на Верховенского Казалось, он хотел", "new": "на Верховенского. Казалось, он хотел", "why": "missing full stop"},
+    {"chapter": "2.VII", "old": "а за hим Кириллов Верховенский", "new": "а за ним Кириллов. Верховенский", "why": "Latin 'h' instead of Cyrillic 'н' and a lost full stop between two sentences"}
+  ],
+  "en_fixes": [],
+  "uncertain": [
+    {"chapter": "2.VI", "where": "RU par 106", "note": "'Варвара Петровна правду отнеслась, что у него был несколько бараний взгляд' : 'отнеслась' looks wrong (probably 'отзывалась'/'отметила'); not fixed, meaning is clear from the English."},
+    {"chapter": "2.VI", "where": "RU par 401", "note": "'— Если можете, то женитесь на Лизавете Николаевне, — подарил вдруг Маврикий Николаевич': 'подарил' is odd (probably 'проговорил'/'выговорил'); English has 'brought out suddenly at last'. Not fixed."},
+    {"chapter": "2.VI", "where": "EN par 262", "note": "'not simply as a complement': probably 'compliment' in Garnett's text, but the scan may be faithful; not changed."},
+    {"chapter": "2.VII", "where": "EN par 1", "note": "'Virginsky's-name-day party' has a stray hyphen instead of a space (probably 'Virginsky's name-day party'); not sure whether this is the scan or the printed edition."},
+    {"chapter": "2.VII", "where": "RU par 107", "note": "'подвскакивала' : probably 'подскакивала'; may be the author's form, left as is."},
+    {"chapter": "2.VI", "where": "EN par 240-ish (RU 270)", "note": "'there there is still something to lean upon' (EN par 244) is a genuine doubling in Garnett ('there' + 'there is'), left."}
+  ],
+  "source_notes": "(1) Russian paragraphs are sometimes broken mid-sentence: RU[273]/RU[274] and RU[429]/RU[430] in 2.VI (the pairing already groups them with one English paragraph; no change needed). (2) Many Russian paragraphs lose their final punctuation or an inner full stop/dash (e.g. 2.VI RU[374] 'ничего не обозначающим', RU[389] 'Напечатана', RU[391] 'Сам Герцен', RU[395], RU[384]; also ',-' used instead of ', —' in places such as 'Лембке,- почти'); only inner sentence-joining cases were fixed, final periods left alone. (3) Words split by a stray space are frequent in the Russian text (fixed where seen). (4) The Russian text omits the opening/closing formulas of the anonymous letter and Shatov's signature (see differences). (5) Footnote markers / odd characters: none noticed; one Latin 'c' and one Latin 'h' inside Cyrillic words (fixed). English text looked clean; no obvious scan errors found. (6) In the verse group the English paragraphs are single lines of Garnett's rhymed version, so the line-by-line machine pairing is systematically shifted.",
+  "coverage": "Read every group of both chapters (2.VI groups G0-G468 and 2.VII groups G0-G224), both languages, in full; comparison of the Russian against the English was careful for all dialogue and narrative but fastest on short dialogue lines, and scan-error detection used my own reading plus a script search for mixed-script words and doubled words."
+}

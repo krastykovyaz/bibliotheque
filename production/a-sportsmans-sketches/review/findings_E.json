@@ -1,0 +1,735 @@
+{
+ "alignment_notes": [
+  "XX: all 102 rows checked; alignment correct, no moves needed.",
+  "XXI rows 7/8: sentence \"And my name is Panteley Tchertop-hanov.’\" moved from row 8 to the end of row 7.",
+  "XXI rows 76/77: \"‘Come in; who’s there?’...\" moved from row 76 to row 77 (row 76 keeps \"The same voice shouted:\").",
+  "XXI row 55: \"—a queer fish, upon my word!\" is Garnett’s rendering of the pun on \"птица\" (see rows 53, 59); kept in row 55.",
+  "XX/XXI: Garnett’s paragraphing is close to the Russian; no Russian paragraph left without English."
+ ],
+ "en_fixes": [
+  {
+   "story": "XX",
+   "n": 3,
+   "old": "another.’ Well, take one",
+   "new": "another. ‘Well, take one"
+  },
+  {
+   "story": "XX",
+   "n": 59,
+   "old": "Man verre n’est pas grand, maisje bois",
+   "new": "Mon verre n’est pas grand, mais je bois"
+  },
+  {
+   "story": "XX",
+   "n": 61,
+   "old": "reproachfully....’ They call",
+   "new": "reproachfully.... They call"
+  },
+  {
+   "story": "XXI",
+   "n": 1,
+   "old": "tarnish silver",
+   "new": "tarnished silver"
+  },
+  {
+   "story": "XXI",
+   "n": 20,
+   "old": "thicket ‘Ho-ho",
+   "new": "thicket. ‘Ho-ho"
+  },
+  {
+   "story": "XXI",
+   "n": 21,
+   "old": "summer, ‘I observed",
+   "new": "summer,’ I observed"
+  },
+  {
+   "story": "XXI",
+   "n": 34,
+   "old": "third time—-the",
+   "new": "third time—the"
+  },
+  {
+   "story": "XXI",
+   "n": 36,
+   "old": "in regard Panteley",
+   "new": "in regard to Panteley"
+  },
+  {
+   "story": "XXI",
+   "n": 37,
+   "old": "broke.... Ah, er—er—er,’",
+   "new": "broke.... ‘Ah, er—er—er,’"
+  },
+  {
+   "story": "XXI",
+   "n": 39,
+   "old": "de guslibus",
+   "new": "de gustibus"
+  },
+  {
+   "story": "XXI",
+   "n": 68,
+   "old": "‘Je ne comprehend’ and after a moment’s thought, he added pa;",
+   "new": "‘Je ne comprehend,’ and after a moment’s thought, he added ‘pa’;"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "story": "XX",
+   "n": 1,
+   "old": "я приехал к пять",
+   "new": "я приехал к пяти",
+   "why": "misprint: case ending missing"
+  },
+  {
+   "story": "XX",
+   "n": 75,
+   "old": "schreklich",
+   "new": "schrecklich",
+   "why": "misprint in Schiller quotation (Garnett prints schrecklich)"
+  }
+ ],
+ "differences": [
+  {
+   "story": "XX",
+   "n": 1,
+   "type": "number",
+   "ru": "верстах в пяти",
+   "en": "four miles",
+   "note": "five versts (~3.3 miles) rendered as four miles"
+  },
+  {
+   "story": "XX",
+   "n": 1,
+   "type": "other",
+   "ru": "Г ***",
+   "en": "G—",
+   "note": "Name mask changed in form; \"фрак\" given as frock-coat"
+  },
+  {
+   "story": "XX",
+   "n": 2,
+   "type": "omission",
+   "ru": "цехового мастера иностранца Фирса Клюхина",
+   "en": "Perpetual Master of the Tailors Corporation, Firs Klyuhin",
+   "note": "\"иностранца\" (the foreign tailor) is missing"
+  },
+  {
+   "story": "XX",
+   "n": 2,
+   "type": "mistranslation",
+   "ru": "в круглых фраках",
+   "en": "swallow-tail coats",
+   "note": "round coats rendered as swallow-tail coats; \"голых затылками\" as \"bald, greasy heads\""
+  },
+  {
+   "story": "XX",
+   "n": 3,
+   "type": "other",
+   "ru": "бакенбардистами",
+   "en": "bearded students",
+   "note": "whiskered students (бакенбарды = side-whiskers) rendered as \"bearded\""
+  },
+  {
+   "story": "XX",
+   "n": 3,
+   "type": "mistranslation",
+   "ru": "Ну баня! экая задача!",
+   "en": "I’ve been on the rack! what ill-luck!",
+   "note": "slang \"баня\" (bath) replaced by another image"
+  },
+  {
+   "story": "XX",
+   "n": 7,
+   "type": "other",
+   "ru": "Сахар-Медович",
+   "en": "a veritable sugar-and-honey mixture",
+   "note": "Russian pun-name expanded into a gloss"
+  },
+  {
+   "story": "XX",
+   "n": 8,
+   "type": "mistranslation",
+   "ru": "как будто у него отваливался живот",
+   "en": "as if he were undergoing a surgical operation",
+   "note": "bow described as if his belly were dropping off; replaced by another image"
+  },
+  {
+   "story": "XX",
+   "n": 10,
+   "type": "mistranslation",
+   "ru": "заседатели",
+   "en": "secretaries",
+   "note": "assessors (court members) rendered as secretaries"
+  },
+  {
+   "story": "XX",
+   "n": 12,
+   "type": "mistranslation",
+   "ru": "Вы удивляетесь? Вот, дескать, откровенный человек...",
+   "en": "“Why, this,” she said, “is a man with no dissimulation about him”",
+   "note": "Lupihin’s own ironic remark about his frankness is given to his wife as speech"
+  },
+  {
+   "story": "XX",
+   "n": 14,
+   "type": "mistranslation",
+   "ru": "как оно освежительно",
+   "en": "however enlightening it may be",
+   "note": "\"refreshing\" rendered as \"enlightening\""
+  },
+  {
+   "story": "XX",
+   "n": 14,
+   "type": "mistranslation",
+   "ru": "заковылял даже",
+   "en": "bounding, positively",
+   "note": "hobbled/limped rendered as bounding"
+  },
+  {
+   "story": "XX",
+   "n": 16,
+   "type": "mistranslation",
+   "ru": "Глуп ... один, как пара купеческих лошадей",
+   "en": "He’s as heavy, I tell you, by himself, as a pair of merchant’s horses",
+   "note": "\"stupid as a pair of merchant horses\" rendered as \"heavy\""
+  },
+  {
+   "story": "XX",
+   "n": 16,
+   "type": "other",
+   "ru": "тупым ножом бечевку пилит",
+   "en": "hacking at a ship’s cable with a blunt knife",
+   "note": "string rendered as ship’s cable"
+  },
+  {
+   "story": "XX",
+   "n": 18,
+   "type": "other",
+   "ru": "столбов то есть, побольше ставил для наших столбовых дворян",
+   "en": "sticks in pillars everywhere to suit the tastes of our pillars of society",
+   "note": "pun on столбовые дворяне (old hereditary nobles) turned into \"pillars of society\""
+  },
+  {
+   "story": "XX",
+   "n": 19,
+   "type": "mistranslation",
+   "ru": "указательный палец левой руки",
+   "en": "the forefinger of his right hand",
+   "note": "left hand became right hand"
+  },
+  {
+   "story": "XX",
+   "n": 19,
+   "type": "addition",
+   "ru": "бороду князя Козельского",
+   "en": "Prince Kozelsky’s democratic beard",
+   "note": "\"democratic\" added"
+  },
+  {
+   "story": "XX",
+   "n": 19,
+   "type": "mistranslation",
+   "ru": "с негодованием, доходившим до голода",
+   "en": "with a sort of devouring indignation",
+   "note": "paraphrase; \"до голода\" not rendered exactly"
+  },
+  {
+   "story": "XX",
+   "n": 19,
+   "type": "omission",
+   "ru": "дешево купивший у Лупихина лошадь",
+   "en": "the gentleman who had bought a horse from Lupihin",
+   "note": "\"дешево\" (cheaply) dropped"
+  },
+  {
+   "story": "XX",
+   "n": 20,
+   "type": "other",
+   "ru": "но у меня... того...",
+   "en": "but with me... no nonsense",
+   "note": "\"того\" (the great man’s hesitation) glossed as \"no nonsense\""
+  },
+  {
+   "story": "XX",
+   "n": 46,
+   "type": "mistranslation",
+   "ru": "непосредственного нет во мне ничего",
+   "en": "there’s nothing obvious about me",
+   "note": "\"spontaneous / unreflective\" rendered as \"obvious\""
+  },
+  {
+   "story": "XX",
+   "n": 48,
+   "type": "mistranslation",
+   "ru": "в уровень моей груди",
+   "en": "to the level of my shoulder",
+   "note": "chest changed to shoulder"
+  },
+  {
+   "story": "XX",
+   "n": 55,
+   "type": "name",
+   "ru": "Далай-Ламой",
+   "en": "the Grand Lama",
+   "note": "Dalai Lama rendered as Grand Lama"
+  },
+  {
+   "story": "XX",
+   "n": 59,
+   "type": "mistranslation",
+   "ru": "Запах свой имей, свой собственный запах",
+   "en": "flavour of one’s own",
+   "note": "\"smell/scent\" rendered as \"flavour\""
+  },
+  {
+   "story": "XX",
+   "n": 61,
+   "type": "mistranslation",
+   "ru": "не то долг, не то урок",
+   "en": "some sort of duty, or sort of fate",
+   "note": "\"урок\" (lesson/task) rendered as \"fate\""
+  },
+  {
+   "story": "XX",
+   "n": 82,
+   "type": "number",
+   "ru": "снюхивался с отставными поручиками",
+   "en": "a retired lieutenant",
+   "note": "plural (retired lieutenants) made singular"
+  },
+  {
+   "story": "XX",
+   "n": 82,
+   "type": "mistranslation",
+   "ru": "тоскливая, холодная дрожь пробегала по желудку",
+   "en": "a cold shudder ran down my back",
+   "note": "stomach changed to back"
+  },
+  {
+   "story": "XX",
+   "n": 82,
+   "type": "other",
+   "ru": "благо der Russe верит",
+   "en": "thanks to der Russe’s gullibility",
+   "note": "gloss \"gullibility\" added; \"картавил\" rendered \"lisped\""
+  },
+  {
+   "story": "XX",
+   "n": 86,
+   "type": "other",
+   "ru": "бурмистра Якова",
+   "en": "my agent, Yakov",
+   "note": "bailiff (бурмистр) rendered as agent"
+  },
+  {
+   "story": "XX",
+   "n": 88,
+   "type": "omission",
+   "ru": "в грунтовом моем сарае",
+   "en": "in my barn",
+   "note": "\"грунтовой\" (rammed-earth) dropped"
+  },
+  {
+   "story": "XX",
+   "n": 89,
+   "type": "mistranslation",
+   "ru": "крыса и откусила ему нос",
+   "en": "a cat getting into its open cage ... biting off its beak",
+   "note": "rat became cat, nose became beak"
+  },
+  {
+   "story": "XX",
+   "n": 89,
+   "type": "other",
+   "ru": "чиж",
+   "en": "little bird",
+   "note": "siskin generalised"
+  },
+  {
+   "story": "XX",
+   "n": 89,
+   "type": "other",
+   "ru": "горки с фарфоровыми и бисерными игрушками",
+   "en": "china and glass",
+   "note": "bead trinkets rendered as glass"
+  },
+  {
+   "story": "XX",
+   "n": 89,
+   "type": "other",
+   "ru": "залитой потоком алого света",
+   "en": "flooded by a glow of lurid light",
+   "note": "scarlet light became \"lurid\""
+  },
+  {
+   "story": "XX",
+   "n": 90,
+   "type": "mistranslation",
+   "ru": "Дряхлый дьячок",
+   "en": "A decrepit deacon",
+   "note": "дьячок (parish clerk) rendered as deacon; the priest then \"served for himself and the deacon\""
+  },
+  {
+   "story": "XX",
+   "n": 90,
+   "type": "omission",
+   "ru": "плакучих берез",
+   "en": "the fresh young leaves",
+   "note": "weeping birches omitted"
+  },
+  {
+   "story": "XX",
+   "n": 90,
+   "type": "other",
+   "ru": "русые головы",
+   "en": "brown heads",
+   "note": "fair/light-brown rendered as brown"
+  },
+  {
+   "story": "XX",
+   "n": 92,
+   "type": "mistranslation",
+   "ru": "влиянию деревенской жизни, несчастья...",
+   "en": "country life and happiness!",
+   "note": "\"misfortune\" rendered as \"happiness\""
+  },
+  {
+   "story": "XX",
+   "n": 92,
+   "type": "mistranslation",
+   "ru": "«слово-ерика» более не употребляли",
+   "en": "no longer made use of superfluous signs of respect",
+   "note": "\"-s\" politeness particle rendered by gloss"
+  },
+  {
+   "story": "XX",
+   "n": 92,
+   "type": "mistranslation",
+   "ru": "говоря мне уже «ты»",
+   "en": "addressing me by my Christian name",
+   "note": "familiar \"ты\" rendered as use of first name"
+  },
+  {
+   "story": "XX",
+   "n": 94,
+   "type": "other",
+   "ru": "слово «жызнь»",
+   "en": "the word “life”",
+   "note": "affected spelling lost; \"водянисто-пухлых\" rendered \"mawkish\""
+  },
+  {
+   "story": "XXI",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "клевал носом",
+   "en": "scratching his nose",
+   "note": "nodding off rendered as scratching the nose"
+  },
+  {
+   "story": "XXI",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "говорил ... отрывочно и в нос",
+   "en": "jerkily and condescendingly",
+   "note": "\"в нос\" (through the nose) replaced by \"condescendingly\""
+  },
+  {
+   "story": "XXI",
+   "n": 1,
+   "type": "other",
+   "ru": "вошли в «площадь»",
+   "en": "went into the thicket",
+   "note": "hunting term \"площадь\" glossed"
+  },
+  {
+   "story": "XXI",
+   "n": 8,
+   "type": "mistranslation",
+   "ru": "закипел, зашипел",
+   "en": "boiled over with rage; foaming at the mouth",
+   "note": "\"hissed\" rendered as foaming at the mouth"
+  },
+  {
+   "story": "XXI",
+   "n": 8,
+   "type": "mistranslation",
+   "ru": "уцепился за холку",
+   "en": "caught on to the horse’s forelock",
+   "note": "withers rendered as forelock"
+  },
+  {
+   "story": "XXI",
+   "n": 19,
+   "type": "other",
+   "ru": "борзые",
+   "en": "harriers",
+   "note": "greyhounds (borzois) called harriers here and in row 105, greyhounds in row 1"
+  },
+  {
+   "story": "XXI",
+   "n": 20,
+   "type": "mistranslation",
+   "ru": "Турманом слетел Чертопханов с коня",
+   "en": "Like an arrow ... flew off his horse",
+   "note": "tumbling like a tumbler pigeon rendered as an arrow"
+  },
+  {
+   "story": "XXI",
+   "n": 26,
+   "type": "mistranslation",
+   "ru": "имя и фамилию",
+   "en": "your name and your father’s",
+   "note": "name and surname rendered as name and patronymic"
+  },
+  {
+   "story": "XXI",
+   "n": 29,
+   "type": "mistranslation",
+   "ru": "лошадь пала",
+   "en": "His horse fell down",
+   "note": "\"пала\" means died; rendered as fell down"
+  },
+  {
+   "story": "XXI",
+   "n": 34,
+   "type": "number",
+   "ru": "четырнадцать десятин с осьминником",
+   "en": "twenty-eight acres and a half",
+   "note": "14 desyatinas is about 38 acres"
+  },
+  {
+   "story": "XXI",
+   "n": 34,
+   "type": "mistranslation",
+   "ru": "никаких крепостей в бумагах",
+   "en": "no record of serfs",
+   "note": "\"крепость\" = title deed, not serfs"
+  },
+  {
+   "story": "XXI",
+   "n": 34,
+   "type": "mistranslation",
+   "ru": "хоть бы под губернский собор",
+   "en": "as though for a provincial hall",
+   "note": "cathedral rendered as hall"
+  },
+  {
+   "story": "XXI",
+   "n": 36,
+   "type": "omission",
+   "ru": "букву «рцы» выговаривал: «арцы»",
+   "en": "mispronouncing a letter of the alphabet",
+   "note": "specific letter and mispronunciation omitted"
+  },
+  {
+   "story": "XXI",
+   "n": 37,
+   "type": "other",
+   "ru": "А ва-ва-ва-ва-ва, — лепетал он, — пропадай моя голова!",
+   "en": "Ah, er—er—er ... damn my soul!",
+   "note": "stammer and oath paraphrased; \"и хоть на стену\" rendered \"nothing could stop him\""
+  },
+  {
+   "story": "XXI",
+   "n": 38,
+   "type": "number",
+   "ru": "от гривенника до двух целковых",
+   "en": "from a threepenny bit up to a crown piece",
+   "note": "10 kopecks to 2 roubles rendered by British coins"
+  },
+  {
+   "story": "XXI",
+   "n": 38,
+   "type": "omission",
+   "ru": "из Великого-Устюга в Царево-Кокшайск",
+   "en": "from one end to the other",
+   "note": "place names omitted"
+  },
+  {
+   "story": "XXI",
+   "n": 38,
+   "type": "mistranslation",
+   "ru": "вина, смешанного с чернилами",
+   "en": "brandy mixed with ink",
+   "note": "wine rendered as brandy"
+  },
+  {
+   "story": "XXI",
+   "n": 38,
+   "type": "other",
+   "ru": "разбогатевший откупщик",
+   "en": "a contractor who had made his fortune",
+   "note": "tax/liquor farmer rendered as contractor (also row 49)"
+  },
+  {
+   "story": "XXI",
+   "n": 38,
+   "type": "mistranslation",
+   "ru": "в должности потешного, так сказать, прислужника",
+   "en": "you enjoyed your position ... owing to your obliging readiness to wait on his diversions",
+   "note": "Shtoppel’s insulting question reworded and lengthened"
+  },
+  {
+   "story": "XXI",
+   "n": 39,
+   "type": "omission",
+   "ru": "зарррработывать",
+   "en": "gain",
+   "note": "rolled r affectation lost"
+  },
+  {
+   "story": "XXI",
+   "n": 49,
+   "type": "other",
+   "ru": "четвероюродного племянника",
+   "en": "a cousin four times removed",
+   "note": "relationship approximated"
+  },
+  {
+   "story": "XXI",
+   "n": 55,
+   "type": "other",
+   "ru": "Вы что за птица",
+   "en": "a queer fish, upon my word",
+   "note": "\"птица\" (bird) rendered as fish; also row 53 \"не важная птица\" -> \"no great shakes\" and row 59 \"Я птица\" -> \"a fish indeed!\""
+  },
+  {
+   "story": "XXI",
+   "n": 57,
+   "type": "mistranslation",
+   "ru": "словно удавленный",
+   "en": "like one possessed",
+   "note": "\"as if strangled\" rendered as \"possessed\""
+  },
+  {
+   "story": "XXI",
+   "n": 57,
+   "type": "other",
+   "ru": "мой прапращур царю служил",
+   "en": "my forefathers served the Tsar",
+   "note": "great-great-great-grandfather (singular) made plural"
+  },
+  {
+   "story": "XXI",
+   "n": 67,
+   "type": "number",
+   "ru": "всего на восемь верст",
+   "en": "seven miles",
+   "note": "8 versts is about 5.3 miles"
+  },
+  {
+   "story": "XXI",
+   "n": 67,
+   "type": "mistranslation",
+   "ru": "вот те Христос, — так и смотрит",
+   "en": "Christ have mercy on us, doesn’t he look at him!",
+   "note": "oath \"by Christ\" turned into an exclamation of awe"
+  },
+  {
+   "story": "XXI",
+   "n": 68,
+   "type": "other",
+   "ru": "Жэ не разумею ... па",
+   "en": "Je ne comprehend ... pa",
+   "note": "Russian transliterated phrase rendered in (bad) French"
+  },
+  {
+   "story": "XXI",
+   "n": 69,
+   "type": "number",
+   "ru": "в полуверсте от деревни",
+   "en": "half a mile",
+   "note": "half a verst is about a third of a mile"
+  },
+  {
+   "story": "XXI",
+   "n": 69,
+   "type": "mistranslation",
+   "ru": "одетый казачком",
+   "en": "dressed like a Cossack",
+   "note": "казачок (young page boy) rendered as Cossack"
+  },
+  {
+   "story": "XXI",
+   "n": 69,
+   "type": "omission",
+   "ru": "борзых щенков; полусгнившего колодца",
+   "en": "puppies; choked up and had almost disappeared",
+   "note": "\"borzoi\" dropped; \"half-rotted\" well changed"
+  },
+  {
+   "story": "XXI",
+   "n": 73,
+   "type": "other",
+   "ru": "старух-потаскушек",
+   "en": "some old vagrants",
+   "note": "coarse word softened"
+  },
+  {
+   "story": "XXI",
+   "n": 74,
+   "type": "other",
+   "ru": "Аз, буки, веди ... глаголь, добро, есть",
+   "en": "A, B, C ... D, E, E, E",
+   "note": "Church Slavonic letter names replaced by Latin letters (also row 82)"
+  },
+  {
+   "story": "XXI",
+   "n": 83,
+   "type": "mistranslation",
+   "ru": "поджавши болезненно хвост",
+   "en": "sat wagging his tail uneasily",
+   "note": "tail tucked in rendered as wagging"
+  },
+  {
+   "story": "XXI",
+   "n": 92,
+   "type": "other",
+   "ru": "в наши палестины",
+   "en": "in our neighbourhood",
+   "note": "\"палестины\" glossed"
+  },
+  {
+   "story": "XXI",
+   "n": 110,
+   "type": "mistranslation",
+   "ru": "жена не жена, а почитай что жена",
+   "en": "she’s to be respected as a wife",
+   "note": "\"почитай\" (practically) taken as \"respect\""
+  },
+  {
+   "story": "XXI",
+   "n": 111,
+   "type": "other",
+   "ru": "орлиный нос",
+   "en": "falcon nose",
+   "note": "eagle rendered falcon; \"тонкие, породистые руки\" expanded by a gloss in row 109"
+  },
+  {
+   "story": "XXI",
+   "n": 124,
+   "type": "addition",
+   "ru": "тяжко шлепнулась наземь",
+   "en": "flopped heavily on to a dung-heap",
+   "note": "\"dung-heap\" added"
+  },
+  {
+   "story": "XXI",
+   "n": 125,
+   "type": "omission",
+   "ru": "«Ай жги, говори!..»",
+   "en": "",
+   "note": "gypsy song refrain omitted"
+  },
+  {
+   "story": "XXI",
+   "n": 125,
+   "type": "omission",
+   "ru": "выполз из-под прилавка в передней",
+   "en": "out of his hiding-place in the hall",
+   "note": "\"under the counter\" omitted"
+  }
+ ]
+}

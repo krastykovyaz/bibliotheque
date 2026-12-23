@@ -1,0 +1,625 @@
+# A Sportsman's Sketches: sources, alignment, differences
+
+## Sources
+- Russian: ru.wikisource.org (25 stories) checked word by word against az.lib.ru text_0080; the two differ only in scan errors; 66 Wikisource readings replaced by the az.lib.ru reading (source_fixes.json) + 8 further fixes found by the second readers (review/ru_fixes_applied.json; 5 other proposals rejected). Full list of the ~300 differences between the sources: raw/ru_diff_report.json.
+- English: Constance Garnett, Project Gutenberg #8597 (vol.1, I-XIV) and #8744 (vol.2, XV-XXV). Year 1895 not stated in the files/catalogue.
+- Left out: Turgenev's own footnotes and the editors' translations of French/German (Wikisource refs, az {..} notes); Garnett's footnotes kept where she has them (no Russian counterpart; listed as additions); '* * *' marks of Garnett not in the Russian dropped (XVIII, XXII, XXIII, XXIV).
+
+## Alignment
+Paragraph n of translation_en.json = paragraph n of source_clean.json. Sentence aligner + 7 second readers (boundary moves only; 135 typo fixes in en_fixes). Empty English paragraphs: {"I": [], "II": [], "III": [], "IV": [], "V": [], "VI": [], "VII": [], "VIII": [], "IX": [], "X": [97], "XI": [17, 18], "XII": [], "XIII": [], "XIV": [32], "XV": [], "XVI": [], "XVII": [], "XVIII": [], "XIX": [], "XX": [], "XXI": [], "XXII": [83, 86], "XXIII": [], "XXIV": [], "XXV": []}
+
+## Differences (Garnett vs the Russian): 613 entries, by type {'mistranslation': 232, 'name': 28, 'number': 66, 'other': 183, 'addition': 49, 'omission': 55}
+
+- I.1 [mistranslation] близ оврага, кое-как превращенного в грязный пруд | near a water-course which has been converted into a filthy pool | ravine rendered as water-course
+- I.1 [name] тетерев, дупель | grouse, larger snipe | bird names glossed/approximated
+- I.1 [number] на сотни, болота на десятки верст | the moors extend over tens, the forest over hundreds of miles | versts become miles; forest/moor order swapped from Russian clause but sense kept
+- I.1 [other] глядит исподлобья | sullen and suspicious in his looks | slight expansion
+- I.4 [number] До меня верст пять будет | It will be five miles farther | versts become miles; 'farther' added
+- I.11 [other] Ни одна суздальская картина | Not a single cheap glaring print | Suzdal (lubok) picture generalised
+- I.11 [addition]  | (i.e. wild cats) | gloss on 'Horkies' (Хорьки) added by translator
+- I.11 [number] четыре десятины лесу | four acres of forest-land | desyatina (2.7 acres) rendered as acres
+- I.11 [other] а где же вода? | bring us some water | question turned into an order
+- I.13 [addition]  | (i.e. wild cat) | gloss on Хорь added
+- I.16 [other] лапоть подвязываю | I am tying on my shoes | bast shoe (лапоть) generalised
+- I.16 [other] с небольшой загнутой назад головкой | a small and erect head | head bent back becomes erect
+- I.16 [other] на свежем сене | on some dry hay | fresh hay becomes dry hay
+- I.17 [other] одначе |  | dialect word one-way lost in 'can't farm his land properly'
+- I.50 [other] с дворовыми девками нюхаться | be after the girls up at the manor house | coarse idiom softened
+- I.59 [other] Хорь насквозь видел г-на Полутыкина | Hor took a very critical view of Mr. Polutikin | 'saw right through' softened
+- I.59 [other] заговаривал ... испуг | charm away ... fits | 'fright' becomes 'fits'
+- I.59 [omission] в особенности «замашки» |  | kind of hemp (замашки) omitted
+- I.60 [mistranslation] Его познанья были довольно, по-своему, обширны | His acquirements were, in his own opinion, wide enough | 'in his own way' becomes 'in his own opinion'
+- I.60 [addition]  | in the winter | 'his bees never die in the winter': 'in the winter' added; 'отродясь' (ever) lost
+- I.60 [mistranslation] вызывала из сеней дворовую собаку | called the yard dog out of the hay | сени (entry-way) rendered as hay
+- I.60 [number] гривенник пожаловал | he gave you two coppers last year | гривенник is ten kopecks, not two coppers
+- II.1 [omission] Слушайте же, господа. | I will tell you. | address to the readers dropped
+- II.2 [mistranslation] малиновки | warblers | robins rendered as warblers
+- II.2 [mistranslation] Горихвостки, маленькие дятлы | the redstarts and the nuthatches | small woodpeckers rendered as nuthatches
+- II.2 [mistranslation] звонкий голос пеночки | The last echoing call of the pee-wit | willow-warbler (пеночка) rendered as pee-wit (lapwing); 'над вами' becomes 'our heads'
+- II.2 [mistranslation] из-за темной березы | behind a dark bush | birch becomes bush
+- II.4 [other] господа | reader | plural address becomes singular 'reader'
+- II.5 [other] патронташ и суму | a cartridge-box and powder-flask | 'bag' becomes powder-flask
+- II.6 [addition]  | (i.e. the shooting-cap) | gloss on 'Ермолка' added by translator
+- II.6 [number] улепетывал верст шестьдесят в сутки | he got over fifty miles in the day | sixty versts become 'over fifty miles'
+- II.6 [number] за десять верст; на сто верст кругом | ten miles away; a hundred miles round | versts rendered as miles
+- II.6 [mistranslation] добывать соловьев с «лешевой дудкой», с «кукушкиным перелетом» | capturing the nightingales who had the greatest variety of notes | named kinds of nightingale song replaced by a paraphrase
+- II.6 [other] шею ему намнет | gave him a blow | 'rub/wring his neck' softened to 'a blow'
+- II.6 [other] в полую воду | deep-water fishing | spring flood becomes 'deep-water'
+- II.7 [mistranslation] головлей | roaches | chub (голавль) rendered as roach
+- II.7 [mistranslation] ни на полверсты | half-a-mile | versta (1.07 km) rendered as mile; 'верст на десять' as 'ten miles'
+- II.7 [mistranslation] огородами, окруженными ракитником и гусиными стадами | the gardens on its banks, shut in with willows and thick flower-gardens | flocks of geese replaced by 'thick flower-gardens'
+- II.7 [mistranslation] дикие утки выплывают на середину прудов | wild ducks dive in the middle of the pools | 'swim out' becomes 'dive'
+- II.7 [mistranslation] прасолы | fish-dealers | прасол is a dealer in cattle/produce, not specifically fish
+- II.7 [mistranslation] в запрошлом году | last year | 'the year before last' becomes 'last year'
+- II.8 [number] версты две; Во ста шагах | two miles; A hundred paces | versts rendered as miles
+- II.9 [name] В Желтухиной | Zheltonhiny | place name Zheltukhino garbled in transliteration
+- II.23 [other] Люблю! | Good! | 'I like it!' rendered 'Good!'
+- II.56 [addition]  | of to-day | 'the very type of the young swell of to-day' (настоящий барчонок): 'of to-day' added
+- II.56 [other] морщинистым лбом | scowling brow | wrinkled forehead becomes scowling brow
+- II.56 [other] ножки ... ручки | legs ... hands | diminutives lost
+- II.57 [mistranslation] пропищал он | he drawled | 'squeaked' becomes 'drawled'
+- II.57 [omission] немецкие книги | reading German | 'German books' becomes 'reading German'
+- II.57 [other] поплакала сдуру | cried violently | 'foolishly' becomes 'violently'
+- II.57 [addition]  | What do you say? | added after 'Am I not right?'
+- II.57 [mistranslation] беспорядок в доме терпеть, однако же, нельзя | immorality cannot be tolerated in a household | 'disorder' becomes 'immorality'
+- II.57 [other] Наказать его можно | We might flog him | 'punish' made 'flog'
+- II.57 [mistranslation] Вперед наука! | Education, by all means! | 'let this be a lesson in future' misread as 'education'
+- II.57 [other] затрапез | sackcloth | coarse striped cotton cloth rendered as sackcloth
+- II.83 [addition]  | I say | 'To-morrow, I say' added
+- III.1 [omission] Дубовые кусты разрослись по скатам оврага |  | the oak bushes on the slopes of the ravine are not in the English
+- III.1 [mistranslation] в небольшой, но глубокий овраг | a small but deep creek | ravine (овраг) rendered as creek; same in row 29 ('в овраге' = 'in the creek')
+- III.1 [mistranslation] У залива, образованного впадением источника в реку | In the cave, which had been formed by the flowing of the stream into the river | bay/cove (залив) rendered as 'cave'
+- III.1 [name] «Малиновой воды» | Raspberry Spring | 'Raspberry Water' becomes 'Raspberry Spring'
+- III.1 [other] пуховом картузе | lined cap | down/felt cap rendered 'lined cap'
+- III.1 [number] В нескольких верстах; за полтораста верст | A few miles; a hundred and fifty miles away | versts rendered as miles
+- III.1 [omission] лишенной всякой способности воспроизведения |  | the cow's inability to calve is dropped; only 'had not given a drop of milk' remains
+- III.1 [other] кривой солдатки | the one-eyed soldier's widow | soldier's wife (солдатка) becomes widow
+- III.2 [mistranslation] гречишными пирогами | buckwheat dumplings | pies rendered as dumplings (also 'кусок пирога' as 'bit of dumpling')
+- III.2 [omission] или, как говорят орловцы, «притулился» |  | the aside 'as the Orel people say' is dropped
+- III.2 [other] красного яичка | a coloured egg | red egg becomes coloured egg
+- III.3 [addition]  | (i.e. fog) | gloss on the nickname Туман added
+- III.3 [other] в свои полосатые перины | striped rugs | feather-beds (перины) rendered as rugs
+- III.5 [mistranslation] головликов | roaches | chub (головль) rendered as roach
+- III.14 [mistranslation] аглицкий али фурлянский | English or German | 'Courland' (фурляндский) rendered as German
+- III.23 [mistranslation] В голубых лентах | coloured ribbons | blue ribbons (order of St Andrew) lost
+- III.23 [other] фейвирки пойдут, катанья | fireworks, and carriages driving up | 'outings/rides' rendered as carriages driving up
+- III.23 [addition]  | even without a conductor | added to the count's remark about his musicians
+- III.23 [other] Побьет, бывало, тебя | He would give you a blow at times | 'beat you' softened to 'a blow'
+- III.23 [name] ситовского десятского дочь | the daughter of the watchman at Sitoia | десятский (village constable) rendered as watchman; place name changed
+- III.23 [other] Племяннику моему лоб забрила | My nephew she sent for a soldier | idiom (had his forehead shaved = made a recruit) explained as sent for a soldier
+- III.48 [other] с голоду в кулак свистит | is pretty well starved by now | idiom flattened
+- III.51 [other] шалишь: безответная моя голова! | I'm cleaned out! | paraphrase
+- IV.1 [other] с отъезжего поля | from a remote part of the country | 'отъезжее поле' (hunting trip away from home) rendered as a remote part of the country
+- IV.2 [number] в двадцати верстах | twenty miles | versts rendered as miles
+- IV.2 [addition] ночь на дворе | it was midnight out of doors | 'night' becomes 'midnight'
+- IV.2 [number] смело бей на две депозитки | you may bet on six roubles | two 'deposit' notes rendered as six roubles
+- IV.2 [mistranslation] второй час | it is about two o'clock | 'second hour' means after one o'clock
+- IV.3 [addition]  | by its effects | 'stupefied by its effects' added
+- IV.7 [number] в двадцать пять лет | at twenty | 25 years becomes 'twenty' (earlier text says the girl is about twenty, so Russian itself differs)
+- IV.7 [other] вы ... ты | you | switch from formal 'вы' to intimate 'ты' in her speech cannot be shown in English
+- IV.7 [other] Она прищурилась | She frowned | 'narrowed her eyes' becomes 'frowned'
+- IV.11 [other] в преферанс по копейке | for halfpenny points | kopeck stake rendered as halfpenny
+- V.1 [number] десятины две | two acres | desyatina (2.7 acres) rendered as acre
+- V.1 [mistranslation] Лет через пятьдесят, много семьдесят | Within the last fifty, or seventy years at most | 'after fifty, at most seventy years' becomes 'within the last' fifty/seventy years
+- V.1 [name] вальдшнепы | woodcocks (row 1) / snipe (rows 2, 28) | woodcock (вальдшнеп) called snipe elsewhere in the story
+- V.7 [mistranslation] кривым крылечком | a winding flight of steps | crooked porch rendered as winding flight of steps
+- V.11 [mistranslation] завешенной клетками | check curtains | bird-cages (клетки) rendered as check curtains
+- V.11 [other] поклонился спине великодушного дателя | made a respectful bow to the back of the munificent host | sense kept; 'giver' becomes 'host'
+- V.23 [other] наградить себя | refresh yourself | 'reward yourself' (with a drink) softened; the later 'награды' becomes 'refreshment'
+- V.28 [mistranslation] он говорил ей «ты» | he called her by her Christian name | familiar 'ты' misrendered as use of first name
+- V.29 [other] доведенным до разврата пристяжным | trace-horses trained to hold their heads askew | 'driven to depravity' replaced by an explanation
+- V.32 [mistranslation] дьячки | the deacons | parish clerks (дьячки) rendered as deacons
+- V.36 [other] фельдшера | the attendant | army medical assistant (фельдшер) generalised
+- V.42 [other] однодворец | peasant proprietor | gloss for однодворец
+- V.43 [other] в дурачки | playing cards | name of the card game (durak) dropped
+- V.27 [name] Оля | Olga | diminutive Оля becomes Olga in Radilov's speech (other places use Ольга)
+- VII.3 [omission] по-орловскому — Майером |  | Orel dialect name for the reeds (Maier) omitted
+- VII.3 [number] верст за пять | Five miles | versts rendered as miles (5 versts is about 3.3 miles)
+- VII.3 [other] болотистой речке Росоте | the swampy little river Rossota ... wide swampy pond | 'swampy' added to the pond; river name spelt Rossota
+- VII.5 [mistranslation] панталонах цвета гри-де-лень или блё-д-амур | pantaloons of a nondescript grey colour | two fanciful French colour names (pigeon-grey / lovers' blue) flattened to 'nondescript grey'
+- VII.5 [mistranslation] длинные русые волосы | long dark hair | русые = light brown, rendered 'dark'
+- VII.5 [mistranslation] в синем сильно потертом сюртуке | blue and much-worn greatcoat | сюртук = frock coat, rendered greatcoat
+- VII.7 [other] Надо было видеть, с какой усмешкой Владимир говорил ему: «Вы-с...» | The fine irony with which Vladimir used 'Sir' in his reply was worth seeing. | 'Вы-с' (polite -с particle) rendered 'Sir'; sentence recast
+- VII.7 [omission] ни дать ни взять / «тыкать» | began to address him with coarse familiarity | the 'ты' form of address is explained rather than translated
+- VII.9 [omission] Нет-с ... хороший человек-с ... ружье-с |  | the servile -с particle (slovoers), a characteristic of Vladimir's speech, is dropped throughout the speech; also in rows 99
+- VII.9 [mistranslation] я лишился подбородка | I lost half my chin | 'half' added
+- VII.14 [number] всего жития его было 62 года | in the 62nd year of his age | 'lived 62 years in all' turned into 'in the 62nd year'
+- VII.15 [other] Под камнем сим лежит французский эмигрант | Under this stone there lies from France an emigrant... | verse inscription rendered as rhymed English; some lines paraphrased
+- VII.17 [addition] отставным дворовым | discharged stray house-serf | 'stray' added
+- VII.58 [mistranslation] в запрошлом году умерла | died last year | в запрошлом году = the year before last
+- VII.89 [addition] Стряпают же бабы! | Old women can cook. | 'Old' added
+- VII.100 [name] кучера Иегудиила | my coachman | coachman's name Yehudiil omitted here (given in the last row)
+- VII.101 [mistranslation] легко подраненные ныряли | those who were slightly wounded swam away | ныряли = dived
+- VII.102 [mistranslation] белые круглые облака | curly white clouds | 'round' rendered 'curly'
+- VII.117 [omission] поднимались кверху, как говорится, «колом» | rose up into the air | the 'like a stake' idiom dropped
+- VII.117 [mistranslation] Сучок хлопал глазами | Sutchok shut his eyes | 'blinked' rendered 'shut'
+- VII.122 [other] Солнце садилось | The sun had set | tense/state changed (was setting -> had set)
+- VII.122 [other] стоял у ворот | at the entrance | 
+- VI.1 [mistranslation] Ферязь бы к нему пристала | The national holiday dress would have suited him well. | ферязь = a boyar's long robe; rendered as 'national holiday dress'
+- VI.1 [mistranslation] телята не выходят из гречихи | his calves are wretchedly small | meaning: calves are left to stray into the buckwheat (poor tending); changed
+- VI.1 [omission] в синеватом армяке и низкой бараньей шапке | in a dark blue coat with a strap round the waist | the low sheepskin cap omitted
+- VI.1 [mistranslation] повязанная коричневым шелковым платком | always dressed in a cinnamon-coloured silk dress | kerchief changed to a dress
+- VI.1 [omission] рысаком | his good bay | 'trotter' dropped
+- VI.1 [other] Принеси господам чего-нибудь полакомиться | bring the gentleman a little of something to eat | plural 'gentlemen' made singular
+- VI.1 [mistranslation] рьяный битюк помчал его под гору к оврагу | a spirited horse he was training bolted ... over a precipice | 'heavy draught horse' lost; 'training' added; ravine called precipice first
+- VI.6 [other] Перемелется — авось мука будет | Where there are mills grinding there will be flour. | proverb meaning 'it will all come out right' is given a different sense
+- VI.8 [name] от Чаплыгина к Малинину | from Tchepligin to Malinina | place names changed in form
+- VI.8 [other] Матушка, Марья Васильевна | Gracious lady, Marya Vasilyevna | 'матушка' rendered as 'gracious lady'
+- VI.17 [mistranslation] Ведь вашего дедушки собака всех обскакала | Your father's dog outran them all | дедушка (grandfather) rendered 'father'
+- VI.19 [mistranslation] я не купец: тряпицы ненужной не продам | I don't sell anything for filthy lucre | meaning altered: 'I'm not a trader: I won't sell even a useless rag'
+- VI.23 [other] выпьет, поднимется и загогочет опять | drank it up, got on his horse, and began to halloo | 'got on his horse' added; вина = wine, given as 'vodka'
+- VI.26 [mistranslation] Я, говорит, вашей репутации моей бурой кобыле не желаю | I shouldn't like my chestnut mare to have your reputation | бурая = brown/dun, rendered chestnut
+- VI.26 [number] за пять верст | five miles | versts rendered as miles
+- VI.26 [number] четырех десятин | four acres | десятина is about 2.7 acres; 'acres' used for десятины (also row 58)
+- VI.26 [omission] сто рублев ассигнациями | a hundred roubles | 'in paper assignats' dropped
+- VI.26 [mistranslation] поскупился королёвскому приказчику сто рублев взнести | had refused to buy over Korolyov's bailiff for a hundred roubles | meaning (refused to pay the bailiff a 100-rouble bribe) blurred
+- VI.26 [addition] много воды утекло | many a gallon of water has flowed down to the sea | 'gallon', 'to the sea' added
+- VI.30 [mistranslation] Что за притча? | What is the proverb? | 'what a puzzle!' rendered as a request for a proverb
+- VI.30 [mistranslation] молодые господа больно мудрят | the young are too theoretical | 'overclever / fanciful' rendered 'theoretical'
+- VI.34 [mistranslation] канты | declaiming poetry aloud | кант = a kind of song/hymn
+- VI.45 [omission] с бессрочными, с мещанами городскими да с дворниками на постоялых дворах | with city tradesmen and inn-keepers | 'бессрочные' (soldiers on indefinite leave) omitted; дворники changed to inn-keepers
+- VI.45 [mistranslation] в ябедники пустился | taken to litigation | ябедник = pettifogging informer
+- VI.47 [addition] Ох ты, баловница! | Fie! you spoil the boy! | 'the boy' added
+- VI.54 [other] Что, в самом деле? или уж нет нам расправы никакой? | Come; after all, haven't we the courts of justice? | 'is there no justice for us at all?' rendered as a question about courts
+- VI.58 [mistranslation] земля ... крепостная | they've been bound to it for ages | 'serf-owned/registered land' misread as 'bound to the land'
+- VI.58 [mistranslation] задние лопатки из вертлюгов повыдергаю | I'll break every bone in that Mitya's body | specific threat (pull his shoulder blades from their sockets) generalised
+- VI.58 [number] четыре десятины | four acres | десятина = about 2.7 acres
+- VI.65 [mistranslation] Шутка! | That was all! | 'No small matter!' (sarcastic) rendered as 'that was all'
+- VI.71 [other] послали ему… ну, там, ты знаешь… | But did you send him?’ ... pursued Ovsyanikov | wording and quote marks scrambled; 'sent him (money?)' becomes a different construction
+- VI.89 [omission] тройкой саврасых вяток | three roan horses | 'Vyatka' breed dropped; саврасый = light bay
+- VI.89 [other] в пустую сукновальню | an empty cloth factory | сукновальня = fulling mill
+- VI.103 [mistranslation] посиневшие и окоченелые члены | his blue and benumbed shoulders | 'limbs' rendered 'shoulders'
+- VI.104 [other] французскому диалекту | the French jargon | 'dialect' rendered 'jargon'
+- VI.108 [mistranslation] переселился сам на жительство в Орел | settled himself on an estate in Orel | moved to the town of Orel, not an estate
+- VI.2 [other] Четьи-Минеи | the lives of the Saints | gloss instead of the title
+- VIII.1 [mistranslation] словно бережно несомая свечка | like a candle carried carelessly | бережно = carefully
+- VIII.1 [mistranslation] пахнет полынью, сжатой рожью, гречихой | rye in blossom | сжатая рожь = reaped rye, not blossoming
+- VIII.1 [addition] вихри-круговороты ... гуляют по дорогам через пашню | whirling eddies of dust | 'dust' added
+- VIII.1 [other] они почти не трогаются с места; далее, к небосклону, они сдвигаются | farther down the heavens they are in movement | 'toward the horizon' rendered 'farther down the heavens'
+- VIII.2 [number] а с версту крюку я дал | I have come a mile out of my way | верста (1.07 km) rendered as mile
+- VIII.2 [addition] вся мокрая | drenched with dew | 'dew' added
+- VIII.2 [mistranslation] неприятная, неподвижная сырость | disagreeable clinging mist | 'still dampness' rendered 'clinging mist'
+- VIII.4 [other] побрел по полю межой | along a field by the hedge | межа = field boundary strip, not hedge
+- VIII.8 [mistranslation] в старых полушубках | in old fur-capes | полушубок = short sheepskin coat
+- VIII.9 [mistranslation] они спросили меня, откуда я, помолчали, посторонились | were silent for a little and turned away | посторонились = made room for me
+- VIII.9 [other] гнедая, с извилистой проточиной | bay, with striped markings | 'winding blaze' generalised
+- VIII.22 [other] форма зашевелилась | the net on one of the vats | форма = paper-making mould/frame, rendered 'net'
+- VIII.41 [mistranslation] здесь место чистое, вольное | this is a holy open place | чистое = clean (free of evil spirits), not 'holy'
+- VIII.48 [mistranslation] буераки, овраги | pits and quarries | буераки = gullies/ravines
+- VIII.50 [mistranslation] Жутко ему стало | Yermil the huntsman felt upset | жутко = uncanny, frightened
+- VIII.50 [other] а псарь он хороший, всем взял | he's a good huntsman, and everyone liked him | 'he has every good quality' rendered 'everyone liked him'
+- VIII.51 [name] Серый! Жучка! | Hey Grey! Beetle! | dog names translated; 'Hey' added
+- VIII.65 [mistranslation] в родительскую субботу | on All Hallows' day | родительская суббота = Saturday of commemoration of the dead, not All Hallows
+- VIII.68 [mistranslation] как будто собачка этак залает | some dog kept whining | залает = barks
+- VIII.80 [addition]  | [Footnote: This is what the peasants call an eclipse.—Author's Note.] | footnote in English; no counterpart in this Russian text
+- VIII.83 [addition]  | [Footnote: The popular belief in Trishka is probably derived from some tradition of Antichrist.—Author's Note.] | footnote in English; no counterpart in this Russian text
+- VIII.85 [addition] Сидни же у вас в деревне сидят | You're a stay-at-home, one-eyed lot | 'one-eyed' added
+- VIII.86 [mistranslation] старостиха в подворотне застряла | his wife stumbled on the door-board | she got stuck under the gate
+- VIII.86 [mistranslation] вскочил в овес, присел | ran into the oats, lay down there | присел = crouched
+- VIII.87 [mistranslation] еще долго было ей лежать мягким пологом на заснувших полях | the darkness still had long to lie in a soft curtain | subject is the warmth (теплынь), not the darkness
+- VIII.93 [mistranslation] нашим орешником | our walnut wood | орешник = hazel thicket
+- VIII.93 [mistranslation] лужком пошел — там, где он сугибелью выходит | then passed by a little pool | лужок = little meadow; the 'pool' is not in the text; сугибель (a bend) rendered 'sharp turn down to the ravine'
+- VIII.94 [mistranslation] в запрошлом лете | last summer | запрошлое лето = the summer before last
+- VIII.102 [other] словно за деревом | just like a tree | 'as if behind a tree' rendered 'like a tree'
+- VIII.109 [mistranslation] слегка картавя | with a slight lisp | картавить = burr the r
+- VIII.141 [mistranslation] Ей-Богу | I don't know. | 'Honest to God' rendered 'I don't know'
+- VIII.148 [other] кулички | curlews | куличок = small wader (sandpiper); curlew is a different bird
+- VIII.156 [mistranslation] все так же великолепна | as solemn and hushed as it had been | 'magnificent' rendered 'solemn and hushed'
+- VIII.158 [number] не успел я отойти двух верст | Before I had walked two miles | версты rendered as miles
+- IX.1 [number] всего каких-нибудь пять верст | some five miles | versts rendered as miles (also rows 61, 143, 192)
+- IX.2 [mistranslation] дьячок | the deacon | дьячок = parish clerk/sexton, not deacon
+- IX.2 [omission] нагнулся с облучка, посмотрел |  | coachman leaning down from the box and looking is omitted
+- IX.6 [mistranslation] Ось сломалась… перегорела | The axle is broken ... it caught fire | перегорела = burnt through (from friction)
+- IX.6 [mistranslation] поправил вдруг шлею на пристяжной | arranged the collar on the off-side horse | шлея = breeching strap, not collar; пристяжная = side/trace horse
+- IX.17 [other] ухватился обеими руками за дугу | seized the wooden yoke that passes over the horses' heads | explanatory gloss added for дуга
+- IX.19 [mistranslation] тряхнул раза два дугой | twice gave the back-strap a shake | дуга (shaft-bow) rendered 'back-strap'
+- IX.39 [mistranslation] карлика лет пятидесяти | a little creature of fifty years old | 'dwarf' softened
+- IX.39 [other] с маленьким, смуглым и сморщенным лицом | with a little round wrinkled face | 'swarthy' omitted, 'round' added
+- IX.82 [mistranslation] ткнул ее третьим пальцем правой руки в шею | tapped it disparagingly on the back | neck rendered 'back'
+- IX.82 [mistranslation] заснула, ворона! | it's asleep, the scare-crow! | ворона (crow, i.e. dolt) rendered 'scare-crow'
+- IX.83 [other] лубочном дне | warped wicker body | лубок = bast/bark, not wicker
+- IX.93 [number] с версту | about a mile | версты rendered as miles
+- IX.93 [omission] «в мелочах» |  | the local term 'in the small stuff' dropped
+- IX.94 [mistranslation] цветы Ивана-да-Марьи | heart's-ease | Иван-да-Марья = cow-wheat, not heart's-ease
+- IX.94 [number] сложены саженями | laid in yard-lengths | сажень (2.13 m) rendered 'yard'; аршин as 'yard' too
+- IX.94 [omission] красной мелкой травки | fine bright grass | 'red' dropped
+- IX.97 [mistranslation] игру рыбьего плёса | the motion of a fish on the line | 'a school of fish playing in the pool' rendered 'fish on the line'
+- IX.134 [mistranslation] а тоже не без греха | I too am not without sin | Kassyan says the coachman is not without sin; Garnett makes it Kassyan himself
+- IX.141 [name] Красивой Мечи | Fair Springs | place name translated and changed (Krasivaya Mecha = a river)
+- IX.145 [mistranslation] суглинок | clay—good fat clay | суглинок = loam
+- IX.147 [mistranslation] Человек я бессемейный, непосед | I am a man without kin, without neighbours | непосед = restless one who cannot sit still
+- IX.153 [number] лет восьми | about seven years old | eight rendered seven (also row 157)
+- IX.157 [mistranslation] она стояла к нему боком | she took her stand at his side | stood sideways to him
+- IX.172 [mistranslation] в первый раз употребляя слово «вы» | for the first time using the formal 'sir' | 'вы' (polite you) rendered 'sir', and 'sir' added to his speech
+- IX.178 [mistranslation] Да уж это я знаю | Oh, I can do that. | meaning (I know that well) changed
+- IX.184 [mistranslation] в извоз ходил: они у него были троечные | followed his uncle's business as a carrier—there were three of them in the business | the uncles were troika owners; 'three of them' invented
+- IX.184 [omission] Этак важно — ничего, ничего. |  | closing remark on his singing dropped
+- IX.191 [mistranslation] Аннушку-то свою грамоте учить вздумает | he's managed to teach Annushka to read | hypothetical (he might take it into his head) turned into a fact
+- IX.192 [number] на каких-нибудь десяти верстах | during some eight miles | 10 versts (about 6.6 miles) rendered 8 miles
+- IX.139 [omission] видно, уж так пришлось |  | clause dropped
+- X.1 [number] Верстах в пятнадцати | Twelve miles | 15 versts rendered as 12 miles (versts converted loosely)
+- X.1 [addition] тычет рукою прямо | a straight blow in the culprit’s face | Garnett adds "in the culprit’s face"
+- X.1 [mistranslation] успевшего в десяти местах распороть по швам | in his ten months of service to tear his new nankin coat open at every seam | "in ten places" became "ten months of service"
+- X.1 [mistranslation] Что с тобою, друг мой, опомнись | What is the matter, my boy? what are you thinking about? | free rendering; "Ведь я тебя просил" turned into "I believe I asked you to do something"
+- X.15 [omission] Ce sera charmant |  | French phrase dropped
+- X.14 [number] За сорок верст | Thirty-five miles | 40 versts given as 35 miles
+- X.15 [number] в пяти верстах | four miles | 5 versts given as 4 miles
+- X.17 [other] Конституция — что будешь делать? | It’s the custom of the place—what was I to do? | "Constitution" glossed as local custom
+- X.19 [other] доморощенного Карема | his home-made professor of the culinary art | allusion to Careme explained away (name still given as Karem)
+- X.46 [other] мертвое тело, что двести рублев — как калач | a dead body’s a matter of two hundred roubles, as sure as ninepence | "калач" idiom replaced by an English idiom
+- X.72 [other] слово-ер | this deferential address | gloss for the "-s" particle
+- X.87 [name] за Пенкиным-то | Mr. Pyenotchkin | peasant mis-pronunciation of the name (Пенкин) not kept
+- X.91 [number] восемьдесят десятин ... сто двадцать ... полтораста | two hundred acres ... two hundred and eighty ... three hundred and seventy-five | desyatina conversion inconsistent (80 des.=200, 120=280, 150=375 acres)
+- X.95 [mistranslation] лысый черт | red-headed devil | "bald" became "red-headed"
+- X.97 [omission] Зальцбрунн, в Силезии, июль, 1847г. |  | dateline not in English
+- XI.1 [other] не хуже старой девки | some old maiden lady | softened/generalised ("old spinster" -> "old maiden lady")
+- XI.33 [other] оловянные песочницы в пуд весу | pewter boxes of blotting sand weighing half a hundred-weight | pud (36 lb) replaced by half a hundredweight
+- XI.53 [other] О — я фа пасатыню удаляюсь... | I’m leaving this enchanting spot / To go into the desert. | song given in normal English; the Russian phonetic misspelling (comic) is lost
+- XI.69 [name] Коскенкин Наркизов | Konstantin Narkizer | name differs (and Narkizitch later)
+- XI.80 [other] № 209 | No. 209. | number sits after the heading in Garnett
+- XI.81 [mistranslation] прошел по Аглицкому саду | entered the garden at Ananyevo | "English garden" lost
+- XI.81 [name] мадам Энжени | Madame Engêne | name respelled
+- XI.107 [addition] Восемь рублей | Eight roubles a measure | "a measure" not in the Russian
+- XI.127 [mistranslation] И не говорите | You’re not talking sense | "Don’t say that / don’t you talk" rendered as "not talking sense"
+- XI.145 [mistranslation] оно приличнее | which has a much more showy effect | "more decorous/proper" became "more showy"
+- XI.165 [addition] дача лесная — известно | our place is right in the woods; our earnings are all from the wood, to be sure. ... Where’s the time to come from? | expanded; last sentence has no Russian source
+- XI.179 [omission] сюртуке цвета аделаида, или, как у нас говорится, оделлоида | ragged little old surtout | colour "adelaide/odelloida" omitted
+- XI.253 [mistranslation] Очень нужно мне… | That’s very likely.... | "A lot I care" turned into "that’s very likely"
+- XI.253 [addition] несдобровать кому-нибудь из нас, я тебе говорю | it’ll go ill with one or other of us—I mean with you! | "I mean with you!" added
+- XI.262 [addition] я и так боюсь, не оскорбил ли я чувства читателя | I have wounded the reader’s delicate susceptibilities | "delicate susceptibilities" is added colouring
+- XII.1 [number] верст восемь | six miles | 8 versts given as 6 miles
+- XII.13 [mistranslation] Сделай одолжение | That would be a service. | "Do me the favour / please do" - reply to the offer reversed in sense
+- XII.15 [mistranslation] Лесник довел лошадь до крыльца | The forester led his horse up to the steps | the horse is the narrator’s mare, not the forester’s
+- XII.18 [mistranslation] без полатей и перегородок | without curtains or partition | "полати" (sleeping platform) rendered "curtains"
+- XII.23 [mistranslation] зажег светильню | lighted a candle | "светильня" is a wick/lamp, not a candle
+- XII.27 [addition] Меня зовут Фомой, — а по прозвищу — Бирюк | (i.e. wolf) [Footnote: The name Biryuk is used in the Orel province ...] | gloss and Author’s Note footnote are not in the Russian text
+- XII.58 [mistranslation] Ну, поворачивайся, ворона! | Now turn round, you rat! | "crow" became "rat"
+- XII.58 [mistranslation] взял лошадь за челку | took the horse by the mane | forelock, not mane
+- XII.83 [mistranslation] на, ешь, на, подавись | strike yourself, here | "eat, choke on it" is lost
+- XII.89 [mistranslation] куда я без лошади пойду? | what can I do without a home? | "horse" became "home"
+- XII.97 [mistranslation] уже протянул было руку | already had my fist in the air | hand stretched out became a raised fist
+- XIII.2 [mistranslation] парил своего начальника в бане | lather his chief in his bath | "to flog/steam with birch twigs in the bath" became "lather"
+- XIII.4 [omission] лет десять тому назад | not to be behind the age, he ordered a threshing-machine | "ten years ago" dropped
+- XIII.4 [number] в полтораста пуд | weighs four tons | 150 pud (about 2.4 tons) given as four tons
+- XIII.8 [omission] Как в вашем званье не пить! | ‘What nonsense!’ | "how can one of your calling not drink" cut
+- XIII.9 [addition]  | all that was left of the original enamel | gloss added to the description of the tray
+- XIII.15 [omission] Всё проповеди держит, да вот вина не пьет |  | sentence about the priest preaching but not drinking cut
+- XIII.30 [mistranslation] У меня это размежевание вот где сидит. (Он указал на свой затылок.) | I’ve this re-division quite on my mind | gesture at the back of the neck ("fed up with it") omitted and sense softened
+- XIII.32 [omission] я ... из тех-то двух семей и без очереди в солдаты отдавал ... Плодущи, проклятые |  | confession about sending the two families’ men into the army out of turn cut
+- XIII.37 [other] намедни за обедом | at dinner just now | "the other day" became "just now"
+- XIV.1 [number] верст десять | eight miles | 10 versts given as 8 miles
+- XIV.1 [mistranslation] помещичьем сильно разоренном сельце Худобубнове | the deserted village of Hudobubnova | "a landowner’s badly run-down village" became "deserted"
+- XIV.1 [addition] хваленым ржаным хлебом | the rye-bread patriots affect to be so fond of | "praised rye bread" expanded with a gloss about patriots
+- XIV.3 [number] за сто, за двести верст | a hundred or two hundred miles | versts rendered as miles
+- XIV.3 [mistranslation] с кожаными рукавицами, засунутыми за узкий зелененький кушак | long leather gloves tied round the arm with narrow, greenish bands | mittens tucked into the sash became gloves tied on the arm
+- XIV.4 [mistranslation] ухарски разводит округленными руками | waves his fat hands with a jovial swagger | "rounded arms" became "fat hands"
+- XIV.4 [mistranslation] говорит им «ты» | calls them by their Christian names | "addresses them with familiar ты" became first names
+- XIV.32 [omission] Но Хлопаков своего слова повторить не захотел: надо же пококетничать. |  | sentence not translated
+- XIV.38 [mistranslation] ямщик Баклага | the groom Baklaga | ямщик is a coachman/driver, not a groom
+- XIV.41 [mistranslation] чрезвычайно избалованный ямщик | excessively depraved groom | "spoiled" became "depraved"; groom for driver
+- XIV.41 [mistranslation] гонялся с ним | went out hunting with him | "raced with him" became "hunting"
+- XIV.59 [mistranslation] передние ноги не совсем надежны | the hind legs aren’t quite sound | front legs became hind legs
+- XIV.65 [mistranslation] они секут и рубят, и в полон берут | they go chopping and mincing and dancing about | hunters’ saying reworded and its meaning changed
+- XIV.65 [name] воейковской породы | Voyakov breed | breed name respelled
+- XIV.66 [mistranslation] (О рысаке не говорят: бежит.) | (They never speak of a trotting horse as “being driven.”) | the verbs едет/бежит are reversed in sense
+- XIV.72 [omission] Хоть бы царю Ивану Васильевичу в светлый праздник прокатиться! | No one could desire a finer turn out for an Easter procession! | allusion to Tsar Ivan Vasilyevich dropped
+- XIV.78 [addition] Жэмса | Zhaymsah (j’aime ça.) | French explanation added in brackets
+- XIV.104 [other] говорил не спеша и на о́ | in a broad Doric | "with an accented okanye" rendered as "broad Doric"
+- XIV.110 [mistranslation] имбири разные пойдут, соль, барда́ | drugs of all sorts go in there, salt and malted grains | "ginger" replaced by "drugs"
+- XIV.113 [omission] с такою важностью призывал господа бога во свидетели |  | "calling God to witness" cut
+- XV.1 [mistranslation] при визгливом и сиплом лае трех престарелых шавок | spasmodic and drowsy baying of three pug dogs | визгливый и сиплый (shrill, hoarse) rendered otherwise; шавки (mongrels) become pugs; 'престарелых' (aged) dropped
+- XV.1 [other] кучер берет вдоль забора налево | along the hedge | забор is a fence, not a hedge
+- XV.1 [other] Вот околица | Here we are at the boundaries | околица is the village-edge gate/fence
+- XV.2 [mistranslation] с крепкими сизыми щеками, вроде антоновских яблок | stout crimson cheeks | сизый (bluish-grey) rendered as crimson
+- XV.2 [other] не волнуется, не давится, не дрожит от любопытства | is never flurried, nor depressed, nor in a flutter of curiosity | 'не давится' (does not choke/gulp) becomes 'depressed'
+- XV.2 [other] так свободно чувствует и мыслит, так мало заражена обыкновенными недугами | so broad in her sympathies and ideas, so little infected with the ordinary prejudices | 'недугами' (ailments) softened to 'prejudices'; 'свободно' to 'broad'
+- XV.2 [addition] растерял свои подвязки | He’s lost the garters he brought from France | 'brought from France' added for the rhyme
+- XV.2 [other] коман ву порте ву? — да и стук, стук | and then a box on the ear! | стук (a rap, with a stick on the crown) turned into a box on the ear; later 'за хохол' (by the forelock) turned into 'a cuff on the head'; 'по спине' into 'on his back'
+- XV.2 [other] Вася ... Мы бы его по спине, да по спине | We’d get him on his back | 'beat him on the back' becomes 'get him on his back'
+- XV.3 [mistranslation] принявшего ее за русалку | took her for a wood-witch | русалка is a water nymph/mermaid
+- XV.3 [other] В длинном своем платье | In her long habit | a riding habit is added by Garnett (платье = dress)
+- XV.4 [other] отправилась в баню | took a bath | the Russian is a steam bath-house, not a bath
+- XV.4 [mistranslation] едва сгоряча не прибил своего камердинера | almost killed his valet | 'almost beat' became 'almost killed'
+- XV.6 [other] бойко оттушеванный храм | a round, boldly sketched temple in sepia | оттушеванный means shaded in ink wash; sepia is Garnett's choice
+- XV.7 [other] на лоне сельской тишины | in the bosom of the peace of nature | 'rural quiet' became 'peace of nature'
+- XV.8 [mistranslation] белокурый парик | a white wig | белокурый is fair/blond, not white
+- XV.8 [other] дюжинный | prosaic | дюжинный = ordinary, run-of-the-mill
+- XV.9 [omission] гением, или, правильнее, «хэнием» | every pretentious ... mediocrity they hail as a genius | the joke about the affected 'хэний' pronunciation is dropped; 'перехитренный' also dropped
+- XV.9 [name] «Эх, Ваня, Ваня» | ‘Ah, Vasya, Vasya,’ | Ваня (Vanya) changed to Vasya
+- XV.10 [omission] Говорит, вкус себе испортите | his mistress forbids his giving lessons to outsiders. | the lady's reason ('she says you will spoil your taste') is omitted
+- XV.10 [other] Андрюша так и замер на месте | Andryusha almost fainted on the spot | 'froze to the spot' became 'almost fainted'
+- XV.10 [other] Надо ж потешить, удовлетворить ребенка, ну и себя можно побаловать | He had, to be sure, to pacify the child, and, after all, might reflect that he deserved it | sense shifted: he indulges himself too, not 'he deserved it'
+- XV.13 [omission] 250 рублей ассигнациями | 250 roubles | 'in banknote (assignat) roubles' omitted
+- XV.13 [other] на первый случай | as soon as convenient | 'for a start' became 'as soon as convenient'
+- XV.15 [other] затягивайся Жуковым взасос | suck away at his eternal cigarette | Жуков is a tobacco brand; 'eternal cigarette' is Garnett's gloss
+- XV.15 [omission] заливайся соловьем | talk | the nightingale image is dropped
+- XV.15 [addition] Полежаевы второй руки | without the genius | 'without the genius' added
+- XV.15 [addition] даровой хлеб, видно, по вкусу пришелся | did not seem to find the bread of charity bitter, notwithstanding the proverb | the proverb allusion is Garnett's addition
+- XV.15 [other] щеки лоснятся, как барабан | his cheeks were so puffed out and tense as drums | 'shine like a drum' became 'puffed out'
+- XVI.1 [name] кликнул свою собаку Эсперанс | called his dog, Hope | dog's French name Espérance translated
+- XVI.1 [addition] статской советницы Кардой-Катаевой | the widow of a councillor of state, Madame Kardon-Kataev | 'widow' and 'Madame' added; surname changed (Кардой- to Kardon-)
+- XVI.1 [other] необыкновенно толстой женщины, которая, даже лежа в постеле, продолжительно и жалобно кряхтела | who did nothing but lie in her bed, sighing and groaning | 'even lying in bed she groaned long and plaintively' becomes 'did nothing but lie in bed'
+- XVI.1 [other] новенькое французское ружье | new-fangled French gun | 'brand-new' becomes 'new-fangled'
+- XVI.1 [other] куцую, бракованную кобылу | bob-tailed, broken-winded mare | бракованная = rejected/culled, not 'broken-winded'
+- XVI.1 [other] вышитый гарусом ягдташ | game-bag embroidered in crewels | fine; but 'с бронзовыми пуговицами, изображавшими кабаньи головы' becomes 'stamped with a boar's head'
+- XVI.2 [mistranslation] переливчатым криком иволги | the ever-changing note of the gold-hammer | иволга is the oriole; gold-hammer is not it
+- XVI.2 [mistranslation] малиновки, чижи и пеночки | hedge-warblers, siskins, and peewits | малиновки are robins, пеночки are willow-warblers; peewits (lapwings) are not in the text
+- XVI.2 [other] грибы: сыроежки, волвянки, грузди, дубовики, красные мухоморы | funguses, russet, yellow, brown, red and crimson | named mushrooms replaced by colours
+- XVI.2 [omission] красно-бурая белка | a squirrel | 'red-brown' dropped
+- XVI.2 [addition] (no Russian counterpart) | [Footnote: In 1840 there were severe frosts ... —Author’s Note.] | Turgenev's author's note on the winter of 1840 is in the English only
+- XVI.3 [other] Речь высокая, Сила гордая, Доблесть царская, Мочь зеленая | mighty voices ... royal pomp ... Wealth of green | 'lofty speech', 'royal valour', 'green might' rendered loosely
+- XVI.9 [omission] (Известно, что все немцы, одолевшие наконец нашу букву «люди», удивительно на нее напирают.) |  | author's parenthesis about Germans stressing the letter л is omitted; the joke on шалость/жалко is only rendered as bity/bitiful
+- XVI.22 [addition] да что: ноги и руки ему перешибло | but as good as dead | 'as good as dead' added
+- XVI.24 [number] Человек десять мужиков стояло около него | The peasants were standing about him | 'about ten men' becomes 'the peasants'
+- XVI.41 [number] девочка лет пяти | a little girl of twelve years old | five years old became twelve
+- XVI.41 [other] заезжий мещанин | a passing pedlar | мещанин is a townsman, not a pedlar
+- XVI.43 [mistranslation] красивый альбом | a red album | 'handsome' album became 'red'
+- XVI.43 [other] лизоблюдов и прислужников благодетельной помещицы | toadying parasites of this Lady Bountiful | expanded/paraphrased
+- XVI.47 [other] пустился, благословясь, лечить народ божий | had set to work in a thankful spirit to heal God’s people | 'crossing himself' becomes 'in a thankful spirit'
+- XVI.47 [mistranslation] резчик Павел | engraver, Pavel | резчик is a carver
+- XVI.47 [name] Лыбовшинский мельник | The miller of Liobovshin | place-name changed
+- XVI.47 [mistranslation] с разноцветной бородой | a beard streaked with grey | 'multi-coloured beard' became 'streaked with grey'
+- XVI.47 [other] антонов огонь | mortification | gloss for gangrene/St Anthony's fire
+- XVI.48 [number] На четвертый день он умер | Three days later he was dead | 'on the fourth day' became 'three days later'
+- XVI.49 [omission] чахоточное зеленоватое лицо | your sickly, consumptive face | 'greenish' dropped
+- XVI.50 [omission] в старых вольтеровских креслах | in an old easy-chair | Voltaire chair reduced to easy-chair
+- XVI.50 [other] последние, ярко-золотые листья | a few last leaves of lurid gold | 'bright gold' became 'lurid gold'
+- XVI.51 [mistranslation] Аль у сокола Крылья связаны? | Can the eagle’s wings be chained | сокол is falcon, not eagle; 'all paths forbidden' becomes 'pathways of heaven closed'
+- XVI.55 [other] водится с купцами — братьями Кондачковыми | was living under the protection of some merchants | 'consorts with the merchants' made more explicit/euphemistic
+- XVI.57 [other] Он так и впился в меня | He seemed positively to gloat over my story | 'fastened on me' became 'gloat'
+- XVI.69 [mistranslation] Куда спешишь, батюшка, ... успеешь… | You’re in too great a hurry, father ... in too great a hurry | 'there's time, you'll get it done' (успеешь) replaced by a repeat of the reproach
+- XVII.1 [mistranslation] за лихой и бойкий нрав прозванной в околотке Стрыганихой | known ... by the nickname of Skin-flint, in allusion to her keen business habits | the nickname is rendered as 'Skin-flint' and its reason changed (лихой, бойкий = dashing, spirited)
+- XVII.2 [name] «Притынным» | the ‘Welcome Resort’ | tavern name translated (Притынный = a place people are drawn to)
+- XVII.5 [number] на сто верст кругом | for eighty miles round | 100 versts changed to 'eighty miles'
+- XVII.5 [number] первые все перемерли | the first four all died | 'four' added
+- XVII.6 [name] Моргач; Обалдуй | Blinkard; Gabbler | nicknames translated throughout the story
+- XVII.8 [mistranslation] рядчик с Жиздры | the booth-keeper from Zhizdry | рядчик is a contractor/job-hirer, not a booth-keeper; used throughout
+- XVII.8 [other] осьмуху пива | a pot of beer | осьмуха is an eighth-of-a-bucket measure; later rendered 'the pot' and 'the quart'
+- XVII.9 [mistranslation] подпоясанной голубым кушачком | girt about below his waist with a blue handkerchief | кушак is a sash
+- XVII.13 [other] Езоп изнеженный | you great softy | the 'Aesop' allusion is lost
+- XVII.38 [other] не «циркай» | don’t cluck | rendering of a dialect word
+- XVII.41 [mistranslation] медленно складывая руки на груди | slowly smoothing his hand on his breast | 'folding his arms on his chest' became 'smoothing his hand'
+- XVII.47 [name] Евграф Иванов | Evgraf Ivanovitch | Иванов is a surname; rendered as a patronymic
+- XVII.47 [number] на сорок верст кругом | for thirty miles around | 40 versts (about 27 miles) approximated as thirty miles
+- XVII.48 [addition] их крошечные, лукавые «гляделки» | peepers, as they call them in Orel | 'as they call them in Orel' is added
+- XVII.48 [addition] тертый калач, который знает людей | knew on which side his bread was buttered | idiom added; Russian says only 'a wise old hand'
+- XVII.50 [mistranslation] Сложен он был неуклюже, «сбитнем» | clumsily built, a ‘shambler’ | сбитень = stocky, thick-set; 'shambler' means something else
+- XVII.50 [other] Также никто не мог положительно сказать, чем он живет | So much so that no one knew for certain what he lived on | connecting phrase 'So much so that' changes the logic; Russian says 'Also, no one could say...'
+- XVII.50 [other] происходил от однодворцев | came of free peasant-proprietor stock | one-homestead-owner (однодворец) glossed
+- XVII.51 [mistranslation] он играл и вилял этим голосом, как юлою | he played with his voice like a woodlark | юла is a spinning top; woodlark is not in the text
+- XVII.52 [addition] Распашу я ... землицы маленько | I’ll plough for thee ... I’ll sow for thee | 'for thee' added for the rhyme; 'молода-молоденька' becomes 'young lass'
+- XVII.53 [other] Накаливай еще | That shake again | 'heat it up more' rendered loosely
+- XVII.54 [other] осьмуха твоя | the quart’s yours | measure changed from earlier 'pot'
+- XVII.57 [other] достал из шапки полотенце | pulled a piece of cloth out of his cap | 'towel' became 'piece of cloth'
+- XVII.61 [other] заворотень-полеха ... Полеха! | wild man of the woods ... ragamuffin from Woodland village | dialect insult rendered by guess
+- XVII.62 [other] медный голос | iron voice | 'copper voice' became 'iron'
+- XVII.68 [mistranslation] чего вертишься? | why go back? | 'why do you fidget?' misread
+- XVII.70 [mistranslation] под сильным пальцем | struck by a stray finger | 'strong finger' became 'stray finger'
+- XVII.70 [addition] он отдавался весь своему счастью | he surrendered himself wholly to the rapture of his art | 'to his happiness' became 'rapture of his art'
+- XVII.70 [other] навстречу низкому, багровому солнцу | to greet the sinking lurid sun | 'low crimson sun' became 'sinking lurid sun'
+- XVII.82 [number] в четырех верстах от Колотовки | lies over three miles from Kolotovka | 4 versts is about 2.7 miles, not over three
+- XVIII.1 [mistranslation] нечищеных сапог | unbrushed shoes | сапоги are boots
+- XVIII.1 [other] пестрый, довольно засаленный архалук | a rather greasy striped Caucasian jacket | 'striped' and 'Caucasian' are Garnett's glosses (архалук is a kind of jacket; пестрый = motley)
+- XVIII.21 [mistranslation] Иной мужика дерет как липку, и ничего! | There are some may do anything they like, and it’s all right! | 'some flay their peasants like lime-trees and get away with it' softened to a vague phrase
+- XVIII.26 [addition] Ох, уж эта мне нужда! | Oh, poverty, how I hate it! | 'how I hate it' added
+- XVIII.37 [number] двенадцать смычков гончих | twelve harriers | смычок is a brace (pair) of hounds; twelve braces means 24 hounds
+- XVIII.37 [name] собака Контеска | a dog called the Countess | the dog's name Contessa translated
+- XVIII.37 [other] а как станет — просто рада умереть на месте! | But when she was after anything, it was a sight to see her | the vivid 'she'd freeze on point, ready to die' is weakened
+- XVIII.58 [number] жила от меня верстах в пятнадцати | she lived about twelve miles from me | 15 versts changed to 'twelve miles'
+- XVIII.58 [other] Привели меня в кабинет | I was shown into a boudoir | кабинет is a study/private room, not a boudoir
+- XVIII.58 [mistranslation] Да разве я в своих холопьях не вольна? | do you suppose I’d... | the old lady's 'am I not free with my own serfs?' is cut off and made unclear
+- XVIII.58 [other] белобрысая | with white eyebrows | белобрысый = pale-haired/light-haired
+- XVIII.62 [mistranslation] Ну, конечно, дело известное. | There, of course, I could see it. | 'Well, of course, it's the usual thing' misrendered
+- XVIII.63 [mistranslation] Сошлют; брата-то наверное сошлют. | Yes; they’ll send my brother for a soldier. | сошлют = exile; 'for soldiers' (рекрутами) is Garnett's addition/misreading, also in the preceding line
+- XVIII.65 [omission] Да ведь с радости заплакал ... Она ему ... пятирублевую ассигнацию ... как бухнет в ноги | the old man came to see us, and how he wept.... | the passage that the father wept for joy, was given gifts and a five-rouble note, and fell at her feet is omitted
+- XVIII.65 [other] Стал я поживать припеваючи | I began to be as happy as a prince | idiom replaced
+- XVIII.69 [omission] летит навстречу Алхимерэс какой-то | sees us flying to meet him | the coachman's remark about a mad ‘Alchimeres’ is dropped
+- XVIII.76 [other] новейшие святославки | new-fangled Slavonic costumes | святославка is a particular type of coat; glossed
+- XVIII.99 [other] два пятиалтынных и гривенник | two sixpences and a penny | Russian coins (15-kopeck and 10-kopeck pieces) replaced by English ones
+- XVIII.105 [other] Не более! и знать, что этот сон ... | ‘No more; and by a sleep to say we end ...’ | Garnett prints Shakespeare's English; the Russian prints the Polevoy translation (same in rows 108, 111, 113, with small content differences such as 'Like Niobe')
+- XVIII.114 [mistranslation] Каратаев уронил рюмку | Karataev put down the glass | 'dropped' became 'put down'
+- XVIII.115 [other] кто старое помянет, тому глаз вон | one must not rake up the past | proverb rendered by a plain paraphrase
+- XIX.1 [mistranslation] загорались червонным золотом | flaring with purplish gold | червонный is red-gold, not purplish
+- XIX.1 [other] Слабый ветер чуть-чуть тянул по верхушкам | A slight breeze was faintly humming in the tree-tops | 'drew/blew over the tops' became 'humming'
+- XIX.2 [other] высохший след слезы, остановившейся у самых губ | the traces of quickly drying tears, reaching right down to her rather pale lips | 'a dried trace of a tear' changed to 'quickly drying tears'
+- XIX.2 [other] немного толстый и круглый нос | rather thick and snub nose | 'round' became 'snub'; later 'тупой нос' also 'snub'
+- XIX.2 [mistranslation] как у лани | like a fawn’s | лань is a doe/fallow deer, not a fawn
+- XIX.3 [other] то поправлял рукою рыжеватые, ухарски закрученные виски | pushed back his modishly curled red locks | he straightens his jauntily curled side-whiskers; 'pushed back' is Garnett's
+- XIX.40 [other] Вишь какая! | My eye, what a girl it is! | idiom rendered freely
+- XIX.67 [other] как откуда взялись силы | making a superhuman effort | 'strength came from nowhere' became 'superhuman effort'
+- XIX.68 [mistranslation] осторожный ворон | a cautious crow | ворон is a raven
+- XIX.68 [other] а заря едва-едва зажигалась | there was scarcely any of the glow of evening | 'the sunset glow was only just kindling' reversed in sense
+- XX.1 [number] верстах в пяти | four miles | five versts (~3.3 miles) rendered as four miles
+- XX.1 [other] Г *** | G— | Name mask changed in form; "фрак" given as frock-coat
+- XX.2 [omission] цехового мастера иностранца Фирса Клюхина | Perpetual Master of the Tailors Corporation, Firs Klyuhin | "иностранца" (the foreign tailor) is missing
+- XX.2 [mistranslation] в круглых фраках | swallow-tail coats | round coats rendered as swallow-tail coats; "голых затылками" as "bald, greasy heads"
+- XX.3 [other] бакенбардистами | bearded students | whiskered students (бакенбарды = side-whiskers) rendered as "bearded"
+- XX.3 [mistranslation] Ну баня! экая задача! | I’ve been on the rack! what ill-luck! | slang "баня" (bath) replaced by another image
+- XX.7 [other] Сахар-Медович | a veritable sugar-and-honey mixture | Russian pun-name expanded into a gloss
+- XX.8 [mistranslation] как будто у него отваливался живот | as if he were undergoing a surgical operation | bow described as if his belly were dropping off; replaced by another image
+- XX.10 [mistranslation] заседатели | secretaries | assessors (court members) rendered as secretaries
+- XX.12 [mistranslation] Вы удивляетесь? Вот, дескать, откровенный человек... | “Why, this,” she said, “is a man with no dissimulation about him” | Lupihin’s own ironic remark about his frankness is given to his wife as speech
+- XX.14 [mistranslation] как оно освежительно | however enlightening it may be | "refreshing" rendered as "enlightening"
+- XX.14 [mistranslation] заковылял даже | bounding, positively | hobbled/limped rendered as bounding
+- XX.16 [mistranslation] Глуп ... один, как пара купеческих лошадей | He’s as heavy, I tell you, by himself, as a pair of merchant’s horses | "stupid as a pair of merchant horses" rendered as "heavy"
+- XX.16 [other] тупым ножом бечевку пилит | hacking at a ship’s cable with a blunt knife | string rendered as ship’s cable
+- XX.18 [other] столбов то есть, побольше ставил для наших столбовых дворян | sticks in pillars everywhere to suit the tastes of our pillars of society | pun on столбовые дворяне (old hereditary nobles) turned into "pillars of society"
+- XX.19 [mistranslation] указательный палец левой руки | the forefinger of his right hand | left hand became right hand
+- XX.19 [addition] бороду князя Козельского | Prince Kozelsky’s democratic beard | "democratic" added
+- XX.19 [mistranslation] с негодованием, доходившим до голода | with a sort of devouring indignation | paraphrase; "до голода" not rendered exactly
+- XX.19 [omission] дешево купивший у Лупихина лошадь | the gentleman who had bought a horse from Lupihin | "дешево" (cheaply) dropped
+- XX.20 [other] но у меня... того... | but with me... no nonsense | "того" (the great man’s hesitation) glossed as "no nonsense"
+- XX.46 [mistranslation] непосредственного нет во мне ничего | there’s nothing obvious about me | "spontaneous / unreflective" rendered as "obvious"
+- XX.48 [mistranslation] в уровень моей груди | to the level of my shoulder | chest changed to shoulder
+- XX.55 [name] Далай-Ламой | the Grand Lama | Dalai Lama rendered as Grand Lama
+- XX.59 [mistranslation] Запах свой имей, свой собственный запах | flavour of one’s own | "smell/scent" rendered as "flavour"
+- XX.61 [mistranslation] не то долг, не то урок | some sort of duty, or sort of fate | "урок" (lesson/task) rendered as "fate"
+- XX.82 [number] снюхивался с отставными поручиками | a retired lieutenant | plural (retired lieutenants) made singular
+- XX.82 [mistranslation] тоскливая, холодная дрожь пробегала по желудку | a cold shudder ran down my back | stomach changed to back
+- XX.82 [other] благо der Russe верит | thanks to der Russe’s gullibility | gloss "gullibility" added; "картавил" rendered "lisped"
+- XX.86 [other] бурмистра Якова | my agent, Yakov | bailiff (бурмистр) rendered as agent
+- XX.88 [omission] в грунтовом моем сарае | in my barn | "грунтовой" (rammed-earth) dropped
+- XX.89 [mistranslation] крыса и откусила ему нос | a cat getting into its open cage ... biting off its beak | rat became cat, nose became beak
+- XX.89 [other] чиж | little bird | siskin generalised
+- XX.89 [other] горки с фарфоровыми и бисерными игрушками | china and glass | bead trinkets rendered as glass
+- XX.89 [other] залитой потоком алого света | flooded by a glow of lurid light | scarlet light became "lurid"
+- XX.90 [mistranslation] Дряхлый дьячок | A decrepit deacon | дьячок (parish clerk) rendered as deacon; the priest then "served for himself and the deacon"
+- XX.90 [omission] плакучих берез | the fresh young leaves | weeping birches omitted
+- XX.90 [other] русые головы | brown heads | fair/light-brown rendered as brown
+- XX.92 [mistranslation] влиянию деревенской жизни, несчастья... | country life and happiness! | "misfortune" rendered as "happiness"
+- XX.92 [mistranslation] «слово-ерика» более не употребляли | no longer made use of superfluous signs of respect | "-s" politeness particle rendered by gloss
+- XX.92 [mistranslation] говоря мне уже «ты» | addressing me by my Christian name | familiar "ты" rendered as use of first name
+- XX.94 [other] слово «жызнь» | the word “life” | affected spelling lost; "водянисто-пухлых" rendered "mawkish"
+- XXI.1 [mistranslation] клевал носом | scratching his nose | nodding off rendered as scratching the nose
+- XXI.1 [mistranslation] говорил ... отрывочно и в нос | jerkily and condescendingly | "в нос" (through the nose) replaced by "condescendingly"
+- XXI.1 [other] вошли в «площадь» | went into the thicket | hunting term "площадь" glossed
+- XXI.8 [mistranslation] закипел, зашипел | boiled over with rage; foaming at the mouth | "hissed" rendered as foaming at the mouth
+- XXI.8 [mistranslation] уцепился за холку | caught on to the horse’s forelock | withers rendered as forelock
+- XXI.19 [other] борзые | harriers | greyhounds (borzois) called harriers here and in row 105, greyhounds in row 1
+- XXI.20 [mistranslation] Турманом слетел Чертопханов с коня | Like an arrow ... flew off his horse | tumbling like a tumbler pigeon rendered as an arrow
+- XXI.26 [mistranslation] имя и фамилию | your name and your father’s | name and surname rendered as name and patronymic
+- XXI.29 [mistranslation] лошадь пала | His horse fell down | "пала" means died; rendered as fell down
+- XXI.34 [number] четырнадцать десятин с осьминником | twenty-eight acres and a half | 14 desyatinas is about 38 acres
+- XXI.34 [mistranslation] никаких крепостей в бумагах | no record of serfs | "крепость" = title deed, not serfs
+- XXI.34 [mistranslation] хоть бы под губернский собор | as though for a provincial hall | cathedral rendered as hall
+- XXI.36 [omission] букву «рцы» выговаривал: «арцы» | mispronouncing a letter of the alphabet | specific letter and mispronunciation omitted
+- XXI.37 [other] А ва-ва-ва-ва-ва, — лепетал он, — пропадай моя голова! | Ah, er—er—er ... damn my soul! | stammer and oath paraphrased; "и хоть на стену" rendered "nothing could stop him"
+- XXI.38 [number] от гривенника до двух целковых | from a threepenny bit up to a crown piece | 10 kopecks to 2 roubles rendered by British coins
+- XXI.38 [omission] из Великого-Устюга в Царево-Кокшайск | from one end to the other | place names omitted
+- XXI.38 [mistranslation] вина, смешанного с чернилами | brandy mixed with ink | wine rendered as brandy
+- XXI.38 [other] разбогатевший откупщик | a contractor who had made his fortune | tax/liquor farmer rendered as contractor (also row 49)
+- XXI.38 [mistranslation] в должности потешного, так сказать, прислужника | you enjoyed your position ... owing to your obliging readiness to wait on his diversions | Shtoppel’s insulting question reworded and lengthened
+- XXI.39 [omission] зарррработывать | gain | rolled r affectation lost
+- XXI.49 [other] четвероюродного племянника | a cousin four times removed | relationship approximated
+- XXI.55 [other] Вы что за птица | a queer fish, upon my word | "птица" (bird) rendered as fish; also row 53 "не важная птица" -> "no great shakes" and row 59 "Я птица" -> "a fish indeed!"
+- XXI.57 [mistranslation] словно удавленный | like one possessed | "as if strangled" rendered as "possessed"
+- XXI.57 [other] мой прапращур царю служил | my forefathers served the Tsar | great-great-great-grandfather (singular) made plural
+- XXI.67 [number] всего на восемь верст | seven miles | 8 versts is about 5.3 miles
+- XXI.67 [mistranslation] вот те Христос, — так и смотрит | Christ have mercy on us, doesn’t he look at him! | oath "by Christ" turned into an exclamation of awe
+- XXI.68 [other] Жэ не разумею ... па | Je ne comprehend ... pa | Russian transliterated phrase rendered in (bad) French
+- XXI.69 [number] в полуверсте от деревни | half a mile | half a verst is about a third of a mile
+- XXI.69 [mistranslation] одетый казачком | dressed like a Cossack | казачок (young page boy) rendered as Cossack
+- XXI.69 [omission] борзых щенков; полусгнившего колодца | puppies; choked up and had almost disappeared | "borzoi" dropped; "half-rotted" well changed
+- XXI.73 [other] старух-потаскушек | some old vagrants | coarse word softened
+- XXI.74 [other] Аз, буки, веди ... глаголь, добро, есть | A, B, C ... D, E, E, E | Church Slavonic letter names replaced by Latin letters (also row 82)
+- XXI.83 [mistranslation] поджавши болезненно хвост | sat wagging his tail uneasily | tail tucked in rendered as wagging
+- XXI.92 [other] в наши палестины | in our neighbourhood | "палестины" glossed
+- XXI.110 [mistranslation] жена не жена, а почитай что жена | she’s to be respected as a wife | "почитай" (practically) taken as "respect"
+- XXI.111 [other] орлиный нос | falcon nose | eagle rendered falcon; "тонкие, породистые руки" expanded by a gloss in row 109
+- XXI.124 [addition] тяжко шлепнулась наземь | flopped heavily on to a dung-heap | "dung-heap" added
+- XXI.125 [omission] «Ай жги, говори!..» |  | gypsy song refrain omitted
+- XXI.125 [omission] выполз из-под прилавка в передней | out of his hiding-place in the hall | "under the counter" omitted
+- XXII.1 [mistranslation] «царствовал» по-прежнему | had risen superior to them in former days | 'reigned as before' turned into 'risen superior'; 'неудачи' = 'disasters'
+- XXII.3 [other] окочурились | had departed | coarse 'croaked' softened
+- XXII.4 [number] в двух верстах | a mile and a half | 2 versts is ~1.3 miles; converted measure
+- XXII.4 [other] всё кругом внезапно побагровело | suffused with purple glow | 'багровый' is crimson/blood-red
+- XXII.16 [mistranslation] хамово ты отродье | you low-born slave | 'Ham's spawn' (churl) rendered as 'slave'
+- XXII.17 [mistranslation] Он опять зашипел | He began frowning again | 'hissed again' turned into frowning
+- XXII.26 [mistranslation] опоили ли ее дурманом | drugged with laudanum | 'дурман' (datura/stupefying drug) specified as laudanum
+- XXII.39 [mistranslation] здорово живешь | in your right senses | 'for no reason at all' misread
+- XXII.41 [mistranslation] А еще бессребреницей меня звал! | And he used to say I didn't care for money | speaker's address ('you called me') turned into third person
+- XXII.58 [other] накануне уехал | the evening before | 'evening' added
+- XXII.64 [mistranslation] на своем любимом клеенчатом диванчике | favourite checked sofa | 'oilcloth-covered' rendered as 'checked'
+- XXII.64 [addition] «Е...е...еич, се...да ад вас су...ша...ся» | ‘O—P—a—ey—E—e—yitch, I will o—bey you.’ | stammered speech rendered freely; extra 'O' and the gist 'obey' differ
+- XXII.64 [mistranslation] ударчики | something rather like fits | 'little strokes' paraphrased; also 'жидовин'/other terms fine
+- XXII.65 [other] Он совсем одичал под конец | He became a complete misanthrope | 'ran wild/grew savage' made 'misanthrope'
+- XXII.90 [other] скотинка помирать стала | Some cow hereabouts died | 'cattle began to die' (plural, ongoing) reduced to one cow
+- XXII.93 [mistranslation] Мы его, значит, как зайца в поле... | We shall be on the look-out for him. | 'we'll run him down like a hare in the field' softened
+- XXII.93 [other] нехриста | (the Jew) | 'nekhrist' (unchristened) rendered as the Jew
+- XXII.86 [omission] Дружный хохот грянул среди толпы. |  | Garnett has no equivalent of the crowd's burst of laughter; the next lines ('Alive!' 'regular cat') are moved to row 87
+- XXII.82 [other] Здоров драться-то! / С нагайкой-то! этак-то всякий! | You're pretty free with your whip! | two separate remarks by two voices merged into one; placed in row 82
+- XXII.99 [other] высокоблагородие / благородие | your ex-shelency | both titles (and 'ваше благородие' of the police officer, row 270 'your excellency') rendered with the same 'excellency' form; ranks flattened
+- XXII.102 [addition] сердце так и заколотилось | beating like a sledge-hammer | simile added
+- XXII.104 [mistranslation] от холки по спине | from the forelock along the spine | 'холка' = withers, not forelock
+- XXII.104 [mistranslation] переступил передними ногами | moved its hind legs | front legs became hind legs
+- XXII.104 [other] искоса | suspiciously | 'sidelong' became 'suspiciously'
+- XXII.126 [mistranslation] И обнял бы он этого жида | he would have liked to kiss the Jew | 'embrace' became 'kiss'
+- XXII.127 [other] из полы в полу | take from hand to hand | traditional gesture of sealing a deal rendered by a loose gloss
+- XXII.130 [mistranslation] рысью — что в зыбке качает | trotted, it was like rocking at sea | 'зыбка' = cradle, not sea
+- XXII.130 [other] Шагом идет — как в руках несет | like being lulled to sleep in a nurse's arms | 'carried in arms' expanded
+- XXII.131 [other] мазью смазывал | rubbed his hoofs with polish | 'ointment/grease' became 'polish'
+- XXII.137 [other] краснопегих | spot and tan | 'red-pied' not exactly 'spot and tan'
+- XXII.138 [mistranslation] на каком-то странном животном вроде верблюда | some strange beast of the nature of a unicorn; his unicorn | 'camel' replaced by 'unicorn' (twice)
+- XXII.138 [other] жандарму | police-constable | gendarme made constable
+- XXII.144 [name] Малешка! Малец! | Malek! Malek! | pet names of the horse replaced by 'Malek'
+- XXII.146 [other] казачок / чулан | groom / loft | 'Cossack page boy' and 'closet' rendered as groom and loft (казачок is called 'groom' throughout)
+- XXII.150 [number] на целый аршин в ширину | a good yard's width | arshin (28 in) rendered as yard
+- XXII.214 [addition] для устроения надлежащей встречи | ready for his immediate return | 'for a proper reception' changed; 'immediate' added
+- XXII.217 [name] в Ромны | Romyon | town Romny spelled Romyon
+- XXII.218 [name] Порфирий | Perfishka | the formal name Porfiry rendered with the pet name
+- XXII.231 [mistranslation] бурым треухом | brown, three-cornered hat | 'треух' is an ear-flap cap, not three-cornered hat
+- XXII.231 [mistranslation] вышел свое «одоньишко» проведать | come out into his back-garden | 'одонье' = stack of grain/hay, rendered 'back-garden'
+- XXII.231 [mistranslation] да кстати хоть что-нибудь у него выпросить | to ask him a question about something | 'beg something from him' became 'ask a question'
+- XXII.235 [mistranslation] недельки две после покрова | a fortnight before Intercession | 'after' became 'before'
+- XXII.224 [number] верстах в пяти | four miles | 5 versts is ~3.3 miles
+- XXII.224 [number] шагов восемь ширины да сажени две глубины | eight feet wide and fourteen feet deep | paces rendered as feet; sazhen converted
+- XXII.227 [mistranslation] погнал коня прямо вперед, в гору | down the hill | uphill became downhill
+- XXII.239 [mistranslation] словно кто рогатиной толкнул | as though someone had driven a dagger | boar-spear became dagger
+- XXII.248 [number] полведра водки | a gallon of vodka | half a vedro (~6 litres) rendered as a gallon
+- XXII.252 [mistranslation] несколько пистонов | some cartridges | percussion caps became cartridges
+- XXII.253 [other] отвязал недоуздок от яслей | unhooked a halter from a nail | manger changed to nail
+- XXII.265 [mistranslation] взвел курок | drawn the trigger | 'cocked' became 'drawn the trigger'
+- XXII.270 [other] ваше благородие / становой | your excellency / commissioner of police | rank title raised; also 'так вот я и боюсь' expanded to 'afraid of getting into trouble'
+- XXII.283 [mistranslation] под глянцевитыми веками | under leaden lids | 'glossy' became 'leaden'
+- XXII.286 [name] Столбовой дворянин Пантелей Чертопханов | Panteley Eremyitch of the ancient hereditary nobility | surname replaced by patronymic
+- XXII.287 [other] вытянувшись как пласт | flat as an empty sack | 'stretched like a slab/layer' changed
+- XXII.77 [other] приговаривая прерывистым голосом | shouting in broken tones | fine; stammered 'Само...управство' becomes 'Lawless brutes!' (meaning 'self-rule/lynching' lost)
+- XXIII.3 [other] Белевский уезд / «последнее дело» | Byelevsky district / ‘quite unpleasant’ | Ermolai's idiom "а уж это последнее дело" (that is the limit) softened to "quite unpleasant".
+- XXIII.6 [number] верст восемь | seven miles | Eight versts become seven miles.
+- XXIII.6 [other] хуторок | settlement | Khutor (farmstead) glossed as "settlement".
+- XXIII.10 [mistranslation] пасека | beehive | Apiary rendered as one beehive; "амшаник" (winter bee-house) rendered "wattled shanty" without the term.
+- XXIII.16 [addition] икона старинного письма | like some very ancient holy picture, yellow with age | "yellow with age" added.
+- XXIII.35 [mistranslation] Садовых у нас нет, — были, да перевелись | We’ve some in the garden—there were some—but they’ve all disappeared | Russian says there are no garden flowers here; English says there are some in the garden.
+- XXIII.39 [mistranslation] Нет, что бога гневить? — многим хуже моего бывает | No, he who stirs God’s wrath is far worse off than me | Meaning shifted: "why anger God? many are worse off than I" becomes a different statement.
+- XXIII.39 [other] Гречиха в поле | buckwheat comes into flower in the meadow | "поле" (field) as "meadow".
+- XXIII.43 [number] В позапрошлом году | Last year | "Year before last" becomes "last year".
+- XXIII.45 [mistranslation] да и был таков! | and what did it look like? Such a funny fellow it was! | "and was gone!" becomes a garbled question.
+- XXIII.52 [mistranslation] мне за мои труды орден на шею дан | I’ve a medal given me for my labours | Order worn at the neck rendered as medal.
+- XXIII.54 [mistranslation] Возьмет меня размышление | I’m carried away by dreams | "reflection/musing" rendered as "dreams" (also n55 "размышляешь" -> "dream of").
+- XXIII.70 [other] кокошник | tiara | Kokoshnik glossed as tiara.
+- XXIII.72 [other] духовному чину | the clerical gentry | "clergy" rendered as "clerical gentry".
+- XXIII.73 [other] после петровок | After St. Peter’s day | Petrovki (Peter's fast) glossed as St. Peter's day (same in n88).
+- XXIII.77 [number] двухпудовые | weighing eighty pounds | Two poods (about 72 lb) given as eighty pounds.
+- XXIII.77 [name] агаряне / начетчик | Ishmaelites / a good scholar | Agarians as Ishmaelites; "начетчик" (well-read lay reader) as "good scholar".
+- XXIII.88 [number] пять верст с лишком | over five miles | Versts changed to miles.
+- XXIV.6 [number] сорок пять верст ... целый пуд | forty miles ... forty pounds | Versts to miles; a pood (36 lb) given as forty pounds.
+- XXIV.18 [other] не то что белую | even that one had no chimney | "white" (chimney-ed) hut explained as having no chimney; gloss.
+- XXIV.23 [name] тарантас | coach | Tarantas rendered as "coach" throughout.
+- XXIV.33 [number] верст двадцать | sixteen miles | Twenty versts as sixteen miles.
+- XXIV.42 [omission] пятьдесят рублей ассигнациями | fifty roubles | "ассигнациями" (paper money) omitted; "серебряный четвертак за шесть медных пятаков" generalised to "silver coins in change for copper".
+- XXIV.47 [other] гречневике | sugar-loaf cap | Buckwheat-bread-shaped hat glossed.
+- XXIV.50 [number] Верст восемь | seven miles | Eight versts as seven miles (also n51 "Seven miles!").
+- XXIV.56 [number] пол-аршина | half a foot | Half an arshin (about 14 in) as half a foot.
+- XXIV.73 [mistranslation] глянцевитыми мокрыми ногами | their shining white legs | "wet" lost, "white" added.
+- XXIV.75 [mistranslation] раздольные, ... поемные | liberal, wide-stretching, ... riverside | "раздольные" (spacious) rendered "liberal".
+- XXIV.78 [mistranslation] чапля | crane | Heron rendered as crane.
+- XXIV.79 [number] верст пять | four miles | Five versts as four miles.
+- XXIV.83 [addition] Стучит! | A rattle!... a rattle of wheels! | "of wheels" added; same pattern n101, n165.
+- XXIV.89 [mistranslation] бубенцы / чу! | tambourines / shoo! | Bells rendered tambourines (also n95, n102, n142); "чу!" (hark!) rendered "shoo!".
+- XXIV.97 [number] пятнадцать верст | twelve miles | Fifteen versts as twelve miles.
+- XXIV.99 [mistranslation] редкой сорной травою | scanty, dusty grass | "weedy" became "dusty".
+- XXIV.112 [mistranslation] в полушубке | in a cape | Sheepskin coat as "cape" (also n131, n161).
+- XXIV.114 [number] С четверть версты | a quarter of a mile | Verst to mile.
+- XXIV.129 [omission] Господи! бо-слови! |  | Filofey's "Lord, bless!" is cut.
+- XXIV.134 [other] по косушке на брата | a dram of brandy for our mate | Kosushka (quarter-bottle each) rendered as a single dram for "our mate".
+- XXIV.139 [mistranslation] как загогочут | began, as it were, gabbling | Guffawed with laughter rendered as "gabbling".
+- XXIV.140 [addition] Счастливо оставаться! | Good luck to you, master! | "master" added.
+- XXIV.162 [mistranslation] ваши денежки пропиваем! | we’re drinking your health! | "we are drinking away your money" becomes "drinking your health".
+- XXIV.163 [number] сажен на двадцать | nearly fifty yards | Twenty sazhen as about fifty yards.
+- XXIV.168 [other] Бывало, как только встречу его | Whenever I meet him | Past habitual tense turned into present; "становой" glossed as "police captain".
+- XXV.5 [mistranslation] кладут ковер на телегу | pull the hood over the cart | A rug laid on the cart becomes a hood.
+- XXV.5 [mistranslation] воротником шинели | collar of your fur cloak | Greatcoat rendered as fur cloak.
+- XXV.5 [number] версты четыре / версты три / верст на десять | over three miles / three miles / ten miles | Versts rendered loosely as miles.
+- XXV.5 [mistranslation] сдержанный, неясный шёпот ночи | secret, vague whispering | "сдержанный" (restrained) as "secret".
+- XXV.9 [mistranslation] земляникой | raspberries | Wild strawberries rendered as raspberries.
+- XXV.10 [omission] Заря запылала пожаром | There is the blaze of fire glowing | "Заря" (the sunset glow) dropped as subject; "окошко" given as "tiny window".
+- XXV.11 [mistranslation] рябчиков | woodcock | Hazel grouse rendered as woodcock.
+- XXV.11 [mistranslation] малиновки | warbler | Robin rendered as warbler.
+- XXV.12 [mistranslation] вальдшнепы | snipe | Woodcock rendered as snipe.
+- XXV.12 [addition] на побледневшей траве | on the blanched turf, white with dew | "white with dew" added.
+- XXV.13 [mistranslation] мельница стучит | the mill creaks | Mill "knocks/clatters" as "creaks".
+- XXV.14 [mistranslation] летние туманные дни | dull days in summer | "foggy" lost in the opening; "межа" (boundary strip) as "boundary-ditch".
+- XXV.15 [omission] далеко в поле гуськом торчат драхвы | far off, in a field, in a line, an old manor-house | Bustards are dropped; the sentence is merged with the manor-house.
+- XXV.15 [mistranslation] котомкой / шинели / необозримая степь | wicker pannier / fur-cloak / untrodden steppe | Knapsack as wicker pannier; groom's greatcoat as fur-cloak; "limitless" as "untrodden".
+- XXV.15 [number] Верст десять | ten miles | Versts to miles.
+- XXV.16 [mistranslation] сквозь тяжелый пар талого снега уже пахнет согретой землей | across the heavy streams, from the melting snow, there is already the scent of the thawing earth | "vapour" turned into "streams"; sense muddled.

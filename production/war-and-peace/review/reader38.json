@@ -1,0 +1,27 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"3.1.IV","ru_par":0,"en_par":0,"kind":"mistranslation","ru":"13-го июня в 2 часа ночи","en":"At two in the morning of the fourteenth of June","note":"Russian says the 13th (and below, 'в ночь с 13-го на 14-е'); Maude has the fourteenth. Maude's wording, not an alignment issue."},
+{"chapter":"3.1.IV","ru_par":3,"en_par":3,"kind":"omission","ru":"Унтер-офицер послал солдата к офицеру.","en":"(absent)","note":"The sergeant sending a soldier to fetch the officer is not rendered."},
+{"chapter":"3.1.V","ru_par":2,"en_par":2,"kind":"omission","ru":"Адъютант стоял подле него.","en":"(absent)","note":"The adjutant standing beside Davout is not rendered."},
+{"chapter":"3.1.V","ru_par":13,"en_par":14,"kind":"omission","ru":"обедал в этот день в сарае с маршалом","en":"he dined with the marshal, at the same board on the barrels","note":"'in the shed' is dropped; trivial."}
+],
+"ru_fixes": [
+{"chapter":"3.1.IV","old":"как ваше величество изво лите видеть","new":"как ваше величество изволите видеть","why":"broken word 'изво лите' (stray space)"}
+],
+"en_fixes": [],
+"ru_source_decisions": [
+{"chapter":"3.1.V","ru_par":17,"decision":"ws","note":"WS 'подвели' vs AZ 'подвезли' Балашева: both readable (Maude 'conducted'); no change."}
+],
+"captions": {
+"3.1.IV": {"en":"Balashëv at the French outposts, Murat","ru":"Балашев на французских аванпостах, Мюрат"},
+"3.1.V": {"en":"Balashëv held by Marshal Davout","ru":"Балашев у маршала Даву"},
+"3.1.VI": {"en":"Napoleon receives Balashëv in Vílna","ru":"Наполеон принимает Балашева в Вильне"},
+"3.1.VII": {"en":"Dinner with Napoleon; war begins","ru":"Обед у Наполеона; начало войны"}
+},
+"uncertain": [
+{"chapter":"3.1.IV","ru_par":17,"note":"Bracket looks damaged: 'charmé de faire votre connaissance, général, [Бальмашев] очень приятно познакомиться с вами, генерал,]' has '[Бальмашев]' closed early and a stray closing ']' at the end; probably the original is '[Бальмашев! очень приятно ... генерал,]'. Not fixed because the exact original is unverified."}
+],
+"source_notes":"Pairing in all four chapters is sound; only a few small omissions. One date discrepancy (13th vs fourteenth) in 3.1.IV.",
+"coverage":"All four chapters (3.1.IV-VII) read in full, every group, both languages."
+}

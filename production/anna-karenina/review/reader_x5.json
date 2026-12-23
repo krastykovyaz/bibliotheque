@@ -1,0 +1,53 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "5.IV",
+   "old": "замерла у нею на губах",
+   "new": "замерла у него на губах",
+   "why": "'у нею' is a scan error; the smile is Levin's (next sentence: 'Ему чувствовалось'); lib.ru reads 'у него'"
+  },
+  {
+   "chapter": "5.XIX",
+   "old": "думать у себе;",
+   "new": "думать о себе;",
+   "why": "'у себе' is a typo; lib.ru has 'о себе', and the sentence continues 'она думала о нем'"
+  },
+  {
+   "chapter": "5.XXIII",
+   "old": "но и всего своею особою",
+   "new": "но и всею своею особою",
+   "why": "'всего своею' is ungrammatical (case clash); lib.ru has 'всею своею особою'"
+  },
+  {
+   "chapter": "5.XXXI",
+   "old": "не любовь к сравнении",
+   "new": "не любовь в сравнении",
+   "why": "preposition typo 'к' for 'в'; lib.ru has 'в сравнении'"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "190 entries for part 5. Four are real Wikisource typos not yet fixed (fixes listed above). Four more (5.I 'когды', 5.XVI 'расскаиваешься', 5.XXII 'надавно' and 'вреждебно') are already corrected in the current source_clean.json, so no change is needed. By my count about 5-6 of the entries are lib.ru OCR errors or glued/split words (b): 'ст о ит', 'сом нения', 'эгого', 'устройсгва', 'методу', 'воинский', 'pattie' and similar, which I did not count one by one (roughly 55-60). The rest (about 120) are edition variants (c): word order (5.I), 'счастию/счастью', 'стклянка/склянка' (old spelling, kept), 'одинаком', 'повременить/повремените', 'чтоб/чтобы', clitic or French-quote spacing and similar. Entries 74-81 (5.XIX) come from a chapter-boundary shift in lib.ru: the text is in Wikisource 5.XX with the same wording. Undecided and left unchanged: 5.IX 'некрасивому/красивому дому' (both readings possible), 5.XIII 'им/ему' and 5.XV 'не понимал/не подумал' (variants, not errors). Counts are approximate.",
+ "variants": {
+  "kinds_count": {
+   "a": 8,
+   "b": 58,
+   "c": 124
+  },
+  "examples": [
+   "5.I word order: 'слова его глупы' / 'можете дать вы'",
+   "5.II 'счастию' / 'счастью'",
+   "5.IV 'исповедывал' / 'исповедовал'",
+   "5.XIX 'стклянка' / 'склянка' (old spelling)",
+   "5.XXVII 'одинаком' / 'одинаковом' слове",
+   "5.XXIX 'повременить' / 'повремените'",
+   "5.XXVII 'чтобы' / 'чтоб'",
+   "5.XXXIII 'успокаивалась' / 'успокоивалась'"
+  ],
+  "passages": [
+   "5.XXIII: Wikisource has 'наполняли ее сердце, давали ей занятие и' in 'Все эти любви... не мешали ей'; lib.ru omits that clause (probably an omission in lib.ru, Wikisource is kept)",
+   "5.XIX/5.XX: lib.ru puts the 5.XX opening (with a 'XX смерть' header fragment) inside its 5.XIX, a chapter-boundary shift, not a text difference"
+  ]
+ }
+}

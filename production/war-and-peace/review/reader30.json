@@ -1,0 +1,30 @@
+{
+  "alignment_fixes": [],
+  "differences": [
+    {"chapter": "2.3.XXVI", "ru_par": 0, "en_par": 0, "kind": "mistranslation", "ru": "сократить срок на три месяца", "en": "reduce the term by four months", "note": "Russian says three months (return postponed three months); Maude has four. Maude's own slip, left as is."},
+    {"chapter": "2.3.XXIV", "ru_par": 5, "en_par": 5, "kind": "addition", "ru": "(none)", "en": "just as the mere thought of it made him turn pale and cold", "note": "Closing clause about Prince Andrew turning pale has no counterpart in this Russian text."}
+  ],
+  "ru_fixes": [
+    {"chapter": "2.3.XXIV", "old": "когда меня на будет", "new": "когда меня не будет", "why": "typo: на for не"},
+    {"chapter": "2.3.XXV", "old": "ив особенности князю Андрею", "new": "и в особенности князю Андрею", "why": "missing space: ив for и в"},
+    {"chapter": "2.3.XXVI", "old": "Она поверила cboe намерение", "new": "Она поверила свое намерение", "why": "Latin letters c-b-o-e in place of Cyrillic свое (AZ and WS disagreement block show Latin c + Cyrillic вое in 'cвое'; here the whole word is Latin)"}
+  ],
+  "en_fixes": [],
+  "ru_source_decisions": [
+    {"chapter": "2.3.XXVI", "ru_par": 8, "decision": "ws", "note": "Only difference is тихонькая (WS) vs тихенькая (AZ); both fine, and the second Latin-c 'cвое' is identical in both. Left WS. The Latin-letter 'cboe' in the paragraph itself is fixed separately."}
+  ],
+  "captions": {
+    "2.3.XXIII": {"en": "Prince Andrew proposes to Natásha", "ru": "Князь Андрей делает предложение Наташе"},
+    "2.3.XXIV": {"en": "The secret engagement; Andrew departs", "ru": "Тайная помолвка и отъезд князя Андрея"},
+    "2.3.XXV": {"en": "Princess Mary's letter to Julie", "ru": "Письмо княжны Марьи к Жюли"},
+    "2.3.XXVI": {"en": "Old prince's rage; Mary's pilgrim dreams", "ru": "Гнев старого князя, мечты княжны Марьи"},
+    "2.4.I": {"en": "Nicholas Rostóv returns home on leave", "ru": "Николай Ростов приезжает домой в отпуск"},
+    "2.4.II": {"en": "Nicholas dismisses the steward Mítenka", "ru": "Николай прогоняет управляющего Митеньку"}
+  },
+  "uncertain": [
+    {"chapter": "2.4.II", "ru_par": 3, "note": "'слетел с шести ступень' looks ungrammatical (expected ступеней) but may be as printed in the 1937 text; not changed."},
+    {"chapter": "2.3.XXIV", "ru_par": 0, "note": "Chapter 2.3.XXIV/XXV boundary in the input: file 2.3.XXV starts at 'Здоровье и характер князя Николая Андреича'; the machine pairing there is correct."}
+  ],
+  "source_notes": "Alignment of all six chapters is correct (Maude merges/splits a few paragraphs, e.g. XXIII G13, G35, XXV G5, none needing a fix). No footnote asterisks or stray characters found in the English.",
+  "coverage": "All groups of all six chapters read in both languages; comparison was careful for omissions in dialogue and narrative, and the long letter in 2.3.XXV was compared sentence by sentence."
+}

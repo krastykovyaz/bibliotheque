@@ -1,0 +1,36 @@
+{
+"realign": [
+ {"egid": 2369, "ru_from": 8324, "ru_to": 8332, "why": "R8333 (rings for Egor, learns all went to Mass) is rendered by E2370, not E2369; E2369 ends with the hasty dressing of R8332"}
+],
+"diff_fixes": [
+ {"id": 525, "action": "delete", "why": "Not an addition: the Russian R8506 itself says he came today, on the family festival, on her sister's birthday"},
+ {"id": 532, "action": "delete", "why": "Missed ferry and night at a friend's in town are in the Russian (R8598); English is faithful, nothing added"},
+ {"id": 533, "action": "edit", "kind": "condensed", "note": "'Already drunk' is in the Russian too (опять все напились пьяны); English only drops the noisy cheerful rising and the breakfast/carriage preparations"},
+ {"id": 556, "action": "edit", "kind": "condensed", "note": "Blue letter is kept; dropped are Vera lying on the divan, yellow spots round her eyes, her sad smile in the mirror, and her reaching for the key and shrinking back"}
+],
+"differences_add": [
+ {"egid": 2426, "ru": [8470, 8471], "kind": "mistranslated", "ru_text": "— Я прямо начну, Иван Иванович, — сказала Вера", "en_text": "“I will not beat about the bush,” he said. “What is the matter with you to-day?”", "note": "Who-says-what error: the Russian speaker is Vera, English gives the line to Tushin"},
+ {"egid": 2421, "ru": [8444, 8444], "kind": "mistranslated", "ru_text": "Вера и Райский пропадали долго накануне вечером и оба не ужинали", "en_text": "Vera and Raisky had vanished in the afternoon", "note": "Time changed: the evening of the day before, not the afternoon"},
+ {"egid": 2514, "ru": [8664, 8665], "kind": "mistranslated", "ru_text": "лакея Викентьевой ... поленом", "en_text": "Vikentev's servant ... stick", "note": "The servant belongs to Vikentyeva (the mother, Marfa Egorovna), not to Vikentev; the log (полено) becomes a stick"},
+ {"egid": 2516, "ru": [8669, 8669], "kind": "mistranslated", "ru_text": "махнула Василисе рукой, чтоб не докучала ей", "en_text": "made a sign to Vassilissa not to be too severe with Marina", "note": "Meaning changed: she waves Vasilisa away so she will not pester her, nothing about leniency to Marina"},
+ {"egid": 2528, "ru": [8725, 8725], "kind": "mistranslated", "ru_text": "просидела ночь у себя в кресле", "en_text": "spent the night on the sofa", "note": "Armchair becomes sofa"},
+ {"egid": 2530, "ru": [8732, 8732], "kind": "mistranslated", "ru_text": "взял кружку молока", "en_text": "took a jug of water ... drank greedily", "note": "Milk (a mug of milk) is rendered as a jug of water"},
+ {"egid": 2555, "ru": [8810, 8810], "kind": "mistranslated", "ru_text": "Не ласкайте, бабушка... бросьте меня... не стою я", "en_text": "only do not leave me", "note": "Meaning reversed: Vera says 'give me up / throw me away'; English has her begging not to be left"},
+ {"egid": 2478, "ru": [8562, 8562], "kind": "mistranslated", "ru_text": "— За что? Вы видите, что... я одна виновата...", "en_text": "Forgive him, of course.", "note": "Vera's 'For what?' (nothing to forgive) is turned into an affirmative 'Forgive him, of course'"},
+ {"egid": 2481, "ru": [8567, 8567], "kind": "mistranslated", "ru_text": "чуть было не оказал вам в самом деле \"медвежьей услуги\"", "en_text": "on the point of rendering you the service of a Bear", "note": "Idiom lost: 'медвежья услуга' is a harmful, ill-judged favour; English makes it a plain 'service of a Bear'"},
+ {"egid": 2487, "ru": [8577, 8577], "kind": "omitted", "ru_text": "Вот если б вы, любя другого, приняли мое предложение... это был бы обман, \"падение\"", "en_text": "(none)", "note": "Tushin's argument that only accepting him while loving another would have been deception, not the silence, is cut inside the range"},
+ {"egid": 2571, "ru": [8910, 8910], "kind": "omitted", "ru_text": "Зачем, Вера, не то говорит у тебя язык, что думает голова?", "en_text": "(none)", "note": "Grandmother's reproach is cut, so Vera's next line answers nobody"},
+ {"egid": 2435, "ru": [8485, 8485], "kind": "omitted", "ru_text": "Ну, я знаю. И я вас тоже... что за новость!", "en_text": "Yes, I know it", "note": "Vera's 'and I you too' is dropped"},
+ {"egid": 2521, "ru": [8686, 8686], "kind": "condensed", "ru_text": "она встала, выпрямилась медленно ... опустила плечи и голову, стоя", "en_text": "had sat motionless and speechless with bowed head", "note": "In the Russian she stands up, straightens and sags again; English makes her sit motionless throughout and puts dawn before Raisky's plea"}
+],
+"ru_fixes": [
+ {"gid": 8621, "old": "увидена", "new": "увидела"},
+ {"gid": 8331, "old": "и вокруг вскочил", "new": "и вдруг вскочил"},
+ {"gid": 8639, "old": "Волоков", "new": "Волохов"}
+],
+"en_fixes": [
+ {"egid": 2420, "old": "serous inquiring", "new": "serious inquiring"},
+ {"egid": 2578, "old": "hardy audible", "new": "hardly audible"}
+],
+"summary": "Alignment of chunk 13 is very reliable: one real realign (E2369 should stop at R8332), the intentional overlaps at E2397/2398, 2436/2437 and 2462/2463 are acceptable. Of 61 DIFF entries, 2 were deleted and 2 edited (the aligner called translated-in-Russian details 'English additions'); 13 differences were added, mostly who-says-what and meaning errors (E2426 speaker, E2530 milk to water, E2555 reversed, E2516, E2478, E2481). Three Russian typos and two English typos reported."
+}

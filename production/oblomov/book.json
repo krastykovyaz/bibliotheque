@@ -1,0 +1,1215 @@
+{
+ "slug": "oblomov",
+ "prefix": "Oblomov",
+ "lang": "en",
+ "title": "Oblomov",
+ "author": "Ivan Goncharov",
+ "author_ru": "Иван Гончаров",
+ "year": 1859,
+ "title_original": "Обломов",
+ "publication_note": "first published in «Отечественные записки» (Notes of the Fatherland), January to April 1859; the chapter «Oblomov’s Dream» had been printed separately in 1849",
+ "source_note": "Russian text from ru.wikisource.org («Обломов», the text of the Peskin public library), checked against the copy on az.lib.ru (the two come from the same base text; the 85 places where they differ are spelling variants such as чорт/черт and slips of the az.lib.ru scan, and 5 obvious scan errors of the Wikisource text were corrected): all four parts, 46 chapters, unabridged; only markup and the editors’ footnotes (Russian renderings of foreign phrases) were left out. Goncharov numbered parts and chapters but gave them no titles, so none are added. The English translation was made with AI (Claude) from this Russian text for this edition, paragraph for paragraph; no published translation was used. It has not been revised by a human translator.",
+ "translated_from": "the Russian original",
+ "text_note": "The English text was translated with AI (Claude) from the Russian for this edition. It is complete, paragraph for paragraph, and has not been revised by a human translator.",
+ "toc_num_mm": 14,
+ "parts": [
+  "1.I",
+  "1.II",
+  "1.III",
+  "1.IV",
+  "1.V",
+  "1.VI",
+  "1.VII",
+  "1.VIII",
+  "1.IX",
+  "1.X",
+  "1.XI",
+  "2.I",
+  "2.II",
+  "2.III",
+  "2.IV",
+  "2.V",
+  "2.VI",
+  "2.VII",
+  "2.VIII",
+  "2.IX",
+  "2.X",
+  "2.XI",
+  "2.XII",
+  "3.I",
+  "3.II",
+  "3.III",
+  "3.IV",
+  "3.V",
+  "3.VI",
+  "3.VII",
+  "3.VIII",
+  "3.IX",
+  "3.X",
+  "3.XI",
+  "3.XII",
+  "4.I",
+  "4.II",
+  "4.III",
+  "4.IV",
+  "4.V",
+  "4.VI",
+  "4.VII",
+  "4.VIII",
+  "4.IX",
+  "4.X",
+  "4.XI"
+ ],
+ "names": {
+  "1.I": "Part One · Chapter I",
+  "1.II": "Part One · Chapter II",
+  "1.III": "Part One · Chapter III",
+  "1.IV": "Part One · Chapter IV",
+  "1.V": "Part One · Chapter V",
+  "1.VI": "Part One · Chapter VI",
+  "1.VII": "Part One · Chapter VII",
+  "1.VIII": "Part One · Chapter VIII",
+  "1.IX": "Part One · Chapter IX",
+  "1.X": "Part One · Chapter X",
+  "1.XI": "Part One · Chapter XI",
+  "2.I": "Part Two · Chapter I",
+  "2.II": "Part Two · Chapter II",
+  "2.III": "Part Two · Chapter III",
+  "2.IV": "Part Two · Chapter IV",
+  "2.V": "Part Two · Chapter V",
+  "2.VI": "Part Two · Chapter VI",
+  "2.VII": "Part Two · Chapter VII",
+  "2.VIII": "Part Two · Chapter VIII",
+  "2.IX": "Part Two · Chapter IX",
+  "2.X": "Part Two · Chapter X",
+  "2.XI": "Part Two · Chapter XI",
+  "2.XII": "Part Two · Chapter XII",
+  "3.I": "Part Three · Chapter I",
+  "3.II": "Part Three · Chapter II",
+  "3.III": "Part Three · Chapter III",
+  "3.IV": "Part Three · Chapter IV",
+  "3.V": "Part Three · Chapter V",
+  "3.VI": "Part Three · Chapter VI",
+  "3.VII": "Part Three · Chapter VII",
+  "3.VIII": "Part Three · Chapter VIII",
+  "3.IX": "Part Three · Chapter IX",
+  "3.X": "Part Three · Chapter X",
+  "3.XI": "Part Three · Chapter XI",
+  "3.XII": "Part Three · Chapter XII",
+  "4.I": "Part Four · Chapter I",
+  "4.II": "Part Four · Chapter II",
+  "4.III": "Part Four · Chapter III",
+  "4.IV": "Part Four · Chapter IV",
+  "4.V": "Part Four · Chapter V",
+  "4.VI": "Part Four · Chapter VI",
+  "4.VII": "Part Four · Chapter VII",
+  "4.VIII": "Part Four · Chapter VIII",
+  "4.IX": "Part Four · Chapter IX",
+  "4.X": "Part Four · Chapter X",
+  "4.XI": "Part Four · Chapter XI"
+ },
+ "art": {
+  "1.I": "s01_oblomov_morning_sofa",
+  "2.I": "s03_verkhlevo_boy",
+  "3.I": "s05_grove_homecoming",
+  "4.I": "s06_vyborg_year_later"
+ },
+ "figures": [
+  {
+   "part": "1.I",
+   "after": 65,
+   "art": "s01_zakhar_and_the_dust",
+   "caption": "Zakhar and the dust",
+   "caption_ru": "Захар и пыль"
+  },
+  {
+   "part": "1.II",
+   "after": 143,
+   "art": "s01_penkin_inkwell",
+   "caption": "Penkin the writer",
+   "caption_ru": "Пенкин, писатель"
+  },
+  {
+   "part": "1.II",
+   "after": 261,
+   "art": "s01_letter_to_the_steward",
+   "caption": "The letter to the steward",
+   "caption_ru": "Письмо старосте"
+  },
+  {
+   "part": "1.IV",
+   "after": 61,
+   "art": "s01_tarantiev_commands",
+   "caption": "Tarantiev gives orders",
+   "caption_ru": "Тарантьев командует"
+  },
+  {
+   "part": "1.V",
+   "after": 1,
+   "art": "s02_study_dust",
+   "caption": "Twelve years in Petersburg",
+   "caption_ru": "Двенадцатый год в Петербурге"
+  },
+  {
+   "part": "1.VII",
+   "after": 1,
+   "art": "s02_zakhar_anteroom",
+   "caption": "Zakhar in the anteroom",
+   "caption_ru": "Захар в передней"
+  },
+  {
+   "part": "1.VIII",
+   "after": 108,
+   "art": "s02_accounts",
+   "caption": "The butcher's bill",
+   "caption_ru": "Счёт мяснику"
+  },
+  {
+   "part": "1.X",
+   "after": 1,
+   "art": "s02_gate_gossip",
+   "caption": "Gossip at the gate",
+   "caption_ru": "Беседа у ворот"
+  },
+  {
+   "part": "2.I",
+   "after": 71,
+   "art": "s03_ride_out",
+   "caption": "Andrei rides out of Verkhlevo",
+   "caption_ru": "Андрей уезжает из Верхлёва"
+  },
+  {
+   "part": "2.III",
+   "after": 62,
+   "art": "s03_dust_and_stolz",
+   "caption": "Stolz in the dusty study",
+   "caption_ru": "Штольц в пыльном кабинете"
+  },
+  {
+   "part": "2.V",
+   "after": 36,
+   "art": "s03_dacha_bouquet",
+   "caption": "A bouquet at the window",
+   "caption_ru": "Букет у окна"
+  },
+  {
+   "part": "2.V",
+   "after": 233,
+   "art": "s03_olga_sings",
+   "caption": "Olga sings for him",
+   "caption_ru": "Ольга поёт для него"
+  },
+  {
+   "part": "2.VI",
+   "after": 72,
+   "art": "s04_lilies_alley",
+   "caption": "Lilac and lilies of the valley",
+   "caption_ru": "Сирень и ландыши"
+  },
+  {
+   "part": "2.VII",
+   "after": 67,
+   "art": "s04_mirror_dacha",
+   "caption": "Oblomov before the mirror",
+   "caption_ru": "Обломов перед зеркалом"
+  },
+  {
+   "part": "2.VIII",
+   "after": 219,
+   "art": "s04_lilac_branch",
+   "caption": "The sprig of lilac",
+   "caption_ru": "Ветка сирени"
+  },
+  {
+   "part": "2.IX",
+   "after": 115,
+   "art": "s04_hill_bench",
+   "caption": "Sunset on the hill",
+   "caption_ru": "Закат на горе"
+  },
+  {
+   "part": "2.X",
+   "after": 204,
+   "art": "s04_never_alley",
+   "caption": "Never!",
+   "caption_ru": "Никогда!"
+  },
+  {
+   "part": "2.XII",
+   "after": 1,
+   "art": "s04_hill_chase",
+   "caption": "She runs up the hill",
+   "caption_ru": "Она бежит на гору"
+  },
+  {
+   "part": "3.II",
+   "after": 40,
+   "art": "s05_vyborg_yard_hens",
+   "caption": "The yard on the Vyborg side",
+   "caption_ru": "Двор на Выборгской стороне"
+  },
+  {
+   "part": "3.III",
+   "after": 30,
+   "art": "s05_coffee_and_pretzels",
+   "caption": "Coffee and pretzels",
+   "caption_ru": "Кофе и крендели"
+  },
+  {
+   "part": "3.IV",
+   "after": 88,
+   "art": "s05_opera_stalls",
+   "caption": "Oblomov at the opera",
+   "caption_ru": "Обломов в опере"
+  },
+  {
+   "part": "3.V",
+   "after": 17,
+   "art": "s05_summer_garden_veil",
+   "caption": "Olga in the Summer Garden",
+   "caption_ru": "Ольга в Летнем саду"
+  },
+  {
+   "part": "3.VII",
+   "after": 107,
+   "art": "s05_winter_gate",
+   "caption": "Olga at the gate",
+   "caption_ru": "Ольга у калитки"
+  },
+  {
+   "part": "3.VIII",
+   "after": 1,
+   "art": "s06_glove_on_desk",
+   "caption": "The little glove",
+   "caption_ru": "Маленькая перчатка"
+  },
+  {
+   "part": "3.XI",
+   "after": 42,
+   "art": "s06_parting",
+   "caption": "The parting",
+   "caption_ru": "Разрыв"
+  },
+  {
+   "part": "4.I",
+   "after": 93,
+   "art": "s06_cinnamon",
+   "caption": "Pounding the cinnamon",
+   "caption_ru": "Корица в ступке"
+  },
+  {
+   "part": "4.II",
+   "after": 63,
+   "art": "s06_stolz_looks_round",
+   "caption": "Stolz in the dusty room",
+   "caption_ru": "Штольц в пыльной комнате"
+  },
+  {
+   "part": "4.IV",
+   "after": 50,
+   "art": "s06_switzerland",
+   "caption": "Spring in Switzerland",
+   "caption_ru": "Весна в Швейцарии"
+  },
+  {
+   "part": "4.IV",
+   "after": 130,
+   "art": "s06_window_talk",
+   "caption": "The talk by the window",
+   "caption_ru": "Разговор у окна"
+  },
+  {
+   "part": "4.V",
+   "after": 1,
+   "art": "s07_shabby_study",
+   "caption": "The faded study",
+   "caption_ru": "Поблёкший кабинет"
+  },
+  {
+   "part": "4.VI",
+   "after": 71,
+   "art": "s07_stolz_dinner",
+   "caption": "Stolz watches him eat",
+   "caption_ru": "Штольц смотрит, как он ест"
+  },
+  {
+   "part": "4.VIII",
+   "after": 83,
+   "art": "s07_alley_dusk",
+   "caption": "The alley at dusk",
+   "caption_ru": "Аллея в сумерках"
+  },
+  {
+   "part": "4.IX",
+   "after": 1,
+   "art": "s07_vyborg_yard",
+   "caption": "The quiet Vyborg yard",
+   "caption_ru": "Тихий двор Выборгской стороны"
+  },
+  {
+   "part": "4.XI",
+   "after": 1,
+   "art": "s07_beggar_zakhar",
+   "caption": "Old Zakhar on the road",
+   "caption_ru": "Старый Захар на дороге"
+  },
+  {
+   "part": "1.IX",
+   "after": 1,
+   "art": "s08_dream_corner",
+   "caption": "The blessed corner",
+   "caption_ru": "Благословенный уголок"
+  },
+  {
+   "part": "1.IX",
+   "after": 137,
+   "art": "s08_house_asleep",
+   "caption": "The whole house asleep after dinner",
+   "caption_ru": "Весь дом спит после обеда"
+  },
+  {
+   "part": "1.IX",
+   "after": 240,
+   "art": "s08_gallery_collapse",
+   "caption": "The hanging gallery falls",
+   "caption_ru": "Падает висячая галерея"
+  },
+  {
+   "part": "1.IX",
+   "after": 312,
+   "art": "s08_laughter",
+   "caption": "Laughter at Luka Savich",
+   "caption_ru": "Хохот над Лукой Савичем"
+  },
+  {
+   "part": "1.IX",
+   "after": 368,
+   "art": "s08_letter_arrives",
+   "caption": "The letter arrives",
+   "caption_ru": "Приходит письмо"
+  },
+  {
+   "part": "1.IX",
+   "after": 458,
+   "art": "s08_snowballs",
+   "caption": "Ilyusha and the snowballs",
+   "caption_ru": "Илюша и снежки"
+  }
+ ],
+ "art_alt": {
+  "s01_oblomov_morning_sofa": "Oblomov lies on his sofa in the dusty study in his faded wine-red dressing-gown, a pipe and soft slippers beside him, cobwebs on the walls.",
+  "s01_zakhar_and_the_dust": "Oblomov sits up on the sofa and points at the cobwebs while old Zakhar, the valet, looks away with a sullen face.",
+  "s01_penkin_inkwell": "The thin writer Penkin stands in the study talking about his article while Oblomov listens; a dry inkwell and dusty book stand on the table.",
+  "s01_letter_to_the_steward": "Alexeyev sits at the table with a pen and a sheet of paper, while Oblomov stands in his gown and dictates a letter to the steward.",
+  "s01_tarantiev_commands": "Huge, loud Tarantiev stands in the middle of the room ordering Oblomov to move house, while Oblomov shrinks on the sofa and Alexeyev waits by the door.",
+  "s02_study_dust": "Oblomov in his faded gown sits on the sofa in a dusty study with cobwebs, a round table with plates and a clock on the wall.",
+  "s02_zakhar_anteroom": "Old Zakhar in a worn grey coat sits on the stove couch in the anteroom; the door of his master's study stands ajar with a bell above.",
+  "s02_accounts": "Oblomov throws up his hands on the sofa while sulky Zakhar thrusts greasy account books and an abacus at him.",
+  "s02_gate_gossip": "Zakhar with a bundle of clothes talks at the gate of the big house with a coachman, the doorkeeper, a maid and a boy.",
+  "s03_verkhlevo_boy": "In the garden at Verkhlevo the German steward smokes a pipe and the mother knits while villagers bring home muddy young Andrei.",
+  "s03_ride_out": "Young Andrei, on a horse with saddle bags, rides out of the village gate while his parents and neighbours watch him go.",
+  "s03_dust_and_stolz": "In the dusty study Stolz in his travelling coat stands by the table while Oblomov lies on the sofa and Zakhar spreads his hands.",
+  "s03_dacha_bouquet": "At a dacha window Oblomov holds a bouquet and watches the sandy path where Olga walks with a parasol, under tall firs.",
+  "s03_olga_sings": "By candlelight Olga sings at the piano while Oblomov stands moved beside her, tears in his eyes.",
+  "s04_lilies_alley": "Olga smells a sprig of lilac in a sunny park alley while Oblomov bends to pick lilies of the valley for her.",
+  "s04_mirror_dacha": "In the sunny dacha room Oblomov studies himself in a gilt mirror, a glass of lilac on the table by the window.",
+  "s04_lilac_branch": "Olga gives Oblomov a lilac branch on a birch-grove path, her parasol on her arm and a work basket at her feet.",
+  "s04_hill_bench": "At sunset on a hillside bench Olga stands and Oblomov sits, with fir trees and a misty valley below.",
+  "s04_never_alley": "Olga holds her parasol out between them and says never; Oblomov shrinks back among the faded lilac bushes under a grey sky.",
+  "s04_hill_chase": "Olga runs lightly up a green hill toward a fir wood and laughs while Oblomov toils after her in the bright sun.",
+  "s05_grove_homecoming": "Oblomov, glowing with happiness, walks home through a sunlit birch grove; burly Tarantiev waits for him at the dacha gate.",
+  "s05_vyborg_yard_hens": "A tiny yard on the Vyborg side: hens scatter, a black dog strains on its chain, and Agafya Matveevna stands at the porch.",
+  "s05_coffee_and_pretzels": "Autumn morning in the new rooms: Zakhar carries the coffee tray to Oblomov while Anisya peeks from the kitchen door.",
+  "s05_opera_stalls": "At the opera Oblomov stands hemmed in at the back of the stalls, while Olga sits in a bright box with her aunt.",
+  "s05_summer_garden_veil": "In the bare Summer Garden in late autumn a veiled woman walks toward Oblomov, who stops in disbelief.",
+  "s05_winter_gate": "In winter Olga arrives alone at the gate of the snowy yard, the chained dog barking, and Oblomov catches her by the porch.",
+  "s06_glove_on_desk": "In Oblomov's study Zakhar holds up a small lady's glove found on the desk, and Oblomov in his gown snatches at it.",
+  "s06_parting": "Pale Olga stands at the door of her bedroom facing Oblomov, who lowers his head; grey rain on the window behind them.",
+  "s06_vyborg_year_later": "A year later in the quiet yard of the widow's wooden house on the Vyborg side: a dog by its kennel, hens, vegetable beds, a birch turning yellow.",
+  "s06_cinnamon": "In the sunny kitchen Agafya Matveevna pounds cinnamon in a mortar while Oblomov, standing close behind her, takes her by the elbows.",
+  "s06_stolz_looks_round": "Stolz stands in the dusty shabby room, cobwebs in the corners, and looks round at Oblomov sunk in the old sofa.",
+  "s06_switzerland": "In spring in Switzerland, Stolz and Olga walk along a path above a blue lake with snowy mountains and a small boat.",
+  "s06_window_talk": "At dusk by the window Stolz draws his chair close to Olga, who sits with her head bowed, to say what he has long wanted to say.",
+  "s07_shabby_study": "The study a year and a half later: Oblomov slumped on the sofa in a patched gown, Zakhar with a patch on his elbow, cobwebs and faded curtains.",
+  "s07_stolz_dinner": "At the dinner table Stolz puts down his fork and watches Oblomov eat with appetite while Zakhar waits by the door.",
+  "s07_alley_dusk": "At dusk Stolz and Olga walk silently along a garden alley by the sea, their quiet life uneasy.",
+  "s07_vyborg_yard": "The quiet yard of Agafya's house on the Vyborg side: hens, a cow, a dog on its chain, a wooden fence and a sunny sky.",
+  "s07_beggar_zakhar": "Outside a church on the Vyborg side Stolz and a friend meet the old beggar Zakhar, who has taken off his cap.",
+  "s08_dream_corner": "A gentle country of low hills, a bright little river, a birch grove, a hamlet and a church under a golden morning sky",
+  "s08_house_asleep": "The whole household asleep after dinner under a tree, on the grass, in the hayloft; children digging in the sand",
+  "s08_gallery_collapse": "The hanging gallery fallen in a cloud of dust, the hen with her chicks, the household running",
+  "s08_laughter": "The whole company roaring with laughter at Luka Savich and his sledge",
+  "s08_letter_arrives": "A peasant pulling a crumpled letter from his coat while everyone stretches out their noses",
+  "s08_snowballs": "Ilyusha running capless through the snow to the village boys"
+ },
+ "focus": {
+  "s01_oblomov_morning_sofa": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.62
+   ],
+   [
+    0.82,
+    0.62
+   ]
+  ],
+  "s01_zakhar_and_the_dust": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.6
+   ]
+  ],
+  "s01_penkin_inkwell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.7,
+    0.5
+   ],
+   [
+    0.3,
+    0.6
+   ]
+  ],
+  "s01_letter_to_the_steward": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.62
+   ],
+   [
+    0.68,
+    0.6
+   ]
+  ],
+  "s01_tarantiev_commands": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "s02_study_dust": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.69,
+    0.55
+   ],
+   [
+    0.35,
+    0.68
+   ]
+  ],
+  "s02_zakhar_anteroom": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.27,
+    0.62
+   ],
+   [
+    0.85,
+    0.5
+   ]
+  ],
+  "s02_accounts": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.52,
+    0.72
+   ]
+  ],
+  "s02_gate_gossip": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "s03_verkhlevo_boy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.22,
+    0.75
+   ],
+   [
+    0.55,
+    0.88
+   ]
+  ],
+  "s03_ride_out": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.6,
+    0.62
+   ],
+   [
+    0.18,
+    0.9
+   ]
+  ],
+  "s03_dust_and_stolz": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.24,
+    0.75
+   ],
+   [
+    0.8,
+    0.8
+   ]
+  ],
+  "s03_dacha_bouquet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.6,
+    0.8
+   ]
+  ],
+  "s03_olga_sings": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.42,
+    0.65
+   ],
+   [
+    0.26,
+    0.6
+   ]
+  ],
+  "s04_lilies_alley": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.38,
+    0.5
+   ],
+   [
+    0.62,
+    0.7
+   ]
+  ],
+  "s04_mirror_dacha": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.75,
+    0.4
+   ],
+   [
+    0.2,
+    0.7
+   ]
+  ],
+  "s04_lilac_branch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "s04_hill_bench": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.55,
+    0.9
+   ],
+   [
+    0.55,
+    0.35
+   ]
+  ],
+  "s04_never_alley": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.33,
+    0.65
+   ]
+  ],
+  "s04_hill_chase": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.63,
+    0.5
+   ],
+   [
+    0.33,
+    0.85
+   ]
+  ],
+  "s05_grove_homecoming": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.44,
+    0.68
+   ],
+   [
+    0.74,
+    0.74
+   ]
+  ],
+  "s05_vyborg_yard_hens": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.85,
+    0.8
+   ]
+  ],
+  "s05_coffee_and_pretzels": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.8
+   ],
+   [
+    0.75,
+    0.85
+   ]
+  ],
+  "s05_opera_stalls": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.65,
+    0.5
+   ],
+   [
+    0.2,
+    0.9
+   ]
+  ],
+  "s05_summer_garden_veil": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.56,
+    0.7
+   ],
+   [
+    0.29,
+    0.95
+   ]
+  ],
+  "s05_winter_gate": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.6,
+    0.85
+   ],
+   [
+    0.8,
+    0.5
+   ]
+  ],
+  "s06_glove_on_desk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.48,
+    0.5
+   ],
+   [
+    0.64,
+    0.58
+   ]
+  ],
+  "s06_parting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.46,
+    0.6
+   ],
+   [
+    0.65,
+    0.62
+   ]
+  ],
+  "s06_vyborg_year_later": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.6
+   ],
+   [
+    0.72,
+    0.85
+   ]
+  ],
+  "s06_cinnamon": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.7,
+    0.4
+   ]
+  ],
+  "s06_stolz_looks_round": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.58,
+    0.62
+   ]
+  ],
+  "s06_switzerland": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.52,
+    0.88
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "s06_window_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.6,
+    0.7
+   ]
+  ],
+  "s07_shabby_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "s07_stolz_dinner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.37,
+    0.6
+   ],
+   [
+    0.66,
+    0.6
+   ]
+  ],
+  "s07_alley_dusk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.62,
+    0.7
+   ],
+   [
+    0.78,
+    0.5
+   ]
+  ],
+  "s07_vyborg_yard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.4,
+    0.78
+   ],
+   [
+    0.72,
+    0.82
+   ]
+  ],
+  "s07_beggar_zakhar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.34,
+    0.6
+   ]
+  ],
+  "s08_dream_corner": [
+   [
+    0.55,
+    0.62
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.82,
+    0.55
+   ]
+  ],
+  "s08_house_asleep": [
+   [
+    0.2,
+    0.9
+   ],
+   [
+    0.65,
+    0.9
+   ],
+   [
+    0.9,
+    0.8
+   ]
+  ],
+  "s08_gallery_collapse": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.9,
+    0.93
+   ],
+   [
+    0.15,
+    0.75
+   ]
+  ],
+  "s08_laughter": [
+   [
+    0.55,
+    0.78
+   ],
+   [
+    0.3,
+    0.8
+   ],
+   [
+    0.78,
+    0.8
+   ]
+  ],
+  "s08_letter_arrives": [
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.4,
+    0.82
+   ],
+   [
+    0.8,
+    0.88
+   ]
+  ],
+  "s08_snowballs": [
+   [
+    0.32,
+    0.88
+   ],
+   [
+    0.8,
+    0.85
+   ],
+   [
+    0.1,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "s03_olga_sings": "flicker",
+  "s04_lilac_branch": "leaves",
+  "s05_summer_garden_veil": "leaves",
+  "s05_winter_gate": "snow",
+  "s06_parting": "rain",
+  "s06_vyborg_year_later": "leaves",
+  "s08_laughter": "flicker",
+  "s08_snowballs": "snow"
+ },
+ "glossary": [
+  [
+   "Names and patronymics",
+   "Russians address one another by first name and patronymic (Ilya Ilyich, Andrei Ivanych, Olga Sergeyevna) and use diminutives among intimates (Ilyusha, Olenka, Andryusha)."
+  ],
+  [
+   "Oblomovism (“oblomovshchina”)",
+   "the word coined for Oblomov’s inertia, the drowsy dependence on others that grew in him in the half-dead country life of Oblomovka; Stolz and Olga both name it, and the novel gave the language the noun."
+  ],
+  [
+   "barin",
+   "“master”, the polite word for a landowner and gentleman, which Zakhar uses of Oblomov; the serfs call a landowner’s family “barin” and “barynya”."
+  ],
+  [
+   "The Vyborg Side",
+   "an outlying district across the Neva, with wooden houses, vegetable gardens and kitchens; Oblomov finally settles at Agafya Pshenitsyna’s house there."
+  ],
+  [
+   "Zakhar and the serf household",
+   "Zakhar was born a serf of the Oblomov family and came with Ilya to Petersburg; the household of an old landowner kept such valets, cooks and coachmen as a matter of course."
+  ],
+  [
+   "Ranks and titles",
+   "Oblomov is a “collegiate secretary”, a modest civil-service rank of the Table of Ranks; “general” and “councillor” in the novel mean civil ranks, not military. A landowner’s wealth was counted in “souls” (serfs) and in roubles of the yearly rent (obrok)."
+  ],
+  [
+   "rouble, kopeck, verst, sazhen",
+   "the rouble (100 kopecks) was the Russian money; a verst is about 1.07 km (two thirds of an English mile); a sazhen is seven feet."
+  ],
+  [
+   "dacha",
+   "a country house taken for the summer; Olga and her aunt spend the summer at one in the pine and birch woods outside Petersburg, where Oblomov visits them."
+  ],
+  [
+   "“Casta diva”",
+   "the aria from Bellini’s opera Norma that Olga sings to Oblomov; its first words (“chaste goddess”) stay in Italian in the Russian."
+  ],
+  [
+   "floating bridges of the Neva",
+   "in the 1850s the bridges over the Neva were pontoon bridges, taken up for the autumn ice and replaced in winter; when the bridges are down or not yet laid, Oblomov cannot cross to Olga, which is one of his excuses."
+  ],
+  [
+   "kvass",
+   "a mildly fermented bread drink, the everyday soft drink of Russia."
+  ]
+ ],
+ "thumb_art": "s01_oblomov_morning_sofa",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVEL<br>IN FOUR PARTS",
+ "cover_bg": [
+  "#2a1e24",
+  "#1a1216"
+ ],
+ "summary": "Ilya Ilyich Oblomov, a gentle, good-hearted landowner, cannot get up from his sofa in Petersburg. His friend Stolz drags him into society and into love with Olga, and still the day-to-day tasks, the dust and the debts win. Goncharov’s novel of inertia, friendship and love gave the Russian language the word “Oblomovshchina”.",
+ "site_description": "Ilya Ilyich Oblomov lies in bed one morning in a flat in Gorokhovaya Street, and he is lying there still, a little over thirty, kind, dreamy and quite unable to start the day, answer his steward’s letter or move house, while his old valet Zakhar grumbles, the visitors come and go, and the dream of Oblomovka, the sleepy country estate of his childhood, comes back to him. His boyhood friend, the energetic half-German Stolz, tries to wake him; Olga Ilyinskaya, young and clear-eyed, nearly does. In the end the quiet house on the Vyborg Side and the plump, loving Agafya Pshenitsyna win him back. Goncharov wrote the novel over ten years (1847–1858) and it appeared in 1859; “Oblomovshchina” became the Russian word for his condition. Complete in four parts and 46 chapters without cuts, in an AI translation made from the Russian for this edition, with illustrations.",
+ "tags": [
+  "Goncharov",
+  "Ivan Goncharov",
+  "Oblomov",
+  "Oblomovshchina",
+  "Stolz",
+  "Olga Ilyinskaya",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "Saint Petersburg",
+  "public domain",
+  "English translation"
+ ],
+ "hashtags": "#Goncharov #Oblomov #classicliterature #russianliterature #publicdomain #novel",
+ "ru": {
+  "title": "Обломов",
+  "author": "Иван Гончаров",
+  "names": {
+   "1.I": "Часть первая · Глава I",
+   "1.II": "Часть первая · Глава II",
+   "1.III": "Часть первая · Глава III",
+   "1.IV": "Часть первая · Глава IV",
+   "1.V": "Часть первая · Глава V",
+   "1.VI": "Часть первая · Глава VI",
+   "1.VII": "Часть первая · Глава VII",
+   "1.VIII": "Часть первая · Глава VIII",
+   "1.IX": "Часть первая · Глава IX",
+   "1.X": "Часть первая · Глава X",
+   "1.XI": "Часть первая · Глава XI",
+   "2.I": "Часть вторая · Глава I",
+   "2.II": "Часть вторая · Глава II",
+   "2.III": "Часть вторая · Глава III",
+   "2.IV": "Часть вторая · Глава IV",
+   "2.V": "Часть вторая · Глава V",
+   "2.VI": "Часть вторая · Глава VI",
+   "2.VII": "Часть вторая · Глава VII",
+   "2.VIII": "Часть вторая · Глава VIII",
+   "2.IX": "Часть вторая · Глава IX",
+   "2.X": "Часть вторая · Глава X",
+   "2.XI": "Часть вторая · Глава XI",
+   "2.XII": "Часть вторая · Глава XII",
+   "3.I": "Часть третья · Глава I",
+   "3.II": "Часть третья · Глава II",
+   "3.III": "Часть третья · Глава III",
+   "3.IV": "Часть третья · Глава IV",
+   "3.V": "Часть третья · Глава V",
+   "3.VI": "Часть третья · Глава VI",
+   "3.VII": "Часть третья · Глава VII",
+   "3.VIII": "Часть третья · Глава VIII",
+   "3.IX": "Часть третья · Глава IX",
+   "3.X": "Часть третья · Глава X",
+   "3.XI": "Часть третья · Глава XI",
+   "3.XII": "Часть третья · Глава XII",
+   "4.I": "Часть четвёртая · Глава I",
+   "4.II": "Часть четвёртая · Глава II",
+   "4.III": "Часть четвёртая · Глава III",
+   "4.IV": "Часть четвёртая · Глава IV",
+   "4.V": "Часть четвёртая · Глава V",
+   "4.VI": "Часть четвёртая · Глава VI",
+   "4.VII": "Часть четвёртая · Глава VII",
+   "4.VIII": "Часть четвёртая · Глава VIII",
+   "4.IX": "Часть четвёртая · Глава IX",
+   "4.X": "Часть четвёртая · Глава X",
+   "4.XI": "Часть четвёртая · Глава XI"
+  },
+  "note": "Роман в четырёх частях, 1859. Полный русский текст для чтения с английским переводом, сделанным с помощью ИИ, и оригинальными иллюстрациями.",
+  "source_note": "Текст с ru.wikisource.org («Обломов», по тексту Публичной электронной библиотеки Е. Пескина), сверен с копией на az.lib.ru (обе восходят к одному тексту; расхождения в 85 местах — орфографические варианты вроде чорт/черт и ошибки сканирования az.lib.ru; исправлены 5 явных ошибок текста Википедии): четыре части, 46 глав, без сокращений; убраны только разметка и примечания издателей (переводы иностранных фраз). Автор нумеровал части и главы, но названий им не давал, поэтому названий здесь нет. Английский перевод сделан для этого издания с помощью ИИ (Claude) с этого русского текста, абзац за абзацем; опубликованные переводы не использовались. Человеком-переводчиком он не редактировался.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации к «Сну Обломова» взяты из издания «Сон Обломова» этой же библиотеки, остальные сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "«В Гороховой улице, в одном из больших домов, народонаселения которого стало бы на целый уездный город, лежал утром в постели, на своей квартире, Илья Ильич Обломов». Ему немного за тридцать, он добр, мечтателен и никак не может начать день, ответить на письмо старосты или переехать на другую квартиру; ворчит старый слуга Захар, приходят и уходят гости, а во сне возвращается Обломовка, сонная деревня его детства. Друг детства, деятельный Штольц, пытается разбудить его; Ольга Ильинская, молодая и ясная, почти будит. В конце концов тихий дом на Выборгской стороне и добрая, хлопотливая Агафья Пшеницына возвращают его покою. Роман писался десять лет (1847–1858) и вышел в 1859 году; «обломовщина» стала русским словом для его состояния. Полностью, четыре части, 46 глав; полный английский перевод, сделанный с помощью ИИ, рядом с русским текстом.",
+  "thumb_sub": "РОМАН<br>В ЧЕТЫРЁХ ЧАСТЯХ",
+  "hashtags": "#Гончаров #Обломов #русскаяклассика #общественноедостояние #роман",
+  "tags": [
+   "Гончаров",
+   "Иван Гончаров",
+   "Обломов",
+   "обломовщина",
+   "Штольц",
+   "Ольга Ильинская",
+   "русская классика",
+   "роман",
+   "читать онлайн",
+   "Петербург"
+  ]
+ }
+}

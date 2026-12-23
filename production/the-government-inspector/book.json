@@ -1,0 +1,1662 @@
+{
+ "slug": "the-government-inspector",
+ "prefix": "The_Government_Inspector",
+ "lang": "en",
+ "title": "The Government Inspector",
+ "author": "Nikolai Gogol",
+ "author_ru": "Николай Гоголь",
+ "year": 1836,
+ "title_original": "Ревизор",
+ "publication_note": "a comedy in five acts, first performed in St Petersburg in 1836; the final text of 1842, with the epigraph, the remarks for the actors and the silent scene",
+ "source_note": "Russian text from ru.wikisource.org («Ревизор (Гоголь)»: the cast page and Acts I-V; the text of the Academy of Sciences edition of Gogol’s Complete Works, vol. 4, Moscow-Leningrad 1951, the final text of 1842), compared word for word with az.lib.ru (the 1967 seven-volume edition): the two differ only in editorial spelling and a few words, and no scanning errors were found. The groups bracketed in the cast list (the two Pyotr Ivanoviches; Lyulyukov, Rastakovsky, Korobkin; the policemen) are set as one line each. The English translation was made for this edition, speech for speech; the scenes are the author’s «явления», and the Roman numeral of each act is the part number.",
+ "translated_from": "the Russian original",
+ "text_note": "A play: the cast list, the speakers’ names and the stage directions are printed as in a script. In the audiobook every speaker has a voice of their own; the narrator reads only the settings and the stage directions.",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V"
+ ],
+ "names": {
+  "I": "The News",
+  "II": "The Inn",
+  "III": "The Mayor’s House",
+  "IV": "The Bribes",
+  "V": "The Letter"
+ },
+ "art": {
+  "I": "01_officials",
+  "II": "12_inn_osip",
+  "III": "21_women_window",
+  "IV": "31_officials_tiptoe",
+  "V": "44_mayor_dreams"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 54,
+   "art": "04_court_geese",
+   "caption": "The Judge’s geese",
+   "caption_ru": "Гуси судьи"
+  },
+  {
+   "part": "I",
+   "after": 95,
+   "art": "07_twins_burst",
+   "caption": "Bobchinsky and Dobchinsky",
+   "caption_ru": "Бобчинский и Добчинский"
+  },
+  {
+   "part": "I",
+   "after": 118,
+   "art": "08_inspector_inn",
+   "caption": "“An inspector!”",
+   "caption_ru": "«Ревизор!»"
+  },
+  {
+   "part": "I",
+   "after": 153,
+   "art": "10_hat_box",
+   "caption": "A hat, or a box?",
+   "caption_ru": "Шляпа или коробка?"
+  },
+  {
+   "part": "I",
+   "after": 168,
+   "art": "11_women_burst",
+   "caption": "Anna Andreyevna and Marya Antonovna",
+   "caption_ru": "Анна Андреевна и Марья Антоновна"
+  },
+  {
+   "part": "II",
+   "after": 2,
+   "art": "13_khlestakov_osip",
+   "caption": "Khlestakov and Osip",
+   "caption_ru": "Хлестаков и Осип"
+  },
+  {
+   "part": "II",
+   "after": 45,
+   "art": "15_dinner_soup",
+   "caption": "A very small dinner",
+   "caption_ru": "Очень скромный обед"
+  },
+  {
+   "part": "II",
+   "after": 83,
+   "art": "17_mayor_meets",
+   "caption": "The Mayor meets Khlestakov",
+   "caption_ru": "Городничий и Хлестаков"
+  },
+  {
+   "part": "III",
+   "after": 11,
+   "art": "22_dobchinsky_note",
+   "caption": "The note",
+   "caption_ru": "Записка"
+  },
+  {
+   "part": "III",
+   "after": 68,
+   "art": "24_inspection_tour",
+   "caption": "After the tour of the town",
+   "caption_ru": "После осмотра города"
+  },
+  {
+   "part": "III",
+   "after": 125,
+   "art": "27_watermelon",
+   "caption": "The seven-hundred-rouble watermelon",
+   "caption_ru": "Арбуз в семьсот рублей"
+  },
+  {
+   "part": "III",
+   "after": 184,
+   "art": "30b_eyes_money",
+   "caption": "What eyes does your master like?",
+   "caption_ru": "Какие глаза любит ваш барин?"
+  },
+  {
+   "part": "IV",
+   "after": 23,
+   "art": "32_judge_bribe",
+   "caption": "The Judge’s loan",
+   "caption_ru": "Заём судьи"
+  },
+  {
+   "part": "IV",
+   "after": 92,
+   "art": "35_zemlyanika_bribe",
+   "caption": "The Trustee’s loan",
+   "caption_ru": "Заём попечителя"
+  },
+  {
+   "part": "IV",
+   "after": 178,
+   "art": "38_merchants_gifts",
+   "caption": "The merchants’ gifts",
+   "caption_ru": "Подношения купцов"
+  },
+  {
+   "part": "IV",
+   "after": 232,
+   "art": "40_marya_khlestakov",
+   "caption": "Khlestakov and Marya Antonovna",
+   "caption_ru": "Хлестаков и Марья Антоновна"
+  },
+  {
+   "part": "IV",
+   "after": 296,
+   "art": "42_proposal",
+   "caption": "“Bless us!”",
+   "caption_ru": "«Благословите!»"
+  },
+  {
+   "part": "IV",
+   "after": 320,
+   "art": "43_departure",
+   "caption": "The departure",
+   "caption_ru": "Отъезд"
+  },
+  {
+   "part": "V",
+   "after": 18,
+   "art": "45_merchants_cringe",
+   "caption": "The merchants, now",
+   "caption_ru": "Купцы теперь"
+  },
+  {
+   "part": "V",
+   "after": 53,
+   "art": "47_congratulations",
+   "caption": "Congratulations",
+   "caption_ru": "Поздравления"
+  },
+  {
+   "part": "V",
+   "after": 125,
+   "art": "49_letter_reading",
+   "caption": "The letter",
+   "caption_ru": "Письмо"
+  },
+  {
+   "part": "V",
+   "after": 171,
+   "art": "50_mayor_rage",
+   "caption": "“What are you laughing at?”",
+   "caption_ru": "«Чему смеетесь?»"
+  },
+  {
+   "part": "V",
+   "after": 187,
+   "art": "52_silent_scene",
+   "caption": "The silent scene",
+   "caption_ru": "Немая сцена"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 2,
+   "art": "00_mirror"
+  },
+  {
+   "id": 25,
+   "art": "00b_actors"
+  },
+  {
+   "id": 37,
+   "art": "01_officials"
+  },
+  {
+   "id": 48,
+   "art": "02_letter"
+  },
+  {
+   "id": 64,
+   "art": "03_hospital_caps"
+  },
+  {
+   "id": 69,
+   "art": "04_court_geese"
+  },
+  {
+   "id": 72,
+   "art": "04b_assessor"
+  },
+  {
+   "id": 84,
+   "art": "05_teachers"
+  },
+  {
+   "id": 89,
+   "art": "06_postmaster_news"
+  },
+  {
+   "id": 116,
+   "art": "07_twins_burst"
+  },
+  {
+   "id": 147,
+   "art": "08_inspector_inn"
+  },
+  {
+   "id": 177,
+   "art": "09_mayor_constable"
+  },
+  {
+   "id": 192,
+   "art": "10_hat_box"
+  },
+  {
+   "id": 215,
+   "art": "11_women_burst"
+  },
+  {
+   "id": 233,
+   "art": "12_inn_osip"
+  },
+  {
+   "id": 246,
+   "art": "13_khlestakov_osip"
+  },
+  {
+   "id": 277,
+   "art": "14_inn_servant"
+  },
+  {
+   "id": 308,
+   "art": "15_dinner_soup"
+  },
+  {
+   "id": 361,
+   "art": "16_khlestakov_afraid"
+  },
+  {
+   "id": 371,
+   "art": "17_mayor_meets"
+  },
+  {
+   "id": 403,
+   "art": "18_mayor_money"
+  },
+  {
+   "id": 434,
+   "art": "18b_mayor_pleads"
+  },
+  {
+   "id": 466,
+   "art": "19_bill"
+  },
+  {
+   "id": 480,
+   "art": "20_door_falls"
+  },
+  {
+   "id": 515,
+   "art": "21_women_window"
+  },
+  {
+   "id": 536,
+   "art": "22_dobchinsky_note"
+  },
+  {
+   "id": 574,
+   "art": "23_mishka_sweeps"
+  },
+  {
+   "id": 609,
+   "art": "24_inspection_tour"
+  },
+  {
+   "id": 637,
+   "art": "25_ladies_meet"
+  },
+  {
+   "id": 667,
+   "art": "26_khlestakov_boasts"
+  },
+  {
+   "id": 683,
+   "art": "27_watermelon"
+  },
+  {
+   "id": 701,
+   "art": "28_twins_admire"
+  },
+  {
+   "id": 724,
+   "art": "29_mayor_doubts"
+  },
+  {
+   "id": 742,
+   "art": "30_osip_asked"
+  },
+  {
+   "id": 774,
+   "art": "30b_eyes_money"
+  },
+  {
+   "id": 814,
+   "art": "31_officials_tiptoe"
+  },
+  {
+   "id": 841,
+   "art": "32_judge_bribe"
+  },
+  {
+   "id": 887,
+   "art": "33_postmaster_bribe"
+  },
+  {
+   "id": 916,
+   "art": "34_khlopov_cigar"
+  },
+  {
+   "id": 955,
+   "art": "35_zemlyanika_bribe"
+  },
+  {
+   "id": 989,
+   "art": "36_twins_request"
+  },
+  {
+   "id": 1033,
+   "art": "37_khlestakov_writes"
+  },
+  {
+   "id": 1064,
+   "art": "37b_noise_door"
+  },
+  {
+   "id": 1080,
+   "art": "38_merchants_gifts"
+  },
+  {
+   "id": 1115,
+   "art": "39_women_petition"
+  },
+  {
+   "id": 1152,
+   "art": "40_marya_khlestakov"
+  },
+  {
+   "id": 1210,
+   "art": "41_anna_catches"
+  },
+  {
+   "id": 1248,
+   "art": "42_proposal"
+  },
+  {
+   "id": 1278,
+   "art": "43_departure"
+  },
+  {
+   "id": 1326,
+   "art": "44_mayor_dreams"
+  },
+  {
+   "id": 1354,
+   "art": "45_merchants_cringe"
+  },
+  {
+   "id": 1374,
+   "art": "46_guests_gather"
+  },
+  {
+   "id": 1423,
+   "art": "47_congratulations"
+  },
+  {
+   "id": 1453,
+   "art": "47b_hubbub"
+  },
+  {
+   "id": 1480,
+   "art": "48_postmaster_letter"
+  },
+  {
+   "id": 1510,
+   "art": "49_letter_reading"
+  },
+  {
+   "id": 1546,
+   "art": "49b_letter_crowd"
+  },
+  {
+   "id": 1602,
+   "art": "50_mayor_rage"
+  },
+  {
+   "id": 1620,
+   "art": "52_silent_scene"
+  }
+ ],
+ "art_alt": {
+  "00_mirror": "A gilt mirror in candlelight shows a crooked, grimacing face: the epigraph, “Don’t blame the mirror if your own mug is crooked”",
+  "00b_actors": "On a stage with red curtains and footlights stand the Mayor, his wife and daughter, and Khlestakov, as in the author’s remarks for the actors",
+  "01_officials": "In the Mayor’s room the stout Mayor, pointing, addresses the Judge, the Trustee, the Superintendent of Schools, the Doctor and the Police Superintendent",
+  "02_letter": "The Mayor holds out Chmykhov’s letter to the Trustee, the Judge and the Superintendent of Schools",
+  "03_hospital_caps": "The Mayor instructs the fat Trustee and the Doctor; a clean white nightcap hangs between them",
+  "04_court_geese": "The Mayor scolds the Judge about the geese that waddle in the courtroom",
+  "04b_assessor": "The Mayor and the Judge discuss an assessor who smells of vodka, who stands holding his nose",
+  "05_teachers": "The Mayor tells the timid Superintendent of Schools what is wrong with his teachers",
+  "06_postmaster_news": "The Postmaster arrives, one arm raised, and the officials gather round the Mayor",
+  "07_twins_burst": "Bobchinsky and Dobchinsky, short and round, burst in at an open door with raised arms, the officials staring",
+  "08_inspector_inn": "The Mayor clutches his head at the news of an inspector at the inn; the officials stand in alarm",
+  "09_mayor_constable": "The Mayor gives hurried orders to a policeman while the two Pyotr Ivanoviches beg to help",
+  "10_hat_box": "The Mayor points at the policeman’s hat box, put on his head instead of a hat",
+  "11_women_burst": "Anna Andreyevna and Marya Antonovna burst in with raised arms, the Mayor turning to them",
+  "12_inn_osip": "In a bare inn room Osip lies across the bed beside a table with an empty bottle",
+  "13_khlestakov_osip": "Khlestakov, hand raised, complains while his servant Osip stands sullenly in the inn room",
+  "14_inn_servant": "Khlestakov orders the inn servant to bring dinner while Osip looks on",
+  "15_dinner_soup": "Khlestakov claps his hands over a very small dinner while the servant points at the plates",
+  "16_khlestakov_afraid": "Khlestakov shrinks back in fright as the door handle turns",
+  "17_mayor_meets": "The Mayor and Khlestakov stare at each other in fear while Dobchinsky bows and Bobchinsky peeps round the door",
+  "18_mayor_money": "The Mayor offers Khlestakov money from his own pocket; Dobchinsky waits behind",
+  "18b_mayor_pleads": "The Mayor bows to Khlestakov and invites him to move to his own house",
+  "19_bill": "Khlestakov, the inn servant with the bill, Osip and the Mayor in the inn room",
+  "20_door_falls": "Bobchinsky falls through the door as Khlestakov and the Mayor turn round",
+  "21_women_window": "Anna Andreyevna and Marya Antonovna watch from the window of the Mayor’s room",
+  "22_dobchinsky_note": "Dobchinsky brings the Mayor’s note to Anna Andreyevna and her daughter",
+  "23_mishka_sweeps": "The servant Mishka sweeps the room as Osip arrives carrying his master’s suitcase",
+  "24_inspection_tour": "Khlestakov, the bowing Mayor, the Trustee, the Superintendent of Schools and the two Pyotr Ivanoviches after the tour of the town",
+  "25_ladies_meet": "Khlestakov bows to Anna Andreyevna and Marya Antonovna, introduced by the Mayor",
+  "26_khlestakov_boasts": "Khlestakov, hand high, boasts of his friendship with Pushkin before the astonished family",
+  "27_watermelon": "Khlestakov boasts of the seven-hundred-rouble watermelon while the Mayor and officials tremble",
+  "28_twins_admire": "Bobchinsky and Dobchinsky marvel at the great man before the ladies",
+  "29_mayor_doubts": "The Mayor, thinking hard, talks with his wife and daughter",
+  "30_osip_asked": "Anna Andreyevna questions Osip, who stands by the table with a coin held out",
+  "30b_eyes_money": "Anna Andreyevna presses money on Osip and asks what eyes his master likes",
+  "31_officials_tiptoe": "The officials tiptoe into the room in a bunch, one behind another, outside Khlestakov’s door",
+  "32_judge_bribe": "The Judge, trembling, hands Khlestakov money across the table",
+  "33_postmaster_bribe": "The Postmaster in uniform bows to Khlestakov over a sealed letter",
+  "34_khlopov_cigar": "The terrified Superintendent of Schools is offered a cigar by Khlestakov",
+  "35_zemlyanika_bribe": "The fat Trustee bows and offers Khlestakov money",
+  "36_twins_request": "Bobchinsky and Dobchinsky ask Khlestakov to tell the Tsar about them",
+  "37_khlestakov_writes": "At a table by candlelight Khlestakov writes a letter while Osip stands by",
+  "37b_noise_door": "Derzhimorda holds back the petitioners at the door as Osip and Khlestakov look on",
+  "38_merchants_gifts": "Three bearded merchants offer Khlestakov a tray, wine and sugar loaves",
+  "39_women_petition": "Two women of the people beg Khlestakov for justice, their hands raised",
+  "40_marya_khlestakov": "Khlestakov makes love to Marya Antonovna by the window",
+  "41_anna_catches": "Anna Andreyevna catches Khlestakov with her daughter and points at him",
+  "42_proposal": "Khlestakov takes Marya Antonovna’s hand before her parents, the Mayor bowing",
+  "43_departure": "Khlestakov takes borrowed money from the Mayor before leaving, Osip and Anna Andreyevna by",
+  "44_mayor_dreams": "The Mayor and his wife dream aloud of Petersburg and a general’s rank",
+  "45_merchants_cringe": "The Mayor, pointing, rebukes three cringing merchants",
+  "46_guests_gather": "Guests in frock coats and gowns gather round Anna Andreyevna and Marya Antonovna",
+  "47_congratulations": "The Mayor with arm raised receives congratulations from the town’s notables",
+  "47b_hubbub": "A hubbub of congratulations: arms are raised round the Mayor and his wife",
+  "48_postmaster_letter": "The Postmaster rushes in with an opened letter before the Mayor and Anna Andreyevna",
+  "49_letter_reading": "The officials crowd round the letter as the Superintendent of Schools reads it",
+  "49b_letter_crowd": "The notables press round Korobkin as he reads Khlestakov’s letter",
+  "50_mayor_rage": "The Mayor in a rage, both arms raised, before the shrinking Bobchinsky and Dobchinsky",
+  "52_silent_scene": "The silent scene: the Mayor in the middle like a pillar with outstretched arms, the others frozen around him"
+ },
+ "focus": {
+  "00_mirror": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "00b_actors": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_officials": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_hospital_caps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_court_geese": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04b_assessor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_teachers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_postmaster_news": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_twins_burst": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_inspector_inn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_mayor_constable": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_hat_box": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_women_burst": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_inn_osip": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_khlestakov_osip": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_inn_servant": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_dinner_soup": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_khlestakov_afraid": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_mayor_meets": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_mayor_money": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18b_mayor_pleads": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_bill": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_door_falls": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21_women_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_dobchinsky_note": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_mishka_sweeps": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_inspection_tour": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_ladies_meet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_khlestakov_boasts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27_watermelon": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_twins_admire": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_mayor_doubts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_osip_asked": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30b_eyes_money": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_officials_tiptoe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_judge_bribe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_postmaster_bribe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_khlopov_cigar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35_zemlyanika_bribe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36_twins_request": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_khlestakov_writes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37b_noise_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "38_merchants_gifts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_women_petition": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40_marya_khlestakov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_anna_catches": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "42_proposal": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_departure": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_mayor_dreams": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "45_merchants_cringe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "46_guests_gather": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_congratulations": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47b_hubbub": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "48_postmaster_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "49_letter_reading": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "49b_letter_crowd": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "50_mayor_rage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "52_silent_scene": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.22,
+    0.65
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ]
+ },
+ "fx": {
+  "00_mirror": "flicker",
+  "00b_actors": "flicker",
+  "37_khlestakov_writes": "flicker",
+  "02_letter": "flicker",
+  "49_letter_reading": "flicker",
+  "49b_letter_crowd": "flicker",
+  "48_postmaster_letter": "flicker"
+ },
+ "glossary": [
+  [
+   "Skvoznik-Dmukhanovsky",
+   "A name meaning roughly “Draught-and-puff”: a man who is all wind."
+  ],
+  [
+   "Lyapkin-Tyapkin",
+   "A name suggesting “Slap-and-tap”: slapdash work."
+  ],
+  [
+   "Zemlyanika",
+   "A name meaning “Strawberry”."
+  ],
+  [
+   "Derzhimorda",
+   "A name meaning “Hold-your-jaw”: a policeman who uses his fists."
+  ],
+  [
+   "Trustee of Charitable Institutions",
+   "The official in charge of the town’s hospital, almshouse and similar bodies."
+  ],
+  [
+   "Superintendent of Schools",
+   "The official who supervised the district’s schools and teachers."
+  ],
+  [
+   "Police Superintendent",
+   "Head of the town police; the constables and watchmen answer to him."
+  ],
+  [
+   "constable",
+   "A minor police officer in charge of one quarter of the town."
+  ],
+  [
+   "watchmen",
+   "Local men called up in turn, without pay, to help the police."
+  ],
+  [
+   "District Doctor",
+   "The one government physician of the district."
+  ],
+  [
+   "Petersburg",
+   "The capital of Russia at that time."
+  ],
+  [
+   "Marshal of the Nobility",
+   "The elected head of the local landowning nobility."
+  ],
+  [
+   "Latin",
+   "The language of doctors. The Mayor wants notices in Latin to look learned."
+  ],
+  [
+   "Moscow Gazette",
+   "A newspaper of the time, used as an example of reading matter."
+  ],
+  [
+   "empyrean",
+   "The highest heaven; here a lieutenant’s fancy word for his gay life."
+  ],
+  [
+   "St. Basil the Egyptian’s day",
+   "A church feast day, used here as a date."
+  ],
+  [
+   "rouble",
+   "The Russian unit of money; a hundred kopecks make a rouble."
+  ],
+  [
+   "sergeant’s wife",
+   "A woman whom the Mayor had flogged, which was illegal; she complains later."
+  ],
+  [
+   "arshin",
+   "A Russian measure of length, about twenty-eight inches."
+  ],
+  [
+   "pood",
+   "A Russian weight, about thirty-six pounds."
+  ],
+  [
+   "Your Honour",
+   "The proper way for a subordinate to address a middle-ranking official."
+  ],
+  [
+   "Cheptovich and Varkhovinsky",
+   "Two landowners fighting a lawsuit; the Judge exploits it for hunting."
+  ],
+  [
+   "Penza",
+   "A provincial town where Khlestakov lost his money at cards."
+  ],
+  [
+   "Shchukin",
+   "The Shchukin Yard, a big market in Petersburg."
+  ],
+  [
+   "Robert",
+   "The opera “Robert the Devil”, a tune Khlestakov whistles."
+  ],
+  [
+   "station house",
+   "The police station where drunks and debtors were held."
+  ],
+  [
+   "the pot-bellied one",
+   "The Mayor’s joke for a fat-bellied bottle of wine."
+  ],
+  [
+   "shatain",
+   "Dobchinsky’s mangled French châtain: chestnut-brown (hair)."
+  ],
+  [
+   "Mashenka",
+   "Affectionate short form of Marya."
+  ],
+  [
+   "uncle",
+   "Polite address to an older servant or man of the people, as to Osip."
+  ],
+  [
+   "a general, yes, but from the other side",
+   "Osip’s double-talk: Mishka takes it as higher than a general."
+  ],
+  [
+   "The Frigate Hope, The Moscow Telegraph",
+   "Marlinsky’s naval story; and a magazine of the 1820s–30s."
+  ],
+  [
+   "whist",
+   "A card game for four, fashionable in high society."
+  ],
+  [
+   "collegiate assessor",
+   "A middle civil-service rank, class eight of fourteen."
+  ],
+  [
+   "a couple of roubles",
+   "Silver roubles, a tip for tea, meaning a bribe."
+  ],
+  [
+   "poods",
+   "A pood is about sixteen kilograms or thirty-six pounds."
+  ],
+  [
+   "vendace and smelt",
+   "Small freshwater fish prized as delicacies in Petersburg."
+  ],
+  [
+   "Judas",
+   "Renders «проклятый иудейский народ» (damned Jewish people), said of cheats."
+  ],
+  [
+   "goat-beard",
+   "An insult for a merchant with a long beard."
+  ],
+  [
+   "sugar-loaf",
+   "Merchants’ usual presents: a little sturgeon and a cone of hard sugar."
+  ],
+  [
+   "fate’s a turkey",
+   "Russian saying “судьба индейка”: fate is a turkey, that is, fickle and silly."
+  ],
+  [
+   "forty times forty",
+   "Old Russian expression for “countless”, from the number of Moscow’s churches."
+  ],
+  [
+   "estafette",
+   "The Postmaster’s version of “courier”: a half-understood foreign word."
+  ],
+  [
+   "pig in a skullcap",
+   "An insult from the letter: a fat, comfortable man in a little round cap."
+  ],
+  [
+   "reprimandation",
+   "The lady’s mangled “reprimand”: a half-understood foreign word."
+  ],
+  [
+   "confusion",
+   "The lady’s fashionable foreign word for embarrassment, from French."
+  ],
+  [
+   "fig with butter",
+   "Rude gesture of refusal: a fig, with butter as a joke."
+  ],
+  [
+   "Slip it to him",
+   "To give a bribe discreetly; the officials want to bribe the supposed Inspector."
+  ],
+  [
+   "a gift from the gentry, for some monument",
+   "A cover story: bribe disguised as a public donation."
+  ],
+  [
+   "Tower of Babel",
+   "The Judge’s freethinking on Genesis; they flatter him. Russian: pandemonium."
+  ],
+  [
+   "Order of Vladimir, fourth class",
+   "A state decoration for long service, desirable for officials of the time."
+  ],
+  [
+   "Perepetua",
+   "A rare saint’s name, funny beside the others in the Trustee’s list of children."
+  ],
+  [
+   "Tryapichkin",
+   "A Petersburg friend who writes humorous articles; his name suggests “rag”."
+  ],
+  [
+   "Captain",
+   "The card sharp who won Khlestakov’s money at cards on the road."
+  ],
+  [
+   "“Ah, you Tartar!”",
+   "An insult: Tartars were stereotyped as savage, unbelieving outsiders."
+  ],
+  [
+   "arshins",
+   "An arshin is about 28 inches; fifty arshins is a very large bolt of cloth."
+  ],
+  [
+   "banknotes",
+   "Paper money; Russian paper roubles were worth less than silver."
+  ],
+  [
+   "oh, what a scene!",
+   "The Russian “пассаж” is a half-French word for an embarrassing public incident."
+  ]
+ ],
+ "thumb_art": "27_watermelon",
+ "thumb_position": "50% 45%",
+ "thumb_sub": "A COMEDY IN FIVE ACTS<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#14202a",
+  "#1c3a3a"
+ ],
+ "summary": "A penniless clerk is mistaken for the government inspector in a district town: the Mayor and his officials bribe, flatter and betroth their way into a trap. Gogol’s comedy of 1836, complete, with a full cast.",
+ "site_description": "In a district town the Mayor learns that an inspector is coming from Petersburg, incognito, to look into the town’s affairs, and every official has something to hide. Two gossips announce that he is already at the inn: a young man who has lost all his money at cards and cannot pay the bill. Khlestakov, a pleasant, empty-headed clerk, is quickly convinced that the town is afraid of him, and takes everything it offers: loans, bribes, the Mayor’s house, and the hand of the Mayor’s daughter. When the real inspector is announced at the end, the play stops in a silent scene. Gogol’s The Government Inspector (1836), complete in a new English translation, read by a full cast.",
+ "tags": [
+  "Gogol",
+  "Nikolai Gogol",
+  "The Government Inspector",
+  "The Inspector General",
+  "Revizor",
+  "comedy",
+  "play",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Gogol #GovernmentInspector #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "Act One: The News",
+   "from_part": "I",
+   "to_part": "I",
+   "thumb_art": "07_twins_burst",
+   "blurb": "Gogol’s epigraph, the characters and his remarks to the actors; then the Mayor tells the town’s officials that an inspector is coming, and two gossips announce that he is already at the inn.",
+   "title_ru": "Действие первое: Известие",
+   "blurb_ru": "Эпиграф Гоголя, действующие лица и замечания для актёров; потом городничий сообщает чиновникам, что к ним едет ревизор, а два сплетника объявляют, что он уже в трактире."
+  },
+  {
+   "title": "Acts Two and Three: The Inn and the Mayor’s House",
+   "from_part": "II",
+   "to_part": "III",
+   "thumb_art": "27_watermelon",
+   "blurb": "Khlestakov, a penniless clerk, is stuck in an inn without a kopeck; the terrified Mayor takes him for the inspector, moves him into his own house, and hears the most magnificent lies of his life.",
+   "title_ru": "Действия второе и третье: Трактир и дом городничего",
+   "blurb_ru": "Хлестаков, безденежный чиновник, сидит в трактире без копейки; перепуганный городничий принимает его за ревизора, переселяет к себе и выслушивает самое великолепное враньё в своей жизни."
+  },
+  {
+   "title": "Act Four: The Bribes",
+   "from_part": "IV",
+   "to_part": "IV",
+   "thumb_art": "42_proposal",
+   "blurb": "One after another the officials, merchants and petitioners come to “lend” money to the visitor; he courts the daughter and the mother in turn, is betrothed, and leaves in a hurry.",
+   "title_ru": "Действие четвёртое: Взятки",
+   "blurb_ru": "Один за другим чиновники, купцы и просители «одалживают» гостю деньги; он ухаживает то за дочерью, то за матерью, объявляет себя женихом и поспешно уезжает."
+  },
+  {
+   "title": "Act Five: The Letter",
+   "from_part": "V",
+   "to_part": "V",
+   "thumb_art": "52_silent_scene",
+   "blurb": "The Mayor dreams of Petersburg and a general’s rank, the town congratulates him, and the Postmaster brings an opened letter. Then a gendarme enters, and the play ends in its famous silent scene.",
+   "title_ru": "Действие пятое: Письмо",
+   "blurb_ru": "Городничий мечтает о Петербурге и генеральском чине, город его поздравляет, а почтмейстер приносит вскрытое письмо. Потом входит жандарм, и пьеса кончается знаменитой немой сценой."
+  }
+ ],
+ "ru": {
+  "title": "Ревизор",
+  "author": "Николай Гоголь",
+  "names": {
+   "I": "Известие",
+   "II": "Трактир",
+   "III": "В доме городничего",
+   "IV": "Взятки",
+   "V": "Письмо"
+  },
+  "note": "Комедия в пяти действиях (окончательный текст 1842 года) с эпиграфом, замечаниями для актёров и немой сценой. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки («Ревизор (Гоголь)»: «Действующие лица» и «Действия» I—V; по изданию Академии наук: Н. В. Гоголь, Полное собрание сочинений, т. 4, М.—Л., 1951, окончательный текст 1842 года), сверенный слово в слово с az.lib.ru (издание 1967 года): тексты различаются только редакторской орфографией и несколькими словами, ошибок распознавания не найдено. Скобки в списке действующих лиц (оба Петра Ивановича; Люлюков, Растаковский, Коробкин; полицейские) переданы одной строкой. Английский перевод сделан для этого издания, реплика за репликой; явления — авторские, а римская цифра каждого действия — номер части.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания.",
+  "description": "В уездный город едет ревизор из Петербурга, инкогнито, и у каждого чиновника есть что скрывать. Два сплетника объявляют, что он уже в трактире: молодой человек, проигравшийся в карты и не способный заплатить по счёту. Хлестаков, приятный пустоголовый чиновник, быстро убеждается, что город его боится, и берёт всё, что ему несут: деньги взаймы, взятки, дом городничего и руку дочери городничего. Когда в конце объявляют настоящего ревизора, пьеса застывает в немой сцене. Комедия Гоголя «Ревизор» (1836), полностью, в исполнении по ролям.",
+  "thumb_sub": "КОМЕДИЯ В ПЯТИ ДЕЙСТВИЯХ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Гоголь #Ревизор #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Гоголь",
+   "Николай Гоголь",
+   "Ревизор",
+   "комедия",
+   "пьеса",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "школьная программа"
+  ]
+ }
+}

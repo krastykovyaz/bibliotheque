@@ -1,0 +1,129 @@
+[
+ {
+  "name": "s01_yama_dusk_opener",
+  "part": "1.I",
+  "para": 1,
+  "alt": "Two streets of the Yama quarter at dusk: low houses with carved porches, red lanterns over the doors, a cab and a few small figures.",
+  "focus": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.36,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "fx": null,
+  "fig": null,
+  "art_part": true
+ },
+ {
+  "name": "s01_sleepy_salon",
+  "part": "1.II",
+  "para": 1,
+  "alt": "The empty hall of Anna Markovna's house at two in the afternoon: drawn curtains, plush chairs along the walls, a piano, sedge strewn on the floor for Trinity.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.12,
+    0.8
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "The hall at two in the afternoon",
+   "caption_ru": "Зала в два часа дня"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s01_tamara_sewing",
+  "part": "1.III",
+  "para": 14,
+  "alt": "In a plain bedroom Tamara sews by the window while two girls sit on the edge of the bed and talk in the long dull afternoon.",
+  "focus": [
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.55,
+    0.78
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "fx": null,
+  "fig": {
+   "caption": "Tamara sews, the girls talk",
+   "caption_ru": "Тамара шьет, девушки болтают"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s01_hall_evening",
+  "part": "1.V",
+  "para": 32,
+  "alt": "The lit hall in the evening: Zhenya in an orange dress walks past the mirrors while two girls play cards on chairs and the pianist waits.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.63,
+    0.8
+   ],
+   [
+    0.35,
+    0.8
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "Evening in the hall",
+   "caption_ru": "Вечер в зале"
+  },
+  "art_part": false
+ },
+ {
+  "name": "s01_vanka_vstanka",
+  "part": "1.VII",
+  "para": 1,
+  "alt": "The hall fills with night visitors: tall old Vanka-Vstanka in a forester's uniform at the door, the doorman beside him, girls laughing on the chairs.",
+  "focus": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.68,
+    0.7
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "fx": "flicker",
+  "fig": {
+   "caption": "Vanka-Vstanka arrives",
+   "caption_ru": "Приходит Ванька-Встанька"
+  },
+  "art_part": false
+ }
+]

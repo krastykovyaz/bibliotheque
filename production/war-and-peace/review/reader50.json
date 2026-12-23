@@ -1,0 +1,39 @@
+{
+"alignment_fixes": [
+{"chapter":"3.3.III","replace_groups_from_index":0,"replace_groups_to_index":0,"new_groups":[{"ru":[0,1],"en":[0]},{"ru":[2],"en":[1,2]}],"why":"EN[0] covers RU[0] and Ermolov's report (first part of RU[1]); EN[1] is the pulse-feeling speech (RU[2]); EN[2] is Maude's added sentence attached to it."},
+{"chapter":"3.3.VI","replace_groups_from_index":3,"replace_groups_to_index":4,"new_groups":[{"ru":[3,4],"en":[3]},{"ru":[5],"en":[4]}],"why":"Machine left RU[5] without English; EN[4] (Well, yes... conscience) is the translation of RU[5], and the opening 'The prince was about to say something, but Hélène interrupted him' at the end of EN[3] belongs with it."}
+],
+"differences": [
+{"chapter":"3.3.III","ru_par":1,"en_par":0,"kind":"omission","ru":"Кутузов удивленно посмотрел на него и заставил его повторить сказанные слова. Когда он проговорил, Кутузов протянул ему руку.","en":"Kutúzov looked at him in silence.","note":"Maude compresses: Kutuzov's surprise and making Ermolov repeat his words are omitted; she also adds 'and that they must retreat'."},
+{"chapter":"3.3.III","ru_par":null,"en_par":2,"kind":"addition","ru":"","en":"Kutúzov could not yet admit the possibility of retreating beyond Moscow without a battle.","note":"Sentence in Maude with no Russian counterpart."},
+{"chapter":"3.3.IV","ru_par":5,"en_par":5,"kind":"omission","ru":"«Спасенье России в армии. Выгоднее ли рисковать потерею армии и Москвы...","en":"The question is that of saving Russia. Is it better to give up Moscow without a battle, or by accepting battle to risk losing the army as well as Moscow?","note":"'Salvation of Russia lies in the army' is reduced to 'the question is that of saving Russia'; the order of the two alternatives is also changed."},
+{"chapter":"3.3.V","ru_par":6,"en_par":6,"kind":"omission","ru":"[Je suis né Tartare. Je voulus être Romain. Les Français m’appelèrent barbare. Les Russes — Georges Dandin.] (Tolstoy's verse with its translation)","en":"now wrote French verses in albums concerning his share in the affair","note":"The verse and its translation are not given in the English text."},
+{"chapter":"3.3.V","ru_par":6,"en_par":6,"kind":"mistranslation","ru":"то принимал славу сожжения Москвы, то отрекался от нее","en":"now claimed the glory of having hinted that he would burn Moscow and now repudiated the deed","note":"Russian: now accepted the glory of burning Moscow; English narrows it to 'having hinted'. Also 'то поднимал образа' is rendered 'had processions displaying the icons'."},
+{"chapter":"3.3.VI","ru_par":14,"en_par":13,"kind":"mistranslation","ru":"к сердцу Божьей Матери","en":"of the Sacred Heart","note":"Russian: the heart of the Mother of God; English: Sacred Heart. Minor, Maude's choice."}
+],
+"ru_fixes": [
+{"chapter":"3.3.VI","old":"d’est un homme qui a été plus qu’un père","new":"c’est un homme qui a été plus qu’un père","why":"typo: 'd’est' for 'c’est' (the English and the bracketed translation confirm)"}
+],
+"en_fixes": [
+{"chapter":"3.3.IV","old":"to her joys she saw","new":"to her joy she saw","why":"obvious typo: 'joys' for 'joy'"}
+],
+"ru_source_decisions": [
+{"chapter":"3.3.V","ru_par":6,"decision":"ws","note":"Disagreement in the French verse and 'Т. е.': WS has the correct 'Français' and Cyrillic 'Т. е.'; AZ has 'Franèais' and Latin 'T. e.' (OCR errors). WS kept, no change. (The base text of RU[6] itself reads 'образа' where the displayed WS fragment shows 'образà'; the same accent is also in AZ; no action.)"}
+],
+"captions": {
+"3.2.XXXIX": {"en":"The evening after Borodinó","ru":"Конец Бородинского сражения"},
+"3.3.I": {"en":"Continuity of motion and history","ru":"О непрерывности движения и истории"},
+"3.3.II": {"en":"Kutúzov's retreat toward Moscow","ru":"Отступление Кутузова к Москве"},
+"3.3.III": {"en":"Council of generals on Poklónny Hill","ru":"Генералы на Поклонной горе"},
+"3.3.IV": {"en":"The council of war at Filí","ru":"Военный совет в Филях"},
+"3.3.V": {"en":"Rostopchín and the leaving of Moscow","ru":"Растопчин и отъезд москвичей"},
+"3.3.VI": {"en":"Hélène turns Catholic","ru":"Элен переходит в католичество"}
+},
+"uncertain": [
+"3.3.VI RU[3]/EN[3]: machine EN[3] already ends with a sentence belonging to RU[5]; handled by the alignment fix above.",
+"3.3.VI RU[4] 'l’egoisme' (for 'l’égoïsme') left as printed; Tolstoy's own French, not clearly an error.",
+"3.3.II RU[1] 'Ни то ни другое войско не распадаются' left as printed (old usage)."
+],
+"source_notes": "Maude's text has a few compressions in dialogue (3.3.III Ermolov report). Tolstoy's French in 3.3.VI and 3.3.V is given with printed translations; Maude's footnote [Lay member of the Society of Jesus.] is original. No stray asterisks found.",
+"coverage": "All seven chapters (3.2.XXXIX, 3.3.I to VI) read fully, every group in both languages."
+}

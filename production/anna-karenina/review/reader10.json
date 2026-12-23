@@ -1,0 +1,24 @@
+{"alignment_fixes":[
+{"chapter":"3.XXIII","replace_groups_from_index":20,"replace_groups_to_index":21,"new_groups":[{"ru":[20,21],"en":[20,21]}],"why":"Garnett's E20 ends with 'He got up and moved towards the door', which translates R21 'Он встал и направился к двери'; E21 'Anna got up too...' translates the rest of R21. Machine split put the sentence in the wrong group."},
+{"chapter":"3.XXIV","replace_groups_from_index":0,"replace_groups_to_index":1,"new_groups":[{"ru":[0],"en":[0,1]},{"ru":[1,2],"en":[2]}],"why":"R0 is the whole long paragraph (E0 + E1: 'They killed three of the best calves...' translates the end of R0). R1 is only the first half of a sentence cut by a paragraph break in the RU source ('К этому еще присоединилось присутствие в тридцати верстах от него' / R2 'Кити Щербацкой...'); E2 translates R1+R2 together."}
+],
+"differences":[
+{"chapter":"3.XIX","ru_par":4,"en_par":4,"kind":"mistranslation","ru":"получив в этом году только двадцать пять тысяч","en":"having only received twenty thousand that year","note":"Russian says he received only 25,000 this year (the allowance, mother's extra stopped); Garnett says 20,000."},
+{"chapter":"3.XXI","ru_par":44,"en_par":42,"kind":"addition","ru":"близости к солнцу, в которой мы родились","en":"close to the sun and center as we have","note":"'and center' is not in the Russian."},
+{"chapter":"3.XXIV","ru_par":2,"en_par":2,"kind":"mistranslation","ru":"в тридцати верстах от него","en":"only twenty-five miles off","note":"30 versts is about 20 miles; Garnett's figure does not match."},
+{"chapter":"3.XXIV","ru_par":0,"en_par":1,"kind":"addition","ru":"","en":"(Nothing would be left him if he lost faith in it.)","note":"Parenthetical after 'perhaps purposely deceiving himself' has no counterpart in this RU text (the edition used here lacks it; it is probably present in Tolstoy's manuscript text, not checked)."},
+{"chapter":"3.XXV","ru_par":14,"en_par":13,"kind":"mistranslation","ru":"сто двадцать десятин ... еще триста ... десятин сорок","en":"three hundred acres ... another three hundred ... a hundred acres","note":"Areas are in desyatinas in Russian (120, 300, 40); Garnett converts the first and third to acres (about 324 and 100) but leaves the second at 300 acres, so it is inconsistent (300 desyatinas is about 810 acres)."},
+{"chapter":"3.XXV","ru_par":10,"en_par":9,"kind":"mistranslation","ru":"Во… в санях","en":"There ... in the outer room","note":"Russian text reads 'in the sleigh'; Garnett has 'outer room' (probably the original word was 'в сенях', so this may be a scan or edition variant in the RU)."},
+{"chapter":"3.XXVI","ru_par":17,"en_par":17,"kind":"mistranslation","ru":"с одним старым обручальным кольцом на безыменке","en":"with an old betrothal ring on the little finger","note":"'безымянный' is the ring finger, not the little finger. Also 'больших, красивых, загорелых рук' became 'large, red, sunburnt hands' (красивых dropped, 'red' added)."}
+],
+"ru_fixes":[
+{"chapter":"3.XVIII","old":"бюсту, Стремительность","new":"бюсту. Стремительность","why":"capital letter after a comma; sentence break lost"},
+{"chapter":"3.XVIII","old":"Это самое в сказала","new":"Это самое и сказала","why":"Latin-looking/typo 'в' for 'и'"},
+{"chapter":"3.XVIII","old":"Лиза Меркалова. Мы поехали","new":"Лиза Меркалова. — Мы поехали","why":"dash lost at the start of resumed speech"},
+{"chapter":"3.XXII","old":"на его, пойдем","new":"на его, — пойдем","why":"dash lost before resumed speech"}
+],
+"en_fixes":[
+{"chapter":"3.XXI","old":"Serpohovskoy’s smile","new":"Serpuhovskoy’s smile","why":"name spelled Serpuhovskoy everywhere else"},
+{"chapter":"3.XXI","old":"Serpuhovskey would say","new":"Serpuhovskoy would say","why":"name typo"}
+],
+"coverage":"Read all nine chapters of group 9 (3.XVIII-3.XXVI) in full, both languages, paragraph by paragraph. Alignment is mostly correct; two fixes (3.XXIII 20-21 and 3.XXIV 0-1). Differences list is only the clear ones; I compared by reading, not word-by-word, so small omissions inside long paragraphs (3.XIX R4, 3.XXIV R0, 3.XXI R44) may be missed. RU fixes are only the few obvious typos/punctuation slips I spotted; the RU paragraph break in the middle of a sentence in 3.XXIV (R1/R2) cannot be fixed by ru_fixes. No Wikisource/Gutenberg check was possible (no network), so 'в санях' and the parenthetical in 3.XXIV are flagged from reading, not verified."}

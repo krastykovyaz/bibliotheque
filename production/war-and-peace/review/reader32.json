@@ -1,0 +1,51 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "2.4.VIII",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "addition",
+   "ru": "Я не могу приказывать своему чувству",
+   "en": "I can always sacrifice my feelings for my family’s welfare,\" he said to himself, \"but I can’t coerce my feelings.",
+   "note": "English has an extra sentence about sacrificing his feelings for the family that is absent from the Russian (Nicholas only says he cannot command his feeling)."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.4.VII",
+   "old": "страх, что oha не то сделает",
+   "new": "страх, что она не то сделает",
+   "why": "Latin letters 'oha' typed instead of Cyrillic 'она'"
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "2.4.VII": {
+   "en": "Evening at Uncle’s; Natásha dances",
+   "ru": "Вечер у дядюшки; пляска Наташи"
+  },
+  "2.4.VIII": {
+   "en": "The Rostóvs’ debts; Julie Karágina",
+   "ru": "Долги Ростовых; Жюли Карагина"
+  },
+  "2.4.IX": {
+   "en": "Christmas boredom; Natásha longs for Andrew",
+   "ru": "Святочная скука; Наташа тоскует по князе Андрее"
+  },
+  "2.4.X": {
+   "en": "Childhood memories; mummers drive to Melyukóvka",
+   "ru": "Детские воспоминания; ряженые едут к Мелюковым"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "2.4.VIII",
+   "ru_par": 11,
+   "note": "RU 'Николай не поехал в Москву, графиня, не возобновляла с ним разговора' has a stray comma after 'графиня' (probably a missing 'и'); left untouched as the original punctuation may be Tolstoy's/edition's."
+  }
+ ],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in any of my four files. Pairing of all groups looked correct. Maude's English is complete apart from tiny free additions (e.g. 'hard-boiled' eggs in X, 'Madame Schoss' glosses) which are not reported.",
+ "coverage": "All four chapters (2.4.VII-X) read fully, every group in both languages; also ran a scripted check for mixed-script words, doubled words and stray asterisks."
+}

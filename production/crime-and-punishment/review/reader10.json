@@ -1,0 +1,381 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "6.IV",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7
+     ]
+    }
+   ],
+   "why": "Garnett's EN paragraphs 1-7 are the 1:1 counterparts of RU 1-7 (dialogue); aligner attached EN 1-3 to RU 0 and shifted the rest."
+  },
+  {
+   "chapter": "6.V",
+   "replace_groups_from_index": 22,
+   "replace_groups_to_index": 22,
+   "new_groups": [
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      23,
+      24,
+      25
+     ]
+    }
+   ],
+   "why": "RU 22 (Svidrigailov's speech) = EN 22; RU 23 (narration) = EN 23-25."
+  },
+  {
+   "chapter": "6.VI",
+   "replace_groups_from_index": 9,
+   "replace_groups_to_index": 11,
+   "new_groups": [
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      16,
+      17
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      18
+     ]
+    }
+   ],
+   "why": "RU 9-15 map one by one onto EN 11-18; RU 15 (midnight bridge, Adrianople hotel) is EN 18 and was left without EN."
+  },
+  {
+   "chapter": "6.VI",
+   "replace_groups_from_index": 22,
+   "replace_groups_to_index": 26,
+   "new_groups": [
+    {
+     "ru": [
+      26
+     ],
+     "en": [
+      31
+     ]
+    },
+    {
+     "ru": [
+      27
+     ],
+     "en": [
+      32
+     ]
+    },
+    {
+     "ru": [
+      28
+     ],
+     "en": [
+      33,
+      34,
+      35
+     ]
+    },
+    {
+     "ru": [
+      29
+     ],
+     "en": [
+      36,
+      37
+     ]
+    },
+    {
+     "ru": [
+      30
+     ],
+     "en": [
+      38
+     ]
+    },
+    {
+     "ru": [
+      31,
+      32
+     ],
+     "en": [
+      39,
+      40,
+      41
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      42
+     ]
+    },
+    {
+     "ru": [
+      34
+     ],
+     "en": [
+      43
+     ]
+    }
+   ],
+   "why": "Paragraph breaks differ: EN 32 = RU 27; EN 36-37 = RU 29; EN 39-41 hold RU 31-32 (signal, three o'clock, going out); EN 43 (child's face, awakening) = RU 34 which was left without EN."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "6.III",
+   "ru_par": 53,
+   "en_par": 58,
+   "kind": "mistranslation",
+   "ru": "Ну, стало быть, вызвать на дуэль могли",
+   "en": "Why, you might have challenged them",
+   "note": "Roles reversed: Raskolnikov says THEY (the beaten victims) could have challenged Svidrigailov to a duel."
+  },
+  {
+   "chapter": "6.IV",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "зарежь или отрави Марфу Петровну и женись на мне",
+   "en": "to poison Marfa Petrovna or to cut her throat and to marry herself",
+   "note": "Garbled: should be 'and marry me'; 'marry herself' is nonsense."
+  },
+  {
+   "chapter": "6.IV",
+   "ru_par": 23,
+   "en_par": 22,
+   "kind": "mistranslation",
+   "ru": "лицо скорбной юродивой",
+   "en": "the face of mournful religious ecstasy",
+   "note": "'юродивая' (holy fool / simple-minded saint) rendered as ecstasy; loses the idiotic/fantastic note."
+  },
+  {
+   "chapter": "6.IV",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "softening",
+   "ru": "у меня началось с самого неудержимого сладострастного порыва",
+   "en": "it began on my side with a most irresistible physical desire",
+   "note": "'сладострастного' (voluptuous, lustful) flattened to 'physical'; minor."
+  },
+  {
+   "chapter": "6.V",
+   "ru_par": 55,
+   "en_par": 57,
+   "kind": "omission",
+   "ru": "Он ведь сам ей лично передавал.",
+   "en": "(none)",
+   "note": "Last sentence of Svidrigailov's speech (he told her himself, in person) is dropped."
+  },
+  {
+   "chapter": "6.V",
+   "ru_par": 18,
+   "en_par": 18,
+   "kind": "softening",
+   "ru": "а старушонок можно лущить чем попало, в свое удовольствие",
+   "en": "one may murder old women at one's pleasure",
+   "note": "'лущить чем попало' (to crack/shell with whatever comes to hand, contemptuous diminutive 'старушонок') is made a neutral 'murder'."
+  },
+  {
+   "chapter": "6.V",
+   "ru_par": 101,
+   "en_par": 102,
+   "kind": "softening",
+   "ru": "склонялись и млели",
+   "en": "you softened to me",
+   "note": "'млели' (swooned, melted) weakened to 'softened'; the erotic charge is reduced."
+  },
+  {
+   "chapter": "6.V",
+   "ru_par": 116,
+   "en_par": 116,
+   "kind": "omission",
+   "ru": "это ты было уже как-то не так проговорено, как давешнее",
+   "en": "Her voice now was quite different.",
+   "note": "The point that she now says 'ты' (intimate form) is lost; EN cannot show it, no note."
+  },
+  {
+   "chapter": "6.VI",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "Было часов около десяти.",
+   "en": "It was about six o'clock.",
+   "note": "RU says about ten, and the next sentences (storm at ten) confirm it; EN 'six' contradicts the following 'about ten o'clock'."
+  },
+  {
+   "chapter": "6.VI",
+   "ru_par": 14,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "на Васильевском острове, в Третьей линии, на Малом проспекте",
+   "en": "in Third Street in Vassilyevsky Island",
+   "note": "'на Малом проспекте' dropped; also 'пятнадцать тысяч рублей серебром' loses 'серебром' (EN 17)."
+  },
+  {
+   "chapter": "6.VI",
+   "ru_par": 15,
+   "en_par": 18,
+   "kind": "mistranslation",
+   "ru": "переходил через —ков мост по направлению на Петербургскую сторону",
+   "en": "crossed the bridge on the way back to the mainland",
+   "note": "Petersburg Side (Петербургская сторона) is itself an island district; 'mainland' is wrong."
+  },
+  {
+   "chapter": "6.VI",
+   "ru_par": 28,
+   "en_par": 33,
+   "kind": "addition",
+   "ru": "дурной признак, дурной признак!",
+   "en": "a bad sign, a bad sign, a bad sign",
+   "note": "RU repeats twice, EN three times."
+  },
+  {
+   "chapter": "6.VI",
+   "ru_par": 36,
+   "en_par": 45,
+   "kind": "omission",
+   "ru": "Нащупав в кармане револьвер, он вынул его и поправил капсюль",
+   "en": "Feeling the revolver in his pocket, he took it out and then he sat down",
+   "note": "'поправил капсюль' (adjusted the cap) omitted; relevant to the misfire earlier."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "6.IV",
+   "old": "пустил и ход",
+   "new": "пустил в ход",
+   "why": "scan error: 'и' for 'в'"
+  }
+ ],
+ "en_fixes": [],
+ "uncertain": [
+  "6.IV EN 28: 'O la vertu va-t-elle se nicher?' vs RU 'Où va-t-elle la vertu se nicher?' - Garnett's French looks garbled but may be in the Gutenberg original; not fixed.",
+  "6.VI RU 30: 'тюлевое' (tulle) rendered 'muslin' in EN; treated as ordinary free phrasing (same in 6.IV RU 23).",
+  "6.V RU 22 'Не выдержали?' -> EN 'You are tired of it!': not a clear error, not listed.",
+  "6.IV RU 7 and 6.VI RU 9 'Владимирка' -> 'Siberia': localisation, not listed.",
+  "6.VI RU 34 'камелии' -> 'harlot': Garnett generalises 'camellia' (courtesan) to 'harlot'; not listed as difference."
+ ],
+ "coverage": "Read in full, group by group, both RU and EN, via showal.py: 6.III (77 groups, 81 RU / 82 EN paragraphs), 6.IV (34 groups, 39/38), 6.V (119 groups, 129/128), 6.VI (45 groups, 53/63). RU scan check by script for Latin/Cyrillic mixes, doubled words, spacing/punctuation: only one hit. Alignment fixes verified by script (RU and EN index unions equal). 6.III alignment is correct throughout."
+}

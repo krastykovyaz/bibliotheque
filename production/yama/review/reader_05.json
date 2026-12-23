@@ -1,0 +1,344 @@
+{
+ "splits": [
+  {
+   "chapter": "2.XVII",
+   "sentence": 25,
+   "cut_before": "“You must excuse me now"
+  },
+  {
+   "chapter": "3.III",
+   "sentence": 430,
+   "cut_before": "“Housekeeper!”"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "2.XVI",
+   "ru_from": 14,
+   "ru_to": 38,
+   "spans": [
+    [
+     "53",
+     "54",
+     "55",
+     "56",
+     "57",
+     "58",
+     "59",
+     "60",
+     "61",
+     "62",
+     "63",
+     "64",
+     "65",
+     "66",
+     "67",
+     "68",
+     "69",
+     "70",
+     "71",
+     "72",
+     "73",
+     "74",
+     "75"
+    ],
+    [
+     "76",
+     "77",
+     "78",
+     "79",
+     "80"
+    ],
+    [
+     "81"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+     "82"
+    ],
+    [
+     "83",
+     "84",
+     "85"
+    ],
+    [
+     "86"
+    ],
+    [],
+    [],
+    [],
+    [
+     "87"
+    ],
+    [
+     "88"
+    ],
+    [],
+    [],
+    [],
+    [
+     "89",
+     "90",
+     "91",
+     "92",
+     "93",
+     "94",
+     "95"
+    ],
+    [
+     "96"
+    ],
+    [],
+    [
+     "97"
+    ],
+    [],
+    [],
+    [
+     "98"
+    ]
+   ],
+   "why": "[76],[77] open the Nijeradze paragraph (RU 15); song/verse lines: [82] is last line of verse, [86] Karapet verse, refrain [88] belongs to RU 28, [97] is the second half of the song, [98] the prince's reply"
+  },
+  {
+   "chapter": "2.XVII",
+   "ru_from": 8,
+   "ru_to": 9,
+   "spans": [
+    [
+     "25"
+    ],
+    [
+     "25b",
+     "26",
+     "27"
+    ]
+   ],
+   "why": "Sentence 25 contains the end of RU 8 and the start of Liubka's speech (RU 9)"
+  },
+  {
+   "chapter": "3.III",
+   "ru_from": 35,
+   "ru_to": 44,
+   "spans": [
+    [
+     "70",
+     "71",
+     "72",
+     "73"
+    ],
+    [
+     "74"
+    ],
+    [
+     "75"
+    ],
+    [],
+    [],
+    [],
+    [
+     "76"
+    ],
+    [],
+    [],
+    []
+   ],
+   "why": "[70]-[73] are Roly-Poly's speech (RU 35); [74] is RU 36 narration; [75]/[76] are the two song stanzas"
+  },
+  {
+   "chapter": "3.III",
+   "ru_from": 183,
+   "ru_to": 185,
+   "spans": [
+    [
+     "430"
+    ],
+    [
+     "430b"
+    ],
+    []
+   ],
+   "why": "Split: 'Housekeeper!' is RU 184; RU 185 (Zosya came) has no English"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.XVI",
+   "ru_index": 41,
+   "kind": "mistranslated",
+   "ru": "тифлисская чурчхела",
+   "en": "Tifflissian she-goat",
+   "note": "churchkhela is a Georgian sweet, not a she-goat"
+  },
+  {
+   "chapter": "2.XVII",
+   "ru_index": 1,
+   "kind": "mistranslated",
+   "ru": "осторожно правеют или, вернее, линяют",
+   "en": "cautiously right themselves; or, more correctly, fade",
+   "note": "'правеют' means drift to the political right; sense lost"
+  },
+  {
+   "chapter": "2.XVII",
+   "ru_index": 6,
+   "kind": "mistranslated",
+   "ru": "Разожженная пробка, уголь и проволока",
+   "en": "cork, coal and phosphorus",
+   "note": "wire replaced by phosphorus"
+  },
+  {
+   "chapter": "2.XVII",
+   "ru_index": 27,
+   "kind": "other",
+   "ru": "Заладила сорока Якова",
+   "en": "Change your act.",
+   "note": "proverb replaced by a different phrase"
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 3,
+   "kind": "other",
+   "ru": "даже не спрося на это ее разрешения, как она переехала из гостиницы",
+   "en": "without even having and Vasska came in, saw it, and kicked up a great row, the hotel to a private room",
+   "note": "English text is corrupted: a phrase from the previous paragraph intrudes and the words about her permission and moving are lost"
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 31,
+   "kind": "other",
+   "ru": "замазала царапину белилами",
+   "en": "smeared the scratch over with CREME DE SIMON",
+   "note": "white lead replaced by a brand cosmetic"
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "синими наивными глазами",
+   "en": "gray, naive eyes",
+   "note": "blue eyes became gray"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 4,
+   "kind": "mistranslated",
+   "ru": "более сорока минут",
+   "en": "more than twenty minutes",
+   "note": "forty minutes became twenty"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 8,
+   "kind": "mistranslated",
+   "ru": "на полтора месяца в арестный дом",
+   "en": "in jail for a year and a half",
+   "note": "one and a half months became a year and a half"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 115,
+   "kind": "mistranslated",
+   "ru": "По двадцать верст",
+   "en": "twenty-five versts a day",
+   "note": "twenty versts became twenty-five"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 132,
+   "kind": "mistranslated",
+   "ru": "пахнет медом и молоком",
+   "en": "odour of fur and milk",
+   "note": "honey became fur"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 185,
+   "kind": "omitted",
+   "ru": "На зов ее пришла Зося.",
+   "en": "",
+   "note": "sentence omitted"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 235,
+   "kind": "omitted",
+   "ru": "Ноги из заду выдерну.",
+   "en": "",
+   "note": "one threat omitted from Simeon's speech"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.II",
+   "ru_index": 10,
+   "old": "ни был строй в этом",
+   "new": "ни был строг в этом"
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": 11,
+   "old": "эти сочинениями рисунки",
+   "new": "эти сочинения, и рисунки"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 10,
+   "old": "вы пивший",
+   "new": "выпивший"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 10,
+   "old": "при соединились",
+   "new": "присоединились"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 83,
+   "old": "нервно за курил",
+   "new": "нервно закурил"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 105,
+   "old": "пяти Видишь, Люди",
+   "new": "пяти. Видишь, люди"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 225,
+   "old": "под каргиной",
+   "new": "под картиной"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.I",
+   "sentence": 5,
+   "old": "room In a",
+   "new": "room in a"
+  },
+  {
+   "chapter": "3.I",
+   "sentence": 5,
+   "old": " and Vasska came in, saw it, and kicked up a great row,",
+   "new": ""
+  },
+  {
+   "chapter": "3.I",
+   "sentence": 45,
+   "old": "in town pusillanimously, he had",
+   "new": "in town; pusillanimously, he had"
+  },
+  {
+   "chapter": "3.III",
+   "sentence": 338,
+   "old": "Koiya",
+   "new": "Kolya"
+  }
+ ],
+ "summary": "Alignment was mostly good; fixes needed only for the song/verse lines in 2.XVI, two merged sentences (2.XVII [25], 3.III [430]) and the Roly-Poly speech/song block in 3.III. Guerney is faithful and complete in this chunk; the real differences are a handful of changed figures (forty/twenty minutes, one and a half months/years, twenty/twenty-five versts), churchkhela as 'she-goat', wire as phosphorus, and a corrupted passage in 3.I [5]. Seven scan errors found in the Russian."
+}

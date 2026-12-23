@@ -1,0 +1,704 @@
+[
+ {
+  "reader": "review/reader1.json",
+  "item": {
+   "chapter": "1.1.I/III",
+   "note": "Bracketed translations 'Что? делать?', 'Что? решили?', 'Что? за красавица!' (1.1.I RU[26], RU[11]; 1.1.III RU[8]) have an odd question mark after 'Что'; looks like the printed text of both sources, left unchanged."
+  }
+ },
+ {
+  "reader": "review/reader1.json",
+  "item": {
+   "chapter": "1.1.I",
+   "note": "RU[33] 'une parente à nous' (our relation) is 'a relation of yours' in EN[35]; Maude's wording, left."
+  }
+ },
+ {
+  "reader": "review/reader2.json",
+  "item": {
+   "chapter": "1.1.IV",
+   "note": "EN[23] has doubled closing marks: 'gare à qui la touche!’’ [God' and 'Guai a chi la tocchi!’’'. The first probably should be a single ’ and the second ’”, but could be the Gutenberg quote-nesting; not changed. Also Maude's Italian 'Dio mi l'ha dato' differs from Russian 'Dio mi la dona' (Maude's own text, left)."
+  }
+ },
+ {
+  "reader": "review/reader2.json",
+  "item": {
+   "chapter": "1.1.V",
+   "note": "RU[35] 'я тебе во всем помога' looks like a typo for 'помогу' but this is how the old editions print the count's speech; not changed."
+  }
+ },
+ {
+  "reader": "review/reader2.json",
+  "item": {
+   "chapter": "1.1.IV",
+   "note": "EN[5] adds 'to Petersburg' (not in the Russian 'Она приехала теперь'); trivial, not listed as a difference."
+  }
+ },
+ {
+  "reader": "review/reader3.json",
+  "item": "1.1.VII RU[26] 'троюродным дядей по матери' vs EN[25] 'my mother's second cousin': kinship term rendered loosely; left as Maude's choice."
+ },
+ {
+  "reader": "review/reader3.json",
+  "item": "1.1.IX RU[15] '— Да, сказала графиня' lacks the dash before 'сказала' (as in several editions); not changed."
+ },
+ {
+  "reader": "review/reader3.json",
+  "item": "1.1.IX EN[8] 'a government clerk.—I don't know how to hide' has an odd '.—' (period plus dash) where Russian has a semicolon-like pause; probably in Maude's printed text, not changed."
+ },
+ {
+  "reader": "review/reader4.json",
+  "item": {
+   "chapter": "1.1.XI",
+   "ru_par": 32,
+   "note": "Footnote 'à la lettre [иногда]' looks wrong (Maude: 'literally'; expected 'буквально'); both Russian sources seem to agree, so left alone."
+  }
+ },
+ {
+  "reader": "review/reader4.json",
+  "item": {
+   "chapter": "1.1.XII",
+   "ru_par": 33,
+   "note": "'благодеянии' (for благодеяния) and 'filleuil' (for filleul) look like errors but appear in both sources; probably original misprints, left alone."
+  }
+ },
+ {
+  "reader": "review/reader4.json",
+  "item": {
+   "chapter": "1.1.XV",
+   "ru_par": 25,
+   "note": "'обратилась к графу; целовавшему ее руку' has a semicolon where a comma is expected; left alone."
+  }
+ },
+ {
+  "reader": "review/reader5.json",
+  "item": {
+   "chapter": "1.1.XIX",
+   "ru_par": 19,
+   "note": "RU 'перчатку [от] адъютанта': stray square brackets around 'от' (probably an editorial insertion in WS); left untouched, no equivalent in AZ check."
+  }
+ },
+ {
+  "reader": "review/reader5.json",
+  "item": {
+   "chapter": "1.1.XVII",
+   "ru_par": 25,
+   "note": "After the ru_fixes, WS RU[25] becomes one paragraph holding narrative + song; the English has them as EN[25] and EN[26]-EN[28] (song in three pieces), hence the 1:4 alignment."
+  }
+ },
+ {
+  "reader": "review/reader5.json",
+  "item": {
+   "chapter": "1.1.XIX",
+   "ru_par": 11,
+   "note": "RU 'intérèts' (accent) vs 'intérêts' in RU[12]: French spelling in Tolstoy's original, left."
+  }
+ },
+ {
+  "reader": "review/reader6.json",
+  "item": "1.1.XXI EN[43] (Bald Hills, Prince Nicholas Andreevich) belongs to the next Russian chapter 1.1.XXII (RU opening 'В Лысых Горах...'); it has been left attached to the last group of XXI and should be moved to XXII by the editor."
+ },
+ {
+  "reader": "review/reader6.json",
+  "item": "1.1.XXI EN[5], EN[9]: Maude calls the speaker 'the younger of the two speakers/ladies' for the eldest princess (RU 'княжна'); relative to Anna Mikhaylovna this is possible, so not reported as an error."
+ },
+ {
+  "reader": "review/reader7.json",
+  "item": "1.1.XXII RU[29]: 'чудовише' (old-style or typo for 'чудовище'); left unchanged as possibly original spelling."
+ },
+ {
+  "reader": "review/reader7.json",
+  "item": "1.1.XXII RU[29]/RU[30]/RU[34]/RU[37]: Russian names printed in Cyrillic inside the French text (Безухов, Анна Михайловна, Лысые Горы, m-lle Бурьен in XXIII RU[14]); left unchanged as this is how the 1937 edition prints them."
+ },
+ {
+  "reader": "review/reader7.json",
+  "item": "1.1.XXII RU[29]: the Russian bracketed translation of Julie's whole letter is placed in the middle of the French (before 'L’un de mes deux frères'); this is the source structure (footnote translation), not an English discrepancy. The same applies to RU[34] (Mary's letter)."
+ },
+ {
+  "reader": "review/reader7.json",
+  "item": "1.1.XXIII RU[48]: stray closing guillemet after 'quand reviendra»'; left as printed in source."
+ },
+ {
+  "reader": "review/reader9.json",
+  "item": "1.2.III EN[56]: footnote bracket in 'Quarante mille...' passage was '[(2) “It is all...”](2)'; I removed the '(2)' markers keeping the brackets."
+ },
+ {
+  "reader": "review/reader9.json",
+  "item": "1.2.II EN[51] 'four miles' vs RU 'верст пять' and 1.2.IV EN[96] 'two miles' vs 'трех верстах': Maude's own rendering, left."
+ },
+ {
+  "reader": "review/reader10.json",
+  "item": {
+   "chapter": "1.2.VII",
+   "note": "RU[4] 'кутасы' (tassels) rendered 'shoulder straps' by Maude; ordinary free rendering, left alone."
+  }
+ },
+ {
+  "reader": "review/reader10.json",
+  "item": {
+   "chapter": "1.2.VIII",
+   "note": "EN[25] 'interrupted the officer of the suite, \"You must be quick' has capital Y after a comma; style, left."
+  }
+ },
+ {
+  "reader": "review/reader11.json",
+  "item": {
+   "chapter": "1.2.X",
+   "note": "EN[11] 'pour the Orthodox Russian army' mixes English into the French; looks like Maude's own rendering of the Russian-in-French phrase, left."
+  }
+ },
+ {
+  "reader": "review/reader11.json",
+  "item": {
+   "chapter": "1.2.XII",
+   "note": "EN[54] 'reach your regiment' for 'до армии' (army): minor, left."
+  }
+ },
+ {
+  "reader": "review/reader11.json",
+  "item": {
+   "chapter": "1.2.XIV",
+   "note": "RU[11] 'власти полномочия' looks odd but may be in the 1937 text; left."
+  }
+ },
+ {
+  "reader": "review/reader12.json",
+  "item": "1.2.XIX G5: Maude calls the infantry commander 'general' where RU[5] says 'пехотный полковник' (RU later says генерал); left as is."
+ },
+ {
+  "reader": "review/reader12.json",
+  "item": "1.2.XVII RU[8] 'Très drôle' (very amusing) rendered 'very strange' by Maude; judged free phrasing, not reported."
+ },
+ {
+  "reader": "review/reader13.json",
+  "item": "1.2.XXI G50/G51: the sentence 'Все помолчали.' ends RU[51] but 'All were silent.' opens EN[51] (sentence-level offset in Maude's paragraph cut); paragraph pairing is acceptable, left as is."
+ },
+ {
+  "reader": "review/reader13.json",
+  "item": "1.2.XXI RU[18] vs EN[17]: Maude merges the dialogue lines into the narrative paragraph; pairing RU[17,18]/EN[17] is correct."
+ },
+ {
+  "reader": "review/reader14.json",
+  "item": "1.3.III en_par 42: 'overcoat' for 'камзол' (waistcoat/coat) is loose but harmless; left alone."
+ },
+ {
+  "reader": "review/reader15.json",
+  "item": "1.3.V RU[39]: Russian text has 'говорила княжна Марья, et je tâcherai' with the French split around the speaker tag; this is Tolstoy's own printing, left as is."
+ },
+ {
+  "reader": "review/reader17.json",
+  "item": {
+   "chapter": "1.3.XIII",
+   "note": "RU[7] 'А кто ё знает' kept as printed (dialect spelling)."
+  }
+ },
+ {
+  "reader": "review/reader17.json",
+  "item": {
+   "chapter": "1.3.XII",
+   "note": "RU[29] has an editorial '[ни]' inside Tolstoy's text; left alone."
+  }
+ },
+ {
+  "reader": "review/reader17.json",
+  "item": {
+   "chapter": "1.3.X",
+   "note": "English EN[0] adds 'of November' to the date (sixteenth); harmless addition, not reported."
+  }
+ },
+ {
+  "reader": "review/reader18.json",
+  "item": {
+   "chapter": "1.3.XV",
+   "ru_par": 17,
+   "note": "Bracketed translation 'Что? делают, что? делают!' has a stray question mark after 'Что' (also 'всё, что? будет возможно' in par 40). May be a source artefact or original typography; not changed."
+  }
+ },
+ {
+  "reader": "review/reader22.json",
+  "item": {
+   "chapter": "2.1.XV",
+   "en_par": 22,
+   "note": "EN 'It's one—let them sing!' for RU 'всё равно'; Maude probably 'It's all one'; possible dropped word 'all', not fixed"
+  }
+ },
+ {
+  "reader": "review/reader22.json",
+  "item": {
+   "chapter": "2.2.II",
+   "ru_par": 9,
+   "note": "RU 'каменьщиков, сказал проезжий' lacks the dash before 'сказал'; may be source typo, not fixed"
+  }
+ },
+ {
+  "reader": "review/reader22.json",
+  "item": {
+   "chapter": "2.1.XVI",
+   "ru_par": 12,
+   "note": "RU 'рыдая, простите меня!' lacks dash; likely as printed, not fixed"
+  }
+ },
+ {
+  "reader": "review/reader23.json",
+  "item": {
+   "chapter": "2.2.VI",
+   "note": "EN[11] has 'M. Kronq' for 'M-r Kroug'; probably a scan/original error for 'Kroug' or 'Krug', not changed."
+  }
+ },
+ {
+  "reader": "review/reader23.json",
+  "item": {
+   "chapter": "2.2.IV",
+   "note": "Other stray line-start quote marks in RU[10]/RU[11] (e.g. '«кто бы он ни был', '«Будь ласков') are print artifacts of the 1937 edition, left alone."
+  }
+ },
+ {
+  "reader": "review/reader23.json",
+  "item": {
+   "chapter": "2.2.III",
+   "note": "RU[16] 'высокий, белый жабо' gender of 'жабо' left as in source."
+  }
+ },
+ {
+  "reader": "review/reader24.json",
+  "item": "2.2.IX RU[6]: 'par lui-mème' has a grave accent (mème for même); possibly Tolstoy's printed form, left alone."
+ },
+ {
+  "reader": "review/reader24.json",
+  "item": "2.2.XI EN[58]: 'Yúkhnovna' for Юхнов and 'paymaster's clerk' for протоколист look like Maude's own choices; left alone."
+ },
+ {
+  "reader": "review/reader25.json",
+  "item": "2.2.XVII caption: the town is not named in the chapter, so the caption says only 'hospital'"
+ },
+ {
+  "reader": "review/reader25.json",
+  "item": "2.2.XVI EN[1]: Maude 'roan horses' (XV) for рыжих лошадей (chestnut/red); minor, left alone"
+ },
+ {
+  "reader": "review/reader26.json",
+  "item": {
+   "chapter": "2.2.XX",
+   "note": "EN[4] 'hand the letter to the Emperor myself so much the worse for Drubetskóy' lacks a stop/semicolon after 'myself' (RU has a colon). Possibly the original punctuation of the edition; left alone."
+  }
+ },
+ {
+  "reader": "review/reader26.json",
+  "item": {
+   "chapter": "2.2.XXI",
+   "note": "RU[22] 'угащивать' (угощать) and RU[1] 'Аустерлице' vs 'Аустерлица' elsewhere look like old-orthography/printed forms; left alone."
+  }
+ },
+ {
+  "reader": "review/reader26.json",
+  "item": {
+   "chapter": "2.2.XXI / 2.3.I",
+   "note": "Chapter boundary is wrong in the English: EN[42-44] at the end of 2.2.XXI belong to the start of 2.3.I (see alignment_fixes)."
+  }
+ },
+ {
+  "reader": "review/reader27.json",
+  "item": "2.3.VI par 9: '50 лет' versus Maude's 'a hundred and fifty years'; left unchanged, possibly a lost digit in both Russian sources."
+ },
+ {
+  "reader": "review/reader28.json",
+  "item": {
+   "chapter": "2.3.XIV",
+   "ru_par": 8,
+   "note": "'масака бархатное платье' in RU: odd word 'масака' (Maude: claret-colored); left as is, probably original."
+  }
+ },
+ {
+  "reader": "review/reader28.json",
+  "item": {
+   "chapter": "2.3.XV",
+   "ru_par": 1,
+   "note": "'глаза ее разбегались' rendered 'her eyes growing misty'; loose but acceptable, not reported."
+  }
+ },
+ {
+  "reader": "review/reader29.json",
+  "item": {
+   "chapter": "2.3.XVI",
+   "en_par": 13,
+   "note": "'scarcely had he embraced ... than the wine of her charm' (missing comma/'when'); probably Maude's original, left unchanged."
+  }
+ },
+ {
+  "reader": "review/reader29.json",
+  "item": {
+   "chapter": "2.3.XX",
+   "en_par": 6,
+   "note": "RU 'в восемь часов без четверти' (7:45) vs EN 'at fifteen minutes to eight' fine; but EN says 'not at ten' which is Maude's clumsy rendering of 'без 10-ти минут'; left."
+  }
+ },
+ {
+  "reader": "review/reader29.json",
+  "item": {
+   "chapter": "2.3.XXII",
+   "en_par": 15,
+   "note": "EN 'a foreign prince of the blood' adds 'foreign/of the blood' to RU 'принц'; minor Maude gloss, not reported."
+  }
+ },
+ {
+  "reader": "review/reader30.json",
+  "item": {
+   "chapter": "2.4.II",
+   "ru_par": 3,
+   "note": "'слетел с шести ступень' looks ungrammatical (expected ступеней) but may be as printed in the 1937 text; not changed."
+  }
+ },
+ {
+  "reader": "review/reader30.json",
+  "item": {
+   "chapter": "2.3.XXIV",
+   "ru_par": 0,
+   "note": "Chapter 2.3.XXIV/XXV boundary in the input: file 2.3.XXV starts at 'Здоровье и характер князя Николая Андреича'; the machine pairing there is correct."
+  }
+ },
+ {
+  "reader": "review/reader32.json",
+  "item": {
+   "chapter": "2.4.VIII",
+   "ru_par": 11,
+   "note": "RU 'Николай не поехал в Москву, графиня, не возобновляла с ним разговора' has a stray comma after 'графиня' (probably a missing 'и'); left untouched as the original punctuation may be Tolstoy's/edition's."
+  }
+ },
+ {
+  "reader": "review/reader36.json",
+  "item": {
+   "chapter": "2.5.XV",
+   "ru_par": 45,
+   "en_par": 47,
+   "note": "RU 'к Курагиным' vs Maude 'the Karágins'' (Maude's own spelling variant of the Kuragins; left untouched)."
+  }
+ },
+ {
+  "reader": "review/reader36.json",
+  "item": {
+   "chapter": "2.5.XVIII",
+   "ru_par": 3,
+   "en_par": 3,
+   "note": "EN 'Márya Dmítrievna was to speak again' (EN[17]) reads oddly for 'начала было опять говорить' ('was about to'); left as Maude's wording."
+  }
+ },
+ {
+  "reader": "review/reader37.json",
+  "item": "3.1.III RU[5]: apparent missing sentence about Borís meeting Hélène (see differences); likely a gap in the Russian source text, wording not checked against a third source."
+ },
+ {
+  "reader": "review/reader37.json",
+  "item": "2.5.XXI G9: EN[9] contains the Speránski sentence (RU[10]) inside the machine group; harmless."
+ },
+ {
+  "reader": "review/reader38.json",
+  "item": {
+   "chapter": "3.1.IV",
+   "ru_par": 17,
+   "note": "Bracket looks damaged: 'charmé de faire votre connaissance, général, [Бальмашев] очень приятно познакомиться с вами, генерал,]' has '[Бальмашев]' closed early and a stray closing ']' at the end; probably the original is '[Бальмашев! очень приятно ... генерал,]'. Not fixed because the exact original is unverified."
+  }
+ },
+ {
+  "reader": "review/reader40.json",
+  "item": "3.1.XIV: RU 'команда дивизионера' rendered 'regimental commander' by Maude; left as is."
+ },
+ {
+  "reader": "review/reader41.json",
+  "item": {
+   "chapter": "3.1.XIX",
+   "ru_par": 9,
+   "note": "'не можете ли вы меня облегчить. — сказал курьер:' has a period before the dash (Maude: 'relieve me of something!'). Original is probably a comma or '!'; left as is."
+  }
+ },
+ {
+  "reader": "review/reader41.json",
+  "item": {
+   "chapter": "3.1.XX",
+   "ru_par": 53,
+   "note": "'— А заметили вы, — сказал Пьер, что сказано: «для совещания».' lacks the closing dash before 'что'; probably the source's own punctuation; left as is."
+  }
+ },
+ {
+  "reader": "review/reader41.json",
+  "item": {
+   "chapter": "3.1.XVIII",
+   "ru_par": 9,
+   "note": "'— Миром, все вместе, ... будем молиться», думала Наташа.' opens with a dash and closes with a guillemet (missing opening «); left as is."
+  }
+ },
+ {
+  "reader": "review/reader41.json",
+  "item": {
+   "chapter": "3.1.XVIII",
+   "ru_par": 11,
+   "note": "'« О мире ангелов' has a space after the opening guillemet; typographical, left as is."
+  }
+ },
+ {
+  "reader": "review/reader42.json",
+  "item": "3.1.XXII RU[6]: 'Чтό ж' carries an odd stress/diacritic letter (ό); left alone as possible deliberate stress mark."
+ },
+ {
+  "reader": "review/reader42.json",
+  "item": "3.1.XXII EN[11]: 'this set and narrow attitude' reads slightly odd (Maude may have 'rigid'); left as is."
+ },
+ {
+  "reader": "review/reader43.json",
+  "item": {
+   "chapter": "3.2.VI",
+   "en_par": 6,
+   "note": "'but at a time like this how they appoint a decrepit, blind old man' looks like a missing 'can' (how can they appoint), but may be as printed in the Gutenberg text; left unchanged."
+  }
+ },
+ {
+  "reader": "review/reader43.json",
+  "item": {
+   "chapter": "3.2.VI",
+   "en_par": 17,
+   "note": "Maude renders the quoted words as 'Your Emperor and the Fatherland award you this honor'; Russian is 'государь и отечество награждают вас' (the sovereign and the fatherland). Minor, not reported as a difference."
+  }
+ },
+ {
+  "reader": "review/reader43.json",
+  "item": {
+   "chapter": "3.2.V",
+   "ru_par": 37,
+   "note": "Russian reads 'нежели наш и он советует' (comma probably missing before 'и') and 'таким славную армию'; both look like Tolstoy's rendering of Bagration's rough letter style, left alone."
+  }
+ },
+ {
+  "reader": "review/reader43.json",
+  "item": {
+   "chapter": "3.2.IV",
+   "en_par": 0,
+   "note": "English adds 'east' ('forty miles east from Smolénsk'); Russian says 'позади его' (behind it). Maude's choice, not reported."
+  }
+ },
+ {
+  "reader": "review/reader44.json",
+  "item": {
+   "chapter": "3.2.VII",
+   "note": "RU[2] reads 'Lelorme d’Ideville. догнал Наполеона' (full stop then lowercase), probably a lost Tolstoy footnote marker; left as is. Maude spells the name 'Lelorgne'."
+  }
+ },
+ {
+  "reader": "review/reader44.json",
+  "item": {
+   "chapter": "3.2.VIII",
+   "note": "RU[28] 'Душа, душа болит' is rendered by Maude 'My mind, my mind aches?'; free but left unreported."
+  }
+ },
+ {
+  "reader": "review/reader44.json",
+  "item": {
+   "chapter": "3.2.X",
+   "note": "RU[43] 'вели от меня ключи, принять' has a comma probably not in the original; left as is."
+  }
+ },
+ {
+  "reader": "review/reader45.json",
+  "item": "3.2.XIV RU[47]: 'по и ей казалось' fixed to 'но и ей' on the strength of the sense (Maude: 'happiness did not appear impossible'); the printed 1937 text is believed to read 'но'."
+ },
+ {
+  "reader": "review/reader45.json",
+  "item": "3.2.XV EN[5],[7],[9],[25],[31],[33]: Maude renders Denísov's burr (w for r) which the Russian text does not print; left as is, original rendering, not a fault."
+ },
+ {
+  "reader": "review/reader46.json",
+  "item": "3.2.XIX RU[15]: 'на Шевардинской редут' looks like a case slip (Шевардинский), but could be a 1937 text form; left unchanged."
+ },
+ {
+  "reader": "review/reader46.json",
+  "item": "3.2.XVIII: Maude places '(This was the battle of Shevárdino.)' before the sentence about the earth trembling; Russian puts it after the question about who won. Treated as free reordering, not reported."
+ },
+ {
+  "reader": "review/reader47.json",
+  "item": {
+   "chapter": "3.2.XXV",
+   "note": "Group 28 ends with the Russian 'Все помолчали.' while the English puts 'All were silent.' at the start of the next paragraph (G29); the boundary is off by one sentence but the pairing is left as is."
+  }
+ },
+ {
+  "reader": "review/reader47.json",
+  "item": {
+   "chapter": "3.2.XXVII",
+   "note": "EN[22] 'Pernetti and Fouché; which were to come in line' has an odd semicolon; may be Maude's own punctuation, left untouched."
+  }
+ },
+ {
+  "reader": "review/reader47.json",
+  "item": {
+   "chapter": "3.2.XXV",
+   "note": "German 'im Raum' (RU) vs 'in Raum' (EN) in the quoted phrase: left as printed."
+  }
+ },
+ {
+  "reader": "review/reader48.json",
+  "item": "3.2.XXXII caption: chapter has Pierre's escape from the explosion, return to the redoubt, the hand-to-hand with the French officer and the retaken battery."
+ },
+ {
+  "reader": "review/reader48.json",
+  "item": "3.2.XXIX RU[19] ends with 'Voilà tout' while EN[20] folds it into 'That's all' - fine. EN[19] 'Napoleon suddenly gave a new one' fine."
+ },
+ {
+  "reader": "review/reader48.json",
+  "item": "3.2.XXXI RU[74] 'вдруг он вспомнил он' fix is a guess at original 'вдруг вспомнил он'; could instead be 'подумал он' (no second source file given)."
+ },
+ {
+  "reader": "review/reader49.json",
+  "item": "3.2.XXXVIII RU[12]: 'J’eus demandé' (Napoleon's text has 'J’eusse demandé' in standard editions) and no closing guillemet at the end of RU[12]; both look like source features, left alone."
+ },
+ {
+  "reader": "review/reader49.json",
+  "item": "3.2.XXXVIII RU[8]-RU[14] hold the French quotation and RU[15] holds its whole bracketed Russian translation; EN[9]-EN[15] translate it. Pairing left as machine made it, as that is the natural layout."
+ },
+ {
+  "reader": "review/reader50.json",
+  "item": "3.3.VI RU[3]/EN[3]: machine EN[3] already ends with a sentence belonging to RU[5]; handled by the alignment fix above."
+ },
+ {
+  "reader": "review/reader50.json",
+  "item": "3.3.VI RU[4] 'l’egoisme' (for 'l’égoïsme') left as printed; Tolstoy's own French, not clearly an error."
+ },
+ {
+  "reader": "review/reader50.json",
+  "item": "3.3.II RU[1] 'Ни то ни другое войско не распадаются' left as printed (old usage)."
+ },
+ {
+  "reader": "review/reader51.json",
+  "item": {
+   "chapter": "3.3.XII",
+   "note": "EN[1] 'when her youngest: the scapegrace who had been bad at lessons' has an odd colon (likely comma/dash in original); left untouched."
+  }
+ },
+ {
+  "reader": "review/reader51.json",
+  "item": {
+   "chapter": "3.3.VIII",
+   "note": "G24: EN[24] already contains the translation of 'Ну, прощавай! Петр Кирилович, кажись?' (RU[25] first sentence); pairing RU[24,25]/EN[24,25] acceptable, left as is."
+  }
+ },
+ {
+  "reader": "review/reader51.json",
+  "item": {
+   "chapter": "3.3.XIII",
+   "note": "RU[6] 'белый носовой платок' vs EN 'clean pocket handkerchief': free rendering, not reported."
+  }
+ },
+ {
+  "reader": "review/reader52.json",
+  "item": {
+   "chapter": "3.3.XVI",
+   "ru_par": 19,
+   "note": "'к чорту, к чорту, к чорту и к к чорту' has a doubled 'к'; both sources agree, may be Tolstoy's stammer or an old misprint; not changed."
+  }
+ },
+ {
+  "reader": "review/reader52.json",
+  "item": {
+   "chapter": "3.3.XVIII",
+   "en_par": 29,
+   "note": "Maude 'Súkharev market' where Russian has 'у Сухаревой башни'; Maude's choice, not changed."
+  }
+ },
+ {
+  "reader": "review/reader54.json",
+  "item": "3.3.XXVIII RU[31]: the printed bracket translation covers both RU[30] and RU[31] (source quirk), left alone."
+ },
+ {
+  "reader": "review/reader54.json",
+  "item": "3.3.XXVIII RU[22] \"m-r Ramball'я\" and RU[16] \"за-ворот\" look like original Tolstoy forms, left alone."
+ },
+ {
+  "reader": "review/reader55.json",
+  "item": "3.3.XXXI RU[5], RU[12-16]: dashes without a following space ('—умоляющим', '—сказала', '—сказала графиня'); left as printed in source, likely typographic only."
+ },
+ {
+  "reader": "review/reader56.json",
+  "item": "3.3.XXXII EN[16]: 'remembered being wounded and how was when he asked to be carried' looks broken (missing words) but Maude's exact wording is not known; left alone."
+ },
+ {
+  "reader": "review/reader56.json",
+  "item": "3.3.XXXIII RU[12]: 'сквозь рыдания. Девочку!...' probably lacks a dash before 'Девочку' (printed '— Девочку'); left alone."
+ },
+ {
+  "reader": "review/reader56.json",
+  "item": "3.3.XXXIV EN[28] adds 'in poor Russian' (Maude's gloss on 'Ти кто?'); not a fault."
+ },
+ {
+  "reader": "review/reader58.json",
+  "item": "4.1.IX/X: the Russian chapter division puts the first examination of Pierre and the move to Crimean ford in IX and the Davout interview in X; matches English content, no issue."
+ },
+ {
+  "reader": "review/reader59.json",
+  "item": "4.1.XII EN[43]: Maude's quotation marks around the father's speech are unbalanced ('...would have had to go.' called us all'); left as original."
+ },
+ {
+  "reader": "review/reader60.json",
+  "item": "4.2.VI G12-13: the closing words of EN[14] ('Forward, with God's aid!') correspond to RU[13] 'С Богом!', but they sit inside one English paragraph, so no alignment fix is possible."
+ },
+ {
+  "reader": "review/reader60.json",
+  "item": "4.1.XVI RU[0]/RU[1]: rows of dots; see ru_source_decisions."
+ },
+ {
+  "reader": "review/reader61.json",
+  "item": "4.2.X RU[23]: 'как диким фигура вырезанная на носу корабля представлялась силою' reads oddly (later editions: 'как дикому представляется фигура...'); left unchanged as possibly the printed text."
+ },
+ {
+  "reader": "review/reader61.json",
+  "item": "4.2.X RU[13] 'réfocité', RU[6] 'l'égise': Tolstoy's printed French, left as is."
+ },
+ {
+  "reader": "review/reader62.json",
+  "item": "4.2.XIX ru: 'правианту' (RU[2]) looks like an old/odd spelling of 'провианту'; left unchanged."
+ },
+ {
+  "reader": "review/reader62.json",
+  "item": "4.3.II en par 9: 'in two—or three-line formation' possibly Maude's 'two- or three-line'; left."
+ },
+ {
+  "reader": "review/reader64.json",
+  "item": "4.3.XVI RU[3]: Berthier's French has 'etaleurs armes' (probably 'et leurs armes') and 'subsistanses'; left as printed, may be Tolstoy's/edition's own."
+ },
+ {
+  "reader": "review/reader65.json",
+  "item": "4.4.IV G14: the Russian footnote marker '[Записка Вильсона]' (Wilson's memorandum) has no counterpart in the English; footnote only, not reported as a difference."
+ },
+ {
+  "reader": "review/reader65.json",
+  "item": "4.4.VIII G49: RU 'Чтό ... чтό ли' carries odd stress marks in the Russian (original print, left)."
+ },
+ {
+  "reader": "review/reader66.json",
+  "item": "4.4.IX G21/G22: RU[25] ends '— И всё затихло.' and EN[27] begins 'They all grew silent.' before the stars sentence; one English paragraph covers the end of RU[25] and RU[26]; cannot be fixed by regrouping, left as is."
+ },
+ {
+  "reader": "review/reader68.json",
+  "item": "5.1.VI G39/G40: RU[41] begins with 'Вы должны сказать.', which the English places at the end of EN[41] (paragraph break falls differently); not fixable by regrouping."
+ },
+ {
+  "reader": "review/reader68.json",
+  "item": "5.1.V G3: RU[3,4,5] are one English paragraph EN[3]; correct as a merge."
+ },
+ {
+  "reader": "review/reader69.json",
+  "item": "5.1.XI G5: EN[5] contains only the first half of RU[5] and EN[6] begins with the end of RU[5] ('And she would go to the nursery...'), then RU[6]; the pairing RU[5,6]/EN[5,6] is correct as a group, only the internal split differs."
+ },
+ {
+  "reader": "review/reader71.json",
+  "item": "5.2.V RU[6] ends with a stray closing guillemet after '(...задние)»' -- left as printed."
+ },
+ {
+  "reader": "review/reader71.json",
+  "item": "5.2.II G4 and 5.2.VII G1/G3 paragraph splits differ between Russian and Maude; fixed by alignment_fixes."
+ },
+ {
+  "reader": "review/reader72.json",
+  "item": {
+   "chapter": "5.2.IX",
+   "ru_par": 25,
+   "note": "Russian says 'тем более свободными и менее подлежащими необходимости, чем более известны нам ... законы', which contradicts the sense and Maude ('more subject to inevitability and the less free'). Expected 'тем менее свободными и более подлежащими'. Same wording in WS and AZ, so left unchanged; the editor may decide."
+  }
+ }
+]

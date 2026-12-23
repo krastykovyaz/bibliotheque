@@ -1,0 +1,2262 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 0,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    }
+   ],
+   "why": "Each English paragraph translates one Russian paragraph (EN0 = RU0+RU1)."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      9,
+      10
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "Dialogue lines separated; EN7 covers RU9 and the introduction RU10."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 4,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": []
+    }
+   ],
+   "why": "EN13 renders RU16 (and RU17) as a dialogue line; RU17 has no separate English."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 7,
+   "replace_groups_to_index": 7,
+   "new_groups": [
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      17
+     ]
+    }
+   ],
+   "why": "EN15=RU19, EN16=RU20+21, EN17=RU22."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 15,
+   "replace_groups_to_index": 15,
+   "new_groups": [
+    {
+     "ru": [
+      31,
+      32
+     ],
+     "en": [
+      25
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      26
+     ]
+    }
+   ],
+   "why": "EN25 contains RU31 and the uncle's speech RU32; EN26 is the nephew's answer RU33."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 18,
+   "replace_groups_to_index": 18,
+   "new_groups": [
+    {
+     "ru": [
+      36
+     ],
+     "en": [
+      29,
+      30
+     ]
+    },
+    {
+     "ru": [
+      37
+     ],
+     "en": [
+      31
+     ]
+    }
+   ],
+   "why": "RU36 is rendered by EN29 and EN30 (the monologue); EN31 is RU37."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 19,
+   "replace_groups_to_index": 20,
+   "new_groups": [
+    {
+     "ru": [
+      38
+     ],
+     "en": [
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "ru": [
+      39
+     ],
+     "en": [
+      37
+     ]
+    },
+    {
+     "ru": [
+      40
+     ],
+     "en": [
+      38
+     ]
+    },
+    {
+     "ru": [
+      41,
+      42
+     ],
+     "en": [
+      39
+     ]
+    }
+   ],
+   "why": "EN36 is the last sentence of RU38 (machine put it with RU39); EN37..EN39 then match RU39..RU42 one to one."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 37,
+   "replace_groups_to_index": 58,
+   "new_groups": [
+    {
+     "ru": [
+      59
+     ],
+     "en": [
+      57
+     ]
+    },
+    {
+     "ru": [
+      60
+     ],
+     "en": [
+      58,
+      59
+     ]
+    },
+    {
+     "ru": [
+      61,
+      62
+     ],
+     "en": [
+      60
+     ]
+    },
+    {
+     "ru": [
+      63
+     ],
+     "en": [
+      61
+     ]
+    },
+    {
+     "ru": [
+      64
+     ],
+     "en": [
+      62
+     ]
+    },
+    {
+     "ru": [
+      65
+     ],
+     "en": [
+      63
+     ]
+    },
+    {
+     "ru": [
+      66
+     ],
+     "en": [
+      64
+     ]
+    },
+    {
+     "ru": [
+      67
+     ],
+     "en": [
+      65
+     ]
+    },
+    {
+     "ru": [
+      68
+     ],
+     "en": [
+      66
+     ]
+    },
+    {
+     "ru": [
+      69
+     ],
+     "en": [
+      67
+     ]
+    },
+    {
+     "ru": [
+      70
+     ],
+     "en": [
+      68
+     ]
+    },
+    {
+     "ru": [
+      71
+     ],
+     "en": [
+      69
+     ]
+    },
+    {
+     "ru": [
+      72
+     ],
+     "en": [
+      70
+     ]
+    },
+    {
+     "ru": [
+      73
+     ],
+     "en": [
+      71
+     ]
+    },
+    {
+     "ru": [
+      74
+     ],
+     "en": [
+      72
+     ]
+    },
+    {
+     "ru": [
+      75
+     ],
+     "en": [
+      73
+     ]
+    },
+    {
+     "ru": [
+      76
+     ],
+     "en": [
+      74
+     ]
+    },
+    {
+     "ru": [
+      77
+     ],
+     "en": [
+      75
+     ]
+    },
+    {
+     "ru": [
+      78
+     ],
+     "en": [
+      76
+     ]
+    },
+    {
+     "ru": [
+      79
+     ],
+     "en": [
+      77
+     ]
+    },
+    {
+     "ru": [
+      80
+     ],
+     "en": [
+      78
+     ]
+    },
+    {
+     "ru": [
+      81
+     ],
+     "en": [
+      79,
+      80
+     ]
+    },
+    {
+     "ru": [
+      82
+     ],
+     "en": [
+      81
+     ]
+    },
+    {
+     "ru": [
+      83
+     ],
+     "en": [
+      82
+     ]
+    },
+    {
+     "ru": [
+      84
+     ],
+     "en": [
+      83
+     ]
+    },
+    {
+     "ru": [
+      85
+     ],
+     "en": [
+      84
+     ]
+    },
+    {
+     "ru": [
+      86
+     ],
+     "en": [
+      85
+     ]
+    },
+    {
+     "ru": [
+      87
+     ],
+     "en": [
+      86
+     ]
+    },
+    {
+     "ru": [
+      88,
+      89,
+      90
+     ],
+     "en": [
+      87
+     ]
+    },
+    {
+     "ru": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+     ],
+     "en": [
+      88,
+      89
+     ]
+    },
+    {
+     "ru": [
+      100
+     ],
+     "en": [
+      90
+     ]
+    },
+    {
+     "ru": [
+      101
+     ],
+     "en": [
+      91
+     ]
+    },
+    {
+     "ru": [
+      102
+     ],
+     "en": [
+      92
+     ]
+    },
+    {
+     "ru": [
+      103
+     ],
+     "en": [
+      93
+     ]
+    },
+    {
+     "ru": [
+      104,
+      105
+     ],
+     "en": [
+      94
+     ]
+    },
+    {
+     "ru": [
+      106,
+      107
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      108
+     ],
+     "en": []
+    }
+   ],
+   "why": "From G37 on the machine alignment slips (EN57 renders only RU59 in abridged form, and every later English paragraph is paired with the wrong Russian one). Hogarth abridges RU59 heavily and drops RU89, 91, 92, 95-99, 106-108; the remaining paragraphs map one to one as given. EN88/EN89 render RU94/RU93 in reverse order, so RU91-99 are bundled with EN88-89."
+  },
+  {
+   "chapter": "2.IV",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5
+     ],
+     "en": [
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      7,
+      8,
+      9
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "EN0 summarises RU0 and the start of RU1; the machine groups lag one paragraph behind from G1 to G4."
+  },
+  {
+   "chapter": "2.IV",
+   "replace_groups_from_index": 19,
+   "replace_groups_to_index": 22,
+   "new_groups": [
+    {
+     "ru": [
+      27
+     ],
+     "en": [
+      24,
+      25
+     ]
+    },
+    {
+     "ru": [
+      28,
+      29
+     ],
+     "en": [
+      26,
+      27
+     ]
+    },
+    {
+     "ru": [
+      30
+     ],
+     "en": [
+      28
+     ]
+    },
+    {
+     "ru": [
+      31
+     ],
+     "en": [
+      29
+     ]
+    },
+    {
+     "ru": [
+      32
+     ],
+     "en": [
+      30
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      31
+     ]
+    },
+    {
+     "ru": [
+      34
+     ],
+     "en": [
+      32,
+      33
+     ]
+    }
+   ],
+   "why": "EN27 is Chichikov's remark RU29 (machine put RU29 in the next group); EN31 is Chichikov's reply RU33 (machine put it with RU34)."
+  },
+  {
+   "chapter": "2.IV",
+   "replace_groups_from_index": 32,
+   "replace_groups_to_index": 32,
+   "new_groups": [
+    {
+     "ru": [
+      45,
+      46
+     ],
+     "en": [
+      43
+     ]
+    },
+    {
+     "ru": [
+      47
+     ],
+     "en": [
+      44
+     ]
+    },
+    {
+     "ru": [
+      48
+     ],
+     "en": [
+      45
+     ]
+    }
+   ],
+   "why": "EN43=RU45+46, EN44=RU47, EN45=RU48."
+  },
+  {
+   "chapter": "2.IV",
+   "replace_groups_from_index": 74,
+   "replace_groups_to_index": 77,
+   "new_groups": [
+    {
+     "ru": [
+      95
+     ],
+     "en": [
+      94
+     ]
+    },
+    {
+     "ru": [
+      96
+     ],
+     "en": [
+      95
+     ]
+    },
+    {
+     "ru": [
+      97,
+      98
+     ],
+     "en": [
+      96
+     ]
+    },
+    {
+     "ru": [
+      99,
+      100
+     ],
+     "en": [
+      97
+     ]
+    },
+    {
+     "ru": [
+      101
+     ],
+     "en": [
+      98
+     ]
+    },
+    {
+     "ru": [
+      102
+     ],
+     "en": [
+      99
+     ]
+    },
+    {
+     "ru": [
+      103,
+      104
+     ],
+     "en": [
+      100
+     ]
+    },
+    {
+     "ru": [
+      105
+     ],
+     "en": [
+      101
+     ]
+    }
+   ],
+   "why": "EN96 opens with RU97 (kvass) and continues with RU98; EN97 is RU99-100; EN98 is RU101, EN99 is RU102, EN100 RU103-104; the machine groups are shifted by one."
+  },
+  {
+   "chapter": "2.IV",
+   "replace_groups_from_index": 86,
+   "replace_groups_to_index": 96,
+   "new_groups": [
+    {
+     "ru": [
+      115
+     ],
+     "en": [
+      111
+     ]
+    },
+    {
+     "ru": [
+      116
+     ],
+     "en": [
+      112
+     ]
+    },
+    {
+     "ru": [
+      117
+     ],
+     "en": [
+      113
+     ]
+    },
+    {
+     "ru": [
+      118
+     ],
+     "en": [
+      114
+     ]
+    },
+    {
+     "ru": [
+      119
+     ],
+     "en": [
+      115
+     ]
+    },
+    {
+     "ru": [],
+     "en": [
+      116
+     ]
+    },
+    {
+     "ru": [
+      120
+     ],
+     "en": [
+      117
+     ]
+    },
+    {
+     "ru": [
+      121
+     ],
+     "en": [
+      118
+     ]
+    },
+    {
+     "ru": [
+      122
+     ],
+     "en": [
+      119
+     ]
+    },
+    {
+     "ru": [
+      123,
+      124
+     ],
+     "en": [
+      120
+     ]
+    },
+    {
+     "ru": [
+      125
+     ],
+     "en": [
+      121
+     ]
+    },
+    {
+     "ru": [
+      126
+     ],
+     "en": [
+      122
+     ]
+    },
+    {
+     "ru": [
+      127
+     ],
+     "en": [
+      123
+     ]
+    },
+    {
+     "ru": [
+      128,
+      129
+     ],
+     "en": [
+      124
+     ]
+    },
+    {
+     "ru": [
+      130
+     ],
+     "en": [
+      125
+     ]
+    },
+    {
+     "ru": [
+      131
+     ],
+     "en": [
+      126
+     ]
+    },
+    {
+     "ru": [
+      132
+     ],
+     "en": [
+      127
+     ]
+    },
+    {
+     "ru": [
+      133
+     ],
+     "en": [
+      128,
+      129
+     ]
+    },
+    {
+     "ru": [
+      134
+     ],
+     "en": [
+      130
+     ]
+    },
+    {
+     "ru": [
+      135
+     ],
+     "en": [
+      131
+     ]
+    },
+    {
+     "ru": [],
+     "en": [
+      132
+     ]
+    }
+   ],
+   "why": "Machine groups from G87 on are shifted by one paragraph. The two '§' hiatus notes (EN116, EN132) are English-only groups."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.I",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "на тысячу с лишком верст",
+   "en": "soar a thousand versts towards the heights of heaven",
+   "note": "The range extends over a thousand versts; EN turns this into a vertical height."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "берез, осин и ольх",
+   "en": "elder, birch, and pine",
+   "note": "Aspen and alder are replaced by elder and pine."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 3,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "склизкая бодяга с пловучей яркой зеленью желтых кувшинчиков",
+   "en": "tangle with the water lilies",
+   "note": "Slimy bodyaga weed and yellow water lilies reduced to 'water lilies'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 4,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "отголоски воздушных певцов",
+   "en": "echoes of persons singing in the void of the plain",
+   "note": "The airy singers are birds, not people."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 4,
+   "en_par": 3,
+   "kind": "omission",
+   "ru": "Это были отдаленные деревни; но их уже не мог рассмотреть человеческий глаз",
+   "en": "lie too remote for the eye to discern their details",
+   "note": "Roughly kept; the 'smoking' blue-grey patches are rendered as plaster-like patches."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 6,
+   "en_par": 4,
+   "kind": "number",
+   "ru": "тридцатитрехлетним",
+   "en": "a bachelor of about thirty",
+   "note": "Age 33 blurred to 'about thirty'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 7,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "ловких, уже ныне вовсе исчезающих, отставных штаб-офицеров брандеров",
+   "en": "almost extinct tribe of intelligent staff officers",
+   "note": "'Ловких' (smart/slick) and 'брандеров' (fire-ship officers) are lost; 'intelligent' is a weak guess."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 7,
+   "en_par": 5,
+   "kind": "omission",
+   "ru": "[Да ведь чинишка на нем дрянь]",
+   "en": "To-morrow I must go and see Tientietnikov about his arrears.",
+   "note": "The captain's remark about his wretched rank is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 8,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "коптитель неба",
+   "en": "star-gazer",
+   "note": "Idiom means 'a mere idler/waster of the sky', not a star-gazer; EN invents 'watchers of the skies'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 9,
+   "en_par": 7,
+   "kind": "omission",
+   "ru": "накрошивая хлеба безжалостно",
+   "en": "munching a piece of bread",
+   "note": "Crumbling bread everywhere is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 12,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "показывая кукиш, — баба жесткая в поступках, несмотря на то что охотница была до изюму, пастилы",
+   "en": "don't you wish that I would?",
+   "note": "The fig gesture and the description of Perfilievna's sweet tooth are dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 16,
+   "en_par": 13,
+   "kind": "other",
+   "ru": "Да вот он сидит у окна; он все видит.",
+   "en": "There—sitting by the window, and looking at us!",
+   "note": "EN13 renders RU16 and RU17 together as a dialogue line."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 18,
+   "en_par": 14,
+   "kind": "omission",
+   "ru": "Барин все видел и слышал. И только тогда, когда это делалось до такой степени несносно, что мешало даже ничем не заниматься",
+   "en": "after watching and listening for a time, the barin found it so impossible to concentrate his mind",
+   "note": "Gogol's point is that the noise interfered even with doing nothing; EN says he could not concentrate."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 19,
+   "en_par": 15,
+   "kind": "omission",
+   "ru": "изгрызалось перо, являлись на бумаге рисунки",
+   "en": "a pen had been gnawed awhile, and a few strokes",
+   "note": "Roughly kept (drawings become strokes)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 19,
+   "en_par": 15,
+   "kind": "omission",
+   "ru": "Книга эта читалась вместе с супом, соусом, жарким и даже с пирожным, так что иные блюда оттого стыли",
+   "en": "that reading would continue also during luncheon",
+   "note": "Cold dishes and untouched courses omitted."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 20,
+   "en_par": 16,
+   "kind": "number",
+   "ru": "тридцатидвухлетний",
+   "en": "this man of thirty-three",
+   "note": "RU20 says 32, EN says 33 (RU6 says 33; RU is internally inconsistent)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 20,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "без галстука",
+   "en": "slippers and a dressing-gown",
+   "note": "'Without a necktie' dropped; 'slippers' added."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 20,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "один-одинешенек в целом <мире>",
+   "en": "...",
+   "note": "'Alone in the whole world' dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 22,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "чутьем слышать природу человека",
+   "en": "an extraordinary measure of good sense",
+   "note": "'Instinct for sensing human nature' is rendered as 'good sense'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 23,
+   "en_par": 18,
+   "kind": "addition",
+   "ru": "—",
+   "en": "Consequently, how the boys loved him!",
+   "note": "Hogarth's link word 'Consequently' has no RU counterpart."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 25,
+   "en_par": 20,
+   "kind": "mistranslation",
+   "ru": "Все было в струнку днем и шло попарно, а по ночам развелись кутежи",
+   "en": "by day, there reigned restraint and conspiracy, by night ... chambering and wantonness",
+   "note": "'Conspiracy' is not in RU (marching in pairs); 'secret pranks' otherwise kept."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 25,
+   "en_par": 20,
+   "kind": "name",
+   "ru": "Федор Иванович",
+   "en": "Thedor Ivanovitch",
+   "note": "Name romanised with Th (Hogarth's style)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 26,
+   "en_par": 21,
+   "kind": "mistranslation",
+   "ru": "Директора стали называть Федькой, Булкой и другими разными именами",
+   "en": "tutors and ushers came to be dubbed “Old Thedor,” “Crusty,”",
+   "note": "The nicknames were for the director, not the tutors and ushers."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 26,
+   "en_par": 21,
+   "kind": "mistranslation",
+   "ru": "Мертвечиной отозвалась в устах их мертвая наука",
+   "en": "in the mouths of those teachers a dead language savoured merely of carrion",
+   "note": "'Dead science' is rendered as 'a dead language'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 26,
+   "en_par": 21,
+   "kind": "omission",
+   "ru": "Разврат завелся уже вовсе не детский",
+   "en": "sundry other things began to take place",
+   "note": "The explicit adult debauchery is veiled."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 27,
+   "en_par": 22,
+   "kind": "omission",
+   "ru": "и Бог знает чего он не слушал",
+   "en": "—",
+   "note": "'God knows what else he listened to' dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 27,
+   "en_par": 22,
+   "kind": "omission",
+   "ru": "Не было у него и речи ... Андрей Иванович был нрава тихого",
+   "en": "Nevertheless Tientietnikov, a youth of retiring disposition",
+   "note": "Added 'Nevertheless'; sleeping soul 'сквозь сон' rendered 'despite its dreaminess'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 28,
+   "en_par": 23,
+   "kind": "mistranslation",
+   "ru": "Честолюбивое стремление Андрея Ивановича осадил, однако же, с самого начала его дядя",
+   "en": "the real starting-point of Tientietnikov's ambition was the moment when his uncle",
+   "note": "RU: uncle damped his ambition at the outset; EN reverses the sense into 'starting-point of his ambition'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 28,
+   "en_par": 23,
+   "kind": "addition",
+   "ru": "—",
+   "en": "and that, without that accomplishment, no one could ever hope to become a Minister or Statesman",
+   "note": "Not in the Russian."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 28,
+   "en_par": 23,
+   "kind": "name",
+   "ru": "Онуфрий Иванович",
+   "en": "Onifri Ivanovitch",
+   "note": "Name romanised."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 29,
+   "en_par": 23,
+   "kind": "mistranslation",
+   "ru": "решился он служить по примеру прочих",
+   "en": "to perform his duties in such a manner as should be an example to the rest",
+   "note": "RU: to serve like the others; EN: to be an example to the others."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 31,
+   "en_par": 25,
+   "kind": "name",
+   "ru": "Федор Федорович Леницын",
+   "en": "Thedor Thedorovitch Lienitsin",
+   "note": "Name romanised."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 33,
+   "en_par": 26,
+   "kind": "mistranslation",
+   "ru": "Я — что вы подумаете? — помещик [званье это также не бездельно]",
+   "en": "I am a landowner who has preferred to enter the Public Service",
+   "note": "The Russian says the title of landowner is not an idle one; EN invents 'preferred to enter the Public Service'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 33,
+   "en_par": 26,
+   "kind": "addition",
+   "ru": "начальника отделения Леницына",
+   "en": "a department-directing fool like Lienitsin",
+   "note": "'Fool' is added."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 35,
+   "en_par": 28,
+   "kind": "mistranslation",
+   "ru": "Здесь все-таки на улице попадется навстречу генерал, князь... ну, и газовое освещение, промышленная Европа",
+   "en": "no matter whom you pass in the street, that person represents gas lamps and European civilisation",
+   "note": "Garbled; the uncle names generals, princes, gas lighting and industrial Europe as separate attractions."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 35,
+   "en_par": 28,
+   "kind": "omission",
+   "ru": "Пройдешь и сам мимо какого-нибудь… там…",
+   "en": "—",
+   "note": "Broken-off phrase dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 36,
+   "en_par": 29,
+   "kind": "mistranslation",
+   "ru": "мимо осиновых рощ",
+   "en": "past spinneys of elder",
+   "note": "Aspen groves become elder."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 37,
+   "en_par": 31,
+   "kind": "mistranslation",
+   "ru": "Кички, повязки, повойники, сороки, зипуны и картинно окладистые бороды",
+   "en": "in very variety of picturesque dress and tonsure",
+   "note": "Women's headdresses, zipuns and beards turned into 'dress and tonsure'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 38,
+   "en_par": 32,
+   "kind": "omission",
+   "ru": "на мельницах",
+   "en": "at the threshing-floor, at the kilns, at the wharf",
+   "note": "'At the mills' dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 38,
+   "en_par": 33,
+   "kind": "omission",
+   "ru": "у мужиков ... кустилось просо, а у него едва начинал только идти хлеб в трубку",
+   "en": "the corn had so much as grown to stalk",
+   "note": "Roughly kept."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 39,
+   "en_par": 37,
+   "kind": "addition",
+   "ru": "—",
+   "en": "Indeed, they were terrible folk!",
+   "note": "Hogarth's addition."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 39,
+   "en_par": 37,
+   "kind": "omission",
+   "ru": "«Барин, уйми беса-бабу! Точно черт какой — житья нет от ней!»",
+   "en": "a request that he would rid one or another of his wife",
+   "note": "Direct speech turned into indirect; the 'devil of a woman' lines lost."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 41,
+   "en_par": 39,
+   "kind": "omission",
+   "ru": "И времени никому не было: мальчик с десяти лет уже был помощником во всех работах и там воспитывался.",
+   "en": "scheme resulted in a farce",
+   "note": "The reason why the school failed (no time; boys work from ten) is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 42,
+   "en_par": 39,
+   "kind": "mistranslation",
+   "ru": "красноносый, красноногий мартын, разумеется — птица, а не человек",
+   "en": "a red-billed, red-legged heron",
+   "note": "'Мартын' is a gull-like bird (and the joke that it is a bird, not a man Martyn, is lost)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 43,
+   "en_par": 40,
+   "kind": "mistranslation",
+   "ru": "отставной гусар-поручик",
+   "en": "retired colonel of hussars",
+   "note": "Lieutenant became colonel."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 43,
+   "en_par": 40,
+   "kind": "name",
+   "ru": "Варвар Николаич Вишнепокромов",
+   "en": "Varvar Nikolaievitch Vishnepokromov",
+   "note": "Name romanised."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 42,
+   "en_par": 40,
+   "kind": "other",
+   "ru": "Но и это стало ему наскучать. Скоро он и вовсе перестал ходить в поля",
+   "en": "But soon even this began to pall upon Tientietnikov",
+   "note": "EN40 begins with the end of RU42 (the English paragraph break falls earlier than the Russian one)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 45,
+   "en_par": 42,
+   "kind": "mistranslation",
+   "ru": "всех сословий, и званий, и промыслов",
+   "en": "of every class, of every occupation, of every school of thought",
+   "note": "'Школа мысли' is not in RU; 'промыслов' means trades."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 46,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "[— полмиллиона сидней, увальней и байбаков дремлет непробудно, и редко рождается на Руси муж, умеющий произносить это всемогущее слово]",
+   "en": "our callow youth still lies wrapped in shameful sloth ... God has not yet given us the man able to sound the call",
+   "note": "Editors' bracketed text speaks of half a million sluggards sleeping and a rare man able to say the word; EN paraphrases freely (older composite text)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 47,
+   "en_par": 44,
+   "kind": "omission",
+   "ru": "Отцу было некогда",
+   "en": "treated her always as a toy",
+   "note": "'Father had no time for her' dropped; 'spoiled' recast."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 47,
+   "en_par": 44,
+   "kind": "mistranslation",
+   "ru": "Имя ей было Улинька",
+   "en": "Ulinka",
+   "note": "Name romanised."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 47,
+   "en_par": 44,
+   "kind": "mistranslation",
+   "ru": "в несчастии того самого, на кого гневалась",
+   "en": "fall upon evil times",
+   "note": "'Whom she had formerly disliked' is added; RU: the very person she was angry at."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 48,
+   "en_par": 45,
+   "kind": "mistranslation",
+   "ru": "Скучная жизнь его",
+   "en": "his dreamy life",
+   "note": "'Dull' becomes 'dreamy'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 49,
+   "en_par": 46,
+   "kind": "name",
+   "ru": "графиня Болдырева и княжна Юзякина",
+   "en": "the Countess Bordirev and the Princess Uziakin",
+   "note": "Names romanised/changed (Boldyrev -> Bordirev)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 49,
+   "en_par": 46,
+   "kind": "omission",
+   "ru": "любезнейший, послушай, братец, и даже ты",
+   "en": "he spoke to him familiarly",
+   "note": "The patronising forms of address are not listed."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 51,
+   "en_par": 49,
+   "kind": "mistranslation",
+   "ru": "Разумеется, с этих пор знакомство между ними прекратилось",
+   "en": "Nevertheless, the acquaintance broke off here",
+   "note": "'Of course' becomes 'Nevertheless'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 51,
+   "en_par": 49,
+   "kind": "omission",
+   "ru": "точно какое угощенье гостю, и до того стала ничтожной и сонной его жизнь, что не только перестали уважать его дворовые люди, но чуть не клевали домашние куры",
+   "en": "pairs of worn-out braces adorning the what-not",
+   "note": "The braces as 'refreshment for the guest' and the hens nearly pecking him are softened."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 52,
+   "en_par": 50,
+   "kind": "addition",
+   "ru": "—",
+   "en": "not a word was proceeding either from the butler or the housekeeper",
+   "note": "Hogarth's invention; RU simply has a bustle in the yard (bracketed text)."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 52,
+   "en_par": 50,
+   "kind": "omission",
+   "ru": "в широком сертуке, опоясавший себя носовым платком",
+   "en": "a coachman and a valet",
+   "note": "The valet's wide coat and handkerchief belt dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 53,
+   "en_par": 51,
+   "kind": "addition",
+   "ru": "—",
+   "en": "He was unused to receiving visitors",
+   "note": "Not in the Russian."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 53,
+   "en_par": 51,
+   "kind": "addition",
+   "ru": "—",
+   "en": "sent to question him concerning an abortive society",
+   "note": "RU only says he took him for a Government official."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 53,
+   "en_par": 51,
+   "kind": "addition",
+   "ru": "затеяли какое-то филантропическое общество",
+   "en": "formed a secret society",
+   "note": "'Secret' is added."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 53,
+   "en_par": 51,
+   "kind": "mistranslation",
+   "ru": "под верховным распоряженьем старого плута и масона и тоже карточного игрока, но красноречивейшего человека",
+   "en": "under the presidency of a certain old rascal of a freemason and the ruined gambler aforesaid",
+   "note": "Old rascal/mason was a separate gambler, eloquent; EN conflates with the ruined gambler."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 54,
+   "en_par": 52,
+   "kind": "addition",
+   "ru": "—",
+   "en": "at such an inconvenient hour",
+   "note": "Added."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 56,
+   "en_par": 54,
+   "kind": "addition",
+   "ru": "—",
+   "en": "a literary, knowledge-seeking professor",
+   "note": "'Literary' is added."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 57,
+   "en_par": 55,
+   "kind": "mistranslation",
+   "ru": "высморкался",
+   "en": "sneezed",
+   "note": "He blew his nose, not sneezed."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 57,
+   "en_par": 55,
+   "kind": "omission",
+   "ru": "что много потерпел за правду",
+   "en": "—",
+   "note": "'Suffered much for truth' dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 59,
+   "en_par": 57,
+   "kind": "omission",
+   "ru": "комната, определенная быть кабинетом… ... три стола ... панталоны под фрак ... сапоги ... шкатулка, банка с одеколоном ... Сабля",
+   "en": "From that moment onwards great changes took place in Tientietnikov’s establishment",
+   "note": "The whole long description of Chichikov's rooms, clothes, boots, desk, sabre and the smell of a healthy man is dropped; only 'cleanliness and order' and Petrushka's smell survive."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 59,
+   "en_par": 57,
+   "kind": "omission",
+   "ru": "Половина его, дотоле пребывавшая в слепоте, с заколоченными ставнями, вдруг прозрела и озарилась",
+   "en": "certain of its rooms assumed an unwonted air of cleanliness",
+   "note": "The shuttered half of the house coming to light is lost."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 60,
+   "en_par": 58,
+   "kind": "omission",
+   "ru": "вынимал, например, из кармана серебряную с чернью табакерку ... оборачивал ее быстро пальцем правой, в подобье того, как земная сфера обращается около своей оси",
+   "en": "with equal satisfaction the guest could either play chess or hold his tongue",
+   "note": "The snuff-box business that fills the silences is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 60,
+   "en_par": 58,
+   "kind": "omission",
+   "ru": "В то время, когда один пускал кудреватыми облаками трубочный дым",
+   "en": "—",
+   "note": "The pipe smoke detail is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 61,
+   "en_par": 60,
+   "kind": "mistranslation",
+   "ru": "полезно было даже и в геморроидальном отношении",
+   "en": "benefit him also from the hygienic point of view",
+   "note": "Hemorrhoids replaced by 'hygienic'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 62,
+   "en_par": 60,
+   "kind": "omission",
+   "ru": "Уже голубели пролески",
+   "en": "the dandelion was showing yellow",
+   "note": "Blue squills omitted; anemone called red-pink instead of lilac-pink."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 64,
+   "en_par": 62,
+   "kind": "mistranslation",
+   "ru": "что выбирают весной и осенью за умол муки",
+   "en": "what species of grain was best for spring and autumn grinding",
+   "note": "The Russian asks what toll is taken for grinding flour in spring and autumn."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 65,
+   "en_par": 63,
+   "kind": "addition",
+   "ru": "знала и музыку",
+   "en": "a woman who could both play and sing",
+   "note": "'Sing' is added."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 66,
+   "en_par": 64,
+   "kind": "omission",
+   "ru": "В конце деревни Лысый Пимен, дядя всех крестьян, держал кабак, которому имя было Акулька",
+   "en": "making a practice of resorting to the village tavern in company",
+   "note": "The tavern keeper and the tavern's name are dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 67,
+   "en_par": 65,
+   "kind": "omission",
+   "ru": "[Махнув рукой, говорил он: «Проклятые девки!»]",
+   "en": "—",
+   "note": "The bracketed sentence is not rendered."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 67,
+   "en_par": 65,
+   "kind": "omission",
+   "ru": "заставляли его по нескольким часам стоять вороной",
+   "en": "he would stand for hours wondering which of them was the best",
+   "note": "'Standing like a crow (gaping)' becomes wondering; roughly kept."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 68,
+   "en_par": 66,
+   "kind": "mistranslation",
+   "ru": "И коренной, и Заседатель, и самый чубарый",
+   "en": "both the bay, the Assessor, and the skewbald",
+   "note": "'Коренной' is the wheel/shaft horse, not 'the bay'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 68,
+   "en_par": 66,
+   "kind": "addition",
+   "ru": "—",
+   "en": "True, on this occasion each horse had a stall to himself",
+   "note": "Hogarth's added gloss on the stalls."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 69,
+   "en_par": 67,
+   "kind": "omission",
+   "ru": "Словом, все обжились, как дома. ... Если бы даже пришлось вести дело с дураками круглыми, [он бы и тут не вдруг его начал].",
+   "en": "As for the errand which had hitherto led Chichikov to travel about Russia",
+   "note": "The opening 'everybody was at home' and the point that he would be careful even with complete fools are dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 69,
+   "en_par": 67,
+   "kind": "addition",
+   "ru": "—",
+   "en": "very cautiously and secretly",
+   "note": "'Secretly' added."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 73,
+   "en_par": 71,
+   "kind": "mistranslation",
+   "ru": "Подруги жизни",
+   "en": "A female friend or two",
+   "note": "'Companion of life' means a wife; EN gives a joking 'female friend or two'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 79,
+   "en_par": 77,
+   "kind": "addition",
+   "ru": "—",
+   "en": "To-day, as I was walking round your property, I could not help thinking",
+   "note": "Not in the Russian."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 84,
+   "en_par": 83,
+   "kind": "omission",
+   "ru": "Ты — это значит: «Помни, что ты дрянь; я принимаю тебя потому только, что нет никого лучше; а приехала какая-нибудь княжна Юзякина — ты знай свое место, стой у порога»",
+   "en": "The offence lay, rather, in the insult conveyed in the General’s tone.",
+   "note": "Tientietnikov's explanation of what the 'ty' implies is reduced to one sentence."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 87,
+   "en_par": 86,
+   "kind": "omission",
+   "ru": "Да какой же это поступок! Это даже не поступок",
+   "en": "Certainly. No great harm had been done?",
+   "note": "Rendered very loosely; Tientietnikov's 'How not an act?' (RU88) is not rendered."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 89,
+   "en_par": 86,
+   "kind": "omission",
+   "ru": "Это генеральская привычка, а не поступок: они всем говорят «ты». Да впрочем, почему ж этого и не позволить заслуженному, почтенному человеку?..",
+   "en": "—",
+   "note": "Chichikov's argument that generals say 'ty' to everyone is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 90,
+   "en_par": 87,
+   "kind": "mistranslation",
+   "ru": "Если бы он был старик, бедняк, не горд, не чванлив, не генерал, я бы тогда позволил ему говорить мне ты и принял бы даже почтительно.",
+   "en": "Had he been an old man in a humble station of life, instead of a proud and swaggering officer, I should not have minded so much.",
+   "note": "'Not a general' becomes 'officer'; the 'I would have accepted it respectfully' is softened; last sentence 'could not and would not brook' is added."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 91,
+   "en_par": 88,
+   "kind": "omission",
+   "ru": "«Он совсем дурак, — подумал про себя Чичиков, — оборвышу позволить, а генералу не позволить!..»",
+   "en": "—",
+   "note": "Chichikov's thought that Tientietnikov is a fool is not rendered."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 92,
+   "en_par": 88,
+   "kind": "omission",
+   "ru": "— Хорошо, — сказал он вслух, — положим, он вас оскорбил, зато вы и поквитались с ним ... Да вы не отыщете теперь во всем свете такого, который бы не плевался.",
+   "en": "—",
+   "note": "Chichikov's whole speech (you are even; a man must go straight to his goal; everyone spits) is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 94,
+   "en_par": 88,
+   "kind": "other",
+   "ru": "«Какой, однако же, чудак этот Тентетников!» — думал между тем Чичиков.",
+   "en": "“A curious fellow, this Tientietnikov!” thought Chichikov to himself.",
+   "note": "EN88 renders RU94 and EN89 renders RU93: the order of the two thoughts is reversed."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 95,
+   "en_par": 90,
+   "kind": "omission",
+   "ru": "— Андрей Иванович! я буду с вами говорить, как брат с братом. Вы человек неопытный — позвольте мне обделать это дело ... объясню, что случилось это с вашей стороны по недоразумению",
+   "en": "“I tell you what,” resumed Chichikov. “To-morrow I myself will go and see the General.”",
+   "note": "Chichikov's offer to explain it to the General as a misunderstanding is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 96,
+   "en_par": 90,
+   "kind": "omission",
+   "ru": "Подличать перед ним я не намерен, — сказал, оскорбившись, Тентетников",
+   "en": "—",
+   "note": "Tientietnikov's reply (he will not grovel) is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 97,
+   "en_par": 90,
+   "kind": "omission",
+   "ru": "Подличать я не способен ... Извините, Андрей Иванович, за мое доброе желанье",
+   "en": "—",
+   "note": "Chichikov's offended answer is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 98,
+   "en_par": 90,
+   "kind": "omission",
+   "ru": "Все это было сказано с чувством достоинства.",
+   "en": "—",
+   "note": "Dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 99,
+   "en_par": 90,
+   "kind": "omission",
+   "ru": "Я виноват, простите! — сказал торопливо тронутый Тентетников, схватив его за обе руки ... Не будем больше никогда об этом говорить.",
+   "en": "—",
+   "note": "Tientietnikov's apology and the request to drop the matter are dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 106,
+   "en_par": 94,
+   "kind": "omission",
+   "ru": "— Помилуйте, что за просьба? Вы полный господин: и экипаж и все в вашем расположении.",
+   "en": "—",
+   "note": "Tientietnikov's reply granting the carriage is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 107,
+   "en_par": 94,
+   "kind": "omission",
+   "ru": "После такого разговора они простились и разошлись спать, не без рассуждения о странностях друг друга.",
+   "en": "—",
+   "note": "The goodnight sentence is dropped."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 108,
+   "en_par": null,
+   "kind": "omission",
+   "ru": "Чудная, однако же, вещь! На другой день, когда подали Чичикову лошадей ... Но, оставив Тентетникова, последуем за Чичиковым.",
+   "en": "—",
+   "note": "The final paragraph (next day, Tientietnikov's agitation as Chichikov drives off) has no English; Hogarth's text ends with Chichikov asking for the koliaska."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "Он показал Чичикову все свое хозяйство. Все было просто и так умно!",
+   "en": "Next day, with Platon and Constantine, Chichikov set forth to interview Khlobuev",
+   "note": "Kostanzhoglo's tour of his farm, Chichikov's delight and growing wish to become a landowner, the carriage ride and the dog Yarb are all condensed into one summary sentence."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "посреди их оставшийся вчерне каменный необитаемый дом. Крыши, видно, не на что было сделать. Так он и остался покрытый сверху соломой",
+   "en": "the village in Khlobuev’s estate had about it a deserted air",
+   "note": "The unfinished stone house under straw is not mentioned."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "—",
+   "en": "A man of about forty, he had his cravat crooked, his frockcoat adorned with a large stain",
+   "note": "Age, cravat and stain are added; RU has an old coat, tousled hair and holed boots."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "свинья свиньей зажил",
+   "en": "To the end will swine cheat swine",
+   "note": "RU: 'I have lived like a pig'; EN gives an unrelated proverb."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "Чем прикажете потчевать?",
+   "en": "—",
+   "note": "The host's offer of refreshment is dropped."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 2,
+   "en_par": 1,
+   "kind": "addition",
+   "ru": "—",
+   "en": "But how can I afford to get them mended?",
+   "note": "Not in the Russian."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 5,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "Чичиков дал ему обе.",
+   "en": "Chichikov offered one hand, but not both.",
+   "note": "RU: Chichikov gave both hands; EN says the opposite."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 9,
+   "en_par": 6,
+   "kind": "omission",
+   "ru": "С обеих сторон глядели слепые лачуги, с крохотными, заткнутыми онучей [окнами].",
+   "en": "—",
+   "note": "The description of the blind huts with rag-stuffed windows is dropped."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 12,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "Ведь это для вас слова иностранного языка.",
+   "en": "—",
+   "note": "'These are foreign words to you' is dropped."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 24,
+   "en_par": 21,
+   "kind": "mistranslation",
+   "ru": "и поясница болит от прежних грехов, и ревматизм в плече",
+   "en": "liver and rheumatism are paying me for the sins of my youth",
+   "note": "Lower back (поясница) and shoulder rheumatism become 'liver'."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 27,
+   "en_par": 24,
+   "kind": "mistranslation",
+   "ru": "Он хлеба не сеял — я это знаю",
+   "en": "As for wheat, I am pretty sure that he has not sown any",
+   "note": "'Хлеб' is grain in general; and the preceding rye 'падаль' sentence is rendered as drooping rye."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 27,
+   "en_par": 24,
+   "kind": "mistranslation",
+   "ru": "если нечем было пахать, так заступом под огород вскопай",
+   "en": "Where land wouldn’t bear corn, I should dig it up, and plant it with vegetables",
+   "note": "RU: if there was nothing to plough with, dig a kitchen-garden with a spade; EN changes the reason."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 38,
+   "en_par": 36,
+   "kind": "mistranslation",
+   "ru": "Как честный человек!",
+   "en": "Am I not a fine husbandman?",
+   "note": "'On my honour!' becomes an ironic question."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 38,
+   "en_par": 36,
+   "kind": "mistranslation",
+   "ru": "Поверьте, Павел Иванович, что даже хлеба не сеял в этом году",
+   "en": "this year I have been unable to sow any wheat",
+   "note": "'Grain' narrowed to 'wheat'."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 38,
+   "en_par": 36,
+   "kind": "omission",
+   "ru": "Ваш братец, Платон Михайлович, говорят, отличный хозяин",
+   "en": "No, I am not like Constantine Thedorovitch",
+   "note": "Praise of Platon's brother (Vassili) is dropped."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 38,
+   "en_par": 36,
+   "kind": "addition",
+   "ru": "—",
+   "en": "but they have not done so",
+   "note": "Not in the Russian."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 44,
+   "en_par": 42,
+   "kind": "other",
+   "ru": "Так говоря, обошли они избы, потом проехали в коляске по лугам ... водяную мельницу ... индейки",
+   "en": "On the return journey the prospect was the same as before.",
+   "note": "EN42 rewrites RU44: meadows, mill, river, thin cattle and the turkeys frightened by a yawn are gone; the beating of a young woman and the 'fresh puddle' are invented (older composite text)."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 45,
+   "en_par": 43,
+   "kind": "addition",
+   "ru": "Вот оно как у меня, — сказал Хлобуев. — Теперь посмотрим дом",
+   "en": "No, I do not admire your way of doing things,” was Chichikov’s unspoken comment",
+   "note": "Khlobuev's line is dropped and an unspoken comment of Chichikov is invented."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 46,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "Какой-то Шекспир сидел на чернильнице",
+   "en": "a volume of Shakespeare",
+   "note": "A Shakespeare figure sat on the inkstand, not a book."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 46,
+   "en_par": 43,
+   "kind": "omission",
+   "ru": "четверо детей, также одетых хорошо, и при них даже гувернантка",
+   "en": "the children—bright, merry little things—were well-dressed",
+   "note": "Number of children and the governess are dropped; hostess conversing about town and theatre is added."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 52,
+   "en_par": 49,
+   "kind": "mistranslation",
+   "ru": "мы с братом складываемся и покупаем",
+   "en": "my brother-in-law and I will club together",
+   "note": "'Brother' becomes 'brother-in-law'."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 54,
+   "en_par": 51,
+   "kind": "omission",
+   "ru": "а остальные через пятнадцать дней ... Было бы только чем пьявок кормить",
+   "en": "Pay me half now, and the rest in... You see, I need the money for the redemption of the mortgage.",
+   "note": "Term of fifteen days is lost (sentence breaks off) and the leech/creditor remark is dropped."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 60,
+   "en_par": 58,
+   "kind": "mistranslation",
+   "ru": "там есть у меня домишка",
+   "en": "a small villa",
+   "note": "A little house becomes a villa."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 66,
+   "en_par": 63,
+   "kind": "addition",
+   "ru": "—",
+   "en": "In Khlobuev’s eyes it was de rigueur that he should provide a guest with champagne",
+   "note": "Hogarth's explanation; RU explains it was a necessity of credit."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 76,
+   "en_par": 74,
+   "kind": "mistranslation",
+   "ru": "я даю обед всем сановникам в городе",
+   "en": "I am giving a dinner to the associated guilds of the town",
+   "note": "'All the dignitaries' becomes 'guilds'."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 81,
+   "en_par": 81,
+   "kind": "mistranslation",
+   "ru": "заложить имение в ломбард, прежде выпродав по кускам лучшие земли",
+   "en": "first the whole of the estate should be mortgaged, and then the better portions of land sold outright",
+   "note": "Order reversed: best lands are sold first, then the estate mortgaged."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 81,
+   "en_par": 81,
+   "kind": "mistranslation",
+   "ru": "Странная мысль!",
+   "en": "Truly a splendid idea!",
+   "note": "'Strange thought' becomes 'splendid idea'."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 88,
+   "en_par": 87,
+   "kind": "mistranslation",
+   "ru": "Конюх от Петуха привел твоего жеребца",
+   "en": "brought your cob home",
+   "note": "Жеребец is a stallion."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 98,
+   "en_par": 96,
+   "kind": "mistranslation",
+   "ru": "точный липец, который он некогда пивал в Польше",
+   "en": "never tasted by him even in Poland",
+   "note": "The sense is reversed: he had drunk it in Poland."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 102,
+   "en_par": 99,
+   "kind": "omission",
+   "ru": "не говоря уже о пользе в геморроидальном отношении",
+   "en": "in addition to possible benefit to my health",
+   "note": "Hemorrhoids replaced by 'health'."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 106,
+   "en_par": 102,
+   "kind": "omission",
+   "ru": "Здесь у меня крестьяне празднуют всякую весну красную горку",
+   "en": "where our peasants resort for their sports",
+   "note": "The Krasnaya Gorka spring festival is not named."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 120,
+   "en_par": 117,
+   "kind": "mistranslation",
+   "ru": "ибо не столько самое преступленье, сколько соблазн вредоносен",
+   "en": "True, the law does not forbid such things, but there is always the risk of a scandal.",
+   "note": "Adds that the law does not forbid it; RU says the scandal is more harmful than the crime itself."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 128,
+   "en_par": 124,
+   "kind": "omission",
+   "ru": "«Экая удивительная оказия! — думал он про себя. — Прошу входить в тесную дружбу даже с хорошими людьми! Вот тебе и задача!»",
+   "en": "—",
+   "note": "Lienitsin's inner thought is dropped; the following sentence about his integrity is rendered loosely ('no talent for underhand dealings')."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "2.I",
+   "old": "and crosses whole—lies",
+   "new": "and crosses—lies",
+   "why": "Stray repeated word 'whole' (the sentence already began 'And the whole—')."
+  },
+  {
+   "chapter": "2.I",
+   "old": "‘twere",
+   "new": "’twere",
+   "why": "Apostrophe typed as an opening single quote."
+  },
+  {
+   "chapter": "2.I",
+   "old": "in very variety",
+   "new": "in every variety",
+   "why": "Dropped letter ('very' for 'every')."
+  },
+  {
+   "chapter": "2.IV",
+   "old": "to that affect",
+   "new": "to that effect",
+   "why": "Wrong word, 'effect'."
+  },
+  {
+   "chapter": "2.IV",
+   "old": "can these things be procured in the country.",
+   "new": "can these things be procured in the country.”",
+   "why": "Closing quotation mark missing at end of Khlobuev's speech."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.I",
+   "old": "курса,, но",
+   "new": "курса, но",
+   "why": "Doubled comma."
+  },
+  {
+   "chapter": "2.I",
+   "old": "просохнувшеи земле",
+   "new": "просохнувшей земле",
+   "why": "Final letter 'и' instead of 'й'."
+  },
+  {
+   "chapter": "2.I",
+   "old": "пристальна вдоль реки",
+   "new": "пристально вдоль реки",
+   "why": "Adverb typed with final 'а'."
+  },
+  {
+   "chapter": "2.I",
+   "old": "в так возвышенно пылко трепещет",
+   "new": "и так возвышенно пылко трепещет",
+   "why": "'в так' is nonsensical; almost certainly a scan error for 'и так'."
+  }
+ ],
+ "notes": [
+  "2.I: The machine alignment is reliable up to G36 and then slips badly. Hogarth reduces RU59 (Chichikov's rooms, clothes, boots, sabre, smell) to three sentences (EN57) and pairs of later paragraphs then run one step ahead of the machine groups; my replacement for G37-G58 gives the true mapping.",
+  "2.I: Hogarth's text ends with EN94 (Chichikov asks for the koliaska). The Russian continues with RU106-RU107 (Tientietnikov grants the carriage, they say goodnight) and the final paragraph RU108 (next day Tientietnikov is agitated as Chichikov drives off); none of these is in the English. Also dropped: RU89 (generals say 'ty' to everyone), RU91 (Chichikov thinks Tientietnikov a fool), RU92 (Chichikov's 'everybody spits' speech) and RU95-RU99 (Chichikov's offer to mediate, 'I am not capable of grovelling', the reconciliation).",
+  "2.I: Hogarth's order of the closing exchange differs from the Russian: EN88 renders the thought of RU94 and EN89 that of RU93 (reverse order); EN93/EN94 render RU103/RU104; EN90 mixes RU100 and RU105.",
+  "2.I: The English paragraph break EN39/EN40 falls earlier than the Russian one: the first sentence of EN40 ('But soon even this began to pall...') renders the last sentences of RU42, but EN40 is otherwise RU43 (the neighbours). I left EN40 with RU43.",
+  "2.I: EN51 is a parenthetical in which Hogarth interpolates ('Here the author may interpolate the fact...'); also EN51 adds that the society was 'secret' and that Tientietnikov feared being questioned about it.",
+  "2.I: Ages: RU6 says 33, RU20 says 32; EN says 'about thirty' (EN4) and 'thirty-three' (EN16). Names are Hogarth's romanisations: Тентетников = Tientietnikov, Онуфрий = Onifri, Леницын = Lienitsin, Улинька = Ulinka, Болдырева/Юзякина = Bordirev/Uziakin (a letter changed), Федор Иванович = Thedor Ivanovitch.",
+  "2.I: RU36 'воспоительницею дум' may be a scan error for 'воспитательницею'; I did not change it (unsure what Wikisource has).",
+  "2.I: Editors' marks in the Russian (<...>, [...]) occur at RU20, 22, 25, 29, 33, 37, 39, 42 and others; the English never reflects them. RU46 ends with a bracketed (restored) sentence about half a million sluggards that Hogarth does not translate; EN43 has a different last sentence.",
+  "2.IV: The machine alignment is wrong at G0-G4 (one-paragraph lag), at G19-G22, G32, G74-G77, and G86-G96. Everything else is one to one. My replacement groups cover all these.",
+  "2.IV: EN116 ('§ [At this point there occurs a long hiatus.]') and EN132 ('§ [Here there occurs a hiatus in the original.]') are English-only; EN116 stands between RU119 and RU120 (Russian text there is fragmentary with bracketed/ellipsis passages). The Russian RU120 begins '… и наблюдая особенно...' (the opening is lost) and RU121 shows Lienitsin already as speaker; EN117-118 follow the hiatus.",
+  "2.IV: Hogarth's EN0 is a freely condensed rendering of RU0 plus the start of RU1: the whole tour of Kostanzhoglo's farm, Chichikov's wish to be a landowner and the carriage journey are replaced by a summary; EN0 also moves Khlobuev's age and appearance.",
+  "2.IV: EN42-EN43 are largely Hogarth's own scene: a furious woman beats a girl in the village, peasants contemplate her, and Chichikov has an unspoken thought 'I do not admire your way of doing things'; none of that is in RU44-45. Also EN63 adds an explanatory 'de rigueur' comment.",
+  "2.IV: Hogarth gives names romanised: Костанжогло = Kostanzhoglo (also 'Constantine'), Платонов = Platon, Василий = Vassili, Хлобуев = Khlobuev, Петух = Pietukh, Ханасарова = Khanasarov, Бетрищев = Betristchev. Khlobuev says 'Constantine Thedorovitch' for Konstantin Fedorovich.",
+  "2.IV: RU135: in the Russian the speaker of the last paragraph is not marked; EN131 gives it to Chichikov ('In return... I desire to mediate'). I left this as is.",
+  "2.IV: The English paragraph EN58 lacks its closing quotation mark (listed in en_fixes). "
+ ],
+ "coverage": "Read in full: 2.I (RU0-RU108, EN0-EN94, groups G0-G58) and 2.IV (RU0-RU135, EN0-EN132, groups G0-G96), every paragraph of both files. Typo checks were done by eye and by script (mixed Cyrillic/Latin words, doubled words, odd characters, quote balance, unusual word endings); the differences list is selective (omissions over a clause, clear errors) not exhaustive for small softenings."
+}

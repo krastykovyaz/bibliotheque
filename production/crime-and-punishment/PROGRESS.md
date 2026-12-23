@@ -1,0 +1,10 @@
+# Crime and Punishment (Преступление и наказание, Dostoevsky, 1866): progress notes
+Slug crime-and-punishment, prefix Crime_and_Punishment. Site-only package (lead's scope): no voice scripts, speakers, Gemini tables, video assets, intro/outro cards, thumbnails or chain_ru.sh. Nothing committed, pushed or uploaded.
+Sources: RU = az.lib.ru text_0060 (raw/az_u.html, 41 chapters: 1.I-1.VII, 2.I-2.VII, 3.I-3.VI, 4.I-4.VI, 5.I-5.V, 6.I-6.VIII, E.I-E.II; 175,902 words). Wikisource was down (maintenance error) when tried. EN = Constance Garnett, Project Gutenberg #2554 (raw/pg2554.txt; 202,570 words in 41 chapters).
+Pipeline: clean_source.py -> source_clean.json + source_fixes.json; parse_en.py -> raw/en_paras.json; align.py -> alignment_machine.json; 11 second-reader subagents (review/BRIEF.md, review/reader1..11.json);
+apply_review.py -> alignment.json (3631 groups) + raw/en_paras_fixed.json + review/ru_fixes_accepted.json; clean_source.py again (applies the RU fixes); make_book_json.py -> translation_en.json, review/differences_all.json (140), book.json;
+art: make_art_p1..p6, pe (60 pictures) + make_cover.py (2 covers) via ART_BRIEF.md; render.py -> art/png; PDFs: run_pipe.py build_pdf.py (EN), BOOK_LANG=ru run_pipe.py build_pdf.py, ../pipeline/make_booklet.py (plain and --fold) for each language.
+Rebuild order: parse_en.py; apply_review.py; clean_source.py; make_book_json.py; render.py; the PDFs.
+Shared pipeline edit (optional, backward compatible): pipeline/build_pdf.py reads an optional "after_ru" in book.json figures (paragraph number in the Russian text when it differs from "after").
+Not done: voice scripts, video, thumbnails; scenes/focus/fx for video (art_meta_p*.json keeps part+RU paragraph anchors for a later video).
+Update (lead's change): the murder, the mare dream, Marmeladov's accident, Katerina's death and Svidrigailov's pistol are drawn (restrained, no blood): p1_mare_dream, p1_murder, p1_lizaveta, p2_marmeladov_carriage, p5_katerina_death, p6_svidrigailov_pistol replaced the substitute pictures. Now 61 pictures (7 openers + 54 figures) + 2 covers.

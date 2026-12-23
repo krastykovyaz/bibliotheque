@@ -1,0 +1,73 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "1.3.XVIII",
+   "ru_par": 41,
+   "en_par": 41,
+   "kind": "other",
+   "ru": "Командир полка, стоявший верхом у въезда ... генерал упал с лошадью",
+   "en": "The general on horseback at the entrance to the dam",
+   "note": "Russian says regimental commander, then 'general' (Tolstoy's own wording); Maude unifies as 'general'. Minor, left as is."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.3.XVIII",
+   "old": "что говоришь! сказал другой",
+   "new": "что говоришь! — сказал другой",
+   "why": "missing dash before speech tag"
+  },
+  {
+   "chapter": "1.3.XIX",
+   "old": "Ну, a вы, молодой человек",
+   "new": "Ну, а вы, молодой человек",
+   "why": "Latin 'a' in place of Cyrillic 'а'"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.3.XVIII",
+   "old": "heart full despair",
+   "new": "heart full of despair",
+   "why": "missing word 'of'"
+  },
+  {
+   "chapter": "1.3.XIX",
+   "old": "unconciousness and oblivion",
+   "new": "unconsciousness and oblivion",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.3.XIX",
+   "old": "All or Nothing-” said he",
+   "new": "All or Nothing—” said he",
+   "why": "hyphen instead of dash"
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "1.3.XIX",
+   "ru_par": 43,
+   "decision": "ws",
+   "note": "AZ version contains scraped website footer junk (comments, ratings, site menu) appended after the bracketed translation; WS is the correct text."
+  }
+ ],
+ "captions": {
+  "1.3.XVIII": {
+   "en": "Rostóv finds the Emperor; rout at Augesd",
+   "ru": "Ростов находит государя; бегство у Аугеста"
+  },
+  "1.3.XIX": {
+   "en": "Wounded Prince Andrew meets Napoleon",
+   "ru": "Раненый князь Андрей и Наполеон"
+  },
+  "2.1.I": {
+   "en": "Nicholas Rostóv comes home to Moscow",
+   "ru": "Николай Ростов дома, в Москве"
+  }
+ },
+ "uncertain": [],
+ "source_notes": "No systematic issues. Alignment is correct in all three chapters; merged groups (e.g. 1.3.XVIII G26, 2.1.I G9) match single English paragraphs and cannot be split.",
+ "coverage": "All groups of 1.3.XVIII, 1.3.XIX and 2.1.I read in full, both languages."
+}

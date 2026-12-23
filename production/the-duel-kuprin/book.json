@@ -1,0 +1,3246 @@
+{
+ "slug": "the-duel-kuprin",
+ "prefix": "The_Duel_Kuprin",
+ "lang": "en",
+ "title": "The Duel",
+ "subtitle": "A Novel of the Garrison",
+ "author": "Alexander Kuprin",
+ "author_ru": "Александр Куприн",
+ "year": 1905,
+ "title_original": "Поединок",
+ "publication_note": "first published in 1905 in the collection «Знание» (Znanie), St. Petersburg; Kuprin’s best-known novel, written after his own years as an officer of an infantry regiment",
+ "source_note": "Russian text from ru.wikisource.org (the lib.ru text), compared word for word with az.lib.ru; 84 plain scan errors of the Wikisource copy were corrected from the other copy, all other differences (spelling variants) were left as in Wikisource. Kuprin numbers his chapters I-XXII; the report of Staff-Captain Diz that closes the story is numbered XXIII in both copies and is kept. Chapter titles and illustrations were made for this edition. The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII"
+ ],
+ "names": {
+  "I": "The Drill Ground",
+  "II": "A Dream of Glory",
+  "III": "The Pink Letter",
+  "IV": "At the Nikolaevs’",
+  "V": "Nazansky",
+  "VI": "Thoughts at the Window",
+  "VII": "The Regimental Commander",
+  "VIII": "The Officers’ Club",
+  "IX": "The Quadrille and the Mazurka",
+  "X": "Gymnastics",
+  "XI": "The Company School",
+  "XII": "Colonel Brem’s Menagerie",
+  "XIII": "Setting Out",
+  "XIV": "The Picnic",
+  "XV": "The Review",
+  "XVI": "A Night by the Railway Cutting",
+  "XVII": "The Broken Spirit",
+  "XVIII": "A Soldier’s Death and a Night Out",
+  "XIX": "The Night Ends",
+  "XX": "The Court of Honour",
+  "XXI": "On the River with Nazansky",
+  "XXII": "The Last Night",
+  "XXIII": "The Report"
+ },
+ "art": {
+  "I": "01a_drill_parade_ground",
+  "II": "02a_empty_parade_ground",
+  "III": "03a_romashov_dusk",
+  "IV": "04a_muddy_street",
+  "V": "05a_nikolaev_fence",
+  "VI": "06a_review_preparations",
+  "VII": "07a_adjutant_visit",
+  "VIII": "08a_club_house",
+  "IX": "09a_ballroom_waltz",
+  "X": "10a_late_morning_parade_ground",
+  "XI": "11a_company_school_classroom",
+  "XII": "12a_letter_in_romashovs_room",
+  "XIII": "13a_road_to_house",
+  "XIV": "14a_oak_grove_clearing",
+  "XV": "15a_camp_life",
+  "XVI": "16a_cutting_top",
+  "XVII": "17a_room_khlebnikov_visit",
+  "XVIII": "18a_empty_barracks_yard",
+  "XIX": "19a_club_late_night",
+  "XX": "20a_club_dining_room",
+  "XXI": "21a_nazansky_bed",
+  "XXII": "22a_dark_doorway",
+  "XXIII": "23a_report_paper"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 14,
+   "art": "01c_bek_golden_horse",
+   "caption": "Bek-Agamalov on the golden horse",
+   "caption_ru": "Бек-Агамалов на золотистом коне"
+  },
+  {
+   "part": "I",
+   "after": 86,
+   "art": "01h_colonels_carriage",
+   "caption": "The Colonel’s carriage",
+   "caption_ru": "Коляска командира полка"
+  },
+  {
+   "part": "II",
+   "after": 3,
+   "art": "02b_station_express",
+   "caption": "The express at the station",
+   "caption_ru": "Курьерский поезд на станции"
+  },
+  {
+   "part": "III",
+   "after": 23,
+   "art": "03e_pink_letter",
+   "caption": "The pink letter",
+   "caption_ru": "Розовое письмо"
+  },
+  {
+   "part": "IV",
+   "after": 26,
+   "art": "04d_crochet_lesson",
+   "caption": "Crochet by lamplight",
+   "caption_ru": "Вязание при лампе"
+  },
+  {
+   "part": "V",
+   "after": 25,
+   "art": "05c_nazansky_room",
+   "caption": "Nazansky’s room",
+   "caption_ru": "Комната Назанского"
+  },
+  {
+   "part": "V",
+   "after": 50,
+   "art": "05f_ryazan_station",
+   "caption": "The Ryazan station",
+   "caption_ru": "Рязанский вокзал"
+  },
+  {
+   "part": "V",
+   "after": 67,
+   "art": "05j_letter_read",
+   "caption": "The letter",
+   "caption_ru": "Письмо"
+  },
+  {
+   "part": "VI",
+   "after": 11,
+   "art": "06c_nursery_thread",
+   "caption": "A memory of childhood",
+   "caption_ru": "Детское воспоминание"
+  },
+  {
+   "part": "VII",
+   "after": 28,
+   "art": "07d_colonel_study",
+   "caption": "The Colonel’s study",
+   "caption_ru": "Кабинет полкового командира"
+  },
+  {
+   "part": "VII",
+   "after": 55,
+   "art": "07g_colonel_dinner",
+   "caption": "The Colonel’s dinner",
+   "caption_ru": "Обед у полковника"
+  },
+  {
+   "part": "VIII",
+   "after": 2,
+   "art": "08b_billiard_room",
+   "caption": "The billiard room",
+   "caption_ru": "Бильярдная"
+  },
+  {
+   "part": "VIII",
+   "after": 45,
+   "art": "08e_club_dining_room",
+   "caption": "The Club dining room",
+   "caption_ru": "Столовая собрания"
+  },
+  {
+   "part": "IX",
+   "after": 20,
+   "art": "09b_third_quadrille",
+   "caption": "The third quadrille",
+   "caption_ru": "Третья кадриль"
+  },
+  {
+   "part": "IX",
+   "after": 39,
+   "art": "09c_mazurka_quarrel",
+   "caption": "The mazurka",
+   "caption_ru": "Мазурка"
+  },
+  {
+   "part": "X",
+   "after": 29,
+   "art": "10c_ladder_and_khlebnikov",
+   "caption": "The gymnastic ladder",
+   "caption_ru": "Гимнастическая лестница"
+  },
+  {
+   "part": "XII",
+   "after": 29,
+   "art": "12d_brems_yard",
+   "caption": "Colonel Brem’s yard",
+   "caption_ru": "Двор полковника Брема"
+  },
+  {
+   "part": "XII",
+   "after": 55,
+   "art": "12g_the_menagerie_rooms",
+   "caption": "The menagerie",
+   "caption_ru": "Зверинец"
+  },
+  {
+   "part": "XIII",
+   "after": 17,
+   "art": "13c_drawing_room_guests",
+   "caption": "The drawing room",
+   "caption_ru": "Гостиная"
+  },
+  {
+   "part": "XIV",
+   "after": 4,
+   "art": "14b_toasts",
+   "caption": "Toasts at the picnic",
+   "caption_ru": "Тосты на пикнике"
+  },
+  {
+   "part": "XIV",
+   "after": 32,
+   "art": "14f_dusk_bonfire",
+   "caption": "The fire at dusk",
+   "caption_ru": "Костёр в сумерках"
+  },
+  {
+   "part": "XIV",
+   "after": 124,
+   "art": "14m_night_ride_home",
+   "caption": "The ride home",
+   "caption_ru": "Возвращение домой"
+  },
+  {
+   "part": "XV",
+   "after": 8,
+   "art": "15c_review_morning",
+   "caption": "The morning of the review",
+   "caption_ru": "Утро смотра"
+  },
+  {
+   "part": "XV",
+   "after": 21,
+   "art": "15e_general_arrives",
+   "caption": "The general arrives",
+   "caption_ru": "Приезд генерала"
+  },
+  {
+   "part": "XV",
+   "after": 116,
+   "art": "15m_march_past_general",
+   "caption": "The march past",
+   "caption_ru": "Церемониальный марш"
+  },
+  {
+   "part": "XV",
+   "after": 151,
+   "art": "15p_behind_the_tents",
+   "caption": "Behind the tents",
+   "caption_ru": "За палатками"
+  },
+  {
+   "part": "XVI",
+   "after": 8,
+   "art": "16b_beet_field_path",
+   "caption": "The beet field",
+   "caption_ru": "Свекловичное поле"
+  },
+  {
+   "part": "XVI",
+   "after": 60,
+   "art": "16i_cutting_ledge_night",
+   "caption": "The cutting at night",
+   "caption_ru": "Выемка ночью"
+  },
+  {
+   "part": "XVII",
+   "after": 18,
+   "art": "17e_narcissus_window",
+   "caption": "Narcissus",
+   "caption_ru": "Нарциссы"
+  },
+  {
+   "part": "XIX",
+   "after": 57,
+   "art": "19g_dawn_street",
+   "caption": "Dawn in the street",
+   "caption_ru": "Рассвет на улице"
+  },
+  {
+   "part": "XX",
+   "after": 12,
+   "art": "20b_court_hall",
+   "caption": "The court of honour",
+   "caption_ru": "Суд чести"
+  },
+  {
+   "part": "XXI",
+   "after": 12,
+   "art": "21b_mill_dam_river",
+   "caption": "The mill dam",
+   "caption_ru": "Мельничная плотина"
+  },
+  {
+   "part": "XXI",
+   "after": 43,
+   "art": "21h_reed_clearing",
+   "caption": "The reed clearing",
+   "caption_ru": "Поляна в камышах"
+  },
+  {
+   "part": "XXI",
+   "after": 60,
+   "art": "21l_sunset_return",
+   "caption": "Sunset on the river",
+   "caption_ru": "Закат на реке"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01a_drill_parade_ground"
+  },
+  {
+   "id": 14,
+   "art": "01b_officers_smoking"
+  },
+  {
+   "id": 40,
+   "art": "01c_bek_golden_horse"
+  },
+  {
+   "id": 102,
+   "art": "01e_officers_debate"
+  },
+  {
+   "id": 141,
+   "art": "01g_sabre_lesson"
+  },
+  {
+   "id": 169,
+   "art": "01h_colonels_carriage"
+  },
+  {
+   "id": 226,
+   "art": "02a_empty_parade_ground"
+  },
+  {
+   "id": 231,
+   "art": "02b_station_express"
+  },
+  {
+   "id": 240,
+   "art": "02c_sunset_road"
+  },
+  {
+   "id": 243,
+   "art": "02d_dream_staff_officer"
+  },
+  {
+   "id": 275,
+   "art": "02f_dream_battle_banners"
+  },
+  {
+   "id": 283,
+   "art": "02g_gate_and_garden"
+  },
+  {
+   "id": 286,
+   "art": "03a_romashov_dusk"
+  },
+  {
+   "id": 300,
+   "art": "03b_orderlies_games"
+  },
+  {
+   "id": 318,
+   "art": "03c_gaynan_doorway"
+  },
+  {
+   "id": 332,
+   "art": "03e_pink_letter"
+  },
+  {
+   "id": 378,
+   "art": "04a_muddy_street"
+  },
+  {
+   "id": 380,
+   "art": "04b_lit_window"
+  },
+  {
+   "id": 392,
+   "art": "04c_nikolaev_kitchen"
+  },
+  {
+   "id": 422,
+   "art": "04d_crochet_lesson"
+  },
+  {
+   "id": 541,
+   "art": "04i_supper_table"
+  },
+  {
+   "id": 557,
+   "art": "04c_nikolaev_kitchen"
+  },
+  {
+   "id": 567,
+   "art": "05a_nikolaev_fence"
+  },
+  {
+   "id": 593,
+   "art": "05b_zegrzht_house"
+  },
+  {
+   "id": 614,
+   "art": "05c_nazansky_room"
+  },
+  {
+   "id": 640,
+   "art": "05h_window_corner"
+  },
+  {
+   "id": 654,
+   "art": "05f_ryazan_station"
+  },
+  {
+   "id": 659,
+   "art": "05c_nazansky_room"
+  },
+  {
+   "id": 670,
+   "art": "05h_window_corner"
+  },
+  {
+   "id": 688,
+   "art": "05j_letter_read"
+  },
+  {
+   "id": 716,
+   "art": "05a_nikolaev_fence"
+  },
+  {
+   "id": 719,
+   "art": "05l_romashov_room"
+  },
+  {
+   "id": 730,
+   "art": "05m_boyhood_dream"
+  },
+  {
+   "id": 732,
+   "art": "06a_review_preparations"
+  },
+  {
+   "id": 738,
+   "art": "06b_window_garden"
+  },
+  {
+   "id": 746,
+   "art": "06c_nursery_thread"
+  },
+  {
+   "id": 757,
+   "art": "06g_orderly_cigarettes"
+  },
+  {
+   "id": 768,
+   "art": "06e_desk_thoughts"
+  },
+  {
+   "id": 779,
+   "art": "06g_orderly_cigarettes"
+  },
+  {
+   "id": 796,
+   "art": "06h_recruits_in_yard"
+  },
+  {
+   "id": 807,
+   "art": "06i_window_shurochka"
+  },
+  {
+   "id": 831,
+   "art": "07a_adjutant_visit"
+  },
+  {
+   "id": 846,
+   "art": "07b_colonel_antechamber"
+  },
+  {
+   "id": 875,
+   "art": "07d_colonel_study"
+  },
+  {
+   "id": 904,
+   "art": "07f_colonel_dining_room"
+  },
+  {
+   "id": 933,
+   "art": "07g_colonel_dinner"
+  },
+  {
+   "id": 948,
+   "art": "07h_evening_street"
+  },
+  {
+   "id": 950,
+   "art": "07i_gaynan_prayer"
+  },
+  {
+   "id": 965,
+   "art": "08a_club_house"
+  },
+  {
+   "id": 967,
+   "art": "08b_billiard_room"
+  },
+  {
+   "id": 1006,
+   "art": "08c_club_hall_ladies"
+  },
+  {
+   "id": 1016,
+   "art": "08d_vestibule_arrivals"
+  },
+  {
+   "id": 1032,
+   "art": "08e_club_dining_room"
+  },
+  {
+   "id": 1109,
+   "art": "08h_lekh_and_raisa"
+  },
+  {
+   "id": 1139,
+   "art": "09a_ballroom_waltz"
+  },
+  {
+   "id": 1172,
+   "art": "09b_third_quadrille"
+  },
+  {
+   "id": 1202,
+   "art": "09c_mazurka_quarrel"
+  },
+  {
+   "id": 1268,
+   "art": "09a_ballroom_waltz"
+  },
+  {
+   "id": 1285,
+   "art": "09g_dining_room_night"
+  },
+  {
+   "id": 1313,
+   "art": "09h_card_table_dawn"
+  },
+  {
+   "id": 1316,
+   "art": "10a_late_morning_parade_ground"
+  },
+  {
+   "id": 1333,
+   "art": "10b_company_at_gymnastics"
+  },
+  {
+   "id": 1366,
+   "art": "10c_ladder_and_khlebnikov"
+  },
+  {
+   "id": 1384,
+   "art": "10d_officers_by_the_bars"
+  },
+  {
+   "id": 1450,
+   "art": "11a_company_school_classroom"
+  },
+  {
+   "id": 1533,
+   "art": "11c_rifle_drill_yard"
+  },
+  {
+   "id": 1596,
+   "art": "11e_club_and_bed"
+  },
+  {
+   "id": 1605,
+   "art": "12a_letter_in_romashovs_room"
+  },
+  {
+   "id": 1651,
+   "art": "12c_rafalsky_and_the_street"
+  },
+  {
+   "id": 1662,
+   "art": "12d_brems_yard"
+  },
+  {
+   "id": 1670,
+   "art": "12e_conversation_about_animals"
+  },
+  {
+   "id": 1705,
+   "art": "12g_the_menagerie_rooms"
+  },
+  {
+   "id": 1729,
+   "art": "12i_street_with_vetkin"
+  },
+  {
+   "id": 1759,
+   "art": "13a_road_to_house"
+  },
+  {
+   "id": 1770,
+   "art": "13b_front_door"
+  },
+  {
+   "id": 1785,
+   "art": "13c_drawing_room_guests"
+  },
+  {
+   "id": 1814,
+   "art": "13e_carriages_leaving"
+  },
+  {
+   "id": 1826,
+   "art": "14a_oak_grove_clearing"
+  },
+  {
+   "id": 1830,
+   "art": "14b_toasts"
+  },
+  {
+   "id": 1857,
+   "art": "14d_osadchy_speech"
+  },
+  {
+   "id": 1884,
+   "art": "14f_dusk_bonfire"
+  },
+  {
+   "id": 1904,
+   "art": "14g_forest_path"
+  },
+  {
+   "id": 1929,
+   "art": "14i_hillside_afterglow"
+  },
+  {
+   "id": 1968,
+   "art": "14k_farewell_kiss"
+  },
+  {
+   "id": 1997,
+   "art": "14l_way_back_to_fire"
+  },
+  {
+   "id": 2030,
+   "art": "14m_night_ride_home"
+  },
+  {
+   "id": 2034,
+   "art": "15a_camp_life"
+  },
+  {
+   "id": 2041,
+   "art": "15i_fifth_company_shines"
+  },
+  {
+   "id": 2042,
+   "art": "15c_review_morning"
+  },
+  {
+   "id": 2054,
+   "art": "15d_waiting_colonel"
+  },
+  {
+   "id": 2059,
+   "art": "15e_general_arrives"
+  },
+  {
+   "id": 2071,
+   "art": "15f_general_inspects"
+  },
+  {
+   "id": 2099,
+   "art": "15d_waiting_colonel"
+  },
+  {
+   "id": 2102,
+   "art": "15i_fifth_company_shines"
+  },
+  {
+   "id": 2142,
+   "art": "15d_waiting_colonel"
+  },
+  {
+   "id": 2179,
+   "art": "15l_romashov_marching"
+  },
+  {
+   "id": 2190,
+   "art": "15m_march_past_general"
+  },
+  {
+   "id": 2209,
+   "art": "15n_humiliation_after"
+  },
+  {
+   "id": 2232,
+   "art": "15o_generals_farewell"
+  },
+  {
+   "id": 2259,
+   "art": "15p_behind_the_tents"
+  },
+  {
+   "id": 2262,
+   "art": "16a_cutting_top"
+  },
+  {
+   "id": 2274,
+   "art": "16b_beet_field_path"
+  },
+  {
+   "id": 2322,
+   "art": "16d_romashov_room_dusk"
+  },
+  {
+   "id": 2331,
+   "art": "16e_club_back_yard"
+  },
+  {
+   "id": 2340,
+   "art": "16f_moonlit_street"
+  },
+  {
+   "id": 2352,
+   "art": "16g_cemetery_dam"
+  },
+  {
+   "id": 2356,
+   "art": "16h_dream_funeral"
+  },
+  {
+   "id": 2383,
+   "art": "16i_cutting_ledge_night"
+  },
+  {
+   "id": 2396,
+   "art": "16j_gray_soldier"
+  },
+  {
+   "id": 2432,
+   "art": "16l_tents_at_night"
+  },
+  {
+   "id": 2444,
+   "art": "17a_room_khlebnikov_visit"
+  },
+  {
+   "id": 2450,
+   "art": "17b_dusk_garden"
+  },
+  {
+   "id": 2460,
+   "art": "17c_desk_with_book"
+  },
+  {
+   "id": 2466,
+   "art": "16f_moonlit_street"
+  },
+  {
+   "id": 2470,
+   "art": "17e_narcissus_window"
+  },
+  {
+   "id": 2475,
+   "art": "18a_empty_barracks_yard"
+  },
+  {
+   "id": 2478,
+   "art": "18b_romashov_window"
+  },
+  {
+   "id": 2516,
+   "art": "18d_club_evening"
+  },
+  {
+   "id": 2531,
+   "art": "18e_valley_descent"
+  },
+  {
+   "id": 2543,
+   "art": "18f_shleifersha_hall"
+  },
+  {
+   "id": 2575,
+   "art": "18h_hall_uproar"
+  },
+  {
+   "id": 2581,
+   "art": "18i_sabre_drawn"
+  },
+  {
+   "id": 2614,
+   "art": "18k_night_road_home"
+  },
+  {
+   "id": 2620,
+   "art": "19a_club_late_night"
+  },
+  {
+   "id": 2639,
+   "art": "19b_officers_rooms"
+  },
+  {
+   "id": 2640,
+   "art": "19c_dead_room"
+  },
+  {
+   "id": 2667,
+   "art": "19a_club_late_night"
+  },
+  {
+   "id": 2686,
+   "art": "19e_club_outburst"
+  },
+  {
+   "id": 2694,
+   "art": "19f_club_quarrel"
+  },
+  {
+   "id": 2708,
+   "art": "19g_dawn_street"
+  },
+  {
+   "id": 2709,
+   "art": "20a_club_dining_room"
+  },
+  {
+   "id": 2723,
+   "art": "20b_court_hall"
+  },
+  {
+   "id": 2772,
+   "art": "20d_street_to_club"
+  },
+  {
+   "id": 2787,
+   "art": "20e_verdict_hall"
+  },
+  {
+   "id": 2802,
+   "art": "21a_nazansky_bed"
+  },
+  {
+   "id": 2822,
+   "art": "21b_mill_dam_river"
+  },
+  {
+   "id": 2847,
+   "art": "21d_sunset_water"
+  },
+  {
+   "id": 2857,
+   "art": "21e_reed_entrance"
+  },
+  {
+   "id": 2868,
+   "art": "21f_reed_channel_talk"
+  },
+  {
+   "id": 2884,
+   "art": "21h_reed_clearing"
+  },
+  {
+   "id": 2894,
+   "art": "21j_reed_clearing_god"
+  },
+  {
+   "id": 2900,
+   "art": "21k_reed_clearing_monster"
+  },
+  {
+   "id": 2907,
+   "art": "21l_sunset_return"
+  },
+  {
+   "id": 2916,
+   "art": "21m_nazansky_night"
+  },
+  {
+   "id": 2934,
+   "art": "22a_dark_doorway"
+  },
+  {
+   "id": 2954,
+   "art": "22b_whispers_in_dark"
+  },
+  {
+   "id": 2981,
+   "art": "22d_bed_in_dark"
+  },
+  {
+   "id": 3020,
+   "art": "22f_yard_night_gate"
+  },
+  {
+   "id": 3031,
+   "art": "23a_report_paper"
+  }
+ ],
+ "art_alt": {
+  "01a_drill_parade_ground": "A wide dusty parade ground of a provincial garrison town in the late afternoon of early April, edged by a row of poplars along a highway, with gymnastic apparatus, aiming stands and the low company school building.",
+  "01b_officers_smoking": "At the edge of the parade ground three young officers stand close together smoking and chatting: bald, moustached Lieutenant Vetkin glancing at his watch, thin bespectacled Second Lieutenant Romashov, and slender, smiling Ensign Lbov with n.",
+  "01c_bek_golden_horse": "On the highway beside the poplars Lieutenant Bek-Agamalov, a small, sinewy, dark-faced man with a hooked nose and a small black moustache, in an adjutant's tunic and white gloves, rides a tall golden horse with a short English tail, which f.",
+  "01e_officers_debate": "The officers stand in a circle near the middle of the parade ground where a crude figure of raw grey clay, without arms or legs, stands on a post.",
+  "01g_sabre_lesson": "By the clay dummy Bek-Agamalov, now dismounted, stands with his sabre above his head, a flashing circle of steel, showing how to cut, while Romashov awkwardly holds his own sabre and presses a handkerchief to his hand, Vetkin and Lbov watch.",
+  "01h_colonels_carriage": "A big clumsy carriage has stopped at the edge of the parade ground.",
+  "02a_empty_parade_ground": "The same parade ground and highway in the early April dusk, now empty, the soldiers gone.",
+  "02b_station_express": "A small provincial railway station at night where a bright new express train with five gleaming carriages has just stopped in clouds of steam, the windows lit with festive light, and elegant ladies in beautiful hats and well-dressed gentlem.",
+  "02c_sunset_road": "The highway lined with poplars and low white houses at nightfall.",
+  "02d_dream_staff_officer": "Romashov walks briskly along the dark road, head high, his face lit by a proud dream.",
+  "02f_dream_battle_banners": "Romashov, almost running, waves his arms along the dark highway.",
+  "02g_gate_and_garden": "Romashov stands in front of the gate of his own house in the spring night, with a thin fruit garden behind it and a tiny white lodge in the depth of the garden, a single small dark window.",
+  "03a_romashov_dusk": "Romashov’s small bare room in the regiment town at April dusk, soft greenish light in the window.",
+  "03b_orderlies_games": "A cheerful sketch of regimental barracks life: young officers in a small lodging amuse themselves with their orderlies, who stand stiffly at attention answering solemn questions.",
+  "03c_gaynan_doorway": "The same small room later in the dusk.",
+  "03e_pink_letter": "Romashov at the little desk under the lit pink-shaded lamp, holding a long narrow pink letter with a dove printed on the envelope.",
+  "04a_muddy_street": "A pitch-black spring night on an unpaved street of the small regimental town: thick glistening mud, low white houses with slanting bands of lamplight from a few windows, wet fences and bare poplars, a strong gusty wind.",
+  "04b_lit_window": "Night outside the Nikolaevs’ small house: Romashov, a young officer in spectacles, stands bent with his forehead near a chink in the brown curtain of a lit window.",
+  "04c_nikolaev_kitchen": "The warm back kitchen of the Nikolaevs’ house, then the doorway to the lit drawing-room: Romashov wipes his misted spectacles while the orderly cleans his boots.",
+  "04d_crochet_lesson": "The Nikolaevs’ drawing-room by lamplight under a yellow silk tent-shaped shade.",
+  "04i_supper_table": "The Nikolaevs’ tiny but pretty dining-room, brightly lit by a hanging matt-white porcelain lamp.",
+  "05a_nikolaev_fence": "A dark, warm spring night outside the Nikolaevs’ house: a wattle fence, mud, a faint strip of yellow light from the kitchen door.",
+  "05b_zegrzht_house": "A small provincial house at night, a lit window with a lamp over a round table, where the thin bald Lieutenant Zegrzht in a shabby coat embroiders a linen shirt-front and leans out of a ventilation pane with his sparse beard.",
+  "05c_nazansky_room": "A poor bare room by lamplight: a narrow sagging iron bed with a pink piqué blanket, a plain unpainted table, two rough stools, a small wooden cupboard in the corner like an icon-case, a worn reddish leather suitcase covered with railway lab.",
+  "05f_ryazan_station": "A remembered small river-station refreshment room in the spring flood: a counter, a plain-faced dark-eyed girl behind it, a small fair-haired telegraph clerk leaning on his elbows, the wide flooded river seen through the window.",
+  "05h_window_corner": "Nazansky leans his forehead against the wall at the open window beside Romashov, gazing into the warm dark spring night.",
+  "05j_letter_read": "Romashov stands reading a letter in a large nervous thin hand, held by Nazansky’s hand beside the lamp.",
+  "05l_romashov_room": "Romashov’s narrow one-windowed room at night: a plain iron bed, a table with a candle or lamp, a note on the table, his uniform on a chair.",
+  "05m_boyhood_dream": "A dream of boyhood in soft glowing light: sunlit, beautiful streets of Moscow, a small boy Romashov running in joy, and far on the horizon a dark, grey, dismal little town like a shadow.",
+  "06a_review_preparations": "A bright spring day on the regiment's drill ground at the edge of the town: companies of soldiers in grey-brown greatcoats stand in distant rows while officers and NCOs hurry about in preparation for the corps commander's review.",
+  "06b_window_garden": "Romashov's tiny rented room on a clear spring Sunday morning: a narrow iron bed, a dusty whatnot, a table, a double window not yet opened.",
+  "06c_nursery_thread": "A memory of Romashov's Moscow childhood: a small bright nursery with a little boy of about six sitting obediently on a bed, a thin white thread tied from his ankle to the bedpost, an open door and a window onto a city rooftop beyond.",
+  "06e_desk_thoughts": "Romashov sits at his small table with his elbows on it and his head in his hands, deep in thought, a glass of cold tea beside him.",
+  "06g_orderly_cigarettes": "Romashov's room.",
+  "06h_recruits_in_yard": "A memory of a rainy late-autumn evening: the regimental yard where a crowd of new recruits in civilian peasant and townsmen's clothes stands huddled together in the rain, frightened and silent, looking out from under their brows.",
+  "06i_window_shurochka": "Romashov's window flung wide open, plaster dust on the sill, white blossoms in the garden beyond, bright spring sunshine.",
+  "07a_adjutant_visit": "Romashov's small room in the afternoon: Lieutenant Fedorovsky, the tall regimental adjutant with cold eyes and long side-whiskers, sits stiffly upright on a chair in overcoat and gloves with his hands on his sabre-hilt, while Romashov, flus.",
+  "07b_colonel_antechamber": "The dim antechamber of Colonel Shulgovich's house: polished furniture, a light ash-framed pier-glass in which Romashov, pale and ill at ease in a worn frock coat, looks at himself.",
+  "07d_colonel_study": "Colonel Shulgovich's study: a large old man in a grey jacket with a short grey brush of hair, a wedge-shaped grey beard and a silver crescent-and-cross earring sits at a table in the left corner, his red fleshy hands on the arms of a wooden.",
+  "07f_colonel_dining_room": "The Colonel's dining room: a table laid with white cloth, the Colonel's stout silent wife with many chins and pince-nez, and his tiny ancient deaf mother with spectacles, who holds out a wrinkled hand to Romashov.",
+  "07g_colonel_dinner": "The same dining room at dinner turning to evening: dishes of fish, a roast duck, asparagus, bottles of white and red wine and Madeira with silver stoppers.",
+  "07h_evening_street": "A road at dusk in the garrison town: Romashov walks alone home along the highway between small houses, gardens and gates, Jewish children running, a fiery amber sunset behind heavy grey-blue clouds, a faint dreamy impression of a fantastic .",
+  "07i_gaynan_prayer": "Gaynan's dark closet by candlelight: a small bust of Pushkin smeared with oil, a candle burning before it, and Gaynan sitting cross-legged on three boards, rocking and murmuring a prayer.",
+  "08a_club_house": "A small one-storey wooden house, L-shaped, on a muddy street of a small garrison town on a winter evening.",
+  "08b_billiard_room": "A cramped billiard room in the Officers’ Club, low ceiling, smoky yellow lamplight, a worn billiard table with green cloth.",
+  "08c_club_hall_ladies": "The big bare dancing hall of the Officers’ Club before the ball: white-papered walls, three-armed candle brackets between the windows, a crystal chandelier, Vienna chairs along the walls, tulle curtains.",
+  "08d_vestibule_arrivals": "The narrow vestibule of the Club in the evening: arriving ladies in hoods, boas and fur coats, a mirror, a hat stand, orderlies taking wraps.",
+  "08e_club_dining_room": "The crowded dining room of the Club: a long table covered with oilcloth, blue tobacco smoke, groups of officers drinking and having a bite, newspapers, a kitchen door.",
+  "08h_lekh_and_raisa": "The dining room doorway: thin, thick-lipped Raisa Peterson stands in the door in a ball dress calling to the officers.",
+  "09a_ballroom_waltz": "The big dancing hall of the Officers’ Club at the height of the ball, candles in wall brackets and a trembling chandelier, a waltz thundering from the glass musicians’ gallery.",
+  "09b_third_quadrille": "The same hall, now crowded: couples in two lines for the third quadrille near the musicians’ window where a brass trombone and a drum are visible.",
+  "09c_mazurka_quarrel": "The hall during the mazurka: the floor trembles under stamping feet, chandelier pendants shine in coloured sparks, tulle curtains sway.",
+  "09g_dining_room_night": "The Club dining room late at night: thick tobacco smoke, a long table covered with oilcloth, bottles and glasses.",
+  "09h_card_table_dawn": "A card table in the Club at dawn: green baize covered with chalk marks, heaps of silver and banknotes, guttered candles burning long yellow flames, grey daylight in the window.",
+  "10a_late_morning_parade_ground": "A cold golden spring morning at the regimental parade ground at the edge of a provincial town, with white bird-cherry blossom along the fence and long low light.",
+  "10b_company_at_gymnastics": "The same parade ground a little later: a company of soldiers in unbuttoned tunics standing in spaced ranks doing morning gymnastics, squatting and lunging in unison, while NCOs and a small lance-corporal call the exercises.",
+  "10c_ladder_and_khlebnikov": "A corner of the parade ground with a tall inclined wooden ladder where a platoon waits in a line.",
+  "10d_officers_by_the_bars": "The officers rest in a small group beside the parallel bars during the ten-minute break: stout Captain Sliva gesturing with his arms, Lieutenant Vetkin, Ensign Lbov and Romashov, with the resting soldiers in loose groups far behind.",
+  "11a_company_school_classroom": "A cramped whitewashed room of the company school, late morning, with benches set in a quadrangle and soldiers of the third platoon in rows facing inward in plain tunics.",
+  "11c_rifle_drill_yard": "The parade ground in warm clear midday: soldiers practising aiming and firing drills with rifles, one man aiming at a mirror, rows of poplars along the highway in fresh young leaves, and Captain Sliva walking hunched from platoon to platoon.",
+  "11e_club_and_bed": "An evening scene in the Officers' Club dining room: a table with a bottle of vodka and small glasses, Lieutenant Vetkin sitting heavily and Romashov slumped weeping on his shoulder.",
+  "12a_letter_in_romashovs_room": "Romashov's small bachelor room on the morning of 23 April, a plain iron bed, a table with a tin of coffee, sunlight at the window.",
+  "12c_rafalsky_and_the_street": "A sunny spring street of the provincial town, wooden fences with hanging white bird-cherry and lilac, soft earth after rain.",
+  "12d_brems_yard": "The yard of Lieutenant-Colonel Rafalsky behind a high green railing: a brick path, two big mouse-grey Great Danes, a small donkey dozing in the sun, hens, coloured cocks, ducks, Chinese geese, a turkey-cock displaying and a huge pink sow ly.",
+  "12e_conversation_about_animals": "A cluttered room in Rafalsky's house full of glass aquariums, cages and shelves.",
+  "12g_the_menagerie_rooms": "Bare rooms with no furniture in Rafalsky's apartment, corners fitted with little burrows, hollow stumps and bottomless barrels, a big branching tree for birds and squirrels, glass cases with snakes and lizards, and a small kennel fenced by .",
+  "12i_street_with_vetkin": "A sunny street in front of Rafalsky's house: Lieutenant Vetkin with dishevelled moustache and a rakishly tilted cap embraces and kisses the smiling Romashov, then they part and Vetkin calls back, pointing over his shoulder with his thumb at.",
+  "13a_road_to_house": "Late afternoon, about five, a spring street in the town.",
+  "13b_front_door": "The Nikolaevs’ open front door and the dark hall behind it, late afternoon light on the threshold.",
+  "13c_drawing_room_guests": "The Nikolaevs’ drawing-room before the picnic, thick bluish tobacco smoke cut by slanting sheaves of spring sunlight from the windows.",
+  "13e_carriages_leaving": "The porch and the street before the Nikolaevs’ house, evening light.",
+  "14a_oak_grove_clearing": "Late afternoon in Dubechnaya, a grove of mighty hundred-year-old oaks on a gentle slope above a narrow bright river.",
+  "14b_toasts": "The picnic cloth in the clearing, the oaks behind.",
+  "14d_osadchy_speech": "The far end of the picnic cloth.",
+  "14f_dusk_bonfire": "The clearing at dusk with a tall, merry bonfire in the middle throwing red patches onto the oak crowns.",
+  "14g_forest_path": "A narrow path deep in the dark oak grove, the late evening sky still faintly light between the trunks.",
+  "14i_hillside_afterglow": "The grove rising up the slope with dark grass and sparse black silent trees.",
+  "14k_farewell_kiss": "The grove at night: Shurochka and Romashov stand facing each other among the black oak trunks, she has put her arms round his neck.",
+  "14l_way_back_to_fire": "The edge of the clearing at night, seen from among the trees: the bonfire flames and small black figures of people around it, the gnarled oak trunks in front of it look cast of black metal with red light flickering on them.",
+  "14m_night_ride_home": "A night carriage on a country road returning from the grove.",
+  "15a_camp_life": "The summer camp outside the town in early May: rows of canvas tents and low wooden barracks on a dusty flat field beside the railway embankment, under a hot, pale sky.",
+  "15c_review_morning": "The parade ground before the review at rosy sunrise and then bright morning: a long straight line of marker flags on rifles stretching across a dusty field, companies forming up, ropes stretched on pegs.",
+  "15d_waiting_colonel": "The whole regiment standing in long straight lines on the dry parade ground in the mid-morning heat, colours brought out, the band at the flank.",
+  "15e_general_arrives": "The regiment drawn up in black, motionless ranks on the field as a small group of riders approaches in a cloud of yellowish dust from the far edge, a locomotive visible at the distant station.",
+  "15f_general_inspects": "The corps commander, a heavy elderly general in gold spectacles on a fine grey horse with red monograms on the saddle-cloth, rides slowly along the front of the regiment, followed by a glittering suite of staff officers.",
+  "15i_fifth_company_shines": "The fifth company in smart, straight lines, fresh-faced and cheerful, on the parade ground in bright light.",
+  "15l_romashov_marching": "Romashov alone at the head of his half-company, sabre at the salute, head thrown back, marching on the sunlit parade ground to the music of the band, a glittering brass orchestra on the left, the general on his grey horse and the staff grou.",
+  "15m_march_past_general": "Romashov turned round on the parade ground: behind him his half-company a crooked, huddled crowd like a flock of sheep, and far behind them a lone soldier, Khlebnikov, hobbling dustily after the ranks.",
+  "15n_humiliation_after": "Romashov standing alone on the right flank of his half-company after the march, tracing the ground with the tip of his lowered sabre, head bowed, while other officers stand and smoke in small groups apart.",
+  "15o_generals_farewell": "The officers of the regiment gathered in a close ring around the corps commander on his horse in the late afternoon, the general hunched in the saddle, his cap held aloft, bowing toward Stelkovsky.",
+  "15p_behind_the_tents": "A narrow gap between canvas tents on the officers’ line of the camp, in late afternoon light, with dust still in the air.",
+  "16a_cutting_top": "Late afternoon of a grey, heavy day at the top of a steep railway cutting between the camp and the town.",
+  "16b_beet_field_path": "A narrow winding footpath across a wide beet field in the low light of evening, with the white houses and red tiled roofs of the town far ahead.",
+  "16d_romashov_room_dusk": "Romashov's small bare room at dusk: an iron bed, his face buried in the pillow, a greatcoat and sabre on a chair, the window growing dark.",
+  "16e_club_back_yard": "The dirty, cluttered back yard of the Officers' Club at night, black as ink, with bright lamplit open windows of the dining room and kitchen behind.",
+  "16f_moonlit_street": "A deserted town street under a bright moon, split by hard shadows into a black half and a glossy cobbled half.",
+  "16g_cemetery_dam": "A moonlit night walk: the old Jewish cemetery on a hillside behind a low white wall, bare grey stones casting thin shadows in pale grass.",
+  "16h_dream_funeral": "Romashov's daydream by the dam: a spring street funeral with a coffin under a golden brocade pall carried by eight officers, the officers and the Sixth Company following, Vetkin and Lbov in tears, Captain Sliva stern, the regimental ladies .",
+  "16i_cutting_ledge_night": "A narrow ledge on the slope of the railway cutting at night.",
+  "16j_gray_soldier": "The moonlit far slope of the railway cutting at night, a grey shapeless figure descending to the rails and climbing toward Romashov, bareheaded, with a cropped round head and a cap in his hand.",
+  "16l_tents_at_night": "The camp at night: long rows of pointed white tents in the moonlight, Romashov walking slowly along them with the duty NCO Shapovalenko in his underwear, a whisper heard from a tent.",
+  "17a_room_khlebnikov_visit": "Romashov's small plain room by day in late spring, a table and an iron bed, the window open to the yard.",
+  "17b_dusk_garden": "A garden under thick drowsing trees at dusk, the sky calm, rosy and darkening, evening beetles humming.",
+  "17c_desk_with_book": "Romashov's room in lamplight at night: he sits at the table with an open book and pages of his own handwriting, pen set down, the window dark.",
+  "17e_narcissus_window": "The dark yard of the Nikolaevs' house at night with a creaking gate and an open unlit bedroom window.",
+  "18a_empty_barracks_yard": "The yard in front of the company barracks of the N— Regiment in the last days of May, seen at a quiet late-afternoon hour: sandy ground, a closed barracks door and a closed shed, nobody about.",
+  "18b_romashov_window": "Romashov’s small whitewashed room at six in the evening, soft golden light.",
+  "18d_club_evening": "The Officers’ Club dining-room late in the evening, lamps being lit, smoke, bottles and glasses on tables, officers in unbuttoned tunics laughing and singing.",
+  "18e_valley_descent": "A night carriage ride: Romashov, Vetkin and Lieutenant Yepifanov sit in an open two-horse phaeton going steeply down a hill.",
+  "18f_shleifersha_hall": "A large hall in a house in Zavalye at night: parquet floor, Vienna chairs along the walls, red chintz curtains with yellow bouquets over doors and open black windows, lamps on the walls, smoky air.",
+  "18h_hall_uproar": "The hall in disorder: overturned chairs, a smashed fiddle on the floor, officers running and laughing, Lbov chasing a musician with a tambourine.",
+  "18i_sabre_drawn": "The hall emptied: people crowd at the doorway and windows at a distance, a split table, broken glass of a mirror glittering on the floor, bottles scattered.",
+  "18k_night_road_home": "A carriage climbing a hill on a clear May night: Romashov and Bek-Agamalov sit side by side in the dark, Bek holding Romashov’s hand.",
+  "19a_club_late_night": "The Officers’ Club at night, brightly lit: dining-room table with a sticky oilcloth, tobacco smoke, officers in unbuttoned tunics.",
+  "19b_officers_rooms": "A cold empty cubicle of the Club yard called the officers’ rooms, seen from the yard at night: one window, two bare beds divided by a little cupboard, a wash-stand, stale linen.",
+  "19c_dead_room": "A small cold bare room called the dead-house at night: two iron beds with grey linen, a wash-stand, a table with a quarter-gallon bottle of vodka and two full glasses, one window with a thin crescent moon low over the town.",
+  "19e_club_outburst": "The Club dining-room late at night: Romashov on his feet, face white, one fist on the table, while the officers around him sit with glasses before them and turn to look.",
+  "19f_club_quarrel": "The Club dining-room in disorder: a hanging lamp swinging wildly and huge shadows leaping across white walls, overturned chairs, spilled beer.",
+  "19g_dawn_street": "A quiet town street at dawn, a clear pale-pink childlike sky, wet grass grey with dew, trees wrapped in faint mist.",
+  "20a_club_dining_room": "The dining-room of the Officers’ Club on a hot afternoon, an open window letting in strong light, plain tables and chairs.",
+  "20b_court_hall": "A large, bare, dim hall of the Officers’ Club, cool and shadowed though it is bright day outside.",
+  "20d_street_to_club": "A sunny provincial street in the morning with low houses, a wooden fence and a garden behind it.",
+  "20e_verdict_hall": "The same court hall in the evening light, the green-covered tables with the judges, Lieutenant-Colonel Migunov holding a paper and putting his spectacles into a case.",
+  "21a_nazansky_bed": "A shabby, untidy lodging room, stuffy and dim in the late afternoon.",
+  "21b_mill_dam_river": "A river held back by a dam, wide and still like a pond, in the warm evening.",
+  "21d_sunset_water": "The same wide pond-like river in the late sunset: blue sky, windmills waving far away on the horizon, water by the bank glowing rose.",
+  "21e_reed_entrance": "The boat entering a belt of tall, stiff green reeds that bow slowly and rustle against the sides.",
+  "21f_reed_channel_talk": "A narrow channel between high reeds in the dimming evening, the boat standing almost still.",
+  "21h_reed_clearing": "A quiet secret little clearing of open water entirely ringed by a round wall of tall motionless reeds, hidden from the world.",
+  "21j_reed_clearing_god": "The same clearing under a fiery rose evening sky.",
+  "21k_reed_clearing_monster": "The reed clearing as the light fades and the air chills, the clouds turning from rose to grey.",
+  "21l_sunset_return": "The boat rowing out of the reeds onto the wide river at sunset: the town’s roofs black and sharp against a red strip of sky, window-panes flashing reflected fire, water rose ahead and blue and wrinkled behind.",
+  "21m_nazansky_night": "Nazansky’s dim lodging room at night, a single small lamp or candle, the bed with a blanket and a greatcoat piled over the sick man curled into a ball with his head buried in the pillow.",
+  "22a_dark_doorway": "Night in summer, the small dark yard and entry of Romashov’s lodging.",
+  "22b_whispers_in_dark": "Romashov’s tiny, bare room at night, almost completely dark, a smoking lamp burning out on the table beside an alarm clock.",
+  "22d_bed_in_dark": "The same room at the darkest hour, only a faint grey square of window frame visible, the pillow a pale patch on the bed.",
+  "22f_yard_night_gate": "The small yard in front of Romashov’s lodging on a hot, dark night, a door ajar with a dim glow behind it and a wooden gate at the far end.",
+  "23a_report_paper": "A bare regimental office in the early morning, shuttered and empty, a plain wooden desk with a single sheet of official paper headed “Report”, an inkwell, a pen and a folded second paper laid beside it."
+ },
+ "focus": {
+  "01a_drill_parade_ground": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01b_officers_smoking": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01c_bek_golden_horse": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01e_officers_debate": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01g_sabre_lesson": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01h_colonels_carriage": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02a_empty_parade_ground": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02b_station_express": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02c_sunset_road": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02d_dream_staff_officer": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02f_dream_battle_banners": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02g_gate_and_garden": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03a_romashov_dusk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03b_orderlies_games": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03c_gaynan_doorway": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03e_pink_letter": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04a_muddy_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04b_lit_window": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04c_nikolaev_kitchen": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04d_crochet_lesson": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04i_supper_table": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05a_nikolaev_fence": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05b_zegrzht_house": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05c_nazansky_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05f_ryazan_station": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05h_window_corner": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05j_letter_read": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05l_romashov_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05m_boyhood_dream": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06a_review_preparations": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06b_window_garden": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06c_nursery_thread": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06e_desk_thoughts": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06g_orderly_cigarettes": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06h_recruits_in_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06i_window_shurochka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07a_adjutant_visit": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07b_colonel_antechamber": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07d_colonel_study": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07f_colonel_dining_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07g_colonel_dinner": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07h_evening_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07i_gaynan_prayer": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08a_club_house": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08b_billiard_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08c_club_hall_ladies": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08d_vestibule_arrivals": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08e_club_dining_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08h_lekh_and_raisa": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09a_ballroom_waltz": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09b_third_quadrille": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09c_mazurka_quarrel": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09g_dining_room_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09h_card_table_dawn": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10a_late_morning_parade_ground": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10b_company_at_gymnastics": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10c_ladder_and_khlebnikov": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10d_officers_by_the_bars": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11a_company_school_classroom": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11c_rifle_drill_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11e_club_and_bed": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12a_letter_in_romashovs_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12c_rafalsky_and_the_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12d_brems_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12e_conversation_about_animals": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12g_the_menagerie_rooms": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12i_street_with_vetkin": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13a_road_to_house": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13b_front_door": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13c_drawing_room_guests": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13e_carriages_leaving": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14a_oak_grove_clearing": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14b_toasts": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14d_osadchy_speech": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14f_dusk_bonfire": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14g_forest_path": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14i_hillside_afterglow": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14k_farewell_kiss": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14l_way_back_to_fire": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14m_night_ride_home": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15a_camp_life": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15c_review_morning": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15d_waiting_colonel": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15e_general_arrives": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15f_general_inspects": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15i_fifth_company_shines": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15l_romashov_marching": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15m_march_past_general": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15n_humiliation_after": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15o_generals_farewell": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15p_behind_the_tents": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16a_cutting_top": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16b_beet_field_path": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16d_romashov_room_dusk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16e_club_back_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16f_moonlit_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16g_cemetery_dam": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16h_dream_funeral": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16i_cutting_ledge_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16j_gray_soldier": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16l_tents_at_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17a_room_khlebnikov_visit": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17b_dusk_garden": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17c_desk_with_book": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17e_narcissus_window": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18a_empty_barracks_yard": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18b_romashov_window": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18d_club_evening": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18e_valley_descent": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18f_shleifersha_hall": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18h_hall_uproar": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18i_sabre_drawn": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18k_night_road_home": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19a_club_late_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19b_officers_rooms": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19c_dead_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19e_club_outburst": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19f_club_quarrel": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19g_dawn_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20a_club_dining_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20b_court_hall": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20d_street_to_club": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20e_verdict_hall": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21a_nazansky_bed": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21b_mill_dam_river": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21d_sunset_water": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21e_reed_entrance": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21f_reed_channel_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21h_reed_clearing": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21j_reed_clearing_god": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21k_reed_clearing_monster": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21l_sunset_return": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21m_nazansky_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22a_dark_doorway": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22b_whispers_in_dark": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22d_bed_in_dark": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22f_yard_night_gate": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23a_report_paper": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "09g_dining_room_night": "flicker",
+  "14f_dusk_bonfire": "flicker",
+  "14l_way_back_to_fire": "flicker",
+  "14m_night_ride_home": "flicker",
+  "16i_cutting_ledge_night": "flicker",
+  "16l_tents_at_night": "flicker",
+  "19a_club_late_night": "flicker",
+  "21m_nazansky_night": "flicker",
+  "22a_dark_doorway": "flicker",
+  "22b_whispers_in_dark": "flicker",
+  "22d_bed_in_dark": "flicker",
+  "22f_yard_night_gate": "flicker"
+ },
+ "glossary": [
+  [
+   "second lieutenant (podporuchik)",
+   "the lowest commissioned rank of the Russian army of 1905: the rank of Yury Romashov, a young officer of the 6th company."
+  ],
+  [
+   "lieutenant, staff-captain, captain",
+   "the ranks above: a lieutenant (poruchik), a staff-captain (shtabs-kapitan) and a captain commanding a company of about 200 men."
+  ],
+  [
+   "colonel, lieutenant-colonel",
+   "the regimental commander is a colonel (Shulgovich); lieutenant-colonels command battalions; soldiers address them as “Your High Honour”."
+  ],
+  [
+   "junior ensign",
+   "a very young officer-candidate, a rank between non-commissioned officer and second lieutenant."
+  ],
+  [
+   "regiment, battalion, company",
+   "the infantry regiment (about 3,000 men) is made of four battalions, each of four companies; the company is the officer’s daily world."
+  ],
+  [
+   "orderly (denshchik)",
+   "a soldier assigned to an officer as servant: Gaynan, a Cheremis, is Romashov’s."
+  ],
+  [
+   "the Cheremis",
+   "an old Russian name for the Mari, a Finno-Ugric people of the Volga region; Gaynan speaks broken Russian."
+  ],
+  [
+   "the Officers’ Club (sobranie)",
+   "the garrison’s social centre: a hall for dances, a billiard room, a buffet and card tables; officers dined and quarrelled there."
+  ],
+  [
+   "the company school",
+   "the barracks classroom where recruits learned the oath, ranks, regimental names and the duties of a sentry by rote."
+  ],
+  [
+   "review (smotr)",
+   "the great inspection of the regiment by a visiting general, with drill and a ceremonial march-past."
+  ],
+  [
+   "court of honour",
+   "the officers’ court that judged a quarrel between officers and could force a duel; refusing to fight ended a career."
+  ],
+  [
+   "duel (poyedinok)",
+   "the officers’ code of 1894 made a duel almost compulsory after certain insults; this is the title’s double meaning of man against man and man against the system."
+  ],
+  [
+   "verst, arshin, sazhen",
+   "old Russian measures: a verst is about 1.07 km, an arshin 71 cm, a sazhen 2.13 m."
+  ],
+  [
+   "Znanie",
+   "the St. Petersburg publishing house of Gorky’s circle that issued The Duel in 1905; the book’s first reading was a public sensation."
+  ]
+ ],
+ "thumb_art": "15m_march_past_general",
+ "thumb_position": "50% 55%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#141830",
+  "#4a3a5a"
+ ],
+ "summary": "A shy young second lieutenant in a dusty provincial garrison falls in love with a clever officer’s wife, meets a ruined, visionary comrade and a soldier no one sees, and is drawn step by step into the quarrel that no one can forgive.",
+ "site_description": "Second Lieutenant Yury Romashov is twenty-two, shy and dreamy, serving in the sixth company of an infantry regiment in a small Russian town around 1905. Drill, drinking, card games, the dances of the Officers’ Club and the gossip of the officers’ wives fill the days; the soldiers are beaten and humiliated, and no one speaks about it. Romashov falls in love with Shurochka Nikolaeva, the clever and cold wife of a brother officer, makes friends with Nazansky, a drunken and eloquent ruined officer who speaks of love and of freedom, and is shaken by the fate of the soldier Khlebnikov. Kuprin’s great novel of 1905, banned and celebrated in its own time, is at once a portrait of an army on the eve of the Russo-Japanese defeat, a tender story of first love and a tragedy of honour. Fully translated into English for this edition; the Russian text is read as published. Content note: the novel includes beating of soldiers, drunkenness, a soldier’s suicide told in its aftermath and a fatal duel reported in the last pages; none of it is shown in the pictures.",
+ "tags": [
+  "Kuprin",
+  "Alexander Kuprin",
+  "The Duel",
+  "Poedinok",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Kuprin #TheDuel #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Drill Ground and the Dream",
+   "from_part": "I",
+   "to_part": "II",
+   "thumb_art": "01c_bek_golden_horse",
+   "blurb": "Evening drill in a garrison town, the officers’ talk of duels and Romashov’s daydreams of glory.",
+   "title_ru": "Плац и мечта",
+   "blurb_ru": "Вечерние занятия в гарнизоне, офицерские разговоры о поединках и мечты Ромашова о славе."
+  },
+  {
+   "title": "The Pink Letter and the Nikolaevs",
+   "from_part": "III",
+   "to_part": "IV",
+   "thumb_art": "04d_crochet_lesson",
+   "blurb": "A scented letter he does not want, and an evening in the warm lamplit house of the Nikolaevs.",
+   "title_ru": "Розовое письмо и Николаевы",
+   "blurb_ru": "Надушенное письмо, которого он не хочет, и вечер в тёплом доме Николаевых."
+  },
+  {
+   "title": "Nazansky",
+   "from_part": "V",
+   "to_part": "V",
+   "thumb_art": "05c_nazansky_room",
+   "blurb": "The ruined officer who talks of love, a station in Ryazan and a letter that Romashov should not read.",
+   "title_ru": "Назанский",
+   "blurb_ru": "Опустившийся офицер, который говорит о любви, рязанский вокзал и письмо, которого Ромашов не должен читать."
+  },
+  {
+   "title": "The Colonel’s Dinner",
+   "from_part": "VI",
+   "to_part": "VII",
+   "thumb_art": "07g_colonel_dinner",
+   "blurb": "Thoughts at a window, a summons to the regimental commander and a dinner in a rough colonel’s house.",
+   "title_ru": "Обед у полковника",
+   "blurb_ru": "Мысли у окна, вызов к полковому командиру и обед в доме грубоватого полковника."
+  },
+  {
+   "title": "The Club and the Ball",
+   "from_part": "VIII",
+   "to_part": "IX",
+   "thumb_art": "09b_third_quadrille",
+   "blurb": "Billiards, speeches about honour and a ball in the Officers’ Club that ends in a quarrel.",
+   "title_ru": "Собрание и бал",
+   "blurb_ru": "Бильярд, речи о чести и бал в офицерском собрании, который кончается ссорой."
+  },
+  {
+   "title": "Gymnastics, Lessons and a Menagerie",
+   "from_part": "X",
+   "to_part": "XII",
+   "thumb_art": "12g_the_menagerie_rooms",
+   "blurb": "A morning on the parade ground, a lesson in the company school and a visit to Colonel Brem’s menagerie.",
+   "title_ru": "Гимнастика, словесность и зверинец",
+   "blurb_ru": "Утро на плацу, урок в ротной школе и визит в зверинец полковника Брема."
+  },
+  {
+   "title": "The Picnic",
+   "from_part": "XIII",
+   "to_part": "XIV",
+   "thumb_art": "14f_dusk_bonfire",
+   "blurb": "Carriages roll out of town; in an oak grove there are toasts, songs and a conversation that changes everything.",
+   "title_ru": "Пикник",
+   "blurb_ru": "Коляски выезжают из города; в дубовой роще тосты, песни и разговор, который всё меняет."
+  },
+  {
+   "title": "The Review",
+   "from_part": "XV",
+   "to_part": "XV",
+   "thumb_art": "15m_march_past_general",
+   "blurb": "The camp, the general’s inspection and the march-past in which Romashov stumbles.",
+   "title_ru": "Смотр",
+   "blurb_ru": "Лагерь, смотр генерала и церемониальный марш, в котором Ромашов сбивается."
+  },
+  {
+   "title": "A Night by the Cutting",
+   "from_part": "XVI",
+   "to_part": "XVII",
+   "thumb_art": "16i_cutting_ledge_night",
+   "blurb": "A walk at night to the railway cutting and a soldier who speaks to him; days of a broken spirit.",
+   "title_ru": "Ночь у выемки",
+   "blurb_ru": "Ночная прогулка к железнодорожной выемке, солдат, который с ним заговорил, и дни душевного надлома."
+  },
+  {
+   "title": "The Night Out and the Court of Honour",
+   "from_part": "XVIII",
+   "to_part": "XX",
+   "thumb_art": "20b_court_hall",
+   "blurb": "After a soldier’s death the officers drink through the night; the quarrel that follows ends before the court of honour.",
+   "title_ru": "Ночная гулянка и суд чести",
+   "blurb_ru": "После смерти солдата офицеры пьют всю ночь; ссора, которая за этим следует, оказывается перед судом чести."
+  },
+  {
+   "title": "The Last Days",
+   "from_part": "XXI",
+   "to_part": "XXIII",
+   "thumb_art": "21l_sunset_return",
+   "blurb": "A farewell on the river, a last night with Shurochka and a short official report.",
+   "title_ru": "Последние дни",
+   "blurb_ru": "Прощание на реке, последняя ночь с Шурочкой и короткий официальный рапорт."
+  }
+ ],
+ "ru": {
+  "title": "Поединок",
+  "subtitle": "Повесть о гарнизоне",
+  "author": "Александр Куприн",
+  "names": {
+   "I": "Плац",
+   "II": "Мечты о славе",
+   "III": "Розовое письмо",
+   "IV": "У Николаевых",
+   "V": "Назанский",
+   "VI": "Мысли у окна",
+   "VII": "Полковой командир",
+   "VIII": "В офицерском собрании",
+   "IX": "Кадриль и мазурка",
+   "X": "Гимнастика",
+   "XI": "В ротной школе",
+   "XII": "Зверинец полковника Брема",
+   "XIII": "Сборы",
+   "XIV": "Пикник",
+   "XV": "Смотр",
+   "XVI": "Ночь у железнодорожной выемки",
+   "XVII": "Надлом",
+   "XVIII": "Смерть солдата и ночная гулянка",
+   "XIX": "Конец ночи",
+   "XX": "Суд чести",
+   "XXI": "На реке с Назанским",
+   "XXII": "Последняя ночь",
+   "XXIII": "Рапорт"
+  },
+  "note": "Повесть 1905 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст по Русской Викитеке (текст lib.ru), сверенный слово в слово с az.lib.ru; 84 явные ошибки распознавания в копии Викитеки исправлены по второй копии, остальные различия (варианты правописания) оставлены как в Викитеке. Главы автора пронумерованы I-XXII; рапорт штабс-капитана Дица, завершающий повесть, в обеих копиях имеет номер XXIII и сохранён. Названия глав и иллюстрации сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Подпоручик Юрий Ромашов, двадцати двух лет, застенчивый и мечтательный, служит в шестой роте пехотного полка в маленьком русском городе около 1905 года. Муштра, пьянство, карты, танцы в офицерском собрании и сплетни полковых дам заполняют дни; солдат бьют и унижают, и никто об этом не говорит. Ромашов влюбляется в Шурочку Николаеву, умную и холодную жену товарища по полку, подружился с Назанским, опустившимся и красноречивым офицером, который говорит о любви и о свободе, и потрясён судьбой солдата Хлебникова. Великая повесть Куприна 1905 года, запрещавшаяся и прославленная в свое время, это и портрет армии накануне русско-японского поражения, и нежная история первой любви, и трагедия чести. Текст читается так, как он издан. Предупреждение: в повести есть избиение солдат, пьянство, самоубийство солдата (о нём рассказано после случившегося) и смертельный поединок, о котором сообщается в последних строках; на иллюстрациях ничего этого нет.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Куприн #Поединок #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Куприн",
+   "Александр Куприн",
+   "Поединок",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

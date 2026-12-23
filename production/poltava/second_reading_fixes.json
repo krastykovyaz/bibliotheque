@@ -1,0 +1,53 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "Made famous his returning steps.⁷",
+   "new": "Made infamous his backward steps.⁷",
+   "why": "'ославил' = made notorious, not famous",
+   "severity": "minor"
+  },
+  {
+   "old": "The help he offered to Stanislas,²⁰",
+   "new": "The plea for help from Stanislas,²⁰",
+   "why": "'помощь Станиславу отказал' = he refused to help Stanislas; 'the help he offered' says the reverse",
+   "severity": "serious"
+  },
+  {
+   "old": "He spared no labours and not his life,",
+   "new": "He spared nor labours nor his life,",
+   "why": "broken English",
+   "severity": "minor"
+  },
+  {
+   "old": "Among the bushes, along the tranquil porches,",
+   "new": "Among the bushes, along the tranquil bowers,",
+   "why": "'вдоль сеней' here = the garden's shady canopies, not porches",
+   "severity": "minor"
+  },
+  {
+   "old": "And did you know this dwelling place,",
+   "new": "And do you recognise this dwelling,",
+   "why": "'Узнал ли ты' = do you recognise",
+   "severity": "minor"
+  },
+  {
+   "old": "And did you know the sheltered refuge",
+   "new": "And do you recognise the refuge",
+   "why": "'Узнал ли ты' = do you recognise",
+   "severity": "minor"
+  },
+  {
+   "old": "You led into the steppe… You knew, you knew!",
+   "new": "You led into the steppe… You know it, you know it!",
+   "why": "'Узнал, узнал!' = he has recognised it, not 'you knew'",
+   "severity": "serious"
+  },
+  {
+   "old": "The council thunders his anathema.",
+   "new": "The cathedral thunders his anathema.",
+   "why": "'собор' here = cathedral, not a council",
+   "severity": "serious"
+  }
+ ]
+}

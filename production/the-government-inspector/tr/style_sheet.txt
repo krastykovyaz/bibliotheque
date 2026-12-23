@@ -1,0 +1,48 @@
+STYLE SHEET for the English translation of Gogol, «Ревизор» (The Government Inspector), final text of 1842. One sheet for all translators.
+
+THE TEXT. Our own new translation from the Russian, speech for speech: every Russian paragraph (one speech or one stage direction) has exactly one English line; nothing dropped,
+nothing added, no speech split or joined. It must NOT follow any published English version (Hart-Moody, Guerney, Magarshack, Gogol-Kaplan, Mandell, Seymour and the others): work from the Russian and find your
+own English. It is a comedy for the ear (an audiobook with a cast): speakable, quick, idiomatic modern English (British spelling: honour, colour, grey, theatre), no archaic or "translationese" wording,
+no Russian words kept unless listed below. Keep the speakers distinct: the Mayor blustering and sly, Khlestakov babbling, vague and boastful, his sentences breaking off and jumping, Anna Andreyevna and
+Marya Antonovna provincial-genteel, Osip dry and moralising, Bobchinsky and Dobchinsky breathless and interrupting each other, the merchants and the women of the people plain and whining.
+Keep Gogol's repeated words, exclamations, broken sentences, "…" and dashes where they are; keep the jokes (the misheard words, the mixed-up rank, Khlestakov's invented grandeur) as jokes in English.
+Quotation marks inside a speech: “double” curly quotes; apostrophes ’ ; dash with spaces ” — ” ; ellipsis … (one character). Numbers in words in speech (“three hundred”), "o'clock" not used (Gogol has none).
+
+THE FORMAT (see check_tr.py). "== I" opens the act. One line per Russian paragraph, same order. The Russian view files raw/view_<act>.txt show: line number, kind, the speaker's mark, [label] and the Russian.
+ - speech / cont: the line starts with the speaker's mark, e.g. |MA| ... ; a stage direction in brackets inside the speech, and the direction right after the speaker's name (shown first in the view,
+   e.g. "(в сторону) Так!"), is a separate piece written |N| (aside) and the speaker's mark again after it: |N| (aside) |MA| So that’s it! |MA| ... Do NOT write the speaker's name in the line (it is added from the mark).
+   Every direction in brackets in the Russian = exactly one |N| (...) piece in the English, in the same place; nothing else is marked |N|. A bare full stop, comma or dash after a direction stays with the preceding words.
+   Directions are translated in the usual stage-direction style: participles / short phrases: (aside), (to himself), (to the Mayor), (Exit.), (Enter Osip.), (sneezes), (He bows.) — keep the Russian tense and punctuation
+   (full stop inside the bracket if the Russian has one, no full stop if it has none). Capitalise as the Russian does.
+ - dir (a whole paragraph of stage direction), act, scene, note, cast, together: plain English text, no brackets, no marks. act: "Act One"…"Act Five". scene: "Scene I", "Scene II" … (Roman numerals as in the
+   Russian «Явление»). epi: the two lines of the epigraph with " // " between them. head: heading as it is (e.g. "Characters"; "Characters and Costumes"; "Remarks for the Actors"; "The Mute Scene" — Немая сцена -> "The Final Tableau" is NOT used: use "The Silent Scene").
+ - The line of a speech never has spaces at its ends or double spaces.
+
+NAMES AND RANKS (use exactly these):
+ Антон Антонович Сквозник-Дмухановский = Anton Antonovich Skvoznik-Dmukhanovsky; городничий = the Mayor (capital M when it is his title/address; "mayor" in the general sense); Анна Андреевна = Anna Andreyevna;
+ Марья Антоновна = Marya Antonovna (Mashenka = Mashenka); Лука Лукич Хлопов = Luka Lukich Khlopov, смотритель училищ = Superintendent of Schools; Аммос Федорович Ляпкин-Тяпкин = Ammos Fyodorovich Lyapkin-Tyapkin, судья = the Judge;
+ Артемий Филиппович Земляника = Artemy Filippovich Zemlyanika, попечитель богоугодных заведений = Trustee of Charitable Institutions ("the Trustee"); Иван Кузьмич Шпекин = Ivan Kuzmich Shpekin, почтмейстер = the Postmaster;
+ Петр Иванович Добчинский / Бобчинский = Pyotr Ivanovich Dobchinsky / Bobchinsky (both Pyotr Ivanoviches: "both Pyotr Ivanoviches"); Иван Александрович Хлестаков = Ivan Alexandrovich Khlestakov; Осип = Osip;
+ Христиан Иванович Гибнер = Christian Ivanovich Gibner, уездный лекарь = the District Doctor; Федор Иванович Люлюков = Fyodor Ivanovich Lyulyukov; Иван Лазаревич Растаковский = Ivan Lazarevich Rastakovsky;
+ Степан Иванович Коробкин = Stepan Ivanovich Korobkin; Степан Ильич Уховертов = Stepan Ilyich Ukhovertov, частный пристав = the Police Superintendent; Свистунов, Пуговицын, Держиморда = Svistunov, Pugovitsyn, Derzhimorda (полицейские = policemen);
+ Абдулин = Abdulin, купец = merchant; Февронья Петровна Пошлепкина = Fevronya Petrovna Poshlepkina (Пашлепкина in her own speech: Poshlepkina), слесарша = the Locksmith’s Wife; жена унтер-офицера = the Sergeant’s Wife;
+ Мишка = Mishka; слуга трактирный = the Inn Servant ("the Servant"); квартальный = constable; десятские = the watchmen; Андрей Иванович Чмыхов = Andrei Ivanovich Chmykhov; Иван Васильевич Тряпичкин = Ivan Vasilyevich Tryapichkin;
+ Антоша = Antosha; Луканчик = Lukanchik (as a name, used by the Khlopovs); ваша мать/маменька = Mamma; папенька = Papa.
+ Forms of address: ваше превосходительство = Your Excellency; ваше сиятельство = Your Lordship; ваше высокоблагородие = Your High Honour; ваше благородие = Your Honour; ваше высокородие = Your Worship;
+ ваша светлость = Your Grace; милостивый государь = my dear sir; сударь/-с (-s servile ending) = "sir" (do not write "-s"; "да-с" = "yes, sir"); батюшка = my dear fellow / "friend" as fits; матушка = madam / my dear;
+ государь мой = my dear sir; ваш покорнейший слуга = your most humble servant.
+ Ranks: коллежский асессор = collegiate assessor; титулярный советник = titular councillor; коллежский регистратор = collegiate registrar; надворный советник = court councillor; статский советник = state councillor;
+ генерал-майор / генерал = general (as written); фельдмаршал = field marshal; ревизор = inspector ("the Inspector" when it is Khlestakov); государственный совет = the Council of State; департамент = the department;
+ канцелярия = the office; губерния = province; уезд = district; уездный город = a district town; богоугодные заведения = charitable institutions; присутственные места = the law courts / government offices (use "offices" for присутствие, "court" where it is the courthouse);
+ частный дом = police station; гауптвахта = the guardhouse; острог = the prison; Сибирь = Siberia. Money: рубль = rouble, копейка = kopeck, ассигнация = banknote, червонец = gold piece, "четыреста рублей" = four hundred roubles; тысяча = a thousand.
+ Distances/measures: верста = a verst; аршин = an arshin ("a yard" is not used); сажень = a fathom; пуд = a pood; четверть = a quarter (as in "a quarter of a pound" only if Gogol means so).
+ Customs and things: водка = vodka; "французская водка" = French brandy; лабардан = salt cod (labardan); арбуз = watermelon; расстегаи = pies; дичь = game; водочка = a drop of vodka; тройка = a troika; ямщик = coachman; подорожная = travel warrant;
+ жуировать = to live it up (Khlestakov); бонтон = good manners ("bon ton"); "Юрьев день" in «Вот тебе, бабушка, и Юрьев день!» = “Well, Granny, so much for St. George’s Day!”; Пушкин, Загоскин, Брамбеус, «Юрий Милославский», «Женитьба Фигаро», «Роберт-Дьявол», «Норма»: titles in English: The Marriage of Figaro, Robert the Devil, Norma; Yuri Miloslavsky; Baron Brambeus.
+ French words in the Russian (e.g. "comprenez-vous", "Je vous prie", "ambré", "sans façon"): leave them as written (they are in the Russian), do not translate in the line; give a gloss line in the glossary file.
+ Colloquial and misspelled forms of Khlestakov and others (ею, "эштафета", "конфузия", "репримант", "моветон", "мерзавец") get English equivalents that keep the joke (a mispronounced or half-understood grand word, e.g. "estafette" for "courier"): keep the Russian
+ mistake's FLAVOUR, not its spelling, and add a glossary line when the joke needs explaining.
+ Names that mean something (Земляника = "Strawberry", Держиморда = "Hold-your-jaw", Ляпкин-Тяпкин = "Slap-and-tap", Сквозник-Дмухановский = "Draught-and-puff") are NOT translated: transliterate; the meaning goes into the glossary file.
+ Animals/oaths: "чорт возьми" = "damn it" / "the devil take it" (vary; Gogol's «чорт» = "devil"); "ей-богу" = "I swear", "upon my word", "honestly" (vary); "канальство", "каналья" = "rascal / scoundrel / the villain" (vary); "свинья в ермолке" = “a pig in a skullcap”.
+
+GLOSSARY FILE (tr/gloss_<n>.txt, one line each: «phrase | meaning»). The reader of the PDF gets these as notes (English). Add a line only for what a modern English reader would not know: titles, ranks, money, customs, sayings, the meaning of
+speaking names, the jokes, French words. Keep each under 25 words, plain English. The phrase is as it appears in the English text (or the Russian name if left in Russian).

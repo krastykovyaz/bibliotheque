@@ -1,0 +1,29 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "coverage": "Part 1: 240 entries reviewed by eye (all printed) with source_clean.json and lib.ru context checked for the doubtful ones (насупливающимся, просившегося, межковых, барыш, long deletions). Approx. (a)=0, (b)=27 (lib.ru OCR/typos: участлива, кото рые, пос сорившийся, вы ботинках, левнн, при ходил, ос талось, р е шительно, п о д с ы п а т ь, эх, всь, n28, батистовы, сво ею, к могут, опросила, etc.), (c)=213 (edition variants: пред/перед, чтоб/чтобы, ж/же, word order, inserted/dropped small words, suffix variants, numerals, French spelling). No plain scan error found in the Wikisource text, so no ru_fixes. Undecided but left alone as legitimate readings: Межковых vs Мешковых (1.XX, name differs between editions), насупливающимся vs нагибающимся (1.XVII), просившегося vs бросившегося (1.XXXI), воздержным, ребеки.",
+ "variants": {
+  "kinds_count": {
+   "a": 0,
+   "b": 27,
+   "c": 213
+  },
+  "examples": [
+   "пред/перед женой",
+   "чтоб/чтобы",
+   "что ж/что же",
+   "нынче/сегодня",
+   "неделеное/неделенное",
+   "щербацким/шербацким",
+   "12 й/двенадцатый",
+   "vis à vis/vis a vis"
+  ],
+  "passages": [
+   "1.II: wikisource has 'в том, в чем он раскаивался когда-то лет шесть тому назад, когда он сделал первую неверность жене' (before 'Он не мог раскаиваться в том, что...'), absent in lib.ru",
+   "1.XXII: wikisource has 'Анна стояла, окруженная дамами и мужчинами, разговаривая.' absent in lib.ru",
+   "1.XXXIV: lib.ru places 'Вы не привезли вашу жену' differently (reply 'привезли вашу жену' after 'здесь женили вас'): sentence order differs between editions"
+  ]
+ }
+}

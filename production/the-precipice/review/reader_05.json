@@ -1,0 +1,48 @@
+{
+"realign": [
+ {"egid":684,"ru_from":3171,"ru_to":3174,"why":"first sentence (Raisky drank slowly, out of politeness) renders end of R3171"},
+ {"egid":722,"ru_from":3248,"ru_to":3249,"why":"'Smiling he thrust a glass towards his host, but emptied it himself' is R3248"},
+ {"egid":811,"ru_from":3510,"ru_to":3510,"why":"only Raisky's 'And me?' is rendered; R3511 belongs to E812 and R3512 is not rendered"},
+ {"egid":835,"ru_from":3618,"ru_to":3623,"why":"'moments of feverish activity' opens at the end of R3618 (colon sentence)"}
+],
+"diff_fixes": [
+ {"id":160,"action":"delete","why":"faithful rendering"},
+ {"id":161,"action":"delete","why":"faithful rendering"},
+ {"id":162,"action":"delete","why":"faithful rendering"},
+ {"id":170,"action":"delete","why":"faithful rendering"},
+ {"id":181,"action":"delete","why":"faithful rendering"},
+ {"id":182,"action":"delete","why":"faithful rendering (night-jacket = кофта)"},
+ {"id":164,"action":"edit","kind":"mistranslated","note":"Russian: sugar melted on two forks (на двух вилках), English: two spoons; stirring detail is in the Russian too; RU says 'зловещим блеском', not 'бледным светом'"},
+ {"id":197,"action":"edit","kind":"omitted","note":"English drops 'Не обращать на меня внимания' / 'Как, не замечать вас' and begins at 'не делать таких больших глаз'"}
+],
+"differences_add": [
+ {"egid":654,"ru":[3119,3119],"kind":"mistranslated","ru_text":"Как же достать: разбудишь ее?","en_text":"Be careful not to wake her.","note":"Marina's worried question turned into Raisky's warning (speaker changed)"},
+ {"egid":659,"ru":[3126,3126],"kind":"mistranslated","ru_text":"сказал Марк","en_text":"said Raisky","note":"Speaker wrong: Mark says it; also 'какая темнота' dropped"},
+ {"egid":678,"ru":[3151,3151],"kind":"mistranslated","ru_text":"на «пудень» выдавали повару на завтра","en_text":"given this morning for a pudding","note":"Rum was issued for tomorrow, not this morning; the young lady issued it"},
+ {"egid":703,"ru":[3223,3223],"kind":"reordered","ru_text":"я не сожгу дома и не зарежу никого. Сегодня я особенно пью","en_text":"don't be afraid that I shall set the house on fire or murder anybody","note":"Sentence from R3223 pulled up into Mark's answer R3200; 'tired and cold' also from R3223"},
+ {"egid":717,"ru":[3233,3233],"kind":"mistranslated","ru_text":"Вы говорите, — начал, однако, он, — что у меня есть талант","en_text":"We were speaking of the art you love so much, said Mark","note":"Speaker and content changed: in Russian Raisky speaks, about his own talent; English sentence is a translator's bridge"},
+ {"egid":721,"ru":[3247,3247],"kind":"mistranslated","ru_text":"Это все неудачники!","en_text":"our artists, half men","note":"'неудачники' (failures) rendered 'half men'; also 'artists end with drink' reduced"},
+ {"egid":724,"ru":[3278,3278],"kind":"condensed","ru_text":"Скажите же, что я такое?","en_text":"Now kindly explain what I am.","note":"Request comes from R3278, far later; English moves it here as a bridge to E725"},
+ {"egid":732,"ru":[3329,3329],"kind":"reordered","ru_text":"Спать хочу","en_text":"now I want to sleep","note":"Mark's 'I want to sleep' comes from R3329 (end of the omitted stretch), moved here; his 'what next: borrow and don't repay' dropped"},
+ {"egid":757,"ru":[3374,3376],"kind":"added","ru_text":"(нет)","en_text":"taking no notice of the greetings of the servants or the friendly advances of the dogs","note":"Closing sentence is the translator's; Russian has the dogs barking at passers-by, no greetings"},
+ {"egid":758,"ru":[3391,3391],"kind":"added","ru_text":"(нет)","en_text":"Since his arrival he had only been here for a moment with Marfinka, and had glanced into Vera's room","note":"Sentence has no counterpart in the Russian"},
+ {"egid":772,"ru":[3419,3419],"kind":"mistranslated","ru_text":"говорила она, наливая кофе","en_text":"as he poured out the coffee","note":"Vera pours the coffee, not Raisky"},
+ {"egid":802,"ru":[3496,3496],"kind":"condensed","ru_text":"Есть! — произнесла она","en_text":"Vera nodded her head.","note":"Her spoken 'Yes, there is' becomes a nod; Raisky's next line repeats 'Есть!' in Russian"},
+ {"egid":834,"ru":[3618,3618],"kind":"mistranslated","ru_text":"не надеялась, что эти семена не пропадут даром","en_text":"in the hope that the good seed sown would bear fruit","note":"Meaning reversed: grandmother does NOT hope the seeds will not be lost"},
+ {"egid":858,"ru":[3763,3763],"kind":"mistranslated","ru_text":"У маменьки не был: хотел к ней пообедать... пустил только вчера","en_text":"Yesterday I was at Kolchino for a minute, with Mama","note":"Meaning reversed: he has NOT been at his mother's; the governor let him go only yesterday"}
+],
+"ru_fixes": [
+ {"gid":3143,"old":"Вот что!расстановисто","new":"Вот что! — расстановисто"},
+ {"gid":3331,"old":"Хуже татарина…","new":"— Хуже татарина…"},
+ {"gid":3425,"old":"в отвег","new":"в ответ"},
+ {"gid":3378,"old":"болезни. мучившей","new":"болезни, мучившей"},
+ {"gid":3410,"old":"венами Она","new":"венами. Она"},
+ {"gid":3400,"old":"в нетерпением","new":"с нетерпением"},
+ {"gid":3526,"old":"дружбу\"!","new":"дружбу!"}
+],
+"en_fixes": [
+ {"egid":660,"old":"I Sir, I am","new":"I, Sir, I am"},
+ {"egid":702,"old":"drunk down","new":"drank down"}
+],
+"summary": "Alignment of chunk 05 was very reliable: only 4 range corrections (E684, E722, E811, E835), no shifts. English is a faithful close rendering until the long cuts (R3298-3329, R3551-3607, R3638-3741); I deleted 6 'Close' diffs that are not differences, edited 2, and added 14 differences (several reversed meanings: E834, E858; wrong speakers: E654, E659, E717, E772). 7 Russian scan errors and 2 English typos listed."
+}

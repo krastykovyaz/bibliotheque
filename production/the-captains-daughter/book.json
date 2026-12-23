@@ -1,0 +1,2285 @@
+{
+ "slug": "the-captains-daughter",
+ "prefix": "The_Captains_Daughter",
+ "lang": "en",
+ "title": "The Captain’s Daughter",
+ "author": "Alexander Pushkin",
+ "author_ru": "Александр Пушкин",
+ "year": 1836,
+ "title_original": "Капитанская дочка",
+ "publication_note": "first published in 1836 in the magazine «Современник»",
+ "source_note": "Russian text from ru.wikisource.org (the 1960 edition, after the 1959 Russian Virtual Library), compared word for word with az.lib.ru and with the 1978 Wikisource edition; six scan errors of the first copy were restored from the other two (each restores a word; none removes one). The proverb epigraph of the whole book and the epigraphs of the chapters are kept. The appendix «Пропущенная глава» (the Omitted Chapter, not part of the standard text) is left out. The English translation was made for this edition, paragraph for paragraph; verse epigraphs are translated, and foreign words are left as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV"
+ ],
+ "names": {
+  "I": "Sergeant of the Guard",
+  "II": "The Guide",
+  "III": "The Fortress",
+  "IV": "The Duel",
+  "V": "Love",
+  "VI": "The Pugachev Rising",
+  "VII": "The Assault",
+  "VIII": "The Uninvited Guest",
+  "IX": "Parting",
+  "X": "The Siege of the City",
+  "XI": "The Rebel Settlement",
+  "XII": "The Orphan",
+  "XIII": "The Arrest",
+  "XIV": "The Trial"
+ },
+ "art": {
+  "I": "03_beaupre_arrives",
+  "II": "10_buran",
+  "III": "17_commandants_room",
+  "IV": "26_duel_river",
+  "V": "29_father_letter",
+  "VI": "34_cannon_cleaning",
+  "VII": "45_oath_cross",
+  "VIII": "50_pugachev_talk",
+  "IX": "55_horse_and_coat",
+  "X": "58_orenburg_council",
+  "XI": "65_pugachev_hut",
+  "XII": "74_masha_reunion",
+  "XIII": "79_parting_masha",
+  "XIV": "90_masha_at_feet"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 7,
+   "art": "04_beaupre_thrown_out",
+   "caption": "Monsieur Beaupré goes out",
+   "caption_ru": "Мосье Бопре выходит вон"
+  },
+  {
+   "part": "I",
+   "after": 24,
+   "art": "07_billiards_zurin",
+   "caption": "Zurin’s billiard-room",
+   "caption_ru": "Бильярдная Зурина"
+  },
+  {
+   "part": "II",
+   "after": 22,
+   "art": "12_dream_axe",
+   "caption": "The dream",
+   "caption_ru": "Сон"
+  },
+  {
+   "part": "III",
+   "after": 12,
+   "art": "19_masha_dinner",
+   "caption": "Dinner at the commandant’s",
+   "caption_ru": "Обед у коменданта"
+  },
+  {
+   "part": "IV",
+   "after": 5,
+   "art": "21_poem_shvabrin",
+   "caption": "The verses",
+   "caption_ru": "Стихи"
+  },
+  {
+   "part": "IV",
+   "after": 43,
+   "art": "24_haystack_dawn",
+   "caption": "The haystacks at dawn",
+   "caption_ru": "Стога на заре"
+  },
+  {
+   "part": "VI",
+   "after": 6,
+   "art": "33_secret_letter",
+   "caption": "The secret letter",
+   "caption_ru": "Секретное письмо"
+  },
+  {
+   "part": "VII",
+   "after": 10,
+   "art": "42_assault_gate",
+   "caption": "The assault on the gate",
+   "caption_ru": "Приступ у ворот"
+  },
+  {
+   "part": "VII",
+   "after": 12,
+   "art": "44_savelich_pleads",
+   "caption": "Savelich pleads",
+   "caption_ru": "Савельич просит"
+  },
+  {
+   "part": "VIII",
+   "after": 21,
+   "art": "49_pugachev_feast",
+   "caption": "The feast",
+   "caption_ru": "Пир у Пугачёва"
+  },
+  {
+   "part": "X",
+   "after": 3,
+   "art": "57_general_apple_trees",
+   "caption": "The general among the apple trees",
+   "caption_ru": "Генерал среди яблонь"
+  },
+  {
+   "part": "XI",
+   "after": 9,
+   "art": "63_road_to_berda",
+   "caption": "The road to Berda",
+   "caption_ru": "Дорога в Берду"
+  },
+  {
+   "part": "XI",
+   "after": 69,
+   "art": "69_raven_eagle",
+   "caption": "The raven and the eagle",
+   "caption_ru": "Ворон и орёл"
+  },
+  {
+   "part": "XII",
+   "after": 17,
+   "art": "72_masha_on_floor",
+   "caption": "Masha on the floor",
+   "caption_ru": "Маша на полу"
+  },
+  {
+   "part": "XII",
+   "after": 45,
+   "art": "75_pugachev_farewell",
+   "caption": "Pugachev’s farewell",
+   "caption_ru": "Прощание с Пугачёвым"
+  },
+  {
+   "part": "XIV",
+   "after": 6,
+   "art": "82_commission_hall",
+   "caption": "The commission",
+   "caption_ru": "Комиссия"
+  },
+  {
+   "part": "XIV",
+   "after": 25,
+   "art": "87_garden_lady",
+   "caption": "The lady in the garden",
+   "caption_ru": "Дама в саду"
+  },
+  {
+   "part": "XIV",
+   "after": 53,
+   "art": "89_empress_toilette",
+   "caption": "The Empress’s toilette",
+   "caption_ru": "Туалет императрицы"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_old_grinyov_writes"
+  },
+  {
+   "id": 5,
+   "art": "02_grinyov_estate"
+  },
+  {
+   "id": 10,
+   "art": "03_beaupre_arrives"
+  },
+  {
+   "id": 11,
+   "art": "04_beaupre_thrown_out"
+  },
+  {
+   "id": 13,
+   "art": "05_honey_jam"
+  },
+  {
+   "id": 36,
+   "art": "06_departure_home"
+  },
+  {
+   "id": 42,
+   "art": "07_billiards_zurin"
+  },
+  {
+   "id": 49,
+   "art": "08_savelich_debt"
+  },
+  {
+   "id": 63,
+   "art": "08_savelich_debt"
+  },
+  {
+   "id": 78,
+   "art": "09_road_sulk"
+  },
+  {
+   "id": 99,
+   "art": "10_buran"
+  },
+  {
+   "id": 111,
+   "art": "11_guide_in_snow"
+  },
+  {
+   "id": 132,
+   "art": "12_dream_axe"
+  },
+  {
+   "id": 152,
+   "art": "13_inn_night"
+  },
+  {
+   "id": 171,
+   "art": "14_hareskin_coat"
+  },
+  {
+   "id": 192,
+   "art": "15_orenburg_general"
+  },
+  {
+   "id": 208,
+   "art": "16_road_to_fortress"
+  },
+  {
+   "id": 215,
+   "art": "17_commandants_room"
+  },
+  {
+   "id": 259,
+   "art": "18_shvabrin_visit"
+  },
+  {
+   "id": 268,
+   "art": "19_masha_dinner"
+  },
+  {
+   "id": 311,
+   "art": "20_fortress_drill"
+  },
+  {
+   "id": 314,
+   "art": "21_poem_shvabrin"
+  },
+  {
+   "id": 342,
+   "art": "22_ivan_ignatyich_needle"
+  },
+  {
+   "id": 361,
+   "art": "23_cards_evening"
+  },
+  {
+   "id": 386,
+   "art": "24_haystack_dawn"
+  },
+  {
+   "id": 413,
+   "art": "25_masha_bench"
+  },
+  {
+   "id": 431,
+   "art": "26_duel_river"
+  },
+  {
+   "id": 440,
+   "art": "27_wounded_bed"
+  },
+  {
+   "id": 467,
+   "art": "28_masha_love"
+  },
+  {
+   "id": 471,
+   "art": "29_father_letter"
+  },
+  {
+   "id": 475,
+   "art": "29_father_letter"
+  },
+  {
+   "id": 500,
+   "art": "30_savelich_writes"
+  },
+  {
+   "id": 509,
+   "art": "31_masha_cold"
+  },
+  {
+   "id": 512,
+   "art": "32_steppe_peoples"
+  },
+  {
+   "id": 516,
+   "art": "33_secret_letter"
+  },
+  {
+   "id": 534,
+   "art": "34_cannon_cleaning"
+  },
+  {
+   "id": 554,
+   "art": "20_fortress_drill"
+  },
+  {
+   "id": 572,
+   "art": "35_proclamation"
+  },
+  {
+   "id": 587,
+   "art": "36_bashkir_prisoner"
+  },
+  {
+   "id": 606,
+   "art": "37_vasilisa_news"
+  },
+  {
+   "id": 613,
+   "art": "38_masha_must_go"
+  },
+  {
+   "id": 643,
+   "art": "39_sleepless_dawn"
+  },
+  {
+   "id": 652,
+   "art": "40_rampart_defence"
+  },
+  {
+   "id": 677,
+   "art": "41_masha_blessing"
+  },
+  {
+   "id": 694,
+   "art": "42_assault_gate"
+  },
+  {
+   "id": 701,
+   "art": "43_pugachev_porch"
+  },
+  {
+   "id": 715,
+   "art": "44_savelich_pleads"
+  },
+  {
+   "id": 736,
+   "art": "45_oath_cross"
+  },
+  {
+   "id": 748,
+   "art": "46_empty_square"
+  },
+  {
+   "id": 758,
+   "art": "47_priests_house"
+  },
+  {
+   "id": 767,
+   "art": "48_savelich_recognises"
+  },
+  {
+   "id": 786,
+   "art": "49_pugachev_feast"
+  },
+  {
+   "id": 800,
+   "art": "50_pugachev_talk"
+  },
+  {
+   "id": 829,
+   "art": "51_frosty_night"
+  },
+  {
+   "id": 837,
+   "art": "52_gallows_muster"
+  },
+  {
+   "id": 844,
+   "art": "53_register_read"
+  },
+  {
+   "id": 894,
+   "art": "54_priest_wife_news"
+  },
+  {
+   "id": 899,
+   "art": "55_horse_and_coat"
+  },
+  {
+   "id": 921,
+   "art": "56_orenburg_approach"
+  },
+  {
+   "id": 922,
+   "art": "57_general_apple_trees"
+  },
+  {
+   "id": 935,
+   "art": "58_orenburg_council"
+  },
+  {
+   "id": 959,
+   "art": "58_orenburg_council"
+  },
+  {
+   "id": 967,
+   "art": "59_siege_orenburg"
+  },
+  {
+   "id": 978,
+   "art": "60_masha_letter"
+  },
+  {
+   "id": 980,
+   "art": "61_general_refuses"
+  },
+  {
+   "id": 1008,
+   "art": "62_savelich_begs"
+  },
+  {
+   "id": 1024,
+   "art": "63_road_to_berda"
+  },
+  {
+   "id": 1027,
+   "art": "64_seized_ravine"
+  },
+  {
+   "id": 1039,
+   "art": "65_pugachev_hut"
+  },
+  {
+   "id": 1061,
+   "art": "65_pugachev_hut"
+  },
+  {
+   "id": 1104,
+   "art": "66_pugachev_laughs"
+  },
+  {
+   "id": 1116,
+   "art": "67_troika_gate"
+  },
+  {
+   "id": 1132,
+   "art": "68_troika_steppe"
+  },
+  {
+   "id": 1165,
+   "art": "69_raven_eagle"
+  },
+  {
+   "id": 1172,
+   "art": "70_arrive_fortress"
+  },
+  {
+   "id": 1196,
+   "art": "71_door_upper_room"
+  },
+  {
+   "id": 1201,
+   "art": "72_masha_on_floor"
+  },
+  {
+   "id": 1223,
+   "art": "73_shvabrin_accuses"
+  },
+  {
+   "id": 1259,
+   "art": "74_masha_reunion"
+  },
+  {
+   "id": 1261,
+   "art": "75_pugachev_farewell"
+  },
+  {
+   "id": 1271,
+   "art": "76_travelling_masha"
+  },
+  {
+   "id": 1286,
+   "art": "77_zurin_recognised"
+  },
+  {
+   "id": 1303,
+   "art": "78_zurin_supper"
+  },
+  {
+   "id": 1319,
+   "art": "79_parting_masha"
+  },
+  {
+   "id": 1333,
+   "art": "80_arrest_order"
+  },
+  {
+   "id": 1345,
+   "art": "81_under_guard"
+  },
+  {
+   "id": 1349,
+   "art": "82_commission_hall"
+  },
+  {
+   "id": 1366,
+   "art": "83_judgement"
+  },
+  {
+   "id": 1368,
+   "art": "84_masha_with_parents"
+  },
+  {
+   "id": 1377,
+   "art": "85_court_calendar"
+  },
+  {
+   "id": 1388,
+   "art": "86_sofia_station"
+  },
+  {
+   "id": 1389,
+   "art": "87_garden_lady"
+  },
+  {
+   "id": 1427,
+   "art": "88_court_carriage"
+  },
+  {
+   "id": 1435,
+   "art": "89_empress_toilette"
+  },
+  {
+   "id": 1437,
+   "art": "90_masha_at_feet"
+  },
+  {
+   "id": 1442,
+   "art": "91_framed_letter"
+  }
+ ],
+ "art_alt": {
+  "01_old_grinyov_writes": "The old narrator, Pyotr Grinyov, in a quiet study by candlelight, writing his memoirs with a quill",
+  "02_grinyov_estate": "The Grinyov family manor in the Simbirsk countryside, a low wooden house in winter with smoking chimneys",
+  "03_beaupre_arrives": "Monsieur Beaupré, a thin Frenchman in a plum coat, bows in the hall while old Savelich scowls and little Petrusha looks on",
+  "04_beaupre_thrown_out": "Grinyov's father, in a dressing-gown, drives Monsieur Beaupré out of the door while the boy holds a kite made of a map",
+  "05_honey_jam": "In the drawing-room the mother skims honey jam, the father by the window reads the Court Calendar, and the boy watches the froth",
+  "06_departure_home": "Grinyov leaves home: the mother weeps, the father stands stern, Savelich waits by the kibitka loaded for the road",
+  "07_billiards_zurin": "In a Simbirsk inn billiard-room the big moustached hussar captain Zurin and young Grinyov play, Savelich sighing in a corner",
+  "08_savelich_debt": "Savelich weeps and protests as Grinyov, haughty and ashamed, orders him to pay the hundred roubles lost at billiards",
+  "09_road_sulk": "Grinyov and Savelich in a kibitka on a snowy road, Savelich sulking with his face turned away",
+  "10_buran": "A blizzard on the open steppe: the kibitka halts in a whirl of snow, horses stopped, the driver looking round",
+  "11_guide_in_snow": "A dark figure of a peasant with a black beard appears out of the snowstorm and speaks to the kibitka's driver, Grinyov looking out",
+  "12_dream_axe": "The dream: in the dark bedroom a black-bearded peasant swings an axe over the father's bed while the mother, kneeling, sees only blessing",
+  "13_inn_night": "Night in a Yaik Cossack's inn: a stove, a sleeping-platform on which the black-bearded vagabond lies talking, the innkeeper, Savelich asleep, Grinyov listening",
+  "14_hareskin_coat": "Morning at the inn: the black-bearded guide tries on Grinyov's little hareskin coat, bursting at the seams, while Savelich protests and Grinyov holds out a glass of vodka",
+  "15_orenburg_general": "In Orenburg the old general in a powdered wig reads the father's letter at his desk, Grinyov standing before him",
+  "16_road_to_fortress": "A kibitka drives along the frozen Yaik towards the little Belogorsk fortress: a village behind a log fence, a mill, an old cannon at the gate",
+  "17_commandants_room": "In the commandant's cottage Vasilisa Yegorovna winds yarn from the hands of one-eyed Ivan Ignatyich, an officer's diploma on the wall; Grinyov in the doorway",
+  "18_shvabrin_visit": "Shvabrin, small, dark and lively, visits Grinyov in his bare log hut while Savelich unpacks",
+  "19_masha_dinner": "Dinner at the commandant's table: Vasilisa Yegorovna talking, the captain, shy Masha with her fair hair, Shvabrin and Grinyov",
+  "20_fortress_drill": "The captain drills a handful of old veteran soldiers on the snowy parade ground of the fortress, the cannon beside them",
+  "21_poem_shvabrin": "Shvabrin mocks Grinyov's verses, notebook in hand, while Grinyov flushes with indignation, in a candle-lit room",
+  "22_ivan_ignatyich_needle": "Ivan Ignatyich, the one-eyed old lieutenant, sews on the commandant's wall with a needle while Grinyov asks him to be his second",
+  "23_cards_evening": "An evening at the commandant's: Vasilisa Yegorovna tells fortunes with cards, Ivan Kuzmich dozes, Masha sews, Shvabrin and Grinyov sit apart",
+  "24_haystack_dawn": "At dawn behind the haystacks Grinyov and Ivan Ignatyich wait; Shvabrin approaches across the snow",
+  "25_masha_bench": "Grinyov sits beside Masha in the evening, Ivan Kuzmich nodding in an armchair, as she tells him Shvabrin once proposed to her",
+  "26_duel_river": "The duel on the river bank: Grinyov and Shvabrin with swords, Savelich running down the slope",
+  "27_wounded_bed": "Grinyov lies wounded in bed; Masha leans over him with a cup, Savelich stands anxious behind her",
+  "28_masha_love": "Grinyov declares his love to Masha by the window of the commandant's cottage; she lowers her eyes",
+  "29_father_letter": "Savelich hands Grinyov a letter; Grinyov reads his father's refusal by candlelight, pale",
+  "30_savelich_writes": "Savelich with spectacles on his nose writes his own letter to the old master, tongue between his teeth, Grinyov watching",
+  "31_masha_cold": "Masha turns away at the window, avoiding Grinyov, who stands downcast in the cottage doorway",
+  "32_steppe_peoples": "The wide steppe by the Yaik: Bashkir horsemen, felt tents, a distant log fortress under a pale sky",
+  "33_secret_letter": "By candlelight Captain Mironov, spectacles on his nose, reads the secret letter about Pugachev to Grinyov, Shvabrin and Ivan Ignatyich",
+  "34_cannon_cleaning": "Ivan Ignatyich pulls rags, pebbles and a child's knucklebone out of the old cannon while Vasilisa Yegorovna looks on in the yard",
+  "35_proclamation": "Ivan Kuzmich reads Pugachev's proclamation aloud to the officers, Vasilisa Yegorovna indignant, Masha listening",
+  "36_bashkir_prisoner": "A Bashkir prisoner in a striped robe and shackles stands before the captain, Yulai the interpreter beside him, veterans at the door",
+  "37_vasilisa_news": "Vasilisa Yegorovna bursts into the room out of breath to tell the news that Nizhneozernaya is taken; the officers start up",
+  "38_masha_must_go": "Vasilisa Yegorovna and the captain agree to send Masha away; Masha stands with a bundle, weeping, and Grinyov watches",
+  "39_sleepless_dawn": "Grinyov at dawn runs along the wintry fortress street; Ivan Ignatyich calls to him from the rampart",
+  "40_rampart_defence": "On the earth rampart with its palisade Ivan Kuzmich, Ivan Ignatyich and Grinyov watch Pugachev's mounted crowd gather on the steppe; the cannon ready",
+  "41_masha_blessing": "Masha, pale, kneels before her father who blesses her with the icon; Vasilisa Yegorovna weeping",
+  "42_assault_gate": "The assault: rebels pour through the fortress gate, the defenders fall back, smoke and snow in the air",
+  "43_pugachev_porch": "Pugachev in a red Cossack caftan sits in an armchair on the commandant's porch, Cossacks around him, a gallows in the background",
+  "44_savelich_pleads": "Savelich kneels to Pugachev to plead for Grinyov, who stands by the gallows with the noose near; Shvabrin whispers in Pugachev's ear",
+  "45_oath_cross": "The townsfolk kneel one after another to kiss the cross and swear the oath; Pugachev sits receiving them, Cossacks guarding",
+  "46_empty_square": "The empty square at dusk, the gallows with its dark burden far off; Grinyov stands stunned in the snow",
+  "47_priests_house": "In the priest's house Akulina Pamfilovna by the stove tells Grinyov that Masha lies behind the partition, a samovar on the table",
+  "48_savelich_recognises": "Savelich whispers to Grinyov in the street that the pretender is the drunken guide, while Pugachev passes with his Cossacks",
+  "49_pugachev_feast": "Pugachev feasts with his chiefs at a table laid with a cloth and vodka in the commandant's house; through the window, the gallows at dusk",
+  "50_pugachev_talk": "Pugachev and Grinyov alone at the table by a candle, Pugachev scratching his beard and fixing him with a look",
+  "51_frosty_night": "Grinyov walks out into the still frosty night, moon and stars over the fortress, the gallows black against the sky",
+  "52_gallows_muster": "Morning muster by the gallows: Pugachev on horseback among his Cossack crowds, Savelich stepping out holding a paper",
+  "53_register_read": "A corporal reads Savelich's list of stolen goods aloud to Pugachev on his horse; Savelich stands firm, Pugachev frowns",
+  "54_priest_wife_news": "The priest's wife tells Grinyov in her cottage that Masha lies in a fever and Shvabrin is made commandant",
+  "55_horse_and_coat": "Pugachev's Cossack leads up a horse and a fur coat for Grinyov; Savelich, sulking, climbs up behind him",
+  "56_orenburg_approach": "A snowy road to Orenburg with a file of convicts, the ramparts and church domes of the city ahead",
+  "57_general_apple_trees": "The old general in his garden inspects apple trees stripped by autumn, a gardener beside him, pipe in hand",
+  "58_orenburg_council": "The council of war at the general's: officials around a table, a stout customs director, a little old man in a brocade caftan with a teacup",
+  "59_siege_orenburg": "The siege of Orenburg: a sortie of Cossacks in the snow under the city ramparts",
+  "60_masha_letter": "Grinyov reads Masha's letter by a candle, the Cossack sergeant Maksimych waiting with his cap in his hand",
+  "61_general_refuses": "In the general's study Grinyov pleads for a company of soldiers, the general pacing with his meerschaum pipe",
+  "62_savelich_begs": "Savelich on his knees begs Grinyov not to go, a bundle packed for the road",
+  "63_road_to_berda": "Two riders, Grinyov and Savelich, on the snowy plain at dusk, the lights of the Berda settlement far ahead",
+  "64_seized_ravine": "In a dark ravine armed peasants seize Grinyov's horse; Savelich cries out",
+  "65_pugachev_hut": "In the hut the peasants call the palace, lit by two tallow candles, Pugachev sits with Khlopusha and old Beloborodov and his chiefs",
+  "66_pugachev_laughs": "Pugachev laughs and shakes a finger at Grinyov, the chiefs round the table in the candlelight",
+  "67_troika_gate": "Next morning Pugachev's troika waits at the gate with a broad-shouldered Tatar driver; Savelich runs after it",
+  "68_troika_steppe": "The troika dashes across the white steppe at sunrise, Pugachev and Grinyov in the sledge",
+  "69_raven_eagle": "Pugachev tells his tale of the eagle and the raven: a sledge below, over the steppe an eagle and a raven in the evening sky",
+  "70_arrive_fortress": "The troika arrives at the porch of the commandant's house; the people run out, Shvabrin bows at the door",
+  "71_door_upper_room": "On the stairs Shvabrin fumbles for the key at the door of the upper room; Pugachev behind him, Grinyov behind them",
+  "72_masha_on_floor": "Masha in a ragged peasant dress sits on the floor with a jug of water and bread, as the door opens",
+  "73_shvabrin_accuses": "Shvabrin on his knees cries that Grinyov is deceiving Pugachev; Pugachev angry, Masha frightened",
+  "74_masha_reunion": "Grinyov and Masha, hands clasped and silent, in the priest's cottage; Palashka and the priest's wife at the door",
+  "75_pugachev_farewell": "Pugachev's troika drives away; he shakes a finger at Akulina Pamfilovna in the crowd; Masha and Grinyov watch in the snow",
+  "76_travelling_masha": "A kibitka on the winter road: Masha beside Grinyov, Savelich on the box, the steppe white around",
+  "77_zurin_recognised": "In a hussar's quarters Grinyov bursts in and finds his old friend Zurin at the table with a pipe and a bottle",
+  "78_zurin_supper": "Supper in the lamplight: Grinyov tells his adventures, Zurin listens with a glass in his hand",
+  "79_parting_masha": "Grinyov takes leave of Masha at the gate of the town; she is leaving for his parents' home, Savelich beside the kibitka",
+  "80_arrest_order": "Zurin reads out an order to Grinyov in the camp; two officers wait; Grinyov stunned",
+  "81_under_guard": "Grinyov is taken in a kibitka between two soldiers over the thawing road, under guard",
+  "82_commission_hall": "In a spacious hall at a table covered with papers sit an elderly general and a young Guards officer, a clerk beside them; Grinyov stands before them",
+  "83_judgement": "The judges, prejudiced against him, murmur together as Grinyov, silent, bows his head",
+  "84_masha_with_parents": "Marya Ivanovna is received by the Grinyov parents: the mother embraces her, the father, grey and kind, takes her hand, an icon in the corner",
+  "85_court_calendar": "One evening Grinyov's father sits on the sofa with the Court Calendar, his mind elsewhere, while the mother and Masha listen",
+  "86_sofia_station": "Marya Ivanovna arrives at the village of Sofia in a mail coach and goes up to the house where Anna Vlasyevna lives",
+  "87_garden_lady": "In the Tsarskoye Selo garden on an autumn morning Masha speaks with a lady in a white morning dress and cap, a little white dog at her feet, a monument behind",
+  "88_court_carriage": "A court carriage with a footman stands at Anna Vlasyevna's door; Anna Vlasyevna bustles while Masha looks out in amazement",
+  "89_empress_toilette": "The Empress sits at her toilet-table among courtiers, a mirror before her, as Masha is led in",
+  "90_masha_at_feet": "Masha falls at the Empress's feet with the letter; the Empress, whom she now recognises as the lady of the garden, bends to raise her",
+  "91_framed_letter": "In a wing of an old country house a framed letter of Catherine II hangs under glass; a family's descendants look at it in the evening light"
+ },
+ "focus": {
+  "01_old_grinyov_writes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_grinyov_estate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_beaupre_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_beaupre_thrown_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_honey_jam": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_departure_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_billiards_zurin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_savelich_debt": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_road_sulk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_buran": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_guide_in_snow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_dream_axe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_inn_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_hareskin_coat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_orenburg_general": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_road_to_fortress": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_commandants_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_shvabrin_visit": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_masha_dinner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_fortress_drill": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21_poem_shvabrin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_ivan_ignatyich_needle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_cards_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_haystack_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_masha_bench": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_duel_river": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27_wounded_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_masha_love": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_father_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_savelich_writes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_masha_cold": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_steppe_peoples": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_secret_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_cannon_cleaning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35_proclamation": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36_bashkir_prisoner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_vasilisa_news": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "38_masha_must_go": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_sleepless_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40_rampart_defence": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_masha_blessing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "42_assault_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_pugachev_porch": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_savelich_pleads": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "45_oath_cross": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "46_empty_square": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_priests_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "48_savelich_recognises": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "49_pugachev_feast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "50_pugachev_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "51_frosty_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "52_gallows_muster": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "53_register_read": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "54_priest_wife_news": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "55_horse_and_coat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "56_orenburg_approach": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "57_general_apple_trees": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "58_orenburg_council": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "59_siege_orenburg": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "60_masha_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "61_general_refuses": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "62_savelich_begs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "63_road_to_berda": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "64_seized_ravine": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "65_pugachev_hut": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "66_pugachev_laughs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "67_troika_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "68_troika_steppe": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "69_raven_eagle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "70_arrive_fortress": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "71_door_upper_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "72_masha_on_floor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "73_shvabrin_accuses": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "74_masha_reunion": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "75_pugachev_farewell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "76_travelling_masha": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "77_zurin_recognised": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "78_zurin_supper": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "79_parting_masha": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "80_arrest_order": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "81_under_guard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "82_commission_hall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "83_judgement": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "84_masha_with_parents": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "85_court_calendar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "86_sofia_station": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "87_garden_lady": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "88_court_carriage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "89_empress_toilette": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "90_masha_at_feet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "91_framed_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "01_old_grinyov_writes": "flicker",
+  "21_poem_shvabrin": "flicker",
+  "29_father_letter": "flicker",
+  "33_secret_letter": "flicker",
+  "50_pugachev_talk": "flicker",
+  "60_masha_letter": "flicker",
+  "65_pugachev_hut": "flicker",
+  "66_pugachev_laughs": "flicker",
+  "78_zurin_supper": "flicker",
+  "10_buran": "snow",
+  "11_guide_in_snow": "snow"
+ },
+ "glossary": [
+  [
+   "pour être outchitel",
+   "in order to be a tutor (Beaupré's French mixed with the Russian word for tutor)"
+  ],
+  [
+   "Madame, je vous prie",
+   "Madame, I beg you (French: please)"
+  ],
+  [
+   "je vous prie",
+   "I beg you (French: please)"
+  ],
+  [
+   "kibitka",
+   "a covered travelling carriage or sledge on runners, used in Russia"
+  ],
+  [
+   "kvass",
+   "a Russian drink of fermented rye bread, mildly alcoholic"
+  ],
+  [
+   "grosh",
+   "an old small coin, half a kopeck"
+  ],
+  [
+   "Mein Gott",
+   "My God (German)"
+  ],
+  [
+   "Kamerad",
+   "comrade (German)"
+  ],
+  [
+   "Bruder",
+   "brother (German)"
+  ],
+  [
+   "Pfui",
+   "an exclamation of disgust or reproach (German)"
+  ],
+  [
+   "Ach",
+   "oh, alas (German)"
+  ],
+  [
+   "buran",
+   "a violent steppe snowstorm"
+  ],
+  [
+   "umet",
+   "a roadside inn on the steppe, in the local speech"
+  ],
+  [
+   "hedgehog mittens",
+   "a Russian saying (ezhovye rukavitsy) meaning to treat someone with a firm, severe hand"
+  ],
+  [
+   "Court Calendar",
+   "the yearly printed list of court and state ranks and officials"
+  ],
+  [
+   "samovar",
+   "a Russian metal urn for boiling water for tea"
+  ],
+  [
+   "Yaik Host",
+   "the Yaik Cossack community on the river Yaik (now the Ural)"
+  ],
+  [
+   "versts",
+   "a verst is an old Russian measure of distance, a little over a kilometre (about two thirds of a mile)"
+  ],
+  [
+   "Kistrin",
+   "Küstrin, a fortress in Prussia taken by the Russians in 1758, shown in the popular woodcuts"
+  ],
+  [
+   "Ochakov",
+   "a Turkish fortress on the Black Sea, stormed by the Russians in 1737 and again in 1788"
+  ],
+  [
+   "altyn",
+   "an old Russian coin worth three kopecks, a trifling sum"
+  ],
+  [
+   "besom",
+   "a broom of twigs"
+  ],
+  [
+   "souls",
+   "serfs; a landowner's wealth was counted in male serfs, called \"souls\""
+  ],
+  [
+   "Kirghiz",
+   "the old Russian name for the nomadic Kazakhs of the steppe"
+  ],
+  [
+   "Bashkirs",
+   "a Turkic people of the southern Urals, often in revolt against Russian rule"
+  ],
+  [
+   "Articles of War",
+   "the military code of the Russian army (воинский артикул), which forbade duels"
+  ],
+  [
+   "penance",
+   "a religious punishment (епитимья) laid on a sinner by the priest"
+  ],
+  [
+   "Tredyakovsky",
+   "Vasily Kirilovich Tredyakovsky, 18th-century poet and scholar, mocked for his clumsy love verses"
+  ],
+  [
+   "Sumarokov",
+   "Alexander Petrovich Sumarokov, the leading Russian poet and dramatist of the mid-18th century"
+  ],
+  [
+   "vershok",
+   "an old Russian measure of length, about 4.4 cm (1.75 inches); \"a vershok and a half\" is about 6.5 cm"
+  ],
+  [
+   "boyar",
+   "here \"boyar will\" means the lordly will of a great master (old word for a Russian nobleman)"
+  ],
+  [
+   "Cossacks",
+   "free horsemen-settlers of the Russian frontier, serving the state as soldiers; the Yaik Cossacks lived along the Yaik river"
+  ],
+  [
+   "Yaik",
+   "the river now called the Ural; the Yaik Cossacks lived along it"
+  ],
+  [
+   "Old Believer",
+   "a Russian who kept the old forms of the Church and refused the reforms of the 17th century"
+  ],
+  [
+   "Kalmyk",
+   "a Mongol people of the southern steppe"
+  ],
+  [
+   "belmes",
+   "a Tatar word meaning \"does not understand\" (the commandant is mocking the prisoner)"
+  ],
+  [
+   "Yakshi",
+   "a Tatar word meaning \"good, very well\""
+  ],
+  [
+   "storehouse",
+   "the fortress's granary or storehouse (Russian \"anbar\"), used here as a prison cell"
+  ],
+  [
+   "Mass",
+   "the church service (the Orthodox liturgy)"
+  ],
+  [
+   "Pugach",
+   "a short, contemptuous form of Pugachev's name (the word means \"scarecrow\" or \"bugbear\")"
+  ],
+  [
+   "saidaks",
+   "Tatar bows with their quivers, the weapons of the Bashkirs and the rebel horsemen"
+  ],
+  [
+   "sarafan",
+   "a peasant woman's long sleeveless dress, worn over a shirt"
+  ],
+  [
+   "ataman",
+   "the chosen chief of a band of Cossacks"
+  ],
+  [
+   "Grishka Otrepyev",
+   "the runaway monk who passed himself off as the Tsarevich Dmitry and reigned in Moscow in 1605 to 1606"
+  ],
+  [
+   "Meisterin",
+   "German for a woman who is a master of her craft (a master hand)"
+  ],
+  [
+   "Schelm",
+   "German for rogue, scoundrel"
+  ],
+  [
+   "kum",
+   "the relation between a child's godfather and the child's parent; a familiar term for an old crony"
+  ],
+  [
+   "ratine",
+   "a thick woollen cloth with a nubbly surface, used for covering fur coats"
+  ],
+  [
+   "Madame",
+   "French for Mrs, the title of a married lady"
+  ],
+  [
+   "troika",
+   "a team of three horses harnessed abreast"
+  ],
+  [
+   "Tatar",
+   "a member of the Turkic people of the Volga region and the steppe"
+  ],
+  [
+   "caftan",
+   "a long loose coat worn by men"
+  ],
+  [
+   "Cossack",
+   "a free frontier horseman of southern Russia"
+  ],
+  [
+   "bank",
+   "a card game of chance (faro), in which one player deals as banker against the others"
+  ]
+ ],
+ "thumb_art": "10_buran",
+ "thumb_position": "50% 45%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#0e1426",
+  "#2a3350"
+ ],
+ "summary": "A young nobleman sent to a lonely fortress falls in love with the commandant’s daughter, and the Pugachev rebellion sweeps over them all. Pushkin’s only finished novel, told by an old man looking back.",
+ "site_description": "Pyotr Grinyov, a sixteen-year-old sent to serve at the end of the world, gives his hareskin coat to a stranger who guides him through a blizzard. At the Belogorsk fortress he meets Masha, the commandant’s daughter, and the jealous officer Shvabrin; then the rebel Pugachev sweeps over the steppe. Honour, love and an old debt of kindness carry Grinyov through the rising, the siege of Orenburg and, at the end, an accusation of treason. Pushkin’s only completed novel (1836), told as the memoir of an old man.",
+ "tags": [
+  "Pushkin",
+  "Alexander Pushkin",
+  "The Captain's Daughter",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "Pugachev",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Pushkin #TheCaptainsDaughter #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Sergeant and the Guide",
+   "from_part": "I",
+   "to_part": "II",
+   "thumb_art": "10_buran",
+   "blurb": "A country boy of the Simbirsk estate is sent to serve, loses a hundred roubles at billiards, and is saved in a blizzard by a stranger to whom he gives his hareskin coat.",
+   "title_ru": "Сержант и вожатый",
+   "blurb_ru": "Недоросль из симбирской деревни отправлен на службу, проигрывает сто рублей на бильярде и в буран спасён незнакомцем, которому дарит заячий тулуп."
+  },
+  {
+   "title": "The Fortress, the Duel, Love",
+   "from_part": "III",
+   "to_part": "V",
+   "thumb_art": "26_duel_river",
+   "blurb": "Banished to the lonely Belogorsk fortress, Grinyov meets the commandant’s family and Masha, quarrels with Shvabrin, fights him, and is wounded.",
+   "title_ru": "Крепость, поединок, любовь",
+   "blurb_ru": "Сосланный в глухую Белогорскую крепость, Гринёв знакомится с семьёй коменданта и Машей, ссорится со Швабриным, дерётся и бывает ранен."
+  },
+  {
+   "title": "The Rising and the Uninvited Guest",
+   "from_part": "VI",
+   "to_part": "VIII",
+   "thumb_art": "45_oath_cross",
+   "blurb": "The rebel Pugachev approaches. The fortress falls, the commandant is hanged, and Grinyov is spared by the very guide to whom he once gave a coat.",
+   "title_ru": "Пугачёвщина и незваный гость",
+   "blurb_ru": "Пугачёв подступает к крепости. Крепость взята, коменданта вешают, а Гринёва щадит тот самый вожатый, которому он когда-то подарил тулуп."
+  },
+  {
+   "title": "Parting, Siege, the Rebel Settlement",
+   "from_part": "IX",
+   "to_part": "XI",
+   "thumb_art": "58_orenburg_council",
+   "blurb": "Sent away to Orenburg, Grinyov sits through the siege, learns of Masha’s peril, and, refused troops by the general, sets out alone for the fortress, is seized at the rebel settlement of Berda, and begs Pugachev himself to protect the orphan.",
+   "title_ru": "Разлука, осада, мятежная слобода",
+   "blurb_ru": "Отправленный в Оренбург, Гринёв проводит там осаду, узнаёт об опасности Маши и, не получив войска от генерала, едет в крепость один, попадает в плен в мятежной Берде и просит самого Пугачёва заступиться за сироту."
+  },
+  {
+   "title": "The Orphan, the Arrest, the Trial",
+   "from_part": "XII",
+   "to_part": "XIV",
+   "thumb_art": "90_masha_at_feet",
+   "blurb": "Masha is rescued, Grinyov is arrested as a traitor, and in a garden at Tsarskoye Selo she pleads for him with a stranger, who proves to be the Empress, and wins his pardon.",
+   "title_ru": "Сирота, арест, суд",
+   "blurb_ru": "Машу удаётся спасти, Гринёва арестовывают как изменника, и в саду Царского Села она, не зная, что перед ней императрица, просит за него и добивается помилования."
+  }
+ ],
+ "ru": {
+  "title": "Капитанская дочка",
+  "author": "Александр Пушкин",
+  "names": {
+   "I": "Сержант гвардии",
+   "II": "Вожатый",
+   "III": "Крепость",
+   "IV": "Поединок",
+   "V": "Любовь",
+   "VI": "Пугачёвщина",
+   "VII": "Приступ",
+   "VIII": "Незваный гость",
+   "IX": "Разлука",
+   "X": "Осада города",
+   "XI": "Мятежная слобода",
+   "XII": "Сирота",
+   "XIII": "Арест",
+   "XIV": "Суд"
+  },
+  "note": "Роман 1836 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (издание 1960 года по РВБ 1959), сверенный слово в слово с az.lib.ru и с изданием 1978 года в Викитеке; шесть ошибок распознавания первой копии исправлены по двум другим (каждая правка восстанавливает слово, ни одно не удалено). Эпиграф ко всей книге и эпиграфы глав сохранены. Приложение «Пропущенная глава» (не входит в основной текст) опущено. Английский перевод сделан для этого издания, абзац за абзацем; стихотворные эпиграфы переведены, иностранные слова оставлены как в оригинале и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Шестнадцатилетний Пётр Гринёв, отправленный служить на край света, дарит заячий тулуп незнакомцу, который вывел его из бурана. В Белогорской крепости он встречает Машу, дочь коменданта, и ревнивого офицера Швабрина; потом по степи прокатывается пугачёвщина. Честь, любовь и старый долг доброты проводят Гринёва через бунт, осаду Оренбурга и, наконец, через обвинение в измене. Единственный завершённый роман Пушкина (1836), рассказанный как записки старика.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Пушкин #Капитанскаядочка #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Пушкин",
+   "Александр Пушкин",
+   "Капитанская дочка",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "роман",
+   "Пугачёв",
+   "слушать книгу"
+  ]
+ }
+}

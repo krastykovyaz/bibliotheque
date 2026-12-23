@@ -1,0 +1,3593 @@
+{
+ "slug": "the-eternal-husband",
+ "prefix": "The_Eternal_Husband",
+ "lang": "en",
+ "title": "The Eternal Husband",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1870,
+ "title_original": "Вечный муж",
+ "publication_note": "first published in 1870 in the magazine «Заря»",
+ "source_note": "Russian text from ru.wikisource.org (imported there from az.lib.ru), compared word for word with az.lib.ru/d/dostoewskij_f_m/text_0310.shtml: the two copies agree. About twenty scan errors present in both copies were restored from the context (each restores a word; none removes a word); a page number that stood alone as a paragraph was dropped and the editorial footnotes of Wikisource were left out. The chapters and their titles are as published (seventeen). The English translation was made for this edition, paragraph for paragraph; French phrases are left as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII"
+ ],
+ "names": {
+  "I": "Velchaninov",
+  "II": "The Gentleman with Crape on His Hat",
+  "III": "Pavel Pavlovich Trusotsky",
+  "IV": "Wife, Husband and Lover",
+  "V": "Lisa",
+  "VI": "An Idle Man’s New Fancy",
+  "VII": "Husband and Lover Kiss",
+  "VIII": "Lisa Is Ill",
+  "IX": "The Apparition",
+  "X": "At the Cemetery",
+  "XI": "Pavel Pavlovich Is to Marry",
+  "XII": "At the Zakhlebinins’",
+  "XIII": "On Whose Edge There Is More",
+  "XIV": "Sashenka and Nadenka",
+  "XV": "Quits",
+  "XVI": "Analysis",
+  "XVII": "The Eternal Husband"
+ },
+ "art": {
+  "I": "01_01_lawsuit_papers",
+  "II": "02_01_restaurant_hat",
+  "III": "03_01_threshold_meeting",
+  "IV": "04_01_wakes_on_bed",
+  "V": "05_01_stair_and_weeping",
+  "VI": "06_01_carriage_ride",
+  "VII": "07_01_chancery",
+  "VIII": "08_01_waiting_morning",
+  "IX": "09_01_pavel_comfortable",
+  "X": "10_01_fever",
+  "XI": "10_10_tavern_road",
+  "XII": "12_01_dacha_arrival",
+  "XIII": "13_01_the_drive_home",
+  "XIV": "14_01_lobov_enters",
+  "XV": "15_01_pavel_pounces",
+  "XVI": "16_01_towel_joy",
+  "XVII": "17_01_railway_carriage"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 5,
+   "art": "01_04_old_clerk_memory",
+   "caption": "The old clerk",
+   "caption_ru": "Старый чиновник"
+  },
+  {
+   "part": "II",
+   "after": 16,
+   "art": "02_05_shout_in_street",
+   "caption": "“Hey, you! Crape on your hat!”",
+   "caption_ru": "«Эй, вы! Креп на шляпе!»"
+  },
+  {
+   "part": "II",
+   "after": 31,
+   "art": "02_09_window_watching",
+   "caption": "At the window",
+   "caption_ru": "У окна"
+  },
+  {
+   "part": "III",
+   "after": 48,
+   "art": "03_05_grief_speech",
+   "caption": "Pavel Pavlovich’s grief",
+   "caption_ru": "Горе Павла Павловича"
+  },
+  {
+   "part": "III",
+   "after": 100,
+   "art": "03_10_locked_door",
+   "caption": "The hooked door",
+   "caption_ru": "Запертая дверь"
+  },
+  {
+   "part": "IV",
+   "after": 7,
+   "art": "04_05_reading_evening",
+   "caption": "An evening in T——",
+   "caption_ru": "Вечер в Т."
+  },
+  {
+   "part": "V",
+   "after": 36,
+   "art": "05_05_lisa_comes_out",
+   "caption": "Lisa",
+   "caption_ru": "Лиза"
+  },
+  {
+   "part": "V",
+   "after": 73,
+   "art": "05_08_lisa_begs",
+   "caption": "Lisa begs",
+   "caption_ru": "Лиза просит"
+  },
+  {
+   "part": "VI",
+   "after": 28,
+   "art": "06_05_klavdia_worried",
+   "caption": "Klavdia Petrovna",
+   "caption_ru": "Клавдия Петровна"
+  },
+  {
+   "part": "VII",
+   "after": 50,
+   "art": "07_05_toast_the_dead",
+   "caption": "The toast he refuses",
+   "caption_ru": "Тост, от которого он отказывается"
+  },
+  {
+   "part": "VII",
+   "after": 119,
+   "art": "07_09_the_kiss",
+   "caption": "The kiss",
+   "caption_ru": "Поцелуй"
+  },
+  {
+   "part": "VIII",
+   "after": 27,
+   "art": "08_05_lisa_sickbed",
+   "caption": "Lisa’s sickbed",
+   "caption_ru": "У постели Лизы"
+  },
+  {
+   "part": "IX",
+   "after": 41,
+   "art": "09_05_boot",
+   "caption": "The boot",
+   "caption_ru": "Сапог"
+  },
+  {
+   "part": "X",
+   "after": 21,
+   "art": "10_07_sofa_days",
+   "caption": "The sofa days",
+   "caption_ru": "Дни на диване"
+  },
+  {
+   "part": "XI",
+   "after": 61,
+   "art": "11_04_begging",
+   "caption": "The request",
+   "caption_ru": "Просьба"
+  },
+  {
+   "part": "XII",
+   "after": 10,
+   "art": "12_05_the_piano",
+   "caption": "At the piano",
+   "caption_ru": "У фортепьяно"
+  },
+  {
+   "part": "XII",
+   "after": 45,
+   "art": "12_09_sleeve",
+   "caption": "A word by the sleeve",
+   "caption_ru": "Слово за рукав"
+  },
+  {
+   "part": "XII",
+   "after": 84,
+   "art": "12_15_in_the_arbor",
+   "caption": "In the arbour",
+   "caption_ru": "В беседке"
+  },
+  {
+   "part": "XII",
+   "after": 119,
+   "art": "12_20_departure",
+   "caption": "Leaving the dacha",
+   "caption_ru": "Отъезд с дачи"
+  },
+  {
+   "part": "XIII",
+   "after": 62,
+   "art": "13_05_i_loved_you",
+   "caption": "“I loved you”",
+   "caption_ru": "«Я вас любил»"
+  },
+  {
+   "part": "XIV",
+   "after": 44,
+   "art": "14_04_a_noble_trick",
+   "caption": "Lobov’s plan",
+   "caption_ru": "План Лобова"
+  },
+  {
+   "part": "XV",
+   "after": 46,
+   "art": "15_05_white_night",
+   "caption": "The white night",
+   "caption_ru": "Белая ночь"
+  },
+  {
+   "part": "XV",
+   "after": 54,
+   "art": "15_08_the_landing",
+   "caption": "The landing",
+   "caption_ru": "Лестничная площадка"
+  },
+  {
+   "part": "XVI",
+   "after": 12,
+   "art": "16_05_zakhlebinin_house_memory",
+   "caption": "The way to the house",
+   "caption_ru": "Дорога к дому"
+  },
+  {
+   "part": "XVII",
+   "after": 32,
+   "art": "17_04_buffet_invitation",
+   "caption": "The invitation",
+   "caption_ru": "Приглашение"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_01_lawsuit_papers"
+  },
+  {
+   "id": 6,
+   "art": "01_02_velchaninov_at_window"
+  },
+  {
+   "id": 11,
+   "art": "01_03_night_remembering"
+  },
+  {
+   "id": 15,
+   "art": "01_04_old_clerk_memory"
+  },
+  {
+   "id": 17,
+   "art": "01_05_shabby_walk"
+  },
+  {
+   "id": 22,
+   "art": "01_06_dusty_courtyard"
+  },
+  {
+   "id": 27,
+   "art": "02_01_restaurant_hat"
+  },
+  {
+   "id": 39,
+   "art": "02_02_corner_crape_man"
+  },
+  {
+   "id": 48,
+   "art": "02_03_crape_hat_crowd"
+  },
+  {
+   "id": 57,
+   "art": "02_04_official_dacha_street"
+  },
+  {
+   "id": 63,
+   "art": "02_01_restaurant_hat"
+  },
+  {
+   "id": 68,
+   "art": "02_05_shout_in_street"
+  },
+  {
+   "id": 77,
+   "art": "02_06_lodging_evening"
+  },
+  {
+   "id": 81,
+   "art": "02_07_fever_dream"
+  },
+  {
+   "id": 83,
+   "art": "02_08_night_candle_room"
+  },
+  {
+   "id": 94,
+   "art": "02_09_window_watching"
+  },
+  {
+   "id": 97,
+   "art": "02_10_door_hook"
+  },
+  {
+   "id": 104,
+   "art": "03_01_threshold_meeting"
+  },
+  {
+   "id": 119,
+   "art": "03_02_hat_with_crape"
+  },
+  {
+   "id": 134,
+   "art": "03_03_arms_spread"
+  },
+  {
+   "id": 148,
+   "art": "03_04_cigarette_laughing"
+  },
+  {
+   "id": 168,
+   "art": "03_05_grief_speech"
+  },
+  {
+   "id": 183,
+   "art": "03_06_you_have_changed"
+  },
+  {
+   "id": 200,
+   "art": "03_07_hat_over_face"
+  },
+  {
+   "id": 222,
+   "art": "03_08_bagautov_memory"
+  },
+  {
+   "id": 238,
+   "art": "03_09_farewell_on_stairs"
+  },
+  {
+   "id": 260,
+   "art": "03_10_locked_door"
+  },
+  {
+   "id": 267,
+   "art": "04_01_wakes_on_bed"
+  },
+  {
+   "id": 270,
+   "art": "04_02_ghost_of_natalya"
+  },
+  {
+   "id": 275,
+   "art": "04_03_natalya_at_embroidery"
+  },
+  {
+   "id": 283,
+   "art": "04_04_the_husband_at_home"
+  },
+  {
+   "id": 287,
+   "art": "04_05_reading_evening"
+  },
+  {
+   "id": 291,
+   "art": "04_06_letter_in_study"
+  },
+  {
+   "id": 292,
+   "art": "04_07_walking_to_pokrov"
+  },
+  {
+   "id": 294,
+   "art": "05_01_stair_and_weeping"
+  },
+  {
+   "id": 295,
+   "art": "05_02_pavel_scolds_lisa"
+  },
+  {
+   "id": 307,
+   "art": "05_03_room_with_champagne"
+  },
+  {
+   "id": 326,
+   "art": "05_04_whose_girl"
+  },
+  {
+   "id": 360,
+   "art": "05_05_lisa_comes_out"
+  },
+  {
+   "id": 369,
+   "art": "05_06_the_deathbed_tale"
+  },
+  {
+   "id": 391,
+   "art": "05_07_the_proposal"
+  },
+  {
+   "id": 422,
+   "art": "05_08_lisa_begs"
+  },
+  {
+   "id": 441,
+   "art": "05_09_carriage_leaves"
+  },
+  {
+   "id": 446,
+   "art": "06_01_carriage_ride"
+  },
+  {
+   "id": 468,
+   "art": "06_02_hand_in_hand"
+  },
+  {
+   "id": 475,
+   "art": "06_03_arrival_at_dacha"
+  },
+  {
+   "id": 484,
+   "art": "06_04_confession_to_klavdia"
+  },
+  {
+   "id": 494,
+   "art": "06_05_klavdia_worried"
+  },
+  {
+   "id": 501,
+   "art": "06_06_lisa_whispers"
+  },
+  {
+   "id": 515,
+   "art": "06_07_ride_back_alone"
+  },
+  {
+   "id": 519,
+   "art": "07_01_chancery"
+  },
+  {
+   "id": 531,
+   "art": "07_02_pavel_arrives"
+  },
+  {
+   "id": 561,
+   "art": "07_03_horns"
+  },
+  {
+   "id": 579,
+   "art": "07_04_thersites"
+  },
+  {
+   "id": 609,
+   "art": "07_05_toast_the_dead"
+  },
+  {
+   "id": 644,
+   "art": "07_06_casket"
+  },
+  {
+   "id": 649,
+   "art": "07_07_predatory_type"
+  },
+  {
+   "id": 686,
+   "art": "07_08_hand_kiss"
+  },
+  {
+   "id": 713,
+   "art": "07_09_the_kiss"
+  },
+  {
+   "id": 735,
+   "art": "08_01_waiting_morning"
+  },
+  {
+   "id": 748,
+   "art": "08_02_pokrov_lodging"
+  },
+  {
+   "id": 763,
+   "art": "08_03_funeral_bridge"
+  },
+  {
+   "id": 782,
+   "art": "08_04_klavdia_corridor"
+  },
+  {
+   "id": 797,
+   "art": "08_05_lisa_sickbed"
+  },
+  {
+   "id": 813,
+   "art": "08_06_night_drive"
+  },
+  {
+   "id": 818,
+   "art": "09_01_pavel_comfortable"
+  },
+  {
+   "id": 848,
+   "art": "09_02_bedding"
+  },
+  {
+   "id": 871,
+   "art": "09_03_wrath"
+  },
+  {
+   "id": 882,
+   "art": "09_04_wedding_story"
+  },
+  {
+   "id": 888,
+   "art": "09_05_boot"
+  },
+  {
+   "id": 911,
+   "art": "09_06_the_shadow"
+  },
+  {
+   "id": 929,
+   "art": "09_07_white_figure"
+  },
+  {
+   "id": 948,
+   "art": "09_08_empty_bed"
+  },
+  {
+   "id": 951,
+   "art": "10_01_fever"
+  },
+  {
+   "id": 958,
+   "art": "10_02_laid_out"
+  },
+  {
+   "id": 961,
+   "art": "10_03_night_search"
+  },
+  {
+   "id": 971,
+   "art": "10_04_drunk_kerb"
+  },
+  {
+   "id": 979,
+   "art": "10_05_trembling_hand"
+  },
+  {
+   "id": 999,
+   "art": "10_06_letter"
+  },
+  {
+   "id": 1002,
+   "art": "10_07_sofa_days"
+  },
+  {
+   "id": 1009,
+   "art": "10_08_memory_lisa"
+  },
+  {
+   "id": 1016,
+   "art": "10_09_grave"
+  },
+  {
+   "id": 1021,
+   "art": "10_10_tavern_road"
+  },
+  {
+   "id": 1026,
+   "art": "10_10_tavern_road"
+  },
+  {
+   "id": 1061,
+   "art": "11_01_pavel_dandy"
+  },
+  {
+   "id": 1070,
+   "art": "11_02_pavel_asks"
+  },
+  {
+   "id": 1109,
+   "art": "11_03_papirosa"
+  },
+  {
+   "id": 1132,
+   "art": "11_04_begging"
+  },
+  {
+   "id": 1161,
+   "art": "11_05_carriage_gate"
+  },
+  {
+   "id": 1187,
+   "art": "11_06_jeweller"
+  },
+  {
+   "id": 1194,
+   "art": "11_07_crape_thrown"
+  },
+  {
+   "id": 1201,
+   "art": "12_01_dacha_arrival"
+  },
+  {
+   "id": 1209,
+   "art": "12_02_the_many_girls"
+  },
+  {
+   "id": 1214,
+   "art": "12_03_the_bracelet"
+  },
+  {
+   "id": 1223,
+   "art": "12_04_velchaninov_talks"
+  },
+  {
+   "id": 1227,
+   "art": "12_05_the_piano"
+  },
+  {
+   "id": 1247,
+   "art": "12_06_garden_stroll"
+  },
+  {
+   "id": 1265,
+   "art": "12_07_nadya_and_velchaninov"
+  },
+  {
+   "id": 1270,
+   "art": "12_08_dinner"
+  },
+  {
+   "id": 1300,
+   "art": "12_09_sleeve"
+  },
+  {
+   "id": 1324,
+   "art": "12_10_proverbs_game"
+  },
+  {
+   "id": 1337,
+   "art": "12_11_pavel_at_the_fence"
+  },
+  {
+   "id": 1343,
+   "art": "12_12_by_the_pond"
+  },
+  {
+   "id": 1350,
+   "art": "12_13_pavel_pale"
+  },
+  {
+   "id": 1360,
+   "art": "12_14_face_at_the_window"
+  },
+  {
+   "id": 1370,
+   "art": "12_15_in_the_arbor"
+  },
+  {
+   "id": 1384,
+   "art": "12_16_the_blue_spectacles"
+  },
+  {
+   "id": 1406,
+   "art": "12_17_nadya_sings"
+  },
+  {
+   "id": 1410,
+   "art": "12_18_the_glinka_romance"
+  },
+  {
+   "id": 1419,
+   "art": "12_19_pavel_bursts_out"
+  },
+  {
+   "id": 1433,
+   "art": "12_20_departure"
+  },
+  {
+   "id": 1452,
+   "art": "13_01_the_drive_home"
+  },
+  {
+   "id": 1473,
+   "art": "13_02_candles_and_armchair"
+  },
+  {
+   "id": 1493,
+   "art": "13_03_pokvitaemtes"
+  },
+  {
+   "id": 1532,
+   "art": "13_04_the_bracelet_case"
+  },
+  {
+   "id": 1573,
+   "art": "13_05_i_loved_you"
+  },
+  {
+   "id": 1591,
+   "art": "13_06_the_little_grave"
+  },
+  {
+   "id": 1611,
+   "art": "14_01_lobov_enters"
+  },
+  {
+   "id": 1639,
+   "art": "14_02_pavel_pales"
+  },
+  {
+   "id": 1660,
+   "art": "14_03_bracelet_case"
+  },
+  {
+   "id": 1685,
+   "art": "14_04_a_noble_trick"
+  },
+  {
+   "id": 1701,
+   "art": "14_05_orphan_taken_in"
+  },
+  {
+   "id": 1714,
+   "art": "14_06_mezzanine_and_fence"
+  },
+  {
+   "id": 1729,
+   "art": "14_07_lobov_leaves"
+  },
+  {
+   "id": 1743,
+   "art": "15_01_pavel_pounces"
+  },
+  {
+   "id": 1762,
+   "art": "15_02_thunder_and_wine"
+  },
+  {
+   "id": 1782,
+   "art": "15_03_the_pain"
+  },
+  {
+   "id": 1789,
+   "art": "15_04_hot_plates"
+  },
+  {
+   "id": 1818,
+   "art": "15_05_white_night"
+  },
+  {
+   "id": 1831,
+   "art": "15_05b_awake"
+  },
+  {
+   "id": 1832,
+   "art": "15_06_struggle"
+  },
+  {
+   "id": 1833,
+   "art": "15_07_bound_in_the_chair"
+  },
+  {
+   "id": 1839,
+   "art": "15_08_the_landing"
+  },
+  {
+   "id": 1848,
+   "art": "16_01_towel_joy"
+  },
+  {
+   "id": 1855,
+   "art": "16_02_doctor_hand"
+  },
+  {
+   "id": 1865,
+   "art": "16_03_razor_case"
+  },
+  {
+   "id": 1882,
+   "art": "16_04_bed_thinking"
+  },
+  {
+   "id": 1884,
+   "art": "16_05_zakhlebinin_house_memory"
+  },
+  {
+   "id": 1887,
+   "art": "16_06_under_the_gateway"
+  },
+  {
+   "id": 1899,
+   "art": "16_07_lobov_drunk_street"
+  },
+  {
+   "id": 1921,
+   "art": "16_08_old_letter_mirror"
+  },
+  {
+   "id": 1930,
+   "art": "17_01_railway_carriage"
+  },
+  {
+   "id": 1937,
+   "art": "17_02_station_scandal"
+  },
+  {
+   "id": 1962,
+   "art": "17_03_pavel_appears"
+  },
+  {
+   "id": 1996,
+   "art": "17_04_buffet_invitation"
+  },
+  {
+   "id": 2005,
+   "art": "17_05_platform_talk"
+  },
+  {
+   "id": 2053,
+   "art": "17_06_the_scarred_hand"
+  },
+  {
+   "id": 2065,
+   "art": "17_07_train_leaves"
+  }
+ ],
+ "art_alt": {
+  "01_01_lawsuit_papers": "Velchaninov sits at his desk in a stuffy room, buried in lawsuit papers.",
+  "01_02_velchaninov_at_window": "In his rented room in the white night, Velchaninov stands at the window, a tall, stout, bearded man in a dark frock coat, restless with memories.",
+  "01_03_night_remembering": "At night Velchaninov sits hunched in a chair, his head in his hand, tormented by memories.",
+  "01_04_old_clerk_memory": "In a remembered drawing room, Velchaninov mocks a small grey old clerk before the guests while the old man's daughter weeps.",
+  "01_05_shabby_walk": "Velchaninov, going carelessly dressed on foot along a dusty street, passes an old acquaintance who looks him over.",
+  "01_06_dusty_courtyard": "Through the dusty courtyard of his house in the summer heat Velchaninov walks out, thinking of leaving for the south.",
+  "02_01_restaurant_hat": "In a hot restaurant Velchaninov drops his soup spoon, struck by the thought of the man with the crape on his hat.",
+  "02_02_corner_crape_man": "On a street corner a small man with a crape band on his round hat passes Velchaninov and looks at him strangely hard.",
+  "02_03_crape_hat_crowd": "In the street crowd the crape-banded hat turns up again, and Velchaninov, uneasy, glances back at it.",
+  "02_04_official_dacha_street": "Velchaninov hurries beside a reluctant councillor on a leafy road while the man with the crape hat watches from across the way.",
+  "02_05_shout_in_street": "Velchaninov shouts after the man with the crape hat, who hurries away down the street while passers-by stare.",
+  "02_06_lodging_evening": "Evening in his stuffy rented rooms: Velchaninov comes home tired while the old servant stands by to meet him.",
+  "02_07_fever_dream": "In a feverish dream Velchaninov lies in bed while a crowd of dark figures files into his room and accuses him.",
+  "02_08_night_candle_room": "Awakened in the night, Velchaninov, in his shirt, stands with a candle in the dark hall beside the motionless bell and the open door to the stairs.",
+  "02_09_window_watching": "Velchaninov hides beside the window and sees the man with the crape hat on the empty pavement opposite, about to cross to his house.",
+  "02_10_door_hook": "In the dark hall Velchaninov waits with his hand ready at the door hook, listening to the stranger creep up the stairs.",
+  "03_01_threshold_meeting": "Velchaninov, in his shirt, stands face to face with the man with the crape hat on the threshold of his door.",
+  "03_02_hat_with_crape": "Pavel Pavlovich, seated, holds out his hat with the black mourning band to show Velchaninov why he is in black.",
+  "03_03_arms_spread": "Pavel Pavlovich stands with arms spread wide in grief, hat held out, while Velchaninov sits on the bed and a mocking smile crosses his face.",
+  "03_04_cigarette_laughing": "Velchaninov laughs aloud and lights a cigar while Pavel Pavlovich, seated opposite, offers his pock-marked explanation.",
+  "03_05_grief_speech": "Pavel Pavlovich, sitting close in the foreground, talks of his lonely grief with a hand to his chest while Velchaninov listens darkly by the window.",
+  "03_06_you_have_changed": "Velchaninov stops short before the seated Pavel Pavlovich and tells him how much he has changed, while Pavel giggles with delight.",
+  "03_07_hat_over_face": "Pavel Pavlovich, carried away, hides his face behind his hat and cries out about the past while Velchaninov listens with disgust.",
+  "03_08_bagautov_memory": "In a memory of the provincial town, the handsome Bagautov leans toward Natalya Vasilyevna at the tea table while her husband Pavel Pavlovich smiles on.",
+  "03_09_farewell_on_stairs": "Pavel Pavlovich, hat with crape on, goes smiling down the stairs while Velchaninov calls after him from the doorway above.",
+  "03_10_locked_door": "Alone in the pale morning light, Velchaninov has slammed and hooked the door and stands in the middle of his room before throwing himself on the bed.",
+  "04_01_wakes_on_bed": "Velchaninov, just awake, sits on the edge of his bed in the pale morning light, thinking of the dead woman.",
+  "04_02_ghost_of_natalya": "Velchaninov sits hunched on his bed, and the faint figure of Natalya Vasilyevna rises like a memory in the pale air beside him.",
+  "04_03_natalya_at_embroidery": "In provincial T., thin, hard-eyed Natalya Vasilyevna sits at her embroidery in the lamplight while the young Velchaninov watches her, spellbound.",
+  "04_04_the_husband_at_home": "In provincial T., Pavel Pavlovich, the model husband, bows and smiles to a guest while his wife stands calmly beside him.",
+  "04_05_reading_evening": "Evening reading in T.: Velchaninov reads aloud by the lamp while Natalya Vasilyevna embroiders and her husband Pavel Pavlovich listens.",
+  "04_06_letter_in_study": "Back in Petersburg, Velchaninov sits at his lamp-lit desk with the letter that ended it all: she has loved another.",
+  "04_07_walking_to_pokrov": "Velchaninov walks along a Petersburg street in the hot morning toward the Pokrov district.",
+  "05_01_stair_and_weeping": "On a dirty stone back stair Velchaninov climbs and hears a child sobbing behind a door while a heavy woman stands on the landing.",
+  "05_02_pavel_scolds_lisa": "In a shabby furnished room Pavel Pavlovich, in shirtsleeves and red-faced, shouts at little Lisa in her black dress while she reaches out to him in tears.",
+  "05_03_room_with_champagne": "Pavel Pavlovich, now in his black coat, apologises to Velchaninov across a table with coffee glasses and a half-drunk bottle of champagne.",
+  "05_04_whose_girl": "Velchaninov, suddenly pale, stands facing Pavel Pavlovich, who smilingly points to the little door and says the girl is their daughter Lisa.",
+  "05_05_lisa_comes_out": "Pale little Lisa, eyes lowered, is led by her father's hand across the room to Velchaninov, who takes her hand and studies her face.",
+  "05_06_the_deathbed_tale": "Velchaninov, on his feet and still holding Lisa's hand, listens to Pavel Pavlovich tell of his wife's death, while Lisa looks reproachfully at her father.",
+  "05_07_the_proposal": "Impatient Velchaninov urges Pavel Pavlovich to let him take Lisa to the Pogoreltsev dacha, while Pavel hedges, wringing his hands.",
+  "05_08_lisa_begs": "Lisa, wringing her little hands, begs not to be sent away while her father seizes her; the landlady Marya Sysoyevna packs a small bag.",
+  "05_09_carriage_leaves": "In the courtyard Lisa, seated in the carriage, throws up her hands toward her pale father as the horses start, with the landlady and Pavel on the step.",
+  "06_01_carriage_ride": "Velchaninov and Lisa ride through the Petersburg streets in a hired carriage; she glares at him, angry and tearful.",
+  "06_02_hand_in_hand": "Out on the road to Lesnoy Velchaninov, holding Lisa's hand, talks to her warmly, and she begins, guardedly, to listen.",
+  "06_03_arrival_at_dacha": "At the sunny dacha a crowd of laughing children rushes to Velchaninov and stares at shy Lisa while Klavdia Petrovna and her husband come out onto the porch.",
+  "06_04_confession_to_klavdia": "In a side room of the dacha Velchaninov, flushed and urgent, confides to Klavdia Petrovna that Lisa is his own daughter.",
+  "06_05_klavdia_worried": "Klavdia Petrovna listens anxiously and warns him to be careful, while Velchaninov pours out his fevered suspicions about the husband.",
+  "06_06_lisa_whispers": "Lisa pulls Velchaninov into a corner, clutching his sleeve in terror, to whisper that her father wanted to hang himself, while the other children wait at the door.",
+  "06_07_ride_back_alone": "Velchaninov rides back to the city alone at dusk, feverish with jealous thoughts about Lisa and the word she whispered.",
+  "07_01_chancery": "Velchaninov hurries from desk to desk in a government chancery with his lawsuit papers, restless and distracted.",
+  "07_02_pavel_arrives": "In his room at nine in the evening Velchaninov at last greets Pavel Pavlovich, who sits down with his crape hat tossed on the table.",
+  "07_03_horns": "Pavel Pavlovich grins and holds two fingers like horns over his bald forehead while Velchaninov watches from the back of the room.",
+  "07_04_thersites": "Over a bottle of champagne Pavel Pavlovich jabs a finger at his own chest and quotes verses about Thersites while Velchaninov stands stiff and angry.",
+  "07_05_toast_the_dead": "Mavra brings the champagne and Pavel Pavlovich raises his glass to the dead Bagautov, which Velchaninov refuses to drink.",
+  "07_06_casket": "In memory, Pavel Pavlovich sits at his dead wife's bureau beside the open black casket with mother-of-pearl, reading her bundle of old love letters.",
+  "07_07_predatory_type": "Velchaninov, red in the face, paces and shouts that Pavel Pavlovich is a predatory type while the little man sits grinning at the table.",
+  "07_08_hand_kiss": "Suddenly serious and tipsy, Pavel Pavlovich seizes Velchaninov's hand and kisses it.",
+  "07_09_the_kiss": "At the door, in the dim white night, Velchaninov bends down to the smaller, drunken Pavel Pavlovich and kisses him on the lips.",
+  "08_01_waiting_morning": "Next morning Velchaninov paces his sunlit room with coffee, watching the clock for Pavel Pavlovich, who has not come.",
+  "08_02_pokrov_lodging": "In the corridor of the Pokrov lodgings Velchaninov rattles the locked door of Pavel Pavlovich while the landlady Marya Sysoyevna tells him about the little girl's life there.",
+  "08_03_funeral_bridge": "By a canal bridge Velchaninov runs up to a carriage in a rich funeral train, where Pavel Pavlovich in a crape hat grins and waves from the window.",
+  "08_04_klavdia_corridor": "At the dacha Klavdia Petrovna warns Velchaninov in the hall outside the door of the sick Lisa's room.",
+  "08_05_lisa_sickbed": "Lisa lies feverish in bed, her face turned to the wall, while Velchaninov sits at her side and the doctor stands grave in the evening light.",
+  "08_06_night_drive": "Late at night in a white-night Petersburg Velchaninov rides back in a cab through empty streets, looking for Pavel Pavlovich.",
+  "09_01_pavel_comfortable": "Velchaninov returns late and finds Pavel Pavlovich at ease in his waistcoat with a bottle, tea and cigarettes on the table.",
+  "09_02_bedding": "Velchaninov flings a sheet, blanket and pillow into Pavel Pavlovich's arms and orders him to make up the sofa and stay the night.",
+  "09_03_wrath": "Velchaninov, red-faced and raging, explains what a predatory type is while Pavel Pavlovich listens from his chair.",
+  "09_04_wedding_story": "In Pavel Pavlovich's anecdote a groomsman holds the wedding crown over a bride and groom in a candlelit church.",
+  "09_05_boot": "After Velchaninov's outburst and apology, Pavel Pavlovich sits pulling off one boot, wondering whether it would not be better not to stay the night.",
+  "09_06_the_shadow": "In the dark room Velchaninov lies in bed while Pavel Pavlovich sits up on the sofa and whispers about a shadow in the pale next room.",
+  "09_07_white_figure": "Waking in the dark Velchaninov sits up and sees a white figure in a nightshirt standing in the middle of the room.",
+  "09_08_empty_bed": "Next morning Velchaninov, in his nightshirt, strikes his forehead beside the empty, rumpled sofa from which Pavel Pavlovich has slipped away.",
+  "10_01_fever": "Little Lisa lies burning with fever in a bed at the dacha while Velchaninov sits beside her and Klavdia Petrovna stands anxious by a candle.",
+  "10_02_laid_out": "Dead Lisa lies on a table in the hall in a white dress with flowers in her folded hands, between two candles, Velchaninov and Klavdia Petrovna standing near.",
+  "10_03_night_search": "Velchaninov searches the white-night streets of Petersburg with a girl who knows where Pavel Pavlovich drinks.",
+  "10_04_drunk_kerb": "A drunken Pavel Pavlovich in his crape hat sits on a street post held by a woman while Velchaninov looms over him with the news.",
+  "10_05_trembling_hand": "Pavel Pavlovich tries to cross himself with a shaking hand while Velchaninov, fist clenched, towers beside him in the night street.",
+  "10_06_letter": "At the dacha Klavdia Petrovna reads Pavel Pavlovich's polite letter with three hundred roubles brought by a neat official in uniform.",
+  "10_07_sofa_days": "Velchaninov lies slumped on his sofa in a stuffy room in the July heat, unanswered papers scattered on the floor.",
+  "10_08_memory_lisa": "At the sunlit window Velchaninov bows his head, haunted by the faint pale image of Lisa.",
+  "10_09_grave": "In the golden evening at the cemetery Velchaninov kneels at Lisa's small grave with fading wreaths and a wild rose bush nearby.",
+  "10_10_tavern_road": "At dusk on the road by the cemetery Pavel Pavlovich runs out of a wooden tavern after Velchaninov.",
+  "11_01_pavel_dandy": "A strangely dandified Pavel Pavlovich in a light summer jacket and lorgnette sits uninvited in Velchaninov's study while Velchaninov stares at him.",
+  "11_02_pavel_asks": "Pavel Pavlovich humbly asks Velchaninov to come with him to meet his bride's family, his crape hat held out.",
+  "11_03_papirosa": "Pavel Pavlovich, smoking a cigarette, explains his marriage plans to Velchaninov, who sits listening on the sofa.",
+  "11_04_begging": "Pavel Pavlovich pleads with raised hands for Velchaninov to ride along while Velchaninov refuses.",
+  "11_05_carriage_gate": "Pavel Pavlovich and the smartly dressed Velchaninov come out to a fine carriage waiting at the gate.",
+  "11_06_jeweller": "In a jeweller's shop Pavel Pavlovich eagerly wants the whole set while Velchaninov points to a single bracelet.",
+  "11_07_crape_thrown": "Riding in the carriage, Pavel Pavlovich rips the black crape from his hat and flings it onto the road while Velchaninov watches darkly.",
+  "12_01_dacha_arrival": "Velchaninov and Pavel Pavlovich arrive at the big wooden Zakhlebinin dacha, where the stately old councillor greets Velchaninov warmly.",
+  "12_02_the_many_girls": "In the drawing room Velchaninov is presented to the stout, sleepy Madame Zakhlebinina while ten or twelve girls drift in and out around him.",
+  "12_03_the_bracelet": "Pavel Pavlovich grins as he holds out a jeweller's case to the unwilling young Nadya, while her father looks on sternly.",
+  "12_04_velchaninov_talks": "Velchaninov takes the whole drawing room with a lively tale while the old councillor and the girls listen.",
+  "12_05_the_piano": "Katerina Fedoseyevna plays the piano in the hall while Velchaninov listens and the small dark Nadya stands scowling beside him.",
+  "12_06_garden_stroll": "The whole party strolls through the garden before dinner, Velchaninov among the girls and the neighbouring students, while the mother dozes on the balcony.",
+  "12_07_nadya_and_velchaninov": "In the garden Velchaninov chats with the quick little Nadya, while Pavel Pavlovich hovers uneasily among the trees behind them.",
+  "12_08_dinner": "At the festive dinner Pavel Pavlovich chokes on his wine and the quick Marya Nikitishna raises her hand to thump him on the back.",
+  "12_09_sleeve": "On a quiet side path Pavel Pavlovich seizes Velchaninov by the sleeve and whispers furiously.",
+  "12_10_proverbs_game": "The party sits on garden benches for the proverb game while Marya Nikitishna walks far off to be sent out of earshot.",
+  "12_11_pavel_at_the_fence": "Pavel Pavlovich stands stiffly with his face to the garden fence as he was told, while the red-haired Nastya watches him from the arbor and the girls whisper.",
+  "12_12_by_the_pond": "At the far end of the garden by the pond the gentle Katerina scolds the girls for their cruel game, and Nadya kisses her to coax her back.",
+  "12_13_pavel_pale": "Pavel Pavlovich, white with anger and chattering his teeth, draws Velchaninov aside again, blaming him for the humiliation at the fence.",
+  "12_14_face_at_the_window": "Locked into the mezzanine by the girls, Pavel Pavlovich peers out of an upper window with a face twisted by rage while the mother and the girls look up from the garden.",
+  "12_15_in_the_arbor": "In the garden arbor Nadya declares excitedly that she will never marry Pavel Pavlovich, and Velchaninov waves his hands in dismay.",
+  "12_16_the_blue_spectacles": "A shaggy student in blue spectacles bursts from the bushes to demand the bracelet, and Nadya hauls him off by the sleeve.",
+  "12_17_nadya_sings": "After dinner over tea Nadya sings two simple romances at the piano, while Velchaninov listens and Pavel Pavlovich hovers by the door.",
+  "12_18_the_glinka_romance": "Velchaninov sings an old Glinka romance, addressing it to Nadya alone at his elbow, while the girls crowd round the piano.",
+  "12_19_pavel_bursts_out": "Old Zakhlebinin is taken aback by the romance, and Pavel Pavlovich leaps forward like a madman until Velchaninov draws him aside.",
+  "12_20_departure": "At the evening's end Velchaninov and Pavel Pavlovich drive away in a carriage while the girls call from the balcony for him to come again.",
+  "13_01_the_drive_home": "Velchaninov, sour with regret, rides home through the dusk beside the silent Pavel Pavlovich as distant lightning flickers over the city.",
+  "13_02_candles_and_armchair": "In Velchaninov's rooms he lights the candles; Pavel Pavlovich sinks straight into an armchair while Velchaninov stands before him, frowning.",
+  "13_03_pokvitaemtes": "Pavel Pavlovich, hands clasped and shining with relief, admits that he is only an eternal husband, and Mavra brings in a bottle of champagne with two glasses.",
+  "13_04_the_bracelet_case": "Pavel Pavlovich hopefully explains that he must marry and has only been testing his effect on the girls, while Velchaninov feels the bracelet case in his coat pocket.",
+  "13_05_i_loved_you": "Pavel Pavlovich, chin trembling, confesses in a hurried whisper that he loved Velchaninov all that year in T., while Velchaninov, flushed and angry, turns his face away.",
+  "13_06_the_little_grave": "Pavel Pavlovich asks, white-faced, whether Velchaninov knows what a little grave means to him, and then an unexpected ring sounds at the door.",
+  "14_01_lobov_enters": "Young Lobov, black-haired and self-assured, strides into the lamplit room and eyes the champagne bottle through a lorgnette while Pavel Pavlovich stands stiffly and Velchaninov sits by.",
+  "14_02_pavel_pales": "Lobov, lounging in an armchair, announces that he and Nadya will marry, and Pavel Pavlovich turns pale and sways on his feet.",
+  "14_03_bracelet_case": "Velchaninov frowns and sets the little red case with the bracelet on the table before a stunned Pavel Pavlovich while Lobov looks on.",
+  "14_04_a_noble_trick": "Lobov leans back and boasts of the clever plan to marry Nadya under the new law while Velchaninov listens with disgust and Pavel Pavlovich sniggers.",
+  "14_05_orphan_taken_in": "In old Zakhlebinin's study the eight-year-old orphan Sasha Lobov is taken in by the kindly old councillor, a memory the young man recounts.",
+  "14_06_mezzanine_and_fence": "Little dark Nadya waits at a lit window under the roof while Lobov and tall Katerina speak across the garden fence at evening.",
+  "14_07_lobov_leaves": "Lobov wags a finger at Pavel Pavlovich in warning while a flash of lightning lights the window and Velchaninov, hand pressed to his chest, stands by.",
+  "15_01_pavel_pounces": "As soon as the young man has gone, Pavel Pavlovich skips up to Velchaninov, who sits grimacing with pain, and needles him about the bracelet.",
+  "15_02_thunder_and_wine": "Thunder and a downpour outside, Pavel Pavlovich pours himself wine and refuses to leave while Velchaninov stretches out on the sofa in pain.",
+  "15_03_the_pain": "Velchaninov lies on the sofa in the grip of his old liver pain while Pavel Pavlovich bends over him eagerly offering remedies and the maid Mavra looks on half asleep.",
+  "15_04_hot_plates": "Pavel Pavlovich, flushed and delighted, lays plates heated in the oven and wrapped in a napkin on Velchaninov's aching chest.",
+  "15_05_white_night": "In the pale white-night gloom of the flat, Velchaninov sleeps restlessly on the sofa while a figure in white underclothes stands over him with something glinting in his hand.",
+  "15_05b_awake": "Velchaninov springs from the sofa with arms thrust out and his hands meet other hands reaching over him in the half-dark.",
+  "15_06_struggle": "Velchaninov, stronger, has seized Pavel Pavlovich in the dark and bears him down to the floor, groping for the window curtain cord to bind his hands.",
+  "15_07_bound_in_the_chair": "Pavel Pavlovich sits drawn and grey in an armchair with his hands bound behind him while Velchaninov, a cloth wrapped round his own hand, holds a glass of water to his lips.",
+  "15_08_the_landing": "At six in the morning Velchaninov unlocks the door and Pavel Pavlovich, dressed, in his crape hat, takes his case from the table and leaves down the stairs.",
+  "16_01_towel_joy": "Velchaninov, relieved and almost laughing, raises his cut hand wrapped in a bloody towel in his sunlit room the morning after the razor night.",
+  "16_02_doctor_hand": "At a doctor's study the doctor examines Velchaninov's cut fingers while Velchaninov laughs and nearly tells everything.",
+  "16_03_razor_case": "In his room at night Velchaninov, alone, looks at the open razor case on the bureau, the ivory-handled razor with faint stains of blood.",
+  "16_04_bed_thinking": "Sleepless in the pale light of a white night, Velchaninov sits by his bed with his head in his hands while a faint ghost of Pavel Pavlovich stands in the room.",
+  "16_05_zakhlebinin_house_memory": "In a memory, Pavel Pavlovich leads Velchaninov along the path to the house of the Zakhlebinin family where his bride lives.",
+  "16_06_under_the_gateway": "Velchaninov stops under the dark archway of a Petersburg courtyard gate, torn by the mad urge to go to Pavel Pavlovich.",
+  "16_07_lobov_drunk_street": "On the street young Lobov, flushed and tipsy, waves his arms and laughs at Velchaninov, who stands with his bandaged hand.",
+  "16_08_old_letter_mirror": "Back in his study Velchaninov reads the yellowed letter of Natalya Vasilyevna, pale, his face seen in the mirror, an ebony casket beside him.",
+  "17_01_railway_carriage": "Two years later Velchaninov, calmer and altered, rides alone in a railway carriage on a bright summer day.",
+  "17_02_station_scandal": "At a station a showily dressed lady drags a drunk young uhlan along while Velchaninov watches the scuffle with a merchant.",
+  "17_03_pavel_appears": "In the station hall Pavel Pavlovich in his crape hat freezes in terror before the laughing Velchaninov while his wife sits with the drunk uhlan.",
+  "17_04_buffet_invitation": "Over coffee at the station Lipochka invites Velchaninov to their country house while Pavel Pavlovich hovers, sent off for coffee and broth.",
+  "17_05_platform_talk": "On the platform beside the train Velchaninov teases the cringing Pavel Pavlovich, who anxiously glances at the carriage where his wife calls.",
+  "17_06_the_scarred_hand": "Velchaninov holds out his scarred left palm to Pavel Pavlovich, who has pulled back his own hand, both men pale as the third bell rings.",
+  "17_07_train_leaves": "Pavel Pavlovich leaps onto the departing train while Velchaninov is left alone on the empty platform."
+ },
+ "focus": {
+  "01_01_lawsuit_papers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_02_velchaninov_at_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_03_night_remembering": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_04_old_clerk_memory": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_05_shabby_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "01_06_dusty_courtyard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_01_restaurant_hat": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_02_corner_crape_man": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_03_crape_hat_crowd": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_04_official_dacha_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_05_shout_in_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_06_lodging_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_07_fever_dream": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_08_night_candle_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_09_window_watching": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_10_door_hook": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_01_threshold_meeting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_02_hat_with_crape": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_03_arms_spread": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_04_cigarette_laughing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_05_grief_speech": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_06_you_have_changed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_07_hat_over_face": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_08_bagautov_memory": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_09_farewell_on_stairs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_10_locked_door": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_01_wakes_on_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_02_ghost_of_natalya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_03_natalya_at_embroidery": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_04_the_husband_at_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_05_reading_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_06_letter_in_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_07_walking_to_pokrov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_01_stair_and_weeping": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_02_pavel_scolds_lisa": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_03_room_with_champagne": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_04_whose_girl": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_05_lisa_comes_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_06_the_deathbed_tale": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_07_the_proposal": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_08_lisa_begs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_09_carriage_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_01_carriage_ride": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_02_hand_in_hand": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_03_arrival_at_dacha": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_04_confession_to_klavdia": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_05_klavdia_worried": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_06_lisa_whispers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_07_ride_back_alone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_01_chancery": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_02_pavel_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_03_horns": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_04_thersites": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_05_toast_the_dead": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_06_casket": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_07_predatory_type": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_08_hand_kiss": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_09_the_kiss": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_01_waiting_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_02_pokrov_lodging": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_03_funeral_bridge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_04_klavdia_corridor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_05_lisa_sickbed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_06_night_drive": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_01_pavel_comfortable": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_02_bedding": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_03_wrath": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_04_wedding_story": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_05_boot": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_06_the_shadow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_07_white_figure": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_08_empty_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_01_fever": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.4,
+    0.62
+   ]
+  ],
+  "10_02_laid_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_03_night_search": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_04_drunk_kerb": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_05_trembling_hand": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_06_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_07_sofa_days": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_08_memory_lisa": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_09_grave": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_10_tavern_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_01_pavel_dandy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_02_pavel_asks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_03_papirosa": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_04_begging": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_05_carriage_gate": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_06_jeweller": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_07_crape_thrown": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_01_dacha_arrival": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_02_the_many_girls": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_03_the_bracelet": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_04_velchaninov_talks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_05_the_piano": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_06_garden_stroll": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_07_nadya_and_velchaninov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_08_dinner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_09_sleeve": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_10_proverbs_game": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_11_pavel_at_the_fence": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_12_by_the_pond": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_13_pavel_pale": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_14_face_at_the_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_15_in_the_arbor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_16_the_blue_spectacles": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_17_nadya_sings": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_18_the_glinka_romance": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_19_pavel_bursts_out": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_20_departure": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_01_the_drive_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_02_candles_and_armchair": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_03_pokvitaemtes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_04_the_bracelet_case": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_05_i_loved_you": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_06_the_little_grave": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_01_lobov_enters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_02_pavel_pales": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_03_bracelet_case": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_04_a_noble_trick": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_05_orphan_taken_in": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_06_mezzanine_and_fence": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_07_lobov_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_01_pavel_pounces": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_02_thunder_and_wine": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_03_the_pain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_04_hot_plates": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_05_white_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_05b_awake": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_06_struggle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_07_bound_in_the_chair": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_08_the_landing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_01_towel_joy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_02_doctor_hand": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_03_razor_case": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_04_bed_thinking": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_05_zakhlebinin_house_memory": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_06_under_the_gateway": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_07_lobov_drunk_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_08_old_letter_mirror": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_01_railway_carriage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_02_station_scandal": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_03_pavel_appears": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_04_buffet_invitation": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_05_platform_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_06_the_scarred_hand": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_07_train_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "04_03_natalya_at_embroidery": "flicker",
+  "04_04_the_husband_at_home": "flicker",
+  "04_05_reading_evening": "flicker",
+  "04_06_letter_in_study": "flicker",
+  "07_03_horns": "flicker",
+  "07_04_thersites": "flicker",
+  "07_05_toast_the_dead": "flicker",
+  "07_06_casket": "flicker",
+  "07_07_predatory_type": "flicker",
+  "07_08_hand_kiss": "flicker",
+  "08_05_lisa_sickbed": "flicker",
+  "09_02_bedding": "flicker",
+  "09_03_wrath": "flicker",
+  "09_04_wedding_story": "flicker",
+  "09_05_boot": "flicker",
+  "10_01_fever": "flicker",
+  "10_02_laid_out": "flicker",
+  "10_10_tavern_road": "flicker",
+  "13_01_the_drive_home": "rain",
+  "13_02_candles_and_armchair": "flicker",
+  "13_03_pokvitaemtes": "flicker",
+  "13_04_the_bracelet_case": "flicker",
+  "13_05_i_loved_you": "flicker",
+  "13_06_the_little_grave": "flicker",
+  "14_01_lobov_enters": "flicker",
+  "14_02_pavel_pales": "flicker",
+  "14_03_bracelet_case": "flicker",
+  "14_04_a_noble_trick": "flicker",
+  "14_07_lobov_leaves": "rain",
+  "15_01_pavel_pounces": "rain",
+  "15_02_thunder_and_wine": "rain",
+  "15_03_the_pain": "flicker",
+  "15_04_hot_plates": "flicker"
+ },
+ "glossary": [
+  [
+   "Bolshoi Theatre",
+   "The Bolshoi (Kamenny) Theatre in Petersburg, near which Velchaninov rents his flat."
+  ],
+  [
+   "dacha",
+   "A country or suburban house, rented for the summer by those who could leave the stifling city."
+  ],
+  [
+   "white nights",
+   "The weeks around midsummer when Petersburg, so far north, never grows fully dark."
+  ],
+  [
+   "Crimea",
+   "The peninsula on the Black Sea, in the south of Russia, a fashionable place to go for the summer."
+  ],
+  [
+   "Councillor of State",
+   "A civil-service rank (fifth from the top of the Table of Ranks), here a senior official whom Velchaninov needs for his lawsuit."
+  ],
+  [
+   "Chernaya Rechka",
+   "The \"Black River\", a district of villas and dachas on the outskirts of Petersburg."
+  ],
+  [
+   "Nevsky Prospect",
+   "The great main street of Petersburg."
+  ],
+  [
+   "Police Bridge",
+   "A bridge over the Moika canal at the Nevsky Prospect, in the busy centre of the city."
+  ],
+  [
+   "junker",
+   "A young military cadet or ensign of the lowest officer class, proverbial for noisy, quarrelsome behaviour."
+  ],
+  [
+   "rouble",
+   "The Russian unit of money; a dinner at a rouble was a modest, economical meal."
+  ],
+  [
+   "Podyacheskaya and Meshchanskaya",
+   "Streets in the plain, crowded quarter of Petersburg south of the Nevsky Prospect."
+  ],
+  [
+   "Smolny Monastery",
+   "The Smolny convent and its surroundings, a distant district on the Neva where Velchaninov goes to see his lawyer."
+  ],
+  [
+   "name-day",
+   "The feast day of the saint after whom a person is named, celebrated in Russia like a birthday."
+  ],
+  [
+   "Novgorod",
+   "An ancient Russian city south of Petersburg, where the servant Pelageya has gone to visit her family."
+  ],
+  [
+   "Bukhara carpets",
+   "Carpets from Central Asia, valued as costly and genuine."
+  ],
+  [
+   "yard-keeper",
+   "The dvornik, the porter who looks after the yard and gate of a Petersburg house; his wife's sister Mavra cleans Velchaninov's rooms."
+  ],
+  [
+   "a sick man",
+   "An echo of the opening of Dostoevsky's own \"Notes from Underground\" (\"I am a sick man\"), here used by Velchaninov of himself."
+  ],
+  [
+   "vaurien",
+   "French: good-for-nothing, rascal, scamp."
+  ],
+  [
+   "T——",
+   "The provincial town (given only by its initial) where Velchaninov spent a year nine years before."
+  ],
+  [
+   "Pokrov",
+   "The Church of the Intercession (Pokrov) in Petersburg, a district landmark; the Pokrovskaya Hotel lies in a side street near it."
+  ],
+  [
+   "crape",
+   "The black band of mourning crape on Pavel Pavlovich’s hat, showing he is a widower."
+  ],
+  [
+   "A Provincial Lady",
+   "Turgenev’s one-act comedy (1851) about a provincial wife who humbles her husband and wins a visiting count; Stupendyev is the husband."
+  ],
+  [
+   "Stupendyev",
+   "The husband in Turgenev’s comedy, a comic cuckolded official."
+  ],
+  [
+   "His Excellency",
+   "Courtesy title of a high-ranking official, here Pavel Pavlovich’s old chief Semyon Semyonovich."
+  ],
+  [
+   "phantasmagoria",
+   "Velchaninov’s word for the night’s eerie visions (the dreams, the figure at the door)."
+  ],
+  [
+   "Khlyst Mother of God",
+   "The Khlysty were a Russian sect whose women prophetesses were revered as living incarnations of the Mother of God."
+  ],
+  [
+   "corps",
+   "The cadet corps, the military school from which young officers were graduated."
+  ],
+  [
+   "Dickens",
+   "Charles Dickens, whose novels were widely read in Russian translation by educated provincial society."
+  ],
+  [
+   "under the slipper",
+   "Russian idiom (“under the shoe”): of a henpecked husband ruled by his wife."
+  ],
+  [
+   "cuckold",
+   "A man whose wife is unfaithful to him."
+  ],
+  [
+   "eternal husband",
+   "Velchaninov’s coinage for a man whose whole nature is to be merely a husband; the title idea of the book."
+  ],
+  [
+   "Pokrovskaya Hotel",
+   "A small hotel near the Pokrov church; the lodgings are in its yard annexe."
+  ],
+  [
+   "annexe",
+   "A separate building in a yard (Russian flygel), here let out as cheap furnished rooms."
+  ],
+  [
+   "Petersburg Side",
+   "A district of Petersburg across the Neva from the centre, then a poor and remote quarter."
+  ],
+  [
+   "Privy Councillor",
+   "Civil rank (tainy sovetnik), third from the top of the Table of Ranks, addressed as Your Excellency."
+  ],
+  [
+   "Lesnoy",
+   "A wooded northern suburb of Petersburg, much built over with dachas."
+  ],
+  [
+   "calash",
+   "A light open carriage with a folding hood, hired by the day."
+  ],
+  [
+   "staff-surgeon",
+   "Shtab-lekar, a military or official physician of modest rank in a provincial town."
+  ],
+  [
+   "Mme",
+   "Abbreviation of Madame, as the Russian has it."
+  ],
+  [
+   "Noblesse oblige",
+   "Nobility obliges: high rank carries the duty of honourable behaviour."
+  ],
+  [
+   "Thersites",
+   "The ugliest, most foul-mouthed Greek soldier in the Iliad; the lines parody the poet’s “great Patroclus is dead, scornful Thersites lives”, Pavel Pavlovich casting himself as Thersites."
+  ],
+  [
+   "Patroclus",
+   "Achilles’ noble friend in the Iliad, killed at Troy; here a stand-in for the dead Bagautov."
+  ],
+  [
+   "Koch",
+   "A surname, apparently the doctor Natalya Vasilyevna was expecting at the hour of her death."
+  ],
+  [
+   "masaka",
+   "An obscure colour word in the Russian, apparently a shade used for coffin velvet; likely garbled in the source."
+  ],
+  [
+   "blue note",
+   "A blue banknote was the five-rouble note."
+  ],
+  [
+   "commissary",
+   "A minor official in charge of supplies or army provisions."
+  ],
+  [
+   "the horns",
+   "Two fingers held over the forehead: the sign of the cuckold, the deceived husband."
+  ],
+  [
+   "Jupiter",
+   "The chief Roman god; “our Jupiters” are lordly, high-handed gentlemen who treat others as dogs."
+  ],
+  [
+   "Neva",
+   "The great river of Petersburg."
+  ],
+  [
+   "V——",
+   "Another provincial town, name withheld in the original."
+  ],
+  [
+   "best man",
+   "In a Russian Orthodox wedding the best man (shafer) holds the crown over the groom's head during the ceremony."
+  ],
+  [
+   "hard labour",
+   "Katorga: penal servitude in Siberia, the punishment for serious crimes."
+  ],
+  [
+   "droshky / carriage",
+   "Pavel Pavlovich recalls the anecdote while riding in a hired carriage."
+  ],
+  [
+   "Voznesensky Prospect",
+   "A broad street in central Petersburg, then known for houses of ill repute."
+  ],
+  [
+   "Prostakova / Prokhvostova",
+   "Katya's joke: Prostakova is the vulgar landowner of Fonvizin's comedy \"The Minor\"; prokhvost means \"scoundrel\", so the woman's name is a pun."
+  ],
+  [
+   "crape band",
+   "A black mourning band on a hat, which Pavel Pavlovich wears for his wife."
+  ],
+  [
+   "Siberia",
+   "The place of exile; Katya threatens to have Mashka sent there."
+  ],
+  [
+   "consultation",
+   "A consilium: several doctors meeting to give an opinion on a grave case."
+  ],
+  [
+   "Her Excellency",
+   "Courtesy title given to a general's wife; here to Klavdia Petrovna."
+  ],
+  [
+   "eternal commemoration",
+   "A sum paid to the church so that prayers are offered for the dead person's soul in perpetuity."
+  ],
+  [
+   "kerbstone",
+   "A stone post at the edge of the pavement."
+  ],
+  [
+   "maman",
+   "French for “mamma”; the Zakhlebinin girls use the fashionable French word for their mother."
+  ],
+  [
+   "Mlle",
+   "French abbreviation of Mademoiselle, “Miss”."
+  ],
+  [
+   "gymnasium",
+   "A Russian secondary school; Nadya, aged fifteen, still attends one."
+  ],
+  [
+   "Tokay",
+   "A sweet Hungarian wine, served on special occasions."
+  ],
+  [
+   "Sèvres",
+   "Fine French porcelain, a sign of a prosperous household."
+  ],
+  [
+   "Haydn",
+   "Joseph Haydn, the Austrian classical composer; Katya plays a small piece of his."
+  ],
+  [
+   "Glinka",
+   "Mikhail Glinka (1804-1857), the founder of Russian classical music; his song is sung in the text."
+  ],
+  [
+   "burners",
+   "Russian “gorelki”, a country game of tag in which pairs run in a line."
+  ],
+  [
+   "proverbs",
+   "A parlour game in which each player says a phrase containing one word of a proverb, and the guesser must work out the proverb."
+  ],
+  [
+   "young ladies at whom one must marvel",
+   "Pavel Pavlovich’s pun: the Russian words for “young ladies” (devitsy) and “to marvel” (divit’sya) sound alike."
+  ],
+  [
+   "porter’s lodge",
+   "The small room by the gate where the yard-keeper (dvornik) lived; Mavra is there."
+  ],
+  [
+   "girlfriends",
+   "Pavel Pavlovich’s word for Nadya’s young friends, whose teasing and giggling he has to put up with."
+  ],
+  [
+   "Shchedrin",
+   "Mikhail Saltykov-Shchedrin (1826–1889), the satirist; Kobylnikov is a character in his sketches whose stomach-ache is a stock joke."
+  ],
+  [
+   "Kobylnikov",
+   "A character in Shchedrin’s satire, quoted by Lobov as a polite pretext for leaving."
+  ],
+  [
+   "lorgnette",
+   "A pair of eyeglasses on a handle or cord, an affectation of a dandy."
+  ],
+  [
+   "deed of adultery",
+   "Under the divorce law of the time a marriage could be dissolved only if one spouse was formally proven guilty of adultery; Lobov promises to supply such a deed."
+  ],
+  [
+   "promissory note",
+   "A written promise to pay a sum on demand; here a hundred thousand roubles, a huge sum."
+  ],
+  [
+   "Predposylov",
+   "Lobov’s friend and mentor, a man of the “new” ideas, who devised the plan of the deed and the note."
+  ],
+  [
+   "mezzanine",
+   "A low half-storey between floors, where Nadya was shut up."
+  ],
+  [
+   "sworn attorney",
+   "A barrister admitted under the judicial reforms of 1864, a new and respected profession."
+  ],
+  [
+   "supernumerary",
+   "A clerk attached to a department beyond its official establishment, with no regular salary."
+  ],
+  [
+   "assistant head of section",
+   "A lowly official in the department hierarchy, immediately under the head of a section."
+  ],
+  [
+   "Count Zavileisky",
+   "A landowner whose estates Lobov hopes to manage; he is mentioned only here."
+  ],
+  [
+   "dog in the manger",
+   "A person who keeps from others what he cannot use himself."
+  ],
+  [
+   "mauvais ton",
+   "bad form, bad manners (French)"
+  ],
+  [
+   "monsieur",
+   "French for “sir”; the provincial lady’s affected way of addressing a gentleman"
+  ],
+  [
+   "Bruderschaft",
+   "a German word: the ritual of drinking to “brotherhood” and thereafter addressing each other as ty (thou)"
+  ],
+  [
+   "Schiller",
+   "the German poet, a byword in Russian for lofty, sentimental idealism"
+  ],
+  [
+   "Quasimodo",
+   "the hunchbacked bell-ringer of Hugo’s Notre-Dame de Paris; Velchaninov’s name for Pavel Pavlovich as a deformed creature with a noble heart"
+  ],
+  [
+   "twist him into a ram’s horn",
+   "a Russian idiom for crushing someone completely, bending him to one’s will"
+  ],
+  [
+   "Polosukhin",
+   "the surname of Pavel Pavlovich’s acquaintance Pyotr Kuzmich, whose liver trouble he remembers"
+  ],
+  [
+   "poultice",
+   "a hot compress laid on the body as a remedy; here heated plates serve for it"
+  ],
+  [
+   "rural dean",
+   "in the Orthodox Church the priest who oversees a group of parishes (Russian blagochinny)"
+  ],
+  [
+   "uhlan",
+   "a cavalry officer of a lancer regiment"
+  ],
+  [
+   "reduced to the ranks",
+   "“razzhalovan”: stripped of officer’s rank as punishment and made a common soldier, later restored"
+  ],
+  [
+   "Slavophile",
+   "a believer that Russia’s future lay in her own native traditions, opposed to the “Westerners” who looked to Europe"
+  ],
+  [
+   "Olimpiada Semyonovna",
+   "the full name and patronymic of Pavel Pavlovich’s new wife, called Lipochka by him"
+  ]
+ ],
+ "thumb_art": "03_02_hat_with_crape",
+ "thumb_position": "50% 45%",
+ "thumb_sub": "A NOVELLA<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#14181c",
+  "#2a3a40"
+ ],
+ "summary": "A Petersburg gentleman is stalked by a stranger with a crape-banded hat: the husband of his dead former lover, who has a daughter with him. Dostoevsky’s dark comedy of jealousy, guilt and friendship.",
+ "site_description": "A hot Petersburg summer. Alexei Ivanovich Velchaninov, idle, nervous and tied to a lawsuit, keeps meeting a stranger with a black crape band on his hat; one night the stranger is at his door. He is Pavel Pavlovich Trusotsky, the husband of Natalya Vasilyevna, a woman Velchaninov loved nine years ago in the provincial town of T—— and who has just died. The visitor is humble, grinning, tearful and menacing by turns, and he has a little daughter, Lisa, whom Velchaninov cannot leave to his care. What follows is a duel of confession and malice, of kisses and razors, between the lover and the ‘eternal husband’. Dostoevsky’s novella of 1870, in seventeen chapters, in a full-cast audiobook with a reading edition.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "The Eternal Husband",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novella",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Dostoevsky #TheEternalHusband #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Man with the Crape",
+   "from_part": "I",
+   "to_part": "II",
+   "thumb_art": "02_01_restaurant_hat",
+   "blurb": "A Petersburg summer, a lawsuit that goes badly, and a stranger with a black crape band on his hat who keeps crossing Velchaninov’s path, until one night Velchaninov catches him at the door of his flat.",
+   "title_ru": "Человек с крепом",
+   "blurb_ru": "Петербургское лето, плохо идущая тяжба и незнакомец с чёрным крепом на шляпе, который всё попадается Вельчанинову на пути, пока однажды ночью Вельчанинов не застаёт его у двери своей квартиры."
+  },
+  {
+   "title": "Pavel Pavlovich and the Child",
+   "from_part": "III",
+   "to_part": "V",
+   "thumb_art": "03_01_threshold_meeting",
+   "blurb": "The visitor is Pavel Pavlovich, the husband of a woman Velchaninov once loved and who is now dead. His talk is all servility and malice; and in a squalid lodging Velchaninov finds Lisa, the girl he cannot leave there.",
+   "title_ru": "Павел Павлович и девочка",
+   "blurb_ru": "Гость — Павел Павлович, муж женщины, которую Вельчанинов когда-то любил и которой уже нет в живых. Речи его — сплошное подобострастие и яд; а в убогом углу Вельчанинов находит Лизу, которую не может там оставить."
+  },
+  {
+   "title": "The Dacha and the Kiss",
+   "from_part": "VI",
+   "to_part": "VIII",
+   "thumb_art": "06_03_arrival_at_dacha",
+   "blurb": "Lisa is taken to Klavdia Petrovna’s dacha, and Velchaninov tells her he believes the child is his own daughter. Pavel Pavlovich, half drunk, shows him the horns, tells how he found Bagautov’s letters to his wife, and in a strange scene demands a kiss; then Lisa falls ill, and Pavel Pavlovich turns up in Bagautov’s funeral procession.",
+   "title_ru": "Дача и поцелуй",
+   "blurb_ru": "Лизу отвозят на дачу к Клавдии Петровне, и Вельчанинов признаётся ей, что считает девочку своей дочерью. Павел Павлович, полупьяный, показывает ему рога, рассказывает, как нашёл письма Багаутова к своей жене, и в странной сцене требует поцелуя; затем Лиза заболевает, а Павел Павлович оказывается в похоронной процессии Багаутова."
+  },
+  {
+   "title": "The Apparition",
+   "from_part": "IX",
+   "to_part": "XI",
+   "thumb_art": "09_07_white_figure",
+   "blurb": "A night in which Velchaninov wakes to a white figure in his room; Lisa’s death and the cemetery; and Pavel Pavlovich, drunk and then spruce, announces that he is going to marry.",
+   "title_ru": "Привидение",
+   "blurb_ru": "Ночь, когда Вельчанинов просыпается от белой фигуры в комнате; смерть Лизы и кладбище; и Павел Павлович, сперва пьяный, затем щеголеватый, объявляет, что женится."
+  },
+  {
+   "title": "At the Zakhlebinins’",
+   "from_part": "XII",
+   "to_part": "XIII",
+   "thumb_art": "12_01_dacha_arrival",
+   "blurb": "Pavel Pavlovich brings Velchaninov to his bride’s family, a household of daughters, proverbs and games; the fiery Nadya; and then a night when old accounts are opened.",
+   "title_ru": "У Захлебининых",
+   "blurb_ru": "Павел Павлович везёт Вельчанинова в дом невесты, где много дочерей, пословиц и игр; огненная Надя; а затем ночь, когда вскрываются старые счёты."
+  },
+  {
+   "title": "Lobov and the Razor",
+   "from_part": "XIV",
+   "to_part": "XV",
+   "thumb_art": "15_06_struggle",
+   "blurb": "A young man, Lobov, bursts in to announce that he and Nadya have given each other their word and to demand that Pavel Pavlovich step aside; then the night of storm, wine, a seizure of pain, a dream, and the razor.",
+   "title_ru": "Лобов и бритва",
+   "blurb_ru": "Врывается молодой человек Лобов и объявляет, что они с Надей дали друг другу слово, и требует, чтобы Павел Павлович отступился; затем ночь грозы, вина, приступа боли, сна и бритвы."
+  },
+  {
+   "title": "Analysis and the Eternal Husband",
+   "from_part": "XVI",
+   "to_part": "XVII",
+   "thumb_art": "17_03_pavel_appears",
+   "blurb": "The morning after: Velchaninov searches himself, and Pavel Pavlovich’s motives. Two years on, at a railway station, the two men meet again.",
+   "title_ru": "Анализ и вечный муж",
+   "blurb_ru": "Наутро после: Вельчанинов разбирает себя и побуждения Павла Павловича. Два года спустя, на железнодорожной станции, двое мужчин встречаются вновь."
+  }
+ ],
+ "ru": {
+  "title": "Вечный муж",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "I": "Вельчанинов",
+   "II": "Господин с крепом на шляпе",
+   "III": "Павел Павлович Трусоцкий",
+   "IV": "Жена, муж и любовник",
+   "V": "Лиза",
+   "VI": "Новая фантазия праздного человека",
+   "VII": "Муж и любовник целуются",
+   "VIII": "Лиза больна",
+   "IX": "Привидение",
+   "X": "На кладбище",
+   "XI": "Павел Павлович женится",
+   "XII": "У Захлебининых",
+   "XIII": "На чьем краю больше",
+   "XIV": "Сашенька и Наденька",
+   "XV": "Сквитались",
+   "XVI": "Анализ",
+   "XVII": "Вечный муж"
+  },
+  "note": "Повесть 1870 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (перенесён туда с az.lib.ru), сверенный слово в слово с az.lib.ru/d/dostoewskij_f_m/text_0310.shtml: оба списка совпадают. Около двадцати ошибок распознавания, общих для обоих списков, исправлены по смыслу (каждая правка восстанавливает слово, ни одно слово не удалено); номер страницы, оказавшийся отдельным абзацем, убран, редакторские сноски Викитеки опущены. Главы и их названия — как в издании (семнадцать глав). Английский перевод сделан для этого издания, абзац за абзацем; французские фразы оставлены как в оригинале и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Жаркое петербургское лето. Алексей Иванович Вельчанинов, праздный, нервный, связанный тяжбой, то и дело встречает незнакомца с чёрным крепом на шляпе; однажды ночью тот стоит у его двери. Это Павел Павлович Трусоцкий, муж Натальи Васильевны, которую Вельчанинов любил девять лет назад в губернском городе Т. и которая только что умерла. Гость то смиренен, то ухмыляется, то плачет, то грозит, и у него есть маленькая дочь Лиза, которую Вельчанинов не может оставить на его попечении. Дальше — поединок исповеди и злобы, поцелуев и бритвы между любовником и «вечным мужем». Повесть Достоевского 1870 года, в семнадцати главах, в аудиокниге по ролям и в издании для чтения.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Достоевский #Вечныймуж #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Вечный муж",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

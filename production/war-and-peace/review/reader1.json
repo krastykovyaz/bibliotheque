@@ -1,0 +1,186 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.1.I",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 8,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      11
+     ]
+    }
+   ],
+   "why": "Machine pairing is shifted by one from G0: RU[0] (Eh bien, mon prince) has no EN while EN[0] is put with RU[1]; everything up to G8 is off by one. Correct: RU0-EN0, RU1(narration)-EN1,2, RU2(invitation)-EN3, RU3,4-EN4, RU5-EN5 ... RU11-EN11 (G9 onward is right)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.1.I",
+   "ru_par": 36,
+   "en_par": 38,
+   "kind": "addition",
+   "ru": "У нее брат, вот что недавно женился на Lise Мейнен",
+   "en": "I think you know him",
+   "note": "Maude adds 'I think you know him'; minor."
+  },
+  {
+   "chapter": "1.1.III",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "addition",
+   "ru": "посматривая ... на свою полную красивую руку, легко лежавшую на столе",
+   "en": "her beautiful round arm, altered in shape by its pressure on the table",
+   "note": "English adds the arm being changed in shape by pressure; minor."
+  },
+  {
+   "chapter": "1.1.III",
+   "ru_par": 29,
+   "en_par": 31,
+   "kind": "mistranslation",
+   "ru": "с его маленькою, оживленною женой",
+   "en": "his quiet, little wife",
+   "note": "Russian: animated, lively little wife (the contrast with Andrew); English 'quiet' reverses it. Maude's own wording, reported for the editor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.1.I",
+   "old": "Если y вас, граф",
+   "new": "Если у вас, граф",
+   "why": "Latin letter y in place of Cyrillic у"
+  },
+  {
+   "chapter": "1.1.I",
+   "old": "Je suie votre [Я ваш]",
+   "new": "Je suis votre [Я ваш]",
+   "why": "typo suie -> suis"
+  },
+  {
+   "chapter": "1.1.III",
+   "old": "молодому. человеку",
+   "new": "молодому человеку",
+   "why": "stray full stop"
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [
+  {
+   "chapter": "1.1.I",
+   "ru_par": 17,
+   "decision": "ws",
+   "note": "AZ has a Cyrillic i (і) inside Latin 'Morіo'; WS 'Morio' is correct. Only the apostrophe style differs otherwise."
+  }
+ ],
+ "captions": {
+  "1.1.I": {
+   "en": "Anna Pávlovna's soirée begins",
+   "ru": "Начало вечера у Анны Павловны"
+  },
+  "1.1.II": {
+   "en": "The guests arrive; Pierre appears",
+   "ru": "Съезд гостей, появление Пьера"
+  },
+  "1.1.III": {
+   "en": "The vicomte's tale; Prince Andrew arrives",
+   "ru": "Рассказ виконта, приход князя Андрея"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "1.1.I/III",
+   "note": "Bracketed translations 'Что? делать?', 'Что? решили?', 'Что? за красавица!' (1.1.I RU[26], RU[11]; 1.1.III RU[8]) have an odd question mark after 'Что'; looks like the printed text of both sources, left unchanged."
+  },
+  {
+   "chapter": "1.1.I",
+   "note": "RU[33] 'une parente à nous' (our relation) is 'a relation of yours' in EN[35]; Maude's wording, left."
+  }
+ ],
+ "source_notes": "Chapter 1.1.I: the machine pairing was shifted by one paragraph at the start (see alignment_fixes); II and III are aligned correctly. Maude's English is complete and close in all three chapters.",
+ "coverage": "All three chapters (1.1.I, II, III) read in full, every group both languages, plus a scripted check for mixed-script words, doubled words and stray characters."
+}

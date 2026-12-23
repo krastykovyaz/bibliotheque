@@ -1,0 +1,303 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.3.XXXII",
+   "replace_groups_from_index": 13,
+   "replace_groups_to_index": 13,
+   "new_groups": [
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      18,
+      19
+     ]
+    }
+   ],
+   "why": "three Russian paragraphs matched one-to-one with English; EN[18] and EN[19] are one Russian paragraph RU[15]"
+  },
+  {
+   "chapter": "3.3.XXXII",
+   "replace_groups_from_index": 15,
+   "replace_groups_to_index": 15,
+   "new_groups": [
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      21,
+      22
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      23
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20
+     ],
+     "en": [
+      24
+     ]
+    }
+   ],
+   "why": "four-by-four block split into its true one-to-one pairing"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "replace_groups_from_index": 18,
+   "replace_groups_to_index": 20,
+   "new_groups": [
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      22
+     ]
+    }
+   ],
+   "why": "RU[19] 'Il a un poignard, lieutenant' is EN[21]; EN[22] covers both RU[20] and RU[21]; machine shifted by one"
+  },
+  {
+   "chapter": "4.1.I",
+   "replace_groups_from_index": 6,
+   "replace_groups_to_index": 9,
+   "new_groups": [
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      8,
+      9
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      11,
+      12
+     ]
+    }
+   ],
+   "why": "machine shifted pairing and left RU[10] without English; EN[8] 'terrible loss' belongs to the French line missing from WS RU[8] (restored by the ru_fix); EN[10] is RU[9]; the retort EN[11] and 'having thus demolished' EN[12] are both RU[10]"
+  }
+ ],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "3.3.XXXIV",
+   "old": " Комментарии: 3, последний от 05/03/2018. Толстой ",
+   "new": "",
+   "why": "website footer junk (comments, rating, script) scraped into the text inside RU[33]; delete (the pieces are consecutive)"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "Лев Николаевич (gabrielmv@yahoo.com) Год: 1868 Обн",
+   "new": "",
+   "why": "website footer junk (comments, rating, script) scraped into the text inside RU[33]; delete (the pieces are consecutive)"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "овлено: 24/03/2025. 917k. Статистика. Роман: Проза",
+   "new": "",
+   "why": "website footer junk (comments, rating, script) scraped into the text inside RU[33]; delete (the pieces are consecutive)"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": " Оценка: 3.72*433 Ваша оценка: шедевр замечательно",
+   "new": "",
+   "why": "website footer junk (comments, rating, script) scraped into the text inside RU[33]; delete (the pieces are consecutive)"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": " очень хорошо хорошо нормально Не читал терпимо по",
+   "new": "",
+   "why": "website footer junk (comments, rating, script) scraped into the text inside RU[33]; delete (the pieces are consecutive)"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "средственно плохо очень плохо не читать Связаться ",
+   "new": "",
+   "why": "website footer junk (comments, rating, script) scraped into the text inside RU[33]; delete (the pieces are consecutive)"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "с программистом сайта. \") //—>",
+   "new": "",
+   "why": "website footer junk (comments, rating, script) scraped into the text inside RU[33]; delete (the pieces are consecutive)"
+  },
+  {
+   "chapter": "3.3.XXXIII",
+   "old": "взял в руки: пистолет",
+   "new": "взял в руки пистолет",
+   "why": "stray colon"
+  },
+  {
+   "chapter": "3.3.XXXIII",
+   "old": "не жалеешь, Другой бы",
+   "new": "не жалеешь. Другой бы",
+   "why": "capital after comma; sentence break lost"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "с своим добром. спасавшихся",
+   "new": "с своим добром, спасавшихся",
+   "why": "stray period instead of comma"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "был одёт в синюю",
+   "new": "был одет в синюю",
+   "why": "stray ё"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "Parlez-vous franèais, vous?",
+   "new": "Parlez-vous français, vous?",
+   "why": "wrong letter è for ç"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "franèais? [— По французски знаешь?] — повторил",
+   "new": "français? [— По французски знаешь?] — повторил",
+   "why": "wrong letter è for ç"
+  },
+  {
+   "chapter": "3.3.XXXIV",
+   "old": "Oh, oh! èa m’a bien",
+   "new": "Oh, oh! ça m’a bien",
+   "why": "wrong letter è for ç"
+  },
+  {
+   "chapter": "4.1.I",
+   "old": "докончил Бибилин",
+   "new": "докончил Билибин",
+   "why": "typo in the name"
+  },
+  {
+   "chapter": "4.1.I",
+   "old": "— Vous parlez de la pauvre comtesse",
+   "new": "— Oh, ce serait une perte terrible. C’est une femme ravissante. — Vous parlez de la pauvre comtesse",
+   "why": "WS lost the French line that AZ and Maude (EN[8]) have; its translation is already in the bracket of this paragraph"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "4.1.I",
+   "old": "looked at him, understanding what he meant",
+   "new": "looked at him, not understanding what he meant",
+   "why": "missing 'not' (Russian: не понимая); sense reversed"
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "4.1.I",
+   "ru_par": 6,
+   "decision": "ws",
+   "note": "AZ drags the bracketed translations of the next paragraphs (and a stray '880') into this footnote; WS is the correct, shorter version."
+  },
+  {
+   "chapter": "4.1.I",
+   "ru_par": 8,
+   "decision": "other",
+   "note": "AZ has a French line 'Oh, ce serait une perte terrible. C'est une femme ravissante.' before 'Vous parlez de la pauvre comtesse' (Maude EN[8] translates it); WS lacks it, though its translation sits in WS's bracket. WS footnote placement is kept, AZ's line added by ru_fix."
+  }
+ ],
+ "captions": {
+  "3.3.XXXII": {
+   "en": "Prince Andrew and Natásha meet again",
+   "ru": "Князь Андрей и Наташа встречаются в Мытищах"
+  },
+  "3.3.XXXIII": {
+   "en": "Pierre saves a child from the fire",
+   "ru": "Пьер спасает ребёнка из пожара"
+  },
+  "3.3.XXXIV": {
+   "en": "Pierre defends a woman and is arrested",
+   "ru": "Пьер защищает женщину и арестован"
+  },
+  "4.1.I": {
+   "en": "Anna Pávlovna's soirée in Petersburg",
+   "ru": "Вечер у Анны Павловны в Петербурге"
+  }
+ },
+ "uncertain": [
+  "3.3.XXXII EN[16]: 'remembered being wounded and how was when he asked to be carried' looks broken (missing words) but Maude's exact wording is not known; left alone.",
+  "3.3.XXXIII RU[12]: 'сквозь рыдания. Девочку!...' probably lacks a dash before 'Девочку' (printed '— Девочку'); left alone.",
+  "3.3.XXXIV EN[28] adds 'in poor Russian' (Maude's gloss on 'Ти кто?'); not a fault."
+ ],
+ "source_notes": [
+  "3.3.XXXIV RU[33]: the Wikisource text contains scraped website footer junk (comment counts, rating form, script tail) inside the footnote bracket; removed with consecutive 50-character ru_fixes. Other Wikisource chapters may contain the same footer junk.",
+  "Wikisource has 'è' for 'ç' in Tolstoy's French (franèais, èa); other chapters likely have it too."
+ ],
+ "coverage": "All four chapters (3.3.XXXII, 3.3.XXXIII, 3.3.XXXIV, 4.1.I) read in full, every group in both languages; no differences of omission or mistranslation found beyond those listed."
+}

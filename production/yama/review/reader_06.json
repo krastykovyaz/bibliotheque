@@ -1,0 +1,52 @@
+{
+"splits": [
+ {"chapter": "3.IV", "sentence": 109, "cut_before": "“Don’t be embarrassed"}
+],
+"realign": [
+ {"chapter": "3.IV", "ru_from": 43, "ru_to": 44, "spans": [["107","108","109"],["109b","110","111","112"]], "why": "'Platonov came to her aid:' ends Russian para 43; the speech starts para 44"},
+ {"chapter": "3.VI", "ru_from": 34, "ru_to": 35, "spans": [["131","132","133","134","135","136","137","138"],["139","140","141","142","143","144","145","146","147","148","149","150"]], "why": "Sentences 137-138 translate the end of para 34 ('И поэтому мне удобнее... Я готова вас слушаться')"},
+ {"chapter": "3.VIII", "ru_from": 30, "ru_to": 31, "spans": [["80","81","82"],["83","84"]], "why": "'Just as I said. Two hundred seventeen.' is the end of the watchman's speech in para 30"}
+],
+"differences": [
+ {"chapter": "3.IV", "ru_index": 15, "kind": "omitted", "ru": "Сергей Иванович назвал себя:", "en": "", "note": "Guerney leaves out this short line; Platonov's answer follows directly"},
+ {"chapter": "3.IV", "ru_index": 41, "kind": "mistranslated", "ru": "И квасу!..", "en": "some bread cider", "note": "kvass rendered as 'bread cider'"},
+ {"chapter": "3.IV", "ru_index": 70, "kind": "compressed", "ru": "Один великий французский писатель", "en": "One great writer", "note": "'French' dropped"},
+ {"chapter": "3.IV", "ru_index": 57, "kind": "other", "ru": "Совсем напрасно, Женечка!", "en": "That’s wrong... You go away now", "note": "order of the phrases changed: 'That's wrong' put before the order to the waiter"},
+ {"chapter": "3.V", "ru_index": 1, "kind": "mistranslated", "ru": "побор", "en": "disgrace", "note": "'побор' (extortion, levy) rendered as 'disgrace'"},
+ {"chapter": "3.V", "ru_index": 27, "kind": "mistranslated", "ru": "Вот мне двадцать лет", "en": "I’m twenty-five years old", "note": "Jennka's age: twenty in this Russian text, twenty-five in English"},
+ {"chapter": "3.V", "ru_index": 48, "kind": "omitted", "ru": "с тем хладнокровием, какое не изменило ему дважды во время обязательного присутствия при смертной казни", "en": "", "note": "last clause (his composure at two executions) left out"},
+ {"chapter": "3.V", "ru_index": 50, "kind": "mistranslated", "ru": "в другое, третье, десятое, двадцатое", "en": "a third, a ninth, a twentieth", "note": "'tenth' became 'ninth'"},
+ {"chapter": "3.VI", "ru_index": 1, "kind": "mistranslated", "ru": "из шестидесяти тысяч", "en": "out of the fifteen thousand", "note": "price of the house: sixty thousand in Russian, fifteen thousand in English"},
+ {"chapter": "3.VI", "ru_index": 22, "kind": "mistranslated", "ru": "когда вы утром прицеливались", "en": "when yesterday you were aiming", "note": "'in the morning' became 'yesterday' (the scene is the same evening)"},
+ {"chapter": "3.VI", "ru_index": 34, "kind": "added", "ru": "", "en": "Yes, my dear madam. You say very wise things. But this is no longer small talk...", "note": "Guerney adds an English rendering of Emma's German lines, not in the Russian (Russian only gives the German)"},
+ {"chapter": "3.VI", "ru_index": 46, "kind": "mistranslated", "ru": "полбутылки шампанского", "en": "a bottle of champagne", "note": "half-bottle became a whole bottle"},
+ {"chapter": "3.VII", "ru_index": 33, "kind": "other", "ru": "Он поцеловал мою руку ... дал мне свою карточку", "en": "He kissed Jennie’s hand ... gave her his card", "note": "Tamara speaks of herself in Russian; English has the card given to Jennie (later 'the deceased had preserved this card' in para 49)"},
+ {"chapter": "3.VII", "ru_index": 36, "kind": "mistranslated", "ru": "тринадцать восемьдесят пять", "en": "18-35", "note": "telephone number changed"},
+ {"chapter": "3.VII", "ru_index": 52, "kind": "other", "ru": "Номоканон", "en": "Monocanon", "note": "Nomocanon (book of church canons) misrendered"},
+ {"chapter": "3.VII", "ru_index": 63, "kind": "mistranslated", "ru": "изобретатель, вдохновитель и вождь", "en": "the first leader of experience, and a constant, all-night gamester", "note": "'inventor, inspirer and chief' replaced by different wording, with a gambling detail not in the Russian"},
+ {"chapter": "3.VIII", "ru_index": 41, "kind": "mistranslated", "ru": "пять факельщиков", "en": "seven torch-bearers", "note": "five became seven"}
+],
+"ru_fixes": [
+ {"chapter": "3.IV", "ru_index": 54, "old": "прибавил Платанов", "new": "прибавил Платонов"},
+ {"chapter": "3.IV", "ru_index": 68, "old": "принять к такую", "new": "принять такую"},
+ {"chapter": "3.IV", "ru_index": 69, "old": "грязного, порок: даже", "new": "грязного, порою даже"},
+ {"chapter": "3.IV", "ru_index": 71, "old": "смотрит не вас", "new": "смотрит на вас"},
+ {"chapter": "3.VI", "ru_index": 3, "old": "па свою бедность", "new": "на свою бедность"},
+ {"chapter": "3.VII", "ru_index": 35, "old": "и позволила;", "new": "и позвонила:"},
+ {"chapter": "3.VII", "ru_index": 39, "old": "geurre", "new": "guerre"},
+ {"chapter": "3.VIII", "ru_index": 4, "old": "безликие. висели", "new": "безликие, висели"},
+ {"chapter": "3.VIII", "ru_index": 59, "old": "господь се грязную", "new": "господь ее грязную"}
+],
+"en_fixes": [
+ {"chapter": "3.VI", "sentence": 122, "old": "alter deutschen", "new": "aller deutschen"},
+ {"chapter": "3.VI", "sentence": 127, "old": "van der Laune", "new": "von der Laune"},
+ {"chapter": "3.VI", "sentence": 157, "old": "get ting", "new": "getting"},
+ {"chapter": "3.VII", "sentence": 143, "old": "Au revior", "new": "Au revoir"},
+ {"chapter": "3.VII", "sentence": 150, "old": "Mon nomme de guerre", "new": "Mon nom de guerre"},
+ {"chapter": "3.VII", "sentence": 155, "old": "Mile.", "new": "Mlle."},
+ {"chapter": "3.VII", "sentence": 175, "old": "Mile.", "new": "Mlle."},
+ {"chapter": "3.VII", "sentence": 180, "old": "Ryanzanov", "new": "Ryazanov"},
+ {"chapter": "3.VII", "sentence": 232, "old": "Ellen Victorovna", "new": "Ellena Victorovna"}
+],
+"summary": "Alignment in chunk 6 (3.IV-3.VIII) was very good: only three small boundary errors (a speech tag in 3.IV, the end of Tamara's German exchange in 3.VI, the end of the watchman's line in 3.VIII), fixed by one split and three realigns. Guerney is close to the Russian here with almost no omissions; the differences are mostly changed numbers or details (Jennka's age, house price, telephone number, torch-bearers, half-bottle), a few mistranslations, and an English gloss he adds to the German lines. The Russian text has a handful of scan errors and the English has some typos in the German and French phrases."
+}

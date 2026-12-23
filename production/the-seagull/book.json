@@ -1,0 +1,1161 @@
+{
+ "slug": "the-seagull",
+ "prefix": "The_Seagull",
+ "lang": "en",
+ "title": "The Seagull",
+ "author": "Anton Chekhov",
+ "author_ru": "Антон Чехов",
+ "year": 1896,
+ "title_original": "Чайка",
+ "publication_note": "written in 1895 and first published in 1896 in the magazine «Русская мысль»; first staged at the Alexandrinsky Theatre in St Petersburg on 17 October 1896",
+ "source_note": "Russian text from ru.wikisource.org (the text of the Complete Works of A. P. Chekhov, vol. 13, Moscow, 1978, via feb-web.ru), compared word for word with az.lib.ru; only a few plain scanning errors are corrected (stress marks, two Latin letters, three HTML entities), every correction restores a word or a mark and nothing is cut. The English translation was made for this edition, speech for speech and direction for direction.",
+ "translated_from": "the Russian original",
+ "text_note": "A play: the names before the speeches are the speakers, the stage directions are set in italics and read by the narrator in the audiobook.",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV"
+ ],
+ "names": {
+  "I": "Act One · The Play by the Lake",
+  "II": "Act Two · The Croquet Lawn",
+  "III": "Act Three · The Dining-Room",
+  "IV": "Act Four · Two Years Later"
+ },
+ "art": {
+  "I": "01_stage_dusk",
+  "II": "16_croquet_lawn",
+  "III": "25_dining_masha_trigorin",
+  "IV": "35_study_night"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 55,
+   "art": "06_by_the_elm",
+   "caption": "“Why is it so dark?”",
+   "caption_ru": "«Отчего оно такое темное?»"
+  },
+  {
+   "part": "I",
+   "after": 107,
+   "art": "09_nina_on_rock",
+   "caption": "“All lives, all lives, all lives...”",
+   "caption_ru": "«Все жизни, все жизни, все жизни...»"
+  },
+  {
+   "part": "I",
+   "after": 157,
+   "art": "12_nina_meets",
+   "caption": "“He is famous, but he has a simple soul.”",
+   "caption_ru": "«Он знаменитость, но у него простая душа»."
+  },
+  {
+   "part": "II",
+   "after": 61,
+   "art": "18_horses_quarrel",
+   "caption": "“Carriage horses? And where shall I get collars?”",
+   "caption_ru": "«Выездные? А где я возьму хомуты?»"
+  },
+  {
+   "part": "II",
+   "after": 97,
+   "art": "20_seagull_feet",
+   "caption": "“I lay it at your feet.”",
+   "caption_ru": "«Кладу у ваших ног»."
+  },
+  {
+   "part": "II",
+   "after": 118,
+   "art": "22_trigorin_confession",
+   "caption": "“I feel that I am devouring my own life.”",
+   "caption_ru": "«Я чувствую, что съедаю собственную жизнь»."
+  },
+  {
+   "part": "III",
+   "after": 24,
+   "art": "26_medallion",
+   "caption": "“I beg you to accept from me, as a keepsake, this little medallion.”",
+   "caption_ru": "«Я прошу вас принять от меня на память вот этот маленький медальон»."
+  },
+  {
+   "part": "III",
+   "after": 127,
+   "art": "32_arkadina_kneels",
+   "caption": "“You, the last page of my life!”",
+   "caption_ru": "«Ты, последняя страница моей жизни!»"
+  },
+  {
+   "part": "III",
+   "after": 151,
+   "art": "33_departure",
+   "caption": "“Do make us happy with a little letter!”",
+   "caption_ru": "«Письмецом бы осчастливили!»"
+  },
+  {
+   "part": "IV",
+   "after": 35,
+   "art": "36_bed",
+   "caption": "“A woman, Kostya, needs nothing, only to be looked at kindly.”",
+   "caption_ru": "«Женщине, Костя, ничего не нужно, только взгляни на нее ласково»."
+  },
+  {
+   "part": "IV",
+   "after": 95,
+   "art": "38_footstool",
+   "caption": "“Now she is here.”",
+   "caption_ru": "«Теперь она здесь»."
+  },
+  {
+   "part": "IV",
+   "after": 137,
+   "art": "40_lotto",
+   "caption": "“It’s a dull game, but if you get used to it, it’s all right.”",
+   "caption_ru": "«Игра скучная, но если привыкнуть к ней, то ничего»."
+  },
+  {
+   "part": "IV",
+   "after": 210,
+   "art": "43_nina_talk",
+   "caption": "“I am a seagull... No, that’s not it.”",
+   "caption_ru": "«Я — чайка... Нет, не то»."
+  },
+  {
+   "part": "IV",
+   "after": 231,
+   "art": "44_nina_faith",
+   "caption": "“Know how to bear your cross, and have faith.”",
+   "caption_ru": "«Умей нести свой крест и веруй»."
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_stage_dusk"
+  },
+  {
+   "id": 21,
+   "art": "02_masha_medvedenko"
+  },
+  {
+   "id": 40,
+   "art": "03_sorin_treplev"
+  },
+  {
+   "id": 85,
+   "art": "04_petals"
+  },
+  {
+   "id": 96,
+   "art": "05_nina_arrives"
+  },
+  {
+   "id": 126,
+   "art": "06_by_the_elm"
+  },
+  {
+   "id": 152,
+   "art": "07_polina_dorn"
+  },
+  {
+   "id": 171,
+   "art": "08_audience"
+  },
+  {
+   "id": 196,
+   "art": "09_nina_on_rock"
+  },
+  {
+   "id": 210,
+   "art": "10_curtain_falls"
+  },
+  {
+   "id": 237,
+   "art": "11_evening_group"
+  },
+  {
+   "id": 262,
+   "art": "12_nina_meets"
+  },
+  {
+   "id": 295,
+   "art": "13_nina_leaves"
+  },
+  {
+   "id": 328,
+   "art": "14_dorn_treplev"
+  },
+  {
+   "id": 360,
+   "art": "15_masha_dorn"
+  },
+  {
+   "id": 377,
+   "art": "16_croquet_lawn"
+  },
+  {
+   "id": 403,
+   "art": "17_sorin_chair"
+  },
+  {
+   "id": 470,
+   "art": "18_horses_quarrel"
+  },
+  {
+   "id": 507,
+   "art": "19_polina_plea"
+  },
+  {
+   "id": 532,
+   "art": "20_seagull_feet"
+  },
+  {
+   "id": 557,
+   "art": "21_trigorin_notebook"
+  },
+  {
+   "id": 574,
+   "art": "22_trigorin_confession"
+  },
+  {
+   "id": 590,
+   "art": "23_far_shore"
+  },
+  {
+   "id": 612,
+   "art": "24_arkadina_window"
+  },
+  {
+   "id": 622,
+   "art": "25_dining_masha_trigorin"
+  },
+  {
+   "id": 648,
+   "art": "26_medallion"
+  },
+  {
+   "id": 666,
+   "art": "27_money"
+  },
+  {
+   "id": 729,
+   "art": "28_sorin_faint"
+  },
+  {
+   "id": 750,
+   "art": "29_bandage"
+  },
+  {
+   "id": 768,
+   "art": "30_mother_son_quarrel"
+  },
+  {
+   "id": 804,
+   "art": "31_trigorin_arkadina"
+  },
+  {
+   "id": 846,
+   "art": "32_arkadina_kneels"
+  },
+  {
+   "id": 873,
+   "art": "33_departure"
+  },
+  {
+   "id": 904,
+   "art": "34_nina_kiss"
+  },
+  {
+   "id": 922,
+   "art": "35_study_night"
+  },
+  {
+   "id": 952,
+   "art": "36_bed"
+  },
+  {
+   "id": 989,
+   "art": "37_sorin_wheeled"
+  },
+  {
+   "id": 1030,
+   "art": "38_footstool"
+  },
+  {
+   "id": 1065,
+   "art": "39_arrival"
+  },
+  {
+   "id": 1091,
+   "art": "40_lotto"
+  },
+  {
+   "id": 1165,
+   "art": "40_lotto"
+  },
+  {
+   "id": 1195,
+   "art": "41_treplev_writing"
+  },
+  {
+   "id": 1203,
+   "art": "42_nina_enters"
+  },
+  {
+   "id": 1227,
+   "art": "43_nina_talk"
+  },
+  {
+   "id": 1261,
+   "art": "44_nina_faith"
+  },
+  {
+   "id": 1286,
+   "art": "45_seagull_cupboard"
+  },
+  {
+   "id": 1303,
+   "art": "46_last_scene"
+  }
+ ],
+ "art_alt": {
+  "01_stage_dusk": "At dusk in the park a home-made stage with a closed red curtain stands across the avenue; Masha in black and Medvedenko come walking back from the lake",
+  "02_masha_medvedenko": "Masha in black and the thin schoolteacher Medvedenko sit on a bench before the closed stage curtain, talking",
+  "03_sorin_treplev": "Old Sorin sits on a chair leaning on his stick while his nephew Treplev, standing, straightens his tie before the stage",
+  "04_petals": "Treplev and his uncle Sorin sit side by side on chairs; Treplev plucks the petals of a daisy and they fall",
+  "05_nina_arrives": "Treplev runs with outstretched hands towards Nina in her white dress as the moon rises; Sorin chuckles on his chair",
+  "06_by_the_elm": "Under a dark elm in the moonlight Treplev and Nina stand close together, holding hands",
+  "07_polina_dorn": "Polina Andreyevna holds out a pair of galoshes and scolds Dr Dorn, who hums and turns away, in the dusk by a lamp-post",
+  "08_audience": "The household gathers before the stage: Arkadina on Sorin’s arm, Trigorin, Shamrayev, Medvedenko and Masha, while Treplev waits by the curtain",
+  "09_nina_on_rock": "The curtain is open on the moonlit lake: Nina, all in white, sits on a great rock above the water, pale marsh lights floating near her",
+  "10_curtain_falls": "Treplev furious, fist raised, stands before the falling curtain; Arkadina and Sorin watch in surprise",
+  "11_evening_group": "Arkadina lights a cigarette beside Sorin, Trigorin and Dr Dorn in the moonlight before the stage",
+  "12_nina_meets": "Nina comes out from behind the stage; Arkadina kisses her and presents the writer Trigorin, hat in hand, who stands a little apart",
+  "13_nina_leaves": "Sorin begs Nina to stay one hour more while she turns to hurry away; Arkadina looks on",
+  "14_dorn_treplev": "Dr Dorn embraces the trembling Treplev beside the dark stage and a lamp-post",
+  "15_masha_dorn": "Masha leans her head on Dr Dorn’s chest; the snuffbox he threw lies in the grass",
+  "16_croquet_lawn": "On a sunny croquet lawn by the lake Arkadina and Masha stand side by side to compare their ages while Dr Dorn reads on a bench in the shade of a lime tree",
+  "17_sorin_chair": "Medvedenko wheels old Sorin in his chair along the lawn; Arkadina and Nina sit embracing on a bench",
+  "18_horses_quarrel": "The steward Shamrayev, arms flung out, refuses Arkadina the horses while Sorin looks on; a hay cart stands in the field behind",
+  "19_polina_plea": "Polina Andreyevna clasps Dr Dorn’s arm and pleads with him; Nina picks flowers in the distance",
+  "20_seagull_feet": "Treplev, a gun on his shoulder, has laid a white seagull on the grass at Nina’s feet; she steps back",
+  "21_trigorin_notebook": "By the lake Trigorin, fishing rods at his side, writes in his notebook; Nina comes up to him",
+  "22_trigorin_confession": "Trigorin sits on a bench by the lake, speaking with one hand raised, and Nina listens; in the sky floats a cloud like a grand piano",
+  "23_far_shore": "Nina points across the lake to her mother’s house on the far shore; Trigorin stands beside her and the seagull lies on the bench",
+  "24_arkadina_window": "Arkadina leans from the window of the house and calls to Trigorin, while Nina stands in the foreground",
+  "25_dining_masha_trigorin": "In the dining-room hung with trunks and hat-boxes, Trigorin breakfasts at the table and Masha stands by it pouring vodka",
+  "26_medallion": "Nina holds out a small gold medallion to Trigorin in the dining-room",
+  "27_money": "Arkadina refuses her brother Sorin, in tail-coat and star, any money; trunks stand packed around them",
+  "28_sorin_faint": "Sorin sways, faint, in Arkadina’s arms; Treplev with a bandaged head and Medvedenko come in",
+  "29_bandage": "Arkadina bandages the head of Treplev, who sits on a chair, beside the medicine cupboard",
+  "30_mother_son_quarrel": "Treplev, his bandage torn off, and Arkadina face each other in a bitter quarrel",
+  "31_trigorin_arkadina": "Trigorin presses his hand to his forehead as Arkadina trembles before him in the dining-room",
+  "32_arkadina_kneels": "Arkadina kneels and clasps Trigorin’s knees while he tries to raise her",
+  "33_departure": "In the hall, among trunks, Arkadina is helped into her hat and cloak; Shamrayev, Polina Andreyevna with a basket of plums, the maid, Yakov, the cook and Sorin crowd round to see her off",
+  "34_nina_kiss": "Nina leans her head on Trigorin’s breast in the hall by the window",
+  "35_study_night": "On a stormy evening in the lamplit study Masha and Medvedenko stand near the writing-table and the divan",
+  "36_bed": "Polina Andreyevna and Masha make up a bed on the divan; Treplev sits silent at his desk and Medvedenko turns to go",
+  "37_sorin_wheeled": "Sorin sits in his wheeled chair in the study, with Dr Dorn standing near, Polina Andreyevna and Masha seated, Medvedenko aside",
+  "38_footstool": "Treplev sits on a footstool at Sorin’s feet while Dr Dorn stands thinking and Masha watches Treplev",
+  "39_arrival": "Arkadina, Trigorin and Shamrayev come into the study from the rain; Masha, Treplev and Dr Dorn greet them",
+  "40_lotto": "Around a card table lit by candles Arkadina, Trigorin, Masha, Dr Dorn and Shamrayev play lotto; Sorin sleeps in his chair and Treplev stands apart",
+  "41_treplev_writing": "Alone at his desk in the lamplight Treplev reads over his manuscript with the storm at the window",
+  "42_nina_enters": "Nina, in a dark cape, steps in from the stormy terrace through the glass door; Treplev stands before her",
+  "43_nina_talk": "Nina and Treplev sit near the lamp, holding each other’s hands, with an armchair set against the door",
+  "44_nina_faith": "Nina stands, hands lifted, speaking of faith and endurance while Treplev sits listening",
+  "45_seagull_cupboard": "Shamrayev takes a stuffed seagull from the cupboard to show Trigorin; Arkadina, Polina Andreyevna and Masha sit at the card table",
+  "46_last_scene": "Arkadina starts at the card table, a hand to her face; Dr Dorn walks calmly to the right-hand door as Trigorin and Masha look round"
+ },
+ "focus": {
+  "01_stage_dusk": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.2,
+    0.8
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "02_masha_medvedenko": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_sorin_treplev": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_petals": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_nina_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_by_the_elm": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_polina_dorn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_audience": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_nina_on_rock": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.8
+   ],
+   [
+    0.72,
+    0.3
+   ]
+  ],
+  "10_curtain_falls": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_evening_group": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_nina_meets": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_nina_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_dorn_treplev": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_masha_dorn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_croquet_lawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_sorin_chair": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_horses_quarrel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_polina_plea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_seagull_feet": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.62,
+    0.9
+   ],
+   [
+    0.35,
+    0.6
+   ]
+  ],
+  "21_trigorin_notebook": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_trigorin_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_far_shore": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_arkadina_window": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.75,
+    0.7
+   ]
+  ],
+  "25_dining_masha_trigorin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_medallion": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27_money": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_sorin_faint": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_bandage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_mother_son_quarrel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_trigorin_arkadina": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_arkadina_kneels": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_departure": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_nina_kiss": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35_study_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_sorin_wheeled": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "38_footstool": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_arrival": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40_lotto": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_treplev_writing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "42_nina_enters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_nina_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_nina_faith": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "45_seagull_cupboard": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "46_last_scene": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ]
+ },
+ "fx": {
+  "35_study_night": "flicker",
+  "36_bed": "flicker",
+  "37_sorin_wheeled": "flicker",
+  "38_footstool": "flicker",
+  "39_arrival": "flicker",
+  "40_lotto": "flicker",
+  "41_treplev_writing": "flicker",
+  "42_nina_enters": "rain",
+  "43_nina_talk": "flicker",
+  "44_nina_faith": "flicker",
+  "45_seagull_cupboard": "flicker",
+  "46_last_scene": "flicker",
+  "07_polina_dorn": "flicker",
+  "14_dorn_treplev": "flicker"
+ },
+ "glossary": [
+  [
+   "verst",
+   "a Russian measure of distance, about 1.07 kilometres (two-thirds of a mile)."
+  ],
+  [
+   "ruble, kopeck",
+   "a ruble is a hundred kopecks; twenty-three rubles a month was a very poor salary."
+  ],
+  [
+   "pood",
+   "a weight of about 16 kilograms (36 pounds)."
+  ],
+  [
+   "townsman (meshchanin)",
+   "a member of the lower middle class of the towns; Treplev is ashamed of the word, and his mother throws it at him."
+  ],
+  [
+   "Actual State Councillor",
+   "a high civil rank, addressed as “Your Excellency”: Sorin served in the judicial department."
+  ],
+  [
+   "zemstvo",
+   "the elected district council of provincial Russia."
+  ],
+  [
+   "Duse",
+   "Eleonora Duse (1858-1924), the great Italian actress, whom Arkadina cannot bear to hear praised."
+  ],
+  [
+   "La dame aux camélias",
+   "Dumas the younger’s play, known to the English as “Camille”; one of Arkadina’s favourite parts."
+  ],
+  [
+   "Maupassant",
+   "said to lunch at the foot of the Eiffel Tower because it was the one place in Paris from which he could not see it."
+  ],
+  [
+   "Poprishchin",
+   "the clerk who goes mad in Gogol’s Diary of a Madman."
+  ],
+  [
+   "Slavyansky Bazaar",
+   "a well-known Moscow hotel and restaurant."
+  ],
+  [
+   "Konstantin Gavrilovich, Kostya, Konstantin Gavrilych",
+   "the full name with patronymic, the pet name, and the spoken short form the servants use."
+  ],
+  [
+   "lotto",
+   "a numbers game played at home in the evening: a caller draws numbers and players cover them on their cards."
+  ]
+ ],
+ "thumb_art": "09_nina_on_rock",
+ "thumb_position": "50% 50%",
+ "thumb_sub": "A PLAY IN FOUR ACTS<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#0a1030",
+  "#14204a"
+ ],
+ "summary": "A famous actress, her young playwright son, a celebrated writer and a girl who dreams of the stage meet at a lake in the country. Chekhov’s play of 1896, complete, every character in a voice of his own.",
+ "site_description": "One summer evening on the estate of the ailing Pyotr Sorin a household gathers to watch a play. Konstantin Treplev has written it for the girl he loves, Nina Zarechnaya, and he wants his mother, the famous actress Irina Arkadina, and her lover, the fashionable writer Boris Trigorin, to see something new. The play is stopped, the quarrel that follows sets everything moving: Nina is drawn to Trigorin and to the stage; Masha loves Treplev and will marry a schoolteacher she does not love; Arkadina holds Trigorin with all her charm; and over all of them lie a lake, a dead seagull and a long wait. Two years later the same people meet in the same house on a stormy night. The Seagull (1896) failed at its premiere at the Alexandrinsky Theatre in St Petersburg, and it was the Moscow Art Theatre’s staging of 1898 that made the play famous. This full-cast audiobook gives every character a voice of his own and the stage directions to a narrator, in a new English translation made for this edition.",
+ "tags": [
+  "Chekhov",
+  "Anton Chekhov",
+  "The Seagull",
+  "Chayka",
+  "play",
+  "drama",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "theatre",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Chekhov #TheSeagull #audiobook #classicliterature #russianliterature #play #publicdomain",
+ "episodes": [
+  {
+   "title": "The Play by the Lake and the Seagull",
+   "from_part": "I",
+   "to_part": "II",
+   "thumb_art": "09_nina_on_rock",
+   "blurb": "A summer evening on Sorin’s estate: a play on a home-made stage, a quarrel between a famous actress and her son, a young girl who dreams of the stage and a famous writer. A few days later, on the croquet lawn, a seagull is laid at a girl’s feet.",
+   "title_ru": "Спектакль у озера и чайка",
+   "blurb_ru": "Летний вечер в усадьбе Сорина: пьеса на наскоро сколоченной эстраде, ссора знаменитой актрисы с сыном, девушка, мечтающая о сцене, и знаменитый писатель. Через несколько дней на площадке для крокета к ногам девушки кладут чайку."
+  },
+  {
+   "title": "The Departure and Two Years Later",
+   "from_part": "III",
+   "to_part": "IV",
+   "thumb_art": "46_last_scene",
+   "blurb": "A day of leave-takings in the dining-room: a bandage, a quarrel, a plea on the knees and a farewell. Then, two years later, on a stormy night the same people gather in the same house to play lotto, and someone comes in from the garden.",
+   "title_ru": "Отъезд и два года спустя",
+   "blurb_ru": "День отъезда в столовой: повязка, ссора, мольба на коленях и прощание. Потом, два года спустя, в бурную ночь те же люди собираются в том же доме играть в лото, и кто-то входит из сада."
+  }
+ ],
+ "ru": {
+  "title": "Чайка",
+  "author": "Антон Чехов",
+  "names": {
+   "I": "Действие первое · Спектакль у озера",
+   "II": "Действие второе · Площадка для крокета",
+   "III": "Действие третье · Столовая",
+   "IV": "Действие четвёртое · Два года спустя"
+  },
+  "note": "Комедия в четырёх действиях, 1896. Издание для чтения с оригинальными иллюстрациями; имена перед репликами — говорящие, ремарки набраны курсивом.",
+  "source_note": "Текст из русской Викитеки (по Полному собранию сочинений А. П. Чехова, т. 13, М., 1978, через feb-web.ru), сверенный слово в слово с az.lib.ru; исправлены лишь несколько явных ошибок распознавания (знаки ударения, две латинские буквы, три html-сущности), каждая правка восстанавливает знак или слово, ничего не сокращено. Английский перевод сделан для этого издания, реплика за репликой и ремарка за ремаркой.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия действий (после слов «Действие первое» и т. д.) и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Летним вечером в усадьбе больного Петра Сорина собираются смотреть спектакль. Константин Треплев написал пьесу для любимой девушки, Нины Заречной, и хочет показать что-то новое матери, знаменитой актрисе Ирине Аркадиной, и её возлюбленному, модному писателю Борису Тригорину. Спектакль прерван, а ссора, которая следует за ним, приводит в движение всё: Нину тянет к Тригорину и к сцене; Маша любит Треплева и выйдет замуж за нелюбимого учителя; Аркадина всем своим обаянием удерживает Тригорина; а над всеми лежит озеро, убитая чайка и долгое ожидание. Два года спустя те же люди встречаются в том же доме в бурную ночь. «Чайка» (1896) провалилась на премьере в Александринском театре, а славу пьесе принесла постановка Московского Художественного театра в 1898 году. В этой аудиокниге по ролям у каждого героя свой голос, а ремарки читает рассказчик.",
+  "thumb_sub": "ПЬЕСА В ЧЕТЫРЁХ ДЕЙСТВИЯХ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Чехов #Чайка #аудиокнига #русскаяклассика #пьеса #общественноедостояние",
+  "tags": [
+   "Чехов",
+   "Антон Чехов",
+   "Чайка",
+   "пьеса",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "школьная программа",
+   "слушать пьесу"
+  ]
+ }
+}

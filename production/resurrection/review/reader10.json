@@ -1,0 +1,761 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.XVII",
+   "replace_groups_from_index": 11,
+   "replace_groups_to_index": 12,
+   "new_groups": [
+    {
+     "ru": [
+      12,
+      13
+     ],
+     "en": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "ru": [
+      14,
+      15
+     ],
+     "en": [
+      15
+     ]
+    }
+   ],
+   "why": "RU R14 'Она подошла к нему быстрыми шагами' is translated in E15 ('She stepped briskly close up to him and said'), not in E11-E14; E14 ends with the door opening to let Katusha in (end of R13)."
+  },
+  {
+   "chapter": "3.XIX",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2,
+      3
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4,
+      5
+     ],
+     "en": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      8,
+      9,
+      10
+     ],
+     "en": [
+      11
+     ]
+    }
+   ],
+   "why": "R2 is E2+E3 (machine left it with no English); E6 holds the 'fifthly' end of R3 plus the first sentence of R4, E7 holds R4's quote and the first sentence of R5, E8 the rest of R5; E9=R6, E10=R7, E11 holds R8+R9+R10 together."
+  },
+  {
+   "chapter": "3.XXV",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 20,
+   "new_groups": [
+    {
+     "ru": [
+      20,
+      21
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      19,
+      20
+     ]
+    }
+   ],
+   "why": "Off by one: E16 ends with 'I did not expect this' (=R21), E17 'Why should you live here and suffer' = R22, E18 'I have not suffered' = R23, E19-E20 ('We do not want anything... You have done so much for me') = R24."
+  },
+  {
+   "chapter": "3.XXVI",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 9,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3,
+      4
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      30
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      31
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      32
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "ru": [
+      34,
+      35
+     ],
+     "en": [
+      12,
+      13
+     ]
+    }
+   ],
+   "why": "Maude omits the whole fight / 'turn the other cheek' episode (R5-R29: third cell, the two fighting prisoners, the starosta, the sermon and the convicts' jeers). E6 is R30 (four sick, no separate cell), E7 is R31, E8 is R32, E9-E11 are R33, E12-E13 are R34 (+ separator R35)."
+  },
+  {
+   "chapter": "3.XXVII",
+   "replace_groups_from_index": 22,
+   "replace_groups_to_index": 24,
+   "new_groups": [
+    {
+     "ru": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "en": [
+      22
+     ]
+    }
+   ],
+   "why": "E22 is a single English paragraph that contains the mortuary description R24-R28 and also R29 (leaving without taking leave of the Englishman); R30 is only the separator line '----'."
+  },
+  {
+   "chapter": "3.XXVIII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 15,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1,
+      2
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      9,
+      10
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      13,
+      14
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      17,
+      18
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      30,
+      31
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      32
+     ],
+     "en": [
+      13,
+      14
+     ]
+    },
+    {
+     "ru": [
+      33,
+      34
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      35
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      36
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      37
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      38
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      39
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      40
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      41,
+      42,
+      43
+     ],
+     "en": [
+      22,
+      23
+     ]
+    },
+    {
+     "ru": [
+      44,
+      45,
+      46
+     ],
+     "en": [
+      24,
+      25
+     ]
+    }
+   ],
+   "why": "Machine alignment drifts through the whole gospel passage. Maude prints the Matthew verses as running paragraphs (E2 holds R3's end and verses 1-4 = R4-R7; E4 = R9-R10; E7 = R13+R14; E10 = R17+R18; E11 = the parable R19-R29); R30+R31 are E12, R32 is E13+E14, R33+R34 (the 'five laws' intro) are E15, the five commandments are E16-E20 one-to-one with R35-R39, R40 = E21, R41+R42 are E22 and the vineyard sentence of R42 plus R43 are E23, R44-R46 end in E24-E25 (R46 is the date line, not translated)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.XVI",
+   "ru_par": 12,
+   "en_par": 10,
+   "kind": "omission",
+   "ru": "Ранцева просияла своей улыбкой.",
+   "en": "",
+   "note": "Short sentence after the child's 'Хочу. И батю.' is not translated."
+  },
+  {
+   "chapter": "3.XVI",
+   "ru_par": 33,
+   "en_par": 33,
+   "kind": "mistranslation",
+   "ru": "красивыми бараньими глазами",
+   "en": "her beautiful hazel eyes",
+   "note": "'бараньими' (sheep-like, prominent, as Maude renders it elsewhere 'prominent eyes') became 'hazel'."
+  },
+  {
+   "chapter": "3.XVII",
+   "ru_par": 7,
+   "en_par": 6,
+   "kind": "omission",
+   "ru": "Как у Новодворова с Любочкой.",
+   "en": "",
+   "note": "Mary Pavlovna's concrete example is dropped."
+  },
+  {
+   "chapter": "3.XVII",
+   "ru_par": 7,
+   "en_par": 6,
+   "kind": "softened",
+   "ru": "в основе ее лежит непременно все-таки гадость",
+   "en": "at the bottom it is degrading",
+   "note": "'гадость' (filth, something nasty) softened to 'degrading'; also the sex-related point is made vaguer."
+  },
+  {
+   "chapter": "3.XVIII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "(nothing)",
+   "en": "the only political prisoner among criminal convicts",
+   "note": "English adds an explanatory clause not in the Russian (it comes from Petlin's note, 'отправлен один с уголовными')."
+  },
+  {
+   "chapter": "3.XVIII",
+   "ru_par": 9,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "— Нет, не останутся, коли мы будем жалеть их, — ... сказал Крыльцов",
+   "en": "No, there won't, if we show any pity to them there,” Nabatoff said",
+   "note": "The reply is Kryltzoff's (R9), but English attributes it to Nabatoff and merges it into his speech."
+  },
+  {
+   "chapter": "3.XVIII",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "мальчик лет десяти",
+   "en": "a boy about twelve",
+   "note": "Age changed (ten in the Russian)."
+  },
+  {
+   "chapter": "3.XIX",
+   "ru_par": 3,
+   "en_par": 4,
+   "kind": "addition",
+   "ru": "сожительства чужих жен с чужими мужчинами",
+   "en": "for sexual intercourse",
+   "note": "'for sexual intercourse' is an added gloss (the Russian says only 'cohabitation', but the sense is the same)."
+  },
+  {
+   "chapter": "3.XIX",
+   "ru_par": 5,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "убегая в тайгу",
+   "en": "escaping into the marshes",
+   "note": "'тайга' rendered as 'marshes' (also R12/E13 'начинается не в тайге' -> 'in the marshes')."
+  },
+  {
+   "chapter": "3.XIX",
+   "ru_par": 6,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "предвосхитивших новейшее учение Ницше",
+   "en": "who excelled Nietzsche's newest teaching",
+   "note": "'anticipated' became 'excelled', reversing the point of the remark."
+  },
+  {
+   "chapter": "3.XIX",
+   "ru_par": 12,
+   "en_par": 13,
+   "kind": "omission",
+   "ru": "не в тайге, а в министерствах, комитетах и департаментах",
+   "en": "did not commence in the marshes, but in the ministry",
+   "note": "'комитетах и департаментах' dropped."
+  },
+  {
+   "chapter": "3.XIX",
+   "ru_par": 12,
+   "en_par": 13,
+   "kind": "softened",
+   "ru": "как это на руку правительствам толкуют тупые ученые",
+   "en": "as science, going hand in hand with the government, explained it",
+   "note": "'тупые ученые' (stupid scholars) and 'на руку правительствам' are watered down."
+  },
+  {
+   "chapter": "3.XXI",
+   "ru_par": 26,
+   "en_par": 25,
+   "kind": "omission",
+   "ru": "Паром причалил к другому берегу.",
+   "en": "",
+   "note": "Sentence not translated (only implied in E24)."
+  },
+  {
+   "chapter": "3.XXII",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "особенно громко откашливаясь",
+   "en": "",
+   "note": "The General's loud coughing is dropped."
+  },
+  {
+   "chapter": "3.XXIV",
+   "ru_par": 8,
+   "en_par": 5,
+   "kind": "addition",
+   "ru": "(nothing)",
+   "en": "in spite of what he knew of his vices",
+   "note": "Added clause; the Russian says only that even this man was not unpleasant to him."
+  },
+  {
+   "chapter": "3.XXIV",
+   "ru_par": 33,
+   "en_par": 27,
+   "kind": "mistranslation",
+   "ru": "цепи, бритые головы, побои, разврат",
+   "en": "chains, shaved heads, fighting debauchery",
+   "note": "'побои' (beatings) became 'fighting'."
+  },
+  {
+   "chapter": "3.XXV",
+   "ru_par": 4,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "не поднимая глаз",
+   "en": "blinking her eyes",
+   "note": "Katusha enters 'not raising her eyes'; English says something different."
+  },
+  {
+   "chapter": "3.XXV",
+   "ru_par": 24,
+   "en_par": 19,
+   "kind": "omission",
+   "ru": "Нам, — она сказала: «Нам» — и взглянула на Нехлюдова",
+   "en": "“We do not want anything,” she said, and looked at him",
+   "note": "The stress on 'Нам' (she says 'we', meaning herself and Simonson, and glances at Nekhludoff) is lost."
+  },
+  {
+   "chapter": "3.XXVI",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "omission",
+   "ru": "в котором, к удивлению своему, они застали двух прямо на пол мочащихся арестантов",
+   "en": "the sickening, stinking corridor",
+   "note": "Detail of two prisoners urinating on the floor is cut."
+  },
+  {
+   "chapter": "3.XXVI",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "Христос жалел их и любил",
+   "en": "that Christ died for them",
+   "note": "'pitied and loved them' dropped."
+  },
+  {
+   "chapter": "3.XXVI",
+   "ru_par": 5,
+   "en_par": null,
+   "kind": "softened",
+   "ru": "В третьей камере слышались крики и возня ... (R5-R29)",
+   "en": "",
+   "note": "Whole episode omitted: the fight between two convicts, the starosta, the Englishman reading the Gospel, the convicts' mocking replies about 'turn the other cheek' (R21-R27), 'А спросите, пьют ли они?' - 'Так точно'. Looks like a cut of religious satire; E6 jumps straight to R30."
+  },
+  {
+   "chapter": "3.XXVII",
+   "ru_par": 15,
+   "en_par": 14,
+   "kind": "mistranslation",
+   "ru": "все богачество у людей отнял",
+   "en": "all the rights away from men",
+   "note": "'богатство' (wealth) rendered as 'rights'."
+  },
+  {
+   "chapter": "3.XXVIII",
+   "ru_par": 31,
+   "en_par": 12,
+   "kind": "addition",
+   "ru": "(nothing)",
+   "en": "because they were dear to Him",
+   "note": "English adds a reason absent in the Russian ('потому не способными ни наказывать, ни исправлять')."
+  },
+  {
+   "chapter": "3.XXVIII",
+   "ru_par": 46,
+   "en_par": null,
+   "kind": "omission",
+   "ru": "16 декабря 1899 года",
+   "en": "",
+   "note": "Author's date line, not printed by Maude."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.XXVII",
+   "old": "— Не is crazy",
+   "new": "— He is crazy",
+   "why": "The first letter of the English 'He' is typed as Cyrillic Н (the lib.ru copy has the same error, but the word is plainly English)."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.XVII",
+   "old": "incessant dirt that came",
+   "new": "incessant din that came",
+   "why": "RU 'гул уголовных'; 'dirt' is a scan error for 'din'."
+  },
+  {
+   "chapter": "3.XVIII",
+   "old": "got rid off",
+   "new": "got rid of",
+   "why": "typo"
+  },
+  {
+   "chapter": "3.XX",
+   "old": "jottings of the cart",
+   "new": "jolting of the cart",
+   "why": "non-sense word; RU 'толчки'; next sentence uses 'jolting'."
+  },
+  {
+   "chapter": "3.XXI",
+   "old": "close to the railway",
+   "new": "close to the railing",
+   "why": "On a ferry raft; RU 'у перил'."
+  },
+  {
+   "chapter": "3.XXII",
+   "old": "closely connected with me, said Nekhludoff",
+   "new": "closely connected with me,” said Nekhludoff",
+   "why": "closing quotation mark missing"
+  },
+  {
+   "chapter": "3.XXIII",
+   "old": "will from there he probably sent",
+   "new": "will from there be probably sent",
+   "why": "typo (he/be)"
+  },
+  {
+   "chapter": "3.XXVIII",
+   "old": "he could foreseen possibility of conquering",
+   "new": "he could foresee no possibility of conquering",
+   "why": "garbled; RU 'не виделось никакой возможности'."
+  }
+ ],
+ "coverage": "Read every group of all 13 chapters (3.XVI-3.XXVIII), RU against EN, in full, in three passes. Alignment checked by following the order of sentences in both texts; big rebuilds in 3.XIX, 3.XXVI, 3.XXVIII, small ones in 3.XVII, 3.XXV, 3.XXVII. Differences list is substantive only and is by close reading, not machine diff, so small clause-level omissions may remain unlisted (especially in the long chapters 3.XIX, 3.XXII, 3.XXVIII). cmp_lib_diffs.json candidates for my chapters were checked: all are lib.ru edition differences or lib.ru's own errors (e.g. 'парахи', 'рао'), none changes our text. Also scanned our RU for mixed Latin/Cyrillic words, doubled words and spacing; only 'Не is crazy' qualified. EN scanned for doubles and non-ASCII oddities. Matthew quotations in 3.XXVIII were compared by sense only, not word for word against the KJV/Synodal texts."
+}

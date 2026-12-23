@@ -1,0 +1,22 @@
+{
+"realign": [
+{"egid":1389,"ru_from":5710,"ru_to":5712,"why":"first English sentence (boots in mud, dazzled by lightning, deafened) renders the end of R5710"},
+{"egid":1458,"ru_from":5813,"ru_to":5816,"why":"opening clause (lost to the world for three months after the carouse) renders the end of R5813"}
+],
+"diff_fixes": [
+{"id":264,"action":"edit","kind":"mistranslated","note":"Russian: the drunk one was Mark (ночевал пьяный у вас); English 'when you were drinking' turns it onto Raisky; the name question and locking-in are also reordered"}
+],
+"differences_add": [
+{"egid":1332,"ru":[5387,5387],"kind":"mistranslated","ru_text":"дойдемте до вашего сада, а там по горе сойду","en_text":"Let us go as far as the wood together, and I will climb down the precipice","note":"garden became wood"},
+{"egid":1316,"ru":[5351,5351],"kind":"mistranslated","ru_text":"а отец к прокурору. Тот слыхал имя автора","en_text":"to the father, and he in his turn to the magistrate","note":"prosecutor rendered as magistrate; the Russian lad was flogged, English adds he was first unwilling to give Mark away"},
+{"egid":1457,"ru":[5812,5813],"kind":"added","ru_text":"понестись с ватагой приятелей верст за сорок","en_text":"In these festivals all class distinctions were lost.","note":"closing sentence about class distinctions is not in the Russian"},
+{"egid":1414,"ru":[5752,5752],"kind":"added","ru_text":"ласкаясь, как кошка, около бабушки","en_text":"She knew how to quiet her aunt's anxiety.","note":"translator's gloss added; 'like a cat' lost"}
+],
+"ru_fixes": [
+{"gid":5385,"old":"взязвши","new":"взявши"},
+{"gid":5385,"old":"благонадежным благонадежным","new":"благонадежным"},
+{"gid":5800,"old":"И им одними только","new":"И не одному только"}
+],
+"en_fixes": [],
+"summary": "Alignment of chunk 08 is very reliable: 2 minor range corrections (both just first-clause overlaps of E1389 and E1458 with the preceding paragraph), no shifts or wrong-range errors. The English is a heavy condensation (huge omitted stretches R4953-5285, R5524-5696, R5827-5943 correctly detected); first aligner's DIFFs are mostly right, one edited, four differences added, three Russian scan errors (R5385 twice, R5800)."
+}

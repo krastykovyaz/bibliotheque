@@ -1,0 +1,2613 @@
+{
+ "slug": "the-gambler",
+ "prefix": "The_Gambler",
+ "lang": "en",
+ "title": "The Gambler",
+ "subtitle": "From the Notes of a Young Man",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1866,
+ "title_original": "Игрок. Из записок молодого человека",
+ "publication_note": "written in October 1866 in twenty-six days, dictated to the stenographer Anna Snitkina (Dostoevsky’s future wife) to meet a publisher’s deadline; first printed in the Collected Works of F. M. Dostoevsky (Stellovsky, St Petersburg, 1866, vol. 3)",
+ "source_note": "Russian text from ru.wikisource.org (checked there against the Collected Works in ten volumes, Moscow, 1957), compared word for word with az.lib.ru; ten words in the last chapter that were scanned with a Latin p instead of a Cyrillic р were corrected, and the editors’ footnotes were left out. Dostoevsky’s chapters are numbered 1-17; their titles were made for this edition. The English translation was made for this edition, paragraph for paragraph; French, German and Latin phrases are kept as the author wrote them and explained in the glossary.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII"
+ ],
+ "names": {
+  "I": "The Return to Roulettenburg",
+  "II": "The First Stakes",
+  "III": "Blanche and the Englishman",
+  "IV": "The Way of the Germans",
+  "V": "Polina’s Whim",
+  "VI": "Jawohl!",
+  "VII": "The Frenchman’s Visit",
+  "VIII": "Mr. Astley Speaks",
+  "IX": "Babushka Arrives",
+  "X": "Babushka at the Roulette",
+  "XI": "Twelve Thousand Gulden",
+  "XII": "Babushka Loses",
+  "XIII": "Babushka Departs",
+  "XIV": "The Night at the Tables",
+  "XV": "Two Hundred Thousand Francs",
+  "XVI": "Paris",
+  "XVII": "Tomorrow, Tomorrow"
+ },
+ "art": {
+  "I": "01_hotel_arrival",
+  "II": "12_roulette_wheel_croupier",
+  "III": "18_blanche_carriage",
+  "IV": "23_german_farm",
+  "V": "24_park_lake_polina",
+  "VI": "31_bow_to_baroness",
+  "VII": "38_desgrieux_visit",
+  "VIII": "43_cafe_coffee",
+  "IX": "47_porch_babushka_chair",
+  "X": "58_chair_avenue_procession",
+  "XI": "67_babushka_beaming",
+  "XII": "78_red_lost",
+  "XIII": "99_babushka_summons",
+  "XIV": "101_desgrieux_letter",
+  "XV": "115_morning_money_thrown",
+  "XVI": "126_wedding",
+  "XVII": "132_astley_meets_alexei"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 8,
+   "art": "03_cavalcade",
+   "caption": "A cavalcade in the park",
+   "caption_ru": "Кавалькада в парке"
+  },
+  {
+   "part": "I",
+   "after": 14,
+   "art": "06_dinner_outburst",
+   "caption": "The dinner at the table d’hôte",
+   "caption_ru": "Обед за табльдотом"
+  },
+  {
+   "part": "I",
+   "after": 60,
+   "art": "09_schlangenberg_cliff",
+   "caption": "The Schlangenberg",
+   "caption_ru": "На Шлангенберге"
+  },
+  {
+   "part": "I",
+   "after": 69,
+   "art": "10_kursaal_exterior",
+   "caption": "The Kursaal",
+   "caption_ru": "Воксал"
+  },
+  {
+   "part": "II",
+   "after": 4,
+   "art": "14_first_stakes",
+   "caption": "The first stakes",
+   "caption_ru": "Первые ставки"
+  },
+  {
+   "part": "II",
+   "after": 5,
+   "art": "15_supper_polina",
+   "caption": "Polina at supper",
+   "caption_ru": "Полина за ужином"
+  },
+  {
+   "part": "III",
+   "after": 5,
+   "art": "19_astley_bench",
+   "caption": "Mr. Astley",
+   "caption_ru": "Мистер Астлей"
+  },
+  {
+   "part": "V",
+   "after": 71,
+   "art": "29_baroness_promenade",
+   "caption": "The baron and the baroness",
+   "caption_ru": "Барон и баронесса"
+  },
+  {
+   "part": "VI",
+   "after": 23,
+   "art": "33_general_suite",
+   "caption": "The General’s rooms",
+   "caption_ru": "Номер генерала"
+  },
+  {
+   "part": "VII",
+   "after": 33,
+   "art": "41_polina_note",
+   "caption": "Polina’s note",
+   "caption_ru": "Записка Полины"
+  },
+  {
+   "part": "IX",
+   "after": 21,
+   "art": "50_babushka_enters_suite",
+   "caption": "Babushka is carried in",
+   "caption_ru": "Бабушку вносят"
+  },
+  {
+   "part": "X",
+   "after": 1,
+   "art": "55_rooms_inspection",
+   "caption": "The new apartment",
+   "caption_ru": "Новое помещение"
+  },
+  {
+   "part": "X",
+   "after": 43,
+   "art": "60_babushka_hall_gaze",
+   "caption": "Babushka in the gaming hall",
+   "caption_ru": "Бабушка в игорной зале"
+  },
+  {
+   "part": "X",
+   "after": 69,
+   "art": "64_zero_comes_up",
+   "caption": "Zéro",
+   "caption_ru": "Зеро"
+  },
+  {
+   "part": "XI",
+   "after": 51,
+   "art": "74_conclave_study",
+   "caption": "The conclave",
+   "caption_ru": "Конклав"
+  },
+  {
+   "part": "XII",
+   "after": 39,
+   "art": "81_avenue_meeting_company",
+   "caption": "A meeting on the avenue",
+   "caption_ru": "Встреча на аллее"
+  },
+  {
+   "part": "XII",
+   "after": 97,
+   "art": "88_babushka_polina_talk",
+   "caption": "Babushka and Polina",
+   "caption_ru": "Бабушка и Полина"
+  },
+  {
+   "part": "XIII",
+   "after": 6,
+   "art": "93_poles_babushka",
+   "caption": "The little Poles",
+   "caption_ru": "Полячки"
+  },
+  {
+   "part": "XIII",
+   "after": 43,
+   "art": "100_station_babushka",
+   "caption": "The station",
+   "caption_ru": "На вокзале"
+  },
+  {
+   "part": "XIV",
+   "after": 32,
+   "art": "106_gold_rolls",
+   "caption": "The rolls of gold",
+   "caption_ru": "Свёртки с золотом"
+  },
+  {
+   "part": "XV",
+   "after": 1,
+   "art": "111_polina_on_sofa",
+   "caption": "Polina on the sofa",
+   "caption_ru": "Полина на диване"
+  },
+  {
+   "part": "XV",
+   "after": 70,
+   "art": "119_blanche_in_bed",
+   "caption": "Mademoiselle Blanche",
+   "caption_ru": "Mademoiselle Blanche"
+  },
+  {
+   "part": "XVI",
+   "after": 23,
+   "art": "125_walking_general_paris",
+   "caption": "Walking the General",
+   "caption_ru": "Прогулка с генералом"
+  },
+  {
+   "part": "XVII",
+   "after": 1,
+   "art": "129_baden_valet",
+   "caption": "The valet in Baden",
+   "caption_ru": "Лакей в Бадене"
+  },
+  {
+   "part": "XVII",
+   "after": 40,
+   "art": "135_astley_reveals",
+   "caption": "“She sent me”",
+   "caption_ru": "«Она поручила мне»"
+  },
+  {
+   "part": "XVII",
+   "after": 48,
+   "art": "137_homburg_last_night",
+   "caption": "Tomorrow, tomorrow",
+   "caption_ru": "Завтра, завтра"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_hotel_arrival"
+  },
+  {
+   "id": 3,
+   "art": "02_general_study"
+  },
+  {
+   "id": 14,
+   "art": "03_cavalcade"
+  },
+  {
+   "id": 17,
+   "art": "04_railway_astley"
+  },
+  {
+   "id": 20,
+   "art": "06_dinner_outburst"
+  },
+  {
+   "id": 29,
+   "art": "07_abbe_cardinal"
+  },
+  {
+   "id": 42,
+   "art": "08_park_walk_polina"
+  },
+  {
+   "id": 84,
+   "art": "09_schlangenberg_cliff"
+  },
+  {
+   "id": 93,
+   "art": "10_kursaal_exterior"
+  },
+  {
+   "id": 95,
+   "art": "11_hall_first_look"
+  },
+  {
+   "id": 96,
+   "art": "12_roulette_wheel_croupier"
+  },
+  {
+   "id": 99,
+   "art": "14_first_stakes"
+  },
+  {
+   "id": 100,
+   "art": "15_supper_polina"
+  },
+  {
+   "id": 115,
+   "art": "16_hotel_terrace"
+  },
+  {
+   "id": 117,
+   "art": "17_telegram_talk"
+  },
+  {
+   "id": 118,
+   "art": "18_blanche_carriage"
+  },
+  {
+   "id": 120,
+   "art": "19_astley_bench"
+  },
+  {
+   "id": 130,
+   "art": "20_kursaal_loss"
+  },
+  {
+   "id": 131,
+   "art": "21_dinner_telegram"
+  },
+  {
+   "id": 137,
+   "art": "22_german_debate"
+  },
+  {
+   "id": 155,
+   "art": "23_german_farm"
+  },
+  {
+   "id": 160,
+   "art": "24_park_lake_polina"
+  },
+  {
+   "id": 179,
+   "art": "25_polina_close_talk"
+  },
+  {
+   "id": 199,
+   "art": "26_slave_bench"
+  },
+  {
+   "id": 215,
+   "art": "27_polina_angry"
+  },
+  {
+   "id": 225,
+   "art": "25_polina_close_talk"
+  },
+  {
+   "id": 236,
+   "art": "26_slave_bench"
+  },
+  {
+   "id": 246,
+   "art": "28_polina_points_baroness"
+  },
+  {
+   "id": 253,
+   "art": "29_baroness_promenade"
+  },
+  {
+   "id": 266,
+   "art": "30_alexei_alone_thinking"
+  },
+  {
+   "id": 269,
+   "art": "31_bow_to_baroness"
+  },
+  {
+   "id": 282,
+   "art": "32_jawohl"
+  },
+  {
+   "id": 293,
+   "art": "33_general_suite"
+  },
+  {
+   "id": 307,
+   "art": "34_general_scolds"
+  },
+  {
+   "id": 313,
+   "art": "33_general_suite"
+  },
+  {
+   "id": 322,
+   "art": "35_general_pleads"
+  },
+  {
+   "id": 331,
+   "art": "37_alexei_room_morning"
+  },
+  {
+   "id": 333,
+   "art": "38_desgrieux_visit"
+  },
+  {
+   "id": 344,
+   "art": "39_desgrieux_lolling"
+  },
+  {
+   "id": 349,
+   "art": "38_desgrieux_visit"
+  },
+  {
+   "id": 364,
+   "art": "40_desgrieux_threat"
+  },
+  {
+   "id": 378,
+   "art": "41_polina_note"
+  },
+  {
+   "id": 396,
+   "art": "43_cafe_coffee"
+  },
+  {
+   "id": 412,
+   "art": "44_astley_eyes"
+  },
+  {
+   "id": 428,
+   "art": "45_blanche_story"
+  },
+  {
+   "id": 432,
+   "art": "43_cafe_coffee"
+  },
+  {
+   "id": 436,
+   "art": "44_astley_eyes"
+  },
+  {
+   "id": 465,
+   "art": "47_porch_babushka_chair"
+  },
+  {
+   "id": 489,
+   "art": "49_staircase_procession"
+  },
+  {
+   "id": 494,
+   "art": "50_babushka_enters_suite"
+  },
+  {
+   "id": 519,
+   "art": "51_blanche_curtsy"
+  },
+  {
+   "id": 538,
+   "art": "52_babushka_questions"
+  },
+  {
+   "id": 587,
+   "art": "54_babushka_polina"
+  },
+  {
+   "id": 607,
+   "art": "55_rooms_inspection"
+  },
+  {
+   "id": 629,
+   "art": "56_babushka_scolds_general"
+  },
+  {
+   "id": 647,
+   "art": "57_babushka_wants_roulette"
+  },
+  {
+   "id": 669,
+   "art": "58_chair_avenue_procession"
+  },
+  {
+   "id": 671,
+   "art": "60_babushka_hall_gaze"
+  },
+  {
+   "id": 673,
+   "art": "61_babushka_examines_players"
+  },
+  {
+   "id": 696,
+   "art": "63_potapych_stakes"
+  },
+  {
+   "id": 709,
+   "art": "64_zero_comes_up"
+  },
+  {
+   "id": 723,
+   "art": "65_babushka_wins_big"
+  },
+  {
+   "id": 746,
+   "art": "66_settled_with_attention"
+  },
+  {
+   "id": 759,
+   "art": "67_babushka_beaming"
+  },
+  {
+   "id": 772,
+   "art": "68_porters_tipped"
+  },
+  {
+   "id": 822,
+   "art": "71_alexei_staircase_thoughts"
+  },
+  {
+   "id": 836,
+   "art": "74_conclave_study"
+  },
+  {
+   "id": 869,
+   "art": "75_blanche_pleads"
+  },
+  {
+   "id": 891,
+   "art": "77_cleared_for_babushka"
+  },
+  {
+   "id": 909,
+   "art": "78_red_lost"
+  },
+  {
+   "id": 957,
+   "art": "81_avenue_meeting_company"
+  },
+  {
+   "id": 983,
+   "art": "82_bank_office"
+  },
+  {
+   "id": 1008,
+   "art": "84_desgrieux_darts_up"
+  },
+  {
+   "id": 1027,
+   "art": "85_babushka_scolds_desgrieux"
+  },
+  {
+   "id": 1050,
+   "art": "87_family_at_babushka"
+  },
+  {
+   "id": 1066,
+   "art": "88_babushka_polina_talk"
+  },
+  {
+   "id": 1099,
+   "art": "89_alexei_lying_room"
+  },
+  {
+   "id": 1121,
+   "art": "90_potapych_report"
+  },
+  {
+   "id": 1127,
+   "art": "91_alexei_writes"
+  },
+  {
+   "id": 1131,
+   "art": "92_babushka_loses_all"
+  },
+  {
+   "id": 1133,
+   "art": "93_poles_babushka"
+  },
+  {
+   "id": 1135,
+   "art": "94_general_blanche_prince"
+  },
+  {
+   "id": 1140,
+   "art": "95_astley_morning_search"
+  },
+  {
+   "id": 1150,
+   "art": "96_polina_park_children"
+  },
+  {
+   "id": 1158,
+   "art": "98_general_study_madness"
+  },
+  {
+   "id": 1182,
+   "art": "99_babushka_summons"
+  },
+  {
+   "id": 1188,
+   "art": "100_station_babushka"
+  },
+  {
+   "id": 1196,
+   "art": "101_desgrieux_letter"
+  },
+  {
+   "id": 1207,
+   "art": "102_polina_asks_money"
+  },
+  {
+   "id": 1236,
+   "art": "105_kursaal_night"
+  },
+  {
+   "id": 1243,
+   "art": "106_gold_rolls"
+  },
+  {
+   "id": 1261,
+   "art": "108_trente_et_quarante"
+  },
+  {
+   "id": 1270,
+   "art": "110_dark_avenue_run"
+  },
+  {
+   "id": 1272,
+   "art": "111_polina_on_sofa"
+  },
+  {
+   "id": 1294,
+   "art": "113_polina_hysterics"
+  },
+  {
+   "id": 1311,
+   "art": "114_going_away"
+  },
+  {
+   "id": 1324,
+   "art": "115_morning_money_thrown"
+  },
+  {
+   "id": 1338,
+   "art": "116_hotel_rumour"
+  },
+  {
+   "id": 1341,
+   "art": "117_astley_study"
+  },
+  {
+   "id": 1376,
+   "art": "119_blanche_in_bed"
+  },
+  {
+   "id": 1399,
+   "art": "120_train_family_carriage"
+  },
+  {
+   "id": 1406,
+   "art": "121_paris_apartment"
+  },
+  {
+   "id": 1411,
+   "art": "122_paris_party"
+  },
+  {
+   "id": 1421,
+   "art": "123_blanche_bored"
+  },
+  {
+   "id": 1444,
+   "art": "124_general_arrives_paris"
+  },
+  {
+   "id": 1449,
+   "art": "125_walking_general_paris"
+  },
+  {
+   "id": 1473,
+   "art": "126_wedding"
+  },
+  {
+   "id": 1481,
+   "art": "127_blanche_farewell"
+  },
+  {
+   "id": 1490,
+   "art": "128_homburg_street"
+  },
+  {
+   "id": 1491,
+   "art": "129_baden_valet"
+  },
+  {
+   "id": 1496,
+   "art": "130_baden_roulette_night"
+  },
+  {
+   "id": 1498,
+   "art": "131_homburg_small_stakes"
+  },
+  {
+   "id": 1499,
+   "art": "132_astley_meets_alexei"
+  },
+  {
+   "id": 1517,
+   "art": "133_you_have_turned_wooden"
+  },
+  {
+   "id": 1537,
+   "art": "134_polina_in_switzerland"
+  },
+  {
+   "id": 1544,
+   "art": "135_astley_reveals"
+  },
+  {
+   "id": 1556,
+   "art": "137_homburg_last_night"
+  }
+ ],
+ "art_alt": {
+  "01_hotel_arrival": "Alexei Ivanovich arrives with his valise at the grand hotel of the German spa Roulettenburg on a late afternoon: broad hotel front with columns and lit windows, a fountain, a carriage, a porter, the General's party glimpsed on the steps (th",
+  "02_general_study": "In the General's hotel study the stout General at a bureau counts out thalers and a little account-book for Alexei, who stands with the two children Misha and Nadya at his side",
+  "03_cavalcade": "A cavalcade on a park road: Mademoiselle Blanche in an open carriage with her mother Madame Cominges, Polina on a horse, Des Grieux and the General riding beside them",
+  "04_railway_astley": "Inside a railway carriage in Prussia: tall mute Mr. Astley sitting opposite Alexei, who tries to talk",
+  "06_dinner_outburst": "At dinner Alexei has risen and speaks insolently",
+  "07_abbe_cardinal": "The anecdote of the little abbé: a French railway-carriage salon scene, a small fussy abbé in black with a lamp, a cardinal's red hat visible through a door, Alexei (as a young man) facing him with arms folded",
+  "08_park_walk_polina": "Alexei and Polina walking together in the spa park on a sunny afternoon, a path with chestnuts and benches",
+  "09_schlangenberg_cliff": "The Schlangenberg lookout: Polina and Alexei beside a railing on a rocky height over a valley with a village",
+  "10_kursaal_exterior": "The Kursaal at evening: white classical gaming house with columns and gas lamps lit, a flight of steps, elegant crowds going in, a coach at the door",
+  "11_hall_first_look": "Alexei enters the gaming hall: big salon, chandeliers, crowds around the tables, he stands at the edge watching with a gold coin in his hand",
+  "12_roulette_wheel_croupier": "A close picture of the roulette table: the wheel with the ball, the croupier with his rake, the green cloth with stakes, gold coins, hands of the players",
+  "14_first_stakes": "Alexei stakes his first coins: a hand with gold on the cloth, the croupier calling, Alexei tense behind an older seated gambler, a pile of notes",
+  "15_supper_polina": "In the hotel dining room after supper: Polina and Alexei at a small table apart, candles, she is cool and demanding, he is flushed",
+  "16_hotel_terrace": "Evening on the hotel terrace under lamps: the General's party sits at tables, Polina turned away from Alexei, who stands apart with the children",
+  "17_telegram_talk": "At a table in the salon the General, Des Grieux and Blanche's mother talk eagerly over a telegram paper (about Babushka's health)",
+  "18_blanche_carriage": "Mademoiselle Blanche in a magnificent open carriage with her mother and the little prince, passing in front of the hotel, Blanche in crimson with a feathered hat and a parasol",
+  "19_astley_bench": "Mr. Astley and Alexei on a park bench in the evening",
+  "20_kursaal_loss": "Alexei at the roulette table after losing: his pockets turned out, a croupier sweeping gold with the rake, he stares blankly",
+  "21_dinner_telegram": "Dinner at the table d'hote the next day: the General fussily noticing Alexei, Blanche laughing, Des Grieux smug, Polina silent",
+  "22_german_debate": "Alexei standing and speaking at table to the Frenchman Des Grieux and the General about Germans and Russians",
+  "23_german_farm": "Alexei's story of the German Herr Vater: a neat German farmstead, an industrious grey-haired father in a nightcap and breeches and a boy working",
+  "24_park_lake_polina": "Polina and Alexei at the edge of a small park lake with swans, evening light",
+  "25_polina_close_talk": "Close two-figure scene on a path: Polina cold and straight, Alexei speaking passionately to her, golden evening light, chestnut trunks behind",
+  "26_slave_bench": "On a bench in front of the children's playing place: Polina sitting stiffly, Alexei kneeling-forward with his hat in hand, intense",
+  "27_polina_angry": "Polina angry, standing, her fingers clenched, Alexei before her with his hands open",
+  "28_polina_points_baroness": "Polina points with her parasol toward a stout baroness walking in the park",
+  "29_baroness_promenade": "Baroness Wurmerhelm and Baron Wurmerhelm walking along a park avenue (the baroness with a huge silk dress, the baron stout and red with a stick), other promenaders",
+  "30_alexei_alone_thinking": "Alexei alone at his window in the hotel room late at night, the lamp lit, writing, a pale face, rain on the glass",
+  "31_bow_to_baroness": "In the avenue Alexei in the middle of the path takes off his hat and bows low with a smile to the baron and baroness who stand astonished",
+  "32_jawohl": "Alexei shouting 'Jawohl' with both hands open at the baron who brandishes his stick",
+  "33_general_suite": "The General's hotel suite: a big salon with sofa, the General standing furious, Des Grieux at the window, Alexei at the door",
+  "34_general_scolds": "The General, red-faced, lectures Alexei, who stands calm",
+  "35_general_pleads": "The General seizes Alexei's hands pleading",
+  "37_alexei_room_morning": "Alexei's small fourth-floor hotel room in the morning: bed unmade, a washstand, trunk and papers, Alexei dressing with the window open",
+  "38_desgrieux_visit": "Des Grieux comes into Alexei's room, hat in hand, ironic polite",
+  "39_desgrieux_lolling": "Des Grieux lolling back in the armchair, head tilted, listening condescendingly",
+  "40_desgrieux_threat": "Des Grieux, standing, threatens with a stern haughty face and pointing finger",
+  "41_polina_note": "Alexei reading Polina's note in the hotel room, lips white",
+  "43_cafe_coffee": "In a café at a small table Astley and Alexei with coffee and cigarette, Astley listening motionless",
+  "44_astley_eyes": "Close shot: Alexei staring hard at Astley, who sits impassive",
+  "45_blanche_story": "A memory drawn: Mademoiselle Blanche two years ago with a little Italian prince in a carriage in front of the hotel, a historical-looking crest on the carriage door",
+  "47_porch_babushka_chair": "Babushka (Antonida Vasilyevna) arrives: carried up the broad hotel porch steps in her wheeled chair by four porters, with Potapych and Marfa following, trunks and bags, a crowd of astonished guests",
+  "49_staircase_procession": "The procession up the wide hotel staircase: Alexei in front, Babushka carried in her chair, Potapych and Marfa behind, servants peeping over the balustrade",
+  "50_babushka_enters_suite": "Babushka is carried into the General's salon: the General, Des Grieux, Blanche and her mother frozen in shock, Polina with a faint smile, Alexei at the door",
+  "51_blanche_curtsy": "Blanche curtsies sweetly before Babushka, the General fluttering",
+  "52_babushka_questions": "Babushka at the centre of the room asking questions loudly",
+  "54_babushka_polina": "Babushka takes Polina's hand and approves of her",
+  "55_rooms_inspection": "Babushka carried through a magnificent hotel apartment (four rooms, a painting of a classical subject, a bath)",
+  "56_babushka_scolds_general": "Babushka scolding the General in her chair, her stick waving, 'milksop'",
+  "57_babushka_wants_roulette": "Babushka in her chair in her new apartment demanding to be taken to the roulette at once",
+  "58_chair_avenue_procession": "Babushka in her chair is carried along the chestnut avenue to the Kursaal: porters, Potapych and Marfa at her sides, the General, Des Grieux and Blanche following in confusion",
+  "60_babushka_hall_gaze": "Babushka in her chair in the gaming hall, glaring around with wild curiosity at the tables and the crowds",
+  "61_babushka_examines_players": "Babushka examining the players at the table, asking sharp questions",
+  "63_potapych_stakes": "Potapych staking a friedrich d'or with a trembling hand at Babushka's order",
+  "64_zero_comes_up": "The ball in the zero pocket: the croupier calls, Babushka's face triumphant, Alexei amazed, the coins being pushed to her",
+  "65_babushka_wins_big": "Babushka at the table winning enormous piles of gold on zero again and again",
+  "66_settled_with_attention": "The bank settles with Babushka specially: a bank official hands her notes and rouleaux",
+  "67_babushka_beaming": "Babushka's chair rolls away from the table",
+  "68_porters_tipped": "Babushka tips the porters with gold",
+  "71_alexei_staircase_thoughts": "Alexei alone on the grand staircase going up, thinking, the hotel quiet",
+  "74_conclave_study": "The conclave in the General's study: the General, Des Grieux, Blanche and her mother crowded together talking at Alexei, who stands at the door",
+  "75_blanche_pleads": "Blanche seizes both of Alexei's hands with a bewitching smile",
+  "77_cleared_for_babushka": "At the Kursaal a place is cleared for Babushka at the roulette table",
+  "78_red_lost": "Babushka stakes on red and loses",
+  "81_avenue_meeting_company": "On the avenue the carried Babushka meets the General, Des Grieux, Blanche, her mother and the prince",
+  "82_bank_office": "A banker's office with a counter and a bored clerk",
+  "84_desgrieux_darts_up": "Des Grieux darts up to Babushka's chair with honeyed words and a bow",
+  "85_babushka_scolds_desgrieux": "Babushka scolding Des Grieux with her stick raised",
+  "87_family_at_babushka": "Babushka's hotel salon: the General on his knees almost, Des Grieux, Blanche, her mother and Polina, Babushka in the middle shouting",
+  "88_babushka_polina_talk": "Babushka and Polina alone: Babushka in her chair pointing a finger, Polina standing straight with her hands clasped",
+  "89_alexei_lying_room": "Alexei lying on his bed in his room staring at the ceiling, night, a candle",
+  "90_potapych_report": "Late at night Potapych reports to Alexei in the corridor outside Babushka's door: the old man, in his coat, hands raised, talking",
+  "91_alexei_writes": "Alexei at his table writing in a notebook by candlelight, a month later: stacks of papers, a pen, a clock, exhausted face",
+  "92_babushka_loses_all": "Babushka at the Kursaal gambling all day: she sits grey and furious, Potapych standing guard, little Poles pressing around her",
+  "93_poles_babushka": "Little Polish gamblers in shabby coats crowd round Babushka's chair at the table and steal a coin from the cloth",
+  "94_general_blanche_prince": "On the Kursaal steps the General runs after Blanche, who walks away on the little prince's arm",
+  "95_astley_morning_search": "Alexei searches for Astley: through the park to the English hotel",
+  "96_polina_park_children": "Polina walks with the children and the nanny in the park, thoughtful, Alexei watching from a bench far away",
+  "98_general_study_madness": "The General in his study dressed to go out, hat and stick on the sofa, waving his arms, tearful and mad",
+  "99_babushka_summons": "Babushka in her room tidy and grave, bags packed, saying farewell",
+  "100_station_babushka": "At the railway station: Alexei seats Babushka in a family carriage",
+  "101_desgrieux_letter": "Polina holds out Des Grieux's letter to Alexei, face white",
+  "102_polina_asks_money": "Polina and Alexei in his room: she sits at the table, he stands before her, desperate",
+  "105_kursaal_night": "Alexei hurrying along the dark avenue to the Kursaal at night, its lit windows glowing",
+  "106_gold_rolls": "At the table: three rolls of fifty friedrichs d'or and ten gold coins counted out to Alexei",
+  "108_trente_et_quarante": "The trente et quarante table: aristocrats in evening dress, cards laid in rows, a bank in the middle",
+  "110_dark_avenue_run": "Alexei running through the dark avenue with a bag of money, black trees, one lamp far off",
+  "111_polina_on_sofa": "Polina sitting on Alexei's sofa in a candlelit room as he bursts in and throws a heap of banknotes and gold on the floor",
+  "113_polina_hysterics": "Polina in hysterics, laughing and weeping, Alexei holding her",
+  "114_going_away": "Polina and Alexei embracing, planning to go away",
+  "115_morning_money_thrown": "Morning: Polina hurls the fifty thousand francs at Alexei and runs out",
+  "116_hotel_rumour": "The hotel hall in the morning: the porter, the head waiter and maids whispering about the story, Alexei passing with his head down",
+  "117_astley_study": "Mr. Astley's room at the English hotel: he sits tall and tense with a letter and a trunk",
+  "119_blanche_in_bed": "Blanche lolling under a pink satin quilt in her room, stretching out a little foot to Alexei, who is putting her stocking on",
+  "120_train_family_carriage": "A railway family carriage: Alexei, Blanche and her mother sitting together, Blanche laughing, Alexei stiff",
+  "121_paris_apartment": "Blanche's new Paris apartment: opulent salon, sofa, carpets, Blanche arranging flowers, Alexei lying bored on the couch",
+  "122_paris_party": "A Paris party given by Blanche: guests in fashionable tailcoats and gowns, champagne",
+  "123_blanche_bored": "Alexei pushing Blanche away saying 'I'm bored'",
+  "124_general_arrives_paris": "The General arrives at the Paris apartment in a cab, with an enormous bouquet, wet-eyed",
+  "125_walking_general_paris": "Alexei walks the General on a Paris boulevard as a lackey walks a lapdog",
+  "126_wedding": "The quiet family wedding in a Paris town hall: Blanche in white, the General in a frock coat with all his medals, Madame Cominges and Albert as witnesses",
+  "127_blanche_farewell": "Blanche tearfully saying goodbye to Alexei on the station platform, handkerchief to her eyes",
+  "128_homburg_street": "Alexei, years later, thin and shabby, walking in a Homburg street at dusk with the lights of the Kursaal ahead",
+  "129_baden_valet": "Alexei as a valet in Baden, carrying the councillor Hintze's coat and bags down a hotel staircase, a young frivolous gentleman ahead",
+  "130_baden_roulette_night": "In Baden Alexei at the roulette table with seventy gulden, his heart pounding, the croupier calling",
+  "131_homburg_small_stakes": "Alexei playing the smallest stakes in the Homburg Kursaal, thin and shabby, with a few silver coins",
+  "132_astley_meets_alexei": "Mr. Astley meets Alexei in the Homburg park under the trees: tall Astley in a black frock coat, Alexei shabby",
+  "133_you_have_turned_wooden": "Astley and Alexei on a bench",
+  "134_polina_in_switzerland": "A memory/vision: Polina by a Swiss lake with mountains, in a plain dress, thoughtful, a letter in her hand",
+  "135_astley_reveals": "Astley, trembling with emotion and flashing eyes, tells Alexei that Polina sent him",
+  "137_homburg_last_night": "Alexei alone hurrying to the Kursaal at night, the lights ahead, the ten louis in his pocket"
+ },
+ "focus": {
+  "01_hotel_arrival": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_general_study": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_cavalcade": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_railway_astley": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_dinner_outburst": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_abbe_cardinal": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_park_walk_polina": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_schlangenberg_cliff": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_kursaal_exterior": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_hall_first_look": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_roulette_wheel_croupier": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_first_stakes": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_supper_polina": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_hotel_terrace": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_telegram_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_blanche_carriage": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_astley_bench": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_kursaal_loss": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21_dinner_telegram": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_german_debate": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_german_farm": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_park_lake_polina": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_polina_close_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_slave_bench": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27_polina_angry": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_polina_points_baroness": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_baroness_promenade": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_alexei_alone_thinking": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_bow_to_baroness": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_jawohl": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_general_suite": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_general_scolds": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35_general_pleads": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_alexei_room_morning": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "38_desgrieux_visit": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_desgrieux_lolling": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40_desgrieux_threat": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_polina_note": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_cafe_coffee": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_astley_eyes": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "45_blanche_story": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_porch_babushka_chair": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "49_staircase_procession": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "50_babushka_enters_suite": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "51_blanche_curtsy": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "52_babushka_questions": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "54_babushka_polina": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "55_rooms_inspection": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "56_babushka_scolds_general": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "57_babushka_wants_roulette": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "58_chair_avenue_procession": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "60_babushka_hall_gaze": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "61_babushka_examines_players": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "63_potapych_stakes": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "64_zero_comes_up": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "65_babushka_wins_big": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "66_settled_with_attention": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "67_babushka_beaming": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "68_porters_tipped": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "71_alexei_staircase_thoughts": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "74_conclave_study": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "75_blanche_pleads": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "77_cleared_for_babushka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "78_red_lost": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "81_avenue_meeting_company": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "82_bank_office": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "84_desgrieux_darts_up": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "85_babushka_scolds_desgrieux": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "87_family_at_babushka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "88_babushka_polina_talk": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "89_alexei_lying_room": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "90_potapych_report": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "91_alexei_writes": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "92_babushka_loses_all": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "93_poles_babushka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "94_general_blanche_prince": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "95_astley_morning_search": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "96_polina_park_children": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "98_general_study_madness": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "99_babushka_summons": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "100_station_babushka": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "101_desgrieux_letter": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "102_polina_asks_money": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "105_kursaal_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "106_gold_rolls": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "108_trente_et_quarante": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "110_dark_avenue_run": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "111_polina_on_sofa": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "113_polina_hysterics": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "114_going_away": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "115_morning_money_thrown": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "116_hotel_rumour": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "117_astley_study": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "119_blanche_in_bed": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "120_train_family_carriage": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "121_paris_apartment": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "122_paris_party": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "123_blanche_bored": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "124_general_arrives_paris": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "125_walking_general_paris": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "126_wedding": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "127_blanche_farewell": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "128_homburg_street": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "129_baden_valet": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "130_baden_roulette_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "131_homburg_small_stakes": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "132_astley_meets_alexei": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "133_you_have_turned_wooden": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "134_polina_in_switzerland": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "135_astley_reveals": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "137_homburg_last_night": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "30_alexei_alone_thinking": "rain",
+  "89_alexei_lying_room": "flicker",
+  "91_alexei_writes": "flicker",
+  "101_desgrieux_letter": "flicker",
+  "102_polina_asks_money": "flicker",
+  "111_polina_on_sofa": "flicker",
+  "113_polina_hysterics": "flicker",
+  "114_going_away": "flicker",
+  "15_supper_polina": "flicker",
+  "06_dinner_outburst": "flicker",
+  "21_dinner_telegram": "flicker",
+  "10_kursaal_exterior": "flicker",
+  "105_kursaal_night": "flicker",
+  "110_dark_avenue_run": "flicker",
+  "137_homburg_last_night": "flicker",
+  "130_baden_roulette_night": "flicker",
+  "129_baden_valet": "flicker",
+  "50_babushka_enters_suite": "flicker",
+  "88_babushka_polina_talk": "flicker"
+ },
+ "glossary": [
+  [
+   "Roulettenburg",
+   "the invented German spa town of the novel, drawn from the gambling resorts of Wiesbaden, Baden-Baden and Bad Homburg, where the author himself gambled in the 1860s."
+  ],
+  [
+   "Kursaal (воксал)",
+   "the spa’s assembly building with the gaming rooms. The Russian calls it «воксал», from the English Vauxhall."
+  ],
+  [
+   "zéro",
+   "the green single zero pocket of the wheel. A stake on a number pays thirty-five to one; when the ball falls on zero the bank takes everything staked on the other chances."
+  ],
+  [
+   "rouge / noir",
+   "red and black: an even-money stake on the colour. Les chances simples also include pair / impair (even / odd) and manque / passe (1-18 / 19-36)."
+  ],
+  [
+   "manque, passe",
+   "the low numbers 1-18 and the high numbers 19-36, an even-money stake; Alexei has a superstition for passe."
+  ],
+  [
+   "trente et quarante",
+   "a card game played at its own table, with a larger stake and a more aristocratic crowd than the roulette; red and black again."
+  ],
+  [
+   "croupier",
+   "the table-dealer who spins the wheel, calls the numbers and rakes in or pays out the stakes (‘Faites le jeu, messieurs’, ‘Rien ne va plus’, ‘Les trois derniers coups’)."
+  ],
+  [
+   "faites le jeu / rien ne va plus",
+   "French calls of the croupier: ‘place your stakes’ and ‘no more bets’."
+  ],
+  [
+   "gulden, florin",
+   "the South German currency of the spa; a gulden or florin was worth roughly two francs. The Russian text says both «гульден» and «флорин»."
+  ],
+  [
+   "thaler, friedrich d’or, louis d’or",
+   "coins used at the tables: a silver thaler, the Prussian gold friedrich d’or (five thalers, about twelve gulden) and the French gold louis d’or (20 francs)."
+  ],
+  [
+   "table d’hôte",
+   "the hotel’s common dinner table with a fixed meal, where Alexei insults the Frenchman."
+  ],
+  [
+   "outchitel (учитель)",
+   "‘tutor’: what Alexei is in the General’s household; Mademoiselle Blanche and Des Grieux call him «mon outchitel» with a Parisian accent."
+  ],
+  [
+   "Babushka",
+   "the Russian word for ‘grandmother’. The General’s rich old aunt, Antonida Vasilyevna Tarasevicheva, is called so by all, and her arrival in Roulettenburg changes the story."
+  ],
+  [
+   "Schlangenberg",
+   "a hill with a lookout near the spa. The name means ‘snake mountain’; Alexei says he would leap from it at Polina’s word."
+  ],
+  [
+   "jawohl",
+   "German ‘yes, indeed’: the word Alexei shouts at the Baron, to mock the Berliners’ habit of repeating it."
+  ],
+  [
+   "versts, roubles",
+   "a verst is an old Russian measure of about a kilometre; a rouble was about four francs. The General’s debts and Babushka’s fortune are counted in them."
+  ]
+ ],
+ "thumb_art": "12_roulette_wheel_croupier",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#0e1a14",
+  "#16301f"
+ ],
+ "summary": "A young Russian tutor in a German gambling town loves a proud woman, serves a ruined General, and is swept into the roulette fever when a rich old aunt arrives and stakes her whole fortune. A novel about passion, money and self-destruction. It deals with gambling addiction.",
+ "site_description": "Alexei Ivanovich, a young Russian tutor, comes back to the German spa of Roulettenburg, where the family he serves, a General deeply in debt, waits for a telegram announcing the death of a rich old aunt. He is in love with the General’s proud stepdaughter Polina, who sends him to the roulette table with her money; around them circle the Frenchman Des Grieux, the cunning Mademoiselle Blanche and the silent Englishman Mr. Astley. Then Babushka arrives in person, alive and imperious, and the family’s hopes are thrown on the wheel. Dostoevsky, in debt himself, wrote the novel in twenty-six days while the stenographer who would become his wife took it down. Gambling and money are the novel’s subject, and Alexei’s own descent into the passion for play, told in his own feverish voice, is its centre. Note: the story is about gambling addiction.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "The Gambler",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "roulette",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Dostoevsky #TheGambler #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Return to Roulettenburg",
+   "from_part": "I",
+   "to_part": "III",
+   "thumb_art": "06_dinner_outburst",
+   "blurb": "Alexei comes back to the General’s family in Roulettenburg, quarrels at dinner, receives Polina’s commission and sits down at the roulette table for the first time.",
+   "title_ru": "Возвращение в Рулетенбург",
+   "blurb_ru": "Алексей Иванович возвращается к семье генерала в Рулетенбург, ссорится за обедом, получает поручение от Полины и впервые садится за рулетку."
+  },
+  {
+   "title": "Polina’s Whim",
+   "from_part": "IV",
+   "to_part": "VI",
+   "thumb_art": "31_bow_to_baroness",
+   "blurb": "A hot argument about Germans and Russians, Polina’s wild order, and the bow to the baroness that costs Alexei his place.",
+   "title_ru": "Каприз Полины",
+   "blurb_ru": "Горячий спор о немцах и русских, дикое поручение Полины и поклон баронессе, стоивший Алексею Ивановичу места."
+  },
+  {
+   "title": "Babushka Arrives",
+   "from_part": "VII",
+   "to_part": "IX",
+   "thumb_art": "47_porch_babushka_chair",
+   "blurb": "Des Grieux demands an apology, Mr. Astley speaks of Blanche and the General’s hopes, and then the rich aunt, supposed dead, is carried up the hotel steps.",
+   "title_ru": "Приезд бабушки",
+   "blurb_ru": "Де-Грие требует извинений, мистер Астлей рассказывает о Бланш и надеждах генерала, а потом по ступеням отеля вносят богатую тётку, которую считали умирающей."
+  },
+  {
+   "title": "Babushka at the Roulette",
+   "from_part": "X",
+   "to_part": "XI",
+   "thumb_art": "58_chair_avenue_procession",
+   "blurb": "Babushka demands to be taken to the tables, stakes on zero and wins twelve thousand gulden, and the family closes round her in panic.",
+   "title_ru": "Бабушка у рулетки",
+   "blurb_ru": "Бабушка требует отвезти её к рулетке, ставит на зеро и выигрывает двенадцать тысяч флоринов, а родственники в панике смыкаются вокруг неё."
+  },
+  {
+   "title": "Babushka Loses Everything",
+   "from_part": "XII",
+   "to_part": "XIII",
+   "thumb_art": "78_red_lost",
+   "blurb": "The second day at the tables ends in ruin, Babushka tells Polina what she thinks of her family, and the household falls to pieces.",
+   "title_ru": "Бабушка проигрывает всё",
+   "blurb_ru": "Второй день у рулетки кончается разорением, бабушка высказывает Полине всё, что думает о семье, и дом рушится."
+  },
+  {
+   "title": "The Night at the Tables",
+   "from_part": "XIV",
+   "to_part": "XV",
+   "thumb_art": "108_trente_et_quarante",
+   "blurb": "Polina needs fifty thousand francs, and Alexei goes to the Kursaal that night and wins two hundred thousand, with consequences for them both.",
+   "title_ru": "Ночь за игорным столом",
+   "blurb_ru": "Полине нужны пятьдесят тысяч франков; Алексей Иванович идёт ночью в воксал и выигрывает двести тысяч, и для обоих это обернётся бедой."
+  },
+  {
+   "title": "Paris and Homburg",
+   "from_part": "XVI",
+   "to_part": "XVII",
+   "thumb_art": "137_homburg_last_night",
+   "blurb": "A month in Paris with Mademoiselle Blanche, the General’s wedding, and years later, Alexei the valet and player meets Mr. Astley in Homburg for a last conversation.",
+   "title_ru": "Париж и Гомбург",
+   "blurb_ru": "Месяц в Париже с Бланш, свадьба генерала и годы спустя встреча камердинера и игрока Алексея Ивановича с мистером Астлеем в Гомбурге."
+  }
+ ],
+ "ru": {
+  "title": "Игрок",
+  "subtitle": "Из записок молодого человека",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "I": "Возвращение в Рулетенбург",
+   "II": "Первые ставки",
+   "III": "Бланш и англичанин",
+   "IV": "Немецкий способ",
+   "V": "Каприз Полины",
+   "VI": "Jawohl!",
+   "VII": "Визит француза",
+   "VIII": "Мистер Астлей говорит",
+   "IX": "Бабушка приехала",
+   "X": "Бабушка у рулетки",
+   "XI": "Двенадцать тысяч флоринов",
+   "XII": "Бабушка проигрывается",
+   "XIII": "Отъезд бабушки",
+   "XIV": "Ночь за игорным столом",
+   "XV": "Двести тысяч франков",
+   "XVI": "Париж",
+   "XVII": "Завтра, завтра"
+  },
+  "note": "Роман 1866 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (сверен там с Собранием сочинений в десяти томах, М., 1957), сверенный слово в слово с az.lib.ru; в последней главе исправлены десять слов, распознанных с латинской буквой p вместо русской р; примечания издателей опущены. Главы у Достоевского пронумерованы 1-17; названия глав сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем; французские, немецкие и латинские фразы сохранены как у автора и объяснены в словаре.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Молодой русский учитель Алексей Иванович возвращается в немецкий курортный городок Рулетенбург, где семья обедневшего генерала, у которого он служит, ждёт телеграммы о смерти богатой тётки. Он влюблён в гордую Полину, а она посылает его с её деньгами к рулетке; вокруг кружат француз Де-Грие, расчётливая мадемуазель Бланш и молчаливый англичанин мистер Астлей. Потом приезжает сама бабушка, живая и властная, и надежды семьи ставятся на зеро. Достоевский сам был в долгах и написал роман за двадцать шесть дней, а будущая жена, стенографистка, записывала. Игра и деньги составляют предмет романа, а срыв самого Алексея Ивановича в страсть к игре, рассказанный его лихорадочным голосом, его центр. Внимание: в романе речь идёт об игорной зависимости.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Достоевский #Игрок #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Игрок",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "роман",
+   "рулетка",
+   "слушать книгу"
+  ]
+ }
+}

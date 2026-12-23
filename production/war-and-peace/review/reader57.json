@@ -1,0 +1,192 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "4.1.III",
+   "replace_groups_from_index": 10,
+   "replace_groups_to_index": 15,
+   "new_groups": [
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      12
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      16
+     ],
+     "en": [
+      17,
+      18
+     ]
+    },
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      22,
+      23
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      24,
+      25,
+      26
+     ]
+    },
+    {
+     "ru": [
+      22
+     ],
+     "en": [
+      27
+     ]
+    }
+   ],
+   "why": "From G10 on the machine pairing is shifted: Maude's paragraph breaks differ in this dialogue. RU[11] Je vois=EN[12], RU[12]=EN[13], RU[13]=EN[14], RU[14]=EN[15], RU[15] j'ai laisse=EN[16], RU[16] Comment ca=EN[17,18], RU[17] ils craignent=EN[19], RU[18] Ah=EN[20], RU[19]=EN[21], RU[20] Eh bien (incl. his turning away and gripping arm)=EN[22] + EN[23], RU[21]=EN[24-26], RU[22]=EN[27]. This also removes the empty-English group G14."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "4.1.IV",
+   "ru_par": 19,
+   "en_par": 19,
+   "kind": "omission",
+   "ru": "called him «Nicolas» и «ты»",
+   "en": "called him \"Nicholas.\"",
+   "note": "Minor: the governor's wife addressing him with the familiar 'ty' is not rendered."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.1.III",
+   "old": "в глубине души,]как он сам",
+   "new": "в глубине души,] как он сам",
+   "why": "missing space after bracket"
+  },
+  {
+   "chapter": "4.1.V",
+   "old": "ma tante. [тетушка].] Кто",
+   "new": "ma tante. [тетушка.] Кто",
+   "why": "stray bracket / misplaced period in Tolstoy's footnote"
+  },
+  {
+   "chapter": "4.1.V",
+   "old": "пожала. его благодарно",
+   "new": "пожала его благодарно",
+   "why": "stray period"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "4.1.III",
+   "old": "[(2) Whose flames illumined his route.](2)",
+   "new": "[Whose flames illumined his route.]",
+   "why": "stray footnote numbers left in the text"
+  }
+ ],
+ "ru_source_decisions": [
+  {
+   "chapter": "4.1.V",
+   "ru_par": 7,
+   "decision": "ws",
+   "note": "AZ has a Latin 'P' in Poстову (mixed alphabet); WS is correct."
+  },
+  {
+   "chapter": "4.1.VI",
+   "ru_par": 5,
+   "decision": "ws",
+   "note": "AZ has Cyrillic 'М-llе' with Cyrillic М and Latin l; WS 'M-lle' (Latin) is correct."
+  }
+ ],
+ "captions": {
+  "4.1.II": {
+   "en": "News of victory, then Moscow's fall",
+   "ru": "Известие о победе и сдаче Москвы"
+  },
+  "4.1.III": {
+   "en": "Michaud's audience with the Emperor",
+   "ru": "Мишо на приёме у государя"
+  },
+  "4.1.IV": {
+   "en": "Nicholas Rostóv buys remounts at Vorónezh",
+   "ru": "Николай Ростов в Воронеже"
+  },
+  "4.1.V": {
+   "en": "The governor's wife plans a match",
+   "ru": "Губернаторша сватает Ростова"
+  },
+  "4.1.VI": {
+   "en": "Rostóv visits Princess Mary",
+   "ru": "Ростов в гостях у княжны Марьи"
+  }
+ },
+ "uncertain": [],
+ "source_notes": [
+  "4.1.III: English footnote markers '(2)' left in the text of EN[1]. 4.1.V G6/G7: Russian 'Nicolas'/'ma tante' fine. No systematic problems otherwise."
+ ],
+ "coverage": "All five chapters (4.1.II-VI) read in full, every group, both languages."
+}

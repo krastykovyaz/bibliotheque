@@ -1,0 +1,874 @@
+{
+  "slug": "the-demon",
+  "prefix": "The_Demon",
+  "lang": "en",
+  "title": "The Demon",
+  "author": "Mikhail Lermontov",
+  "author_ru": "Михаил Лермонтов",
+  "year": 1839,
+  "title_original": "Демон. Восточная повесть",
+  "publication_note": "an Eastern tale in verse, its final redaction finished in 1839; banned in Russia in Lermontov’s lifetime and first printed in full in 1856",
+  "source_note": "Text from ru.wikisource.org, the final redaction of 1839, after M. Yu. Lermontov, Complete Poems in 2 volumes (Leningrad: Sovetsky Pisatel, 1989), vol. 2, pp. 436-468; checked against the FEB-web copy of that edition.",
+  "translated_from": "the Russian original",
+  "text_note": "An unrhymed English translation from the Russian original, line for line. The names of the two parts were made for this edition.",
+  "parts": [
+    "I",
+    "II"
+  ],
+  "names": {
+    "I": "The Exile and the Bride",
+    "II": "The Convent Cell"
+  },
+  "art": {
+    "I": "2_caucasus",
+    "II": "15_convent"
+  },
+  "figures": [
+    {
+      "part": "I",
+      "after": 5,
+      "art": "4_house",
+      "caption": "“The young princess Tamara goes to fetch her water.”",
+      "caption_ru": "«Княжна Тамара молодая к Арагве ходит за водой»."
+    },
+    {
+      "part": "I",
+      "after": 6,
+      "art": "5_dance",
+      "caption": "“Takes up her tambourine in turn.”",
+      "caption_ru": "«И бубен свой берёт невеста молодая»."
+    },
+    {
+      "part": "I",
+      "after": 10,
+      "art": "7_caravan",
+      "caption": "“He leads his richly laden caravan.”",
+      "caption_ru": "«Ведёт богатый караван»."
+    },
+    {
+      "part": "I",
+      "after": 15,
+      "art": "11_weeping",
+      "caption": "“A voice of magic there above her.”",
+      "caption_ru": "«Волшебный голос над собой»."
+    },
+    {
+      "part": "II",
+      "after": 1,
+      "art": "14_father",
+      "caption": "“Oh father, father, cease your threats.”",
+      "caption_ru": "«Отец, отец, оставь угрозы»."
+    },
+    {
+      "part": "II",
+      "after": 7,
+      "art": "17_song",
+      "caption": "“A heavy tear comes rolling down.”",
+      "caption_ru": "«Слеза тяжелая катится»."
+    },
+    {
+      "part": "II",
+      "after": 9,
+      "art": "18_angel",
+      "caption": "“Protector of the lovely sinner.”",
+      "caption_ru": "«Хранитель грешницы прекрасной»."
+    },
+    {
+      "part": "II",
+      "after": 14,
+      "art": "19_cell",
+      "caption": "“Leave me alone, O cunning spirit!”",
+      "caption_ru": "«Оставь меня, о дух лукавый!»"
+    },
+    {
+      "part": "II",
+      "after": 15,
+      "art": "20_exiled",
+      "caption": "“Space spread its blue in front of me.”",
+      "caption_ru": "«Синело предо мной пространство»."
+    },
+    {
+      "part": "II",
+      "after": 24,
+      "art": "22_oath",
+      "caption": "“No! give to me a fateful oath.”",
+      "caption_ru": "«Нет! дай мне клятву роковую»."
+    },
+    {
+      "part": "II",
+      "after": 25,
+      "art": "23_realm",
+      "caption": "“And you shall be queen of the world.”",
+      "caption_ru": "«И будешь ты царицей мира»."
+    },
+    {
+      "part": "II",
+      "after": 28,
+      "art": "26_peri",
+      "caption": "“Fair as a peri lost in slumber.”",
+      "caption_ru": "«Как пери спящая мила»."
+    },
+    {
+      "part": "II",
+      "after": 31,
+      "art": "29_ascent",
+      "caption": "“And from the world a sinful soul he carried.”",
+      "caption_ru": "«И душу грешную от мира он нёс»."
+    },
+    {
+      "part": "II",
+      "after": 35,
+      "art": "31_ruins",
+      "caption": "“The jagged walls of an old ruin.”",
+      "caption_ru": "«Зубцы развалины старинной»."
+    }
+  ],
+  "scenes": [
+    {
+      "id": 2,
+      "art": "1_exile"
+    },
+    {
+      "id": 4,
+      "art": "2_caucasus"
+    },
+    {
+      "id": 5,
+      "art": "3_georgia"
+    },
+    {
+      "id": 6,
+      "art": "4_house"
+    },
+    {
+      "id": 7,
+      "art": "5_dance"
+    },
+    {
+      "id": 10,
+      "art": "6_gaze"
+    },
+    {
+      "id": 11,
+      "art": "7_caravan"
+    },
+    {
+      "id": 12,
+      "art": "8_chapel"
+    },
+    {
+      "id": 13,
+      "art": "9_night"
+    },
+    {
+      "id": 14,
+      "art": "10_horse"
+    },
+    {
+      "id": 16,
+      "art": "11_weeping"
+    },
+    {
+      "id": 18,
+      "art": "12_stars"
+    },
+    {
+      "id": 20,
+      "art": "13_dream"
+    },
+    {
+      "id": 21,
+      "art": "14_father"
+    },
+    {
+      "id": 22,
+      "art": "15_convent"
+    },
+    {
+      "id": 25,
+      "art": "16_icon"
+    },
+    {
+      "id": 27,
+      "art": "17_song"
+    },
+    {
+      "id": 28,
+      "art": "18_angel"
+    },
+    {
+      "id": 33,
+      "art": "19_cell"
+    },
+    {
+      "id": 40,
+      "art": "20_exiled"
+    },
+    {
+      "id": 42,
+      "art": "21_storm"
+    },
+    {
+      "id": 43,
+      "art": "19_cell"
+    },
+    {
+      "id": 52,
+      "art": "22_oath"
+    },
+    {
+      "id": 54,
+      "art": "23_realm"
+    },
+    {
+      "id": 56,
+      "art": "24_kiss"
+    },
+    {
+      "id": 57,
+      "art": "25_watchman"
+    },
+    {
+      "id": 58,
+      "art": "26_peri"
+    },
+    {
+      "id": 60,
+      "art": "27_procession"
+    },
+    {
+      "id": 61,
+      "art": "28_church"
+    },
+    {
+      "id": 62,
+      "art": "29_ascent"
+    },
+    {
+      "id": 67,
+      "art": "30_alone"
+    },
+    {
+      "id": 68,
+      "art": "31_ruins"
+    },
+    {
+      "id": 70,
+      "art": "28_church"
+    }
+  ],
+  "art_alt": {
+    "1_exile": "The Demon, a pale winged exile in violet and black, flies alone among the stars above the curve of the sinful earth",
+    "2_caucasus": "The Demon soars over the Caucasus: Kazbek shines like a diamond, the Terek leaps through the black Daryal gorge past towers on the crags",
+    "3_georgia": "The rich valleys of Georgia spread like a carpet, with tall poplars, a plane tree, rose bushes, a bright stream and deer in a cave's shade",
+    "4_house": "Gudal's tall stone house on its crag, and the young princess Tamara in a white veil going down the rock stair with a pitcher to the Aragva",
+    "5_dance": "On the carpeted roof at sunset the bride Tamara dances with her tambourine raised while her friends clap and a musician plays the zurna",
+    "6_gaze": "From a night cloud the Demon looks down, deeply moved, at the small lit roof where Tamara is dancing",
+    "7_caravan": "At evening the young prince of Sinodal rides a golden horse along the Aragva, leading a long caravan of camels laden with wedding gifts",
+    "8_chapel": "The bridegroom gallops past the little wayside chapel without stopping to pray, while a dim winged shadow hangs over the road",
+    "9_night": "Night after the attack: the frightened camels stand huddled by scattered bales under a crescent moon, and a bird circles above a lone cross",
+    "10_horse": "The golden horse tears through the night toward Gudal's lit house with its rider slumped upon the mane",
+    "11_weeping": "Tamara weeps by her bed in the candlelight, while the Demon, hardly more than a shadow with wings, bends over her and speaks",
+    "12_stars": "The ocean of the air: choirs of stars and fleecy flocks of cloud drift without rudder or sail above the sleeping peaks",
+    "13_dream": "In Tamara's dream a misty, beautiful stranger bends toward her pillow and looks at her with sorrowful love: neither day nor night",
+    "14_father": "Pale and in white, Tamara begs her grey-haired father Gudal to let her go into a convent",
+    "15_convent": "The convent between two hills, ringed with plane trees and poplars, under the lilac snows and the mighty dome of Kazbek at dawn",
+    "16_icon": "At night in her cell Tamara, in a nun's habit, kneels weeping before the icon and its crimson lamp",
+    "17_song": "At evening the Demon halts beneath the high wall, hearing a song from Tamara's lit window, and one hot tear falls upon the stone",
+    "18_angel": "The guardian angel stands radiant in the cell, shielding Tamara with his wing, while the Demon halts darkly on the threshold",
+    "19_cell": "In the little cell by lamplight the Demon, folded wings behind him, pleads with Tamara, who draws back yet listens",
+    "20_exiled": "The Demon's tale: cast out of paradise, he drifts alone in the blue deserts of space while the crowned stars pass without knowing him",
+    "21_storm": "Wrapped in lightning and cloud, the Demon races the hurricane above the black mountain gorges",
+    "22_oath": "Beneath a sky full of stars the Demon lays one hand upon his heart and raises the other, swearing to Tamara by heaven and hell that he renounces his old revenge",
+    "23_realm": "The promise: the Demon bears Tamara in thought above the clouds toward palaces of turquoise and amber, holding out a golden crown from the eastern star",
+    "24_kiss": "The fatal moment, seen from outside: in the lit window two shadows draw together, and the night convent holds its breath",
+    "25_watchman": "The old night watchman, with his lantern and iron striking board, stops beside the cell wall and crosses himself in fear",
+    "26_peri": "Tamara lies as in a quiet sleep, like a slumbering peri, white-veiled among the flowers of her native gorge, with candles at either side",
+    "27_procession": "Grey Gudal on a white-maned horse leads the slow funeral train up the mountain path toward the little church among the snows",
+    "28_church": "The lonely church built on the granite height among the snows of Kazbek, with its few grave slabs, where only the vulture flew",
+    "29_ascent": "The holy angel bears Tamara's soul upward on golden wings while the Demon rises from the abyss to bar their way",
+    "30_alone": "Vanquished, the Demon sits alone on a bare crag in the empty universe, his wings drooping, without hope or love",
+    "31_ruins": "Centuries later: the ruined castle above the Koishaur valley, where a spider, green lizards and a snake live, and a village and caravan go by below"
+  },
+  "focus": {
+    "1_exile": [
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.2,
+        0.2
+      ],
+      [
+        0.7,
+        0.8
+      ]
+    ],
+    "2_caucasus": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.22,
+        0.62
+      ],
+      [
+        0.82,
+        0.6
+      ]
+    ],
+    "3_georgia": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.18,
+        0.75
+      ],
+      [
+        0.82,
+        0.68
+      ]
+    ],
+    "4_house": [
+      [
+        0.55,
+        0.55
+      ],
+      [
+        0.32,
+        0.3
+      ],
+      [
+        0.2,
+        0.82
+      ]
+    ],
+    "5_dance": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.22,
+        0.65
+      ],
+      [
+        0.8,
+        0.65
+      ]
+    ],
+    "6_gaze": [
+      [
+        0.32,
+        0.4
+      ],
+      [
+        0.8,
+        0.7
+      ],
+      [
+        0.5,
+        0.3
+      ]
+    ],
+    "7_caravan": [
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.55,
+        0.25
+      ]
+    ],
+    "8_chapel": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.72,
+        0.58
+      ],
+      [
+        0.65,
+        0.22
+      ]
+    ],
+    "9_night": [
+      [
+        0.32,
+        0.65
+      ],
+      [
+        0.8,
+        0.55
+      ],
+      [
+        0.55,
+        0.22
+      ]
+    ],
+    "10_horse": [
+      [
+        0.38,
+        0.55
+      ],
+      [
+        0.82,
+        0.45
+      ],
+      [
+        0.55,
+        0.2
+      ]
+    ],
+    "11_weeping": [
+      [
+        0.42,
+        0.6
+      ],
+      [
+        0.66,
+        0.35
+      ],
+      [
+        0.16,
+        0.45
+      ]
+    ],
+    "12_stars": [
+      [
+        0.5,
+        0.3
+      ],
+      [
+        0.2,
+        0.55
+      ],
+      [
+        0.8,
+        0.45
+      ]
+    ],
+    "13_dream": [
+      [
+        0.62,
+        0.4
+      ],
+      [
+        0.35,
+        0.68
+      ],
+      [
+        0.85,
+        0.25
+      ]
+    ],
+    "14_father": [
+      [
+        0.38,
+        0.45
+      ],
+      [
+        0.68,
+        0.5
+      ],
+      [
+        0.84,
+        0.28
+      ]
+    ],
+    "15_convent": [
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.62,
+        0.22
+      ],
+      [
+        0.18,
+        0.7
+      ]
+    ],
+    "16_icon": [
+      [
+        0.36,
+        0.55
+      ],
+      [
+        0.22,
+        0.28
+      ],
+      [
+        0.78,
+        0.4
+      ]
+    ],
+    "17_song": [
+      [
+        0.32,
+        0.55
+      ],
+      [
+        0.74,
+        0.3
+      ],
+      [
+        0.4,
+        0.82
+      ]
+    ],
+    "18_angel": [
+      [
+        0.62,
+        0.42
+      ],
+      [
+        0.2,
+        0.48
+      ],
+      [
+        0.78,
+        0.68
+      ]
+    ],
+    "19_cell": [
+      [
+        0.34,
+        0.45
+      ],
+      [
+        0.68,
+        0.5
+      ],
+      [
+        0.5,
+        0.7
+      ]
+    ],
+    "20_exiled": [
+      [
+        0.42,
+        0.55
+      ],
+      [
+        0.8,
+        0.25
+      ],
+      [
+        0.16,
+        0.3
+      ]
+    ],
+    "21_storm": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.2,
+        0.55
+      ],
+      [
+        0.78,
+        0.7
+      ]
+    ],
+    "22_oath": [
+      [
+        0.35,
+        0.35
+      ],
+      [
+        0.7,
+        0.55
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "23_realm": [
+      [
+        0.34,
+        0.4
+      ],
+      [
+        0.78,
+        0.4
+      ],
+      [
+        0.55,
+        0.65
+      ]
+    ],
+    "24_kiss": [
+      [
+        0.52,
+        0.38
+      ],
+      [
+        0.2,
+        0.6
+      ],
+      [
+        0.82,
+        0.2
+      ]
+    ],
+    "25_watchman": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.76,
+        0.32
+      ],
+      [
+        0.55,
+        0.75
+      ]
+    ],
+    "26_peri": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.7,
+        0.62
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "27_procession": [
+      [
+        0.32,
+        0.65
+      ],
+      [
+        0.74,
+        0.25
+      ],
+      [
+        0.55,
+        0.55
+      ]
+    ],
+    "28_church": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.22,
+        0.28
+      ],
+      [
+        0.7,
+        0.75
+      ]
+    ],
+    "29_ascent": [
+      [
+        0.68,
+        0.32
+      ],
+      [
+        0.26,
+        0.62
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "30_alone": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.78,
+        0.2
+      ],
+      [
+        0.22,
+        0.7
+      ]
+    ],
+    "31_ruins": [
+      [
+        0.35,
+        0.45
+      ],
+      [
+        0.55,
+        0.78
+      ],
+      [
+        0.82,
+        0.68
+      ]
+    ]
+  },
+  "fx": {
+    "2_caucasus": "snow",
+    "3_georgia": "leaves",
+    "11_weeping": "flicker",
+    "14_father": "flicker",
+    "15_convent": "leaves",
+    "16_icon": "flicker",
+    "18_angel": "flicker",
+    "19_cell": "flicker",
+    "21_storm": "rain",
+    "26_peri": "flicker",
+    "27_procession": "snow",
+    "28_church": "snow",
+    "31_ruins": "leaves"
+  },
+  "footnotes": {
+    "ru": {
+      "Покрыта белою чадрой,*": "* Покрывало. (Примечание Лермонтова.)",
+      "Звучит зурна*, и льются вины —": "* Вроде волынки. (Примечание Лермонтова.)",
+      "Его чухи,* — кругом она": "* Верхняя одежда с откидными рукавами. (Примечание Лермонтова.)",
+      "Привстав на звонких стременах,*": "* Стремена у грузин вроде башмаков из звонкого металла. (Примечание Лермонтова.)",
+      "Надвинув на брови папах,**": "** Шапка вроде ериванки. (Примечание Лермонтова.)",
+      "Чингура* стройное бряцанье": "* Род гитары. (Примечание Лермонтова.)"
+    },
+    "en": {
+      "Wrapped in a chadra* of pure white,": "* A veil. (Lermontov’s note.)",
+      "The zurna* sounds, the wine is flowing:": "* A kind of bagpipe. (Lermontov’s note.)",
+      "Of his chukha,* which all around": "* An outer garment with hanging sleeves. (Lermontov’s note.)",
+      "Half rising in his ringing stirrups,*": "* Georgian stirrups are a kind of slipper of ringing metal. (Lermontov’s note.)",
+      "His papakh** pulled down to his brows,": "** A cap like the Yerevan cap. (Lermontov’s note.)",
+      "The tuneful strumming of a chingur*": "* A kind of guitar. (Lermontov’s note.)"
+    }
+  },
+  "glossary": [
+    [
+      "Kazbek",
+      "a great snow-covered volcano of the central Caucasus, 5,000 metres high."
+    ],
+    [
+      "Daryal, Terek",
+      "the gorge through the main range, and the river that rushes through it."
+    ],
+    [
+      "Aragva",
+      "a river of Georgia flowing south from the mountains."
+    ],
+    [
+      "chadra",
+      "a long veil that covers a woman from head to foot."
+    ],
+    [
+      "zurna",
+      "a shrill reed pipe of the Caucasus."
+    ],
+    [
+      "Sinodal",
+      "the domain of Tamara’s bridegroom."
+    ],
+    [
+      "chukha",
+      "a man’s long outer coat with hanging sleeves."
+    ],
+    [
+      "Karabakh",
+      "a mountain land famous for its golden horses."
+    ],
+    [
+      "papakh",
+      "a tall cap of sheepskin."
+    ],
+    [
+      "Ossetian",
+      "of a mountain people of the central Caucasus."
+    ],
+    [
+      "chingur",
+      "a plucked stringed instrument of Georgia."
+    ],
+    [
+      "canon",
+      "here, a set of hymns and prayers read to ward off evil."
+    ],
+    [
+      "peri",
+      "in Persian tales, a beautiful winged spirit."
+    ],
+    [
+      "Koishaur valley",
+      "the valley of the Aragva below the mountain pass."
+    ]
+  ],
+  "thumb_art": "19_cell",
+  "thumb_position": "50% 50%",
+  "thumb_sub": "AN EASTERN TALE IN VERSE<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#0b0c2c",
+    "#161a42"
+  ],
+  "summary": "An exiled spirit, weary of doing evil, sees the Georgian princess Tamara dancing on the eve of her wedding and for the first time in ages longs to love. Lermontov’s great poem of the Caucasus, of rebellion, temptation and mercy.",
+  "site_description": "Cast out of paradise, the Demon flies over the Caucasus and finds nothing in the world worth loving, until he sees Tamara, daughter of the old prince Gudal, dancing on the eve of her wedding. Her bridegroom never arrives alive, and even the walls of a mountain convent cannot shut out the voice that comes to her at night. Lermontov’s poem, banned in Russia in his lifetime, in the final redaction of 1839 and an English translation that follows the Russian line for line.",
+  "tags": [
+    "Lermontov",
+    "Mikhail Lermontov",
+    "The Demon",
+    "Demon Lermontov",
+    "Tamara",
+    "Caucasus",
+    "narrative poem",
+    "Romanticism",
+    "audiobook",
+    "full cast audiobook",
+    "classic literature",
+    "Russian literature",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Lermontov #audiobook #poetry #russianliterature #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "ru": {
+    "title": "Демон",
+    "author": "Михаил Лермонтов",
+    "names": {
+      "I": "Изгнанник и невеста",
+      "II": "Монастырская келья"
+    },
+    "note": "Восточная повесть. Поэма в издании для чтения с оригинальными иллюстрациями.",
+    "source_note": "Последняя редакция (1839). Текст с ru.wikisource.org, по изданию: М. Ю. Лермонтов, Полное собрание стихотворений в 2 томах (Л.: Советский писатель, 1989), т. 2, с. 436—468; сверен с копией этого издания в ФЭБ.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст поэмы находится в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания.",
+    "description": "Изгнанный из рая Демон летает над Кавказом и не находит в мире ничего достойного любви, пока не видит княжну Тамару, танцующую накануне свадьбы. Жених не доезжает до неё живым, и даже стены горного монастыря не защищают от голоса, что приходит к ней по ночам. Поэма Лермонтова о гордости, искушении и милосердии, в последней редакции 1839 года.",
+    "thumb_sub": "ВОСТОЧНАЯ ПОВЕСТЬ<br>АУДИОКНИГА",
+    "hashtags": "#Лермонтов #Демон #аудиокнига #поэзия #русскаяклассика",
+    "tags": [
+      "Лермонтов",
+      "Михаил Лермонтов",
+      "Демон",
+      "Демон Лермонтова",
+      "восточная повесть",
+      "Тамара",
+      "поэма",
+      "аудиокнига",
+      "русская классика"
+    ]
+  }
+}

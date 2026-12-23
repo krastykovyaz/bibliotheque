@@ -1,0 +1,34 @@
+{
+"alignment_fixes": [
+{"chapter":"1.1.IV","replace_groups_from_index":21,"replace_groups_to_index":26,
+ "new_groups":[{"ru":[23,24,25],"en":[21,22,23]},{"ru":[26],"en":[24]},{"ru":[27],"en":[25]},{"ru":[28],"en":[26,27]},{"ru":[29],"en":[28]},{"ru":[30],"en":[29]},{"ru":[31],"en":[30]},{"ru":[32,33],"en":[31,32]},{"ru":[34],"en":[33]},{"ru":[35],"en":[34]},{"ru":[36],"en":[35]}],
+ "why":"Machine pairing drifts by one from RU[26] on: EN[24] ('last drop') translates RU[26], EN[25] RU[27], EN[26-27] RU[28] (Hippolyte and the needle), EN[28] RU[29] (Bâton de gueules), EN[29] RU[30], EN[30] RU[31], EN[31-32] RU[32-33], EN[33] RU[34] (Prince Andrew 'That is doubtful'), EN[34] RU[35] (Pierre), EN[35] RU[36]. Ranges cover RU 23-36 and EN 21-35 exactly."},
+{"chapter":"1.1.V","replace_groups_from_index":21,"replace_groups_to_index":21,
+ "new_groups":[{"ru":[23],"en":[21]},{"ru":[24,25],"en":[22]},{"ru":[26],"en":[23]}],
+ "why":"RU[26] (Pierre in Prince Andrew's study) is a new scene paragraph and belongs with EN[23] alone; the vicomte/Hippolyte dialogue is RU[23]-[25] = EN[21]-[22]."}
+],
+"differences": [
+{"chapter":"1.1.V","ru_par":1,"en_par":1,"kind":"mistranslation","ru":"выше обыкновенного роста","en":"about the average height","note":"Russian says taller than average; the English says average height."}
+],
+"ru_fixes": [
+{"chapter":"1.1.V","old":"не сто?ят французских","new":"не стоят французских","why":"Stray question mark inside the word (accent mark lost in the Wikisource text); AZ reads стòят, i.e. стоят."}
+],
+"en_fixes": [
+{"chapter":"1.1.V","old":"Au revoir! ”—and she left","new":"Au revoir!”—and she left","why":"Stray space before closing quotation mark."}
+],
+"ru_source_decisions": [
+{"chapter":"1.1.IV","ru_par":21,"decision":"ws","note":"AZ has a Latin 'e' in 'Нeт' (wrong script); WS 'Нет' is correct."},
+{"chapter":"1.1.V","ru_par":25,"decision":"other","note":"WS has a stray '?' in 'сто?ят'; AZ has 'стòят' (grave accent) and 'franèaises' (broken French). Right reading: 'стоят' and 'françaises' (WS French is correct). Fixed WS Russian to 'стоят'."}
+],
+"captions": {
+"1.1.IV": {"en":"Prince Vasíli's favour; Pierre defends Napoleon","ru":"Просьба княгини Друбецкой; спор о Наполеоне"},
+"1.1.V": {"en":"Guests depart; Andrew and Pierre talk","ru":"Разъезд гостей; разговор Андрея с Пьером"}
+},
+"uncertain": [
+{"chapter":"1.1.IV","note":"EN[23] has doubled closing marks: 'gare à qui la touche!’’ [God' and 'Guai a chi la tocchi!’’'. The first probably should be a single ’ and the second ’”, but could be the Gutenberg quote-nesting; not changed. Also Maude's Italian 'Dio mi l'ha dato' differs from Russian 'Dio mi la dona' (Maude's own text, left)."},
+{"chapter":"1.1.V","note":"RU[35] 'я тебе во всем помога' looks like a typo for 'помогу' but this is how the old editions print the count's speech; not changed."},
+{"chapter":"1.1.IV","note":"EN[5] adds 'to Petersburg' (not in the Russian 'Она приехала теперь'); trivial, not listed as a difference."}
+],
+"source_notes": "Both chapters otherwise match closely; Maude is complete. The only systematic issue is the one-paragraph alignment drift in 1.1.IV from RU[26] to RU[36] (Maude splits RU[26], RU[28], RU[33] differently).",
+"coverage": "Read every group of both chapters, Russian and English, in full; compared sentence by sentence; also ran a script check for mixed Cyrillic/Latin words."
+}

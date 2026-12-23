@@ -1,0 +1,761 @@
+{
+ "alignment_notes": [
+  "X: n70 got 'Mr. Pyenotchkin scowled.' from n71 (comma->period); n95-97: Anpadist's last sentence 'God forgive my transgressions!' moved into n95, 'We went on our way.' to n96; n97 (dateline) empty.",
+  "XI: n2 got 'Grandfather! hey, grandfather!’ said I.' from n3; n13-n19 dialogue shuffled back one place (Garnett has only one 'What are you doing here?' - kept in n19; n17/n18 empty); 'No. 209.' moved from n81 to n80.",
+  "XII: n25 lost 'I thanked him, and asked his name.' to n26; n26's Foma/Biryuk sentence plus Garnett's footnote moved to n27; 'Let’s be off.’' moved from n54 to n53.",
+  "XIII: 'Meanwhile there was a perfect stillness in the air.' moved from n32 to n33 (Garnett's own paragraph break was dropped). The long n2 and n4 paragraphs are single rows in the Russian and hold the whole General/Stegunov portraits in English.",
+  "XIV: n122-n124 dialogue shifted: '‘At home?’' moved from end of n122 to n123, '‘Yes.’' from n123 to n124. n32 (Hlopakov refuses to repeat his word) has no English. n132 ended with Garnett's volume marker 'END OF VOL. I.' (removed as an edition artefact, listed in en_fixes)."
+ ],
+ "en_fixes": [
+  {
+   "story": "X",
+   "n": 1,
+   "old": "and so so",
+   "new": "and so on"
+  },
+  {
+   "story": "X",
+   "n": 38,
+   "old": "you ‘re",
+   "new": "you’re"
+  },
+  {
+   "story": "X",
+   "n": 73,
+   "old": "and here—‘",
+   "new": "and here—’"
+  },
+  {
+   "story": "XI",
+   "n": 35,
+   "old": "or—‘",
+   "new": "or—’"
+  },
+  {
+   "story": "XI",
+   "n": 53,
+   "old": "He went out I looked round",
+   "new": "He went out. I looked round"
+  },
+  {
+   "story": "XI",
+   "n": 136,
+   "old": "six and a half.”‘",
+   "new": "six and a half.”’"
+  },
+  {
+   "story": "XI",
+   "n": 193,
+   "old": "begin, Kuprya Afanasyitch.",
+   "new": "begin, Kuprya Afanasyitch.’"
+  },
+  {
+   "story": "XI",
+   "n": 209,
+   "old": "clerk-on duty",
+   "new": "clerk on duty"
+  },
+  {
+   "story": "XI",
+   "n": 228,
+   "old": "(He, got up.)",
+   "new": "(He got up.)"
+  },
+  {
+   "story": "XII",
+   "n": 47,
+   "old": "storm ‘s",
+   "new": "storm’s"
+  },
+  {
+   "story": "XII",
+   "n": 70,
+   "old": "we ‘re",
+   "new": "we’re"
+  },
+  {
+   "story": "XII",
+   "n": 40,
+   "old": "I’ve—‘",
+   "new": "I’ve—’"
+  },
+  {
+   "story": "XII",
+   "n": 61,
+   "old": "bolt—‘",
+   "new": "bolt—’"
+  },
+  {
+   "story": "XII",
+   "n": 16,
+   "old": "to her ‘and",
+   "new": "to her, ‘and"
+  },
+  {
+   "story": "XII",
+   "n": 14,
+   "old": "your seat’",
+   "new": "your seat.’"
+  },
+  {
+   "story": "XIII",
+   "n": 47,
+   "old": "coachman.’ There you have it",
+   "new": "coachman. ‘There you have it"
+  },
+  {
+   "story": "XIV",
+   "n": 4,
+   "old": "say, “‘Umble respecks and duty,” and",
+   "new": "say, ‘‘Umble respecks and duty,’ and"
+  },
+  {
+   "story": "XIV",
+   "n": 3,
+   "old": "horse-contracter",
+   "new": "horse-contractor"
+  },
+  {
+   "story": "XIV",
+   "n": 57,
+   "old": "Sitniker",
+   "new": "Sitnikov"
+  },
+  {
+   "story": "XIV",
+   "n": 60,
+   "old": "conviction;’ and",
+   "new": "conviction; ‘and"
+  },
+  {
+   "story": "XIV",
+   "n": 64,
+   "old": "Sitnikov,’ and show",
+   "new": "Sitnikov, ‘and show"
+  },
+  {
+   "story": "XIV",
+   "n": 75,
+   "old": "any horses.’",
+   "new": "any horses?’"
+  },
+  {
+   "story": "XIV",
+   "n": 128,
+   "old": "I—‘",
+   "new": "I—’"
+  },
+  {
+   "story": "XIV",
+   "n": 132,
+   "old": " END OF VOL. I.",
+   "new": ""
+  }
+ ],
+ "ru_fixes": [
+  {
+   "story": "X",
+   "n": 2,
+   "old": "красивый фее",
+   "new": "красивый фес",
+   "why": "scan error"
+  },
+  {
+   "story": "X",
+   "n": 1,
+   "old": "Mais c'est impauable",
+   "new": "Mais c'est impayable",
+   "why": "misprint in French phrase"
+  },
+  {
+   "story": "X",
+   "n": 21,
+   "old": "какого вяло",
+   "new": "как-то вяло",
+   "why": "scan error"
+  },
+  {
+   "story": "XI",
+   "n": 229,
+   "old": "— Николай Еремеев вошел в контору.",
+   "new": "Николай Еремеев вошел в контору.",
+   "why": "stray leading dash (narration, not dialogue)"
+  },
+  {
+   "story": "XI",
+   "n": 69,
+   "old": "Коскенкин Наркизов",
+   "new": "Константин Наркизов",
+   "why": "garbled name; n188 has Константин Наркизыч"
+  },
+  {
+   "story": "XI",
+   "n": 88,
+   "old": "На то Коскенкин мастер",
+   "new": "На то Константин мастер",
+   "why": "garbled name; n188 has Константин"
+  }
+ ],
+ "differences": [
+  {
+   "story": "X",
+   "n": 1,
+   "type": "number",
+   "ru": "Верстах в пятнадцати",
+   "en": "Twelve miles",
+   "note": "15 versts rendered as 12 miles (versts converted loosely)"
+  },
+  {
+   "story": "X",
+   "n": 1,
+   "type": "addition",
+   "ru": "тычет рукою прямо",
+   "en": "a straight blow in the culprit’s face",
+   "note": "Garnett adds \"in the culprit’s face\""
+  },
+  {
+   "story": "X",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "успевшего в десяти местах распороть по швам",
+   "en": "in his ten months of service to tear his new nankin coat open at every seam",
+   "note": "\"in ten places\" became \"ten months of service\""
+  },
+  {
+   "story": "X",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "Что с тобою, друг мой, опомнись",
+   "en": "What is the matter, my boy? what are you thinking about?",
+   "note": "free rendering; \"Ведь я тебя просил\" turned into \"I believe I asked you to do something\""
+  },
+  {
+   "story": "X",
+   "n": 15,
+   "type": "omission",
+   "ru": "Ce sera charmant",
+   "en": "",
+   "note": "French phrase dropped"
+  },
+  {
+   "story": "X",
+   "n": 14,
+   "type": "number",
+   "ru": "За сорок верст",
+   "en": "Thirty-five miles",
+   "note": "40 versts given as 35 miles"
+  },
+  {
+   "story": "X",
+   "n": 15,
+   "type": "number",
+   "ru": "в пяти верстах",
+   "en": "four miles",
+   "note": "5 versts given as 4 miles"
+  },
+  {
+   "story": "X",
+   "n": 17,
+   "type": "other",
+   "ru": "Конституция — что будешь делать?",
+   "en": "It’s the custom of the place—what was I to do?",
+   "note": "\"Constitution\" glossed as local custom"
+  },
+  {
+   "story": "X",
+   "n": 19,
+   "type": "other",
+   "ru": "доморощенного Карема",
+   "en": "his home-made professor of the culinary art",
+   "note": "allusion to Careme explained away (name still given as Karem)"
+  },
+  {
+   "story": "X",
+   "n": 46,
+   "type": "other",
+   "ru": "мертвое тело, что двести рублев — как калач",
+   "en": "a dead body’s a matter of two hundred roubles, as sure as ninepence",
+   "note": "\"калач\" idiom replaced by an English idiom"
+  },
+  {
+   "story": "X",
+   "n": 72,
+   "type": "other",
+   "ru": "слово-ер",
+   "en": "this deferential address",
+   "note": "gloss for the \"-s\" particle"
+  },
+  {
+   "story": "X",
+   "n": 87,
+   "type": "name",
+   "ru": "за Пенкиным-то",
+   "en": "Mr. Pyenotchkin",
+   "note": "peasant mis-pronunciation of the name (Пенкин) not kept"
+  },
+  {
+   "story": "X",
+   "n": 91,
+   "type": "number",
+   "ru": "восемьдесят десятин ... сто двадцать ... полтораста",
+   "en": "two hundred acres ... two hundred and eighty ... three hundred and seventy-five",
+   "note": "desyatina conversion inconsistent (80 des.=200, 120=280, 150=375 acres)"
+  },
+  {
+   "story": "X",
+   "n": 95,
+   "type": "mistranslation",
+   "ru": "лысый черт",
+   "en": "red-headed devil",
+   "note": "\"bald\" became \"red-headed\""
+  },
+  {
+   "story": "X",
+   "n": 97,
+   "type": "omission",
+   "ru": "Зальцбрунн, в Силезии, июль, 1847г.",
+   "en": "",
+   "note": "dateline not in English"
+  },
+  {
+   "story": "XI",
+   "n": 1,
+   "type": "other",
+   "ru": "не хуже старой девки",
+   "en": "some old maiden lady",
+   "note": "softened/generalised (\"old spinster\" -> \"old maiden lady\")"
+  },
+  {
+   "story": "XI",
+   "n": 33,
+   "type": "other",
+   "ru": "оловянные песочницы в пуд весу",
+   "en": "pewter boxes of blotting sand weighing half a hundred-weight",
+   "note": "pud (36 lb) replaced by half a hundredweight"
+  },
+  {
+   "story": "XI",
+   "n": 53,
+   "type": "other",
+   "ru": "О — я фа пасатыню удаляюсь...",
+   "en": "I’m leaving this enchanting spot / To go into the desert.",
+   "note": "song given in normal English; the Russian phonetic misspelling (comic) is lost"
+  },
+  {
+   "story": "XI",
+   "n": 69,
+   "type": "name",
+   "ru": "Коскенкин Наркизов",
+   "en": "Konstantin Narkizer",
+   "note": "name differs (and Narkizitch later)"
+  },
+  {
+   "story": "XI",
+   "n": 80,
+   "type": "other",
+   "ru": "№ 209",
+   "en": "No. 209.",
+   "note": "number sits after the heading in Garnett"
+  },
+  {
+   "story": "XI",
+   "n": 81,
+   "type": "mistranslation",
+   "ru": "прошел по Аглицкому саду",
+   "en": "entered the garden at Ananyevo",
+   "note": "\"English garden\" lost"
+  },
+  {
+   "story": "XI",
+   "n": 81,
+   "type": "name",
+   "ru": "мадам Энжени",
+   "en": "Madame Engêne",
+   "note": "name respelled"
+  },
+  {
+   "story": "XI",
+   "n": 107,
+   "type": "addition",
+   "ru": "Восемь рублей",
+   "en": "Eight roubles a measure",
+   "note": "\"a measure\" not in the Russian"
+  },
+  {
+   "story": "XI",
+   "n": 127,
+   "type": "mistranslation",
+   "ru": "И не говорите",
+   "en": "You’re not talking sense",
+   "note": "\"Don’t say that / don’t you talk\" rendered as \"not talking sense\""
+  },
+  {
+   "story": "XI",
+   "n": 145,
+   "type": "mistranslation",
+   "ru": "оно приличнее",
+   "en": "which has a much more showy effect",
+   "note": "\"more decorous/proper\" became \"more showy\""
+  },
+  {
+   "story": "XI",
+   "n": 165,
+   "type": "addition",
+   "ru": "дача лесная — известно",
+   "en": "our place is right in the woods; our earnings are all from the wood, to be sure. ... Where’s the time to come from?",
+   "note": "expanded; last sentence has no Russian source"
+  },
+  {
+   "story": "XI",
+   "n": 179,
+   "type": "omission",
+   "ru": "сюртуке цвета аделаида, или, как у нас говорится, оделлоида",
+   "en": "ragged little old surtout",
+   "note": "colour \"adelaide/odelloida\" omitted"
+  },
+  {
+   "story": "XI",
+   "n": 253,
+   "type": "mistranslation",
+   "ru": "Очень нужно мне…",
+   "en": "That’s very likely....",
+   "note": "\"A lot I care\" turned into \"that’s very likely\""
+  },
+  {
+   "story": "XI",
+   "n": 253,
+   "type": "addition",
+   "ru": "несдобровать кому-нибудь из нас, я тебе говорю",
+   "en": "it’ll go ill with one or other of us—I mean with you!",
+   "note": "\"I mean with you!\" added"
+  },
+  {
+   "story": "XI",
+   "n": 262,
+   "type": "addition",
+   "ru": "я и так боюсь, не оскорбил ли я чувства читателя",
+   "en": "I have wounded the reader’s delicate susceptibilities",
+   "note": "\"delicate susceptibilities\" is added colouring"
+  },
+  {
+   "story": "XII",
+   "n": 1,
+   "type": "number",
+   "ru": "верст восемь",
+   "en": "six miles",
+   "note": "8 versts given as 6 miles"
+  },
+  {
+   "story": "XII",
+   "n": 13,
+   "type": "mistranslation",
+   "ru": "Сделай одолжение",
+   "en": "That would be a service.",
+   "note": "\"Do me the favour / please do\" - reply to the offer reversed in sense"
+  },
+  {
+   "story": "XII",
+   "n": 15,
+   "type": "mistranslation",
+   "ru": "Лесник довел лошадь до крыльца",
+   "en": "The forester led his horse up to the steps",
+   "note": "the horse is the narrator’s mare, not the forester’s"
+  },
+  {
+   "story": "XII",
+   "n": 18,
+   "type": "mistranslation",
+   "ru": "без полатей и перегородок",
+   "en": "without curtains or partition",
+   "note": "\"полати\" (sleeping platform) rendered \"curtains\""
+  },
+  {
+   "story": "XII",
+   "n": 23,
+   "type": "mistranslation",
+   "ru": "зажег светильню",
+   "en": "lighted a candle",
+   "note": "\"светильня\" is a wick/lamp, not a candle"
+  },
+  {
+   "story": "XII",
+   "n": 27,
+   "type": "addition",
+   "ru": "Меня зовут Фомой, — а по прозвищу — Бирюк",
+   "en": "(i.e. wolf) [Footnote: The name Biryuk is used in the Orel province ...]",
+   "note": "gloss and Author’s Note footnote are not in the Russian text"
+  },
+  {
+   "story": "XII",
+   "n": 58,
+   "type": "mistranslation",
+   "ru": "Ну, поворачивайся, ворона!",
+   "en": "Now turn round, you rat!",
+   "note": "\"crow\" became \"rat\""
+  },
+  {
+   "story": "XII",
+   "n": 58,
+   "type": "mistranslation",
+   "ru": "взял лошадь за челку",
+   "en": "took the horse by the mane",
+   "note": "forelock, not mane"
+  },
+  {
+   "story": "XII",
+   "n": 83,
+   "type": "mistranslation",
+   "ru": "на, ешь, на, подавись",
+   "en": "strike yourself, here",
+   "note": "\"eat, choke on it\" is lost"
+  },
+  {
+   "story": "XII",
+   "n": 89,
+   "type": "mistranslation",
+   "ru": "куда я без лошади пойду?",
+   "en": "what can I do without a home?",
+   "note": "\"horse\" became \"home\""
+  },
+  {
+   "story": "XII",
+   "n": 97,
+   "type": "mistranslation",
+   "ru": "уже протянул было руку",
+   "en": "already had my fist in the air",
+   "note": "hand stretched out became a raised fist"
+  },
+  {
+   "story": "XIII",
+   "n": 2,
+   "type": "mistranslation",
+   "ru": "парил своего начальника в бане",
+   "en": "lather his chief in his bath",
+   "note": "\"to flog/steam with birch twigs in the bath\" became \"lather\""
+  },
+  {
+   "story": "XIII",
+   "n": 4,
+   "type": "omission",
+   "ru": "лет десять тому назад",
+   "en": "not to be behind the age, he ordered a threshing-machine",
+   "note": "\"ten years ago\" dropped"
+  },
+  {
+   "story": "XIII",
+   "n": 4,
+   "type": "number",
+   "ru": "в полтораста пуд",
+   "en": "weighs four tons",
+   "note": "150 pud (about 2.4 tons) given as four tons"
+  },
+  {
+   "story": "XIII",
+   "n": 8,
+   "type": "omission",
+   "ru": "Как в вашем званье не пить!",
+   "en": "‘What nonsense!’",
+   "note": "\"how can one of your calling not drink\" cut"
+  },
+  {
+   "story": "XIII",
+   "n": 9,
+   "type": "addition",
+   "ru": "",
+   "en": "all that was left of the original enamel",
+   "note": "gloss added to the description of the tray"
+  },
+  {
+   "story": "XIII",
+   "n": 15,
+   "type": "omission",
+   "ru": "Всё проповеди держит, да вот вина не пьет",
+   "en": "",
+   "note": "sentence about the priest preaching but not drinking cut"
+  },
+  {
+   "story": "XIII",
+   "n": 30,
+   "type": "mistranslation",
+   "ru": "У меня это размежевание вот где сидит. (Он указал на свой затылок.)",
+   "en": "I’ve this re-division quite on my mind",
+   "note": "gesture at the back of the neck (\"fed up with it\") omitted and sense softened"
+  },
+  {
+   "story": "XIII",
+   "n": 32,
+   "type": "omission",
+   "ru": "я ... из тех-то двух семей и без очереди в солдаты отдавал ... Плодущи, проклятые",
+   "en": "",
+   "note": "confession about sending the two families’ men into the army out of turn cut"
+  },
+  {
+   "story": "XIII",
+   "n": 37,
+   "type": "other",
+   "ru": "намедни за обедом",
+   "en": "at dinner just now",
+   "note": "\"the other day\" became \"just now\""
+  },
+  {
+   "story": "XIV",
+   "n": 1,
+   "type": "number",
+   "ru": "верст десять",
+   "en": "eight miles",
+   "note": "10 versts given as 8 miles"
+  },
+  {
+   "story": "XIV",
+   "n": 1,
+   "type": "mistranslation",
+   "ru": "помещичьем сильно разоренном сельце Худобубнове",
+   "en": "the deserted village of Hudobubnova",
+   "note": "\"a landowner’s badly run-down village\" became \"deserted\""
+  },
+  {
+   "story": "XIV",
+   "n": 1,
+   "type": "addition",
+   "ru": "хваленым ржаным хлебом",
+   "en": "the rye-bread patriots affect to be so fond of",
+   "note": "\"praised rye bread\" expanded with a gloss about patriots"
+  },
+  {
+   "story": "XIV",
+   "n": 3,
+   "type": "number",
+   "ru": "за сто, за двести верст",
+   "en": "a hundred or two hundred miles",
+   "note": "versts rendered as miles"
+  },
+  {
+   "story": "XIV",
+   "n": 3,
+   "type": "mistranslation",
+   "ru": "с кожаными рукавицами, засунутыми за узкий зелененький кушак",
+   "en": "long leather gloves tied round the arm with narrow, greenish bands",
+   "note": "mittens tucked into the sash became gloves tied on the arm"
+  },
+  {
+   "story": "XIV",
+   "n": 4,
+   "type": "mistranslation",
+   "ru": "ухарски разводит округленными руками",
+   "en": "waves his fat hands with a jovial swagger",
+   "note": "\"rounded arms\" became \"fat hands\""
+  },
+  {
+   "story": "XIV",
+   "n": 4,
+   "type": "mistranslation",
+   "ru": "говорит им «ты»",
+   "en": "calls them by their Christian names",
+   "note": "\"addresses them with familiar ты\" became first names"
+  },
+  {
+   "story": "XIV",
+   "n": 32,
+   "type": "omission",
+   "ru": "Но Хлопаков своего слова повторить не захотел: надо же пококетничать.",
+   "en": "",
+   "note": "sentence not translated"
+  },
+  {
+   "story": "XIV",
+   "n": 38,
+   "type": "mistranslation",
+   "ru": "ямщик Баклага",
+   "en": "the groom Baklaga",
+   "note": "ямщик is a coachman/driver, not a groom"
+  },
+  {
+   "story": "XIV",
+   "n": 41,
+   "type": "mistranslation",
+   "ru": "чрезвычайно избалованный ямщик",
+   "en": "excessively depraved groom",
+   "note": "\"spoiled\" became \"depraved\"; groom for driver"
+  },
+  {
+   "story": "XIV",
+   "n": 41,
+   "type": "mistranslation",
+   "ru": "гонялся с ним",
+   "en": "went out hunting with him",
+   "note": "\"raced with him\" became \"hunting\""
+  },
+  {
+   "story": "XIV",
+   "n": 59,
+   "type": "mistranslation",
+   "ru": "передние ноги не совсем надежны",
+   "en": "the hind legs aren’t quite sound",
+   "note": "front legs became hind legs"
+  },
+  {
+   "story": "XIV",
+   "n": 65,
+   "type": "mistranslation",
+   "ru": "они секут и рубят, и в полон берут",
+   "en": "they go chopping and mincing and dancing about",
+   "note": "hunters’ saying reworded and its meaning changed"
+  },
+  {
+   "story": "XIV",
+   "n": 65,
+   "type": "name",
+   "ru": "воейковской породы",
+   "en": "Voyakov breed",
+   "note": "breed name respelled"
+  },
+  {
+   "story": "XIV",
+   "n": 66,
+   "type": "mistranslation",
+   "ru": "(О рысаке не говорят: бежит.)",
+   "en": "(They never speak of a trotting horse as “being driven.”)",
+   "note": "the verbs едет/бежит are reversed in sense"
+  },
+  {
+   "story": "XIV",
+   "n": 72,
+   "type": "omission",
+   "ru": "Хоть бы царю Ивану Васильевичу в светлый праздник прокатиться!",
+   "en": "No one could desire a finer turn out for an Easter procession!",
+   "note": "allusion to Tsar Ivan Vasilyevich dropped"
+  },
+  {
+   "story": "XIV",
+   "n": 78,
+   "type": "addition",
+   "ru": "Жэмса",
+   "en": "Zhaymsah (j’aime ça.)",
+   "note": "French explanation added in brackets"
+  },
+  {
+   "story": "XIV",
+   "n": 104,
+   "type": "other",
+   "ru": "говорил не спеша и на о́",
+   "en": "in a broad Doric",
+   "note": "\"with an accented okanye\" rendered as \"broad Doric\""
+  },
+  {
+   "story": "XIV",
+   "n": 110,
+   "type": "mistranslation",
+   "ru": "имбири разные пойдут, соль, барда́",
+   "en": "drugs of all sorts go in there, salt and malted grains",
+   "note": "\"ginger\" replaced by \"drugs\""
+  },
+  {
+   "story": "XIV",
+   "n": 113,
+   "type": "omission",
+   "ru": "с такою важностью призывал господа бога во свидетели",
+   "en": "",
+   "note": "\"calling God to witness\" cut"
+  }
+ ]
+}

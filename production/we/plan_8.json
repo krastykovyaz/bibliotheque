@@ -1,0 +1,182 @@
+[
+ {
+  "part": "35",
+  "paragraph": 1,
+  "name": "801_room_hoop",
+  "func": "room_hoop",
+  "people": true,
+  "desc": "D-503 in the glass room at dawn, head bandaged, rolled notes and broken piston rod in hand",
+  "minutes": 3.2
+ },
+ {
+  "part": "35",
+  "paragraph": 6,
+  "name": "802_street_scattered",
+  "func": "street_scattered",
+  "people": true,
+  "desc": "windy avenue, scattered crowd, glass cage with a kiss, banner",
+  "minutes": 3.2
+ },
+ {
+  "part": "35",
+  "paragraph": 14,
+  "name": "803_platform_voice",
+  "func": "platform_voice",
+  "people": true,
+  "desc": "underground platform packed with heads, I-330 speaking above them, D held back",
+  "minutes": 3.2
+ },
+ {
+  "part": "35",
+  "paragraph": 27,
+  "name": "804_u_with_rod",
+  "func": "u_with_rod",
+  "people": true,
+  "desc": "U comes at 21, D with the rod, glass room at night",
+  "minutes": 3.2
+ },
+ {
+  "part": "35",
+  "paragraph": 38,
+  "name": "805_laughing_rod",
+  "func": "laughing_rod",
+  "people": true,
+  "desc": "D laughing helplessly, rod on the floor, U on the bed under her dress",
+  "minutes": 3.2
+ },
+ {
+  "part": "36",
+  "paragraph": 1,
+  "name": "806_benefactor_hands",
+  "func": "benefactor_hands",
+  "people": true,
+  "desc": "the Benefactor's office, huge iron hands on knees, tiny D before him",
+  "minutes": 3.2
+ },
+ {
+  "part": "36",
+  "paragraph": 9,
+  "name": "807_benefactor_hammer",
+  "func": "benefactor_hammer",
+  "people": true,
+  "desc": "close low shot of the Benefactor, D red like an ingot",
+  "minutes": 3.2
+ },
+ {
+  "part": "36",
+  "paragraph": 23,
+  "name": "808_empty_square_machine",
+  "func": "empty_square_machine",
+  "people": false,
+  "desc": "Cube Square at dusk, deserted, wind; the Benefactor's Machine as dark bulk in centre. Use cube_square(crowd=False) as the base (tribunes with concentric rings, the Cube/Machine in the middle) and darken it: draw a dusk/storm sky (sky(\"storm\") or sky(\"dusk\") coloured), heavy cast-iron slab clouds racing, wind(seed, n=40, col=\"#cfd8e4\", o=.4) streaks, a few wet puddles reflecting light on the arena floor, a handful of sparse lit lamps at the tribune rim, faint rain streaks. Empty steps leading up to the Machine in the foreground. Mood: cold, lonely, grey-blue with a slash of dull orange at the horizon. No people at all.",
+  "minutes": 3.0
+ },
+ {
+  "part": "37",
+  "paragraph": 1,
+  "name": "809_dining_hall_tremor",
+  "func": "dining_hall_tremor",
+  "people": true,
+  "desc": "dining hall, frozen faces, forks in the air as the tables shudder",
+  "minutes": 3.2
+ },
+ {
+  "part": "37",
+  "paragraph": 10,
+  "name": "810_sky_swarm_birds",
+  "func": "sky_swarm_birds",
+  "people": false,
+  "desc": "The glass city under a racing stormy-bright sky, seen from a street at the height of the rooftops: an enormous swarm of black birds (use birds(seed, n=60, size=1.3) several times with different seeds and y ranges, y 60-520, black INK) pouring over the glass cubes from the left, wings, mixed with a few dark grey Guardian aeros (small flat dark-grey helicopter-like shapes with a thin rotor line; draw 4-5 with path/rect, scattered high up, tinted orange by the clouds). Base: glass_city(horizon=600, time=\"dusk\") then repaint the upper area with sky(\"storm\") or clouds_of(seed, 14, y0=40, y1=420, col=\"#ffb078\", o=.6) racing clouds, with wind(seed=2, n=30) streaks. Colours: orange and violet clouds, blue-grey city, black birds. The empty avenue floor in front. No people at all.",
+  "minutes": 3.2
+ },
+ {
+  "part": "37",
+  "paragraph": 21,
+  "name": "811_room_overturned",
+  "func": "room_overturned",
+  "people": false,
+  "desc": "I-330's glass room after a search, empty: use glass_room() as the base but wreck it: a glass chair/folding_chair knocked over face down with all four legs in the air (draw it rotated 180 with g or folding_chair with transform), the glass table pushed askew, the bed's blanket on the floor, and dozens of pink tickets (pink_ticket(x, y, s=.5, rot=random angle, num=\"D-503\")) scattered across the floor, a few on the table; lit by a slanting bright wind-blown daylight from the left, the glass walls reflecting grey storm clouds, the western sky flashing pale blue. Mood: sudden emptiness, a pink spill on the blue-grey. No people at all.",
+  "minutes": 3.0
+ },
+ {
+  "part": "38",
+  "paragraph": 1,
+  "name": "812_smoke_at_table",
+  "func": "smoke_at_table",
+  "people": true,
+  "desc": "I-330 sits at D's table with a cigarette, blue smoke, D leaps up",
+  "minutes": 3.2
+ },
+ {
+  "part": "38",
+  "paragraph": 17,
+  "name": "813_white_pillow_blinds",
+  "func": "white_pillow_blinds",
+  "people": true,
+  "desc": "blinds down, I-330 lying with half-closed eyes, D beside her",
+  "minutes": 3.2
+ },
+ {
+  "part": "39",
+  "paragraph": 1,
+  "name": "814_night_storm_room",
+  "func": "night_storm_room",
+  "people": true,
+  "desc": "D at the table at night, the west sky flashing blue behind the glass wall",
+  "minutes": 3.2
+ },
+ {
+  "part": "39",
+  "paragraph": 4,
+  "name": "815_empty_city_morning",
+  "func": "empty_city_morning",
+  "people": false,
+  "desc": "The glass city on the morning after the storm: sky deserted, clear, cold blue autumn air; sharp long shadows with prickly corners across the glass pavement; the avenue deserted. Base: avenue(time=\"day\") then add: fallen tree branches with green and amber leaves lying on the glass roadway (several; paths with leaf ellipses in #5a9a3c, #d99a2c, #8a5a2a), scattered leaves, a few broken pieces of glass glinting at the kerb, one overturned lamp_post lying across the pavement, a few cubes with cracked panes (white crack lines), a thin trail of smoke (smoke(x, y, s)) rising far away. The mood: eerily clean and thin, as if swept by a plague, shot in cold pale light, with long diagonal blue-violet shadows. No people at all.",
+  "minutes": 2.8
+ },
+ {
+  "part": "39",
+  "paragraph": 17,
+  "name": "816_office_confession",
+  "func": "office_confession",
+  "people": true,
+  "desc": "S-4711's office, D clinging to him, S with a smirk",
+  "minutes": 3.2
+ },
+ {
+  "part": "39",
+  "paragraph": 32,
+  "name": "817_smirk_backing",
+  "func": "smirk_backing",
+  "people": true,
+  "desc": "D backing away from the desk, S with crooked smirk",
+  "minutes": 3.2
+ },
+ {
+  "part": "39",
+  "paragraph": 36,
+  "name": "818_lavatory_neighbour",
+  "func": "lavatory_neighbour",
+  "people": true,
+  "desc": "underground station, D groaning, the bald neighbour with notebook",
+  "minutes": 3.2
+ },
+ {
+  "part": "40",
+  "paragraph": 1,
+  "name": "819_clean_morning",
+  "func": "clean_morning",
+  "people": true,
+  "desc": "D with smooth calm face at his desk, handwriting pages, clear day, barometer",
+  "minutes": 3.2
+ },
+ {
+  "part": "40",
+  "paragraph": 6,
+  "name": "820_gas_bell_chamber",
+  "func": "gas_bell_chamber",
+  "people": false,
+  "desc": "The Gas Chamber, seen at distance after the hour: a white glass room as in gas_bell_room(), the Gas Bell (gas_bell(x, y, s=1.4, gas=True)) as the centre on its table lit by a cold white lamp, with a glass wall on the left and two empty chairs facing it at a distance at the right (folding_chair/glass_chair), a pale woman-size shape is NOT shown; instead the gas inside the bell faintly tinted violet-pink with a slow swirl, and on the floor a single yellow ribbon / a black hat?? no: only a lone yellow glove? keep simple: a small dropped black cigarette end and a thin trail of smoke. Colour: white, ice-blue, with one violet-pink glow inside the bell; severe symmetric composition, slightly from below. Mood: silent, final, clinical. No people at all, no gore.",
+  "minutes": 2.5
+ }
+]

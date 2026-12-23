@@ -1,0 +1,383 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.V",
+   "replace_groups_from_index": 182,
+   "replace_groups_to_index": 183,
+   "new_groups": [
+    {
+     "ru": [
+      188,
+      189
+     ],
+     "en": [
+      191,
+      192
+     ]
+    }
+   ],
+   "why": "Verse of the cockroach fable: Garnett swaps the order for rhyme. RU[188] 'Полон очень наш стакан' is EN[192] ('The glass is full to bursting') and RU[189] 'К Юпитеру закричали' is EN[191] ('Raised to Jove their angry cries'); the machine paired them crosswise, so the two groups are merged."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      6
+     ]
+    }
+   ],
+   "why": "EN[5] 'With that I went away.' translates the last sentence of RU[2] (Я с тем и ушел) but was attached to RU[3,4]. EN[6] translates RU[3] and RU[4] together (one English paragraph for two Russian ones)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.V",
+   "ru_par": 193,
+   "en_par": 196,
+   "kind": "mistranslation",
+   "ru": "выплескивает в лохань всю комедию, и мух и таракана",
+   "en": "empties away the whole stew, flies, and beetles and all, into the pig pail",
+   "note": "The cockroach (the hero of the fable) becomes 'beetles'; the sentence needs 'flies and the cockroach'."
+  },
+  {
+   "chapter": "1.V",
+   "ru_par": 268,
+   "en_par": 278,
+   "kind": "mistranslation",
+   "ru": "(отчасти пела уже Варвара Петровна)",
+   "en": "(Varvara Petrovna almost shouted)",
+   "note": "'пела' = was almost singing (rapturous sing-song tone), not shouting."
+  },
+  {
+   "chapter": "1.V",
+   "ru_par": 119,
+   "en_par": 121,
+   "kind": "mistranslation",
+   "ru": "с зарождающимся мясистым кадыком",
+   "en": "with an incipient double chin, fleshy",
+   "note": "кадык is the Adam's apple (a fleshy, growing Adam's apple), not a double chin."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 12,
+   "en_par": 14,
+   "kind": "other",
+   "ru": "\"Fils, fils chéri\"",
+   "en": "\"Fils, fils, cher,\"",
+   "note": "The French endearment is changed (chéri to cher) and a comma added; the Russian text itself calls it kitchen-maid vocabulary (кухарочный словарь), so the exact phrase matters."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 30,
+   "en_par": 34,
+   "kind": "omission",
+   "ru": "оба где-то за рекой, в Горшечной слободке",
+   "en": "had moved to the riverside quarter",
+   "note": "The place name Gorshechnaya sloboda (Potters' Quarter) is dropped; also the 'where' is generalised."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 241,
+   "en_par": 251,
+   "kind": "softening",
+   "ru": "Когда узнают, то не будут насиловать девочку",
+   "en": "When they find out, they won't outrage a little girl",
+   "note": "'насиловать' = rape; 'outrage' is a euphemism. (The earlier 'обидит и обесчестит' is rendered 'insults and outrages', which is acceptable.)"
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 437,
+   "en_par": 445,
+   "kind": "omission",
+   "ru": "в нашем Ефимьевском Богородском монастыре",
+   "en": "in the Bogorodsky monastery",
+   "note": "The name Efimievsky (Yefimyevsky) is dropped; minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.V",
+   "old": "dans quelle in quiétude",
+   "new": "dans quelle inquiétude",
+   "why": "word split by a stray space (scan)"
+  },
+  {
+   "chapter": "1.V",
+   "old": "Вы знаете эту женищу",
+   "new": "Вы знаете эту женщину",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.V",
+   "old": "— Шатов запнулся опять",
+   "new": "Шатов запнулся опять",
+   "why": "stray dash at the start of a narrative paragraph"
+  },
+  {
+   "chapter": "1.V",
+   "old": "Chere amie",
+   "new": "Chère amie",
+   "why": "missing accent (EN has Chère)"
+  },
+  {
+   "chapter": "1.V",
+   "old": "ему по слать",
+   "new": "ему послать",
+   "why": "word split by a stray space"
+  },
+  {
+   "chapter": "1.V",
+   "old": "comme un forèat évadé",
+   "new": "comme un forçat évadé",
+   "why": "wrong letter: forèat for forçat"
+  },
+  {
+   "chapter": "1.V",
+   "old": "que c'est un forèat évadé",
+   "new": "que c'est un forçat évadé",
+   "why": "wrong letter: forèat for forçat"
+  },
+  {
+   "chapter": "1.V",
+   "old": "с места. — Ей, кажется",
+   "new": "с места. Ей, кажется",
+   "why": "stray dash inside a paragraph (narrator text, not speech)"
+  },
+  {
+   "chapter": "1.V",
+   "old": "на этою человека",
+   "new": "на этого человека",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.V",
+   "old": "от лебедя,- почему",
+   "new": "от лебедя, — почему",
+   "why": "dash rendered as hyphen without spaces"
+  },
+  {
+   "chapter": "1.V",
+   "old": "лицо, при надлежащее к моему",
+   "new": "лицо, принадлежащее к моему",
+   "why": "word split by a stray space"
+  },
+  {
+   "chapter": "1.V",
+   "old": "сказать, но лицо его походит",
+   "new": "сказать, что лицо его походит",
+   "why": "OCR: 'но' for 'что' (EN: that his face was like a mask)"
+  },
+  {
+   "chapter": "1.V",
+   "old": "в креслах и. помню",
+   "new": "в креслах и, помню",
+   "why": "period for comma"
+  },
+  {
+   "chapter": "1.V",
+   "old": "если хотите, но-настоящему",
+   "new": "если хотите, по-настоящему",
+   "why": "typo (но- for по-)"
+  },
+  {
+   "chapter": "1.V",
+   "old": "потому что туг много",
+   "new": "потому что тут много",
+   "why": "typo (туг for тут)"
+  },
+  {
+   "chapter": "1.V",
+   "old": "raison, -с чувством и веско ото звался",
+   "new": "raison, — с чувством и веско отозвался",
+   "why": "broken dash and a word split by a stray space"
+  },
+  {
+   "chapter": "1.V",
+   "old": "По скорее бы воды",
+   "new": "Поскорее бы воды",
+   "why": "word split by a stray space"
+  },
+  {
+   "chapter": "1.V",
+   "old": "понурив голову я как бы",
+   "new": "понурив голову и как бы",
+   "why": "typo (я for и)"
+  },
+  {
+   "chapter": "1.V",
+   "old": "maman, a теперь",
+   "new": "maman, а теперь",
+   "why": "Latin 'a' instead of Cyrillic 'а'"
+  },
+  {
+   "chapter": "2.I",
+   "old": "чрезвычайке странные",
+   "new": "чрезвычайно странные",
+   "why": "typo"
+  },
+  {
+   "chapter": "2.I",
+   "old": "paresseux, a не французский",
+   "new": "paresseux, а не французский",
+   "why": "Latin 'a' instead of Cyrillic 'а'"
+  },
+  {
+   "chapter": "2.I",
+   "old": "довольно бездарей и с луны",
+   "new": "довольно бездарен и с луны",
+   "why": "typo (бездарей for бездарен; EN: rather stupid)"
+  },
+  {
+   "chapter": "2.I",
+   "old": "каким- то вздрагивающим",
+   "new": "каким-то вздрагивающим",
+   "why": "stray space inside a word"
+  },
+  {
+   "chapter": "2.I",
+   "old": "отвел ил слуга",
+   "new": "отвечал слуга",
+   "why": "garbled word (EN: answered)"
+  },
+  {
+   "chapter": "2.I",
+   "old": "народ...Впрочем",
+   "new": "народ... Впрочем",
+   "why": "missing space after ellipsis"
+  },
+  {
+   "chapter": "2.I",
+   "old": "Я вам тог да говорил",
+   "new": "Я вам тогда говорил",
+   "why": "word split by a stray space"
+  },
+  {
+   "chapter": "2.I",
+   "old": "на месте Пожалуйста",
+   "new": "на месте. Пожалуйста",
+   "why": "missing full stop"
+  },
+  {
+   "chapter": "2.I",
+   "old": "Я вдруг от крыл",
+   "new": "Я вдруг открыл",
+   "why": "word split by a stray space"
+  },
+  {
+   "chapter": "2.I",
+   "old": "Пойми те же, что я этого",
+   "new": "Поймите же, что я этого",
+   "why": "word split by a stray space"
+  },
+  {
+   "chapter": "2.I",
+   "old": "начиная разговор; С вашим",
+   "new": "начиная разговор; с вашим",
+   "why": "capital letter after semicolon (scan)"
+  },
+  {
+   "chapter": "2.I",
+   "old": "и подло Именно",
+   "new": "и подло? Именно",
+   "why": "missing question mark"
+  },
+  {
+   "chapter": "2.I",
+   "old": "сверкающих глаз — Правда",
+   "new": "сверкающих глаз. — Правда",
+   "why": "missing full stop"
+  },
+  {
+   "chapter": "2.I",
+   "old": "по тому что Ставрогин",
+   "new": "потому что Ставрогин",
+   "why": "word split by a stray space"
+  },
+  {
+   "chapter": "2.I",
+   "old": "холодно заметил Николай Всеволодович",
+   "new": "холодно заметил Николай Всеволодович.",
+   "why": "missing full stop at paragraph end"
+  },
+  {
+   "chapter": "2.I",
+   "old": "и с некоторою осторожностию",
+   "new": "и с некоторою осторожностию.",
+   "why": "missing full stop at paragraph end"
+  },
+  {
+   "chapter": "2.I",
+   "old": "но не вставал и не уходил",
+   "new": "но не вставал и не уходил.",
+   "why": "missing full stop at paragraph end"
+  },
+  {
+   "chapter": "2.I",
+   "old": "Но Ставрогин не смеялся",
+   "new": "Но Ставрогин не смеялся.",
+   "why": "missing full stop at paragraph end"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.V",
+   "old": "to it's Creator",
+   "new": "to its Creator",
+   "why": "apostrophe error"
+  },
+  {
+   "chapter": "1.V",
+   "old": "and is far as I can judge",
+   "new": "and as far as I can judge",
+   "why": "scan: 'is' for 'as'"
+  },
+  {
+   "chapter": "1.V",
+   "old": "The same L—-n",
+   "new": "The same L—n",
+   "why": "stray hyphen in the dash"
+  },
+  {
+   "chapter": "2.I",
+   "old": "matter-of fact",
+   "new": "matter-of-fact",
+   "why": "missing hyphen"
+  }
+ ],
+ "uncertain": [
+  "1.V EN[102] and EN[109]: 'forçat evadé' lacks the accent (évadé); the Russian has 'évadé'. Probably Garnett's/Gutenberg's own printing, so not changed.",
+  "1.V EN[196]: the paragraph starts 'I haven't quite finished it.' without an opening quotation mark (the verse quote is not closed either); unclear how the printed book had it.",
+  "1.V EN[344] 'And laughter again, Mavriky Nikolaevitch was tall': a comma where a full stop is expected; left alone.",
+  "1.V RU[249]: 'какой-нибудь бывшей характер, burlesque' (expected 'бывший'?) and 'замасленые карты' (single н): possibly original spelling, left alone.",
+  "1.V RU[188]: '\"Полон очень наш стакан\",-' (comma plus hyphen where a comma-dash is expected) and RU[166]-RU[167]: the line 'Молчи, безнадежное сердце! -' ends with a bare hyphen and the next machine paragraph 'и он неистово стукнул...' is its continuation (one paragraph in the original): left alone.",
+  "2.I EN[28]: 'Votre drapeau est un guenille' (should be 'une guenille'; the Russian has 'une guenille'). Looks like an error in the English print/scan; not changed.",
+  "2.I RU[43]: 'А впрочем, вы знаете — Он засмеялся.' has no punctuation before 'Он' (probably 'вы знаете... — Он засмеялся' in the original); not changed.",
+  "2.I EN[357] and EN[372]: the pattern 'word. ... Next' (a Russian ellipsis rendered after a full stop): left alone."
+ ],
+ "source_notes": [
+  "Footnote markers remain in the English: 1.V EN[174] 'a swan.*' with the footnote as a separate paragraph EN[175] ('* From Lebyed, a Swan.'), and EN[257] 'a corner*' with EN[258] ('* In the poorer quarters of Russian towns...') which splits one speech of Pyotr Stepanovitch into three English paragraphs EN[257], EN[258], EN[259]. The footnotes are Garnett's, not in the Russian.",
+  "In 1.V the cockroach fable is verse: the machine pairs it line by line (G174-G187); line order of EN[191]/EN[192] is swapped relative to the Russian (see alignment fix).",
+  "Russian: foreign (French) phrases are scattered in Latin script in both chapters, several of them damaged (in quiétude, forèat, Chere); one Latin 'a' used for the Cyrillic conjunction 'а' in both chapters (1.V RU[327], 2.I RU[25]); several words are split by a stray space (по слать, ото звался, тог да, от крыл, Пойми те, по тому, при надлежащее, in 2.I also 'каким- то'). Also paragraph-final full stops missing in 2.I (RU[40], [195], [416], [433]).",
+  "Several Russian paragraph beginnings carry a leading dash where narration is expected (1.V RU[17] '— Шатов запнулся опять.', and 1.V RU[108] after 'с места.'); 2.I RU[240] merges a speech line and a narrator line in one paragraph (EN splits them correctly, alignment is fine).",
+  "English: Gutenberg text is clean apart from a few typos (it's Creator, and is far as, L—-n, matter-of fact). Garnett's reading throughout: she adds names for pronouns (Stavrogin) and sometimes switches speaker attributions, but I did not report ordinary free phrasing."
+ ],
+ "coverage": "Read every group of both chapters (1.V all 385 groups, 2.I all 437 groups) in both languages, in full; the Russian was read closely sentence by sentence against the English for omissions in the long paragraphs (1.V RU[46], RU[249], RU[360], RU[363]; 2.I RU[4], RU[6]), and Latin/Cyrillic mixing, doubled words and spacing were also checked by a read-only regex pass over the input files; no stretch was only skimmed, but small shifts in meaning inside very long paragraphs could still have slipped through."
+}

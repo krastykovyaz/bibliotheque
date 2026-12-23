@@ -1,0 +1,907 @@
+{
+ "scenes": [
+  {
+   "id": 1,
+   "art": "i01"
+  },
+  {
+   "id": 22,
+   "art": "i02"
+  },
+  {
+   "id": 73,
+   "art": "i03"
+  },
+  {
+   "id": 118,
+   "art": "i04"
+  },
+  {
+   "id": 155,
+   "art": "i05"
+  },
+  {
+   "id": 210,
+   "art": "i06"
+  },
+  {
+   "id": 248,
+   "art": "i07"
+  },
+  {
+   "id": 290,
+   "art": "i08"
+  },
+  {
+   "id": 333,
+   "art": "i09"
+  },
+  {
+   "id": 367,
+   "art": "i10"
+  },
+  {
+   "id": 416,
+   "art": "i11"
+  },
+  {
+   "id": 455,
+   "art": "i12"
+  },
+  {
+   "id": 487,
+   "art": "i13"
+  },
+  {
+   "id": 498,
+   "art": "ii01"
+  },
+  {
+   "id": 543,
+   "art": "ii02"
+  },
+  {
+   "id": 585,
+   "art": "ii03"
+  },
+  {
+   "id": 622,
+   "art": "ii04"
+  },
+  {
+   "id": 662,
+   "art": "ii05"
+  },
+  {
+   "id": 705,
+   "art": "ii06"
+  },
+  {
+   "id": 738,
+   "art": "ii07"
+  },
+  {
+   "id": 774,
+   "art": "ii08"
+  },
+  {
+   "id": 806,
+   "art": "ii09"
+  },
+  {
+   "id": 845,
+   "art": "ii10"
+  },
+  {
+   "id": 872,
+   "art": "iii01"
+  },
+  {
+   "id": 893,
+   "art": "iii02"
+  },
+  {
+   "id": 922,
+   "art": "iii03"
+  },
+  {
+   "id": 935,
+   "art": "iii04"
+  },
+  {
+   "id": 959,
+   "art": "iii05"
+  },
+  {
+   "id": 986,
+   "art": "iii06"
+  },
+  {
+   "id": 1006,
+   "art": "iii07"
+  },
+  {
+   "id": 1040,
+   "art": "iii08"
+  },
+  {
+   "id": 1071,
+   "art": "iii09"
+  },
+  {
+   "id": 1101,
+   "art": "iii10"
+  },
+  {
+   "id": 1142,
+   "art": "iii11"
+  },
+  {
+   "id": 1179,
+   "art": "iii12"
+  },
+  {
+   "id": 1186,
+   "art": "iv01"
+  },
+  {
+   "id": 1215,
+   "art": "iv02"
+  },
+  {
+   "id": 1247,
+   "art": "iv03"
+  },
+  {
+   "id": 1270,
+   "art": "iv04"
+  },
+  {
+   "id": 1313,
+   "art": "iv05"
+  },
+  {
+   "id": 1340,
+   "art": "iv06"
+  },
+  {
+   "id": 1376,
+   "art": "iv07"
+  },
+  {
+   "id": 1414,
+   "art": "iv08"
+  }
+ ],
+ "art_alt": {
+  "i01": "Kleshtch, the Baron, Nastya, Kvashnya in the cellar",
+  "i02": "Satine, the Actor, the Baron, Kvashnya in the cellar",
+  "i03": "Satine, Kleshtch, the Actor, Bubnoff in the cellar",
+  "i04": "Kostilyoff, Kleshtch, the Actor, Bubnoff in the cellar",
+  "i05": "Pepel, Satine, Kostilyoff, the Actor in the cellar",
+  "i06": "Pepel, Satine, Kleshtch, the Actor in the cellar",
+  "i07": "Pepel, Natasha, Kleshtch, Bubnoff in the cellar",
+  "i08": "Luka, Pepel, the Baron, Bubnoff in the cellar",
+  "i09": "Luka, the Baron, Bubnoff, Alyoshka in the cellar",
+  "i10": "Luka, Vassilisa, Bubnoff, Alyoshka in the cellar",
+  "i11": "Luka, Nastya, Bubnoff, Miedviedieff in the cellar",
+  "i12": "Luka, Kvashnya, Bubnoff, Miedviedieff in the cellar",
+  "i13": "Luka, Anna in the cellar",
+  "ii01": "Anna, Bubnoff, Zob, the Tartar in the cellar",
+  "ii02": "Luka, Satine, the Actor, Zob in the cellar",
+  "ii03": "Luka, Anna, the Actor, Miedviedieff in the cellar",
+  "ii04": "Luka, Pepel, Bubnoff, Miedviedieff in the cellar",
+  "ii05": "Luka, Pepel, Vassilisa, Bubnoff in the cellar",
+  "ii06": "Pepel, Vassilisa in the cellar",
+  "ii07": "Luka, Pepel, Vassilisa, Kostilyoff in the cellar",
+  "ii08": "Luka, Pepel, the Actor in the cellar",
+  "ii09": "Natasha, the Actor, Bubnoff, Zob in the cellar",
+  "ii10": "Satine, Kleshtch, the Actor, Zob in the cellar",
+  "iii01": "Natasha, the Baron, Nastya, Bubnoff in the waste ground",
+  "iii02": "Natasha, the Baron, Nastya, Bubnoff in the waste ground",
+  "iii03": "Luka, Natasha in the waste ground",
+  "iii04": "Luka, Pepel, Kleshtch, Bubnoff in the waste ground",
+  "iii05": "Luka, Pepel, Natasha, Bubnoff in the waste ground",
+  "iii06": "Luka, Pepel, Natasha in the waste ground",
+  "iii07": "Luka, Pepel, Vassilisa, Kostilyoff in the waste ground",
+  "iii08": "Luka, Vassilisa, Kostilyoff, Bubnoff in the waste ground",
+  "iii09": "Luka, Satine, Kleshtch, the Actor in the waste ground",
+  "iii10": "Luka, Satine, Vassilisa, Kostilyoff in the waste ground",
+  "iii11": "Pepel, Satine, Natasha, Vassilisa in the waste ground",
+  "iii12": "Satine in the waste ground",
+  "iv01": "Satine, Kleshtch, the Baron, the Tartar in the cellar",
+  "iv02": "Satine, the Actor, the Baron, Nastya in the cellar",
+  "iv03": "Satine, the Baron, Nastya in the cellar",
+  "iv04": "Satine, Kleshtch, the Baron, Nastya in the cellar",
+  "iv05": "Satine, Kleshtch, the Baron in the cellar",
+  "iv06": "Satine, the Actor, Bubnoff, Miedviedieff in the cellar",
+  "iv07": "Kvashnya, Bubnoff, Miedviedieff, Alyoshka in the cellar",
+  "iv08": "Kvashnya, Bubnoff, Alyoshka, Zob in the cellar",
+  "1_cellar": "Kvashnya at the samovar, Bubnoff, Kleshtch, Nastya and the Baron in the morning cellar",
+  "2_cards": "Luka at Anna's bed while Satine, Bubnoff and the Tartar play cards in the evening cellar",
+  "3_waste": "Pepel, Natasha, Luka and Vassilisa on the waste ground by the red brick wall",
+  "4_night": "Satine, the Baron, Nastya, Kleshtch and the Actor in the night cellar"
+ },
+ "focus": {
+  "i01": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i02": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i03": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i04": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i05": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i06": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i07": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i08": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i09": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i10": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i11": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i12": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "i13": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "ii01": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii02": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii03": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii04": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii05": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii06": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "ii07": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii08": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "ii09": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "ii10": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii01": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii02": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii03": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "iii04": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii05": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii06": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "iii07": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii08": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii09": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii10": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii11": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iii12": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "iv01": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iv02": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iv03": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "iv04": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iv05": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.5,
+    0.55
+   ]
+  ],
+  "iv06": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iv07": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "iv08": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "1_cellar": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "2_cards": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ],
+  "3_waste": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.4,
+    0.55
+   ]
+  ],
+  "4_night": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.21,
+    0.55
+   ],
+   [
+    0.35,
+    0.55
+   ]
+  ]
+ },
+ "fx": {
+  "ii01": "flicker",
+  "ii02": "flicker",
+  "ii03": "flicker",
+  "ii04": "flicker",
+  "ii05": "flicker",
+  "ii06": "flicker",
+  "ii07": "flicker",
+  "ii08": "flicker",
+  "ii09": "flicker",
+  "ii10": "flicker",
+  "iv01": "flicker",
+  "iv02": "flicker",
+  "iv03": "flicker",
+  "iv04": "flicker",
+  "iv05": "flicker",
+  "iv06": "flicker",
+  "iv07": "flicker",
+  "iv08": "flicker",
+  "2_cards": "flicker",
+  "4_night": "flicker"
+ }
+}

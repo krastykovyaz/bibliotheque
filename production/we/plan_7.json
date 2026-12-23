@@ -1,0 +1,200 @@
+[
+ {
+  "part": "31",
+  "paragraph": 1,
+  "name": "701_gazette_morning",
+  "func": "gazette_morning",
+  "people": true,
+  "desc": "D-503 in his glass room, pink morning sun, holding the State Gazette in both hands, relieved and stunned",
+  "minutes": 2.4
+ },
+ {
+  "part": "31",
+  "paragraph": 14,
+  "name": "702_machines_without_dreams",
+  "func": "machines_without_dreams",
+  "people": false,
+  "desc": "The great machine hall of the One State, seen wide and slightly from above: the poem of the State Gazette about perfect machines. Use sky/city-free interior: draw your own back wall of pale blue-grey glass and steel (rect, vgrad), a long perspective row of enormous polished machines: a giant dynamo with a copper-gold coil drum on the left, a tall pump cylinder in the centre with a bright round glass dial, a pair of pistons/crank wheels on the right, cranes with hooks hanging on rails from the ceiling. Everything is exactly symmetrical, pendulum-exact; a big pendulum clock-like rhythm: rows of identical pistons all caught at the same angle. Cool blue-grey and steel palette with sunlit white glints and a few gold badge-yellow lamps; a faint pink morning sun streaming through high glass windows making long light bars on the floor. Mood: cold perfection, no dream, no smile. Make the pump cylinder's shiny face look slightly like a blank face (no eyes) as a quiet joke. No people.",
+  "minutes": 3.0
+ },
+ {
+  "part": "31",
+  "paragraph": 31,
+  "name": "703_operation_window",
+  "func": "operation_window",
+  "people": true,
+  "desc": "Knot of numbers with foreheads pressed to the glass wall of an Auditorium, inside a white table with a patient (silhouette), wind",
+  "minutes": 2.2
+ },
+ {
+  "part": "31",
+  "paragraph": 36,
+  "name": "704_integral_dock_icy",
+  "func": "integral_dock_icy",
+  "people": false,
+  "desc": "The INTEGRAL on its dock, close and low-angle, bluish-icy, glittering, late morning with a storm coming. Use dock(ship=True) as the base but add on top: a big cold white-blue glow behind the ship, long ice-blue reflections on the glass floor, sparkles (little four-point stars) along the hull and the struts, clouds_of() of dark cast-iron cloud masses starting to gather at the top corners of the sky, and wind() streaks. A coil of heavy cables and a row of lit engine-room portholes along the keel (warm yellow dots) to hint at the humming dynamo. Mood: mighty glass monster, silent, waiting; the day is lit but something is wrong. No people.",
+  "minutes": 2.3
+ },
+ {
+  "part": "31",
+  "paragraph": 43,
+  "name": "705_u_at_the_table",
+  "func": "u_at_the_table",
+  "people": true,
+  "desc": "U sits at D's glass table, bony, straight, cheek on hand, he comes in",
+  "minutes": 2.0
+ },
+ {
+  "part": "31",
+  "paragraph": 55,
+  "name": "706_at_her_feet",
+  "func": "at_her_feet",
+  "people": true,
+  "desc": "In the Ancient House room D sits on the floor beside I-330's chair, arms round her legs, head thrown back, storm at the window",
+  "minutes": 2.4
+ },
+ {
+  "part": "31",
+  "paragraph": 66,
+  "name": "707_farewell_kiss",
+  "func": "farewell_kiss",
+  "people": true,
+  "desc": "I-330 stands with hands on D's shoulders, long look, then she draws him to her; storm light",
+  "minutes": 2.2
+ },
+ {
+  "part": "32",
+  "paragraph": 1,
+  "name": "708_midnight_clock",
+  "func": "midnight_clock",
+  "people": false,
+  "desc": "D-503's glass room at night, empty: the loneliness before the day after tomorrow. Use glass_room(view=False)-like structure but at night: build your own dark version: glass walls black-blue, the city beyond as lit cubes (can reuse night_city() as the background layer by calling it first, then draw the room frame, floor, and furniture over it: glass_bed(250, 730, 1.15), glass_table(780, 700, 1.4), folding_chair(1050, 706, 1.0, -1), table_of_hours(1170, 260, 1.0) dimmed with a dark translucent rect over it). On the glass table: an open notebook with a small round black-faced clock whose single little black hand crawls towards midnight (draw a big readable clock face as a close detail, ~100 px, with a cold white disk glow around it), a pink ticket lying beside. A single lamp of cold white light; searchlight beams crossing the sky outside; wind blowing a few scraps of paper across the windows. Colours: deep indigo, steel, a cold white lamp, one touch of pink. No people.",
+  "minutes": 3.0
+ },
+ {
+  "part": "32",
+  "paragraph": 4,
+  "name": "709_fuel_drawing",
+  "func": "fuel_drawing",
+  "people": true,
+  "desc": "The Second Builder and D bend over a projection drawing in the engine office, dial reading 15, D's hand trembling",
+  "minutes": 2.0
+ },
+ {
+  "part": "32",
+  "paragraph": 18,
+  "name": "710_auditorium_chain",
+  "func": "auditorium_chain",
+  "people": true,
+  "desc": "A slow column of the Guardians and Operated men exits the Auditorium doors, the chain closes on the panicked crowd in the wind",
+  "minutes": 2.6
+ },
+ {
+  "part": "32",
+  "paragraph": 24,
+  "name": "711_o_at_the_door",
+  "func": "o_at_the_door",
+  "people": true,
+  "desc": "O-90 sunk down the wall in a doorway at dusk, hands over her face, D bending to her",
+  "minutes": 2.0
+ },
+ {
+  "part": "32",
+  "paragraph": 32,
+  "name": "712_three_in_the_dusk",
+  "func": "three_in_the_dusk",
+  "people": true,
+  "desc": "D and O walk along the darkening street, S-4711 follows a few steps behind, shadow in the puddles",
+  "minutes": 2.4
+ },
+ {
+  "part": "32",
+  "paragraph": 38,
+  "name": "713_vestibule_shadow",
+  "func": "vestibule_shadow",
+  "people": true,
+  "desc": "The vestibule of D's house, U's table, O sunk in a chair, a shadow of S behind the glass wall, the note in D's hand",
+  "minutes": 2.4
+ },
+ {
+  "part": "33",
+  "paragraph": 1,
+  "name": "714_last_room",
+  "func": "last_room",
+  "people": false,
+  "desc": "The last morning in D-503's glass room, seen as if abandoned in haste. Use glass_room(view=True) as the base (it already has glass walls, bed, glass table, folding chair, the Table of Hours, a door). Then change the light to an uneasy grey-pink morning (a translucent grey-violet rect over the sky area, a sickly pale sun). On top add: a State Gazette sheet lying crumpled on the floor in the foreground centre (a white skewed rectangle with black rule lines and one bold black block of headline), a bookshelf with gold-bound volumes of the Gazette on the left wall (draw a tall shelf with rows of gold spines), one folding chair knocked over, the glass table drawer open, with a few white pages of manuscript scattered on the floor, a pink ticket under the table, and the door slightly ajar showing a bright white corridor. Mood: someone left forever in a hurry; silence. No people.",
+  "minutes": 1.8
+ },
+ {
+  "part": "34",
+  "paragraph": 1,
+  "name": "715_boarding_the_integral",
+  "func": "boarding_the_integral",
+  "people": false,
+  "desc": "The INTEGRAL at the very beginning of the trial flight, grey and cold, seen from a low angle at the foot of the dock gangway. Use dock(ship=True) as the base then overpaint the day sky: a dull cast-iron-grey sky (vgrad from #6b7584 to #aab2bf), heavy clouds, streaks of wind. A long steel gangway rising from the front lower left up into the glass hull of the ship; all portholes and glass cells of the ship lit with yellow-white light, as a gigantic hive full of lit cells. Water ballast pools on the floor with grey reflections, tall gantries with the cables released, a thin blue vein of water in a channel in the foreground. Cold blue-grey palette, a single red signal lamp near the stern. Mood: dread, last moment before the start. No people.",
+  "minutes": 2.2
+ },
+ {
+  "part": "34",
+  "paragraph": 12,
+  "name": "716_corridor_glimpse",
+  "func": "corridor_glimpse",
+  "people": true,
+  "desc": "Narrow corridor of the INTEGRAL, grey faces, among them for a second I-330 with hair pulled low",
+  "minutes": 2.6
+ },
+ {
+  "part": "34",
+  "paragraph": 15,
+  "name": "717_command_cabin_up",
+  "func": "command_cabin_up",
+  "people": true,
+  "desc": "D at the command console, crew with grey rayless faces, cast-iron sky through glass, blue water veins below",
+  "minutes": 2.0
+ },
+ {
+  "part": "34",
+  "paragraph": 18,
+  "name": "718_black_sunny_night",
+  "func": "black_sunny_night",
+  "people": false,
+  "desc": "The INTEGRAL in space beyond the atmosphere, an uncanny black starry sunny night: a black sky packed with stars (stars(n=260) on a pure #05060c fill), a blinding white-gold sun with a big glow and sharp spikes in the upper right (glow plus several thin triangular rays), and the INTEGRAL (integral_ship(x, y, s, tilt=-8, flames=True) from we_common, about 0.8 scale, lower left centre) flying up through it, lit by the sun on one side and deep blue-black on the other. Far below on the bottom edge: a thin curve of the earth's atmosphere as a pale blue rim over a cast-iron cloud layer and a tiny grey patch of the city, with a trace of a silver wake behind the ship. Mood: silence, deafness, beauty and fear. No people.",
+  "minutes": 2.6
+ },
+ {
+  "part": "34",
+  "paragraph": 32,
+  "name": "719_radio_room_i330",
+  "func": "radio_room_i330",
+  "people": true,
+  "desc": "I-330 in a winged listening helmet in the radio-telephone room, taller than ever, flashing; D bursts in",
+  "minutes": 2.6
+ },
+ {
+  "part": "34",
+  "paragraph": 46,
+  "name": "720_green_desert_rail",
+  "func": "green_desert_rail",
+  "people": true,
+  "desc": "The crew leaning on the glass rail of the INTEGRAL deck, from behind, looking down at the endless green desert; a brown swift spot",
+  "minutes": 2.4
+ },
+ {
+  "part": "34",
+  "paragraph": 55,
+  "name": "721_dinner_hall_ranks",
+  "func": "dinner_hall_ranks",
+  "people": true,
+  "desc": "Dinner hall of the INTEGRAL, ranks in fours at the tables, the clock about to strike 12, D and I-330, the Guardian on shoulders above heads",
+  "minutes": 3.0
+ },
+ {
+  "part": "34",
+  "paragraph": 75,
+  "name": "722_the_fall",
+  "func": "the_fall",
+  "people": true,
+  "desc": "The command cabin as the ship falls: D thrown against the console, the Second Builder's faience-white face shouting",
+  "minutes": 1.8
+ }
+]

@@ -1,0 +1,135 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "4.XXII",
+   "ru_par": 37,
+   "en_par": 42,
+   "kind": "omission",
+   "ru": "«Какая разница между мною и государем? Государь делает развод — и никому оттого не лучше, а я сделал развод, и троим стало лучше… Или: какое сходство…",
+   "en": "an idea had just struck him for a riddle turning on his successful achievement",
+   "note": "Garnett summarizes the riddle instead of giving its text (the joke about the Tsar and divorce)."
+  },
+  {
+   "chapter": "4.XXIII",
+   "ru_par": 34,
+   "en_par": 34,
+   "kind": "addition",
+   "ru": "на своей квартире",
+   "en": "in his house at Petersburg",
+   "note": "'квартира' became 'house'; 'at Petersburg' added."
+  },
+  {
+   "chapter": "5.I",
+   "ru_par": 12,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "обедню, всенощную и вечерние правила",
+   "en": "the litany, the evening service and the midnight service",
+   "note": "Liturgy, vigil and evening prayers rendered loosely; 'litany' for обедня."
+  },
+  {
+   "chapter": "5.I",
+   "ru_par": 14,
+   "en_par": 14,
+   "kind": "mistranslation",
+   "ru": "«Господи помилуй», которые звучали как «помилос, помилос»",
+   "en": "“Lord, have mercy on us!” which resounded with an echo",
+   "note": "The gabbled 'помилос' sound and Levin's later 'Опять помилос' joke is lost; replaced by 'echo'."
+  },
+  {
+   "chapter": "5.II",
+   "ru_par": 6,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "пишет сочинение о питании",
+   "en": "writing a work on the digestive organs of the....",
+   "note": "'о питании' (on nutrition) rendered as 'digestive organs'."
+  },
+  {
+   "chapter": "5.II",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "Ну, уж не путайте!",
+   "en": "Now, make a muddle of it!",
+   "note": "Sense reversed: Katavasov says 'don't muddle things up'."
+  },
+  {
+   "chapter": "5.II",
+   "ru_par": 31,
+   "en_par": 31,
+   "kind": "omission",
+   "ru": "Никто не ждал его.",
+   "en": "",
+   "note": "Sentence omitted."
+  },
+  {
+   "chapter": "5.II",
+   "ru_par": 32,
+   "en_par": 32,
+   "kind": "mistranslation",
+   "ru": "Как ты, как же вы (до этого последнего дня она говорила ему то «ты», то «вы»)?",
+   "en": "“Kostya! Konstantin Dmitrievitch!” (These latter days she used these names almost alternately.)",
+   "note": "The ты/вы alternation is replaced by an invented alternation of names."
+  },
+  {
+   "chapter": "5.II",
+   "ru_par": 34,
+   "en_par": 34,
+   "kind": "mistranslation",
+   "ru": "решительно говоря ему «ты»",
+   "en": "definitely adopting this familiar name",
+   "note": "Same ты/вы substitution: 'Kostya' instead of the familiar pronoun."
+  },
+  {
+   "chapter": "5.IV",
+   "ru_par": 26,
+   "en_par": 26,
+   "kind": "mistranslation",
+   "ru": "«Бла-го-сло-ви, вла-дыко!»",
+   "en": "“Blessed be the name of the Lord,”",
+   "note": "Deacon's call is 'Bless, master'; rendered with a different formula."
+  },
+  {
+   "chapter": "5.IV",
+   "ru_par": 31,
+   "en_par": 31,
+   "kind": "addition",
+   "ru": "Когда дьякон кончил ектенью",
+   "en": "When the deacon had finished the prayer for the Imperial family",
+   "note": "'ектенья' (litany) specified as prayer for the Imperial family; not in the Russian."
+  },
+  {
+   "chapter": "5.VI",
+   "ru_par": 6,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "«Исаие ликуй»",
+   "en": "“Glory to God.”",
+   "note": "Hymn 'Isaiah, rejoice' replaced by a different phrase."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.XXIII",
+   "old": "не смотрела да него",
+   "new": "не смотрела на него",
+   "why": "typo 'да' for 'на'"
+  },
+  {
+   "chapter": "5.I",
+   "old": "когды вы воззрите",
+   "new": "когда вы воззрите",
+   "why": "typo 'когды'"
+  },
+  {
+   "chapter": "5.IV",
+   "old": "что я?\"",
+   "new": "что я?»",
+   "why": "ASCII quote instead of closing guillemet"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read every machine group of 4.XXII, 4.XXIII, 5.I-5.VII in full (RU and EN side by side) and checked alignment paragraph by paragraph; all machine groups looked correct, so no alignment fixes. Differences list covers substantive items I noticed on a close read; minor wording drift and a few small trims (e.g. 'twice' in 5.IV R37, 'старшая' in 5.V R1, 'гражданским чином' in 5.VII R9) were not listed. A regex scan was run for Latin/digit letters in Russian words, doubled words, and spacing; EN had no clear typos. Fixes were verified only against the displayed text; ru_fixes 'old' strings were each seen once."
+}

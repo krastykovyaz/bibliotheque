@@ -1,0 +1,56 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.4.IV",
+   "replace_groups_from_index": 37,
+   "replace_groups_to_index": 38,
+   "new_groups": [
+    {
+     "ru": [
+      38,
+      39,
+      40
+     ],
+     "en": [
+      37,
+      38,
+      39
+     ]
+    }
+   ],
+   "why": "RU[40] 'Граф и Семен смотрели на него' is rendered by the last sentence of EN[38]; the machine put it in the next group."
+  }
+ ],
+ "differences": [],
+ "ru_fixes": [],
+ "en_fixes": [
+  {
+   "chapter": "2.4.VI",
+   "old": "The way to Iligin’s upland",
+   "new": "The way to Ilágin’s upland",
+   "why": "misspelling of the name Ilágin"
+  }
+ ],
+ "ru_source_decisions": [],
+ "captions": {
+  "2.4.III": {
+   "en": "Morning of the wolf hunt",
+   "ru": "Утро перед волчьей охотой"
+  },
+  "2.4.IV": {
+   "en": "The hunt at the Otrádnoe covert",
+   "ru": "Охота в Отрадненском заказе"
+  },
+  "2.4.V": {
+   "en": "Nicholas and Daniel take the wolf",
+   "ru": "Николай и Данило берут матерого волка"
+  },
+  "2.4.VI": {
+   "en": "Ilágin and the hare coursing",
+   "ru": "Илагин и травля зайца"
+  }
+ },
+ "uncertain": [],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in these four files. Translation is complete and faithful throughout; only free phrasing found.",
+ "coverage": "All groups of 2.4.III-2.4.VI read in full, both languages; no skimming."
+}

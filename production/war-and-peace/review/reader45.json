@@ -1,0 +1,48 @@
+{
+"alignment_fixes": [
+ {"chapter":"3.2.XIV","replace_groups_from_index":6,"replace_groups_to_index":6,"new_groups":[{"ru":[6],"en":[8,9]},{"ru":[7],"en":[10]},{"ru":[8],"en":[11]}],"why":"Machine merged three Russian paragraphs (Rostov's rage; the crowd's confusion; Karp's retort) into one group; they pair one by one with EN 8-9, 10, 11."}
+],
+"differences": [
+ {"chapter":"3.2.XII","ru_par":3,"en_par":4,"kind":"addition","ru":"Он измученным, усталым голосом говорил что-то с Тихоном. Ему видно хотелось поговорить.","en":"speaking of the Crimea and its warm nights and of the Empress","note":"Maude's English adds what Prince Bolkónski was saying to Tíkhon; the 1937 Russian text (both WS and AZ) has no such clause."}
+],
+"ru_fixes": [
+ {"chapter":"3.2.XI","old":"благодарность пли испуг","new":"благодарность или испуг","why":"typo п for и"},
+ {"chapter":"3.2.XIII","old":"с сморщенными лицами п редкими","new":"с сморщенными лицами и редкими","why":"typo п for и (AZ has и)"},
+ {"chapter":"3.2.XIII","old":"человек в бедой шляпе","new":"человек в белой шляпе","why":"typo бедой for белой (English: white hat)"},
+ {"chapter":"3.2.XIV","old":"к толпе, И чем ближе","new":"к толпе. И чем ближе","why":"stray comma and capital: sentence break"},
+ {"chapter":"3.2.XIV","old":"кричал па него Карп","new":"кричал на него Карп","why":"typo па for на"},
+ {"chapter":"3.2.XIV","old":"слова, по и ей казалось","new":"слова, но и ей казалось","why":"typo по for но"},
+ {"chapter":"3.2.XIV","old":"он для. того, чтобы","new":"он для того, чтобы","why":"stray period"},
+ {"chapter":"3.2.XV","old":"отвечал князь Андреи,","new":"отвечал князь Андрей,","why":"typo Андреи"},
+ {"chapter":"3.2.XV","old":"Очень рад. князь, очень рад","new":"Очень рад, князь, очень рад","why":"period for comma before lowercase"},
+ {"chapter":"3.2.XV","old":"в особенности но той силе","new":"в особенности по той силе","why":"typo но for по"},
+ {"chapter":"3.2.XVI","old":"Les chevaliers du Gygne","new":"Les chevaliers du Cygne","why":"typo G for C (the same title is spelled Cygne earlier in the chapter)"}
+],
+"en_fixes": [
+ {"chapter":"3.2.XIV","old":"moved unconciously with","new":"moved unconsciously with","why":"typo"},
+ {"chapter":"3.2.XVI","old":"and made them Turks eat","new":"and made the Turks eat","why":"typo them for the"},
+ {"chapter":"3.2.XVI","old":"[(2) “When in doubt","new":"[“When in doubt","why":"stray footnote marker (2)"},
+ {"chapter":"3.2.XVI","old":"do nothing.”](2)—he","new":"do nothing.”]—he","why":"stray footnote marker (2)"}
+],
+"ru_source_decisions": [
+ {"chapter":"3.2.XI","ru_par":2,"decision":"ws","note":"AZ 'приедут ж поедем' is a typo; WS 'и поедем' is right."},
+ {"chapter":"3.2.XII","ru_par":3,"decision":"ws","note":"Differences are only quote style plus AZ typos (ейв, ж зарыдала, ока); WS is right."},
+ {"chapter":"3.2.XIII","ru_par":9,"decision":"az","note":"WS 'п редкими бородами' is a typo; AZ 'и редкими' is right (fixed via ru_fixes)."},
+ {"chapter":"3.2.XIV","ru_par":9,"decision":"ws","note":"AZ 'вит она и вся' is a typo; WS 'вот' is right."},
+ {"chapter":"3.2.XIV","ru_par":37,"decision":"ws","note":"AZ 'прикрои' is a typo; WS 'прикрой' is right."}
+],
+"captions": {
+ "3.2.XI": {"en":"Princess Mary and the peasants","ru":"Княжна Марья и мужики"},
+ "3.2.XII": {"en":"Princess Mary's night of memories","ru":"Ночные воспоминания княжны Марьи"},
+ "3.2.XIII": {"en":"Rostóv rides into Boguchárovo","ru":"Ростов в Богучарове"},
+ "3.2.XIV": {"en":"Rostóv quells the peasants' revolt","ru":"Ростов усмиряет бунт мужиков"},
+ "3.2.XV": {"en":"Prince Andrew meets Kutúzov and Denísov","ru":"Князь Андрей, Денисов и Кутузов"},
+ "3.2.XVI": {"en":"Kutúzov and Prince Andrew talk","ru":"Разговор Кутузова с князем Андреем"}
+},
+"uncertain": [
+ "3.2.XIV RU[47]: 'по и ей казалось' fixed to 'но и ей' on the strength of the sense (Maude: 'happiness did not appear impossible'); the printed 1937 text is believed to read 'но'.",
+ "3.2.XV EN[5],[7],[9],[25],[31],[33]: Maude renders Denísov's burr (w for r) which the Russian text does not print; left as is, original rendering, not a fault."
+],
+"source_notes": "Chapter 3.2.XV and 3.2.XVI files had no disagreement block. Maude's English occasionally carries stray footnote markers '(2)' (3.2.XVI EN[16]). Chapter 3.2.XII Maude has the Crimea/Empress clause absent from the 1937 Russian.",
+"coverage": "All six chapters (3.2.XI to 3.2.XVI) read in full, every group, Russian and English; no skimming."
+}

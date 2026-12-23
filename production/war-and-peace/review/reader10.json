@@ -1,0 +1,67 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "1.2.IX",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "omission",
+   "ru": "в ушах его раздавалась пальба ружей и орудий, которая сливалась со стуком колес и впечатлением победы",
+   "en": "his ears seemed filled with the rattle of the wheels and the sensation of victory",
+   "note": "The roar of muskets and guns in his ears is not rendered."
+  },
+  {
+   "chapter": "1.2.VIII",
+   "ru_par": 9,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "сказал начальник скучливым голосом",
+   "en": "said the colonel in a bored voice",
+   "note": "Russian: the commander (the rearguard chief who appeared on the bridge, EN[7] 'the commander'); Maude calls him 'the colonel', which collides with the regimental colonel Schubert later. Probably Maude's own choice; not for correction."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "ru_source_decisions": [
+  {
+   "chapter": "1.2.VII",
+   "ru_par": 20,
+   "decision": "ws",
+   "note": "WS 'матушкỳ' keeps the stress mark on the last syllable (the sentence says the soldier stresses the last syllable); AZ 'матушкС' is a garbled accent character. WS is right."
+  }
+ ],
+ "captions": {
+  "1.2.V": {
+   "en": "Rostóv refuses to apologize; news of Mack",
+   "ru": "Ростов не хочет извиниться; весть о Маке"
+  },
+  "1.2.VI": {
+   "en": "Rearguard at the bridge over the Enns",
+   "ru": "Ариергард у моста через Энс"
+  },
+  "1.2.VII": {
+   "en": "The crush on the bridge at Enns",
+   "ru": "Давка на мосту у Энса"
+  },
+  "1.2.VIII": {
+   "en": "Hussars burn the bridge under fire",
+   "ru": "Гусары жгут мост под огнем"
+  },
+  "1.2.IX": {
+   "en": "Prince Andrew brings news to Brünn",
+   "ru": "Князь Андрей с известием в Брюнне"
+  }
+ },
+ "uncertain": [
+  {
+   "chapter": "1.2.VII",
+   "note": "RU[4] 'кутасы' (tassels) rendered 'shoulder straps' by Maude; ordinary free rendering, left alone."
+  },
+  {
+   "chapter": "1.2.VIII",
+   "note": "EN[25] 'interrupted the officer of the suite, \"You must be quick' has capital Y after a comma; style, left."
+  }
+ ],
+ "source_notes": "No systematic problems: groups 1.2.V-IX are correctly paired (merged/split groups such as 1.2.VI G24, 1.2.VII G2, 1.2.IX G5/G6/G11 are right). Maude's lisping (Wostóv, dwink) matches Denísov's 'р' defect in the Russian and is deliberate.",
+ "coverage": "All five chapters (1.2.V to 1.2.IX) read completely, every group in both languages, plus a mechanical scan for doubled words, stray asterisks, double spaces and mixed-script words which found nothing."
+}

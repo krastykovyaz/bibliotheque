@@ -1,0 +1,96 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "7.XX",
+   "ru_par": 7,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "Членом агентства",
+   "en": "secretary of the agency",
+   "note": "\"Членом\" = a member (of the board), not \"secretary\"."
+  },
+  {
+   "chapter": "7.XXI",
+   "ru_par": 42,
+   "en_par": 40,
+   "kind": "mistranslation",
+   "ru": "чтобы не лишиться света",
+   "en": "to shut out the light",
+   "note": "Sense inverted: not to close one's eyes in order not to lose the light, not 'to shut out the light'."
+  },
+  {
+   "chapter": "7.XXIII",
+   "ru_par": 12,
+   "en_par": 11,
+   "kind": "softened",
+   "ru": "взорвали ее",
+   "en": "aroused her",
+   "note": "'Взорвали' = blew her up / enraged; 'aroused' is much weaker."
+  },
+  {
+   "chapter": "7.XXIII",
+   "ru_par": 19,
+   "en_par": 17,
+   "kind": "addition",
+   "ru": "и мы уедем",
+   "en": "and we will go away tomorrow",
+   "note": "'Tomorrow' is not in the Russian."
+  },
+  {
+   "chapter": "7.XXV",
+   "ru_par": 47,
+   "en_par": 47,
+   "kind": "omission",
+   "ru": "а в середу надо ехать",
+   "en": "I shall get a good half",
+   "note": "Yashvin's 'on Wednesday I must go' is dropped, and 'but I shall get a good half' is added (not in Russian)."
+  },
+  {
+   "chapter": "7.XXVII",
+   "ru_par": 10,
+   "en_par": 9,
+   "kind": "addition",
+   "ru": "с черными волосами",
+   "en": "with her black, curly hair",
+   "note": "'Curly' is not in the Russian."
+  },
+  {
+   "chapter": "7.XXVII",
+   "ru_par": 11,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "Прошло двенадцать минут",
+   "en": "Twenty minutes had passed",
+   "note": "Twelve minutes in Russian, twenty in English."
+  },
+  {
+   "chapter": "7.XXVII",
+   "ru_par": 18,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "Они уехали на Нижегородскую дорогу",
+   "en": "The count had driven off on the lower city road",
+   "note": "Nizhny Novgorod road (Нижегородская) rendered as 'lower city road'; Garnett's own later 'Nizhni road' (7.XXIX) shows the right reading."
+  },
+  {
+   "chapter": "7.XXIX",
+   "ru_par": 15,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "приказал ехать на вокзал",
+   "en": "told the coachman to drive to the booking-office",
+   "note": "'Вокзал' is the railway station, not the booking office."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [
+  {
+   "chapter": "7.XXV",
+   "old": "tant pis pour elle. But",
+   "new": "tant pis pour elle.” But",
+   "why": "closing quotation mark missing after the thought"
+  }
+ ],
+ "coverage": "Read all ten chapters of group 22 (7.XX-7.XXIX), every RU/EN pair, in full via show.py output. Machine alignment is sound: every grouping (2:1, 1:2, 4:3 etc.) matches the actual content, so no alignment fixes. Differences listed are only the clear mistranslations/additions/omissions I noticed on a close paired reading; Garnett is generally faithful in these chapters, and a few subtle small shifts may have been missed. Ran a script for digits, mixed Latin/Cyrillic words and doubled words in both languages: no RU scan errors found (Latin words such as train, costume de natation, Landau are authentic Tolstoy), so ru_fixes is empty. Only one EN fix (a missing closing quote)."
+}

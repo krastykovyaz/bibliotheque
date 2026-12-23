@@ -1,0 +1,275 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "8.III",
+   "replace_groups_from_index": 14,
+   "replace_groups_to_index": 15,
+   "new_groups": [
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      15,
+      16
+     ],
+     "en": [
+      15
+     ]
+    }
+   ],
+   "why": "E15 begins with the old man's line (R15) and then covers Katavasov's reply (R16); machine put R15 with the preceding paragraph."
+  },
+  {
+   "chapter": "8.X",
+   "replace_groups_from_index": 10,
+   "replace_groups_to_index": 11,
+   "new_groups": [
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      12,
+      13
+     ],
+     "en": [
+      11,
+      12
+     ]
+    }
+   ],
+   "why": "E11 ('Whether he were acting rightly or wrongly...') translates R12, not R11."
+  },
+  {
+   "chapter": "8.XI",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      4
+     ]
+    }
+   ],
+   "why": "Machine groups were shifted by one from R4 on: E0=R0+R1, E1=R2, E2=R3, E3=R4, and R5 ('Целый день этот Левин... Что же я такое?') has no English counterpart; E4=R6."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "7.XXX",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "addition",
+   "ru": "The zest is gone.",
+   "en": "The zest is gone, as the English say.",
+   "note": "Garnett adds 'as the English say'; RU just leaves the phrase in English."
+  },
+  {
+   "chapter": "7.XXXI",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "в штиблетах ... шляпу с галуном",
+   "en": "in top-boots ... hat, with its colored band",
+   "note": "штиблеты are low shoes, not top-boots; галун is gold braid, not a colored band."
+  },
+  {
+   "chapter": "7.XXXI",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "заговорил с женой по-французски о том, что ему еще менее, чем курить, нужно было говорить",
+   "en": "said to his wife in French something about caring less to smoke than to talk",
+   "note": "RU: he spoke of things he needed to speak of even less than to smoke; EN garbles the sense."
+  },
+  {
+   "chapter": "8.I",
+   "ru_par": 18,
+   "en_par": 18,
+   "kind": "mistranslation",
+   "ru": "спичи",
+   "en": "matchboxes",
+   "note": "спичи = speeches (toasts); Garnett misread as matches."
+  },
+  {
+   "chapter": "8.I",
+   "ru_par": 8,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "чрезвычайно мало образованный",
+   "en": "extremely deficient in breeding",
+   "note": "мало образованный = poorly educated, not ill-bred."
+  },
+  {
+   "chapter": "8.II",
+   "ru_par": 22,
+   "en_par": 22,
+   "kind": "addition",
+   "ru": "что all right",
+   "en": "'all right,' as the English say",
+   "note": "'as the English say' added; RU leaves all right in English."
+  },
+  {
+   "chapter": "8.II",
+   "ru_par": 22,
+   "en_par": 22,
+   "kind": "mistranslation",
+   "ru": "я назначен членом комиссии соединенного",
+   "en": "I'm appointed secretary of the committee",
+   "note": "RU: member of the (united) commission; EN invents 'secretary'."
+  },
+  {
+   "chapter": "8.II",
+   "ru_par": 25,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "как будто припоминая что-то",
+   "en": "as though he were going to pick something up",
+   "note": "'trying to remember something' became 'about to pick something up'."
+  },
+  {
+   "chapter": "8.II",
+   "ru_par": 36,
+   "en_par": 35,
+   "kind": "mistranslation",
+   "ru": "пропустив мать",
+   "en": "left his mother",
+   "note": "RU: letting his mother go first; EN: left his mother."
+  },
+  {
+   "chapter": "8.III",
+   "ru_par": 14,
+   "en_par": 14,
+   "kind": "omission",
+   "ru": "только один солдат бессрочный",
+   "en": "one soldier had volunteered from his town",
+   "note": "'бессрочный' (soldier on indefinite furlough) dropped; sense slightly changed."
+  },
+  {
+   "chapter": "8.III",
+   "ru_par": 16,
+   "en_par": 15,
+   "kind": "omission",
+   "ru": "— О, да, а эти будут лихие, — сказал Катавасов, смеясь глазами.",
+   "en": "\"Well, men are wanted there,\" he said, laughing with his eyes.",
+   "note": "Katavasov's reply is omitted and the laughing-with-the-eyes is transferred to the old man."
+  },
+  {
+   "chapter": "8.IV",
+   "ru_par": 14,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "перешел на другую сторону поезда",
+   "en": "crossed over to the other side of the station",
+   "note": "'train' became 'station'."
+  },
+  {
+   "chapter": "8.V",
+   "ru_par": 7,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "с человеком приготовленным",
+   "en": "with anyone prepared to see you",
+   "note": "RU: with a man (already) prepared/briefed; EN shifts the meaning."
+  },
+  {
+   "chapter": "8.V",
+   "ru_par": 12,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "Щемящая боль крепкого зуба, наполнявшая слюною его рот",
+   "en": "the throbbing ache in his strong teeth, that were like rows of ivory in his mouth",
+   "note": "Garnett adds an image (rows of ivory) not in RU and drops the saliva; also plural 'teeth'."
+  },
+  {
+   "chapter": "8.V",
+   "ru_par": 13,
+   "en_par": 12,
+   "kind": "mistranslation",
+   "ru": "вбежал в казарму железнодорожной станции",
+   "en": "into the cloak room of the railway station",
+   "note": "казарма (barracks/shed) rendered as cloak room."
+  },
+  {
+   "chapter": "8.X",
+   "ru_par": 13,
+   "en_par": 12,
+   "kind": "omission",
+   "ru": "присутствие непогрешимого",
+   "en": "the presence of an infallible judge in his soul, determining which of two possible courses of action was the better ... he was at once aware of it",
+   "note": "The RU paragraph in our text breaks off after 'непогрешимого' (source truncated); EN is complete. RU left untouched; not a Garnett fault."
+  },
+  {
+   "chapter": "8.XI",
+   "ru_par": 5,
+   "en_par": -1,
+   "kind": "omission",
+   "ru": "Целый день этот Левин, разговаривая с приказчиком и мужиками... «Что же я такое? и где я? и зачем я здесь?»",
+   "en": "",
+   "note": "Whole paragraph absent in Garnett (no English counterpart)."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "8.V",
+   "old": "к Риотичу",
+   "new": "к Ристичу",
+   "why": "Scan error: Ристичу (EN 'Ristitch'); letter 'т' read as 'о'."
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read all of 13 chapters of group 23 (7.XXX, 7.XXXI, 8.I-8.XI), every RU/EN paragraph pair, comparing sentence by sentence at reading speed. Three alignment fixes (8.III, 8.X, 8.XI); the 8.XI one is the largest (machine shift caused by Garnett omitting one paragraph). Differences list only substantive items; minor lexical looseness (e.g. 'копна' as sheaf, 'субстанция' as essence, mustaches for бакенбарды) not listed, and subtle omissions of single words inside long paragraphs may have been missed. Only one clear RU scan error found; the truncated RU paragraph 8.X R13 was reported as a note instead of being patched because I cannot supply the missing text from the source. No EN typos noticed."
+}

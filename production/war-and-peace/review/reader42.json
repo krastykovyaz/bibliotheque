@@ -1,0 +1,124 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.2.III",
+   "replace_groups_from_index": 10,
+   "replace_groups_to_index": 11,
+   "new_groups": [
+    {
+     "ru": [
+      10,
+      11
+     ],
+     "en": [
+      10,
+      11
+     ]
+    }
+   ],
+   "why": "The last Russian sentence of RU[10] ('Он ходил, примеривая каждый уголок') is translated at the start of EN[11] ('He went about looking at every corner'); merging fixes the split."
+  }
+ ],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "3.1.XXII",
+   "old": "ІІьер хотел",
+   "new": "Пьер хотел",
+   "why": "Doubled Ukrainian/Cyrillic І letters instead of П"
+  },
+  {
+   "chapter": "3.1.XXII",
+   "old": "желал оправдаться .",
+   "new": "желал оправдаться.",
+   "why": "Stray space before period"
+  },
+  {
+   "chapter": "3.2.I",
+   "old": "глубь России. — принадлежат",
+   "new": "глубь России, — принадлежат",
+   "why": "Period instead of comma before dash, sentence continues in lower case"
+  },
+  {
+   "chapter": "3.2.I",
+   "old": "за то. что Смоленск",
+   "new": "за то, что Смоленск",
+   "why": "Period instead of comma"
+  },
+  {
+   "chapter": "3.2.I",
+   "old": "заманиваиьи",
+   "new": "заманиванья",
+   "why": "Broken word"
+  },
+  {
+   "chapter": "3.2.I",
+   "old": "армии. чтобы воодушевлять",
+   "new": "армии, чтобы воодушевлять",
+   "why": "Period instead of comma"
+  },
+  {
+   "chapter": "3.2.II",
+   "old": "только и нужно было !",
+   "new": "только и нужно было!",
+   "why": "Stray space before exclamation mark"
+  },
+  {
+   "chapter": "3.2.II",
+   "old": "Ну радуйся. радуйся",
+   "new": "Ну радуйся, радуйся",
+   "why": "Period instead of comma"
+  },
+  {
+   "chapter": "3.2.II",
+   "old": "было то. что он мало",
+   "new": "было то, что он мало",
+   "why": "Period instead of comma"
+  },
+  {
+   "chapter": "3.2.II",
+   "old": "не rn-lle Bourienne",
+   "new": "не m-lle Bourienne",
+   "why": "OCR error: rn for m"
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [
+  {
+   "chapter": "3.2.II",
+   "ru_par": 19,
+   "decision": "ws",
+   "note": "WS has Latin M-lle (correct, like the rest of the text); AZ has Cyrillic М and Latin ll mix, a scan error."
+  }
+ ],
+ "captions": {
+  "3.1.XXII": {
+   "en": "The nobility assemble at the Slobóda Palace",
+   "ru": "Собрание дворянства в Слободском дворце"
+  },
+  "3.1.XXIII": {
+   "en": "The Emperor addresses nobles and merchants",
+   "ru": "Государь у дворян и купцов"
+  },
+  "3.2.I": {
+   "en": "Tolstoy on the causes of 1812",
+   "ru": "Размышления о причинах войны 1812 года"
+  },
+  "3.2.II": {
+   "en": "Old Prince Bolkónski and Andrew's letter",
+   "ru": "Старый князь и письмо князя Андрея"
+  },
+  "3.2.III": {
+   "en": "The old prince's restless night",
+   "ru": "Беспокойная ночь старого князя"
+  }
+ },
+ "uncertain": [
+  "3.1.XXII RU[6]: 'Чтό ж' carries an odd stress/diacritic letter (ό); left alone as possible deliberate stress mark.",
+  "3.1.XXII EN[11]: 'this set and narrow attitude' reads slightly odd (Maude may have 'rigid'); left as is."
+ ],
+ "source_notes": [
+  "Chapters 3.1.XXII-3.1.XXIII carry the Moscow nobility assembly; no omissions found. 3.2.I is Tolstoy's historical essay; translation complete and faithful. Several punctuation OCR errors in the Russian of 3.2.I and 3.2.II (period for comma) fixed."
+ ],
+ "coverage": "All five chapters (3.1.XXII, 3.1.XXIII, 3.2.I, 3.2.II, 3.2.III) read fully, every group in both languages, comparing sentence by sentence at a normal reading pace."
+}

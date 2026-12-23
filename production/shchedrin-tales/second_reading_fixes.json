@@ -1,0 +1,29 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "goes visiting his wife",
+   "new": "goes visiting his she-hare",
+   "why": "source 'к его зайчихе': the hare is not yet married",
+   "severity": "minor"
+  },
+  {
+   "old": "It doesn't smell of being settled somewhere, does it?",
+   "new": "It doesn't smell of being banished somewhere, does it?",
+   "why": "'водворением' here means forced resettlement/exile; 'being settled' loses the sense",
+   "severity": "minor"
+  },
+  {
+   "old": "\"Booby of the King of Heaven! He ate the Siskin!\"",
+   "new": "\"You utter blockhead! He ate the Siskin!\"",
+   "why": "idiom 'олух царя небесного' (utter blockhead) rendered word for word",
+   "severity": "minor"
+  },
+  {
+   "old": "And with that Toptygin the Third drove off again into his den...",
+   "new": "And with that Toptygin the Third had to retreat into his den again...",
+   "why": "'с тем и отъехал' = had to go back with nothing; a bear on foot does not 'drive off'",
+   "severity": "minor"
+  }
+ ]
+}

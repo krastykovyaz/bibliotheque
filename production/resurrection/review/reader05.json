@@ -1,0 +1,747 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.LV",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      3,
+      4
+     ]
+    }
+   ],
+   "why": "E3 ends with Nekhludoff asking how she came to be in prison, which translates the first sentence of R4."
+  },
+  {
+   "chapter": "1.LV",
+   "replace_groups_from_index": 6,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      6,
+      7
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      8
+     ]
+    }
+   ],
+   "why": "E7 holds the end of R6 plus R7; E8 is Vera's own story (R8-R9)."
+  },
+  {
+   "chapter": "1.LVII",
+   "replace_groups_from_index": 25,
+   "replace_groups_to_index": 28,
+   "new_groups": [
+    {
+     "ru": [
+      32,
+      33
+     ],
+     "en": [
+      29
+     ]
+    },
+    {
+     "ru": [
+      34
+     ],
+     "en": [
+      30,
+      31
+     ]
+    },
+    {
+     "ru": [
+      35,
+      36
+     ],
+     "en": [
+      32
+     ]
+    }
+   ],
+   "why": "E29 ends with Nekhludoff's request (R33); E30/E31 split R34 ('Ah, yes! Well? Come this way')."
+  },
+  {
+   "chapter": "1.LIX",
+   "replace_groups_from_index": 18,
+   "replace_groups_to_index": 18,
+   "new_groups": [
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      20,
+      21
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      21,
+      22
+     ],
+     "en": [
+      23
+     ]
+    }
+   ],
+   "why": "R22 (he told her what he learned from Menshov) is omitted in English; split into honest smaller groups."
+  },
+  {
+   "chapter": "1.LIX",
+   "replace_groups_from_index": 22,
+   "replace_groups_to_index": 22,
+   "new_groups": [
+    {
+     "ru": [
+      26,
+      27
+     ],
+     "en": [
+      27
+     ]
+    },
+    {
+     "ru": [
+      28,
+      29
+     ],
+     "en": [
+      28
+     ]
+    }
+   ],
+   "why": "R26 ('That is very good') is omitted by Maude; E27 starts with R27; E28 holds R28-R29."
+  },
+  {
+   "chapter": "2.I",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      0,
+      1
+     ],
+     "en": [
+      0,
+      1
+     ]
+    },
+    {
+     "ru": [
+      2,
+      3
+     ],
+     "en": [
+      2,
+      3
+     ]
+    },
+    {
+     "ru": [
+      4,
+      5,
+      6
+     ],
+     "en": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      7,
+      8
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      9
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      10
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      11
+     ]
+    },
+    {
+     "ru": [
+      11,
+      12
+     ],
+     "en": [
+      12,
+      13
+     ]
+    }
+   ],
+   "why": "Aligner drifted: E0 ends with R1's first sentence; E4 is the driver's speech (R4); E5-E6 are R5+R6; E7/E8 are R7; E12-E13 are R11+R12 (R12 split in two English paragraphs)."
+  },
+  {
+   "chapter": "2.IV",
+   "replace_groups_from_index": 21,
+   "replace_groups_to_index": 23,
+   "new_groups": [
+    {
+     "ru": [
+      21,
+      22
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      23
+     ],
+     "en": [
+      22
+     ]
+    },
+    {
+     "ru": [
+      24
+     ],
+     "en": [
+      23
+     ]
+    },
+    {
+     "ru": [
+      25
+     ],
+     "en": [
+      24
+     ]
+    },
+    {
+     "ru": [
+      26
+     ],
+     "en": [
+      25
+     ]
+    }
+   ],
+   "why": "Off by one: E22 is R23, E23 is the old woman's welcome (R24), E24 is Nekhludoff's answer (R25), E25 is R26."
+  },
+  {
+   "chapter": "2.V",
+   "replace_groups_from_index": 17,
+   "replace_groups_to_index": 18,
+   "new_groups": [
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      18,
+      19
+     ],
+     "en": [
+      18
+     ]
+    }
+   ],
+   "why": "E18 ('I am the owner...') is R18; R19 (the old woman looks hard and changes) is omitted in English."
+  },
+  {
+   "chapter": "2.VI",
+   "replace_groups_from_index": 11,
+   "replace_groups_to_index": 15,
+   "new_groups": [
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      13
+     ]
+    },
+    {
+     "ru": [
+      13
+     ],
+     "en": [
+      14
+     ]
+    },
+    {
+     "ru": [
+      14
+     ],
+     "en": [
+      15
+     ]
+    },
+    {
+     "ru": [
+      15
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      16,
+      17
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      18
+     ]
+    },
+    {
+     "ru": [
+      19
+     ],
+     "en": [
+      19
+     ]
+    },
+    {
+     "ru": [
+      20
+     ],
+     "en": [
+      20
+     ]
+    },
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      21
+     ]
+    },
+    {
+     "ru": [
+      22,
+      23
+     ],
+     "en": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    }
+   ],
+   "why": "Dialogue shifted by one: E15 is R14, E16 is R15, E17 holds R16+R17. E22 and the first sentence of E23 translate R22; E23 on continues R23."
+  },
+  {
+   "chapter": "2.VI",
+   "replace_groups_from_index": 18,
+   "replace_groups_to_index": 22,
+   "new_groups": [
+    {
+     "ru": [
+      26,
+      27
+     ],
+     "en": [
+      30
+     ]
+    },
+    {
+     "ru": [
+      28
+     ],
+     "en": [
+      31
+     ]
+    },
+    {
+     "ru": [
+      29,
+      30,
+      31
+     ],
+     "en": [
+      32
+     ]
+    },
+    {
+     "ru": [
+      32
+     ],
+     "en": [
+      33
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      34
+     ]
+    }
+   ],
+   "why": "R28 (foreman: 'You will get interest') is E31; R29-R31 (land cannot be private property, all it yields belongs to all) are compressed by Maude into E32."
+  },
+  {
+   "chapter": "2.VIII",
+   "replace_groups_from_index": 0,
+   "replace_groups_to_index": 1,
+   "new_groups": [
+    {
+     "ru": [
+      0
+     ],
+     "en": [
+      0
+     ]
+    },
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      3,
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    }
+   ],
+   "why": "E3 is R2; E4 opens with R3 (the moon) and closes with R4 (nightingale)."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.LVI",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "— Господа, пора, пора, — говорил смотритель, то вставая, то опять садясь.",
+   "en": "",
+   "note": "The inspector's repeated 'Gentlemen, it is time' with his sitting and standing is not translated."
+  },
+  {
+   "chapter": "1.LVI",
+   "ru_par": 13,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "— Разве в других тюрьмах нет таких свиданий? — И-и! Ничего подобного. А не угодно ли поодиночке, да еще через решетку.",
+   "en": "",
+   "note": "The two lines of dialogue (other prisons have no such visits; only singly, through a grating) are missing."
+  },
+  {
+   "chapter": "1.LVII",
+   "ru_par": 4,
+   "en_par": 5,
+   "kind": "addition",
+   "ru": "",
+   "en": "by whose orders men were flogged",
+   "note": "Maude adds that Maslennikov orders floggings; the Russian says this only later (R31)."
+  },
+  {
+   "chapter": "1.LVII",
+   "ru_par": 8,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "Казалось, служа в гвардейском, близком к царской фамилии полку, Масленникову пора бы привыкнуть к общению с царской фамилией, но, видно, подлость только усиливается повторением",
+   "en": "",
+   "note": "The satirical aside on Maslennikov's servility toward the imperial family is cut."
+  },
+  {
+   "chapter": "1.LVII",
+   "ru_par": 31,
+   "en_par": 28,
+   "kind": "omission",
+   "ru": "по распоряжению которого секли людей",
+   "en": "finding no words to do justice to this bonte of his",
+   "note": "The clause 'on whose orders people were flogged' is cut here (it appears, unprompted, in E5)."
+  },
+  {
+   "chapter": "1.LIX",
+   "ru_par": 22,
+   "en_par": 23,
+   "kind": "omission",
+   "ru": "Он рассказал ей все, что узнал от Меньшова, и спросил, не нужно ли ей чего; она ответила, что ничего не нужно.",
+   "en": "",
+   "note": "The whole paragraph (he reports on Menshov and asks if she needs anything) is omitted."
+  },
+  {
+   "chapter": "1.LIX",
+   "ru_par": 26,
+   "en_par": 27,
+   "kind": "omission",
+   "ru": "— Это очень хорошо, — только мог сказать он и простился с нею.",
+   "en": "",
+   "note": "His reply and farewell are omitted; the English passes straight to his reflection."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "Это было не живое рабство ... рабство общее всех безземельных или малоземельных крестьян большим землевладельцам",
+   "en": "The relations of the peasants to the administration were those of utter dependence on that management.",
+   "note": "Tolstoy's explicit 'in plain words, slavery' and the explanation of general slavery to landowners are cut."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "softened",
+   "ru": "считая владение землею таким же грехом в наше время, каким было владение крепостными пятьдесят лет тому назад",
+   "en": "had given the land inherited from his father to the peasants",
+   "note": "The comparison of land ownership to serf ownership as a sin is dropped, as is 'он знал и то, что это было несправедливо и жестоко'."
+  },
+  {
+   "chapter": "2.I",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "Нехлюдов знал это, не мог не знать этого, так что на этом рабстве было основано хозяйство, а он содействовал устройству этого хозяйства",
+   "en": "Nekhludoff knew all this when still a university student",
+   "note": "His complicity in running an estate founded on this dependence is not translated; the sentence is also run together with the Henry George clause."
+  },
+  {
+   "chapter": "2.III",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "восемнадцатилетней Катюшей",
+   "en": "the 15-year-old Katusha",
+   "note": "Age differs (18 in our Russian, 15 in English); same in R2/E4 'восемнадцатилетним мальчиком' vs 'a lad of 15'."
+  },
+  {
+   "chapter": "2.V",
+   "ru_par": 19,
+   "en_par": 18,
+   "kind": "omission",
+   "ru": "Старуха помолчала, пристально вглядываясь, потом вдруг вся преобразилась.",
+   "en": "",
+   "note": "The old woman's silent scrutiny and sudden change of manner is omitted."
+  },
+  {
+   "chapter": "2.VI",
+   "ru_par": 29,
+   "en_par": 32,
+   "kind": "omission",
+   "ru": "Вы поймите, что земля не может быть предметом собственности отдельных лиц. — Это верно! — И все то, что дает земля, поэтому принадлежит всем.",
+   "en": "Dear me! no. Don't you see, I am giving up the land altogether.",
+   "note": "The statement of principle (land cannot be private property, all it yields belongs to all) is reduced to one line."
+  },
+  {
+   "chapter": "2.VII",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "землею не должно владеть тому, кто на ней не работает",
+   "en": "Because I hold ... and believe that every one has a right to the use of the land.",
+   "note": "Clause that land must not be owned by someone who does not work it is dropped."
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_par": 5,
+   "en_par": 5,
+   "kind": "omission",
+   "ru": "Он знал теперь несомненно, что надо было отдать землю крестьянам, потому что удерживать ее было дурно.",
+   "en": "",
+   "note": "The certainty that the land must be given to the peasants is omitted (also 'быть готовым на все, чтобы искупить свою вину перед ней')."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.LV",
+   "old": "спасибо, что пришли, — сказал она",
+   "new": "спасибо, что пришли, — сказала она",
+   "why": "feminine speaker (Vera); lib.ru reads 'сказала'"
+  },
+  {
+   "chapter": "1.LVII",
+   "old": "безвинно содержимых к остроге",
+   "new": "безвинно содержимых в остроге",
+   "why": "typo 'к' for 'в'"
+  },
+  {
+   "chapter": "2.III",
+   "old": "некоторые вместо стекла была заделаны тесом",
+   "new": "некоторые вместо стекла были заделаны тесом",
+   "why": "plural agreement"
+  },
+  {
+   "chapter": "2.V",
+   "old": "етось в господском саду две березки",
+   "new": "етось в господском лесу две березки",
+   "why": "English 'forest' and R13 'из леса'; lib.ru 'лесу'"
+  },
+  {
+   "chapter": "2.VIII",
+   "old": "ему даже страшно было",
+   "new": "ему даже странно было",
+   "why": "English 'strange'; lib.ru 'странно'"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.LVIII",
+   "old": "scratched behind the cars",
+   "new": "scratched behind the ears",
+   "why": "scan error"
+  },
+  {
+   "chapter": "1.LIX",
+   "old": "while still remaining the same man, In some",
+   "new": "while still remaining the same man. In some",
+   "why": "punctuation"
+  },
+  {
+   "chapter": "1.LVII",
+   "old": "red-checked coachman",
+   "new": "red-cheeked coachman",
+   "why": "scan error"
+  },
+  {
+   "chapter": "2.II",
+   "old": "Der ersto Dieb",
+   "new": "Der erste Dieb",
+   "why": "scan error"
+  },
+  {
+   "chapter": "2.III",
+   "old": "past his car.",
+   "new": "past his ear.",
+   "why": "scan error"
+  },
+  {
+   "chapter": "2.IV",
+   "old": "jotting in their empty carts",
+   "new": "jolting in their empty carts",
+   "why": "scan error"
+  },
+  {
+   "chapter": "2.VII",
+   "old": "sit down to cup of tea",
+   "new": "sit down to a cup of tea",
+   "why": "missing word"
+  },
+  {
+   "chapter": "2.VIII",
+   "old": "in the cast, behind the barn",
+   "new": "in the east, behind the barn",
+   "why": "scan error"
+  },
+  {
+   "chapter": "2.VIII",
+   "old": "madly lavish city lift",
+   "new": "madly lavish city life",
+   "why": "scan error"
+  },
+  {
+   "chapter": "1.LVII",
+   "old": "up to Meslennikoff.",
+   "new": "up to Maslennikoff.",
+   "why": "name misspelt"
+  },
+  {
+   "chapter": "1.LVII",
+   "old": "said Meslennikoff,",
+   "new": "said Maslennikoff,",
+   "why": "name misspelt"
+  },
+  {
+   "chapter": "1.LVII",
+   "old": "Business after wards",
+   "new": "Business afterwards",
+   "why": "split word"
+  },
+  {
+   "chapter": "1.LIX",
+   "old": "conversation with Meslennikoff",
+   "new": "conversation with Maslennikoff",
+   "why": "name misspelt"
+  }
+ ],
+ "coverage": "Read every group of all 13 chapters, RU against EN, in full. Compared against cmp_lib_diffs for RU fixes and a regex scan (double words, odd characters) for both languages. Limits: reading of long paragraphs is by eye, small omissions (single words) not listed; Maude's name changes (Tilyaevsky for Belyavskaya, Nardovolstvo) ignored as romanisation/style."
+}

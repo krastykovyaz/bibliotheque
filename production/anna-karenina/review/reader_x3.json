@@ -1,0 +1,43 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "3.II",
+   "old": "Хоть не ловиться",
+   "new": "Хоть не ловится",
+   "why": "Wikisource has infinitive 'ловиться'; lib.ru and sense require 'ловится' (scan/typing error)"
+  },
+  {
+   "chapter": "3.XIV",
+   "old": "правителю концелярии",
+   "new": "правителю канцелярии",
+   "why": "misspelling 'концелярии'; lib.ru has 'канцелярии'"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "284 entries in part 3 (3.I-3.XXXII), all reviewed; approximate classification: (a) 2 real Wikisource errors (ловиться, концелярии), (b) about 60 lib.ru OCR/typo errors (split words, 'космы', 'всь', 'мха', 'шгольц', 'ровную', Latin/French glitches), (c) about 220 edition variants or word-diff artifacts (pred/pered, чтоб/чтобы, сбирался/собирался, word order, 'и'/'же' particles, мужики/мужски etc.). Undecided/left alone as possibly legitimate: 'славу богу' (3.XXXI, lib.ru 'слава богу', archaic form), 'Парфен Денисыч' (3.XXX, 3.XXXI; lib.ru 'Пармен', consistent in Wikisource so treated as edition variant; the name may deserve a check against another print), 'уваленного кучами' (3.II, lib.ru 'сваленного'), 'свести снопы' (3.XXIX, lib.ru 'свезти'), 'ни за что в свете' (3.XXVII). No network or other third source used.",
+ "variants": {
+  "kinds_count": {
+   "a": 2,
+   "b": 60,
+   "c": 222
+  },
+  "examples": [
+   "чрез/через; пред/перед",
+   "чтоб/чтобы; сбирался/собирался",
+   "уж/уже; любованием/любованьем; спасенье/спасение",
+   "славу богу/слава богу (3.XXXI)",
+   "поместитель word order: сама себе / себе сам",
+   "отвечал/ответил вронский (3.XXI)",
+   "битюков/битюгов; першеронов 'заведете/заведите'",
+   "statu quo (WS) / status quo (lib)"
+  ],
+  "passages": [
+   "3.X: Wikisource has the longer passage 'что она не знает, кого она любит и не знает, что сказать' (lib.ru omits 'кого она любит и не знает')",
+   "3.X: Wikisource has 'Я знала только то, что что-то было, но что, я никогда не могла узнать от Кити. Я видела только, что было что-то, что ее ужасно...' at a spot where lib.ru has a shorter text (lib.ru omits the clause)",
+   "3.XXVI: Wikisource 'собирая в кулак свою бороду и поднося ее к носу и опять выпуская' is missing in lib.ru",
+   "3.XXI: Wikisource 'и у тебя' missing in lib.ru (short)"
+  ]
+ }
+}

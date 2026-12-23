@@ -1,0 +1,133 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "5.XX",
+   "ru_par": 51,
+   "en_par": 50,
+   "kind": "mistranslation",
+   "ru": "медленно завернул его в епитрахиль",
+   "en": "then slowly returned it to the stand",
+   "note": "The priest wraps the cross in his stole; EN has him put it back on a stand."
+  },
+  {
+   "chapter": "5.XX",
+   "ru_par": 22,
+   "en_par": 24,
+   "kind": "mistranslation",
+   "ru": "несмотря на все напряжение мысли, он не мог понять",
+   "en": "with no mental effort, could he understand",
+   "note": "RU: despite all mental strain he could not understand; EN reads as if there was no effort."
+  },
+  {
+   "chapter": "5.XXI",
+   "ru_par": 10,
+   "en_par": 8,
+   "kind": "mistranslation",
+   "ru": "Алексей Александрович долго колебался",
+   "en": "Alexey Alexandrovitch was not long in hesitation",
+   "note": "RU says he hesitated long; EN says the opposite."
+  },
+  {
+   "chapter": "5.XXI",
+   "ru_par": 9,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "исключительно отдался служебному честолюбию",
+   "en": "devoted himself exclusively to political ambition",
+   "note": "RU: official/career ambition, not political."
+  },
+  {
+   "chapter": "5.XXIII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "хотя они не были в разводе",
+   "en": "Though they were divorced",
+   "note": "RU says they were NOT divorced; EN says they were."
+  },
+  {
+   "chapter": "5.XXIII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "в трех славян",
+   "en": "three Slavophiles",
+   "note": "RU: three Slavs; Slavophiles is a different notion."
+  },
+  {
+   "chapter": "5.XXV",
+   "ru_par": 23,
+   "en_par": 24,
+   "kind": "mistranslation",
+   "ru": "эти камергеры с толстыми икрами",
+   "en": "these gentlemen of the bedchamber, with their fine calves",
+   "note": "RU: thick calves (disparaging); EN: fine."
+  },
+  {
+   "chapter": "5.XXVI",
+   "ru_par": 39,
+   "en_par": 37,
+   "kind": "omission",
+   "ru": "Но все-таки ему жалко было то, что он огорчил учителя, и хотелось утешить его.",
+   "en": "Still he was sorry that he had disappointed the teacher.",
+   "note": "Final clause (and wanted to comfort him) is missing."
+  },
+  {
+   "chapter": "5.XXVI",
+   "ru_par": 18,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "показывал головой на Вунича",
+   "en": "he signed with his head towards the tutor",
+   "note": "The tutor's name Vunich is dropped; minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "5.XXII",
+   "old": "надавно",
+   "new": "недавно",
+   "why": "typo"
+  },
+  {
+   "chapter": "5.XXII",
+   "old": "вреждебно",
+   "new": "враждебно",
+   "why": "typo"
+  },
+  {
+   "chapter": "5.XXV",
+   "old": ":: «Милостивая",
+   "new": "«Милостивая",
+   "why": "stray colons"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "5.XVIII",
+   "old": "my myself",
+   "new": "myself",
+   "why": "doubled word"
+  },
+  {
+   "chapter": "5.XX",
+   "old": "afraid will die",
+   "new": "afraid he will die",
+   "why": "missing word"
+  },
+  {
+   "chapter": "5.XXIV",
+   "old": "bras dessous, bras dessous",
+   "new": "bras dessus, bras dessous",
+   "why": "RU has bras dessus, bras dessous; duplicate looks like typo"
+  },
+  {
+   "chapter": "5.XXVI",
+   "old": "asked all, of a sudden",
+   "new": "asked all of a sudden",
+   "why": "stray comma"
+  }
+ ],
+ "coverage": "Read all groups of 5.XVIII-5.XXVI in full, paragraph by paragraph, RU against EN. Machine alignment looked correct everywhere (1:1, 2:1 merges and dialogue splits are sound), so no alignment fixes. Differences are only the substantive ones I noticed on a single pass; small softenings may have been missed. en_fixes are judged without the Gutenberg source, so the bras dessus one is an inference."
+}

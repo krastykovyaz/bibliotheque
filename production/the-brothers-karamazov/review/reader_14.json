@@ -1,0 +1,22 @@
+{
+"splits": [
+{"chapter": "9.IV", "sentence": 43, "cut_before": "‘When he is sober"}
+],
+"realign": [
+{"chapter": "9.III", "ru_from": 13, "ru_to": 14, "spans": [["49","50","51","52","53","54","55","56"],["57"]], "why": "sentences 55-56 finish Mitya's speech (RU 13: 'Кто же мог убить... невозможность'); only 57 renders the prosecutor paragraph"},
+{"chapter": "9.IV", "ru_from": 14, "ru_to": 15, "spans": [["38","39","40","41","42","43"],["43b"]], "why": "Garnett fuses 'У меня ведь как:' (end of RU 14) with the saying of RU 15 in one sentence"}
+],
+"differences": [
+{"chapter": "9.III", "ru_index": 14, "kind": "omitted", "ru": "(товарищ прокурора, но и мы будем его называть", "en": "Ippolit Kirillovitch, the prosecutor", "note": "narrator's remark that he is really the assistant prosecutor is dropped"},
+{"chapter": "9.III", "ru_index": 48, "kind": "compressed", "ru": "«Горе мое, горе!»", "en": "a loud wail of sorrow", "note": "Grushenka's actual cry is not quoted"},
+{"chapter": "9.IV", "ru_index": 30, "kind": "mistranslated", "ru": "самого го́спода бога взбесит", "en": "enough to make an angel out of patience", "note": "'would enrage the Lord God himself' turned into an idiom"},
+{"chapter": "9.IV", "ru_index": 30, "kind": "compressed", "ru": "Мало-помалу Митя начал становиться угрюмым", "en": "Little by little Mitya began to grow surly", "note": "whole long paragraph rendered fairly fully; only small phrases condensed"},
+{"chapter": "9.IV", "ru_index": 49, "kind": "mistranslated", "ru": "Стыдно, господа, passons", "en": "For to me, gentlemen, passons", "note": "'It is shameful' lost"},
+{"chapter": "9.V", "ru_index": 40, "kind": "mistranslated", "ru": "Он родился от курицы", "en": "He has the heart of a chicken", "note": "'born of a hen' becomes 'heart of a chicken'"}
+],
+"ru_fixes": [],
+"en_fixes": [
+{"chapter": "9.III", "sentence": 63, "old": "Thou has wrought", "new": "Thou hast wrought"}
+],
+"summary": "Alignment was good in all four chapters (9.III-9.VI, 260 Russian paragraphs): only two boundary errors found (one shifted pair in 9.III, and one sentence in 9.IV that fuses the end of one paragraph with the next, needing a split). Garnett is faithful here and nearly complete; only minor compressions and a few small mistranslations, no omitted passages, and no scan errors in the Russian."
+}

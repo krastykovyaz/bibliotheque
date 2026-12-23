@@ -1,0 +1,2794 @@
+{
+ "slug": "rudin",
+ "prefix": "Rudin",
+ "lang": "en",
+ "title": "Rudin",
+ "author": "Ivan Turgenev",
+ "author_ru": "Иван Тургенев",
+ "year": 1856,
+ "title_original": "Рудин",
+ "publication_note": "written in 1855 and first published in 1856 in the magazine «Современник»; revised for later editions, with the barricade scene added to the Epilogue in 1860",
+ "source_note": "Russian text from ru.wikisource.org (after ilibrary.ru: the final text of the novel with the 1860 epilogue, including the barricade scene), compared word for word with az.lib.ru; about thirty scan errors of the Wikisource copy were restored from the other copy and the context (each restores a word; none removes one), two verse passages that the Wikisource text sets as poem blocks (Aibulat in chapter VIII, Pushkin in chapter XI) were put back, and the Epilogue is numbered XIII here, in the order of the chapters. The English translation was made for this edition, paragraph for paragraph; French and German phrases are left as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII"
+ ],
+ "names": {
+  "I": "A Summer Morning",
+  "II": "The House of Lasunskaya",
+  "III": "Rudin Arrives",
+  "IV": "Morning in the Study",
+  "V": "Natalya Alexeyevna",
+  "VI": "Lezhnev on Rudin",
+  "VII": "The Garden and the Arbour",
+  "VIII": "The Visit",
+  "IX": "Avdyukhin’s Pond",
+  "X": "A Letter from Rudin",
+  "XI": "The Departure",
+  "XII": "Two Years Later",
+  "XIII": "Epilogue"
+ },
+ "art": {
+  "I": "01_field_walk",
+  "II": "08_lasunskaya_house",
+  "III": "17_rudin_enters",
+  "IV": "25_rudin_study",
+  "V": "29_natalya_portrait",
+  "VI": "37_natalya_embroidery",
+  "VII": "52_garden_after_rain",
+  "VIII": "62_rudin_visits_volyntsev",
+  "IX": "69_meeting_pond",
+  "X": "74_letter_reading",
+  "XI": "81_departure",
+  "XII": "89_balcony_baby",
+  "XIII": "102_hotel_dinner"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 103,
+   "art": "07_basistov_children",
+   "caption": "Basistov and the boys",
+   "caption_ru": "Басистов и мальчики"
+  },
+  {
+   "part": "II",
+   "after": 4,
+   "art": "10_pigasov_portrait",
+   "caption": "Afrikan Semyonych Pigasov",
+   "caption_ru": "Африкан Семёныч Пигасов"
+  },
+  {
+   "part": "III",
+   "after": 85,
+   "art": "20_tocqueville",
+   "caption": "The French pamphlet",
+   "caption_ru": "Французская брошюра"
+  },
+  {
+   "part": "III",
+   "after": 128,
+   "art": "23_window_night",
+   "caption": "At the open window",
+   "caption_ru": "У открытого окна"
+  },
+  {
+   "part": "V",
+   "after": 51,
+   "art": "33_lezhnev_alexandra",
+   "caption": "Lezhnev and Alexandra Pavlovna",
+   "caption_ru": "Лежнев и Александра Павловна"
+  },
+  {
+   "part": "VI",
+   "after": 89,
+   "art": "43_pokorsky_circle",
+   "caption": "Pokorsky’s circle",
+   "caption_ru": "Кружок Покорского"
+  },
+  {
+   "part": "VI",
+   "after": 111,
+   "art": "47_linden_tryst",
+   "caption": "The linden",
+   "caption_ru": "Липа"
+  },
+  {
+   "part": "VII",
+   "after": 74,
+   "art": "59_arbour_night",
+   "caption": "The arbour",
+   "caption_ru": "Беседка"
+  },
+  {
+   "part": "IX",
+   "after": 46,
+   "art": "70_natalya_weeps",
+   "caption": "At Avdyukhin’s Pond",
+   "caption_ru": "У Авдюхина пруда"
+  },
+  {
+   "part": "XI",
+   "after": 3,
+   "art": "78_darya_receives",
+   "caption": "Darya Mikhailovna and Rudin",
+   "caption_ru": "Дарья Михайловна и Рудин"
+  },
+  {
+   "part": "XI",
+   "after": 48,
+   "art": "85_burn_letter",
+   "caption": "The letter in the flame",
+   "caption_ru": "Письмо в пламени"
+  },
+  {
+   "part": "XII",
+   "after": 56,
+   "art": "94_pigasov_anecdote",
+   "caption": "Pigasov’s anecdote",
+   "caption_ru": "Анекдот Пигасова"
+  },
+  {
+   "part": "XII",
+   "after": 89,
+   "art": "98_post_station",
+   "caption": "The posting station",
+   "caption_ru": "Почтовая станция"
+  },
+  {
+   "part": "XIII",
+   "after": 48,
+   "art": "104_hotel_drinks",
+   "caption": "Two old friends",
+   "caption_ru": "Два старых друга"
+  },
+  {
+   "part": "XIII",
+   "after": 137,
+   "art": "112_barricade",
+   "caption": "The barricade",
+   "caption_ru": "Баррикада"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_field_walk"
+  },
+  {
+   "id": 10,
+   "art": "03_hut_inside"
+  },
+  {
+   "id": 49,
+   "art": "04_lezhnev_droshky"
+  },
+  {
+   "id": 90,
+   "art": "05_road_home"
+  },
+  {
+   "id": 98,
+   "art": "06_pandalevsky_road"
+  },
+  {
+   "id": 113,
+   "art": "06_pandalevsky_road"
+  },
+  {
+   "id": 130,
+   "art": "06b_pandalevsky_flower"
+  },
+  {
+   "id": 156,
+   "art": "07_basistov_children"
+  },
+  {
+   "id": 179,
+   "art": "08_lasunskaya_house"
+  },
+  {
+   "id": 180,
+   "art": "09_darya_study"
+  },
+  {
+   "id": 183,
+   "art": "10_pigasov_portrait"
+  },
+  {
+   "id": 186,
+   "art": "11_drawing_room_pandalevsky"
+  },
+  {
+   "id": 228,
+   "art": "12_pigasov_hobby"
+  },
+  {
+   "id": 269,
+   "art": "13_basistov_pigasov"
+  },
+  {
+   "id": 316,
+   "art": "14_natalya_alexandra"
+  },
+  {
+   "id": 366,
+   "art": "15_waiting_dinner"
+  },
+  {
+   "id": 379,
+   "art": "16_tarantass_arrives"
+  },
+  {
+   "id": 389,
+   "art": "17_rudin_enters"
+  },
+  {
+   "id": 434,
+   "art": "18_rudin_pigasov"
+  },
+  {
+   "id": 479,
+   "art": "19_salon_listening"
+  },
+  {
+   "id": 513,
+   "art": "18_rudin_pigasov"
+  },
+  {
+   "id": 536,
+   "art": "20_tocqueville"
+  },
+  {
+   "id": 559,
+   "art": "21_rudin_vanity"
+  },
+  {
+   "id": 598,
+   "art": "22_write_phrase"
+  },
+  {
+   "id": 618,
+   "art": "23_window_night"
+  },
+  {
+   "id": 642,
+   "art": "24_pandalevsky_bedroom"
+  },
+  {
+   "id": 646,
+   "art": "25_rudin_study"
+  },
+  {
+   "id": 653,
+   "art": "26_darya_rudin_talk"
+  },
+  {
+   "id": 676,
+   "art": "25_rudin_study"
+  },
+  {
+   "id": 722,
+   "art": "27_lezhnev_study"
+  },
+  {
+   "id": 768,
+   "art": "28_lezhnev_leaves"
+  },
+  {
+   "id": 803,
+   "art": "29_natalya_portrait"
+  },
+  {
+   "id": 816,
+   "art": "30_terrace_walk"
+  },
+  {
+   "id": 867,
+   "art": "31_garden_rudin_speaks"
+  },
+  {
+   "id": 894,
+   "art": "32_salon_evening"
+  },
+  {
+   "id": 897,
+   "art": "33_lezhnev_alexandra"
+  },
+  {
+   "id": 932,
+   "art": "34_lezhnev_walks"
+  },
+  {
+   "id": 955,
+   "art": "35_rudin_in_house"
+  },
+  {
+   "id": 965,
+   "art": "36_rudin_natalya_books"
+  },
+  {
+   "id": 970,
+   "art": "37_natalya_embroidery"
+  },
+  {
+   "id": 1004,
+   "art": "38_love_talk"
+  },
+  {
+   "id": 1035,
+   "art": "39_natalya_night_room"
+  },
+  {
+   "id": 1037,
+   "art": "33_lezhnev_alexandra"
+  },
+  {
+   "id": 1080,
+   "art": "41_alexandra_lezhnev_walk"
+  },
+  {
+   "id": 1102,
+   "art": "42_lezhnev_pacing"
+  },
+  {
+   "id": 1107,
+   "art": "43_pokorsky_circle"
+  },
+  {
+   "id": 1116,
+   "art": "44_student_eloquent"
+  },
+  {
+   "id": 1122,
+   "art": "42_lezhnev_pacing"
+  },
+  {
+   "id": 1140,
+   "art": "47_linden_tryst"
+  },
+  {
+   "id": 1146,
+   "art": "48_girl_and_father"
+  },
+  {
+   "id": 1155,
+   "art": "49_lezhnev_parting"
+  },
+  {
+   "id": 1166,
+   "art": "50_volyntsev_enters"
+  },
+  {
+   "id": 1184,
+   "art": "51_natalya_morning"
+  },
+  {
+   "id": 1185,
+   "art": "52_garden_after_rain"
+  },
+  {
+   "id": 1226,
+   "art": "53_natalya_flushed"
+  },
+  {
+   "id": 1269,
+   "art": "54_rudin_calls_after"
+  },
+  {
+   "id": 1276,
+   "art": "55_natalya_alone"
+  },
+  {
+   "id": 1279,
+   "art": "57_dinner_awry"
+  },
+  {
+   "id": 1305,
+   "art": "58_pigasov_hero"
+  },
+  {
+   "id": 1310,
+   "art": "59_arbour_night"
+  },
+  {
+   "id": 1358,
+   "art": "61_volyntsev_gloomy"
+  },
+  {
+   "id": 1384,
+   "art": "62_rudin_visits_volyntsev"
+  },
+  {
+   "id": 1427,
+   "art": "63_volyntsev_strain"
+  },
+  {
+   "id": 1455,
+   "art": "64_alexandra_volyntsev"
+  },
+  {
+   "id": 1496,
+   "art": "65_rudin_drives_home"
+  },
+  {
+   "id": 1504,
+   "art": "66_note_from_maid"
+  },
+  {
+   "id": 1508,
+   "art": "67_pond_morning"
+  },
+  {
+   "id": 1511,
+   "art": "68_natalya_masha"
+  },
+  {
+   "id": 1553,
+   "art": "69_meeting_pond"
+  },
+  {
+   "id": 1578,
+   "art": "70_natalya_weeps"
+  },
+  {
+   "id": 1610,
+   "art": "71_rudin_implores"
+  },
+  {
+   "id": 1630,
+   "art": "72_rudin_on_dam"
+  },
+  {
+   "id": 1638,
+   "art": "73_volyntsev_lezhnev_balcony"
+  },
+  {
+   "id": 1691,
+   "art": "74_letter_reading"
+  },
+  {
+   "id": 1710,
+   "art": "75_balcony_talk"
+  },
+  {
+   "id": 1754,
+   "art": "76_lezhnev_runs"
+  },
+  {
+   "id": 1759,
+   "art": "77_rudin_locked"
+  },
+  {
+   "id": 1762,
+   "art": "78_darya_receives"
+  },
+  {
+   "id": 1812,
+   "art": "79_rudin_leaves_room"
+  },
+  {
+   "id": 1814,
+   "art": "80_packing"
+  },
+  {
+   "id": 1818,
+   "art": "81_departure"
+  },
+  {
+   "id": 1825,
+   "art": "82_basistov_farewell"
+  },
+  {
+   "id": 1830,
+   "art": "83_natalya_letter"
+  },
+  {
+   "id": 1836,
+   "art": "84_natalya_letter_again"
+  },
+  {
+   "id": 1842,
+   "art": "85_burn_letter"
+  },
+  {
+   "id": 1845,
+   "art": "86_darya_natalya"
+  },
+  {
+   "id": 1869,
+   "art": "87_volyntsev_dinner"
+  },
+  {
+   "id": 1871,
+   "art": "88_natalya_alone_night"
+  },
+  {
+   "id": 1873,
+   "art": "89_balcony_baby"
+  },
+  {
+   "id": 1881,
+   "art": "90_pigasov_balcony"
+  },
+  {
+   "id": 1906,
+   "art": "91_lezhnev_arrives"
+  },
+  {
+   "id": 1931,
+   "art": "92_alexandra_letter"
+  },
+  {
+   "id": 1943,
+   "art": "93_basistov_talks"
+  },
+  {
+   "id": 1973,
+   "art": "94_pigasov_anecdote"
+  },
+  {
+   "id": 1992,
+   "art": "93_basistov_talks"
+  },
+  {
+   "id": 1998,
+   "art": "95_toast"
+  },
+  {
+   "id": 2020,
+   "art": "96_alexandra_misha"
+  },
+  {
+   "id": 2029,
+   "art": "97_rudin_road"
+  },
+  {
+   "id": 2049,
+   "art": "98_post_station"
+  },
+  {
+   "id": 2060,
+   "art": "99_post_station_argument"
+  },
+  {
+   "id": 2075,
+   "art": "100_hotel_arrival"
+  },
+  {
+   "id": 2081,
+   "art": "101_hotel_servant"
+  },
+  {
+   "id": 2108,
+   "art": "102_hotel_dinner"
+  },
+  {
+   "id": 2129,
+   "art": "103_hotel_talk"
+  },
+  {
+   "id": 2145,
+   "art": "107_hotel_sad"
+  },
+  {
+   "id": 2157,
+   "art": "104_hotel_drinks"
+  },
+  {
+   "id": 2173,
+   "art": "105_hotel_lecture"
+  },
+  {
+   "id": 2193,
+   "art": "104_hotel_drinks"
+  },
+  {
+   "id": 2216,
+   "art": "105_hotel_lecture"
+  },
+  {
+   "id": 2226,
+   "art": "103_hotel_talk"
+  },
+  {
+   "id": 2238,
+   "art": "107_hotel_sad"
+  },
+  {
+   "id": 2264,
+   "art": "107_hotel_sad"
+  },
+  {
+   "id": 2273,
+   "art": "109_hotel_song"
+  },
+  {
+   "id": 2289,
+   "art": "110_hotel_farewell"
+  },
+  {
+   "id": 2295,
+   "art": "112_barricade"
+  }
+ ],
+ "art_alt": {
+  "01_field_walk": "Alexandra Pavlovna in a white dress and straw hat walks along a track through rippling rye, a little Cossack page behind her",
+  "03_hut_inside": "In a smoky peasant hut Alexandra Pavlovna stands before the sick woman’s bench, an old peasant beside her",
+  "04_lezhnev_droshky": "Lezhnev in a nankeen coat on a low racing droshky halts beside Alexandra Pavlovna on a country road",
+  "05_road_home": "Alexandra Pavlovna walks home alone along the track through the rye with downcast eyes",
+  "06_pandalevsky_road": "Pandalevsky, small and glossy, leads Alexandra Pavlovna by the arm along the road through the fields",
+  "06b_pandalevsky_flower": "Pandalevsky offers Alexandra Pavlovna a blue cornflower on the road",
+  "07_basistov_children": "The young tutor Basistov walks along the road with two small boys and an armful of books",
+  "08_lasunskaya_house": "The country house of Darya Mikhailovna Lasunskaya, with its white columns, a footman and the lady herself on the lawn",
+  "09_darya_study": "In her study Darya Mikhailovna sits at ease while Pandalevsky stands bowing before her",
+  "10_pigasov_portrait": "In the drawing-room the thin, grey, sour Pigasov holds forth, Darya Mikhailovna looking on",
+  "11_drawing_room_pandalevsky": "In the drawing-room Pandalevsky bows to Darya Mikhailovna on the sofa while Natalya stands near",
+  "12_pigasov_hobby": "Pigasov on his hobby-horse gestures in the drawing-room; Darya Mikhailovna, Alexandra Pavlovna and Pandalevsky listen",
+  "13_basistov_pigasov": "Pigasov reads a scrap of Ukrainian verse to the eager Basistov while Darya Mikhailovna looks on",
+  "14_natalya_alexandra": "Natalya at her embroidery frame talks quietly with Alexandra Pavlovna in the drawing-room",
+  "15_waiting_dinner": "The dinner table laid and candlelit, the company waiting for the baron who does not come",
+  "16_tarantass_arrives": "At dusk a small tarantass drives up to the lit house, and Rudin steps down to the footman",
+  "17_rudin_enters": "Rudin, tall and swarthy, enters the lamplit drawing-room and bows to Darya Mikhailovna",
+  "18_rudin_pigasov": "Rudin and Pigasov face each other in the drawing-room; Darya Mikhailovna and Volyntsev watch",
+  "19_salon_listening": "Rudin speaks with a raised hand while the whole drawing-room listens: Darya Mikhailovna, Natalya, Basistov, Volyntsev",
+  "20_tocqueville": "Darya Mikhailovna holds out a French pamphlet to Rudin while Pigasov sulks in his corner",
+  "21_rudin_vanity": "Rudin, one hand lifted, speaks on vanity to Natalya, Darya Mikhailovna and Volyntsev",
+  "22_write_phrase": "Pigasov notes down a phrase of Rudin’s at the lamp-lit table while Darya Mikhailovna smiles",
+  "23_window_night": "By the open window on a moonlit night Rudin tells of his student days in Germany, Natalya and Darya Mikhailovna listening",
+  "24_pandalevsky_bedroom": "Pandalevsky in his shirt-sleeves undresses by candlelight, murmuring to himself",
+  "25_rudin_study": "In Darya Mikhailovna’s study in the morning she sits while Rudin stands smoking his cigarette",
+  "26_darya_rudin_talk": "Darya Mikhailovna and Rudin talk across the study, books on the table between them",
+  "27_lezhnev_study": "Lezhnev, stout, in his nankeen coat, comes into the study to Darya Mikhailovna and Rudin",
+  "28_lezhnev_leaves": "Lezhnev takes his leave of Darya Mikhailovna in the study after the business of the steward",
+  "29_natalya_portrait": "Natalya, slim, dark, thoughtful, sits reading in her room while Mlle Boncourt watches",
+  "30_terrace_walk": "On the terrace Natalya, Mlle Boncourt and Rudin set out for a walk in the garden",
+  "31_garden_rudin_speaks": "In the garden alley Rudin speaks with great feeling to Natalya, Mlle Boncourt behind",
+  "32_salon_evening": "An evening in the drawing-room: Darya Mikhailovna, Natalya, Rudin speaking and Volyntsev listening",
+  "33_lezhnev_alexandra": "Lezhnev talks with Alexandra Pavlovna by the lamp in the evening",
+  "34_lezhnev_walks": "Lezhnev paces the room while Alexandra Pavlovna sits and listens",
+  "35_rudin_in_house": "Rudin at home in Darya Mikhailovna’s house, with Basistov, Pandalevsky and the lady herself",
+  "36_rudin_natalya_books": "Natalya and Rudin speak together in the study among books",
+  "37_natalya_embroidery": "Natalya at the window with her embroidery frame while Rudin stands over her",
+  "38_love_talk": "Rudin speaks of love, Natalya listening, Mlle Boncourt shocked in the corner",
+  "39_natalya_night_room": "Natalya sits on her little bed by a candle in thought",
+  "41_alexandra_lezhnev_walk": "Alexandra Pavlovna and Lezhnev walk in a garden alley",
+  "42_lezhnev_pacing": "Lezhnev paces before Alexandra Pavlovna, telling the story of his youth",
+  "43_pokorsky_circle": "A dim Moscow student room: young men round a candle, Rudin speaking among them",
+  "44_student_eloquent": "Young Rudin stands in the middle of the student room declaiming while his friends listen",
+  "47_linden_tryst": "A young man waits under a linden tree by moonlight",
+  "48_girl_and_father": "A young girl with her old father and a young student in a lamplit room",
+  "49_lezhnev_parting": "On a grey day Lezhnev bids farewell to Rudin beside the tarantass that will take him abroad",
+  "50_volyntsev_enters": "Volyntsev, gloomy, comes into the room where Lezhnev paces and his sister listens",
+  "51_natalya_morning": "Natalya, half dressed, sits at her little piano on Sunday morning, resting her head on the keys",
+  "52_garden_after_rain": "In the garden after the rain Natalya and Rudin walk together under a clearing sky",
+  "53_natalya_flushed": "Natalya, flushed and bright-eyed, listens to Rudin in the garden by a bench",
+  "54_rudin_calls_after": "Rudin lifts his hand and calls after the retreating Natalya in the garden",
+  "55_natalya_alone": "Natalya alone in the garden alley, shaken by the conversation",
+  "57_dinner_awry": "At dinner Natalya sits pale, Volyntsev glum, Rudin and Pigasov across the table",
+  "58_pigasov_hero": "Pigasov, the hero of the evening, makes Darya Mikhailovna laugh while Rudin yields the field",
+  "59_arbour_night": "Rudin and Natalya meet by night in the lilac arbour under the stars",
+  "61_volyntsev_gloomy": "Volyntsev sits dejected on the sofa while his sister bends over him",
+  "62_rudin_visits_volyntsev": "Rudin comes to Volyntsev, who stands stiffly in the middle of the room",
+  "63_volyntsev_strain": "Volyntsev, arms folded, strains to master himself before Rudin",
+  "64_alexandra_volyntsev": "Alexandra Pavlovna comes in to Volyntsev on the sofa after the visit",
+  "65_rudin_drives_home": "Rudin drives home by moonlight in a droshky, bowed in thought",
+  "66_note_from_maid": "Rudin by candlelight reads the note a maid has brought him",
+  "67_pond_morning": "A grey morning at Avdyukhin’s Pond: willows, an old dam and still water",
+  "68_natalya_masha": "Natalya hurries toward the pond, her maid Masha scarcely able to keep up",
+  "69_meeting_pond": "Natalya and Rudin meet face to face on the dam at Avdyukhin’s Pond",
+  "70_natalya_weeps": "Natalya hides her face in her hands and weeps at the pond while Rudin comes close",
+  "71_rudin_implores": "Rudin implores Natalya, who has turned from him, by the grey water",
+  "72_rudin_on_dam": "Rudin stands alone on the dam; Lezhnev drives off on his droshky",
+  "73_volyntsev_lezhnev_balcony": "Volyntsev and Lezhnev meet on Lezhnev’s balcony, the stout man in his chair",
+  "74_letter_reading": "Lezhnev reads a letter aloud on the balcony while Volyntsev and Alexandra Pavlovna listen",
+  "75_balcony_talk": "Alexandra Pavlovna questions Lezhnev on the balcony",
+  "76_lezhnev_runs": "Lezhnev runs out hatless through the garden, Alexandra Pavlovna looking after him",
+  "77_rudin_locked": "Rudin sits locked in his room at the table with a sheet of paper before him",
+  "78_darya_receives": "Darya Mikhailovna receives Rudin graciously in the drawing-room, Pandalevsky behind him",
+  "79_rudin_leaves_room": "Rudin goes out of the room, a trunk and a sheet of paper behind him",
+  "80_packing": "Rudin packs his things while the footman waits",
+  "81_departure": "At dusk Rudin’s tarantass stands at the door; Basistov and Rudin say goodbye",
+  "82_basistov_farewell": "Basistov presses Rudin’s hand by the tarantass in the dusk",
+  "83_natalya_letter": "Natalya reads Rudin’s letter by candlelight, head bowed",
+  "84_natalya_letter_again": "Natalya sits motionless with Rudin’s letter in her lap",
+  "85_burn_letter": "Natalya burns Rudin’s letter in the candle flame",
+  "86_darya_natalya": "Darya Mikhailovna questions Natalya in the study, looking closely into her eyes",
+  "87_volyntsev_dinner": "Volyntsev and his sister dine at Darya Mikhailovna’s, Natalya silent among the others",
+  "88_natalya_alone_night": "Natalya alone at night by the moonlit window, in her first sorrow",
+  "89_balcony_baby": "Two years later Alexandra Pavlovna sits on the balcony while a nurse carries her baby",
+  "90_pigasov_balcony": "The grey, bitter Pigasov chatters on the balcony beside Alexandra Pavlovna",
+  "91_lezhnev_arrives": "Lezhnev drives up to the house in the dusk, bringing Basistov with him",
+  "92_alexandra_letter": "Alexandra Pavlovna reads her brother’s letter while Pigasov looks on",
+  "93_basistov_talks": "Basistov speaks warmly of Rudin to Alexandra Pavlovna and Lezhnev",
+  "94_pigasov_anecdote": "Pigasov tells his anecdote at table to Alexandra Pavlovna, Lezhnev and Basistov",
+  "95_toast": "Lezhnev, glass raised, proposes a toast to Rudin; Basistov answers with his own",
+  "96_alexandra_misha": "Alexandra Pavlovna and her husband talk by the lamp",
+  "97_rudin_road": "Rudin travels in a jolting cart along an empty road under a grey sky",
+  "98_post_station": "At the posting station Rudin argues with the old keeper over horses",
+  "99_post_station_argument": "Rudin and the keeper at the table in the bare posting-station room",
+  "100_hotel_arrival": "An autumn rain: Lezhnev’s carriage stops before the provincial hotel and a footman runs to the door",
+  "101_hotel_servant": "A hotel servant brings Lezhnev word that a gentleman is in the next room",
+  "102_hotel_dinner": "Lezhnev and Rudin dine together in the hotel room by lamplight",
+  "103_hotel_talk": "Rudin tells Lezhnev the story of his years in the lamplit hotel room",
+  "104_hotel_drinks": "Rudin and Lezhnev raise their glasses",
+  "105_hotel_lecture": "Rudin, speaking with his old fire, tells of his lectures to Lezhnev",
+  "107_hotel_sad": "Rudin sits bowed, Lezhnev opposite, in the quiet hotel room",
+  "109_hotel_song": "The two old friends sing the student song together, notes drifting over them",
+  "110_hotel_farewell": "Rudin and Lezhnev in the hotel room, their last conversation by lamplight",
+  "112_barricade": "June 1848: on the top of a Paris barricade stands a tall grey-haired man in an old frock coat with a red flag"
+ },
+ "focus": {
+  "01_field_walk": [
+   [
+    0.48,
+    0.7
+   ],
+   [
+    0.25,
+    0.4
+   ],
+   [
+    0.75,
+    0.55
+   ]
+  ],
+  "03_hut_inside": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_lezhnev_droshky": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_road_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_pandalevsky_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06b_pandalevsky_flower": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_basistov_children": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_lasunskaya_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_darya_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_pigasov_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_drawing_room_pandalevsky": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_pigasov_hobby": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_basistov_pigasov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_natalya_alexandra": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_waiting_dinner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_tarantass_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_rudin_enters": [
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "18_rudin_pigasov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_salon_listening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_tocqueville": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21_rudin_vanity": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_write_phrase": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_window_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_pandalevsky_bedroom": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_rudin_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_darya_rudin_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27_lezhnev_study": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_lezhnev_leaves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_natalya_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_terrace_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_garden_rudin_speaks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_salon_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_lezhnev_alexandra": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_lezhnev_walks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35_rudin_in_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36_rudin_natalya_books": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_natalya_embroidery": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "38_love_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_natalya_night_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_alexandra_lezhnev_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "42_lezhnev_pacing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_pokorsky_circle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_student_eloquent": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_linden_tryst": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "48_girl_and_father": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "49_lezhnev_parting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "50_volyntsev_enters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "51_natalya_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "52_garden_after_rain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "53_natalya_flushed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "54_rudin_calls_after": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "55_natalya_alone": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "57_dinner_awry": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "58_pigasov_hero": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "59_arbour_night": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.2,
+    0.7
+   ]
+  ],
+  "61_volyntsev_gloomy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "62_rudin_visits_volyntsev": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "63_volyntsev_strain": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "64_alexandra_volyntsev": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "65_rudin_drives_home": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "66_note_from_maid": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "67_pond_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "68_natalya_masha": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "69_meeting_pond": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "70_natalya_weeps": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.3,
+    0.7
+   ]
+  ],
+  "71_rudin_implores": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "72_rudin_on_dam": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "73_volyntsev_lezhnev_balcony": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "74_letter_reading": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "75_balcony_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "76_lezhnev_runs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "77_rudin_locked": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "78_darya_receives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "79_rudin_leaves_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "80_packing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "81_departure": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "82_basistov_farewell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "83_natalya_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "84_natalya_letter_again": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "85_burn_letter": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.4,
+    0.45
+   ],
+   [
+    0.7,
+    0.7
+   ]
+  ],
+  "86_darya_natalya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "87_volyntsev_dinner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "88_natalya_alone_night": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "89_balcony_baby": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "90_pigasov_balcony": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "91_lezhnev_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "92_alexandra_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "93_basistov_talks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "94_pigasov_anecdote": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "95_toast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "96_alexandra_misha": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "97_rudin_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "98_post_station": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "99_post_station_argument": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "100_hotel_arrival": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "101_hotel_servant": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "102_hotel_dinner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "103_hotel_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "104_hotel_drinks": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "105_hotel_lecture": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "107_hotel_sad": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "109_hotel_song": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "110_hotel_farewell": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "112_barricade": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.72,
+    0.4
+   ]
+  ]
+ },
+ "fx": {
+  "15_waiting_dinner": "flicker",
+  "17_rudin_enters": "flicker",
+  "18_rudin_pigasov": "flicker",
+  "19_salon_listening": "flicker",
+  "20_tocqueville": "flicker",
+  "21_rudin_vanity": "flicker",
+  "22_write_phrase": "flicker",
+  "23_window_night": "flicker",
+  "24_pandalevsky_bedroom": "flicker",
+  "32_salon_evening": "flicker",
+  "33_lezhnev_alexandra": "flicker",
+  "34_lezhnev_walks": "flicker",
+  "38_love_talk": "flicker",
+  "39_natalya_night_room": "flicker",
+  "42_lezhnev_pacing": "flicker",
+  "43_pokorsky_circle": "flicker",
+  "44_student_eloquent": "flicker",
+  "48_girl_and_father": "flicker",
+  "50_volyntsev_enters": "flicker",
+  "57_dinner_awry": "flicker",
+  "58_pigasov_hero": "flicker",
+  "66_note_from_maid": "flicker",
+  "83_natalya_letter": "flicker",
+  "84_natalya_letter_again": "flicker",
+  "85_burn_letter": "flicker",
+  "87_volyntsev_dinner": "flicker",
+  "88_natalya_alone_night": "flicker",
+  "94_pigasov_anecdote": "flicker",
+  "95_toast": "flicker",
+  "96_alexandra_misha": "flicker",
+  "101_hotel_servant": "flicker",
+  "102_hotel_dinner": "flicker",
+  "103_hotel_talk": "flicker",
+  "104_hotel_drinks": "flicker",
+  "105_hotel_lecture": "flicker",
+  "107_hotel_sad": "flicker",
+  "109_hotel_song": "flicker",
+  "110_hotel_farewell": "flicker",
+  "100_hotel_arrival": "rain",
+  "52_garden_after_rain": "rain",
+  "112_barricade": "flicker"
+ },
+ "glossary": [
+  [
+   "Mais c’est une horreur ce que vous dites là, monsieur",
+   "But it is a horror, what you are saying there, sir"
+  ],
+  [
+   "Merci, c’est charmant",
+   "Thank you, it is charming"
+  ],
+  [
+   "Il est si distingué",
+   "He is so distinguished"
+  ],
+  [
+   "Le baron est aussi aimable que savant",
+   "The Baron is as amiable as he is learned"
+  ],
+  [
+   "C’est un vrai torrent… il vous entraîne",
+   "He is a true torrent… he sweeps you along"
+  ],
+  [
+   "maman",
+   "mamma"
+  ],
+  [
+   "Ah! la cloche du dîner!",
+   "Ah! the dinner bell!"
+  ],
+  [
+   "quel dommage que ce charmant garçon ait si peu de ressources dans la conversation",
+   "what a pity that this charming lad has so little resource in conversation"
+  ],
+  [
+   "du prostoï",
+   "(comic half-French) of the plain, ordinary sort"
+  ],
+  [
+   "Constantin",
+   "Pandalevsky's name in French form, as Darya Mikhailovna says it"
+  ],
+  [
+   "Alexandrine",
+   "French form of Alexandra, Darya Mikhailovna's name for Alexandra Pavlovna"
+  ],
+  [
+   "Дума",
+   "Duma: a Ukrainian epic song, here used by Pigasov in mockery of Little-Russian verse"
+  ],
+  [
+   "Гой, ты доля моя, доля!",
+   "Ukrainian: Oh, you my fate, my fate!"
+  ],
+  [
+   "Седе казачино Наливайко на кургане!",
+   "Ukrainian (parody): The Cossack Nalivaiko sits on the burial mound!"
+  ],
+  [
+   "По-пид горою, по-пид зеленою, грае, грае воропае, гоп! гоп!",
+   "Ukrainian-sounding nonsense: under the hill, under the green one, the raven plays, plays, hop! hop!"
+  ],
+  [
+   "храматыка е выскусьтво правыльно чытаты ы пысаты",
+   "Ukrainian-style rendering of \"grammar is the art of reading and writing correctly\""
+  ],
+  [
+   "kammerjunker",
+   "a junior court rank (gentleman of the bedchamber) in imperial Russia"
+  ],
+  [
+   "Khokhol / Khokhlandia",
+   "mocking Russian names for a Ukrainian (Little Russian) and for Ukraine"
+  ],
+  [
+   "Thalberg",
+   "Sigismond Thalberg, nineteenth-century piano virtuoso and composer of étude-fantasias"
+  ],
+  [
+   "Rastrelli",
+   "Bartolomeo Rastrelli, Italian-Russian architect of the Petersburg baroque"
+  ],
+  [
+   "Orpheus",
+   "the mythical singer who tamed wild beasts with his music"
+  ],
+  [
+   "Dorpat",
+   "German name of the Estonian university town Tartu, seat of a university for Russian students"
+  ],
+  [
+   "kvass",
+   "a sour Russian drink of fermented bread, the plain native drink"
+  ],
+  [
+   "souls",
+   "male serfs counted by heads, as the measure of an estate"
+  ],
+  [
+   "verst",
+   "Russian measure of distance, about two thirds of a mile"
+  ],
+  [
+   "Zolotonosha",
+   "a small town in the Poltava province of Ukraine"
+  ],
+  [
+   "Griboyedov",
+   "Russian playwright; Darya Mikhailovna distorts a line from his comedy Woe from Wit"
+  ],
+  [
+   "Hegel",
+   "German philosopher, fashionable among Russian intellectuals of the 1830s"
+  ],
+  [
+   "Zhukovsky",
+   "Vasily Zhukovsky, Russian poet and translator"
+  ],
+  [
+   "C’est, nerveux",
+   "It is nerves."
+  ],
+  [
+   "C’est un homme comme il faut",
+   "He is a gentleman, a well-bred man."
+  ],
+  [
+   "C’est, de Tocqueville, vous savez?",
+   "It is by Tocqueville, you know?"
+  ],
+  [
+   "Vous êtes un poète",
+   "You are a poet."
+  ],
+  [
+   "à la madame Récamier",
+   "In the style of Madame Récamier, the celebrated Parisian society beauty of the early 1800s, famed for her simple, elegant white dress."
+  ],
+  [
+   "Voilà m-r Pigassoff enterré",
+   "There is Monsieur Pigassoff buried."
+  ],
+  [
+   "Entre nous… cela a assez peu de fond",
+   "Between ourselves… it has rather little substance."
+  ],
+  [
+   "un parfait honnête homme",
+   "a perfectly honourable man."
+  ],
+  [
+   "mais c’est tout comme",
+   "but it is all the same."
+  ],
+  [
+   "N’est-ce pas, comme il ressemble à Canning?",
+   "Does he not look like Canning, do you not think?"
+  ],
+  [
+   "vous gravez comme avec un burin",
+   "you engrave as with a graver's chisel."
+  ],
+  [
+   "vous êtes des nôtres",
+   "you are one of us."
+  ],
+  [
+   "Et de deux!",
+   "And that makes two!"
+  ],
+  [
+   "Constantin, c’est lui qui est mon secrétaire",
+   "Constantin, he is my secretary."
+  ],
+  [
+   "Canning",
+   "George Canning (1770-1827), British statesman and foreign secretary."
+  ],
+  [
+   "Tocqueville",
+   "Alexis de Tocqueville (1805-59), French political thinker and author of Democracy in America."
+  ],
+  [
+   "Erlkönig",
+   "Schubert's song (1815) after Goethe's ballad about the Erl-King, who takes a child from his father's arms."
+  ],
+  [
+   "Copernicus",
+   "Polish astronomer who showed that the earth goes round the sun."
+  ],
+  [
+   "yeralash",
+   "A Russian card game (a kind of whist), in which a grand slam is a coup of the highest kind."
+  ],
+  [
+   "Heidelberg",
+   "German university town where Rudin studied."
+  ],
+  [
+   "Archimedes' lever",
+   "Archimedes' saying that, given a lever and a place to stand, he could move the earth."
+  ],
+  [
+   "Qu’avez-vous?",
+   "What is the matter with you?"
+  ],
+  [
+   "mon honnete homme de fille",
+   "my honest fellow of a daughter (a playful pet name: a daughter who is an upright, dependable person)"
+  ],
+  [
+   "Mais certainement, monsieur, avec plaisir",
+   "But certainly, sir, with pleasure"
+  ],
+  [
+   "monsieur Volinsoff",
+   "Mr Volyntsev, as the old Frenchwoman pronounces and spells his name"
+  ],
+  [
+   "partie de plaisir",
+   "a pleasure party, an outing"
+  ],
+  [
+   "Dumas fils",
+   "Alexandre Dumas the younger, author of fashionable sentimental novels such as La Dame aux camélias"
+  ],
+  [
+   "Cambyses",
+   "Cambyses II, Persian king of the sixth century BC, the only ancient figure the governess knows"
+  ],
+  [
+   "Louis XIV",
+   "the French \"Sun King\" (1638-1715)"
+  ],
+  [
+   "Napoleon",
+   "Napoleon Bonaparte, whom the French governess, an émigrée of the old school, dislikes"
+  ],
+  [
+   "Pechorin school",
+   "the \"Pechorin\" type, the bored, cynical hero of Lermontov's A Hero of Our Time"
+  ],
+  [
+   "blue-stocking",
+   "an intellectual woman of pretensions"
+  ],
+  [
+   "Tartuffe",
+   "the hypocrite in Molière's comedy, who knows exactly what he wants"
+  ],
+  [
+   "Manfred",
+   "Byron's dramatic poem, whose gloomy hero was widely imitated in the 1830s"
+  ],
+  [
+   "Paul and Virginia",
+   "the idyllic young lovers of Bernardin de Saint-Pierre's sentimental novel"
+  ],
+  [
+   "camera obscura",
+   "a darkened box with a lens, in which the image appears inverted"
+  ],
+  [
+   "Gordian knot",
+   "the knot Alexander the Great cut with his sword; an insoluble tangle"
+  ],
+  [
+   "Demosthenes",
+   "the Athenian orator who practised speaking against the roar of the sea"
+  ],
+  [
+   "Aristophanes",
+   "the Athenian comic playwright"
+  ],
+  [
+   "Bursch",
+   "German student (a member of a student fraternity)"
+  ],
+  [
+   "Faust",
+   "Goethe's drama, a favourite of Russian romantic readers"
+  ],
+  [
+   "Hoffmann",
+   "E. T. A. Hoffmann, German romantic writer of fantastic tales"
+  ],
+  [
+   "Bettina's Letters",
+   "Bettina von Arnim's Goethe's Correspondence with a Child"
+  ],
+  [
+   "Novalis",
+   "pseudonym of the German romantic poet Friedrich von Hardenberg"
+  ],
+  [
+   "Pushkin",
+   "Alexander Pushkin, Russia's greatest poet"
+  ],
+  [
+   "mezzanine",
+   "a low half-storey above the ground floor of a house"
+  ],
+  [
+   "La Rochefoucauld",
+   "François de La Rochefoucauld (1613-1680), French moralist author of the Maxims"
+  ],
+  [
+   "Joan of Arc",
+   "French national heroine (c. 1412-1431) who led armies against the English"
+  ],
+  [
+   "Aibulat",
+   "a Circassian poet, the author of the verses Volyntsev quotes"
+  ],
+  [
+   "Lovelace",
+   "the seducer in Richardson's novel Clarissa, a byword for a heartless lady-killer"
+  ],
+  [
+   "Freemason (long nail on the fifth finger)",
+   "the joke refers to the Freemasons' supposed habit of letting the little-finger nail grow long"
+  ],
+  [
+   "post-scriptum",
+   "Latin: a postscript, a note added after the signature of a letter."
+  ],
+  [
+   "mais elle aura moins d’abandon",
+   "French: but she will have less abandon (less of the self-surrender, the unguarded warmth)."
+  ],
+  [
+   "tarantass",
+   "A heavy, springless Russian travelling carriage on long poles."
+  ],
+  [
+   "kibitka",
+   "A covered peasant cart or wagon, here roofed with matting."
+  ],
+  [
+   "troika",
+   "A team of three horses harnessed abreast."
+  ],
+  [
+   "Don Quixote",
+   "The hero of Cervantes's novel; Rudin quotes his speech to Sancho Panza on freedom after leaving the Duchess's palace."
+  ],
+  [
+   "Georges de Germani",
+   "The gambler hero of the melodrama \"Thirty Years, or the Life of a Gambler\", whose lithographed scenes hung in Russian post-stations."
+  ],
+  [
+   "The Prisoner of the Caucasus",
+   "Pushkin's narrative poem (1822), whose scenes were popular as cheap prints."
+  ],
+  [
+   "Thirty Years, or the Life of a Gambler",
+   "A French melodrama (Ducange), widely known in Russia in translation."
+  ],
+  [
+   "Lafite",
+   "A claret from Bordeaux (Château Lafite)."
+  ],
+  [
+   "Persian powder",
+   "An insecticide powder used against fleas and bugs."
+  ],
+  [
+   "Tsarevokokshaisk",
+   "A remote provincial town in the Volga region, a byword for the back of beyond."
+  ],
+  [
+   "Chukhloma",
+   "A remote small town in the Kostroma province, a byword for the back of beyond."
+  ],
+  [
+   "Simbirsk",
+   "A Volga provincial town (now Ulyanovsk)."
+  ],
+  [
+   "Penza",
+   "A provincial capital south-east of Moscow."
+  ],
+  [
+   "Tambov",
+   "A provincial capital south-east of Moscow."
+  ],
+  [
+   "‘Blessed is he who was young in his youth…’",
+   "A line from Pushkin's Eugene Onegin (chapter 8)."
+  ],
+  [
+   "Gaudeamus igitur",
+   "Latin: \"Let us therefore rejoice\", the opening of the old student song."
+  ],
+  [
+   "Tiens!",
+   "French: \"Look!\" / \"Well, well!\""
+  ],
+  [
+   "on vient de tuer le Polonais",
+   "French: \"they have just killed the Pole\"."
+  ],
+  [
+   "Bigre!",
+   "French: a mild oath, \"Damn!\" / \"Good Lord!\""
+  ],
+  [
+   "insurgés",
+   "French: insurgents, the rebels."
+  ],
+  [
+   "Polonais",
+   "French: \"Pole\"; the insurgents take the tall man for a Pole."
+  ],
+  [
+   "the June days of 1848",
+   "The workers' rising in Paris, 23-26 June 1848, crushed by General Cavaignac."
+  ],
+  [
+   "National Workshops",
+   "Public work schemes set up in Paris in 1848 for the unemployed; their closure sparked the June rising."
+  ],
+  [
+   "Faubourg Saint-Antoine",
+   "A working-class quarter of eastern Paris, a stronghold of the 1848 insurgents."
+  ],
+  [
+   "Vincennes rifleman",
+   "A soldier of the light infantry (chasseurs de Vincennes) used against the barricades."
+  ],
+  [
+   "Koltsov",
+   "Alexei Koltsov (1809-1842), Russian poet of peasant songs; Rudin quotes one of his verses."
+  ],
+  [
+   "Wandering Jew",
+   "In legend, the man doomed to roam the earth until the Last Judgement."
+  ],
+  [
+   "last of the Mohicans",
+   "Phrase from Fenimore Cooper's novel, meaning the last survivors of a vanishing generation."
+  ]
+ ],
+ "thumb_art": "112_barricade",
+ "thumb_position": "50% 40%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#141a28",
+  "#2a3248"
+ ],
+ "summary": "A brilliant, restless talker arrives at a country house and wakens the heart of a silent girl, but cannot act on his own words. Turgenev’s first novel: a portrait of the idealist who inspires everyone and builds nothing.",
+ "site_description": "On a summer morning a young widow walks to a village; at the great house of Darya Mikhailovna Lasunskaya the guests wait for a baron who does not come. Instead a stranger is announced: Dmitri Nikolaich Rudin, tall, swarthy, a brilliant talker. In an evening he conquers the drawing-room, to the despair of the sour Pigasov; in a summer he wakens the heart of the lady’s silent daughter Natalya, and in an hour he fails her. Beside him stand the blunt landowner Volyntsev, who loves Natalya, and his sworn friend Lezhnev, who knew Rudin as a student and tells his story with love and anger. Turgenev’s first novel (1856, with the 1860 epilogue) is the original portrait of the ‘superfluous man’ as a gifted idealist.",
+ "tags": [
+  "Turgenev",
+  "Ivan Turgenev",
+  "Rudin",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "superfluous man",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Turgenev #Rudin #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The House of Lasunskaya",
+   "from_part": "I",
+   "to_part": "II",
+   "thumb_art": "08_lasunskaya_house",
+   "blurb": "A summer morning in the rye, a sick woman, a quarrel with a neighbour; then the great house, the sour Pigasov, the baron who does not come, and a stranger announced at the door.",
+   "title_ru": "Дом Ласунской",
+   "blurb_ru": "Летнее утро во ржи, больная в избе, разговор с соседом; потом большой дом, желчный Пигасов, барон, который не приезжает, и незнакомец, о котором докладывает лакей."
+  },
+  {
+   "title": "Rudin Arrives",
+   "from_part": "III",
+   "to_part": "IV",
+   "thumb_art": "17_rudin_enters",
+   "blurb": "A tall, swarthy stranger enters the drawing-room and, within an evening, conquers it. Next morning Darya Mikhailovna makes him her confidant, and Lezhnev comes to settle business.",
+   "title_ru": "Появление Рудина",
+   "blurb_ru": "Высокий смуглый незнакомец входит в гостиную и за один вечер покоряет её. Наутро Дарья Михайловна делает его своим наперсником, а Лежнев приезжает по делу."
+  },
+  {
+   "title": "Natalya and Lezhnev’s Story",
+   "from_part": "V",
+   "to_part": "VI",
+   "thumb_art": "37_natalya_embroidery",
+   "blurb": "Natalya, seventeen and silent, begins to listen to Rudin; Lezhnev tells Alexandra Pavlovna what he knows of Rudin, from the student circle in Moscow to their parting abroad.",
+   "title_ru": "Наталья и рассказ Лежнева",
+   "blurb_ru": "Семнадцатилетняя молчаливая Наталья начинает слушать Рудина; Лежнев рассказывает Александре Павловне всё, что знает о Рудине: от московского студенческого кружка до разлуки за границей."
+  },
+  {
+   "title": "The Arbour and the Pond",
+   "from_part": "VII",
+   "to_part": "IX",
+   "thumb_art": "59_arbour_night",
+   "blurb": "A walk in the garden after rain, a meeting in the lilac arbour, Volyntsev’s bitter visit from Rudin, and the early morning at Avdyukhin’s Pond.",
+   "title_ru": "Беседка и пруд",
+   "blurb_ru": "Прогулка по саду после дождя, свидание в сиреневой беседке, горький визит Рудина к Волынцеву и раннее утро у Авдюхина пруда."
+  },
+  {
+   "title": "The Letter and the Road",
+   "from_part": "X",
+   "to_part": "XII",
+   "thumb_art": "83_natalya_letter",
+   "blurb": "Lezhnev reads Rudin’s letter, Rudin takes leave of the house, and Natalya reads his last words to her. Two years later, on a balcony and on a country road, we learn what became of them.",
+   "title_ru": "Письмо и дорога",
+   "blurb_ru": "Лежнев читает письмо Рудина, Рудин прощается с домом, а Наталья читает его прощальные слова. Два года спустя, на балконе и на просёлочной дороге, мы узнаём, что стало с ними."
+  },
+  {
+   "title": "Epilogue",
+   "from_part": "XIII",
+   "to_part": "XIII",
+   "thumb_art": "112_barricade",
+   "blurb": "Years later two old friends meet in a provincial hotel, and the story ends on a Paris barricade in June 1848.",
+   "title_ru": "Эпилог",
+   "blurb_ru": "Годы спустя двое старых друзей встречаются в губернской гостинице, и повесть кончается на парижской баррикаде в июне 1848 года."
+  }
+ ],
+ "ru": {
+  "title": "Рудин",
+  "author": "Иван Тургенев",
+  "names": {
+   "I": "Летнее утро",
+   "II": "Дом Ласунской",
+   "III": "Появление Рудина",
+   "IV": "Утро в кабинете",
+   "V": "Наталья Алексеевна",
+   "VI": "Лежнев о Рудине",
+   "VII": "Сад и беседка",
+   "VIII": "Визит",
+   "IX": "Авдюхин пруд",
+   "X": "Письмо Рудина",
+   "XI": "Отъезд",
+   "XII": "Два года спустя",
+   "XIII": "Эпилог"
+  },
+  "note": "Роман 1856 года (окончательный текст с эпилогом 1860 года). Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (по ilibrary.ru: окончательный текст романа с эпилогом 1860 года, со сценой на баррикаде), сверенный слово в слово с az.lib.ru; около тридцати ошибок распознавания викитечного текста исправлены по второй копии и по смыслу (каждая правка восстанавливает слово, ни одно не удалено), два стихотворных места, которые в Викитеке набраны как стихи (Айбулат в VIII главе, Пушкин в XI), возвращены на место, а Эпилог пронумерован здесь XIII, по порядку глав. Английский перевод сделан для этого издания, абзац за абзацем; французские и немецкие фразы оставлены как в оригинале и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Летним утром молодая вдова идёт в деревню; в большом доме Дарьи Михайловны Ласунской гости ждут барона, который не приезжает. Вместо него докладывают о незнакомце: Дмитрий Николаич Рудин, высокий, смуглый, блестящий говорун. За один вечер он покоряет гостиную, к отчаянию желчного Пигасова; за одно лето он пробуждает сердце молчаливой дочери хозяйки, Натальи, а за один час обманывает её надежды. Рядом с ним прямодушный помещик Волынцев, который любит Наталью, и его закадычный друг Лежнев, знавший Рудина студентом и рассказывающий о нём с любовью и гневом. Первый роман Тургенева (1856, с эпилогом 1860 года) — оригинальный портрет «лишнего человека» как одарённого идеалиста.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Тургенев #Рудин #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Тургенев",
+   "Иван Тургенев",
+   "Рудин",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "роман",
+   "лишний человек",
+   "слушать книгу"
+  ]
+ }
+}

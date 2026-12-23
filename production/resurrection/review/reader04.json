@@ -1,0 +1,745 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.XLII",
+   "replace_groups_from_index": 16,
+   "replace_groups_to_index": 16,
+   "new_groups": [
+    {
+     "ru": [
+      17
+     ],
+     "en": [
+      16
+     ]
+    },
+    {
+     "ru": [
+      18
+     ],
+     "en": [
+      17,
+      18
+     ]
+    }
+   ],
+   "why": "R18 'Сейчас решится...' is E17 and E18 (Maude splits the thought in two); R17 is the whole E16."
+  },
+  {
+   "chapter": "1.XLIII",
+   "replace_groups_from_index": 17,
+   "replace_groups_to_index": 18,
+   "new_groups": [
+    {
+     "ru": [
+      21
+     ],
+     "en": [
+      17
+     ]
+    },
+    {
+     "ru": [
+      22,
+      23
+     ],
+     "en": [
+      18
+     ]
+    }
+   ],
+   "why": "The inspector's 'Ну, что же, можно вывести ее сюда на время' (R22) is in E18 ('Ah, well, she can be brought out here for awhile. Mary Karlovna...'); E17 is only 'Again the inspector considered'."
+  },
+  {
+   "chapter": "1.XLIV",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      1,
+      2
+     ],
+     "en": [
+      1,
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": []
+    },
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      5
+     ]
+    }
+   ],
+   "why": "E3=R3, E4=R4 (the 'highest good... relation of the sexes' paragraph). R5 (ten years, all men need her, lust) has no English; E5 is R6 (Maude's 'With such a view of life...'). Group with R5 empty marks the omission."
+  },
+  {
+   "chapter": "1.XLVII",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      7
+     ]
+    }
+   ],
+   "why": "English replies are shifted: E3 'No, here in the interviewing-room'=R6, E4 'is it a visiting day to-day'=R7, E5 'special business'=R8, E6 'I should like to see him. What am I to do?'=R9, E7=R10."
+  },
+  {
+   "chapter": "1.XLVII",
+   "replace_groups_from_index": 33,
+   "replace_groups_to_index": 33,
+   "new_groups": [
+    {
+     "ru": [
+      39
+     ],
+     "en": [
+      35
+     ]
+    },
+    {
+     "ru": [
+      40
+     ],
+     "en": [
+      36
+     ]
+    },
+    {
+     "ru": [
+      41
+     ],
+     "en": [
+      37
+     ]
+    }
+   ],
+   "why": "One to one."
+  },
+  {
+   "chapter": "1.XLIX",
+   "replace_groups_from_index": 5,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      5,
+      6
+     ],
+     "en": [
+      6,
+      7
+     ]
+    },
+    {
+     "ru": [
+      7,
+      8,
+      9
+     ],
+     "en": [
+      8,
+      9
+     ]
+    }
+   ],
+   "why": "E7 ('The note was written in a bold hand, and ran as follows') is the end of R5 plus the note text R6; E8-E9 are R7-R9."
+  },
+  {
+   "chapter": "1.L",
+   "replace_groups_from_index": 2,
+   "replace_groups_to_index": 3,
+   "new_groups": [
+    {
+     "ru": [
+      2,
+      3,
+      4
+     ],
+     "en": [
+      2,
+      3
+     ]
+    }
+   ],
+   "why": "E2 already contains the first sentences of R3 ('Nekhludoff had known this Maslennikoff a long time...regiment treasurer'), so R2-R4 must stay together with E2-E3."
+  },
+  {
+   "chapter": "1.LI",
+   "replace_groups_from_index": 8,
+   "replace_groups_to_index": 13,
+   "new_groups": [
+    {
+     "ru": [
+      9
+     ],
+     "en": [
+      8,
+      9
+     ]
+    },
+    {
+     "ru": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "en": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    }
+   ],
+   "why": "Maude's edition has a different order of this dialogue: E10 (=R10), then E11-E12 (the little girl, =R18) and E13 (=R19) come BEFORE 'It's not very convenient to see Maslova to-day' (=R11), 'How's that' (=R12), the drunkenness (=R13), 'Can this be true' (=R14), R15-R16 (=E18), Doukhova question (=R17, E19). Crossing order, so R10-R19 / E10-E19 must be one group."
+  },
+  {
+   "chapter": "1.LI",
+   "replace_groups_from_index": 22,
+   "replace_groups_to_index": 25,
+   "new_groups": [
+    {
+     "ru": [
+      29
+     ],
+     "en": [
+      28
+     ]
+    },
+    {
+     "ru": [
+      30
+     ],
+     "en": [
+      29
+     ]
+    },
+    {
+     "ru": [
+      31
+     ],
+     "en": [
+      30
+     ]
+    },
+    {
+     "ru": [
+      32
+     ],
+     "en": [
+      31
+     ]
+    },
+    {
+     "ru": [
+      33
+     ],
+     "en": [
+      32
+     ]
+    }
+   ],
+   "why": "English is shifted by one: E28 'Cell No. 21. Yes, they can be sent for' = R29; E29 'might I not see Menshoff in his cell' = R30; E30 = R31; E31 'No. I should prefer the cell' = R32; E32 = R33."
+  },
+  {
+   "chapter": "1.LI",
+   "replace_groups_from_index": 32,
+   "replace_groups_to_index": 34,
+   "new_groups": [
+    {
+     "ru": [
+      42,
+      43
+     ],
+     "en": [
+      39
+     ]
+    },
+    {
+     "ru": [
+      44
+     ],
+     "en": [
+      40
+     ]
+    },
+    {
+     "ru": [
+      45
+     ],
+     "en": [
+      41
+     ]
+    },
+    {
+     "ru": [],
+     "en": [
+      42,
+      43
+     ]
+    }
+   ],
+   "why": "E39 is R42+R43; E40 'Where is Menshoff?' = R44; E41 = R45. E42-E43 ('And these? Are they occupied?' / 'Yes, all but one') have no Russian: addition by Maude."
+  },
+  {
+   "chapter": "1.LII",
+   "replace_groups_from_index": 6,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      6
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      7
+     ],
+     "en": [
+      8
+     ]
+    },
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      9
+     ]
+    }
+   ],
+   "why": "One to one: E7=R6, E8=R7, E9=R8."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.XL",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "mistranslation",
+   "ru": "он восемнадцать лет уже получал доходы",
+   "en": "for the last 15 years",
+   "note": "Number changed: eighteen years became 15."
+  },
+  {
+   "chapter": "1.XLI",
+   "ru_par": 13,
+   "en_par": 12,
+   "kind": "omission",
+   "ru": "Нехлюдов спросил его, в первый ли он раз тут. Человек с узелком ответил, что он каждое воскресенье бывает здесь",
+   "en": "",
+   "note": "The question 'is it your first time' and the answer 'every Sunday' are not in the English."
+  },
+  {
+   "chapter": "1.XLI",
+   "ru_par": 20,
+   "en_par": 20,
+   "kind": "mistranslation",
+   "ru": "похожий на него арестант с измученным лицом и седеющей бородой",
+   "en": "a boy very like himself",
+   "note": "The man in a peasant coat is listening to a tormented-looking prisoner with greying beard, not a boy."
+  },
+  {
+   "chapter": "1.XLI",
+   "ru_par": 20,
+   "en_par": 20,
+   "kind": "mistranslation",
+   "ru": "лысому с блестящими глазами арестанту",
+   "en": "a greyhaired convict",
+   "note": "The doorkeeper shouts at a bald convict with shining eyes, not a grey-haired one."
+  },
+  {
+   "chapter": "1.XLII",
+   "ru_par": 19,
+   "en_par": 19,
+   "kind": "mistranslation",
+   "ru": "Она ждала Клару",
+   "en": "She was expecting Bertha",
+   "note": "Name changed (Klara became Bertha)."
+  },
+  {
+   "chapter": "1.XLII",
+   "ru_par": 16,
+   "en_par": 15,
+   "kind": "mistranslation",
+   "ru": "крик и гул был такой же, как и в мужской",
+   "en": "so that there was less shouting than in the men's room",
+   "note": "Russian says the shouting and din were the same as in the men's room; English says less."
+  },
+  {
+   "chapter": "1.XLIII",
+   "ru_par": 35,
+   "en_par": 29,
+   "kind": "addition",
+   "ru": "",
+   "en": "in the same quiet voice, which Nekhludoff had not expected and could not understand",
+   "note": "English adds a remark on her voice; the Russian has only 'не поднимая глаз'."
+  },
+  {
+   "chapter": "1.XLIII",
+   "ru_par": 66,
+   "en_par": 58,
+   "kind": "omission",
+   "ru": "Маслова встала, покорно ожидая, когда ее отпустят.",
+   "en": "",
+   "note": "The sentence that Maslova rose and meekly waited to be let go is missing in E58."
+  },
+  {
+   "chapter": "1.XLIV",
+   "ru_par": 5,
+   "en_par": null,
+   "kind": "omission",
+   "ru": "В продолжение десяти лет она везде, где бы она ни была, начиная с Нехлюдова и старика станового и кончая острожными надзирателями, видела, что все мужчины нуждаются в ней... весь мир представлялся ей собранием обуреваемых похотью людей",
+   "en": "",
+   "note": "Whole paragraph about ten years of men's lust and her view of the world as men seeking to possess her is missing in English (looks cut as sexual content)."
+  },
+  {
+   "chapter": "1.XLIV",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "softened",
+   "ru": "состоит в половом общении с привлекательными женщинами",
+   "en": "was connected with the relation of the sexes",
+   "note": "'Sexual intercourse with attractive women' became the vaguer 'relation of the sexes', and 'удовлетворять или не удовлетворять это их желание' is cut."
+  },
+  {
+   "chapter": "1.XLV",
+   "ru_par": 2,
+   "en_par": 3,
+   "kind": "addition",
+   "ru": "",
+   "en": "Fanarin was also a middle-aged man of medium height, with a worn look on his face.",
+   "note": "English adds a description of Fanarin and calls the red-faced man a 'merchant'; Russian says only that the stocky man was 'в совершенно новом платье' (dropped)."
+  },
+  {
+   "chapter": "1.XLV",
+   "ru_par": 11,
+   "en_par": 12,
+   "kind": "omission",
+   "ru": "«содержания оной не одобрил», как говорится у Тургенева",
+   "en": "I have read it attentively, but do not approve of it",
+   "note": "The Turgenev quotation is turned into plain words; the reference is lost."
+  },
+  {
+   "chapter": "1.XLV",
+   "ru_par": 32,
+   "en_par": 29,
+   "kind": "omission",
+   "ru": "— Это смотря по тому, какие там в данный момент будут заседать богодулы. — Как богодулы? — Богодулы из богадельни.",
+   "en": "That will all depend on who will preside there at the time.",
+   "note": "The joke about 'богодулы from the almshouse' (senile senators) and the question and answer are cut."
+  },
+  {
+   "chapter": "1.XLV",
+   "ru_par": 36,
+   "en_par": 31,
+   "kind": "softened",
+   "ru": "пока они все уедут геморрои лечить",
+   "en": "they'll all go off for a change of air",
+   "note": "Haemorrhoid cure became 'change of air'."
+  },
+  {
+   "chapter": "1.XLV",
+   "ru_par": 51,
+   "en_par": 45,
+   "kind": "addition",
+   "ru": "",
+   "en": "including the business with the Senate and the commission",
+   "note": "English adds what the fee includes; Russian just says Fanarin set 1000 roubles."
+  },
+  {
+   "chapter": "1.XLVII",
+   "ru_par": 3,
+   "en_par": 1,
+   "kind": "omission",
+   "ru": "— Вам кого? — Видеть арестантку Маслову.",
+   "en": "",
+   "note": "The jailer's question and Nekhludoff's answer (R2-R3) have no English."
+  },
+  {
+   "chapter": "1.XLVII",
+   "ru_par": 25,
+   "en_par": 21,
+   "kind": "addition",
+   "ru": "",
+   "en": "for a kind-hearted man",
+   "note": "English adds 'for a kind-hearted man' to Nekhludoff's reply."
+  },
+  {
+   "chapter": "1.XLVIII",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "этот мой защитник дурачок",
+   "en": "My defendant was quite a silly",
+   "note": "'защитник' is her counsel, not 'defendant'."
+  },
+  {
+   "chapter": "1.XLVIII",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "softened",
+   "ru": "я каторжная, б…., а вы барин",
+   "en": "I am a convict, and you are a gentleman",
+   "note": "The bowdlerised abusive word (б...) is dropped."
+  },
+  {
+   "chapter": "1.XLVIII",
+   "ru_par": 43,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "Она теперь потеряла то забвение, в котором жила, а жить с ясной памятью о том, что было, было слишком мучительно.",
+   "en": "She now feared to wake from the trance in which she was living.",
+   "note": "Meaning changed: she HAS lost her oblivion and finds clear memory unbearable; English says she fears to wake."
+  },
+  {
+   "chapter": "1.XLIX",
+   "ru_par": 7,
+   "en_par": 8,
+   "kind": "omission",
+   "ru": "Нехлюдов дал ей эти деньги и забыл про нее. Теперь оказывалось, что эта госпожа была политическая преступница... Как тогда все было легко и просто. И как теперь все тяжело и сложно.",
+   "en": "",
+   "note": "Nekhludoff's reflection on who the teacher is now and the contrast between then and now is missing in E8."
+  },
+  {
+   "chapter": "1.XLIX",
+   "ru_par": 6,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "Вера Богодуховская",
+   "en": "VERA DOUKHOVA",
+   "note": "The surname is changed throughout (Bogoduhovskaya became Doukhova); Maude's usual name change."
+  },
+  {
+   "chapter": "1.L",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "Кроме того, он хотел просить о свидании с Богодуховской, которая могла быть полезна Масловой.",
+   "en": "",
+   "note": "The aim to ask also for a visit to Bogoduhovskaya is missing in E2."
+  },
+  {
+   "chapter": "1.L",
+   "ru_par": 16,
+   "en_par": 15,
+   "kind": "addition",
+   "ru": "",
+   "en": "your justice administered by jury",
+   "note": "English adds 'administered by jury' to 'вот тебе и правый суд'."
+  },
+  {
+   "chapter": "1.LI",
+   "ru_par": 44,
+   "en_par": 42,
+   "kind": "addition",
+   "ru": "",
+   "en": "\"And these? Are they occupied?\" asked Nekhludoff. / \"Yes, all but one.\"",
+   "note": "Two English paragraphs with no Russian source (the Russian chapter ends with 'Восьмая налево')."
+  },
+  {
+   "chapter": "1.LII",
+   "ru_par": 6,
+   "en_par": 7,
+   "kind": "mistranslation",
+   "ru": "с добрыми круглыми глазами и маленькой бородкой",
+   "en": "a small head",
+   "note": "Menshov has a small beard, not a small head."
+  },
+  {
+   "chapter": "1.LII",
+   "ru_par": 1,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "высокий молодой человек в одном белье",
+   "en": "a tall young man pacing",
+   "note": "'в одном белье' (in his underwear) is dropped."
+  },
+  {
+   "chapter": "1.LII",
+   "ru_par": 13,
+   "en_par": 13,
+   "kind": "addition",
+   "ru": "",
+   "en": "We will consult a good lawyer",
+   "note": "Nekhludoff promises a lawyer in English; Russian only 'сделаем, что можно'."
+  },
+  {
+   "chapter": "1.LIII",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "addition",
+   "ru": "",
+   "en": "Show some pity on us, as a human being.",
+   "note": "English adds a plea not in the Russian."
+  },
+  {
+   "chapter": "1.LIII",
+   "ru_par": 23,
+   "en_par": 23,
+   "kind": "addition",
+   "ru": "",
+   "en": "But it does happen that some are really imprisoned for nothing.",
+   "note": "English adds a concession by the assistant."
+  },
+  {
+   "chapter": "1.LIII",
+   "ru_par": 25,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "Вот вчера двоих вынуждены были наказать.",
+   "en": "To-day two of that sort had to be punished.",
+   "note": "'вчера' (yesterday) became 'to-day'."
+  },
+  {
+   "chapter": "1.LIII",
+   "ru_par": 31,
+   "en_par": 31,
+   "kind": "mistranslation",
+   "ru": "Смотритель был в коридоре",
+   "en": "The inspector was in the office",
+   "note": "Place changed."
+  },
+  {
+   "chapter": "1.LIV",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "addition",
+   "ru": "",
+   "en": "Her head lay on his shoulder. / At the very door stood a young man in a rubber jacket, who seemed more concerned about the impression he produced...",
+   "note": "Two details in E2/E5 with no Russian source (mother's head on his shoulder; a young man at the door)."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.XLI",
+   "old": "оскорбило Нехлюдова, то тотчас же он вспомнил",
+   "new": "оскорбило Нехлюдова, но тотчас же он вспомнил",
+   "why": "'то тотчас же' is a typo for 'но тотчас же' (English 'but, remembering'; lib.ru 'но')."
+  },
+  {
+   "chapter": "1.XLVIII",
+   "old": "— Нехлюдов стоял над ней, не зная, что делать.",
+   "new": "Нехлюдов стоял над ней, не зная, что делать.",
+   "why": "Stray dash opening a narration paragraph (not a speech)."
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.XLI",
+   "old": "voices’ and that was",
+   "new": "voices, and that was",
+   "why": "stray closing quote mark"
+  },
+  {
+   "chapter": "1.XLIII",
+   "old": "Papovo",
+   "new": "Panovo",
+   "why": "Typo; the estate is Panovo everywhere else in the book."
+  },
+  {
+   "chapter": "1.XLVII",
+   "old": "interviewing-room.”.",
+   "new": "interviewing-room.”",
+   "why": "doubled full stop"
+  },
+  {
+   "chapter": "1.XLVIII",
+   "old": "for?’ That won’t",
+   "new": "for?” That won’t",
+   "why": "wrong closing quote (’ instead of ”)"
+  },
+  {
+   "chapter": "1.L",
+   "old": "however had the present way",
+   "new": "however bad the present way",
+   "why": "'had' is a scan error for 'bad'"
+  },
+  {
+   "chapter": "1.LI",
+   "old": "unable to bear distinctly",
+   "new": "unable to hear distinctly",
+   "why": "'bear' is a scan error for 'hear'"
+  }
+ ],
+ "coverage": "Read every group of all 15 chapters, RU against EN, in full (via show.py dumps). Checked lib.ru diff list for my chapters: only one real RU error (1.XLI 'то тотчас'); other diffs are edition variants/lib.ru errors. XLVIII RU stray dash. Differences list is substantive items I noticed on a careful but single read; small paraphrases not listed; the first entry for 1.XL R3 is only a reorder and is of low importance. 1.L R36 is '----' (a separator paragraph) paired with E36 by the machine; I left it. In 1.XLV the long RU R16-R20 vs one EN para E17 is kept as the machine had it. In 1.LI Maude's order differs from the Russian (see alignment fix)."
+}

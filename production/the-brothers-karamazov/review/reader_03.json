@@ -1,0 +1,368 @@
+{
+ "splits": [
+  {
+   "chapter": "2.VIII",
+   "sentence": 134,
+   "cut_before": "and he made Fyodor Pavlovitch a low bow."
+  },
+  {
+   "chapter": "3.III",
+   "sentence": 163,
+   "cut_before": "who says that?”"
+  },
+  {
+   "chapter": "3.III",
+   "sentence": 189,
+   "cut_before": "And where’er the grieving goddess"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "2.VIII",
+   "ru_from": 25,
+   "ru_to": 27,
+   "spans": [
+    [
+     "131",
+     "132",
+     "133",
+     "134"
+    ],
+    [
+     "134b"
+    ],
+    [
+     "135",
+     "136",
+     "137",
+     "138",
+     "139",
+     "140",
+     "141",
+     "142",
+     "143",
+     "144",
+     "145",
+     "146",
+     "147",
+     "148",
+     "149",
+     "150",
+     "151",
+     "152",
+     "153",
+     "154",
+     "155"
+    ]
+   ],
+   "why": "Bow to Fyodor Pavlovitch (RU 26) is the end of Garnett's sentence 134; 'Tut-tut-tut' starts RU 27"
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_from": 32,
+   "ru_to": 33,
+   "spans": [
+    [
+     "181",
+     "182",
+     "183",
+     "184",
+     "185",
+     "186",
+     "187",
+     "188",
+     "189",
+     "190",
+     "191",
+     "192"
+    ],
+    [
+     "193",
+     "194"
+    ]
+   ],
+   "why": "'He went out, shouting and gesticulating' is RU 33"
+  },
+  {
+   "chapter": "3.III",
+   "ru_from": 27,
+   "ru_to": 84,
+   "spans": [
+    [
+     "153",
+     "154",
+     "155",
+     "156",
+     "157",
+     "158",
+     "159",
+     "160",
+     "161",
+     "162"
+    ],
+    [
+     "163"
+    ],
+    [
+     "163b"
+    ],
+    [
+     "164",
+     "165",
+     "166",
+     "167"
+    ],
+    [
+     "168",
+     "169",
+     "170",
+     "171",
+     "172",
+     "173"
+    ],
+    [
+     "174"
+    ],
+    [
+     "175",
+     "176",
+     "177",
+     "178",
+     "179",
+     "180",
+     "181",
+     "182"
+    ],
+    [
+     "183"
+    ],
+    [
+     "184"
+    ],
+    [],
+    [],
+    [],
+    [
+     "185"
+    ],
+    [],
+    [
+     "186"
+    ],
+    [],
+    [
+     "187"
+    ],
+    [],
+    [],
+    [],
+    [
+     "188"
+    ],
+    [],
+    [],
+    [],
+    [
+     "189"
+    ],
+    [],
+    [],
+    [],
+    [
+     "189b"
+    ],
+    [],
+    [],
+    [],
+    [
+     "190"
+    ],
+    [
+     "191",
+     "192",
+     "193",
+     "194",
+     "195",
+     "196"
+    ],
+    [
+     "197"
+    ],
+    [],
+    [],
+    [],
+    [
+     "198",
+     "199",
+     "200",
+     "201",
+     "202",
+     "203",
+     "204",
+     "205",
+     "206",
+     "207",
+     "208",
+     "209",
+     "210",
+     "211",
+     "212"
+    ],
+    [
+     "213"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "214"
+    ],
+    [],
+    [],
+    [],
+    [
+     "215"
+    ],
+    [],
+    [],
+    [],
+    [
+     "216",
+     "217",
+     "218",
+     "219",
+     "220",
+     "221",
+     "222"
+    ],
+    [
+     "223"
+    ],
+    [
+     "224",
+     "225",
+     "226",
+     "227",
+     "228",
+     "229",
+     "230",
+     "231",
+     "232",
+     "233",
+     "234",
+     "235",
+     "236",
+     "237",
+     "238",
+     "239",
+     "240",
+     "241",
+     "242",
+     "243",
+     "244",
+     "245",
+     "246",
+     "247"
+    ]
+   ],
+   "why": "Ivan 'What an ass I am' belongs to RU 27; 'Be noble, O man!' / 'who says that' split over RU 28/29; Garnett's Schiller stanzas are given to the first line of each stanza; Karamazov speech after poem (sent. 205-212) belongs to RU 65, 'insects' lines (216-223) to RU 82-83, 224-247 to RU 84"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.VII",
+   "ru_index": 53,
+   "kind": "compressed",
+   "ru": "с Литейной на Выборгскую",
+   "en": "near the new stone bridge",
+   "note": "route of the planned bridge (Liteiny to Vyborg side) dropped"
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "отец Николай игумен",
+   "en": "the Father Superior",
+   "note": "abbot's name Father Nikolai not given"
+  },
+  {
+   "chapter": "2.VIII",
+   "ru_index": 29,
+   "kind": "mistranslated",
+   "ru": "Нет, еще не прибавлю",
+   "en": "No, I'll say no more",
+   "note": "he refuses to add more money, not 'to say no more'"
+  },
+  {
+   "chapter": "3.I",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "Григории Васильевиче Кутузове",
+   "en": "old Grigory",
+   "note": "full name and surname Kutuzov dropped"
+  },
+  {
+   "chapter": "3.II",
+   "ru_index": 0,
+   "kind": "other",
+   "ru": "«Карп с винтом»",
+   "en": "Karp",
+   "note": "nickname 'Karp with a screw' lost"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 12,
+   "kind": "other",
+   "ru": "Александром Карловичем фон Шмидтом, отставным подполковником",
+   "en": "a retired colonel called von Schmidt",
+   "note": "first name and patronymic dropped; lieutenant-colonel made colonel"
+  },
+  {
+   "chapter": "3.III",
+   "ru_index": 33,
+   "kind": "other",
+   "ru": "Не стану жида из души тянуть",
+   "en": "I won't keep you in suspense",
+   "note": "idiom rendered by plain paraphrase"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 12,
+   "kind": "mistranslated",
+   "ru": "прапорщиком",
+   "en": "lieutenant",
+   "note": "prapor (ensign) rendered lieutenant; later 'lieutenant-colonel' vs 'colonel' used inconsistently"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 12,
+   "kind": "added",
+   "ru": "Тетка — бессловесная простота",
+   "en": "simple and illiterate",
+   "note": "'illiterate' added"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 17,
+   "kind": "mistranslated",
+   "ru": "фаланга",
+   "en": "centipede",
+   "note": "phalanga is a venomous spider, as in the later 'tarantula'"
+  },
+  {
+   "chapter": "3.IV",
+   "ru_index": 19,
+   "kind": "compressed",
+   "ru": "пятипроцентный безыменный билет",
+   "en": "a banknote for five thousand roubles",
+   "note": "'five-per-cent anonymous bond' reduced to banknote"
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "summary": "Alignment was good in 2.VII, 3.I, 3.II and 3.IV (only paragraph-boundary slips in 2.VIII: Zosima's bow/'Tut-tut' and 'He went out' tags). Chapter 3.III needed a larger realign for Mitya's Schiller verse (24+16 Russian lines were matched against Garnett's quatrains, so English is given to the first line of each stanza, the rest empty) and the sentences after it. Garnett is quite faithful in this chunk: no real omissions, only small losses of names, nicknames and rank terms and the phalanga/centipede slip; no source scan errors found."
+}

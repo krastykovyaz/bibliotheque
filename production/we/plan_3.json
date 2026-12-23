@@ -1,0 +1,182 @@
+[
+ {
+  "part": "12",
+  "paragraph": 1,
+  "name": "301_train_guardian",
+  "func": "train_guardian",
+  "people": true,
+  "desc": "D-503 in the underground train with R-13's book, S-4711 leaning over his shoulder",
+  "minutes": 3.0
+ },
+ {
+  "part": "12",
+  "paragraph": 10,
+  "name": "302_table_poet",
+  "func": "table_poet",
+  "people": true,
+  "desc": "R-13 reading his multiplication-table sonnet, D-503 listening",
+  "minutes": 3.0
+ },
+ {
+  "part": "12",
+  "paragraph": 12,
+  "name": "303_musical_factory",
+  "func": "musical_factory_hall",
+  "people": false,
+  "desc": "Use musical_factory() as the base (hall with the fantastic organ of tubes and funnels), but make it the morning-light hall of the Institute of State Poets and Writers: a long row of empty glass desks along the left wall each with a tablet and a gold-edged book, a big golden multiplication table (a 4x4 grid of blank gold squares, no text) glowing on the back wall, funnels and brass tubes of the organ rising right, a white marble-like bust shape of a laurel wreath on a pedestal at the left, pale morning sun streaming through glass roof in long diagonal beams (sunrays), tiny motes. Mood: solemn, orderly, a little absurd. Colours: blue-grey, gold and brass, pale pink light. No people.",
+  "minutes": 3.2
+ },
+ {
+  "part": "13",
+  "paragraph": 1,
+  "name": "304_fog_room",
+  "func": "fog_room",
+  "people": true,
+  "desc": "D-503 at the telephone in his glass room, thick white fog pressing on the glass walls",
+  "minutes": 3.0
+ },
+ {
+  "part": "13",
+  "paragraph": 8,
+  "name": "305_fog_corner",
+  "func": "fog_corner",
+  "people": true,
+  "desc": "D-503 on the corner in white fog, I-330's red lips and sharp smile appear",
+  "minutes": 3.5
+ },
+ {
+  "part": "13",
+  "paragraph": 25,
+  "name": "306_medical_bureau",
+  "func": "medical_bureau",
+  "people": true,
+  "desc": "the paper-thin doctor writes certificates for D-503 and I-330 in the golden-foggy glass room",
+  "minutes": 3.5
+ },
+ {
+  "part": "13",
+  "paragraph": 36,
+  "name": "307_ancient_room_after",
+  "func": "ancient_room_after",
+  "people": false,
+  "desc": "Use ancient_room() as the base (I-330's colourful apartment: green wall, orange curtain, red piano on the right, yellow lamp, Buddha) but make it the half-dark afternoon: dim it with a translucent dark-violet overlay (opacity ~.35) over most of the picture, keep the Buddha's golden smile and the yellow lamp glowing warm, saffron and blue cushions on the floor, dark-green leather couch in the middle. Add a blue-grey unif jacket thrown over the arm of the couch and a short yellow dress hanging on the screen (yellow_dress), a tall mirror on the right wall with glimmer of light, golden-pink light pouring through the orange curtain as if the room is soaked with golden-pink sap. Mood: warm, intimate, still, after the storm. No people at all (no bodies, no figures).",
+  "minutes": 3.0
+ },
+ {
+  "part": "13",
+  "paragraph": 41,
+  "name": "308_wardrobe_ring",
+  "func": "wardrobe_ring",
+  "people": true,
+  "desc": "D-503 from behind in the Ancient room, wardrobe open, the ring on the key still swinging, I-330 gone",
+  "minutes": 3.2
+ },
+ {
+  "part": "14",
+  "paragraph": 1,
+  "name": "309_duty_officer",
+  "func": "duty_officer",
+  "people": true,
+  "desc": "D-503 at the duty officer's desk in the glass lobby handing over the medical certificate",
+  "minutes": 3.0
+ },
+ {
+  "part": "14",
+  "paragraph": 8,
+  "name": "310_curtains_O",
+  "func": "curtains_o",
+  "people": true,
+  "desc": "D-503's glass room, the neighbour's yellow hand under the lowered curtain; O-90 with sad pink face",
+  "minutes": 3.5
+ },
+ {
+  "part": "15",
+  "paragraph": 1,
+  "name": "311_second_builder",
+  "func": "second_builder_dock",
+  "people": true,
+  "desc": "the Second Builder with the plate face greets D-503 at the INTEGRAL dock",
+  "minutes": 2.5
+ },
+ {
+  "part": "15",
+  "paragraph": 5,
+  "name": "312_gas_bell",
+  "func": "gas_bell_hall",
+  "people": false,
+  "desc": "Use gas_bell_room() as the base (white glass room with the Gas Bell on a table via gas_bell prop). Make it cold and clinical: a second small glass table with surgical instruments (thin silver tools laid in a row, glass bottles of pale gas, green and violet) at the left, rubber tubes and an air pump (a glass cylinder with a piston and a dial, steel) connected to the bell by a curved glass tube, a bluish ceiling lamp throwing a cone of light on the bell, long cold shadows on the floor, a tiny grey mouse shape inside the bell sitting calmly (a small oval with ears) to echo the school experiment. Behind: a big window showing the glass city at pale noon. Mood: quiet, clean, menacing. No people at all.",
+  "minutes": 3.3
+ },
+ {
+  "part": "15",
+  "paragraph": 15,
+  "name": "313_integral_sunrise",
+  "func": "integral_sunrise",
+  "people": false,
+  "desc": "Use dock(ship=True) as the base: the INTEGRAL on its slip with gantries. Make it a pink-golden early morning: warm pink-and-gold gradient sky, the hull glowing as if filled with soft pink blood, long gold reflections on the glass floor, light rays from a low sun at the left (sunrays), thin pink haze, the glass hull showing the ribs (frames) and the stern's rocket engine like a big dark funnel. A few small cranes silhouetted. Mood: tender, alive, hopeful, a little feverish. No people at all.",
+  "minutes": 3.0
+ },
+ {
+  "part": "15",
+  "paragraph": 17,
+  "name": "314_dock_workers",
+  "func": "dock_workers",
+  "people": true,
+  "desc": "the dock workers bent in rhythm cutting and soldering glass ribs with fire, seen from above",
+  "minutes": 3.0
+ },
+ {
+  "part": "15",
+  "paragraph": 26,
+  "name": "315_deck_noon",
+  "func": "deck_noon",
+  "people": true,
+  "desc": "D-503 alone on the deck of the INTEGRAL at dull noon, the Second Builder at his ear",
+  "minutes": 3.0
+ },
+ {
+  "part": "16",
+  "paragraph": 1,
+  "name": "316_yellow_road",
+  "func": "yellow_road",
+  "people": true,
+  "desc": "D-503 alone on a scorched yellow road, the empty yellow world, no shade",
+  "minutes": 3.0
+ },
+ {
+  "part": "16",
+  "paragraph": 5,
+  "name": "317_shadow_S",
+  "func": "shadow_s",
+  "people": true,
+  "desc": "D-503 walking in a crowd, S-4711 behind him like a grey-blue shadow",
+  "minutes": 3.0
+ },
+ {
+  "part": "16",
+  "paragraph": 10,
+  "name": "318_glass_desert",
+  "func": "glass_desert",
+  "people": false,
+  "desc": "A glass desert at late afternoon past 17 hours, everyone has gone home: use glass_city(time=\"dusk\") or avenue(time=\"dusk\") as the base, completely empty and flooded with yellow-orange sun. The glass pavement acts as a mirror: draw the inverted reflections of the cubes and walls hanging upside down below the horizon line (flip the same cubes vertically with a transform and low opacity), glittering. The sky is yellow-orange to pale blue, long shadows, far away the faint silhouette of the Musical Factory funnels. Mood: lonely, hushed, uncanny. No people at all.",
+  "minutes": 3.5
+ },
+ {
+  "part": "16",
+  "paragraph": 29,
+  "name": "319_doctor_soul",
+  "func": "doctor_soul",
+  "people": true,
+  "desc": "the thin doctor explains the soul with the mirror, D-503 seizes his hand",
+  "minutes": 3.5
+ },
+ {
+  "part": "16",
+  "paragraph": 34,
+  "name": "320_big_doctor",
+  "func": "big_doctor",
+  "people": true,
+  "desc": "the stump-legged doctor with X-ray spectacles circles D-503, the thin doctor on his horns",
+  "minutes": 3.5
+ }
+]

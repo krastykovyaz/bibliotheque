@@ -1,0 +1,23 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"1.1.XXV","ru_par":30,"en_par":30,"kind":"mistranslation","ru":"в серебряной ризе на серебряной цепочке","en":"in a gold setting, on a finely wrought silver chain","note":"Russian: icon in a silver setting (and a silver chain); Maude says gold."},
+{"chapter":"1.1.XXV","ru_par":43,"en_par":42,"kind":"omission","ru":"Или иди одна, разбуди ее","en":"Or—go and wake and I'll come in a moment","note":"English lacks the object 'her' (reads 'go and wake'); minor, probably a print slip in the source, not fixed."}
+],
+"ru_fixes": [
+{"chapter":"1.1.XXIV","old":"тонким голосском отозвались","new":"тонким голоском отозвались","why":"typo: голосском -> голоском"}
+],
+"en_fixes": [],
+"ru_source_decisions": [
+{"chapter":"1.1.XXIV","ru_par":28,"decision":"ws","note":"WS has Latin M in 'M-lle Bourienne' as elsewhere; AZ has a Cyrillic М and a straight apostrophe. WS is right."},
+{"chapter":"1.1.XXV","ru_par":21,"decision":"ws","note":"AZ has stray inserted bracketed fragments ('[девушка,] [Господи, какое горячее нападение!]') that are not in Maude or the sense; WS is clean and matches the English."}
+],
+"captions": {
+"1.1.XXIV": {"en":"Dinner at Bald Hills","ru":"Обед в Лысых Горах"},
+"1.1.XXV": {"en":"Prince Andrew leaves for the war","ru":"Князь Андрей уезжает на войну"},
+"1.2.I":  {"en":"The regiment awaits Kutúzov at Braunau","ru":"Полк ждет Кутузова под Браунау"}
+},
+"uncertain": [],
+"source_notes": "Pairings in all three chapters looked correct; no alignment changes needed. Maude's 'twenty-mile'/'seven hundred miles' are valid conversions of versts.",
+"coverage": "Read every group of 1.1.XXIV, 1.1.XXV and 1.2.I in both languages in full; scan-error check was by eye, so a subtle typo could remain."
+}

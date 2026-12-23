@@ -1,0 +1,32 @@
+{
+"alignment_fixes": [
+ {"chapter":"2.3.XVII","replace_groups_from_index":1,"replace_groups_to_index":2,
+  "new_groups":[{"ru":[1,2,3,4,5],"en":[1,2,3,4]},{"ru":[6],"en":[5]}],
+  "why":"RU[4] and RU[5] are one quoted thought of Prince Andrew ('...выйдет замуж... / Это здесь редкость'); Maude's EN[4] contains both, so RU[5] belongs with RU[1-4], and RU[6] (old count at the end of the cotillion) matches EN[5] alone."}
+],
+"differences": [
+ {"chapter":"2.3.XVII","ru_par":1,"en_par":1,"kind":"omission","ru":"любовался на радостный блеск ее глаз и улыбки, относившейся не к говоренным речам, а к ее внутреннему счастию. В то время, как Наташу выбирали и она с улыбкой вставала и танцовала по зале","en":"he admired her shy grace","note":"Maude drops the sentence about the joyful shine of her eyes and smile and compresses the sentence about her rising to dance to 'he admired her shy grace'."}
+],
+"ru_fixes": [],
+"en_fixes": [
+ {"chapter":"2.3.XX","old":"my aquaintances","new":"my acquaintances","why":"typo"},
+ {"chapter":"2.3.XVIII","old":"Magnítski starting quizzing","new":"Magnítski started quizzing","why":"wrong verb form (typo)"}
+],
+"ru_source_decisions": [],
+"captions": {
+ "2.3.XVI":{"en":"The Emperor's ball; Natásha dances","ru":"Бал у вельможи: Наташа танцует"},
+ "2.3.XVII":{"en":"Cotillion with Prince Andrew","ru":"Котильон с князем Андреем"},
+ "2.3.XVIII":{"en":"Dinner at Speránski's","ru":"Обед у Сперанского"},
+ "2.3.XIX":{"en":"Prince Andrew calls on the Rostóvs","ru":"Князь Андрей у Ростовых"},
+ "2.3.XX":{"en":"Berg's evening party begins","ru":"Вечер у Бергов"},
+ "2.3.XXI":{"en":"Cards at the Bergs'; Andrew and Natásha","ru":"Бостон у Бергов, Наташа и князь Андрей"},
+ "2.3.XXII":{"en":"Andrew confides his love to Pierre","ru":"Князь Андрей признается Пьеру"}
+},
+"uncertain": [
+ {"chapter":"2.3.XVI","en_par":13,"note":"'scarcely had he embraced ... than the wine of her charm' (missing comma/'when'); probably Maude's original, left unchanged."},
+ {"chapter":"2.3.XX","en_par":6,"note":"RU 'в восемь часов без четверти' (7:45) vs EN 'at fifteen minutes to eight' fine; but EN says 'not at ten' which is Maude's clumsy rendering of 'без 10-ти минут'; left."},
+ {"chapter":"2.3.XXII","en_par":15,"note":"EN 'a foreign prince of the blood' adds 'foreign/of the blood' to RU 'принц'; minor Maude gloss, not reported."}
+],
+"source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in my files. Chapters 2.3.XX and 2.3.XXI are in the machine files in the order given (XX = Berg's invitation and party start, XXI = the cards and Véra's talk). Pairings otherwise correct.",
+"coverage": "All seven chapters (2.3.XVI-XXII) read fully, every group in both languages."
+}

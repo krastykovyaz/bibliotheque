@@ -1,0 +1,28 @@
+{
+"alignment_fixes": [],
+"differences": [
+{"chapter":"2.5.XVI","ru_par":2,"en_par":2,"kind":"addition","ru":"Два свидетеля — Хвостиков ... Макарин","en":"Two witnesses for the mock marriage","note":"Maude adds 'for the mock marriage' and 'in Dólokhov's front room' (RU: 'в первой комнате'); explanatory, harmless."},
+{"chapter":"2.5.XVII","ru_par":5,"en_par":6,"kind":"omission","ru":"— проговорил он.","en":"“Ah, Prince, how sorry I am to part from you!","note":"The speech tag is absent and the closing quotation mark is missing in the English (probably an edition/alignment artefact); closing quote restored in en_fixes."}
+],
+"ru_fixes": [],
+"en_fixes": [
+{"chapter":"2.5.XIX","old":"answered Dmítrievna","new":"answered Márya Dmítrievna","why":"first name dropped: 'Márya' missing"},
+{"chapter":"2.5.XVII","old":"how sorry I am to part from you!","new":"how sorry I am to part from you!”","why":"missing closing quotation mark"},
+{"chapter":"2.5.XVIII","old":"Natásha lying on the sofa","new":"Natásha was lying on the sofa","why":"missing verb 'was'"}
+],
+"ru_source_decisions": [],
+"captions": {
+"2.5.XIV":{"en":"Márya Dmítrievna's advice; Anatole's letter","ru":"Совет Марьи Дмитриевны; письмо Анатоля"},
+"2.5.XV":{"en":"Natásha confesses to Sónya","ru":"Наташа признается Соне"},
+"2.5.XVI":{"en":"Anatole and Dólokhov prepare the abduction","ru":"Анатоль и Долохов готовят похищение"},
+"2.5.XVII":{"en":"The failed elopement attempt","ru":"Неудавшееся похищение Наташи"},
+"2.5.XVIII":{"en":"Márya Dmítrievna confronts Natásha","ru":"Марья Дмитриевна и Наташа"},
+"2.5.XIX":{"en":"Pierre learns the truth; Natásha asks him","ru":"Пьер узнает правду и говорит с Наташей"}
+},
+"uncertain": [
+{"chapter":"2.5.XV","ru_par":45,"en_par":47,"note":"RU 'к Курагиным' vs Maude 'the Karágins'' (Maude's own spelling variant of the Kuragins; left untouched)."},
+{"chapter":"2.5.XVIII","ru_par":3,"en_par":3,"note":"EN 'Márya Dmítrievna was to speak again' (EN[17]) reads oddly for 'начала было опять говорить' ('was about to'); left as Maude's wording."}
+],
+"source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in these chapters. Machine pairing correct throughout; no Russian errors found.",
+"coverage": "All six chapters (2.5.XIV to 2.5.XIX) read fully, every group, both languages; the Russian was read at moderate speed, so very small scan errors could have slipped through."
+}

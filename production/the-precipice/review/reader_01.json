@@ -1,0 +1,212 @@
+{
+ "realign": [
+  {
+   "egid": 7,
+   "ru_from": 383,
+   "ru_to": 395,
+   "why": "EN also renders the chorus of opinions (egoist/enchanting/theatrical/untrustworthy/noble nature) and the 'no unanimous opinion' conclusion = R390-R395"
+  },
+  {
+   "egid": 17,
+   "ru_from": 409,
+   "ru_to": 409,
+   "why": "EN renders only R409; R410 (numbers as soldiers) and R411 (teacher's exclamation) are not rendered"
+  },
+  {
+   "egid": 22,
+   "ru_from": 442,
+   "ru_to": 442,
+   "why": "EN ends at the old woman's eyes (end of R442); R443 (Feklusha) opens E23"
+  },
+  {
+   "egid": 24,
+   "ru_from": 445,
+   "ru_to": 454,
+   "why": "last EN clause (he was no idler but something else that only he understood) is R454; R447-R453 omitted inside"
+  },
+  {
+   "egid": 25,
+   "ru_from": 462,
+   "ru_to": 463,
+   "why": "'there was no one to guide him' is R462; the rest is R463"
+  },
+  {
+   "egid": 38,
+   "ru_from": 477,
+   "ru_to": 477,
+   "why": "EN text is all in R477 (Vassyukov's eyes); R478 (preparing the violin, starting to play) is not rendered"
+  },
+  {
+   "egid": 43,
+   "ru_from": 487,
+   "ru_to": 488,
+   "why": "EN ends with asking the guardian for piano lessons (R488); R489 belongs to E44"
+  },
+  {
+   "egid": 49,
+   "ru_from": 491,
+   "ru_to": 491,
+   "why": "EN 'Boris was silent, watched the hens...' is end of R491; R492 is E50"
+  },
+  {
+   "egid": 74,
+   "ru_from": 516,
+   "ru_to": 517,
+   "why": "'after five minutes she removes the cap' is the first sentence of R517"
+  },
+  {
+   "egid": 81,
+   "ru_from": 525,
+   "ru_to": 526,
+   "why": "EN includes the 'Egor Prokhorich' and 'Simeon Vassilich' examples, which are the start of R526"
+  }
+ ],
+ "diff_fixes": [
+  {
+   "id": 7,
+   "action": "edit",
+   "kind": "condensed",
+   "note": "Chorus of acquaintances' opinions rendered in indirect speech in EN, not cut; only the direct quotes and the 'Actor!' exchange are shortened"
+  },
+  {
+   "id": 16,
+   "action": "delete",
+   "why": "Sketching of maids, coachman and Feklusha is in R476; nothing added by EN"
+  },
+  {
+   "id": 20,
+   "action": "delete",
+   "why": "Only a paragraph-splitting matter, no content difference"
+  },
+  {
+   "id": 30,
+   "action": "delete",
+   "why": "Marked fine by the aligner; no difference to report"
+  }
+ ],
+ "differences_add": [
+  {
+   "egid": 5,
+   "ru": [
+    377,
+    377
+   ],
+   "kind": "mistranslated",
+   "ru_text": "оставил он ее давно, как только вступил",
+   "en_text": "left ... as casually as he had entered it",
+   "note": "RU: he left the service long ago, as soon as he entered; EN changes the meaning"
+  },
+  {
+   "egid": 60,
+   "ru": [
+    501,
+    501
+   ],
+   "kind": "mistranslated",
+   "ru_text": "добивайся прокурорского места",
+   "en_text": "try to get a position as advocate",
+   "note": "prosecutor's post became advocate; also camer-junker became 'place at court'"
+  },
+  {
+   "egid": 67,
+   "ru": [
+    509,
+    509
+   ],
+   "kind": "mistranslated",
+   "ru_text": "Какой эдем распахнулся ему",
+   "en_text": "What a Paradise Raisky evolved for himself",
+   "note": "Eden opened before him, not created by him"
+  },
+  {
+   "egid": 68,
+   "ru": [
+    509,
+    510
+   ],
+   "kind": "mistranslated",
+   "ru_text": "идущими почти на полверсты берегом до Волги",
+   "en_text": "a plain about one and a-half versts in breadth",
+   "note": "bushes along the slope for half a verst; EN invents a plain and 1.5 versts"
+  },
+  {
+   "egid": 69,
+   "ru": [
+    511,
+    511
+   ],
+   "kind": "mistranslated",
+   "ru_text": "махровые розы, лилии ... малиновки, иволги",
+   "en_text": "roses and dahlias ... hedge-sparrows",
+   "note": "lilies became dahlias; robins and orioles changed"
+  },
+  {
+   "egid": 84,
+   "ru": [
+    527,
+    527
+   ],
+   "kind": "mistranslated",
+   "ru_text": "язычок зачешется или брюшко немного вспучит",
+   "en_text": "showed a bad tongue, or a swollen face",
+   "note": "itching tongue and slightly swollen belly, not swollen face"
+  },
+  {
+   "egid": 85,
+   "ru": [
+    528,
+    528
+   ],
+   "kind": "mistranslated",
+   "ru_text": "перестанет говорить своим голосом, а только кряхтит",
+   "en_text": "lost his voice and could only crow",
+   "note": "he groans for life, not crows; the name Melankholikha also dropped"
+  },
+  {
+   "egid": 86,
+   "ru": [
+    530,
+    530
+   ],
+   "kind": "mistranslated",
+   "ru_text": "по праздникам пирогами и бараниной",
+   "en_text": "on feast-days with rye and mutton",
+   "note": "pies became rye"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "gid": 384,
+   "old": "неисцелимыи",
+   "new": "неисцелимым"
+  },
+  {
+   "gid": 432,
+   "old": "как понимать ею",
+   "new": "как понимать его"
+  },
+  {
+   "gid": 437,
+   "old": "выходили из нею",
+   "new": "выходили из него"
+  },
+  {
+   "gid": 469,
+   "old": "лучще",
+   "new": "лучше"
+  },
+  {
+   "gid": 516,
+   "old": "частое небо",
+   "new": "чистое небо"
+  }
+ ],
+ "en_fixes": [
+  {
+   "egid": 71,
+   "old": "Grandmother 1 was",
+   "new": "Grandmother was"
+  }
+ ],
+ "summary": "Alignment of chunk 01 was mostly reliable: 10 range corrections (E7 too narrow; E17, E22, E38, E43, E49 too wide; E24, E25, E74, E81 shifted or missing a neighbouring paragraph), and 3 DIFFs deleted and 1 edited. Added 8 mistranslation notes (E5, E60, E67-E69, E84-E86), 5 Russian scan fixes and 1 English stray footnote number; the English is a close condensation after E3 and has no big omission I could not see in the omitted stretches."
+}

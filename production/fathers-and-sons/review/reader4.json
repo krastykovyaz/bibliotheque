@@ -1,0 +1,524 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "XXI",
+   "replace_groups_from_index": 145,
+   "replace_groups_to_index": 147,
+   "new_groups": [
+    {
+     "ru": [
+      163
+     ],
+     "en": [
+      164
+     ]
+    },
+    {
+     "ru": [
+      164
+     ],
+     "en": [
+      165
+     ]
+    },
+    {
+     "ru": [
+      165
+     ],
+     "en": [
+      166,
+      167
+     ]
+    }
+   ],
+   "why": "Machine groups attached E165 (\"Bazarov replied with a shrug\") to Arina's question R163 and then paired R164 (the shrug) with E166 (\"Next day he said to Arkady:\"), which is the lead-in of R165. Corrected: question/question, shrug/shrug, \"next day...\" plus the speech E166-167 with R165."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "XX",
+   "ru_par": 23,
+   "en_par": 25,
+   "kind": "mistranslation",
+   "ru": "у тебя не дворец",
+   "en": "no butler is kept",
+   "note": "Russian: you have no palace; English invents a butler."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": 35,
+   "en_par": 37,
+   "kind": "mistranslation",
+   "ru": "с неудовольствием заметил Тимофеич",
+   "en": "with an air of pride",
+   "note": "Timofeich corrects the count with displeasure, not pride."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": 48,
+   "en_par": 49,
+   "kind": "mistranslation",
+   "ru": "Василий Иванович закашлял",
+   "en": "Vasili Ivanitch laughed",
+   "note": "He coughed (embarrassed); he did not laugh."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": 49,
+   "en_par": 50,
+   "kind": "mistranslation/addition",
+   "ru": "Конечно, вам, господа, лучше знать ... казались очень смешны, а ведь тоже гремели когда-то",
+   "en": "In the province of ---- we still believe in ----? ... (and their fulminations undoubtedly seem absurd)",
+   "note": "Hogarth echoes the blanked words as a question, adds \"You find us in a state of transition\", and turns \"they seemed funny in my day yet they too once thundered\" into a parenthesis about their fulminations seeming absurd now."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": "63-64",
+   "en_par": null,
+   "kind": "omission",
+   "ru": "Василий Иванович первый поднялся. — Пойдемте, господа! Извините великодушно, коли наскучил...",
+   "en": "(nothing)",
+   "note": "RU 63 and 64 (the father rises and invites all to dinner) have no English; the group [63,64,65]/[66,67,68] is still the right pairing."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": 65,
+   "en_par": 66,
+   "kind": "mistranslation",
+   "ru": "отзывался не то медью, не то канифолью",
+   "en": "smacking in equal parts of resin and of honey",
+   "note": "Sherry tasted of copper or rosin; honey is invented."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": 65,
+   "en_par": 66,
+   "kind": "mistranslation",
+   "ru": "женщина с мужественным лицом и кривая",
+   "en": "a woman ... with a hump on her back",
+   "note": "\"кривая\" = one-eyed (confirmed by \"единственный глаз\" in RU 72), not hunchbacked."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": 73,
+   "en_par": 79,
+   "kind": "mistranslation",
+   "ru": "не прочла ни одной книги, кроме \"Алексиса, или Хижины в лесу\"",
+   "en": "Alexis or Siskins of the Forest",
+   "note": "\"Хижины\" = hut/cottage, not siskins. Also \"рыжих людей\" (red-haired) is \"fair men\"."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": 73,
+   "en_par": 79,
+   "kind": "mistranslation",
+   "ru": "не гнушалась ни подобострастием, ни земными поклонами",
+   "en": "she loved servility and genuflexions",
+   "note": "Russian: she did not disdain them, not that she loved them."
+  },
+  {
+   "chapter": "XX",
+   "ru_par": 73,
+   "en_par": 79,
+   "kind": "mistranslation",
+   "ru": "за которого она вышла против воли",
+   "en": "married purely for love",
+   "note": "Russian: married against (her family's) will; \"for love\" is a gloss."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "omission",
+   "ru": "не из столбовых, не то, что моя благоверная",
+   "en": "(nothing)",
+   "note": "The remark that he is not of the old nobility, unlike his wife, is dropped; the \"time has come when everyone must earn his own bread\" sentence is freely recast."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 12,
+   "en_par": 11,
+   "kind": "mistranslation",
+   "ru": "Глаза Василия Ивановича внезапно раскрылись",
+   "en": "eyes closed suddenly",
+   "note": "Eyes opened wide, not closed."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 23,
+   "en_par": 21,
+   "kind": "omission",
+   "ru": "Аркадий стиснул ему руку",
+   "en": "(nothing)",
+   "note": "Arkady pressing the old man's hand is missing; E21 only says the voice faltered and resumed."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 31,
+   "en_par": 30,
+   "kind": "mistranslation",
+   "ru": "А холодные сливки к малине будут?",
+   "en": "Bring us also some nice cool plums",
+   "note": "Cream with the raspberries, not plums."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 40,
+   "en_par": 39,
+   "kind": "mistranslation",
+   "ru": "золототысячник",
+   "en": "scurvy grass",
+   "note": "Centaury (minor)."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 45,
+   "en_par": 43,
+   "kind": "mistranslation",
+   "ru": "одни петухи задорно перекликались на деревне",
+   "en": "the chirping of a few birds in the trees",
+   "note": "Cocks crowing in the village."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 72,
+   "en_par": 71,
+   "kind": "mistranslation",
+   "ru": "Не ты бы говорил, Евгений! Когда ты себя ломал? (cf. \"самоломаный\", RU 71 / EN 70)",
+   "en": "\"How are you yourself to thank for your trouble?\" / \"our friend has only himself to thank\"",
+   "note": "The wordplay on \"самоломаный\" (self-broken) is lost, so Arkady's retort no longer makes sense."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 74,
+   "en_par": 73,
+   "kind": "mistranslation",
+   "ru": "Я только этим и горячусь. Сам себя не сломал, так и бабенка меня не сломает",
+   "en": "Nay, I was but jesting.",
+   "note": "Bazarov does not say he was jesting; the sense is \"that is all I am heated about; I have not broken myself and no woman will\"."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 95,
+   "en_par": 94,
+   "kind": "omission",
+   "ru": "Когда я встречу человека, который не спасовал бы передо мною ... тогда я изменю свое мнение о самом себе",
+   "en": "(nothing; \"Bazarov paused--then replied:\")",
+   "note": "Bazarov's answer to Arkady's question is omitted. The end of the same speech, \"а из меня лопух расти будет; ну, а дальше?\", is replaced by \"and mine to be----\"."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 99,
+   "en_par": 98,
+   "kind": "omission",
+   "ru": "Не всякий тебе это скажет, да и я в другой раз тебе этого не скажу",
+   "en": "(nothing)",
+   "note": "Dropped; \"there exists between your instincts and mine a certain affinity\" is added."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 103,
+   "en_par": 102,
+   "kind": "omission",
+   "ru": "Нет, брат! Решился все косить — валяй и себя по ногам!..",
+   "en": "(nothing)",
+   "note": "Dropped."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 109,
+   "en_par": 108,
+   "kind": "mistranslation",
+   "ru": "он, в сущности, заслуживает в двадцать раз хуже того",
+   "en": "for himself he will hear things twenty times worse",
+   "note": "He deserves twenty times worse; English changes it to hearing worse."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 122,
+   "en_par": 121,
+   "kind": "mistranslation",
+   "ru": "брат, который чужие платки крадет ... мой брат, мой — и не гений",
+   "en": "steals his shirts ... the difficulty lies in the word \"my\"",
+   "note": "Handkerchiefs, not shirts; the last sentence is a loose paraphrase of \"my brother, mine, and not a genius?\"."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 128,
+   "en_par": 127,
+   "kind": "mistranslation",
+   "ru": "Но ты со мной не сладишь",
+   "en": "No, you shall not make it up with me!",
+   "note": "\"You will not get the better of me\", not \"make it up\"."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 131,
+   "en_par": 130,
+   "kind": "mistranslation",
+   "ru": "Жаль, что помешал",
+   "en": "Forgive me if I hurt you.",
+   "note": "Bazarov means \"pity he interrupted (us)\"."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 136,
+   "en_par": 136,
+   "kind": "omission",
+   "ru": "не нежничай",
+   "en": "Do not play the fool,",
+   "note": "\"Do not be sentimental\"; sentence also ends with a comma."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 139,
+   "en_par": 139,
+   "kind": "addition",
+   "ru": "Ну да, священник; он у нас... кушать будет",
+   "en": "Yes, and our private confessor.",
+   "note": "\"private confessor\" is not in the Russian."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 144,
+   "en_par": 144,
+   "kind": "mistranslation",
+   "ru": "Василий Иванович поправил свою шляпу",
+   "en": "Vasili Ivanitch's face brightened at once.",
+   "note": "He adjusted his hat."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 163,
+   "en_par": 164,
+   "kind": "mistranslation",
+   "ru": "смородинной воды",
+   "en": "currant wine",
+   "note": "Currant water (minor)."
+  },
+  {
+   "chapter": "XXI",
+   "ru_par": 199,
+   "en_par": 204,
+   "kind": "minor",
+   "ru": "Один как перст теперь",
+   "en": "as lonely as the sand of the desert",
+   "note": "Idiom \"alone as a finger\"; desert image invented."
+  },
+  {
+   "chapter": "XXII",
+   "ru_par": 15,
+   "en_par": 15,
+   "kind": "addition",
+   "ru": "Управляющий вдруг обленился и даже начал толстеть",
+   "en": "permitted his dislike of Nikolai Petrovitch so to limit his activities",
+   "note": "\"dislike of Nikolai Petrovitch\" is not in the Russian."
+  },
+  {
+   "chapter": "XXII",
+   "ru_par": 18,
+   "en_par": 22,
+   "kind": "mistranslation/omission",
+   "ru": "\"Главное — не надо думать\" ... \"Чкнуть?\" ... не жалел лошадей",
+   "en": "I must not think too much of myself",
+   "note": "\"Above all, one must not think\"; the driver's \"Чкнуть?\" at each tavern and \"he spared no horses after\" are cut down."
+  },
+  {
+   "chapter": "XXII",
+   "ru_par": 20,
+   "en_par": 29,
+   "kind": "omission",
+   "ru": "Здравствуйте, беглец! ... щурясь от солнца и ветра",
+   "en": "How do you do? ... a smile that was slightly tempered with the sun and wind",
+   "note": "\"беглец\" (runaway) dropped; \"squinting from sun and wind\" is garbled."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "о правах остзейских дворян; выражал свои мнения более звуками, чем словами",
+   "en": "the rights of the dvoriané; in monosyllables, not in words",
+   "note": "\"Baltic (Ostsee) nobles\" is lost; \"more by sounds than words\" becomes \"monosyllables\"."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 4,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "довольно сильный припадок",
+   "en": "a fainting fit",
+   "note": "A rather strong attack (cholera symptoms), not fainting."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 6,
+   "en_par": 5,
+   "kind": "mistranslation",
+   "ru": "слегка румянила ее щеки да уши",
+   "en": "imparted to her cheeks and ears a faint tan",
+   "note": "The heat lightly flushed her cheeks and ears."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 45,
+   "en_par": 46,
+   "kind": "mistranslation",
+   "ru": "не стоят вашего локотка",
+   "en": "worth less than your little finger",
+   "note": "Elbow, not little finger (minor)."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 49,
+   "en_par": 50,
+   "kind": "mistranslation",
+   "ru": "капельки",
+   "en": "capsules",
+   "note": "Drops."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 59,
+   "en_par": 59,
+   "kind": "mistranslation",
+   "ru": "чувствовала себя польщенною",
+   "en": "accompanied with a certain sense of relief",
+   "note": "She felt flattered."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 3,
+   "en_par": 2,
+   "kind": "omission",
+   "ru": "— Что, это остроумно? — проговорил вопросительно Павел Петрович и отошел в сторону.",
+   "en": "(nothing)",
+   "note": "Pavel Petrovich's reply and exit are missing; E2 has only Bazarov's speech (group [2,3,4,5]/[2,3,4] is still right)."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 71,
+   "en_par": 69,
+   "kind": "omission",
+   "ru": "Базаров улыбнулся.",
+   "en": "(nothing)",
+   "note": "\"Bazarov smiled\" dropped."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 73,
+   "en_par": 71,
+   "kind": "mistranslation",
+   "ru": "с вами не сладишь",
+   "en": "We should have agreed no better than you and he.",
+   "note": "Meaning: one cannot get the better of you."
+  },
+  {
+   "chapter": "XXIII",
+   "ru_par": 81,
+   "en_par": 79,
+   "kind": "omission",
+   "ru": "иронически поздравил себя \"с формальным поступлением в селадоны\"",
+   "en": "congratulated himself ironically on his folly",
+   "note": "\"on formally joining the gallants\" is lost."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "XX",
+   "old": "нагиная голову",
+   "new": "нагибая голову",
+   "why": "typo, \"нагиная\" is a non-word"
+  },
+  {
+   "chapter": "XXI",
+   "old": "промолвил он на конец, закидывая",
+   "new": "промолвил он наконец, закидывая",
+   "why": "\"наконец\" split into two words"
+  },
+  {
+   "chapter": "XXI",
+   "old": "самый разумным манером",
+   "new": "самым разумным манером",
+   "why": "case ending wrong (parallel to \"самым правильным\")"
+  },
+  {
+   "chapter": "XXIII",
+   "old": "погодя не много",
+   "new": "погодя немного",
+   "why": "\"немного\" split into two words"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "XX",
+   "old": "'Good!--And the doctor returned home.",
+   "new": "'Good!' And the doctor returned home.",
+   "why": "unbalanced quote / stray dash"
+  },
+  {
+   "chapter": "XXI",
+   "old": "call I the goad,' and we dysentery",
+   "new": "call 'the goad,' and we dysentery",
+   "why": "scan error: \"I\" for opening quote"
+  },
+  {
+   "chapter": "XXI",
+   "old": "\"In that you, Vasili Ivanitch?\"",
+   "new": "\"Is that you, Vasili Ivanitch?\"",
+   "why": "typo \"In\" for \"Is\""
+  },
+  {
+   "chapter": "XXI",
+   "old": "lay mutely gazing about then.",
+   "new": "lay mutely gazing about them.",
+   "why": "typo \"then\" for \"them\""
+  },
+  {
+   "chapter": "XXII",
+   "old": "undertaken taken to provide",
+   "new": "undertaken to provide",
+   "why": "doubled word"
+  },
+  {
+   "chapter": "XXII",
+   "old": "Barazov in particular",
+   "new": "Bazarov in particular",
+   "why": "misspelled name"
+  },
+  {
+   "chapter": "XXII",
+   "old": "exclamation \"My principles",
+   "new": "exclamation: \"My principles",
+   "why": "missing punctuation before the speech (low confidence)"
+  },
+  {
+   "chapter": "XXIII",
+   "old": "\"Nevertheless I should not be able to understand it.",
+   "new": "\"Nevertheless I should not be able to understand it.\"",
+   "why": "missing closing quote"
+  },
+  {
+   "chapter": "XXIII",
+   "old": "all the I fine and clever ladies' in the world",
+   "new": "all the 'fine and clever ladies' in the world",
+   "why": "scan error: \"I\" for opening quote"
+  },
+  {
+   "chapter": "XXIII",
+   "old": "like, like With a gesture",
+   "new": "like, like----\" With a gesture",
+   "why": "speech not closed; dash and quote lost"
+  }
+ ],
+ "title_notes": [
+  "XX \"The Bazarovs' House\" / \"В доме Базаровых\": fits (arrival, parents, dinner).",
+  "XXI \"Bazarov at Home\" / \"Базаров дома\": acceptable, though XX is also at his home; \"Under the Haystack\" / \"У стога\" would be more specific (talk on the hay, priest at dinner, Bazarov leaves). Optional.",
+  "XXII \"Back at Nikolskoe\" / \"Снова в Никольском\": fits (stop at Nikolskoe, return to Marino, Arkady goes back). Fine.",
+  "XXIII \"Bazarov Alone at Marino\" / \"Базаров один в Марьине\": fits (Bazarov, Fenichka, kiss in the arbour). \"The Kiss in the Arbour\" / \"Поцелуй в беседке\" would be more telling but no change needed."
+ ],
+ "glossary_notes": [
+  "No glossary claim about chapters XX-XXIII found wrong. Note: Bazarov's father's estate has 15 (Bazarov) or 22 (Timofeich) souls, while the glossary says Nikolai Petrovitch has about two hundred: that is correct for Marino (not contradicted here). \"Thedot\" matches Hogarth in XXI-XXII. No glossary entry for \"obrok\" (used in XX, XXII) or \"Baltic nobles\" (XXIII, lost in translation): optional additions."
+ ],
+ "coverage": "Read all groups of XX (74), XXI (181), XXII (17) and XXIII (72) in full, Russian and English side by side (all text, not samples), by eye; judged each group pairing. Ran a regex scan for doubled words, odd characters, Latin letters in Russian, unbalanced quotes and common OCR non-words in all four chapters; no automatic spell-check, so subtle Russian typos may remain. Differences list holds substantive items only; many small free-phrasing differences were ignored. Alignment: only one real error found (XXI groups 145-147); other non-1:1 groups checked and correct."
+}

@@ -1,0 +1,170 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "2.II",
+   "replace_groups_from_index": 5,
+   "replace_groups_to_index": 6,
+   "new_groups": [
+    {
+     "ru": [
+      8,
+      9
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      10
+     ],
+     "en": [
+      6
+     ]
+    },
+    {
+     "ru": [
+      11
+     ],
+     "en": [
+      7
+     ]
+    },
+    {
+     "ru": [
+      12
+     ],
+     "en": [
+      8
+     ]
+    }
+   ],
+   "why": "Machine left RU[12] (he left the yard, laughing, K-- Boulevard) without English and glued EN[8], its translation, onto group 5. EN[5] covers RU[8] and RU[9]; EN[6]=RU[10]; EN[7]=RU[11]; EN[8]=RU[12]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "2.II",
+   "ru_par": 20,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "Будто уж я и не могу теперь зайти...",
+   "en": "Besides I really cannot go further now.",
+   "note": "Sense changed: 'as if I could not go in now' became 'cannot go further'; minor."
+  },
+  {
+   "chapter": "2.II",
+   "ru_par": 48,
+   "en_par": 47,
+   "kind": "omission",
+   "ru": "Ему показалось, что он как будто ножницами отрезал себя сам от всех и всего",
+   "en": "It seemed to him, he had cut himself off from everyone and from everything",
+   "note": "The scissors image is dropped."
+  },
+  {
+   "chapter": "2.II",
+   "ru_par": 66,
+   "en_par": 68,
+   "kind": "mistranslation",
+   "ru": "пролил из кружки на грудь",
+   "en": "spilling some on his neck",
+   "note": "chest became neck."
+  },
+  {
+   "chapter": "2.III",
+   "ru_par": 11,
+   "en_par": 12,
+   "kind": "mistranslation",
+   "ru": "пива и хрену мало отпускали",
+   "en": "you have not had enough beer and radish",
+   "note": "хрен is horseradish, not radish; minor."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "в широком щегольском легком пальто",
+   "en": "He had on a light grey fashionable loose coat",
+   "note": "Colour 'light grey' not in the Russian; minor."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 17,
+   "en_par": 17,
+   "kind": "omission",
+   "ru": "Порфирий Петрович придет: здешний пристав следственных дел... правовед.",
+   "en": "Porfiry Petrovitch, the head of the Investigation Department here... But you know him.",
+   "note": "'правовед' (trained lawyer) omitted."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 51,
+   "en_par": 51,
+   "kind": "mistranslation",
+   "ru": "задержали его близ — ской заставы, на постоялом дворе",
+   "en": "they arrested Nikolay in a tavern at the end of the town",
+   "note": "Inn near a named city gate rendered as 'tavern at the end of the town'; minor."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 65,
+   "en_par": 65,
+   "kind": "mistranslation",
+   "ru": "и этому десять единогласных свидетелей есть!",
+   "en": "And there are a dozen witnesses to swear to that!",
+   "note": "ten became a dozen; earlier in the same paragraph 'eight or ten'."
+  },
+  {
+   "chapter": "2.IV",
+   "ru_par": 72,
+   "en_par": 72,
+   "kind": "omission",
+   "ru": "Находку серег чем объясняешь, коли действительно он их так нашел, как показывает?",
+   "en": "How do you explain the facts yourself?",
+   "note": "Second question (how to explain the finding of the ear-rings if he really found them so) dropped."
+  },
+  {
+   "chapter": "2.V",
+   "ru_par": 27,
+   "en_par": 27,
+   "kind": "mistranslation",
+   "ru": "настоящих жувеневских, перчаток",
+   "en": "real Louvain",
+   "note": "Gloves are Jouvin (Jouvin gloves), not Louvain; known Garnett error."
+  },
+  {
+   "chapter": "2.V",
+   "ru_par": 34,
+   "en_par": 34,
+   "kind": "mistranslation",
+   "ru": "Это на Вознесенском",
+   "en": "That’s in Voskresensky",
+   "note": "Voznesensky changed to Voskresensky (Voskresensky is a different name)."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "2.II",
+   "old": "листа листов на шесть",
+   "new": "листа на шесть",
+   "why": "Doubled word from scan ('два с половиной листа листов на шесть')."
+  },
+  {
+   "chapter": "2.IV",
+   "old": "\"рутину их",
+   "new": "\"рутину\" их",
+   "why": "Closing quotation mark missing; the quote is otherwise unbalanced."
+  }
+ ],
+ "en_fixes": [],
+ "uncertain": [
+  "2.II RU[12]: 'К - й бульвар' has spaces around the hyphen (probably scan of 'К—м'); left alone.",
+  "2.II EN[3] 'had had' is correct English, not a duplicate.",
+  "2.V RU[41] 'и следящий' rendered as 'advanced' (literally 'keeping up with the times'); acceptable, not listed.",
+  "2.III RU[64] 'Ну ты, пес!' -> 'You are a oner!' and RU[68] 'Ишь тварь!' -> 'the sly dog' are free/softened rhetoric; not listed.",
+  "2.V RU[0] 'с минуту' vs 'a couple of minutes' (small time change); not listed.",
+  "2.IV RU[51] 'шкалик' = small measure of vodka; 'dram' fine."
+ ],
+ "coverage": "Read in full, group by group, via showal.py output (RU and EN text): 2.II (58 groups), 2.III (119 groups), 2.IV (78 groups), 2.V (115 groups). Alignment checked paragraph by paragraph; only one defect found (2.II groups 5-6); all other n:m groups are consistent. Scripts also scanned all RU paragraphs for Latin/Cyrillic mixes, doubled words, odd characters, unbalanced quotes, and EN for doubled words/spacing."
+}

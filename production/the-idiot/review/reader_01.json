@@ -1,0 +1,473 @@
+{
+ "splits": [],
+ "realign": [
+  {
+   "chapter": "1.I",
+   "ru_from": 0,
+   "ru_to": 1,
+   "spans": [
+    [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    [
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   ],
+   "why": "[3] ('All of them seemed weary...') translates the last sentence of RU 0"
+  },
+  {
+   "chapter": "1.I",
+   "ru_from": 24,
+   "ru_to": 26,
+   "spans": [
+    [
+     "56",
+     "57",
+     "58",
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    [
+     "63"
+    ],
+    [
+     "64",
+     "65",
+     "66",
+     "67",
+     "68"
+    ]
+   ],
+   "why": "[56]-[62] are the clerk's speech of RU 24; RU 25 is only the prince's answer [63]"
+  },
+  {
+   "chapter": "1.I",
+   "ru_from": 31,
+   "ru_to": 38,
+   "spans": [
+    [],
+    [],
+    [],
+    [],
+    [
+     "82"
+    ],
+    [
+     "83"
+    ],
+    [
+     "84"
+    ],
+    [
+     "85",
+     "86"
+    ]
+   ],
+   "why": "Martin omits the pun (RU 31-34); her sentences 82-86 belong to RU 35-38"
+  },
+  {
+   "chapter": "1.I",
+   "ru_from": 50,
+   "ru_to": 51,
+   "spans": [
+    [],
+    [
+     "101",
+     "102",
+     "103",
+     "104"
+    ]
+   ],
+   "why": "[101] starts Rogojin's reply of RU 51; RU 50 (clerk's dancing) is omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_from": 78,
+   "ru_to": 85,
+   "spans": [
+    [
+     "207",
+     "208",
+     "209",
+     "210",
+     "211"
+    ],
+    [
+     "212"
+    ],
+    [
+     "213"
+    ],
+    [
+     "214",
+     "215"
+    ],
+    [
+     "216"
+    ],
+    [],
+    [],
+    [
+     "217"
+    ]
+   ],
+   "why": "each dialogue line shifted by one; RU 83-84 omitted by Martin; [217] is RU 85"
+  },
+  {
+   "chapter": "1.II",
+   "ru_from": 0,
+   "ru_to": 3,
+   "spans": [
+    [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13"
+    ],
+    [
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19"
+    ],
+    [
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30",
+     "31",
+     "32",
+     "33"
+    ],
+    [
+     "34",
+     "35",
+     "36",
+     "37",
+     "38"
+    ]
+   ],
+   "why": "paragraph boundaries shifted: family begins at [14], daughters at [20], the visit (RU 3) at [34]"
+  },
+  {
+   "chapter": "1.II",
+   "ru_from": 36,
+   "ru_to": 38,
+   "spans": [
+    [
+     "114"
+    ],
+    [
+     "115"
+    ],
+    [
+     "116",
+     "117",
+     "118",
+     "119"
+    ]
+   ],
+   "why": "[115] is the prince's question (RU 37); [116] begins the servant's answer (RU 38)"
+  },
+  {
+   "chapter": "1.II",
+   "ru_from": 62,
+   "ru_to": 63,
+   "spans": [
+    [
+     "190",
+     "191",
+     "192",
+     "193"
+    ],
+    [
+     "194",
+     "195",
+     "196",
+     "197"
+    ]
+   ],
+   "why": "[194] 'But there was no time' translates the start of RU 63"
+  },
+  {
+   "chapter": "1.III",
+   "ru_from": 80,
+   "ru_to": 82,
+   "spans": [
+    [
+     "228",
+     "229",
+     "230",
+     "231",
+     "232",
+     "233",
+     "234",
+     "235",
+     "236"
+    ],
+    [
+     "237"
+    ],
+    [
+     "238",
+     "239",
+     "240",
+     "241"
+    ]
+   ],
+   "why": "[237] is Gania's answer (RU 81); [238]-[241] are RU 82"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.I",
+   "ru_index": 22,
+   "kind": "compressed",
+   "ru": "голландскими арабчиками",
+   "en": "friedrichs d'or and louis d'or",
+   "note": "Dutch ducats dropped; napoleondors changed to louis d'or"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 24,
+   "kind": "omitted",
+   "ru": "Другой доселе в Крыму",
+   "en": "(none)",
+   "note": "cousin-in-the-Crimea detail and 'два двоюродные брата' left out"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 26,
+   "kind": "mistranslated",
+   "ru": "генерала же Епанчина знаем-с",
+   "en": "Mrs. Epanchin—oh yes! a most eminent person",
+   "note": "the clerk knows the General, Martin turns it into his wife"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 26,
+   "kind": "compressed",
+   "ru": "с ободранными локтями... по семнадцати рублей в месяц",
+   "en": "about a hundred pounds a year",
+   "note": "salary changed; 'Я видал ученых, литераторов...' and 'наука соблазнительная' omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 31,
+   "kind": "omitted",
+   "ru": "Хе-хе-хе! Последняя в своем роде!... каламбур",
+   "en": "(none)",
+   "note": "the clerk's laugh at Myshkin's accidental pun (RU 31-34) is entirely missing"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 47,
+   "kind": "omitted",
+   "ru": "я тебе ни копейки не дам... И буду, и буду ходить",
+   "en": "(none)",
+   "note": "the short exchange with the clerk (RU 47-50) is omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 53,
+   "kind": "compressed",
+   "ru": "Четьи-Минеи... Монашенка не монашенка",
+   "en": "she's too old",
+   "note": "aunt's description, Konev's full name and some detail omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 62,
+   "kind": "omitted",
+   "ru": "чрез которую ваш родитель вам внушить пожелал калиновым посохом",
+   "en": "(none)",
+   "note": "the viburnum-stick joke is lost; Barashkova's 'княжна' compressed"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 64,
+   "kind": "omitted",
+   "ru": "и Арманс, и Коралию, и княгиню Пацкую",
+   "en": "several people",
+   "note": "the three names are dropped; 'два месяца' becomes 'a month or two'"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 66,
+   "kind": "mistranslated",
+   "ru": "в Большом али во французском театре",
+   "en": "at the opera at the French theatre",
+   "note": "two theatres (Bolshoi or French) become one"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 67,
+   "kind": "mistranslated",
+   "ru": "по пяти тысяч каждый",
+   "en": "worth nearly five thousand roubles each",
+   "note": "amount altered; 'третьягодняшней бекеше' becomes 'old coat'; 'на постных щах' omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 70,
+   "kind": "compressed",
+   "ru": "двадцать рублей... святцами зачитывать... собаки обгрызли",
+   "en": "twenty-five roubles... lectured me",
+   "note": "sum changed (20 to 25); mother's blessing and dogs gnawing him omitted"
+  },
+  {
+   "chapter": "1.I",
+   "ru_index": 83,
+   "kind": "omitted",
+   "ru": "совсем ты, князь, выходишь юродивый, и таких как ты бог любит",
+   "en": "(none)",
+   "note": "Rogozhin's 'holy fool' remark and the clerk's echo (RU 83-84) omitted"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "Иван Федорович Епанчин",
+   "en": "Fedor Ivanovitch Epanchin",
+   "note": "name and patronymic swapped (also 'из солдатских детей' became 'risen from the ranks')"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 0,
+   "kind": "mistranslated",
+   "ru": "пятидесяти шести лет",
+   "en": "about fifty-five years of age",
+   "note": "age changed"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 0,
+   "kind": "omitted",
+   "ru": "Но всё было впереди... «без лести преданным»... «тузового»",
+   "en": "(none)",
+   "note": "several sentences about his pretended devotion and future prospects dropped; 'тузового' society reduced to 'very varied'"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 1,
+   "kind": "omitted",
+   "ru": "Некто из тогдашних влиятельных лиц... отворил калитку молодому офицеру",
+   "en": "(none)",
+   "note": "the patron who helped the young officer's marriage is left out"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 36,
+   "kind": "omitted",
+   "ru": "возбуждал в нем решительное и грубое негодование",
+   "en": "(none)",
+   "note": "the servant's contradictory indignation is omitted"
+  },
+  {
+   "chapter": "1.II",
+   "ru_index": 66,
+   "kind": "compressed",
+   "ru": "с маленькою наполеоновскою бородкой",
+   "en": "a small beard",
+   "note": "'Napoleonic' lost"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 31,
+   "kind": "compressed",
+   "ru": "в кантоне Валлийском, лечит по своей методе холодною водой, гимнастикой",
+   "en": "Schneider's establishment",
+   "note": "Schneider's cure, canton and methods omitted; 'two years' of extra treatment turned into 'supported at his own expense'"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 80,
+   "kind": "compressed",
+   "ru": "(генерал значительно поднял брови)... всего только несколько часов",
+   "en": "(none)",
+   "note": "gesture and 'only a few hours left' omitted"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 86,
+   "kind": "compressed",
+   "ru": "шрифт площадной... военно-писарский... бисер, жемчуг",
+   "en": "script of the Russian War Office",
+   "note": "lengthy calligraphy lecture shortened; several remarks lost, 'военно-писарский' reworded"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 89,
+   "kind": "compressed",
+   "ru": "но с которым я... прекратил сношения, что не мешает мне... уважать его",
+   "en": "no longer acquainted",
+   "note": "'still respect him' lost; other asides dropped"
+  },
+  {
+   "chapter": "1.III",
+   "ru_index": 100,
+   "kind": "added",
+   "ru": "(no equivalent)",
+   "en": "our hero",
+   "note": "Martin's narrator addition"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.I",
+   "ru_index": 85,
+   "old": "вышли за вагона",
+   "new": "вышли из вагона"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.II",
+   "sentence": 75,
+   "old": "up you abode",
+   "new": "up your abode"
+  },
+  {
+   "chapter": "1.I",
+   "sentence": 107,
+   "old": "alacrity it appeared",
+   "new": "alacrity; it appeared"
+  }
+ ],
+ "summary": "Chunk 1 (Chapters 1.I-1.III) is mostly well aligned; the aligner's errors are boundary shifts of one or a few sentences (dialogue tags, paragraph starts), plus the dropped lines in 1.I. Martin is fairly faithful in narration but omits a few short exchanges (the pun in 1.I, the clerk's dancing, 'holy fool'), compresses the long speeches, and changes some figures and names (55/56, Fedor/Ivan, 20/25 roubles)."
+}

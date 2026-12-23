@@ -1,0 +1,165 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "3.2.XXXIV",
+   "replace_groups_from_index": 3,
+   "replace_groups_to_index": 5,
+   "new_groups": [
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      5
+     ]
+    },
+    {
+     "ru": [
+      5,
+      6
+     ],
+     "en": [
+      6,
+      7
+     ]
+    }
+   ],
+   "why": "Machine pairing was shifted by one: the adjutant sighing and galloping back (RU[4]) belongs with EN[5], and Napoleon rising to talk with Caulaincourt and Berthier (RU[5]) with EN[6]."
+  },
+  {
+   "chapter": "3.2.XXXVIII",
+   "replace_groups_from_index": 1,
+   "replace_groups_to_index": 4,
+   "new_groups": [
+    {
+     "ru": [
+      1
+     ],
+     "en": [
+      1
+     ]
+    },
+    {
+     "ru": [
+      2
+     ],
+     "en": [
+      2
+     ]
+    },
+    {
+     "ru": [
+      3
+     ],
+     "en": [
+      3
+     ]
+    },
+    {
+     "ru": [
+      4
+     ],
+     "en": [
+      4
+     ]
+    },
+    {
+     "ru": [
+      5
+     ],
+     "en": [
+      5
+     ]
+    }
+   ],
+   "why": "Machine pairing was shifted by one: the adjutant's line 'Our fire is mowing them down' (RU[2]) is EN[2], 'Ils en veulent encore' (RU[3]) is EN[3], 'Sire?' (RU[4]) is EN[4], and RU[5] is EN[5]."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.2.XXXVIII",
+   "ru_par": 6,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "И без его приказания делалось то, чего он хотел",
+   "en": "the thing he did not desire, and for which he gave the order only because he thought it was expected of him, was being done",
+   "note": "Russian: what he wanted was being done even without his order; English says 'did not desire', reversing the sense. Left as Maude's text (not a scan error); flagged for the editors."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.2.XXXIV",
+   "old": "«того генерала.",
+   "new": "«того генерала».",
+   "why": "Unclosed guillemet."
+  },
+  {
+   "chapter": "3.2.XXXVI",
+   "old": "застплавшей всю",
+   "new": "застилавшей всю",
+   "why": "Typo (застилавшей)."
+  },
+  {
+   "chapter": "3.2.XXXVIII",
+   "old": "помрачены ум. и совесть",
+   "new": "помрачены ум и совесть",
+   "why": "Stray full stop after ум."
+  },
+  {
+   "chapter": "3.2.XXXVIII",
+   "old": "славы? ).",
+   "new": "славы?).",
+   "why": "Stray space before the closing parenthesis."
+  },
+  {
+   "chapter": "3.2.XXXVIII",
+   "old": "la communauté des męrs",
+   "new": "la communauté des mers",
+   "why": "Stray Polish letter ę in French word."
+  },
+  {
+   "chapter": "3.2.XXXVIII",
+   "old": "recevant les plaintęs",
+   "new": "recevant les plaintes",
+   "why": "Stray Polish letter ę in French word."
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [],
+ "captions": {
+  "3.2.XXXIV": {
+   "en": "Napoleon's doubts as the attack stalls",
+   "ru": "Сомнения Наполеона: атака не удаётся"
+  },
+  "3.2.XXXV": {
+   "en": "Kutúzov at Górki rebukes Wolzogen",
+   "ru": "Кутузов в Горках и Вольцоген"
+  },
+  "3.2.XXXVI": {
+   "en": "Prince Andrew wounded by a shell",
+   "ru": "Князь Андрей ранен гранатой"
+  },
+  "3.2.XXXVII": {
+   "en": "The dressing station: Andrew meets Anatole",
+   "ru": "Перевязочный пункт: Андрей и Анатоль"
+  },
+  "3.2.XXXVIII": {
+   "en": "Napoleon's reflections on the battlefield",
+   "ru": "Наполеон после боя: мысли о войне"
+  }
+ },
+ "uncertain": [
+  "3.2.XXXVIII RU[12]: 'J’eus demandé' (Napoleon's text has 'J’eusse demandé' in standard editions) and no closing guillemet at the end of RU[12]; both look like source features, left alone.",
+  "3.2.XXXVIII RU[8]-RU[14] hold the French quotation and RU[15] holds its whole bracketed Russian translation; EN[9]-EN[15] translate it. Pairing left as machine made it, as that is the natural layout."
+ ],
+ "source_notes": "No RUSSIAN SOURCE DISAGREEMENTS sections in these five chapters. In 3.2.XXXIV and 3.2.XXXVIII the machine pairing was off by one over a short run of lines (fixed above).",
+ "coverage": "All five chapters (3.2.XXXIV to XXXVIII) read in full, every group, both languages."
+}

@@ -1,0 +1,18 @@
+{"splits": [],
+"realign": [
+{"chapter":"8.III","ru_from":1,"ru_to":2,"spans":[["14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50","51","52","53","54"],["55","56","57","58","59","60","61","62","63","64","65","66","67","68","69","70","71","72"]],"why":"sentence 55 (From Marya Kondratyevna ... Smerdyakov's illness) translates the first sentence of RU 2"},
+{"chapter":"8.V","ru_from":6,"ru_to":7,"spans":[["13","14","15","16","17","18","19","20","21","22","23"],["24","25","26","27","28","29","30","31","32","33","34","35","36"]],"why":"sentence 23 (Mitya stood for a moment, then sank on a chair) ends RU 6"}
+],
+"differences": [
+{"chapter":"8.III","ru_index":1,"kind":"compressed","ru":"как его зарядить, как выстрелить","en":"specialist on the mechanism of the revolver","note":"detail about loading and firing dropped"},
+{"chapter":"8.V","ru_index":52,"kind":"mistranslated","ru":"Дать взаймы значит поссориться","en":"Lending money means losing friends","note":"loose rendering, 'quarrel' becomes 'losing friends'"},
+{"chapter":"8.V","ru_index":104,"kind":"other","ru":"в любом магазине в столице","en":"in a Petersburg shop","note":"'the capital' made specific"},
+{"chapter":"8.VI","ru_index":4,"kind":"added","ru":"Ему это вдруг вспало на ум","en":"fell upon him like a blow","note":"'like a blow' added"},
+{"chapter":"8.VI","ru_index":18,"kind":"other","ru":"Федосья Марковна","en":"Fenya","note":"full name replaced by the pet name"},
+{"chapter":"8.VI","ru_index":26,"kind":"mistranslated","ru":"застонал ад","en":"the devil groaned","note":"hell (ад) turned into the devil"}
+],
+"ru_fixes": [],
+"en_fixes": [
+{"chapter":"8.V","sentence":123,"old":"Protr","new":"Pyotr"}
+],
+"summary": "Alignment was very good in all four chapters (8.III to 8.VI, 354 Russian paragraphs); only two boundary errors, each a single sentence sitting in the wrong neighbouring paragraph (8.III RU 1/2 and 8.V RU 6/7). Garnett is faithful here: no omitted passages, only small compressions and a few free renderings of names and phrases. No source errors found in the Russian; one English typo (Protr)."}

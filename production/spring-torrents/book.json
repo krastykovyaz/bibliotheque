@@ -1,0 +1,4159 @@
+{
+ "slug": "spring-torrents",
+ "prefix": "Spring_Torrents",
+ "lang": "en",
+ "title": "Spring Torrents",
+ "author": "Ivan Turgenev",
+ "author_ru": "Иван Тургенев",
+ "year": 1872,
+ "title_original": "Вешние воды",
+ "publication_note": "written in 1870-71 and first published in 1872 in the magazine «Вестник Европы»",
+ "source_note": "Russian text from ru.wikisource.org (the text of the 1872 novel, in modern spelling), compared word for word with az.lib.ru; the Wikisource paragraphs and chapter divisions are kept (the unnumbered opening, then chapters I-XLIV; the opening is marked 0 here), the epigraph is set at the head of the opening, and the closing date line is left out. The scanning errors of the Wikisource copy (Latin letters among Cyrillic ones in the foreign phrases, a few stray signs) were restored from the other copy and the context; each fix restores a word and none removes one. The English translation was made for this edition, paragraph for paragraph; French, German and Italian phrases are left as written and explained in the notes.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "0",
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII",
+  "XXIV",
+  "XXV",
+  "XXVI",
+  "XXVII",
+  "XXVIII",
+  "XXIX",
+  "XXX",
+  "XXXI",
+  "XXXII",
+  "XXXIII",
+  "XXXIV",
+  "XXXV",
+  "XXXVI",
+  "XXXVII",
+  "XXXVIII",
+  "XXXIX",
+  "XL",
+  "XLI",
+  "XLII",
+  "XLIII",
+  "XLIV"
+ ],
+ "names": {
+  "0": "A Sleepless Night",
+  "I": "The Italian Confectioner’s",
+  "II": "The Fainting Boy",
+  "III": "Emil Revives",
+  "IV": "Frau Lenore’s Welcome",
+  "V": "An Evening at the Rosellis’",
+  "VI": "Pantaleone and Garcia",
+  "VII": "Maltz’s Comedy",
+  "VIII": "Two Gentlemen Call",
+  "IX": "Emil’s Confidence",
+  "X": "Lunch at the Rosellis’",
+  "XI": "A Quiet Afternoon",
+  "XII": "Gemma on Books",
+  "XIII": "Dinner and Coffee in the Garden",
+  "XIV": "About Sanin Himself",
+  "XV": "Soden",
+  "XVI": "A German Dinner",
+  "XVII": "The Challenge",
+  "XVIII": "The Terms of the Duel",
+  "XIX": "The Evening Before",
+  "XX": "A Starry Night",
+  "XXI": "The Morning of the Duel",
+  "XXII": "The Duel",
+  "XXIII": "After the Duel",
+  "XXIV": "At Madame Roselli’s",
+  "XXV": "Sanin in Love",
+  "XXVI": "Emil and Tartaglia",
+  "XXVII": "The Public Garden",
+  "XXVIII": "Gemma’s Story",
+  "XXIX": "Frau Lenore’s Despair",
+  "XXX": "Quiet Resignation",
+  "XXXI": "Selling the Estate",
+  "XXXII": "Departure",
+  "XXXIII": "The Road to Wiesbaden",
+  "XXXIV": "Maria Nikolaevna Polozova",
+  "XXXV": "A Business Talk",
+  "XXXVI": "A Letter and a Walk",
+  "XXXVII": "Stating the Case",
+  "XXXVIII": "The Wager",
+  "XXXIX": "The Theatre",
+  "XL": "Cela ne tire pas à conséquence",
+  "XLI": "The Ride",
+  "XLII": "The Mountains",
+  "XLIII": "The Garnet Cross",
+  "XLIV": "The Letter from New York"
+ },
+ "art": {
+  "0": "b1_01_night_study",
+  "II": "b1_05_girl_runs_in",
+  "IV": "b1_14_chocolate",
+  "VI": "b1_16_gemma_reads",
+  "VIII": "b1_21_kluber_visit",
+  "XI": "b2_06_shop_sale",
+  "XV": "b2_14_soden_road",
+  "XVII": "b3_01_richter",
+  "XVIII": "b3_04_card",
+  "XX": "b3_10_stars",
+  "XXII": "b3_17_wood",
+  "XXIII": "b4_01_dream",
+  "XXIV": "b4_05_at_the_door",
+  "XXV": "b4_11_the_letter",
+  "XXVI": "b4_16_emil_and_tartaglia",
+  "XXVIII": "b5_07_pantaleone_street",
+  "XXX": "b5_12_practical_talk",
+  "XXXI": "b5_17_morning_street",
+  "XXXII": "b6_01_shop_measuring",
+  "XXXVI": "b6_13_night_letter",
+  "XXXVII": "b7_01_estate_bargain",
+  "XXXIX": "b7_09_theatre_hall",
+  "XLI": "b8_01_riding_habit",
+  "XLIII": "b8_12_the_garnet_cross"
+ },
+ "figures": [],
+ "scenes": [
+  {
+   "id": 3,
+   "art": "b1_01_night_study"
+  },
+  {
+   "id": 6,
+   "art": "b1_02_desk_drawer"
+  },
+  {
+   "id": 7,
+   "art": "b1_03_the_cross"
+  },
+  {
+   "id": 13,
+   "art": "b1_04_frankfurt_street"
+  },
+  {
+   "id": 16,
+   "art": "b1_05_girl_runs_in"
+  },
+  {
+   "id": 21,
+   "art": "b1_06_emil_on_sofa"
+  },
+  {
+   "id": 28,
+   "art": "b1_07_pantaleone_bottle"
+  },
+  {
+   "id": 54,
+   "art": "b1_08_brushes"
+  },
+  {
+   "id": 57,
+   "art": "b1_09_gemma_beauty"
+  },
+  {
+   "id": 58,
+   "art": "b1_10_pantaleone_poodle"
+  },
+  {
+   "id": 64,
+   "art": "b1_11_emil_wakes"
+  },
+  {
+   "id": 72,
+   "art": "b1_12_lenore_doctor"
+  },
+  {
+   "id": 87,
+   "art": "b1_13_shop_door"
+  },
+  {
+   "id": 100,
+   "art": "b1_14_chocolate"
+  },
+  {
+   "id": 111,
+   "art": "b1_15_biscuits"
+  },
+  {
+   "id": 116,
+   "art": "b1_16_gemma_reads"
+  },
+  {
+   "id": 122,
+   "art": "b1_17_pantaleone_sings"
+  },
+  {
+   "id": 137,
+   "art": "b1_16_gemma_reads"
+  },
+  {
+   "id": 138,
+   "art": "b1_18_ten_oclock"
+  },
+  {
+   "id": 177,
+   "art": "b1_19_night_corner"
+  },
+  {
+   "id": 180,
+   "art": "b1_20_swan_bed"
+  },
+  {
+   "id": 185,
+   "art": "b1_21_kluber_visit"
+  },
+  {
+   "id": 191,
+   "art": "b2_01_shave"
+  },
+  {
+   "id": 200,
+   "art": "b2_02_street"
+  },
+  {
+   "id": 209,
+   "art": "b2_03_breakfast"
+  },
+  {
+   "id": 215,
+   "art": "b2_04_estro"
+  },
+  {
+   "id": 233,
+   "art": "b2_05_handkerchief"
+  },
+  {
+   "id": 240,
+   "art": "b2_06_shop_sale"
+  },
+  {
+   "id": 252,
+   "art": "b2_07_whisper"
+  },
+  {
+   "id": 256,
+   "art": "b2_08_organ"
+  },
+  {
+   "id": 258,
+   "art": "b2_09_hoffmann"
+  },
+  {
+   "id": 268,
+   "art": "b2_10_dinner_call"
+  },
+  {
+   "id": 270,
+   "art": "b2_11_garden"
+  },
+  {
+   "id": 278,
+   "art": "b2_12_bedroom"
+  },
+  {
+   "id": 285,
+   "art": "b2_13_carriage_off"
+  },
+  {
+   "id": 286,
+   "art": "b2_14_soden_road"
+  },
+  {
+   "id": 289,
+   "art": "b2_15_gemma_waits"
+  },
+  {
+   "id": 290,
+   "art": "b2_16_skittles"
+  },
+  {
+   "id": 291,
+   "art": "b2_17_dinner"
+  },
+  {
+   "id": 293,
+   "art": "b2_18_toast"
+  },
+  {
+   "id": 300,
+   "art": "b2_19_leave"
+  },
+  {
+   "id": 304,
+   "art": "b2_20_challenge"
+  },
+  {
+   "id": 315,
+   "art": "b2_21_ride_home"
+  },
+  {
+   "id": 318,
+   "art": "b2_22_rose"
+  },
+  {
+   "id": 319,
+   "art": "b2_23_pacing"
+  },
+  {
+   "id": 320,
+   "art": "b3_01_richter"
+  },
+  {
+   "id": 344,
+   "art": "b3_02_note"
+  },
+  {
+   "id": 365,
+   "art": "b3_03_second"
+  },
+  {
+   "id": 400,
+   "art": "b3_04_card"
+  },
+  {
+   "id": 412,
+   "art": "b3_05_seconds"
+  },
+  {
+   "id": 436,
+   "art": "b3_06_walk"
+  },
+  {
+   "id": 439,
+   "art": "b3_07_lenore"
+  },
+  {
+   "id": 457,
+   "art": "b3_08_tresette"
+  },
+  {
+   "id": 470,
+   "art": "b3_09_farewell"
+  },
+  {
+   "id": 471,
+   "art": "b3_10_stars"
+  },
+  {
+   "id": 479,
+   "art": "b3_11_wind"
+  },
+  {
+   "id": 486,
+   "art": "b3_12_rose"
+  },
+  {
+   "id": 492,
+   "art": "b3_13_pacing"
+  },
+  {
+   "id": 495,
+   "art": "b3_14_wake"
+  },
+  {
+   "id": 505,
+   "art": "b3_15_carriage"
+  },
+  {
+   "id": 530,
+   "art": "b3_16_emil_road"
+  },
+  {
+   "id": 556,
+   "art": "b3_17_wood"
+  },
+  {
+   "id": 585,
+   "art": "b3_18_duel"
+  },
+  {
+   "id": 599,
+   "art": "b3_19_peace"
+  },
+  {
+   "id": 618,
+   "art": "b3_20_emil_joy"
+  },
+  {
+   "id": 625,
+   "art": "b3_21_veil"
+  },
+  {
+   "id": 646,
+   "art": "b4_01_dream"
+  },
+  {
+   "id": 651,
+   "art": "b4_02_lenore_weeps"
+  },
+  {
+   "id": 691,
+   "art": "b4_03_lenore_pleads"
+  },
+  {
+   "id": 714,
+   "art": "b4_04_sanin_alone"
+  },
+  {
+   "id": 723,
+   "art": "b4_05_at_the_door"
+  },
+  {
+   "id": 728,
+   "art": "b4_06_garden_cherries"
+  },
+  {
+   "id": 742,
+   "art": "b4_07_gratitude"
+  },
+  {
+   "id": 776,
+   "art": "b4_08_hands"
+  },
+  {
+   "id": 818,
+   "art": "b4_09_flight"
+  },
+  {
+   "id": 823,
+   "art": "b4_10_mother_daughter"
+  },
+  {
+   "id": 835,
+   "art": "b4_11_the_letter"
+  },
+  {
+   "id": 843,
+   "art": "b4_12_note_to_emil"
+  },
+  {
+   "id": 854,
+   "art": "b4_13_sofa_dream"
+  },
+  {
+   "id": 861,
+   "art": "b4_14_reply_at_window"
+  },
+  {
+   "id": 885,
+   "art": "b4_15_night_of_stars"
+  },
+  {
+   "id": 889,
+   "art": "b4_16_emil_and_tartaglia"
+  },
+  {
+   "id": 890,
+   "art": "b4_17_walk_to_hausen"
+  },
+  {
+   "id": 903,
+   "art": "b4_18_happy_sleep"
+  },
+  {
+   "id": 906,
+   "art": "b5_01_garden_wait"
+  },
+  {
+   "id": 909,
+   "art": "b5_02_gemma_passes"
+  },
+  {
+   "id": 915,
+   "art": "b5_03_bench_silent"
+  },
+  {
+   "id": 927,
+   "art": "b5_04_bench_pleading"
+  },
+  {
+   "id": 956,
+   "art": "b5_05_hands_to_eyes"
+  },
+  {
+   "id": 973,
+   "art": "b5_06_leave_garden"
+  },
+  {
+   "id": 981,
+   "art": "b5_07_pantaleone_street"
+  },
+  {
+   "id": 1014,
+   "art": "b5_08_klueber"
+  },
+  {
+   "id": 1020,
+   "art": "b5_09_shop_front"
+  },
+  {
+   "id": 1025,
+   "art": "b5_10_lenore_corner"
+  },
+  {
+   "id": 1039,
+   "art": "b5_11_lenore_softens"
+  },
+  {
+   "id": 1041,
+   "art": "b5_12_practical_talk"
+  },
+  {
+   "id": 1107,
+   "art": "b5_13_shop_counter"
+  },
+  {
+   "id": 1108,
+   "art": "b5_14_dinner"
+  },
+  {
+   "id": 1111,
+   "art": "b5_15_garnet_cross"
+  },
+  {
+   "id": 1119,
+   "art": "b5_16_trisette"
+  },
+  {
+   "id": 1120,
+   "art": "b5_17_morning_street"
+  },
+  {
+   "id": 1124,
+   "art": "b5_18_meeting_polozov"
+  },
+  {
+   "id": 1159,
+   "art": "b5_19_hotel_breakfast"
+  },
+  {
+   "id": 1171,
+   "art": "b5_20_breakfast_talk"
+  },
+  {
+   "id": 1221,
+   "art": "b5_21_polozov_sleeps"
+  },
+  {
+   "id": 1230,
+   "art": "b6_01_shop_measuring"
+  },
+  {
+   "id": 1237,
+   "art": "b6_02_telling"
+  },
+  {
+   "id": 1260,
+   "art": "b6_03_gemma_room"
+  },
+  {
+   "id": 1268,
+   "art": "b6_04_running_street"
+  },
+  {
+   "id": 1269,
+   "art": "b6_05_loading_carriage"
+  },
+  {
+   "id": 1272,
+   "art": "b6_06_carriage_oranges"
+  },
+  {
+   "id": 1316,
+   "art": "b6_07_wiesbaden_hotel"
+  },
+  {
+   "id": 1325,
+   "art": "b6_08_salon_idol"
+  },
+  {
+   "id": 1346,
+   "art": "b6_09_dinner"
+  },
+  {
+   "id": 1356,
+   "art": "b6_10_are_you_marrying"
+  },
+  {
+   "id": 1434,
+   "art": "b6_11_tea_sugar"
+  },
+  {
+   "id": 1468,
+   "art": "b6_12_leaving_the_room"
+  },
+  {
+   "id": 1472,
+   "art": "b6_13_night_letter"
+  },
+  {
+   "id": 1473,
+   "art": "b6_14_garden_bench"
+  },
+  {
+   "id": 1482,
+   "art": "b6_15_walk_in_park"
+  },
+  {
+   "id": 1513,
+   "art": "b6_16_breakfast"
+  },
+  {
+   "id": 1528,
+   "art": "b6_17_theatre_bill"
+  },
+  {
+   "id": 1551,
+   "art": "b7_01_estate_bargain"
+  },
+  {
+   "id": 1561,
+   "art": "b7_02_two_days_bow"
+  },
+  {
+   "id": 1578,
+   "art": "b7_03_sanin_hotel"
+  },
+  {
+   "id": 1581,
+   "art": "b7_04_secretary_dohnhof"
+  },
+  {
+   "id": 1597,
+   "art": "b7_05_pink_sofa"
+  },
+  {
+   "id": 1603,
+   "art": "b7_06_polozov_news"
+  },
+  {
+   "id": 1618,
+   "art": "b7_07_dinner"
+  },
+  {
+   "id": 1636,
+   "art": "b7_08_carriage_door"
+  },
+  {
+   "id": 1640,
+   "art": "b7_09_theatre_hall"
+  },
+  {
+   "id": 1646,
+   "art": "b7_10_german_play"
+  },
+  {
+   "id": 1661,
+   "art": "b7_11_monsieur_gaston"
+  },
+  {
+   "id": 1706,
+   "art": "b7_12_critic_at_door"
+  },
+  {
+   "id": 1722,
+   "art": "b7_13_freedom_hands"
+  },
+  {
+   "id": 1754,
+   "art": "b7_14_shawl_dohnhof"
+  },
+  {
+   "id": 1765,
+   "art": "b7_15_night_carriage"
+  },
+  {
+   "id": 1787,
+   "art": "b7_16_candelabrum_stairs"
+  },
+  {
+   "id": 1790,
+   "art": "b7_17_gemma_letter"
+  },
+  {
+   "id": 1792,
+   "art": "b7_18_sanin_in_bed"
+  },
+  {
+   "id": 1795,
+   "art": "b8_01_riding_habit"
+  },
+  {
+   "id": 1799,
+   "art": "b8_02_horses_at_the_porch"
+  },
+  {
+   "id": 1805,
+   "art": "b8_03_trot_on_the_highway"
+  },
+  {
+   "id": 1820,
+   "art": "b8_04_the_groom_at_the_inn"
+  },
+  {
+   "id": 1833,
+   "art": "b8_05_free_birds"
+  },
+  {
+   "id": 1840,
+   "art": "b8_06_hunting_by_the_splashes"
+  },
+  {
+   "id": 1893,
+   "art": "b8_07_moss_in_the_gorge"
+  },
+  {
+   "id": 1919,
+   "art": "b8_08_red_cross_and_braids"
+  },
+  {
+   "id": 1927,
+   "art": "b8_09_thunder_in_the_forest"
+  },
+  {
+   "id": 1945,
+   "art": "b8_10_back_to_wiesbaden"
+  },
+  {
+   "id": 1948,
+   "art": "b8_11_at_her_feet"
+  },
+  {
+   "id": 1954,
+   "art": "b8_12_the_garnet_cross"
+  },
+  {
+   "id": 1955,
+   "art": "b8_13_pantaleone_and_emilio"
+  },
+  {
+   "id": 1956,
+   "art": "b8_14_a_slave_in_paris"
+  },
+  {
+   "id": 1958,
+   "art": "b8_15_frankfurt_changed"
+  },
+  {
+   "id": 1959,
+   "art": "b8_16_donhofs_address"
+  },
+  {
+   "id": 1970,
+   "art": "b8_17_the_letter_to_gemma"
+  },
+  {
+   "id": 1976,
+   "art": "b8_18_six_weeks_of_waiting"
+  },
+  {
+   "id": 1977,
+   "art": "b8_19_gemmas_answer"
+  },
+  {
+   "id": 1983,
+   "art": "b8_20_pearls_and_the_cross"
+  }
+ ],
+ "art_alt": {
+  "b1_01_night_study": "An elderly man in a black coat sits slumped in an armchair by the fireplace in his candlelit study at night, his face in his hands.",
+  "b1_02_desk_drawer": "The same grey-haired man sits at his writing desk by candlelight, pulling out a drawer and searching among old papers.",
+  "b1_03_the_cross": "Close view of the old man holding up a small red garnet cross on a thin chain in the candlelight, deeply moved.",
+  "b1_04_frankfurt_street": "Young Sanin in a dark blue coat walks down a narrow Frankfurt street towards a confectioner's shop with the sign Giovanni Roselli.",
+  "b1_05_girl_runs_in": "Inside the confectioner's shop a dark-haired girl with loose curls runs in, arms stretched out, towards the startled young Sanin.",
+  "b1_06_emil_on_sofa": "A pale boy lies motionless on an old sofa while the girl bends over him in despair and Sanin looks on.",
+  "b1_07_pantaleone_bottle": "A little old man in a red-brown coat hobbles in clutching a bottle of water while the girl pleads with Sanin.",
+  "b1_08_brushes": "Sanin rubs the fainted boy on the sofa with a brush, the old man helps, the girl watches and the white poodle waits.",
+  "b1_09_gemma_beauty": "In the foreground the beautiful dark-haired girl Gemma; behind her Sanin rubs the unconscious boy on the sofa.",
+  "b1_10_pantaleone_poodle": "The breathless old Pantaleone mops his brow with a brush while the white poodle Tartaglia barks at him beside the sofa.",
+  "b1_11_emil_wakes": "The boy sits up on the sofa with a faint smile as Gemma greets him joyfully, and Sanin and old Pantaleone look on.",
+  "b1_12_lenore_doctor": "Gemma embraces her stout mother Frau Lenore, who has just entered with the grey-haired doctor, while the boy smiles on the sofa.",
+  "b1_13_shop_door": "In the shop by the street door Gemma holds Sanin's hand and begs him to come back that evening for chocolate.",
+  "b1_14_chocolate": "In the candlelit back room a table holds a large chocolate pot and cups; Sanin sits in an armchair among the whole smiling family and the poodle and cat.",
+  "b1_15_biscuits": "Gemma offers Sanin another biscuit at the chocolate table while the boy eats sweets and old Pantaleone bows.",
+  "b1_16_gemma_reads": "By the lamp Gemma reads aloud from a comedy book while her mother listens and Sanin sits a little behind, watching her.",
+  "b1_17_pantaleone_sings": "Old Pantaleone stands in a grand pose, hand on chest, singing an opera aria while the family and Sanin listen.",
+  "b1_18_ten_oclock": "The clock shows ten; Sanin jumps up in dismay as Gemma laughs and her mother looks on.",
+  "b1_19_night_corner": "At a lamplit street corner at night Sanin takes leave of Emil, old Pantaleone and the poodle.",
+  "b1_20_swan_bed": "Sanin lies awake in bed in his room at the White Swan hotel, a candle burning, thinking of the beautiful bride-to-be.",
+  "b1_21_kluber_visit": "Herr Klüber in a flawless black tailcoat bows stiffly to Sanin in his hotel room, hat in hand, while Emil stands shyly by the window.",
+  "b2_01_shave": "In Sanin's sunny hotel room the boy Emilio chatters to him while Sanin shaves at a mirror.",
+  "b2_02_street": "Sanin and young Emilio walk along an old gabled street in Frankfurt toward the post office with its yellow sign.",
+  "b2_03_breakfast": "In the cool back room Frau Lenore, ill with a migraine, rests in an armchair while Gemma in a yellow blouse serves Sanin breakfast.",
+  "b2_04_estro": "In the back room Frau Lenore lectures about Emilio's talent, gesturing, while gloomy old Pantaleone, Gemma and Sanin listen around a small table.",
+  "b2_05_handkerchief": "Gemma lowers a white handkerchief from her dozing mother's face as Sanin watches quietly.",
+  "b2_06_shop_sale": "Sanin plays shopkeeper in the confectionery, weighing sweets for a peasant lad in a fur cap, while Gemma watches from the doorway.",
+  "b2_07_whisper": "Sanin and Gemma whisper together by the counter while Frau Lenore dozes in her armchair and sunbeams slip through the shutters.",
+  "b2_08_organ": "Sanin presses coins into the hand of a street organ grinder outside the confectionery to make him go away.",
+  "b2_09_hoffmann": "Gemma tells Sanin a half-remembered Hoffmann story of a young man and a beautiful girl with a stern old man, shown in a bubble.",
+  "b2_10_dinner_call": "Emilio bursts in, waking his mother, as old Pantaleone, now the cook, comes in with a tureen to announce that dinner is ready.",
+  "b2_11_garden": "In the acacia garden Frau Lenore and Pantaleone play cards with Sanin while Gemma laughs her quiet laugh.",
+  "b2_12_bedroom": "Next morning Sanin lies in bed as Emilio, dressed up, pomaded and holding a cane, bursts into his room.",
+  "b2_13_carriage_off": "Gemma in a straw hat, Sanin, Klüber and Emilio drive off in a carriage as Frau Lenore waves from the window; the poodle sits on the box.",
+  "b2_14_soden_road": "The carriage rolls along the Main road lined with fruit trees on the way to Soden, Sanin watching Gemma and her stiff fiancé.",
+  "b2_15_gemma_waits": "In the Soden park Gemma stands motionless, eyes lowered, while Klüber goes off to the inn to order dinner.",
+  "b2_16_skittles": "Stiff Herr Klüber solemnly bowls at skittles while Emilio and the poodle look on.",
+  "b2_17_dinner": "Klüber, Gemma, Emilio and Sanin dine at a small table in the open air, with a rose by Gemma's plate and officers at a table behind.",
+  "b2_18_toast": "A tipsy young officer raises his glass to Gemma and takes her rose; she stares at him in anger as Klüber rises.",
+  "b2_19_leave": "Klüber leads the pale, silent Gemma away on his arm toward the inn, with downcast Emilio and the poodle following.",
+  "b2_20_challenge": "Sanin steps up to the officers' table, hands over his card and takes back Gemma's rose while the officers rise.",
+  "b2_21_ride_home": "On the drive home Klüber lectures in the dusk while Gemma, Sanin and Emilio sit in silence in the carriage.",
+  "b2_22_rose": "In front of the confectionery at dusk Sanin silently gives the rescued rose to Gemma, who blushes.",
+  "b2_23_pacing": "Alone in his hotel room Sanin paces in lamplight, restless and happily dazed, with a thought of Gemma.",
+  "b3_01_richter": "A very young officer, Richter, stammering and tripping over his sabre, delivers the duel challenge to Sanin in his hotel room.",
+  "b3_02_note": "Old Pantaleone hands Sanin a folded note from Gemma in the sunny hotel room.",
+  "b3_03_second": "Sanin asks old Pantaleone to be his second; the old Italian raises his eyebrows, chin buried in his cravat.",
+  "b3_04_card": "Pantaleone, dressed in his finest with a top hat and cane, bows and offers himself as Sanin's second.",
+  "b3_05_seconds": "At a table the old singer and the young lieutenant negotiate the duel while Sanin retreats to the bedroom door.",
+  "b3_06_walk": "Sanin and Pantaleone, finger raised for secrecy, walk along the street toward the Roselli confectionery.",
+  "b3_07_lenore": "In the shop Frau Lenore dabs her tearful eyes while Sanin gently comforts her; the white poodle waits at her feet.",
+  "b3_08_tresette": "By lamplight Sanin, Frau Lenore and solemn Pantaleone play cards while Gemma sits apart, watching.",
+  "b3_09_farewell": "In the evening doorway Sanin presses Gemma's hand as she turns her face away.",
+  "b3_10_stars": "Under a sky full of stars Sanin looks up at Gemma, who has opened a dark window of the house.",
+  "b3_11_wind": "A sudden gust blows her hair as Gemma leans from the window and rests her arms on Sanin's shoulders.",
+  "b3_12_rose": "The window has closed; Sanin stands in the dark street holding the withered rose, his hat forgotten on the ground.",
+  "b3_13_pacing": "Late at night Sanin sits by a candle among crumpled sheets of paper, unable to write.",
+  "b3_14_wake": "At dawn old Pantaleone touches the shoulder of Sanin, who sleeps dressed on the sofa.",
+  "b3_15_carriage": "The closed carriage rolls through the quiet morning streets of Frankfurt, Sanin and a gloomy Pantaleone inside.",
+  "b3_16_emil_road": "Emil, trembling, has run out onto the road; Sanin tells him to go home as the carriage waits.",
+  "b3_17_wood": "In the little wood near Hanau Sanin quietly gives Pantaleone his last request.",
+  "b3_18_duel": "In a flowery clearing Sanin and Baron Donhof stand far apart with pistols raised, while Pantaleone hides in a bush.",
+  "b3_19_peace": "Both pistols lie on the grass as Sanin and the baron shake hands, and Pantaleone rushes out applauding.",
+  "b3_20_emil_joy": "Emil leaps out beside the carriage, overjoyed that Sanin is unhurt, while Pantaleone beams inside.",
+  "b3_21_veil": "On the hotel stairs a veiled woman, Gemma, hurries past astonished Sanin, Emil and Pantaleone and runs down.",
+  "b4_01_dream": "Sanin sleeps in a hotel bed; in his dream Klüber aims a pistol beneath a fir tree where a parrot with Pantaleone's white hair sits.",
+  "b4_02_lenore_weeps": "Frau Lenore sits weeping into her handkerchief in Sanin's hotel room while he leans toward her and touches her hand.",
+  "b4_03_lenore_pleads": "Frau Lenore, tearful, clutches Sanin's hands and almost falls to her knees, begging him to persuade Gemma, while he holds her up.",
+  "b4_04_sanin_alone": "Alone in his room Sanin throws up his hands, dizzy with events, while Gemma's glowing image hovers in his thoughts.",
+  "b4_05_at_the_door": "Outside the Rosselli house Frau Lenore anxiously holds Sanin's hand and whispers that Gemma is waiting in the garden.",
+  "b4_06_garden_cherries": "Gemma sits on a garden bench in the low evening sun sorting ripe cherries into a plate as Sanin slowly approaches.",
+  "b4_07_gratitude": "Sanin and Gemma sit side by side on the garden bench, her hat thrown back, as she thanks him for the duel.",
+  "b4_08_hands": "The cherry basket has tipped over and fruit lies on the path; Sanin lays his hand on Gemma's trembling hand.",
+  "b4_09_flight": "Sanin hurries away with his hat raised past Frau Lenore in the doorway, leaving Gemma alone on the bench.",
+  "b4_10_mother_daughter": "In the evening garden Gemma embraces her mother, tears of happiness on her cheeks, and they gather cherries together.",
+  "b4_11_the_letter": "By lamplight in his room Sanin writes his declaration of love to Gemma in one quick burst, pen on paper.",
+  "b4_12_note_to_emil": "On a Frankfurt street at dusk Sanin hands a folded note to young Emil, who nods with a secretive finger to his lips.",
+  "b4_13_sofa_dream": "In the dark room Sanin lies on the sofa with his hands behind his head, dreaming of Gemma, an unlit candle beside him.",
+  "b4_14_reply_at_window": "Sanin reads Gemma's reply by the light of a street lamp at his window while Emil waits shyly behind him.",
+  "b4_15_night_of_stars": "Late at night Sanin stands at his open window under a starry sky, a hand on his heart, thinking of Gemma.",
+  "b4_16_emil_and_tartaglia": "Early in the morning Emil arrives at Sanin's room with the white poodle Tartaglia on a leash, ready for the day's outing.",
+  "b4_17_walk_to_hausen": "On a sunny country road Sanin and Emil walk toward the village of Hausen, the poodle running along beside them.",
+  "b4_18_happy_sleep": "Sanin sleeps happily at night; in his dream a butterfly rests on a flower in summer sunshine, like his light heart.",
+  "b5_01_garden_wait": "Sanin paces the grey, misty public garden near a small gazebo while a gardener scrapes the path and an old woman in black hobbles by.",
+  "b5_02_gemma_passes": "In a grey mantilla and dark hat, Gemma walks past Sanin along the garden path without a word, and he follows her.",
+  "b5_03_bench_silent": "Sanin and Gemma sit at opposite ends of a bench behind lilacs, silent; she holds a small umbrella and he stares at her folded hands.",
+  "b5_04_bench_pleading": "Sanin pleads with outstretched hands on the garden bench while Gemma bows her head; a stout traveller with a satchel passes in the distance.",
+  "b5_05_hands_to_eyes": "Gemma lets her hands rest in his, and Sanin presses them to his eyes, overcome with happiness, on the bench among lilacs.",
+  "b5_06_leave_garden": "A gardener's spade scrapes nearby as Sanin and Gemma rise from the bench and walk out of the garden together toward home.",
+  "b5_07_pantaleone_street": "Sanin and Gemma stroll a Frankfurt street, glowing with happiness, while far behind them old Pantaleone, muffled in a scarf, creeps along the wall.",
+  "b5_08_klueber": "Klüber, curled and stiff in a new hat and coat, sneers at Sanin and Gemma, who stands calmly holding Sanin's hand.",
+  "b5_09_shop_front": "Sanin and Gemma stop before the Roselli confectionery with its sweets in the window, holding hands before going in to face her mother.",
+  "b5_10_lenore_corner": "Frau Lenore sits in the corner turned to the wall, weeping, while Gemma stands like a statue and Sanin stands lost beside her.",
+  "b5_11_lenore_softens": "Calmer now, Frau Lenore sits between Sanin and Gemma and lets him take her hand, while Pantaleone peers in from the doorway.",
+  "b5_12_practical_talk": "At the table in the parlour Frau Lenore questions Sanin about money and Russia while Gemma stands by and Emilio listens from the side.",
+  "b5_13_shop_counter": "Happy Sanin stands behind the confectionery counter, handing two little girls far more sweets than they paid for.",
+  "b5_14_dinner": "At dinner Sanin sits beside Gemma as her betrothed; Frau Lenore talks, Emilio laughs, and Pantaleone sulks at the far end.",
+  "b5_15_garnet_cross": "In the garden by the cherry tree Gemma tears the garnet cross from her neck and gives it to Sanin, promising his faith will be hers.",
+  "b5_16_trisette": "In the lamp-lit parlour in the evening the family plays cards, as if nothing had changed, around the table with a lamp.",
+  "b5_17_morning_street": "Early the next morning Sanin walks a Frankfurt street, thinking how to sell his estate, behind a heavy, waddling figure.",
+  "b5_18_meeting_polozov": "Sanin greets his old schoolmate Ippolit Sidorovich Polozov, a heavy, pale man with small eyes, whom he meets by chance in the street.",
+  "b5_19_hotel_breakfast": "In a Frankfurt hotel Polozov slumps in an armchair among boxes of purchases for his wife while a waiter bows to take his breakfast order.",
+  "b5_20_breakfast_talk": "Over a rich breakfast, Polozov chews with a napkin at his neck while Sanin tells him he needs money to marry.",
+  "b5_21_polozov_sleeps": "Polozov dozes in his armchair with a cigar after agreeing that Sanin should come to Wiesbaden to meet his wife, and Sanin takes his hat.",
+  "b6_01_shop_measuring": "In the pastry shop Frau Lenore measures the gap between the windows with a folding rule while Gemma greets Sanin as he enters.",
+  "b6_02_telling": "Sanin stands waving his arms before Frau Lenore and Gemma, seated on a sofa, telling them about Polozov and the sale of his estate.",
+  "b6_03_gemma_room": "In Gemma's bedroom Sanin and Gemma embrace in a last moment alone before he leaves.",
+  "b6_04_running_street": "Sanin runs down the street while old Pantaleone bursts out of the pastry shop door shouting and shaking his raised fist.",
+  "b6_05_loading_carriage": "Outside the Frankfurt hotel waiters load trunks into a coach with four horses as Polozov, in hat and coat, prepares to climb in.",
+  "b6_06_carriage_oranges": "Inside the coach Sanin sits beside Polozov, who peels an orange amid cushions, while the fields flash by the window.",
+  "b6_07_wiesbaden_hotel": "At the palatial Wiesbaden hotel servants hurry out as Polozov steps from the coach like a triumphant conqueror onto the red carpet.",
+  "b6_08_salon_idol": "Polozov sits motionless as an idol in a velvet armchair, wearing a fez, while Sanin watches and a young woman appears in the doorway.",
+  "b6_09_dinner": "Polozov eats slowly at the laid table, sniffing every morsel, while bored Sanin sits opposite and a waiter pours wine.",
+  "b6_10_are_you_marrying": "Maria Nikolaevna leans eagerly on the table to question Sanin, while her heavy husband shuffles out through a door.",
+  "b6_11_tea_sugar": "In the evening Maria Nikolaevna pours tea from a samovar and puts sugar in Sanin's cup with her bare fingers.",
+  "b6_12_leaving_the_room": "Sanin turns at the door to look back at Maria Nikolaevna, who lounges in an armchair with both arms behind her head.",
+  "b6_13_night_letter": "Late at night by lamplight Sanin sits at a table writing a long letter to Gemma.",
+  "b6_14_garden_bench": "In the Kurhaus garden Sanin sits lost in thought on a bench while Maria Nikolaevna taps his shoulder with her parasol handle.",
+  "b6_15_walk_in_park": "Sanin and Maria Nikolaevna stroll side by side along a park alley under her parasol while a gentleman bows from afar.",
+  "b6_16_breakfast": "Maria Nikolaevna and Sanin return to the hotel to find fez-wearing Polozov waiting sourly at the breakfast table.",
+  "b6_17_theatre_bill": "Maria Nikolaevna, holding the playbill, orders a theatre box while a waiter bows and Polozov sips his coffee.",
+  "b7_01_estate_bargain": "In a Wiesbaden drawing room Sanin, papers in hand, describes his estate to Maria Nikolaevna, who sits on the sofa and listens.",
+  "b7_02_two_days_bow": "Maria Nikolaevna laughs and raises a hand while Sanin, flustered, bows to take his leave; a tall mirror reflects the room.",
+  "b7_03_sanin_hotel": "Alone in his hotel room Sanin stands thinking, a hand to his brow, uneasy about Gemma and the strange day.",
+  "b7_04_secretary_dohnhof": "Sanin arrives at Maria's rooms and meets a tall fair embassy secretary and the officer Dönhof, who greets him with a smirk.",
+  "b7_05_pink_sofa": "Maria Nikolaevna in a pink silk dress sits close to Sanin on a sofa and talks to him about Paris.",
+  "b7_06_polozov_news": "Polozov comes in holding a newspaper to tell of Prince Gromoboy's death, while Maria and Sanin look at him.",
+  "b7_07_dinner": "At a candlelit dinner Maria tells stories while Polozov eats attentively and Sanin listens, a pineapple on the table.",
+  "b7_08_carriage_door": "At dusk before the hotel Maria Nikolaevna and Sanin go out to the waiting carriage with its horses.",
+  "b7_09_theatre_hall": "In the shabby Wiesbaden theatre Sanin and Maria sit in a box, with tiers of boxes and a hanging chandelier beyond.",
+  "b7_10_german_play": "From their dim box Maria and Sanin watch a ranting actor with a dagger on the stage during a dull German play.",
+  "b7_11_monsieur_gaston": "Maria, with a fan in hand, tells Sanin of her tutor Monsieur Gaston and the Latin she learned from him.",
+  "b7_12_critic_at_door": "A critic's head pokes through the box door; Maria waves him away with a handkerchief while Sanin looks on.",
+  "b7_13_freedom_hands": "In the dark box Maria lays her hand on Sanin's and speaks earnestly of freedom as the play goes on below.",
+  "b7_14_shawl_dohnhof": "After the play Sanin drapes a shawl over Maria's shoulders while the angry officer Dönhof watches from the side.",
+  "b7_15_night_carriage": "Maria and Sanin ride home in a dark carriage; she laughs and asks him to ride out with her tomorrow.",
+  "b7_16_candelabrum_stairs": "On the lit hotel staircase Maria whispers until tomorrow to Sanin as a servant holds a four-candle candelabrum.",
+  "b7_17_gemma_letter": "In his hotel room by the lamp Sanin reads Gemma's letter, frightened and relieved at once.",
+  "b7_18_sanin_in_bed": "By a candle at night Sanin lies in bed, hurrying to sleep so he will not have to think of Gemma.",
+  "b8_01_riding_habit": "Maria Nikolaevna in a dark-blue riding habit and little hat stands in the doorway with her whip; Sanin buttons his coat.",
+  "b8_02_horses_at_the_porch": "Three horses wait before the hotel porch: a golden chestnut mare, a heavy black horse and the groom's; Maria and Sanin stand ready.",
+  "b8_03_trot_on_the_highway": "Maria and Sanin trot side by side along a sunny highway, wind in their faces, the groom following far behind.",
+  "b8_04_the_groom_at_the_inn": "The English groom stays by a country inn with a mug of beer while Maria and Sanin ride off toward the mountains.",
+  "b8_05_free_birds": "Maria points her whip toward the distant forested mountains; she and Sanin gallop off the highway across the open meadow.",
+  "b8_06_hunting_by_the_splashes": "Maria's horse leaps a ditch across a wet meadow, spray flying, her hat falling and curls loose; Sanin gallops behind.",
+  "b8_07_moss_in_the_gorge": "In a cool forest gorge Maria sits on a mossy mound looking up at Sanin, who holds the horses' reins.",
+  "b8_08_red_cross_and_braids": "Maria braids her long hair on a mossy mound while Sanin watches; a red wooden cross stands behind an oak and a woodcutter works far off.",
+  "b8_09_thunder_in_the_forest": "Under dark clouds and distant thunder Maria leads Sanin on horseback deeper into the forest, past the red cross.",
+  "b8_10_back_to_wiesbaden": "Dusk at the Wiesbaden hotel: Maria and Sanin return, the groom dozing in his saddle, while Polozov waits on the steps with a letter.",
+  "b8_11_at_her_feet": "In his room Sanin, broken, bows his head over Maria's hands as she stands over him and grips his hair.",
+  "b8_12_the_garnet_cross": "Years later, in his night study, grey-haired Sanin holds the garnet cross found among his old papers.",
+  "b8_13_pantaleone_and_emilio": "On a street corner Pantaleone points angrily at the passing carriage, Emilio glares with contempt and Tartaglia barks, as Maria leans from the window.",
+  "b8_14_a_slave_in_paris": "In a Paris salon Maria lounges on a sofa with Dönhof while Sanin stands behind, bowed and servile, holding her shawl.",
+  "b8_15_frankfurt_changed": "Old Sanin in a top hat wanders bewildered down a Frankfurt street of new tall houses, searching for the vanished places of his youth.",
+  "b8_16_donhofs_address": "Grey-haired Major von Dönhof gives old Sanin a slip of paper with the New York address of Gemma's husband.",
+  "b8_17_the_letter_to_gemma": "By lamplight in the White Swan hotel, old Sanin writes his letter to Gemma in New York.",
+  "b8_18_six_weeks_of_waiting": "Old Sanin sits reading in his hotel room among stacks of history books, waiting weeks for an answer.",
+  "b8_19_gemmas_answer": "Sanin, tears on his face, reads Gemma's letter from New York and holds a photograph of her young daughter Marianna.",
+  "b8_20_pearls_and_the_cross": "Back in his Petersburg study Sanin looks at the garnet cross set in a pearl necklace, a globe beside him, ready to go to America."
+ },
+ "focus": {
+  "b1_01_night_study": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_02_desk_drawer": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_03_the_cross": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_04_frankfurt_street": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_05_girl_runs_in": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_06_emil_on_sofa": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_07_pantaleone_bottle": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_08_brushes": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_09_gemma_beauty": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_10_pantaleone_poodle": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_11_emil_wakes": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_12_lenore_doctor": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_13_shop_door": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_14_chocolate": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_15_biscuits": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_16_gemma_reads": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_17_pantaleone_sings": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_18_ten_oclock": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_19_night_corner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_20_swan_bed": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b1_21_kluber_visit": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_01_shave": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_02_street": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_03_breakfast": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_04_estro": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_05_handkerchief": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_06_shop_sale": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_07_whisper": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_08_organ": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_09_hoffmann": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_10_dinner_call": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_11_garden": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_12_bedroom": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_13_carriage_off": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_14_soden_road": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_15_gemma_waits": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_16_skittles": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_17_dinner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_18_toast": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_19_leave": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_20_challenge": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_21_ride_home": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_22_rose": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b2_23_pacing": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_01_richter": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_02_note": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_03_second": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_04_card": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_05_seconds": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_06_walk": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_07_lenore": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_08_tresette": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_09_farewell": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_10_stars": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_11_wind": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_12_rose": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_13_pacing": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_14_wake": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_15_carriage": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_16_emil_road": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_17_wood": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_18_duel": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_19_peace": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_20_emil_joy": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b3_21_veil": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_01_dream": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_02_lenore_weeps": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_03_lenore_pleads": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_04_sanin_alone": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_05_at_the_door": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_06_garden_cherries": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_07_gratitude": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_08_hands": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_09_flight": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_10_mother_daughter": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_11_the_letter": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_12_note_to_emil": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_13_sofa_dream": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_14_reply_at_window": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_15_night_of_stars": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_16_emil_and_tartaglia": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_17_walk_to_hausen": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b4_18_happy_sleep": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_01_garden_wait": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_02_gemma_passes": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_03_bench_silent": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_04_bench_pleading": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_05_hands_to_eyes": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_06_leave_garden": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_07_pantaleone_street": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_08_klueber": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_09_shop_front": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_10_lenore_corner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_11_lenore_softens": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_12_practical_talk": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_13_shop_counter": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_14_dinner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_15_garnet_cross": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_16_trisette": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_17_morning_street": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_18_meeting_polozov": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_19_hotel_breakfast": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_20_breakfast_talk": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b5_21_polozov_sleeps": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_01_shop_measuring": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_02_telling": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_03_gemma_room": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_04_running_street": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_05_loading_carriage": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_06_carriage_oranges": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_07_wiesbaden_hotel": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_08_salon_idol": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_09_dinner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_10_are_you_marrying": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_11_tea_sugar": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_12_leaving_the_room": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_13_night_letter": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_14_garden_bench": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_15_walk_in_park": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_16_breakfast": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b6_17_theatre_bill": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_01_estate_bargain": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_02_two_days_bow": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_03_sanin_hotel": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_04_secretary_dohnhof": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_05_pink_sofa": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_06_polozov_news": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_07_dinner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_08_carriage_door": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_09_theatre_hall": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_10_german_play": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_11_monsieur_gaston": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_12_critic_at_door": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_13_freedom_hands": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_14_shawl_dohnhof": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_15_night_carriage": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_16_candelabrum_stairs": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_17_gemma_letter": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b7_18_sanin_in_bed": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_01_riding_habit": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_02_horses_at_the_porch": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_03_trot_on_the_highway": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_04_the_groom_at_the_inn": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_05_free_birds": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_06_hunting_by_the_splashes": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_07_moss_in_the_gorge": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_08_red_cross_and_braids": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_09_thunder_in_the_forest": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_10_back_to_wiesbaden": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_11_at_her_feet": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_12_the_garnet_cross": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_13_pantaleone_and_emilio": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_14_a_slave_in_paris": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_15_frankfurt_changed": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_16_donhofs_address": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_17_the_letter_to_gemma": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_18_six_weeks_of_waiting": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_19_gemmas_answer": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ],
+  "b8_20_pearls_and_the_cross": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.72,
+    0.55
+   ]
+  ]
+ },
+ "fx": {
+  "b1_01_night_study": "flicker",
+  "b1_02_desk_drawer": "flicker",
+  "b1_03_the_cross": "flicker",
+  "b1_14_chocolate": "flicker",
+  "b1_15_biscuits": "flicker",
+  "b1_16_gemma_reads": "flicker",
+  "b1_17_pantaleone_sings": "flicker",
+  "b1_18_ten_oclock": "flicker",
+  "b1_19_night_corner": "flicker",
+  "b1_20_swan_bed": "flicker",
+  "b2_23_pacing": "flicker",
+  "b3_08_tresette": "flicker",
+  "b3_09_farewell": "flicker",
+  "b3_13_pacing": "flicker",
+  "b4_11_the_letter": "flicker",
+  "b4_14_reply_at_window": "flicker",
+  "b5_16_trisette": "flicker",
+  "b6_11_tea_sugar": "flicker",
+  "b6_12_leaving_the_room": "flicker",
+  "b6_13_night_letter": "flicker",
+  "b7_07_dinner": "flicker",
+  "b7_16_candelabrum_stairs": "flicker",
+  "b7_17_gemma_letter": "flicker",
+  "b7_18_sanin_in_bed": "flicker",
+  "b7_03_sanin_hotel": "flicker",
+  "b8_12_the_garnet_cross": "flicker",
+  "b8_17_the_letter_to_gemma": "flicker",
+  "b8_11_at_her_feet": "flicker"
+ },
+ "glossary": [
+  [
+   "taedium vitae",
+   "weariness of life, disgust with living (Latin)"
+  ],
+  [
+   "bei-wagen",
+   "the extra coach attached to the diligence"
+  ],
+  [
+   "Tartaglia — canaglia",
+   "Tartaglia, you rascal (Italian, rhyming insult)"
+  ],
+  [
+   "Spazzette",
+   "brushes (Italian)"
+  ],
+  [
+   "Benone",
+   "very good, excellent (Italian)"
+  ],
+  [
+   "Signora",
+   "madam (Italian)"
+  ],
+  [
+   "mein Herr",
+   "my gentleman, sir (German)"
+  ],
+  [
+   "Un grand'uomo",
+   "a great man (Italian)"
+  ],
+  [
+   "Ferroflucto spiccebubio",
+   "Pantaleone's mangled German-Italian curse (roughly \"accursed rogue\")"
+  ],
+  [
+   "lingua toscana in bocca romana",
+   "the Tuscan tongue in a Roman mouth (Italian proverb)"
+  ],
+  [
+   "Bellezze delle arti",
+   "Beauties of the Arts (title of a book, Italian)"
+  ],
+  [
+   "sur une rue pavee une jeune fille allait a l’eau",
+   "on a paved street a young girl went to fetch water (French)"
+  ],
+  [
+   "O, vieni",
+   "O, come (Italian)"
+  ],
+  [
+   "siam noi",
+   "it is we, we are (Italian)"
+  ],
+  [
+   "duettino",
+   "a short duet (Italian)"
+  ],
+  [
+   "stornello",
+   "a short Italian folk song (Italian)"
+  ],
+  [
+   "Demetrio e Polibio",
+   "Demetrius and Polybius, an early opera by Rossini"
+  ],
+  [
+   "il principe Tarbusski",
+   "Prince Tarbusski (Italian)"
+  ],
+  [
+   "il paese del Dante",
+   "the land of Dante (Italian)"
+  ],
+  [
+   "il gran Garsia",
+   "the great Garcia (Italian; the tenor Manuel Garcia)"
+  ],
+  [
+   "tenoracci",
+   "wretched tenors (Italian, contemptuous)"
+  ],
+  [
+   "voce di petto",
+   "chest voice (Italian)"
+  ],
+  [
+   "si",
+   "yes (Italian)"
+  ],
+  [
+   "signori miei",
+   "my gentlemen (Italian)"
+  ],
+  [
+   "Vesuvio",
+   "Vesuvius (Italian)"
+  ],
+  [
+   "L’i… ra da ver… so il fato Io piu no… no… non temero",
+   "Rossini’s Otello: “I shall no longer fear the wrath of fate” (Italian)"
+  ],
+  [
+   "Temer piu non dovro",
+   "I shall fear no longer (Italian)"
+  ],
+  [
+   "Morro, ma vendicato",
+   "I shall die, but avenged (Italian)"
+  ],
+  [
+   "Matrimonio segreto",
+   "The Secret Marriage, opera by Cimarosa"
+  ],
+  [
+   "Pria che spinti",
+   "\"Before they are driven\", opening of an aria in Cimarosa's Il matrimonio segreto (Italian)"
+  ],
+  [
+   "I cavalli di galoppo",
+   "the horses at a gallop (Italian)"
+  ],
+  [
+   "Senza posa caccera",
+   "will drive without rest (Italian)"
+  ],
+  [
+   "cam'e stupendo",
+   "how stupendous it is (Italian, as written)"
+  ],
+  [
+   "Cet age est sans pitie",
+   "this age knows no pity (French; La Fontaine)"
+  ],
+  [
+   "paese del Dante, dove il si suona",
+   "the land of Dante, where the \"si\" resounds (Italian: Italy)"
+  ],
+  [
+   "Lasciate ogni speranza",
+   "abandon all hope (Italian; Dante, Inferno)"
+  ],
+  [
+   "jeunes premieres",
+   "young leading ladies (French theatrical term)"
+  ],
+  [
+   "quel ferroflucto Tedesco",
+   "that accursed German (Italian-German jumble)"
+  ],
+  [
+   "una carricatura",
+   "a caricature (Italian)"
+  ],
+  [
+   "Merz, kerz, smerz",
+   "nonsense syllables mocking German speech"
+  ],
+  [
+   "commis",
+   "shop assistant, salesman (French)"
+  ],
+  [
+   "Dannecker's Ariadne",
+   "Johann Heinrich Dannecker's marble Ariadne on a panther, in Frankfurt"
+  ],
+  [
+   "Allori's Judith",
+   "Cristofano Allori's painting Judith with the Head of Holofernes, Palazzo Pitti"
+  ],
+  [
+   "Benediktov",
+   "Vladimir Benediktov, fashionable Russian poet of the 1830s"
+  ],
+  [
+   "Maltz",
+   "a Frankfurt dialect comedy writer of the 1830s"
+  ],
+  [
+   "The Sarafan; Down the Paved Street",
+   "Russian folk songs"
+  ],
+  [
+   "I remember a wondrous moment",
+   "Pushkin's poem, set to music by Glinka"
+  ],
+  [
+   "Rinaldo Rinaldini",
+   "hero of a German robber novel by Vulpius"
+  ],
+  [
+   "Zeil",
+   "main shopping street of Frankfurt"
+  ],
+  [
+   "Soden",
+   "a spa town in the Taunus near Frankfurt"
+  ],
+  [
+   "Narren, oder Russen-Preise",
+   "fools' prices, or Russian prices (German)"
+  ],
+  [
+   "d’un certo estro d’ispirazione",
+   "of a certain fire of inspiration (Italian)"
+  ],
+  [
+   "estro",
+   "fire, creative impulse (Italian)"
+  ],
+  [
+   "avec le mosieur russe",
+   "with the Russian gentleman (French, misspelt by Frau Lenore)"
+  ],
+  [
+   "comme des pettites souris",
+   "like little mice (French, misspelt by Frau Lenore)"
+  ],
+  [
+   "Der Freischütz",
+   "Weber's opera of 1821 (The Freeshooter)"
+  ],
+  [
+   "Durch die Felder, durch die Auen",
+   "Through the fields, through the meadows (Max's aria in Der Freischütz)"
+  ],
+  [
+   "tresette",
+   "an Italian card game"
+  ],
+  [
+   "Fuori, traditore!",
+   "Out, traitor! (Italian)"
+  ],
+  [
+   "Fornarina",
+   "Raphael's model and mistress, painted by him"
+  ],
+  [
+   "Wirtschaften",
+   "inns, taverns with gardens (German)"
+  ],
+  [
+   "empressement",
+   "eagerness, attentiveness (French)"
+  ],
+  [
+   "Knallerbsen oder Du sollst und wirst lachen!",
+   "Detonating Peas, or You Shall and Will Laugh! (German joke-book title)"
+  ],
+  [
+   "im Gartensalon",
+   "in the garden pavilion (German)"
+  ],
+  [
+   "Mehlspeise",
+   "a flour-based sweet pudding (German)"
+  ],
+  [
+   "was wir lieben",
+   "what we love (German)"
+  ],
+  [
+   "Unerhört! Unerhörte Frechheit",
+   "Unheard of! Unheard-of insolence (German)"
+  ],
+  [
+   "mein Fräulein",
+   "my young lady (German address)"
+  ],
+  [
+   "das bürgerliche Element in der Societät",
+   "the middle-class element in society (German)"
+  ],
+  [
+   "Donhof, sei still!",
+   "Dönhof, be quiet! (German)"
+  ],
+  [
+   "partie de plaisir",
+   "pleasure party, outing (French)"
+  ],
+  [
+   "kreuzer",
+   "small south-German coin (the Russian says kreuzers)"
+  ],
+  [
+   "orgeat",
+   "almond-flavoured barley drink"
+  ],
+  [
+   "Uhland's romance",
+   "Ludwig Uhland's ballad of the boat (Der Wirtin Töchterlein / Auf der Überfahrt), cited for the shared boat of fate"
+  ],
+  [
+   "Bernadotte",
+   "Napoleon's marshal who became King of Sweden (accused of treason by Napoleon in the dog's game)"
+  ],
+  [
+   "Flensburg oysters",
+   "Flensburg oysters, a Petersburg delicacy of the time, proverbially fresh"
+  ],
+  [
+   "landau",
+   "a four-wheeled carriage with a folding top"
+  ],
+  [
+   "der Herr Seconde Lieutenant",
+   "Mr Second Lieutenant (the Russian's German, slightly garbled)"
+  ],
+  [
+   "des exghizes lecheres",
+   "des excuses légères: slight apologies (Richter's mangled French)"
+  ],
+  [
+   "des exghizes lecherez",
+   "des excuses légères: slight apologies (Richter's mangled French)"
+  ],
+  [
+   "des goups de bisdolet a l’amiaple",
+   "des coups de pistolet à l'amiable: friendly pistol shots (Richter's mangled French)"
+  ],
+  [
+   "goups a l’amiaple",
+   "coups à l'amiable: friendly shots (Richter's mangled French)"
+  ],
+  [
+   "Che!",
+   "Italian: Bah! / What! (contemptuous exclamation)"
+  ],
+  [
+   "un galant uomo",
+   "Italian: a gentleman, an honourable man"
+  ],
+  [
+   "Nobil giovannoto! Gran cuore!",
+   "Italian: Noble youth! Great heart!"
+  ],
+  [
+   "a un vecchiotto",
+   "Italian: to a feeble old man"
+  ],
+  [
+   "la vostra valorosa destra",
+   "Italian: your valiant right hand"
+  ],
+  [
+   "ferroflucto",
+   "Pantaleone's Italianised German/Italian curse (cf. verflucht): damned, cursed"
+  ],
+  [
+   "Klüberio",
+   "Pantaleone's Italianised form of Klüber"
+  ],
+  [
+   "cantante di camera",
+   "Italian: chamber (court) singer"
+  ],
+  [
+   "oeil de chat",
+   "French: cat's eye (a semi-precious stone)"
+  ],
+  [
+   "spicebubbio",
+   "Pantaleone's Italian-flavoured curse (cf. Spitzbube): rascal, rogue"
+  ],
+  [
+   "basta",
+   "Italian: enough, that is all"
+  ],
+  [
+   "principe Tarbusky",
+   "Pantaleone's Italianised title for an acquaintance, Prince Tarbusky (a Russian prince at Padua)"
+  ],
+  [
+   "Monsieur Richter, souslieutenant!",
+   "French: Monsieur Richter, second lieutenant!"
+  ],
+  [
+   "Monsieur Zippatola, artiste!",
+   "French: Monsieur Zippatola, artist! (Sanin's introduction)"
+  ],
+  [
+   "oune zeune damigella innoucenta, qu’a ella sola dans soun peti doa vale piu que toutt le zouffissie del mondo",
+   "Pantaleone's mangled French-Italian: a young innocent maiden who alone in her little finger is worth more than all the officers in the world"
+  ],
+  [
+   "E ouna onta, ouna onta",
+   "Italian-French jumble: It is a shame, a shame"
+  ],
+  [
+   "Bravo, Russo! Bravo, giovanotto!",
+   "Italian: Well done, Russian! Well done, young man!"
+  ],
+  [
+   "segredezza",
+   "Italian: secrecy"
+  ],
+  [
+   "Le vin est — il faut le boire",
+   "French proverb (le vin est tiré, il faut le boire): the wine is drawn, one must drink it; i.e. having begun, one must see it through"
+  ],
+  [
+   "santissima Madonna",
+   "Italian: most holy Madonna"
+  ],
+  [
+   "frenetico",
+   "Italian: frantic, raving"
+  ],
+  [
+   "tutti",
+   "Italian musical term: all (the whole orchestra playing together)"
+  ],
+  [
+   "Diavolo",
+   "Italian: the devil"
+  ],
+  [
+   "il antico valor",
+   "Italian: the ancient valour"
+  ],
+  [
+   "Non e ancora spento",
+   "Italian: It is not yet extinguished"
+  ],
+  [
+   "Garcia",
+   "the famous tenor Manuel García (1775-1832), a celebrated Rossini singer"
+  ],
+  [
+   "unparteiischer Zeuge",
+   "German: impartial witness"
+  ],
+  [
+   "A la-la-la… Che bestialita! Deux zeun’ommes comme ca que si battono — perche? Che diavolo? A ndate a casa!",
+   "Pantaleone's French-Italian jumble: Oh la la… What bestiality! Two young men like that fighting each other, why? What the devil? Go home!"
+  ],
+  [
+   "Una… due… e tre!",
+   "Italian: One… two… and three!"
+  ],
+  [
+   "Bravi! bravi!",
+   "Italian: Bravo! (plural, to several persons)"
+  ],
+  [
+   "Fuori",
+   "Italian: Out! (a cry of approval at the theatre, \"encore\")"
+  ],
+  [
+   "fora",
+   "Russian transliteration of Italian fuori (see above)"
+  ],
+  [
+   "Don Juan",
+   "Mozart's opera; the statue of the Commandant comes to life and drags the hero to hell"
+  ],
+  [
+   "Onegin",
+   "Pushkin's Eugene Onegin; the duel of Lensky and Onegin, and Lensky's parting from Olga before it"
+  ],
+  [
+   "Monsieur Dimitri",
+   "French: Mr Dmitri (Gemma's form of address)"
+  ],
+  [
+   "Herr",
+   "German: Mr"
+  ],
+  [
+   "Frau",
+   "German: Mrs"
+  ],
+  [
+   "Fräulein",
+   "German: Miss"
+  ],
+  [
+   "Tshibadola",
+   "Pantaleone's name Cippatola as mangled by the German lieutenant"
+  ],
+  [
+   "Hanau",
+   "town near Frankfurt where the duel takes place"
+  ],
+  [
+   "Herr Dimitri",
+   "Mr Dmitri (German form of address)"
+  ],
+  [
+   "shcandal",
+   "scandal, in Frau Lenore's Italian-German pronunciation"
+  ],
+  [
+   "maidens' skin",
+   "translation of девичья кожа, a Frankfurt confection (Mädchenhaut), here sold in the Roselli shop"
+  ],
+  [
+   "Hausen",
+   "a village near Frankfurt am Main, below the Taunus hills"
+  ],
+  [
+   "the statue of the Commander",
+   "the stone Commander who comes to the feast in Don Giovanni; Pantaleone had compared Sanin to him"
+  ],
+  [
+   "Dimitri",
+   "Dmitri, in Gemma's Italian-German form of the name"
+  ],
+  [
+   "Das alte Ende vom Liede!",
+   "German proverbial phrase: the same old end of the song, i.e. the usual outcome"
+  ],
+  [
+   "Barbari!",
+   "Italian: Barbarians! (Pantaleone's comment on selling serfs)"
+  ],
+  [
+   "mamma",
+   "Italian: mother"
+  ],
+  [
+   "beckesh",
+   "a long, fitted, fur-trimmed coat of Hungarian cut, fashionable among Russian dandies"
+  ],
+  [
+   "paper roubles",
+   "Russian ассигнации, assignats: paper money, worth much less than silver roubles"
+  ],
+  [
+   "gulden",
+   "German silver or gold florin, the currency of Frankfurt"
+  ],
+  [
+   "tax-farmer",
+   "откупщик: a contractor who bought from the state the right to collect (usually the spirits) revenue, often growing very rich"
+  ],
+  [
+   "Astrakhan lambskins",
+   "мерлушки: fine, curly lambskin fur from the Astrakhan region"
+  ],
+  [
+   "morocco cap",
+   "сафьянная шапочка: a small cap of soft dyed goatskin leather"
+  ],
+  [
+   "toupee",
+   "тупей: the tuft or false hair-piece Pantaleone wears over his forehead"
+  ],
+  [
+   "orange-flower water",
+   "флёрдоранж: a soothing drink of water flavoured with orange blossom"
+  ],
+  [
+   "mignonette",
+   "резеда: a fragrant garden plant"
+  ],
+  [
+   "Almaviva in The Barber of Seville",
+   "the ardent young nobleman of Rossini's opera, whose intentions are honourable"
+  ],
+  [
+   "the Archbishop of Cologne",
+   "Clemens August von Droste-Vischering, imprisoned by Prussia in 1837 over the question of mixed marriages"
+  ],
+  [
+   "lancers",
+   "уланы: light cavalry regiment"
+  ],
+  [
+   "Gemma means a precious stone",
+   "Italian gemma: gem, jewel (the narrator's own explanatory remark)"
+  ],
+  [
+   "Durchlaucht",
+   "German: Serene Highness, the title of a prince (Polozov mockingly styled \"Prince von Polozoff\")."
+  ],
+  [
+   "colifichets",
+   "French: trinkets, little ornaments (Polozov's Russianised \"колифишэ\" for women's fripperies)."
+  ],
+  [
+   "Robert le Diable",
+   "Meyerbeer's opera (1831), a potpourri from which the Kurhaus orchestra plays."
+  ],
+  [
+   "Le terrible don de la familiarité",
+   "French: \"the terrible gift of familiarity\", a phrase attributed to Cardinal de Retz (17th-century French churchman and memoirist)."
+  ],
+  [
+   "Comte, vous savez, il ne faut pas venir me voir ni aujourd’hui, ni demain",
+   "French: Count, you know, you must not come to see me either today or tomorrow."
+  ],
+  [
+   "Fremden-Loge",
+   "German: the box for strangers/visitors in the theatre."
+  ],
+  [
+   "seine Excellenz",
+   "German: His Excellency."
+  ],
+  [
+   "baignoire",
+   "French: a ground-floor theatre box (Russian \"бенуар\")."
+  ],
+  [
+   "Kurhaus",
+   "German: the spa's assembly building with its gardens and music."
+  ],
+  [
+   "durak",
+   "Russian card game, \"the fool\" (дурачки); the loser is left the \"durak\"."
+  ],
+  [
+   "desyatin",
+   "Russian land measure, about 2.7 acres."
+  ],
+  [
+   "Kiev jar",
+   "A jar of Kiev-style preserves (the valet brings Russian jam)."
+  ],
+  [
+   "Mikhail Pavlovich",
+   "Grand Duke Mikhail Pavlovich (1798-1849), brother of Nicholas I, a martinet of the Guards."
+  ],
+  [
+   "Lasunsky",
+   "Countess Lasunsky, a Russian grande dame taking the waters at Wiesbaden."
+  ],
+  [
+   "sanctuary of beauty",
+   "Pushkin's \"святыня красоты\" (\"Ты богоматерь, нет сомненья\")."
+  ],
+  [
+   "with feeling, with sense, with deliberation",
+   "Quotation from Griboedov's \"Woe from Wit\" (\"с чувством, с толком, с расстановкой\")."
+  ],
+  [
+   "orlrite",
+   "Rendering of Maria Nikolaevna's deliberately vulgar pronunciation \"хершоо\" of \"хорошо\" (well/all right)."
+  ],
+  [
+   "portière",
+   "French: door curtain."
+  ],
+  [
+   "Dumpling",
+   "Maria Nikolaevna's pet name for her husband (\"пышка\": a fat bun or doughnut)."
+  ],
+  [
+   "basta cosi",
+   "enough of that (Italian)"
+  ],
+  [
+   "a demain les affaires!",
+   "business tomorrow! (French)"
+  ],
+  [
+   "de pied ferme",
+   "with a firm foot, resolutely (French)"
+  ],
+  [
+   "Sans rancune, n'est-ce pas?",
+   "No hard feelings, is it not so? (French)"
+  ],
+  [
+   "ferronnière",
+   "a jewelled band or chain worn across the forehead (French)"
+  ],
+  [
+   "principessa di Monaco",
+   "Princess of Monaco (Italian; a gaudy local personage)"
+  ],
+  [
+   "lorette",
+   "a kept woman of the Parisian demi-monde (French)"
+  ],
+  [
+   "glacé",
+   "glossy, shot silk (French)"
+  ],
+  [
+   "à la Fontanges",
+   "in the high, tiered, ribboned style named after Mme de Fontanges (French)"
+  ],
+  [
+   "à brûle-pourpoint",
+   "point-blank (French)"
+  ],
+  [
+   "Ich bin nicht zu Hause, Herr P…",
+   "I am not at home, Herr P… (German)"
+  ],
+  [
+   "Sehr gut!",
+   "Very good! (German)"
+  ],
+  [
+   "Cela ne tire pas à conséquence!",
+   "That has no consequences! It does not matter! (French)"
+  ],
+  [
+   "Et puis… cela ne tire pas à conséquence!",
+   "And then… it has no consequences! (French)"
+  ],
+  [
+   "jeune première",
+   "the young leading lady (French)"
+  ],
+  [
+   "Northern Bee (Северная пчела)",
+   "Petersburg newspaper of the period"
+  ],
+  [
+   "Prince Gromoboy, Prince Kovrizhkin",
+   "fictitious Russian grandees (names comic: Thunderer, Gingerbread)"
+  ],
+  [
+   "Natalya Kirillovna Naryshkina",
+   "mother of Peter the Great, of humble upbringing"
+  ],
+  [
+   "Donskoy Monastery",
+   "monastery in Moscow"
+  ],
+  [
+   "Devrient",
+   "German actor-manager, director of the Karlsruhe court theatre"
+  ],
+  [
+   "Liszt",
+   "the composer-pianist, adored by crowds"
+  ],
+  [
+   "The Marriage of Figaro",
+   "Mozart's opera"
+  ],
+  [
+   "Dido and Aeneas",
+   "the episode in Virgil's Aeneid where they shelter in a cave in the forest"
+  ],
+  [
+   "In die Berge, wo die Freiheit thron!",
+   "Into the mountains, where Freedom is enthroned! (German; a line sung by Maria Nikolaevna, from a patriotic song after Schiller's Tell)"
+  ],
+  [
+   "Bis!",
+   "Again! (encore; Latin, shouted by Maria Nikolaevna after the thunder)"
+  ],
+  [
+   "Maledizione",
+   "A curse! / Damnation! (Italian; Pantaleone)"
+  ],
+  [
+   "Codardo!",
+   "Coward! (Italian; Pantaleone)"
+  ],
+  [
+   "Infame traditore!",
+   "Infamous traitor! (Italian; Pantaleone)"
+  ],
+  [
+   "pour un sauteen-barque en velours noir, tout a fait chic",
+   "for a black velvet jacket (saute-en-barque), quite the height of fashion (French; the tailor's bill)"
+  ],
+  [
+   "Major a. D.",
+   "Major retired (German \"Major ausser Dienst\")"
+  ],
+  [
+   "M-r J. Slocum, New-York, Broadway, No. 501",
+   "Mr J. Slocum, New York, Broadway, No. 501 (the address as written)"
+  ],
+  [
+   "Bürger's \"Lenore\"",
+   "Gottfried August Bürger's ballad (1773) of the dead lover who carries off his bride on a ghostly night ride"
+  ],
+  [
+   "King of Hungary at his coronation",
+   "the king rides up the coronation hill and brandishes his sword to the four quarters of the world"
+  ],
+  [
+   "hunt by the splashes (охотиться по брызгам)",
+   "Russian hunters' term for hunting with hounds in early spring over wet ground and puddles"
+  ],
+  [
+   "prisukha (присуха)",
+   "a love-spell or love-charm, a theme of Russian folk songs"
+  ],
+  [
+   "Aeneas / the \"Aeneid\"",
+   "Virgil's epic; Aeneas and Dido take shelter in a cave from a storm in the forest and become lovers"
+  ],
+  [
+   "Madame Patti",
+   "Adelina Patti, the famous soprano"
+  ],
+  [
+   "the Thousand",
+   "Garibaldi's volunteers who sailed to Sicily in 1860"
+  ],
+  [
+   "Durchlaucht-free note: Duke of Modena",
+   "the Italian duchy; Pantaleone had been court singer there"
+  ],
+  [
+   "dormeuse",
+   "a travelling carriage in which one can sleep (Russian \"dormez\")"
+  ]
+ ],
+ "thumb_art": "b5_03_bench_silent",
+ "thumb_position": "50% 50%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#243a4a",
+  "#6a8a98"
+ ],
+ "summary": "A middle-aged man finds a garnet cross in an old drawer and remembers the summer he was twenty-two: a Frankfurt confectioner’s, a girl of unforgettable beauty, a duel, a promise, and the woman who made him break it. Turgenev’s bittersweet masterpiece of first love.",
+ "site_description": "A man of fifty-two, wretched with the emptiness of life, finds in an old drawer a small garnet cross, and a summer of thirty years ago comes back to him. In 1840 the young Dmitri Sanin, on his way home from Italy, wanders into an Italian confectioner’s in Frankfurt, where a girl in tears is crying for help for her fainting brother. It is the beginning of the most radiant weeks of his life: the proud and beautiful Gemma, her anxious mother, the pompous old singer Pantaleone, the engaged but unloved Herr Klüber, a duel with an insolent officer. Then, to raise money for the wedding, Sanin goes to Wiesbaden and meets Maria Nikolaevna Polozova, who has made up her mind to take whatever she wants. Turgenev’s late novel is the gentlest and most heartbreaking of his stories of love: the spring torrents of youth that carry everything before them and are gone.",
+ "tags": [
+  "Turgenev",
+  "Ivan Turgenev",
+  "Spring Torrents",
+  "First Love",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Turgenev #SpringTorrents #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Confectioner’s in Frankfurt",
+   "from_part": "0",
+   "to_part": "X",
+   "thumb_art": "b1_09_gemma_beauty",
+   "blurb": "A man of fifty-two, sleepless in his study, finds an old garnet cross and remembers a summer of 1840: a faint in a Frankfurt confectioner’s, a beautiful Italian girl, her mother, her brother and an old singer.",
+   "title_ru": "Кондитерская во Франкфурте",
+   "blurb_ru": "Пятидесятидвухлетний человек не спит в своём кабинете, находит старый гранатовый крестик и вспоминает лето 1840 года: обморок во франкфуртской кондитерской, красавицу-итальянку, её мать, брата и старого певца."
+  },
+  {
+   "title": "Soden and the Insult",
+   "from_part": "XI",
+   "to_part": "XX",
+   "thumb_art": "b2_17_dinner",
+   "blurb": "A quiet afternoon with the Rosellis, an excursion to Soden, a German dinner, and an officer’s insult that Sanin will not let pass: he leaves the officer his card, finds in old Pantaleone an unlikely second, and on the eve of the duel Gemma throws him a rose from her window in a sudden warm gale.",
+   "title_ru": "Соден и оскорбление",
+   "blurb_ru": "Тихий день у Розелли, поездка в Соден, немецкий обед и оскорбление офицера, которое Санин не оставляет без ответа: он бросает офицеру свою карточку, находит в старом Панталеоне неожиданного секунданта, а накануне дуэли Джемма бросает ему из окна розу в порыве тёплого вихря."
+  },
+  {
+   "title": "The Duel and the Declaration",
+   "from_part": "XXI",
+   "to_part": "XXVI",
+   "thumb_art": "b3_18_duel",
+   "blurb": "The night before the duel, the little wood near Hanau and its comic end; then the visit to Madame Roselli’s house, the declaration that cannot be taken back, and Emil with his poodle.",
+   "title_ru": "Поединок и объяснение",
+   "blurb_ru": "Ночь перед дуэлью, лесок близ Ганау и смешной её конец; затем визит в дом г-жи Розелли, признание, которое нельзя взять назад, и Эмиль со своим пуделем."
+  },
+  {
+   "title": "The Promise",
+   "from_part": "XXVII",
+   "to_part": "XXXII",
+   "thumb_art": "b5_04_bench_pleading",
+   "blurb": "A walk in the public garden, Gemma’s story, Frau Lenore’s despair and her quiet resignation; Sanin decides to marry and to sell his estate, and sets out for Wiesbaden.",
+   "title_ru": "Обещание",
+   "blurb_ru": "Прогулка в общественном саду, рассказ Джеммы, отчаяние фрау Леноре и её тихая резиньяция; Санин решает жениться и продать имение и отправляется в Висбаден."
+  },
+  {
+   "title": "Wiesbaden",
+   "from_part": "XXXIII",
+   "to_part": "XXXVIII",
+   "thumb_art": "b6_07_wiesbaden_hotel",
+   "blurb": "The journey, an old schoolfellow’s wife who receives a stranger with her plaits hanging loose, a business talk that is not about business, a letter to Gemma and a wager.",
+   "title_ru": "Висбаден",
+   "blurb_ru": "Дорога, жена старого школьного товарища, принимающая гостя с неподобранными косами, деловой разговор, который не о делах, письмо к Джемме и пари."
+  },
+  {
+   "title": "The Spell and the Return",
+   "from_part": "XXXIX",
+   "to_part": "XLIV",
+   "thumb_art": "b8_09_thunder_in_the_forest",
+   "blurb": "The theatre box, the ride into the mountains, a thunderstorm; then thirty years later the old man in his study, a garnet cross and a letter from New York.",
+   "title_ru": "Колдовство и возвращение",
+   "blurb_ru": "Театральная ложа, поездка верхом в горы, гроза; а затем, тридцать лет спустя, старик в своём кабинете, гранатовый крестик и письмо из Нью-Йорка."
+  }
+ ],
+ "ru": {
+  "title": "Вешние воды",
+  "author": "Иван Тургенев",
+  "names": {
+   "0": "Бессонная ночь",
+   "I": "Итальянская кондитерская",
+   "II": "Обморок",
+   "III": "Эмиль приходит в себя",
+   "IV": "Приём у фрау Леноре",
+   "V": "Вечер у Розелли",
+   "VI": "Панталеоне и Гарсиа",
+   "VII": "Комедия Мальца",
+   "VIII": "Двое посетителей",
+   "IX": "Признание Эмиля",
+   "X": "Завтрак у Розелли",
+   "XI": "Тихий послеполуденный час",
+   "XII": "Джемма о книгах",
+   "XIII": "Обед и кофе в саду",
+   "XIV": "О самом Санине",
+   "XV": "Соден",
+   "XVI": "Немецкий обед",
+   "XVII": "Вызов",
+   "XVIII": "Условия поединка",
+   "XIX": "Вечер накануне",
+   "XX": "Звёздная ночь",
+   "XXI": "Утро поединка",
+   "XXII": "Поединок",
+   "XXIII": "После поединка",
+   "XXIV": "У г-жи Розелли",
+   "XXV": "Санин влюблён",
+   "XXVI": "Эмиль и Тарталья",
+   "XXVII": "В общественном саду",
+   "XXVIII": "Рассказ Джеммы",
+   "XXIX": "Отчаяние фрау Леноре",
+   "XXX": "Тихая резиньяция",
+   "XXXI": "Продажа имения",
+   "XXXII": "Отъезд",
+   "XXXIII": "Дорога в Висбаден",
+   "XXXIV": "Марья Николаевна Полозова",
+   "XXXV": "Деловой разговор",
+   "XXXVI": "Письмо и прогулка",
+   "XXXVII": "«Изложение дела»",
+   "XXXVIII": "Пари",
+   "XXXIX": "В театре",
+   "XL": "Cela ne tire pas à conséquence",
+   "XLI": "Верхом",
+   "XLII": "В горах",
+   "XLIII": "Гранатовый крестик",
+   "XLIV": "Письмо из Нью-Йорка"
+  },
+  "note": "Роман 1872 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (текст романа 1872 года в современной орфографии), сверенный слово в слово с az.lib.ru; абзацы и деление на главы Викитеки сохранены (безымянное начало, затем главы I–XLIV; здесь начало обозначено 0), эпиграф помещён в начале, заключительная строка с датой опущена. Ошибки распознавания викитечного текста (латинские буквы среди кириллических в иностранных фразах, несколько лишних знаков) исправлены по второй копии и по смыслу; каждая правка восстанавливает слово, ни одно не удалено. Английский перевод сделан для этого издания, абзац за абзацем; французские, немецкие и итальянские фразы оставлены как в оригинале и объяснены в примечаниях.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Пятидесятидвухлетний человек, измученный пустотой жизни, находит в старом ящике маленький гранатовый крестик, и перед ним встаёт лето тридцатилетней давности. В 1840 году молодой Дмитрий Санин, возвращаясь из Италии, заходит во Франкфурте в итальянскую кондитерскую, где девушка в слезах зовёт на помощь: её брат без чувств. Так начинаются самые светлые недели его жизни: гордая красавица Джемма, её встревоженная мать, напыщенный старик певец Панталеоне, нелюбимый жених герр Клюбер, дуэль с наглым офицером. Потом, чтобы собрать деньги на свадьбу, Санин едет в Висбаден и встречает Марью Николаевну Полозову, которая привыкла брать всё, что захочет. Поздний роман Тургенева — самая нежная и самая горькая из его историй о любви: вешние воды юности, которые несут всё перед собой и уходят.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Тургенев #Вешниеводы #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Тургенев",
+   "Иван Тургенев",
+   "Вешние воды",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "роман",
+   "первая любовь",
+   "слушать книгу"
+  ]
+ }
+}

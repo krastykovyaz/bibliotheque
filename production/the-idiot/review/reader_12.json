@@ -1,0 +1,890 @@
+{
+ "splits": [
+  {
+   "chapter": "3.X",
+   "sentence": 29,
+   "cut_before": "“Do not consider my words"
+  },
+  {
+   "chapter": "4.II",
+   "sentence": 18,
+   "cut_before": "The general now entered"
+  },
+  {
+   "chapter": "4.II",
+   "sentence": 241,
+   "cut_before": "“My curse be upon"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "3.IX",
+   "ru_from": 42,
+   "ru_to": 43,
+   "spans": [
+    [
+     "118",
+     "119",
+     "120",
+     "121",
+     "122",
+     "123"
+    ],
+    [
+     "124",
+     "125",
+     "126",
+     "127",
+     "128"
+    ]
+   ],
+   "why": "Lebedeff's entrance belongs to the end of RU 42 ('here is Lukian Timofeich... go away')"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_from": 46,
+   "ru_to": 50,
+   "spans": [
+    [],
+    [],
+    [
+     "133",
+     "134"
+    ],
+    [
+     "135",
+     "136"
+    ],
+    [
+     "137",
+     "138"
+    ]
+   ],
+   "why": "Martin omits the 'contrecarrer' exchange (RU 46-47); the rest shifts up"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_from": 65,
+   "ru_to": 66,
+   "spans": [
+    [],
+    [
+     "174"
+    ]
+   ],
+   "why": "[174] translates the prince's question in RU 66; RU 65 has no English"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_from": 87,
+   "ru_to": 89,
+   "spans": [
+    [
+     "206",
+     "207",
+     "208"
+    ],
+    [],
+    [
+     "209"
+    ]
+   ],
+   "why": "Lebedeff's answer about four sleepers is RU 87; RU 88 omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_from": 107,
+   "ru_to": 108,
+   "spans": [
+    [
+     "254",
+     "255",
+     "256",
+     "257",
+     "258"
+    ],
+    [
+     "259",
+     "260",
+     "261",
+     "262",
+     "263"
+    ]
+   ],
+   "why": "[259]-[260] translate 'And is that all your evidence? Not enough' at the start of RU 108"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_from": 112,
+   "ru_to": 114,
+   "spans": [
+    [
+     "267",
+     "268",
+     "269",
+     "270"
+    ],
+    [
+     "271"
+    ],
+    [
+     "272",
+     "273"
+    ]
+   ],
+   "why": "[267]-[270] answer RU 112; [271] is the prince's RU 113; [272]-[273] RU 114"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_from": 135,
+   "ru_to": 136,
+   "spans": [
+    [
+     "352",
+     "353"
+    ],
+    [
+     "354",
+     "355",
+     "356"
+    ]
+   ],
+   "why": "[354] (hands clasped) is the opening of RU 136"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_from": 138,
+   "ru_to": 139,
+   "spans": [
+    [
+     "362"
+    ],
+    [
+     "363",
+     "364",
+     "365",
+     "366",
+     "367",
+     "368"
+    ]
+   ],
+   "why": "[362] translates RU 138 (one sentence)"
+  },
+  {
+   "chapter": "3.X",
+   "ru_from": 0,
+   "ru_to": 1,
+   "spans": [
+    [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    [
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   ],
+   "why": "[3]-[4] translate the end of RU 0"
+  },
+  {
+   "chapter": "3.X",
+   "ru_from": 4,
+   "ru_to": 5,
+   "spans": [
+    [
+     "29"
+    ],
+    [
+     "29b",
+     "30",
+     "31",
+     "32",
+     "33",
+     "34",
+     "35",
+     "36",
+     "37",
+     "38",
+     "39"
+    ]
+   ],
+   "why": "[29] merges the lead-in 'Farther on, she wrote' (RU 4) with the first words of RU 5"
+  },
+  {
+   "chapter": "3.X",
+   "ru_from": 7,
+   "ru_to": 8,
+   "spans": [
+    [
+     "47",
+     "48",
+     "49",
+     "50",
+     "51",
+     "52",
+     "53",
+     "54",
+     "55",
+     "56",
+     "57",
+     "58",
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    [
+     "63",
+     "64",
+     "65",
+     "66",
+     "67",
+     "68",
+     "69",
+     "70",
+     "71",
+     "72",
+     "73",
+     "74",
+     "75",
+     "76"
+    ]
+   ],
+   "why": "[63] 'Yesterday... thought out a picture' opens RU 8"
+  },
+  {
+   "chapter": "3.X",
+   "ru_from": 10,
+   "ru_to": 11,
+   "spans": [
+    [
+     "78",
+     "79",
+     "80"
+    ],
+    [
+     "81",
+     "82",
+     "83",
+     "84",
+     "85",
+     "86",
+     "87",
+     "88",
+     "89",
+     "90",
+     "91",
+     "92",
+     "93",
+     "94",
+     "95",
+     "96",
+     "97",
+     "98",
+     "99",
+     "100",
+     "101",
+     "102",
+     "103"
+    ]
+   ],
+   "why": "[81]-[84] 'Why do I wish to unite you two' open RU 11"
+  },
+  {
+   "chapter": "3.X",
+   "ru_from": 24,
+   "ru_to": 25,
+   "spans": [
+    [
+     "134",
+     "135",
+     "136",
+     "137",
+     "138",
+     "139",
+     "140",
+     "141"
+    ],
+    [
+     "142",
+     "143",
+     "144",
+     "145",
+     "146",
+     "147"
+    ]
+   ],
+   "why": "[141] 'No, this was no apparition' ends RU 24"
+  },
+  {
+   "chapter": "4.I",
+   "ru_from": 4,
+   "ru_to": 7,
+   "spans": [
+    [
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30",
+     "31"
+    ],
+    [
+     "32",
+     "33",
+     "34",
+     "35",
+     "36"
+    ],
+    [
+     "37",
+     "38",
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44",
+     "45",
+     "46",
+     "47",
+     "48",
+     "49",
+     "50",
+     "51",
+     "52",
+     "53",
+     "54",
+     "55",
+     "56",
+     "57",
+     "58",
+     "59"
+    ],
+    [
+     "60",
+     "61",
+     "62",
+     "63",
+     "64",
+     "65",
+     "66",
+     "67",
+     "68",
+     "69",
+     "70",
+     "71",
+     "72",
+     "73",
+     "74",
+     "75",
+     "76",
+     "77",
+     "78",
+     "79",
+     "80",
+     "81",
+     "82",
+     "83",
+     "84",
+     "85",
+     "86",
+     "87"
+    ]
+   ],
+   "why": "Gania's portrait [32]-[36] opens RU 5; [37]-[59] are RU 6; Varvara [60]-[87] is RU 7"
+  },
+  {
+   "chapter": "4.I",
+   "ru_from": 12,
+   "ru_to": 19,
+   "spans": [
+    [
+     "102",
+     "103",
+     "104",
+     "105",
+     "106",
+     "107",
+     "108",
+     "109",
+     "110"
+    ],
+    [
+     "111",
+     "112"
+    ],
+    [
+     "113"
+    ],
+    [
+     "114"
+    ],
+    [],
+    [],
+    [],
+    [
+     "115"
+    ]
+   ],
+   "why": "Martin's order differs: [109]-[110] close RU 12; RU 16-18 not translated"
+  },
+  {
+   "chapter": "4.II",
+   "ru_from": 2,
+   "ru_to": 3,
+   "spans": [
+    [
+     "17",
+     "18"
+    ],
+    [
+     "18b"
+    ]
+   ],
+   "why": "[18] contains the general's entrance (RU 3)"
+  },
+  {
+   "chapter": "4.II",
+   "ru_from": 6,
+   "ru_to": 9,
+   "spans": [
+    [
+     "24",
+     "25",
+     "26",
+     "27"
+    ],
+    [
+     "28"
+    ],
+    [],
+    [
+     "29",
+     "30",
+     "31",
+     "32"
+    ]
+   ],
+   "why": "Shifted by one: [24]-[27] are RU 6; Ptitsin [28] is RU 7; RU 8 omitted"
+  },
+  {
+   "chapter": "4.II",
+   "ru_from": 74,
+   "ru_to": 75,
+   "spans": [
+    [
+     "207",
+     "208",
+     "209",
+     "210",
+     "211"
+    ],
+    [
+     "212"
+    ]
+   ],
+   "why": "[211] 'A. E.' ends the note (RU 74)"
+  },
+  {
+   "chapter": "4.II",
+   "ru_from": 85,
+   "ru_to": 86,
+   "spans": [
+    [
+     "240",
+     "241"
+    ],
+    [
+     "241b"
+    ]
+   ],
+   "why": "The curse words are RU 86"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "3.IX",
+   "ru_index": 38,
+   "kind": "compressed",
+   "ru": "Генерал всегда у Лебедева... почти даже в шесть",
+   "en": "[109] Burdovsky woke me at seven",
+   "note": "Kolya's report about the general (6 o'clock, 'при господине Фердыщенке') shortened"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 46,
+   "kind": "omitted",
+   "ru": "Контрека... как вы сказали?",
+   "en": "",
+   "note": "Question about 'contrecarrer' and Lebedeff's explanation of the French word omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 47,
+   "kind": "omitted",
+   "ru": "слово французское, как и множество других слов",
+   "en": "",
+   "note": "Lebedeff's remark on French words in Russian omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 57,
+   "kind": "compressed",
+   "ru": "Бумажник имел в кармане. Переменив вицмундир...",
+   "en": "[154]-[155]",
+   "note": "'purse' and the change of coats condensed"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 61,
+   "kind": "compressed",
+   "ru": "зашли эти гости... Келлер... шампанского",
+   "en": "[163]-[165]",
+   "note": "Keller's announcement, champagne and the missing agent shortened"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 65,
+   "kind": "omitted",
+   "ru": "Именно серьезно — еще другое отысканное вами слово",
+   "en": "",
+   "note": "Lebedeff's reply omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 70,
+   "kind": "omitted",
+   "ru": "В шкапчике смотрели? / Первым делом-с",
+   "en": "",
+   "note": "Cupboard exchange omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 71,
+   "kind": "omitted",
+   "ru": "Да и как бы мог я заложить в шкапчик",
+   "en": "",
+   "note": "omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 84,
+   "kind": "omitted",
+   "ru": "Ах, боже мой!",
+   "en": "",
+   "note": "Prince's exclamation omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 88,
+   "kind": "omitted",
+   "ru": "Из трех то есть; но кто же?",
+   "en": "",
+   "note": "Prince's correction omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 93,
+   "kind": "compressed",
+   "ru": "Носовой платок синий, клетчатый... клочки фельетона",
+   "en": "[220]",
+   "note": "Blue checked handkerchief and the feuilleton scraps dropped"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 105,
+   "kind": "compressed",
+   "ru": "Теперь следите, князь, вопрос",
+   "en": "[246]",
+   "note": "Slightly shortened"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 112,
+   "kind": "omitted",
+   "ru": "Вопрос из одной старинной комедии-с",
+   "en": "",
+   "note": "Lebedeff's reply about the old comedy omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 114,
+   "kind": "omitted",
+   "ru": "уже третья улика!",
+   "en": "[272]-[273]",
+   "note": "Lebedeff's 'third proof' argument omitted"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 118,
+   "kind": "mistranslated",
+   "ru": "Слушай, говорю, генерал",
+   "en": "[289] 'Nonsense, general'",
+   "note": "Lebedeff's actual words changed to 'Nonsense'"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 120,
+   "kind": "compressed",
+   "ru": "куда он, туда и я, потому что с ним только чувствительностию",
+   "en": "[306]",
+   "note": "Shortened"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 128,
+   "kind": "compressed",
+   "ru": "Чрезвычайная просьба у меня к вам",
+   "en": "[329]",
+   "note": "slightly shortened; quarrel about 'физиономии' dropped"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 5,
+   "kind": "compressed",
+   "ru": "Хоть любовь и равняет людей",
+   "en": "[35]",
+   "note": "Condensed"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 7,
+   "kind": "mistranslated",
+   "ru": "ангел не может ненавидеть, не может и не любить",
+   "en": "[56] An angel cannot hate, perhaps cannot love, either.",
+   "note": "Russian: an angel can neither hate nor fail to love; Martin reverses the second half"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 10,
+   "kind": "compressed",
+   "ru": "Мне трудно было бы даже и себе сказать это ясно... не способна",
+   "en": "[80]",
+   "note": "Several sentences reduced to one"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 11,
+   "kind": "omitted",
+   "ru": "стклянками со ждановскою жидкостью",
+   "en": "[95]-[96]",
+   "note": "Detail of bottles of Zhdanov fluid omitted"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 11,
+   "kind": "added",
+   "ru": "перевязал бритву шелком",
+   "en": "[94] white silk",
+   "note": "'white' added"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 12,
+   "kind": "compressed",
+   "ru": "второе, было на двух почтовых листах, мелко исписанных",
+   "en": "[104] one of them was very long",
+   "note": "Detail of two large sheets, small hand, compressed"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 13,
+   "kind": "omitted",
+   "ru": "«Эта дверь никогда у них не затворялась»",
+   "en": "",
+   "note": "Prince's thought omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 4,
+   "kind": "omitted",
+   "ru": "Великий писатель принужден был его, наконец, высечь... слоеный пирожок",
+   "en": "[29]",
+   "note": "Gogol's flogging of Pirogov, the puff-pastry, the general-in-fancy passage omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 5,
+   "kind": "omitted",
+   "ru": "открыть порох... Америку... Колумба или Галилея",
+   "en": "[36]",
+   "note": "Whole 'discover gunpowder or America' passage omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 6,
+   "kind": "omitted",
+   "ru": "Поступив к Епанчину... «Коли уж подличать, так уж подличать»",
+   "en": "[43]-[44]",
+   "note": "Gania's 'if you must be base, go all the way' motto and several lines condensed"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 6,
+   "kind": "mistranslated",
+   "ru": "тогда как факт, что он возвратил такие деньги, «не всякий решился бы сделать»",
+   "en": "[47] though the prince told him",
+   "note": "The phrase is Gania's own thought; Martin makes the prince say it"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 6,
+   "kind": "omitted",
+   "ru": "Он действительно плакал три дня",
+   "en": "[47]",
+   "note": "Weeping for three days and the 'noble self-confession' sentence omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 7,
+   "kind": "mistranslated",
+   "ru": "гнал иногда Ганю... на службу",
+   "en": "[73] enter the army",
+   "note": "'службу' is civil service, not the army"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 7,
+   "kind": "compressed",
+   "ru": "Заметим здесь, что если бы Варвара Ардалионовна преследовала какую-нибудь необычайную мечту",
+   "en": "[79]",
+   "note": "Narrator's remark shortened"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 16,
+   "kind": "omitted",
+   "ru": "Стой, опять кричат! Этакой срам, да еще в такое время!",
+   "en": "",
+   "note": "Gania's exclamation and Varia's reply omitted"
+  },
+  {
+   "chapter": "4.I",
+   "ru_index": 77,
+   "kind": "omitted",
+   "ru": "Это поручик Пирогов, это Ноздрев в трагедии",
+   "en": "[296]",
+   "note": "Pirogov / Nozdrev comparison omitted"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 1,
+   "kind": "omitted",
+   "ru": "выдав замуж дочь и переехав к ней жить, она почти перестала вмешиваться",
+   "en": "[11]",
+   "note": "Parenthesis about Nina Alexandrovna cut"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 8,
+   "kind": "omitted",
+   "ru": "Он же еще и угрожает!",
+   "en": "",
+   "note": "Gania's aside omitted"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 25,
+   "kind": "mistranslated",
+   "ru": "восьмой день как помешанный",
+   "en": "[66]-[67] this week... a week",
+   "note": "'eighth day' becomes a week"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 30,
+   "kind": "mistranslated",
+   "ru": "подполковник в отставке",
+   "en": "[89] major retired",
+   "note": "Lieutenant-colonel rendered as 'major'; same in [104]"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 40,
+   "kind": "other",
+   "ru": "Су... Сутуговой",
+   "en": "[104] Lu—Lu—Lutugoff",
+   "note": "Name changed (Sutugova -> Lutugoff)"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 40,
+   "kind": "compressed",
+   "ru": "Я за него пролил… я заслонил… убит",
+   "en": "[105] I closed his eyes for him",
+   "note": "Fragmentary 'I shed... I shielded... killed' turned into a different statement"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 67,
+   "kind": "compressed",
+   "ru": "я не подал виду вашему братцу... Я знал, что ваш брат мне проговорится",
+   "en": "[179]",
+   "note": "Hippolyte's argument shortened and altered"
+  },
+  {
+   "chapter": "4.II",
+   "ru_index": 87,
+   "kind": "added",
+   "ru": "И непременно на театральный тон!",
+   "en": "[242]",
+   "note": "Gania's remark expanded"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.IX",
+   "ru_index": 2,
+   "old": "что я нас допрашивать",
+   "new": "что я вас допрашивать"
+  },
+  {
+   "chapter": "3.IX",
+   "ru_index": 27,
+   "old": "забыл ней",
+   "new": "забыл о ней"
+  },
+  {
+   "chapter": "3.X",
+   "ru_index": 6,
+   "old": "Он нас полюбил, видя нас только",
+   "new": "Он вас полюбил, видя вас только"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "3.IX",
+   "sentence": 235,
+   "old": "prince s face",
+   "new": "prince’s face"
+  },
+  {
+   "chapter": "4.II",
+   "sentence": 207,
+   "old": "ARDOLIONOVITCH",
+   "new": "ARDALIONOVITCH"
+  }
+ ],
+ "summary": "Alignment of the automatic aligner was mostly good but had about 19 local boundary errors (shifted dialogue lines, merged lead-in sentences, omitted Russian paragraphs); three sentences need splitting. Martin is fairly faithful in dialogue chapters but regularly compresses or drops short exchanges (contrecarrer, cupboard search, Pirogov/gunpowder passages in 4.I) and has a few mistranslations (angel 'cannot love', 'army' for службу, 'major' for lieutenant-colonel)."
+}

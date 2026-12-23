@@ -1,0 +1,87 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "3.XXVII",
+   "ru_par": 14,
+   "en_par": 14,
+   "kind": "mistranslation",
+   "ru": "Тоже ввели ее, может быть, при уделах",
+   "en": "in the days before the Empire",
+   "note": "\"при уделах\" = in the appanage (feudal) period; rendered vaguely/incorrectly"
+  },
+  {
+   "chapter": "3.XXVII",
+   "ru_par": 26,
+   "en_par": 25,
+   "kind": "omission",
+   "ru": "Лошаденку расейскую, как это? тасканской породы, что за хвост таскать",
+   "en": "A wretched Russian nag they’ll ruin",
+   "note": "the speaker's joking gloss on the Russian horse breed (\"dragged by the tail\") is dropped"
+  },
+  {
+   "chapter": "3.XXVIII",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "осматривать интересный провал в казенном лесу",
+   "en": "an interesting ruin in the crown forest",
+   "note": "\"провал\" is a sinkhole/chasm, not a ruin"
+  },
+  {
+   "chapter": "3.XXX",
+   "ru_par": 2,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "Дворник-старик, к которому он заезжал обсушиться",
+   "en": "The old servant to whose hut he had gone to get dry",
+   "note": "\"дворник\" here is the keeper of a roadside inn/yard, not a servant"
+  },
+  {
+   "chapter": "3.XXX",
+   "ru_par": 5,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "Условие с дворником было сделано",
+   "en": "An agreement had been made with the old servant",
+   "note": "same as above: innkeeper rendered as servant"
+  },
+  {
+   "chapter": "3.XXX",
+   "ru_par": 14,
+   "en_par": 16,
+   "kind": "omission",
+   "ru": "Причастили, особоровали.",
+   "en": "Took the sacrament and all.",
+   "note": "extreme unction (\"особоровали\") reduced to \"and all\""
+  },
+  {
+   "chapter": "4.III",
+   "ru_par": 35,
+   "en_par": 34,
+   "kind": "mistranslation",
+   "ru": "Говорить ей ты?",
+   "en": "call her ‘my dear’?",
+   "note": "the point is the intimate address \"ты\" to an unfaithful wife; Garnett turns it into an endearment, losing the pronoun point"
+  },
+  {
+   "chapter": "4.III",
+   "ru_par": 61,
+   "en_par": 60,
+   "kind": "omission",
+   "ru": "скоро-скоро и, знаешь, грассирует",
+   "en": "quickly, quickly in French, you know",
+   "note": "\"грассирует\" (rolls his r's) is dropped"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "3.XXIX",
+   "old": "в концу августа",
+   "new": "к концу августа",
+   "why": "typo: preposition \"в\" for \"к\""
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read every machine group of all nine chapters of group 10 (3.XXVII-3.XXXII, 4.I-4.III) in full, RU and EN side by side. Alignment checked paragraph by paragraph and found sound (merges 2:1/1:2 in 3.XXVII g19, g25, 3.XXIX g4/g8, 3.XXX g0/g7, 3.XXXI g12/g18, 3.XXXII g23, 4.I g2, 4.II g9, 4.III g11 all correct), so no alignment fixes. Differences are only the substantive ones I noticed on a careful read; a few minor softenings may be missed. Ran a regex scan for mixed Latin/Cyrillic words, stray digits, doubled words and odd punctuation in both languages; only one real RU slip found (\"в концу\"), none in EN (\"had had\" hits are legitimate)."
+}

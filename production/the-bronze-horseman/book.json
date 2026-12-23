@@ -1,0 +1,595 @@
+{
+  "slug": "the-bronze-horseman",
+  "prefix": "The_Bronze_Horseman",
+  "lang": "en",
+  "title": "The Bronze Horseman",
+  "author": "Alexander Pushkin",
+  "author_ru": "Александр Пушкин",
+  "year": 1833,
+  "title_original": "Медный всадник. Петербургская повесть",
+  "publication_note": "a poem, “a Petersburg tale”, written at Boldino in 1833; printed in full, with the censor’s changes, in 1837, after the poet’s death",
+  "source_note": "Text from ru.wikisource.org, after the Russian Virtual Library (rvb.ru): A. S. Pushkin, Collected Works in 10 volumes (Moscow: GIKhL, 1959–1962), vol. 3.",
+  "translated_from": "the Russian original",
+  "text_note": "A new English translation from the Russian original, line for line, in unrhymed verse with an iambic movement. The author’s notes are his own.",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV"
+  ],
+  "names": {
+    "I": "The City of Peter",
+    "II": "The Flood",
+    "III": "The Horseman",
+    "IV": "The Author’s Notes"
+  },
+  "art": {
+    "I": "1_shore",
+    "II": "9_flood",
+    "III": "16_chase"
+  },
+  "figures": [
+    {
+      "part": "I",
+      "after": 3,
+      "art": "2_window",
+      "caption": "“All flags will come to be our guests.”",
+      "caption_ru": "«Все флаги в гости будут к нам»."
+    },
+    {
+      "part": "I",
+      "after": 4,
+      "art": "3_city",
+      "caption": "“The Neva has put on her granite.”",
+      "caption_ru": "«В гранит оделася Нева»."
+    },
+    {
+      "part": "I",
+      "after": 5,
+      "art": "4_white_night",
+      "caption": "“When in my room I sit and write.”",
+      "caption_ru": "«Когда я в комнате моей пишу, читаю без лампады»."
+    },
+    {
+      "part": "II",
+      "after": 2,
+      "art": "6_garret",
+      "caption": "“And fell to dreaming like a poet.”",
+      "caption_ru": "«И размечтался, как поэт»."
+    },
+    {
+      "part": "II",
+      "after": 3,
+      "art": "7_dream",
+      "caption": "“Go hand in hand like that together.”",
+      "caption_ru": "«Рука с рукой дойдём мы оба»."
+    },
+    {
+      "part": "II",
+      "after": 4,
+      "art": "8_surge",
+      "caption": "“And suddenly, like a maddened beast.”",
+      "caption_ru": "«И вдруг, как зверь остервенясь»."
+    },
+    {
+      "part": "II",
+      "after": 5,
+      "art": "10_balcony",
+      "caption": "“Tsars cannot hope to win.”",
+      "caption_ru": "«Царям не совладеть»."
+    },
+    {
+      "part": "II",
+      "after": 6,
+      "art": "11_lion",
+      "caption": "“Hatless, his arms crossed on his breast.”",
+      "caption_ru": "«Без шляпы, руки сжав крестом»."
+    },
+    {
+      "part": "III",
+      "after": 2,
+      "art": "12_ferry",
+      "caption": "“Across the terrifying waves.”",
+      "caption_ru": "«Чрез волны страшные везёт»."
+    },
+    {
+      "part": "III",
+      "after": 3,
+      "art": "13_ruins",
+      "caption": "“Here is the willow. Here were gates.”",
+      "caption_ru": "«Вот ива. Были здесь вороты»."
+    },
+    {
+      "part": "III",
+      "after": 4,
+      "art": "14_wanderer",
+      "caption": "“All day he roamed on foot, and slept upon the quay.”",
+      "caption_ru": "«Весь день бродил пешком, а спал на пристани»."
+    },
+    {
+      "part": "III",
+      "after": 5,
+      "art": "15_idol",
+      "caption": "“Where do you gallop, haughty steed?”",
+      "caption_ru": "«Куда ты скачешь, гордый конь?»"
+    },
+    {
+      "part": "III",
+      "after": 6,
+      "art": "16_chase",
+      "caption": "“Behind him speeds the Bronze Horseman.”",
+      "caption_ru": "«За ним несётся Всадник Медный»."
+    },
+    {
+      "part": "III",
+      "after": 8,
+      "art": "17_island",
+      "caption": "“A little island is seen off shore.”",
+      "caption_ru": "«Остров малый на взморье виден»."
+    }
+  ],
+  "scenes": [
+    {
+      "id": 2,
+      "art": "1_shore"
+    },
+    {
+      "id": 7,
+      "art": "2_window"
+    },
+    {
+      "id": 8,
+      "art": "3_city"
+    },
+    {
+      "id": 9,
+      "art": "4_white_night"
+    },
+    {
+      "id": 10,
+      "art": "5_parade"
+    },
+    {
+      "id": 11,
+      "art": "3_city"
+    },
+    {
+      "id": 13,
+      "art": "6_garret"
+    },
+    {
+      "id": 16,
+      "art": "7_dream"
+    },
+    {
+      "id": 17,
+      "art": "6_garret"
+    },
+    {
+      "id": 18,
+      "art": "8_surge"
+    },
+    {
+      "id": 19,
+      "art": "9_flood"
+    },
+    {
+      "id": 20,
+      "art": "10_balcony"
+    },
+    {
+      "id": 21,
+      "art": "11_lion"
+    },
+    {
+      "id": 23,
+      "art": "8_surge"
+    },
+    {
+      "id": 26,
+      "art": "12_ferry"
+    },
+    {
+      "id": 28,
+      "art": "13_ruins"
+    },
+    {
+      "id": 29,
+      "art": "14_wanderer"
+    },
+    {
+      "id": 30,
+      "art": "15_idol"
+    },
+    {
+      "id": 32,
+      "art": "16_chase"
+    },
+    {
+      "id": 33,
+      "art": "14_wanderer"
+    },
+    {
+      "id": 34,
+      "art": "17_island"
+    },
+    {
+      "id": 35,
+      "art": "3_city"
+    }
+  ],
+  "art_alt": {
+    "1_shore": "Peter stands on a desolate shore of the Neva, his back to us, looking far over the broad river, a lone skiff and a few black huts",
+    "2_window": "Over the open sea ships under many flags sail toward a new city rising from the marsh at dawn",
+    "3_city": "A hundred years later: palaces, bridges and gardens crowd the granite banks of the Neva, with the golden spire and many ships",
+    "4_white_night": "In the white night a poet writes at his open window without a lamp, and the Admiralty needle shines over the sleeping streets",
+    "5_parade": "On the Field of Mars the infantry and horsemen stand in even ranks with brass caps and bullet-torn banners, the fortress smoking far off",
+    "6_garret": "On a November night young Yevgeny sits wakeful on his narrow bed in a poor room, while the rain beats on the window",
+    "7_dream": "Yevgeny's dream: a little house under a willow, Parasha at the gate, children at play and an old couple walking hand in hand",
+    "8_surge": "At morning the people crowd the granite embankment to wonder at the spray while the swollen Neva rolls back from the gulf under a black sky",
+    "9_flood": "The flood in the streets: waves break at the windows, boats ram the panes, and hawkers' trays, beams, roofs and a bridge float past",
+    "10_balcony": "The late Tsar stands bowed and grave on the palace balcony, looking out over squares turned to lakes",
+    "11_lion": "Yevgeny sits astride a marble lion above the flood, hatless, arms crossed and deathly pale; far off the bronze rider turns his back on him",
+    "12_ferry": "A ferryman rows Yevgeny in a small skiff across the dark, still heaving waves toward the far bank",
+    "13_ruins": "On the wrecked shore Yevgeny stands where the cottage should be: only the willow, broken fences and drifted timber remain",
+    "14_wanderer": "Ragged Yevgeny sleeps on the steps of the Neva landing in a windy autumn, a crust beside him and the waves slapping below",
+    "15_idol": "In the gloom Yevgeny stands at the foot of the monument and looks up into the face of the rider on the rearing bronze horse",
+    "16_chase": "Under the pale moon the Bronze Horseman gallops over the empty square after the fleeing madman, one arm stretched high",
+    "17_island": "A bare little island off the shore: a fisherman's fire, his net and boat, and a ruined cottage dark as a bush by the water"
+  },
+  "focus": {
+    "1_shore": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.68,
+        0.68
+      ],
+      [
+        0.82,
+        0.48
+      ]
+    ],
+    "2_window": [
+      [
+        0.32,
+        0.5
+      ],
+      [
+        0.72,
+        0.55
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "3_city": [
+      [
+        0.3,
+        0.4
+      ],
+      [
+        0.7,
+        0.5
+      ],
+      [
+        0.5,
+        0.72
+      ]
+    ],
+    "4_white_night": [
+      [
+        0.24,
+        0.55
+      ],
+      [
+        0.68,
+        0.3
+      ],
+      [
+        0.7,
+        0.65
+      ]
+    ],
+    "5_parade": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.7,
+        0.35
+      ],
+      [
+        0.8,
+        0.7
+      ]
+    ],
+    "6_garret": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.72,
+        0.35
+      ],
+      [
+        0.7,
+        0.7
+      ]
+    ],
+    "7_dream": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.72,
+        0.6
+      ],
+      [
+        0.55,
+        0.25
+      ]
+    ],
+    "8_surge": [
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.65,
+        0.5
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "9_flood": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.68,
+        0.65
+      ],
+      [
+        0.55,
+        0.8
+      ]
+    ],
+    "10_balcony": [
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.72,
+        0.6
+      ],
+      [
+        0.6,
+        0.3
+      ]
+    ],
+    "11_lion": [
+      [
+        0.32,
+        0.45
+      ],
+      [
+        0.74,
+        0.35
+      ],
+      [
+        0.55,
+        0.75
+      ]
+    ],
+    "12_ferry": [
+      [
+        0.42,
+        0.55
+      ],
+      [
+        0.8,
+        0.4
+      ],
+      [
+        0.2,
+        0.7
+      ]
+    ],
+    "13_ruins": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.72,
+        0.4
+      ],
+      [
+        0.6,
+        0.8
+      ]
+    ],
+    "14_wanderer": [
+      [
+        0.4,
+        0.65
+      ],
+      [
+        0.75,
+        0.4
+      ],
+      [
+        0.2,
+        0.35
+      ]
+    ],
+    "15_idol": [
+      [
+        0.58,
+        0.3
+      ],
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.62,
+        0.7
+      ]
+    ],
+    "16_chase": [
+      [
+        0.35,
+        0.4
+      ],
+      [
+        0.82,
+        0.7
+      ],
+      [
+        0.55,
+        0.75
+      ]
+    ],
+    "17_island": [
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.28,
+        0.7
+      ],
+      [
+        0.5,
+        0.28
+      ]
+    ]
+  },
+  "fx": {
+    "5_parade": "snow",
+    "6_garret": "flicker",
+    "7_dream": "leaves",
+    "14_wanderer": "leaves"
+  },
+  "glossary": [
+    [
+      "Neva",
+      "the river of St Petersburg, flowing into the Gulf of Finland; west winds could drive it back and flood the city."
+    ],
+    [
+      "Peter",
+      "Peter the Great (1672–1725), who founded the city in 1703."
+    ],
+    [
+      "Algarotti’s words",
+      "French: “Petersburg is the window through which Russia looks into Europe.”"
+    ],
+    [
+      "Mars’s Field",
+      "the parade ground of Petersburg."
+    ],
+    [
+      "Karamzin",
+      "N. M. Karamzin (1766–1826), historian of the Russian state."
+    ],
+    [
+      "Kolomna",
+      "a modest quarter of Petersburg."
+    ],
+    [
+      "Petropolis, Triton",
+      "a Greek name for Peter’s city; Triton is a sea god, half man, half fish."
+    ],
+    [
+      "the late Tsar",
+      "Alexander I, who reigned during the great flood of November 1824."
+    ],
+    [
+      "Peter’s Square",
+      "Senate Square, where the monument stands."
+    ],
+    [
+      "Count Khvostov",
+      "a poet whose industrious, old-fashioned verses were a standing joke."
+    ],
+    [
+      "the Idol",
+      "Falconet’s equestrian statue of Peter the Great, unveiled in 1782."
+    ],
+    [
+      "Mickiewicz, Ruban",
+      "the great Polish poet; and V. G. Ruban, a Russian poet of the eighteenth century."
+    ],
+    [
+      "V. N. Berkh",
+      "the author of a history of the Petersburg floods."
+    ]
+  ],
+  "thumb_art": "15_idol",
+  "thumb_position": "82% 50%",
+  "thumb_sub": "A PETERSBURG TALE<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#141c3a",
+    "#2f4468"
+  ],
+  "summary": "A great flood drowns the city that Peter built, and a poor clerk, Yevgeny, loses everything he hoped for. One night he stands before the bronze statue of the founder and dares to threaten it. Pushkin’s great Petersburg poem.",
+  "site_description": "Peter the Great stands on an empty shore and decides that a city shall rise there. A hundred years later the Neva rises against it. Yevgeny, a poor young clerk who dreams of marrying his Parasha, sits out the flood astride a marble lion, with the bronze rider’s back before him; what he finds when the water falls breaks his mind. Pushkin’s “Petersburg tale” of 1833, with his preface and notes, in a new English translation that follows the Russian line for line.",
+  "tags": [
+    "Pushkin",
+    "Alexander Pushkin",
+    "The Bronze Horseman",
+    "Saint Petersburg",
+    "Peter the Great",
+    "narrative poem",
+    "audiobook",
+    "full cast audiobook",
+    "classic literature",
+    "Russian literature",
+    "poetry",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Pushkin #audiobook #poetry #russianliterature #publicdomain",
+  "playlist": "PLVuswr3XMg9E",
+  "ru": {
+    "title": "Медный всадник",
+    "author": "Александр Пушкин",
+    "names": {
+      "I": "Город Петра",
+      "II": "Наводнение",
+      "III": "Всадник",
+      "IV": "Примечания автора"
+    },
+    "note": "Петербургская повесть. С предисловием и примечаниями автора, в издании для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org, по Русской виртуальной библиотеке: А. С. Пушкин, Собрание сочинений в 10 томах (М.: ГИХЛ, 1959—1962), т. 3.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст поэмы находится в общественном достоянии. Иллюстрации сделаны для этого издания.",
+    "description": "Пётр стоит на пустынном берегу и решает: здесь будет город заложён. Через сто лет Нева восстаёт против этого города. Бедный чиновник Евгений, мечтавший жениться на своей Параше, пережидает наводнение верхом на мраморном льве, а когда вода спадает, теряет рассудок и однажды ночью бросает вызов медному всаднику. «Петербургская повесть» Пушкина 1833 года с предисловием и примечаниями автора.",
+    "thumb_sub": "ПЕТЕРБУРГСКАЯ ПОВЕСТЬ<br>АУДИОКНИГА",
+    "hashtags": "#Пушкин #аудиокнига #поэзия #русскаяклассика #МедныйВсадник",
+    "tags": [
+      "Пушкин",
+      "Александр Пушкин",
+      "Медный всадник",
+      "Петербург",
+      "Пётр Первый",
+      "поэма",
+      "аудиокнига",
+      "русская классика",
+      "школьная программа"
+    ]
+  }
+}

@@ -1,0 +1,3516 @@
+{
+ "slug": "a-hero-of-our-time",
+ "prefix": "A_Hero_of_Our_Time",
+ "lang": "en",
+ "title": "A Hero of Our Time",
+ "author": "Mikhail Lermontov",
+ "author_ru": "Михаил Лермонтов",
+ "year": 1840,
+ "title_original": "Герой нашего времени",
+ "publication_note": "first published in 1840, with the author’s foreword added to the second edition of 1841; five tales of the Caucasus about the officer Pechorin, told by a travelling narrator, by an old staff-captain and by Pechorin himself in his journal",
+ "source_note": "Russian text from lib.ru (the edition of 1969 in four volumes, as also on az.lib.ru and ru.wikisource.org), compared word for word with those two copies; four scanning slips and one stray quotation mark were put right, the editors’ notes and translations of foreign words were left out, and dialogue dashes and quotation marks are given in their usual form. The Foreword is the author’s preface to the second edition (1841). The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V"
+ ],
+ "names": {
+  "I": "Bela",
+  "II": "Maxim Maximych",
+  "III": "Taman",
+  "IV": "Princess Mary",
+  "V": "The Fatalist"
+ },
+ "art": {
+  "I": "b01_koishaur_valley_dusk",
+  "II": "mm01_vladikavkaz_inn_window",
+  "III": "t02_taman_arrival_night",
+  "IV": "pm01_pechorin_window_morning",
+  "V": "fa01_stanitsa_card_table"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 39,
+   "art": "b06_hut_conversation_ossetians",
+   "caption": "Tea in the hut",
+   "caption_ru": "Чай в сакле"
+  },
+  {
+   "part": "I",
+   "after": 62,
+   "art": "b10_aul_arrival",
+   "caption": "Arrival at the aul",
+   "caption_ru": "В ауле"
+  },
+  {
+   "part": "I",
+   "after": 76,
+   "art": "b14_kazbich_tells_of_horse",
+   "caption": "Kazbich and his horse",
+   "caption_ru": "Казбич и его конь"
+  },
+  {
+   "part": "I",
+   "after": 101,
+   "art": "b18_azamat_baited",
+   "caption": "Azamat is tempted",
+   "caption_ru": "Искушение Азамата"
+  },
+  {
+   "part": "I",
+   "after": 131,
+   "art": "b21_maxim_visits_pechorin",
+   "caption": "Maxim Maximych at Pechorin’s bedside",
+   "caption_ru": "Максим Максимыч у постели Печорина"
+  },
+  {
+   "part": "I",
+   "after": 176,
+   "art": "b27_hut_the_prince_killed",
+   "caption": "The old prince’s hut",
+   "caption_ru": "Сакля старого князя"
+  },
+  {
+   "part": "I",
+   "after": 190,
+   "art": "b31_descent_gud_gora",
+   "caption": "The descent from Gud-Gora",
+   "caption_ru": "Спуск с Гуд-горы"
+  },
+  {
+   "part": "I",
+   "after": 206,
+   "art": "b36_bela_dancing_memory",
+   "caption": "Bela dances",
+   "caption_ru": "Бэла танцует"
+  },
+  {
+   "part": "I",
+   "after": 241,
+   "art": "b43_pechorin_confession",
+   "caption": "Pechorin’s confession",
+   "caption_ru": "Исповедь Печорина"
+  },
+  {
+   "part": "I",
+   "after": 265,
+   "art": "b49_bela_second_day_night",
+   "caption": "The sickroom",
+   "caption_ru": "У постели Бэлы"
+  },
+  {
+   "part": "II",
+   "after": 43,
+   "art": "mm07_gate_meeting",
+   "caption": "At the gate",
+   "caption_ru": "У ворот"
+  },
+  {
+   "part": "III",
+   "after": 15,
+   "art": "t05_taman_shore_storm_night",
+   "caption": "The shore of Taman at night",
+   "caption_ru": "Берег Тамани ночью"
+  },
+  {
+   "part": "III",
+   "after": 37,
+   "art": "t09_taman_girl_on_the_roof",
+   "caption": "The girl on the roof",
+   "caption_ru": "Девушка на крыше"
+  },
+  {
+   "part": "III",
+   "after": 49,
+   "art": "t14_taman_smugglers_on_shore",
+   "caption": "Smugglers on the shore",
+   "caption_ru": "Контрабандисты на берегу"
+  },
+  {
+   "part": "IV",
+   "after": 4,
+   "art": "pm03_grushnitsky_at_spring",
+   "caption": "Grushnitsky at the spring",
+   "caption_ru": "Грушницкий у колодца"
+  },
+  {
+   "part": "IV",
+   "after": 31,
+   "art": "pm06_the_dropped_glass",
+   "caption": "The dropped glass",
+   "caption_ru": "Упавший стакан"
+  },
+  {
+   "part": "IV",
+   "after": 68,
+   "art": "pm09_werner_tells_the_gossip",
+   "caption": "Werner’s gossip",
+   "caption_ru": "Рассказ Вернера"
+  },
+  {
+   "part": "IV",
+   "after": 114,
+   "art": "pm13_advice_and_the_silver_ring",
+   "caption": "The silver ring",
+   "caption_ru": "Серебряное кольцо"
+  },
+  {
+   "part": "IV",
+   "after": 143,
+   "art": "pm16_gallop_on_the_steppe",
+   "caption": "A gallop on the steppe",
+   "caption_ru": "Скачка по степи"
+  },
+  {
+   "part": "IV",
+   "after": 189,
+   "art": "pm20_waltz_and_the_drunken_gentleman",
+   "caption": "The ball",
+   "caption_ru": "Бал"
+  },
+  {
+   "part": "IV",
+   "after": 242,
+   "art": "pm23_evening_at_the_ligovskoys",
+   "caption": "Evening at the Ligovskoys’",
+   "caption_ru": "Вечер у Лиговских"
+  },
+  {
+   "part": "IV",
+   "after": 292,
+   "art": "pm28_the_chasm_walk",
+   "caption": "The Chasm",
+   "caption_ru": "Провал"
+  },
+  {
+   "part": "IV",
+   "after": 362,
+   "art": "pm33_mazurka_and_supper_after_ball",
+   "caption": "After the ball",
+   "caption_ru": "После бала"
+  },
+  {
+   "part": "IV",
+   "after": 410,
+   "art": "pm37_kislovodsk_narzan_valley",
+   "caption": "Kislovodsk",
+   "caption_ru": "Кисловодск"
+  },
+  {
+   "part": "IV",
+   "after": 455,
+   "art": "pm44_mary_at_the_well_rejected",
+   "caption": "Mary at the well",
+   "caption_ru": "Мери у колодца"
+  },
+  {
+   "part": "IV",
+   "after": 480,
+   "art": "pm49_marys_lit_window_from_the_balcony",
+   "caption": "Mary’s lighted window",
+   "caption_ru": "Освещённое окно Мери"
+  },
+  {
+   "part": "IV",
+   "after": 527,
+   "art": "pm56_night_before_the_duel_reflections",
+   "caption": "The night before",
+   "caption_ru": "Ночь перед дуэлью"
+  },
+  {
+   "part": "IV",
+   "after": 541,
+   "art": "pm59_morning_ride_into_the_gorge",
+   "caption": "Morning ride into the gorge",
+   "caption_ru": "Утром в ущелье"
+  },
+  {
+   "part": "IV",
+   "after": 585,
+   "art": "pm64_the_ledge_before_the_shots",
+   "caption": "The ledge",
+   "caption_ru": "Площадка над пропастью"
+  },
+  {
+   "part": "IV",
+   "after": 643,
+   "art": "pm69_veras_letter_continued",
+   "caption": "Vera’s letter",
+   "caption_ru": "Письмо Веры"
+  },
+  {
+   "part": "IV",
+   "after": 660,
+   "art": "pm73_princess_ligovskaya_proposes",
+   "caption": "Princess Ligovskaya",
+   "caption_ru": "Княгиня Лиговская"
+  },
+  {
+   "part": "V",
+   "after": 36,
+   "art": "fa05_ace_of_hearts_falls",
+   "caption": "The card",
+   "caption_ru": "Карта"
+  },
+  {
+   "part": "V",
+   "after": 63,
+   "art": "fa09_village_crowd_before_hut",
+   "caption": "The crowd before the hut",
+   "caption_ru": "Толпа у избы"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "fw_preface_desk"
+  },
+  {
+   "id": 6,
+   "art": "b01_koishaur_valley_dusk"
+  },
+  {
+   "id": 18,
+   "art": "b03_ascent_conversation"
+  },
+  {
+   "id": 43,
+   "art": "b05_station_blizzard"
+  },
+  {
+   "id": 53,
+   "art": "b06_hut_conversation_ossetians"
+  },
+  {
+   "id": 75,
+   "art": "b08_fortress_new_officer"
+  },
+  {
+   "id": 86,
+   "art": "b10_aul_arrival"
+  },
+  {
+   "id": 99,
+   "art": "b12_bela_and_kazbich_portrait"
+  },
+  {
+   "id": 108,
+   "art": "b14_kazbich_tells_of_horse"
+  },
+  {
+   "id": 112,
+   "art": "b15_azamat_pleads"
+  },
+  {
+   "id": 130,
+   "art": "b16_quarrel_song_chase"
+  },
+  {
+   "id": 149,
+   "art": "b18_azamat_baited"
+  },
+  {
+   "id": 178,
+   "art": "b20_kazbich_loses_horse"
+  },
+  {
+   "id": 188,
+   "art": "b21_maxim_visits_pechorin"
+  },
+  {
+   "id": 217,
+   "art": "b23_hut_bela_question_window"
+  },
+  {
+   "id": 241,
+   "art": "b25_the_wager"
+  },
+  {
+   "id": 268,
+   "art": "b27_hut_the_prince_killed"
+  },
+  {
+   "id": 278,
+   "art": "b29_ascent_to_gud_gora"
+  },
+  {
+   "id": 290,
+   "art": "b31_descent_gud_gora"
+  },
+  {
+   "id": 294,
+   "art": "b33_cross_mountain_road"
+  },
+  {
+   "id": 296,
+   "art": "b34_blizzard_to_kobi"
+  },
+  {
+   "id": 319,
+   "art": "b36_bela_dancing_memory"
+  },
+  {
+   "id": 330,
+   "art": "b38_bela_comforted"
+  },
+  {
+   "id": 348,
+   "art": "b40_sentry_shoots_at_kazbich"
+  },
+  {
+   "id": 375,
+   "art": "b43_pechorin_confession"
+  },
+  {
+   "id": 382,
+   "art": "b44_hut_byron_drinkers"
+  },
+  {
+   "id": 393,
+   "art": "b46_chase_across_steppe"
+  },
+  {
+   "id": 396,
+   "art": "b47_ride_back_with_wounded_bela"
+  },
+  {
+   "id": 415,
+   "art": "b49_bela_second_day_night"
+  },
+  {
+   "id": 426,
+   "art": "b51_after_the_death_rampart"
+  },
+  {
+   "id": 437,
+   "art": "mm01_vladikavkaz_inn_window"
+  },
+  {
+   "id": 442,
+   "art": "mm02_inn_yard_arrival_sunset"
+  },
+  {
+   "id": 476,
+   "art": "mm04_inn_gate_waiting_night"
+  },
+  {
+   "id": 497,
+   "art": "mm06_pechorin_on_bench"
+  },
+  {
+   "id": 499,
+   "art": "mm07_gate_meeting"
+  },
+  {
+   "id": 522,
+   "art": "mm08_carriage_leaves"
+  },
+  {
+   "id": 545,
+   "art": "mm09_yard_papers"
+  },
+  {
+   "id": 564,
+   "art": "mm10_inn_parting"
+  },
+  {
+   "id": 580,
+   "art": "t01_travellers_desk_preface"
+  },
+  {
+   "id": 588,
+   "art": "t02_taman_arrival_night"
+  },
+  {
+   "id": 596,
+   "art": "t03_blind_boy_at_the_door"
+  },
+  {
+   "id": 614,
+   "art": "t04_hut_interior_night_watch"
+  },
+  {
+   "id": 616,
+   "art": "t05_taman_shore_storm_night"
+  },
+  {
+   "id": 637,
+   "art": "t07_taman_morning_window_and_fortress"
+  },
+  {
+   "id": 652,
+   "art": "t09_taman_girl_on_the_roof"
+  },
+  {
+   "id": 655,
+   "art": "t10_taman_girl_and_old_woman"
+  },
+  {
+   "id": 657,
+   "art": "t11_taman_doorway_talk"
+  },
+  {
+   "id": 675,
+   "art": "t12_taman_hut_candle_evening"
+  },
+  {
+   "id": 680,
+   "art": "t13_taman_night_boat"
+  },
+  {
+   "id": 696,
+   "art": "t14_taman_smugglers_on_shore"
+  },
+  {
+   "id": 714,
+   "art": "t15_taman_sail_into_moonlight"
+  },
+  {
+   "id": 722,
+   "art": "pm01_pechorin_window_morning"
+  },
+  {
+   "id": 725,
+   "art": "pm02_boulevard_walk_to_spring"
+  },
+  {
+   "id": 728,
+   "art": "pm03_grushnitsky_at_spring"
+  },
+  {
+   "id": 732,
+   "art": "pm04_two_ladies_pass_the_spring"
+  },
+  {
+   "id": 749,
+   "art": "pm05_dramatic_pose_at_the_well"
+  },
+  {
+   "id": 762,
+   "art": "pm06_the_dropped_glass"
+  },
+  {
+   "id": 775,
+   "art": "pm07_werner_the_doctor_calls"
+  },
+  {
+   "id": 780,
+   "art": "pm08_flies_and_news"
+  },
+  {
+   "id": 805,
+   "art": "pm09_werner_tells_the_gossip"
+  },
+  {
+   "id": 824,
+   "art": "pm10_the_mole_on_her_cheek"
+  },
+  {
+   "id": 835,
+   "art": "pm11_boulevard_evening_mockery"
+  },
+  {
+   "id": 844,
+   "art": "pm12_grushnitsky_in_my_room"
+  },
+  {
+   "id": 867,
+   "art": "pm13_advice_and_the_silver_ring"
+  },
+  {
+   "id": 872,
+   "art": "pm14_grotto_vera"
+  },
+  {
+   "id": 893,
+   "art": "pm15_vera_husband_and_past"
+  },
+  {
+   "id": 901,
+   "art": "pm16_gallop_on_the_steppe"
+  },
+  {
+   "id": 904,
+   "art": "pm17_ravine_cavalcade"
+  },
+  {
+   "id": 919,
+   "art": "pm18_night_boulevard_lindens"
+  },
+  {
+   "id": 947,
+   "art": "pm19_restaurant_ball_hall"
+  },
+  {
+   "id": 960,
+   "art": "pm20_waltz_and_the_drunken_gentleman"
+  },
+  {
+   "id": 979,
+   "art": "pm21_mazurka_conversation"
+  },
+  {
+   "id": 1018,
+   "art": "pm22_boulevard_grushnitsky_thanks"
+  },
+  {
+   "id": 1032,
+   "art": "pm23_evening_at_the_ligovskoys"
+  },
+  {
+   "id": 1045,
+   "art": "pm24_the_gastronomic_remark"
+  },
+  {
+   "id": 1059,
+   "art": "pm25_may29_well_yawn"
+  },
+  {
+   "id": 1073,
+   "art": "pm26_journal_by_the_window"
+  },
+  {
+   "id": 1075,
+   "art": "pm27_grushnitsky_promoted"
+  },
+  {
+   "id": 1098,
+   "art": "pm28_the_chasm_walk"
+  },
+  {
+   "id": 1108,
+   "art": "pm29_compassion_at_the_halt"
+  },
+  {
+   "id": 1117,
+   "art": "pm30_the_evening_at_the_princess"
+  },
+  {
+   "id": 1145,
+   "art": "pm31_grushnitsky_dressing_for_ball"
+  },
+  {
+   "id": 1166,
+   "art": "pm32_walk_to_the_assembly_and_ballroom"
+  },
+  {
+   "id": 1186,
+   "art": "pm33_mazurka_and_supper_after_ball"
+  },
+  {
+   "id": 1211,
+   "art": "pm34_veras_carriage_on_the_road"
+  },
+  {
+   "id": 1229,
+   "art": "pm36_werner_visits_pechorin"
+  },
+  {
+   "id": 1246,
+   "art": "pm37_kislovodsk_narzan_valley"
+  },
+  {
+   "id": 1252,
+   "art": "pm38_vera_and_the_women"
+  },
+  {
+   "id": 1268,
+   "art": "pm39_ring_rock_and_the_ford"
+  },
+  {
+   "id": 1275,
+   "art": "pm40_mary_declares_on_the_ride_home"
+  },
+  {
+   "id": 1292,
+   "art": "pm42_conspiracy_overheard_at_the_window"
+  },
+  {
+   "id": 1316,
+   "art": "pm44_mary_at_the_well_rejected"
+  },
+  {
+   "id": 1333,
+   "art": "pm46_conjurer_poster_at_restaurant"
+  },
+  {
+   "id": 1349,
+   "art": "pm49_marys_lit_window_from_the_balcony"
+  },
+  {
+   "id": 1366,
+   "art": "pm51_breakfast_overheard_at_restaurant_door"
+  },
+  {
+   "id": 1379,
+   "art": "pm52_grushnitskys_slander_and_challenge"
+  },
+  {
+   "id": 1397,
+   "art": "pm53_porch_challenge_and_vera_husband"
+  },
+  {
+   "id": 1417,
+   "art": "pm55_werner_reports_the_conspiracy"
+  },
+  {
+   "id": 1433,
+   "art": "pm56_night_before_the_duel_reflections"
+  },
+  {
+   "id": 1438,
+   "art": "pm57_fortress_n_rainy_window"
+  },
+  {
+   "id": 1447,
+   "art": "pm59_morning_ride_into_the_gorge"
+  },
+  {
+   "id": 1459,
+   "art": "pm61_meeting_at_foot_of_the_rock"
+  },
+  {
+   "id": 1488,
+   "art": "pm62_conditions_set_at_the_cliff_foot"
+  },
+  {
+   "id": 1508,
+   "art": "pm64_the_ledge_before_the_shots"
+  },
+  {
+   "id": 1535,
+   "art": "pm65_ledge_after_the_first_shot"
+  },
+  {
+   "id": 1553,
+   "art": "pm66_the_pistol_reloaded"
+  },
+  {
+   "id": 1583,
+   "art": "pm68_two_notes_werner_and_vera"
+  },
+  {
+   "id": 1590,
+   "art": "pm69_veras_letter_continued"
+  },
+  {
+   "id": 1595,
+   "art": "pm71_dead_horse_and_tears_on_the_steppe"
+  },
+  {
+   "id": 1601,
+   "art": "pm72_werners_warning_at_night"
+  },
+  {
+   "id": 1607,
+   "art": "pm73_princess_ligovskaya_proposes"
+  },
+  {
+   "id": 1627,
+   "art": "pm74_last_talk_with_mary"
+  },
+  {
+   "id": 1645,
+   "art": "fa01_stanitsa_card_table"
+  },
+  {
+   "id": 1667,
+   "art": "fa03_major_room_the_bet"
+  },
+  {
+   "id": 1713,
+   "art": "fa05_ace_of_hearts_falls"
+  },
+  {
+   "id": 1734,
+   "art": "fa06_stanitsa_street_moonrise"
+  },
+  {
+   "id": 1736,
+   "art": "fa07_lane_slain_pig"
+  },
+  {
+   "id": 1756,
+   "art": "fa09_village_crowd_before_hut"
+  },
+  {
+   "id": 1765,
+   "art": "fa10_hut_door_esaul_parley"
+  },
+  {
+   "id": 1790,
+   "art": "fa11_fortress_maxim_maximych"
+  }
+ ],
+ "art_alt": {
+  "fw_preface_desk": "The author's study at night: a man writes by a candle at a desk loaded with journals, while shadowy stern gentlemen stand about the room.",
+  "b01_koishaur_valley_dusk": "A post-cart with an Ossetian driver on a road in the Koishaur valley, red ivy-hung cliffs and golden snow peaks above, a silver river below.",
+  "b03_ascent_conversation": "At dusk the young traveller and the grizzled staff-captain walk side by side up the mountain road behind oxen and carts, snow peaks behind.",
+  "b05_station_blizzard": "Night at the mountain station: cloaked travellers lead tired horses toward small stone saklyas with glimmering windows as wet snow falls in the gorge.",
+  "b06_hut_conversation_ossetians": "Inside a smoky stone saklya the narrator and the staff-captain sit by the fire with pipes and a hissing kettle while ragged hosts watch from the shadows.",
+  "b08_fortress_new_officer": "In a small frontier fortress on an autumn day a young fair officer in a brand-new uniform reports to the grizzled staff-captain, a supply convoy in the yard.",
+  "b10_aul_arrival": "Two Russian officers ride into a mountain village of flat-roofed stone saklyas at midday, led by a young Circassian guide while dogs bark and women hide behind walls.",
+  "b12_bela_and_kazbich_portrait": "In the firelit guest room of the wedding a tall slender girl faces the young Russian officer, while in a dim corner a lean armed mountaineer stares at her.",
+  "b14_kazbich_tells_of_horse": "Behind a wattle fence at night a small lean mountaineer strokes the neck of his black horse while a slim boy listens eagerly; a lit saklya glows in the distance.",
+  "b15_azamat_pleads": "A trembling boy begs a calm lean mountaineer who stands beside his black horse in the dark beside the fence, a distant saklya glowing under the stars.",
+  "b16_quarrel_song_chase": "In the torchlit yard outside the wedding saklya a lean horseman in mail wheels among shouting armed men while an officer quietly leads two saddled horses round the back.",
+  "b18_azamat_baited": "In a plain fortress room a young officer lounges and a flushed fifteen-year-old Tatar boy sits beside him with sweets, an older staff-captain nearby, talk turning to horses.",
+  "b20_kazbich_loses_horse": "At dawn outside the fortress gate a sentry stands by an empty tethering post while far off on the road a lean mountaineer runs through dust as a boy gallops away on a black horse.",
+  "b21_maxim_visits_pechorin": "In the fortress quarters by day a young officer lies on a bed with a cold pipe while the visiting staff-captain sits at its edge; a locked door hides the inner room and a sword lies on a table.",
+  "b23_hut_bela_question_window": "In the small chamber of the fortress a young officer stands before a veiled Circassian girl who sits bowed on a couch in late light, while an old officer glances in through the low window.",
+  "b25_the_wager": "In a fortress room by day a young officer paces with folded arms while the old staff-captain shakes his head, and lengths of Persian silk and brocade are heaped on a table.",
+  "b27_hut_the_prince_killed": "In the smoky saklya the young traveller leans eagerly toward the staff-captain hunched over the embers; through the open door a dusk road with a bush at its bend shows the tale.",
+  "b29_ascent_to_gud_gora": "Early on a cold morning five lean post-horses drag two carts up the winding Gud-Gora road while the two travellers walk behind, setting stones under the wheels; a grey cloud lies on the summit.",
+  "b31_descent_gud_gora": "On the steep descent road from Gud-Gora a cart with chains under its wheels is held back by men on the bridle, a cliff on one side and on the other an abyss with a tiny village far below; the driver sits unconcerned.",
+  "b33_cross_mountain_road": "A white hill crowned by a black stone cross, a narrow icy track curving round it, Ossetian helpers hanging on the carts' wheels under gathering storm clouds, a torrent in a cleft below.",
+  "b34_blizzard_to_kobi": "In a blinding snowstorm on the mountain road carts struggle with failing horses, drivers cursing and cracking whips, the old staff-captain shouting; a dark smudge of saklyas shows on a slope far to the left.",
+  "b36_bela_dancing_memory": "By the refuge fire the staff-captain stares into the embers; in the glow a memory shows a laughing young Circassian girl in a bright dress dancing the lezginka with a tambourine.",
+  "b38_bela_comforted": "In a small bright room an old officer sits beside a pale young Circassian girl in a black silk beshmet who holds a tambourine in her lap and sits proudly upright.",
+  "b40_sentry_shoots_at_kazbich": "On a sunny rampart corner a sentry with a musket and a Circassian girl clinging to the old officer's arm look across a narrow river at a lone horseman on a grey horse.",
+  "b43_pechorin_confession": "In the candlelight of a plain fortress room a young officer in a loose coat speaks quietly with his pipe to the plain old staff-captain across the table.",
+  "b44_hut_byron_drinkers": "Back at the refuge fire the narrator sets down his glass while the staff-captain shakes his head with a sly smile; a rifle and hunting gear hang on the stone wall.",
+  "b46_chase_across_steppe": "On a wide plain below the fortress ramparts two Russian horsemen race after a distant mountaineer on a lathered horse who holds a pale bundle across his saddle, dust and brushwood around.",
+  "b47_ride_back_with_wounded_bela": "At dusk a crowd of soldiers waits at the fortress gate as two riders return slowly, one carrying a girl wrapped in a torn cloak before him on the saddle.",
+  "b49_bela_second_day_night": "In the sickroom at night a pale girl with huge eyes lies on the pillows, a young officer sits bowed beside the bed and a drained old staff-captain sits near a dim candle.",
+  "b51_after_the_death_rampart": "Late in the day in the shade of the fortress rampart the old staff-captain stands with hands behind his back beside the young officer who sits on the ground drawing in the sand with a stick.",
+  "mm01_vladikavkaz_inn_window": "Two men smoke at a table with a roast pheasant and a bottle in a bare Vladikavkaz inn, one by the window onto the Terek and Kazbek, the other by a lit stove.",
+  "mm02_inn_yard_arrival_sunset": "At sunset a smart empty travelling carriage and carts of Armenian traders roll into the inn yard while a moustached servant in a Hungarian jacket knocks out his pipe, with cold peaks and mist behind.",
+  "mm04_inn_gate_waiting_night": "The old staff-captain sits alone on a bench by the inn gate at night under stars, a lantern beside him and lit inn windows behind.",
+  "mm06_pechorin_on_bench": "A pale fair young officer in a dusty velvet coat sits idly on a bench by the inn gate with a cigar, looking toward the blue Caucasus, his carriage hitched behind.",
+  "mm07_gate_meeting": "Out of breath, the old staff-captain seizes the cool outstretched hand of the elegant young traveller beside his waiting carriage.",
+  "mm08_carriage_leaves": "The traveller is already seated in his carriage, which drives away in dust along a stony road while the old staff-captain stands staring after it.",
+  "mm09_yard_papers": "In the inn yard beside his cart the old staff-captain throws old notebooks on the ground one after another while the narrator watches and gathers them.",
+  "mm10_inn_parting": "In the plain inn room at morning the narrator in his cap, ready to leave, and the old staff-captain standing stiff and cold part drily.",
+  "t01_travellers_desk_preface": "By a tallow candle at night a traveller-writer bends over a table covered with the thick worn notebooks of a dead man's journal, pen in hand.",
+  "t02_taman_arrival_night": "At night a mud-spattered post cart with a tired team stops at the gate of a stone house in Taman, where a Cossack sentry with a musket and an officer in a greatcoat stand in the lamplight, the moonlit shore hut far behind.",
+  "t03_blind_boy_at_the_door": "In the dark doorway of a reed-roofed shore hut at night an officer holds a sulphur match up to the face of a thin blind boy with white sightless eyes, sea mist around them.",
+  "t04_hut_interior_night_watch": "Inside a poor hut at night an officer sits awake by a candle stub beside a Cossack asleep in his burka, while through the window a blind boy with a bundle slips down a steep moonlit path.",
+  "t05_taman_shore_storm_night": "On a rocky Black Sea shore at night with foam on the boulders and a distant ship's lantern, a blind boy sits on the stones with a bundle beside a girl in white, while a hidden watcher peers from behind a foreground rock.",
+  "t07_taman_morning_window_and_fortress": "On a bright morning an officer in a greatcoat looks out of a low hut window at a blue sky with torn clouds, the lilac strip of the Crimean shore ending in a cliff with a white lighthouse tower.",
+  "t09_taman_girl_on_the_roof": "In the afternoon an officer in a burka sits on a stone by the fence looking out over the stormy sea while a slim girl in a striped dress with long loose braids stands singing on the reed roof of the hut, shading her eyes.",
+  "t10_taman_girl_and_old_woman": "Beside the hut in the afternoon the girl in a striped dress with fair braids stops and stares into the officer's eyes, while a deaf old woman stands laughing in the doorway and the harbour lies behind.",
+  "t11_taman_doorway_talk": "At the hut door in the evening the officer has stopped the girl in the doorway; she laughs with her head thrown back, about to jump away like a startled bird.",
+  "t12_taman_hut_candle_evening": "Dusk inside the Taman hut: a candle on a rough table, a travelling pipe and a tin kettle by the stove, the girl in a light dress sitting silent opposite the officer, an old Cossack asleep on straw in the corner.",
+  "t13_taman_night_boat": "On a black starry night with only two stars a girl in a thin dress leads an officer by the hand down a steep path to a lone boat moored at the water's edge, heavy slow waves below and another boat adrift far out.",
+  "t14_taman_smugglers_on_shore": "On the moonlit Taman shore a girl in a wet white shift wrings sea water from her long hair, a man in a Tatar cap with a big knife steps from a boat and the blind boy drags a sack over the stones, while the watcher lies hidden in the grass above the cliff.",
+  "t15_taman_sail_into_moonlight": "A boat with a small sail leaves the shore across dark waves under a big moon while a blind boy stands alone on the stones, a lit hut window far behind him.",
+  "fa01_stanitsa_card_table": "In the low whitewashed room of Major S in a Cossack village, worn officers sit round a candlelit table with cards thrown aside and pipes smoking while a tall dark lieutenant rises in the corner.",
+  "fa03_major_room_the_bet": "In the major's room gold coins lie on a table as a bet is laid with the major as judge, while a tall dark lieutenant takes a pistol from the weapons hung on the wall and the officers cry out.",
+  "fa05_ace_of_hearts_falls": "In a tense hush the ace of hearts flutters down toward the table while every officer stares, a forage cap hanging above the window pierced through its middle and smoke drifting from a hole in the wall.",
+  "fa06_stanitsa_street_moonrise": "In an empty lane of the Cossack village late at night low mud-walled huts and wattle fences are silhouetted against a huge red moon rising behind the jagged roofline, as a lone officer in a greatcoat walks home looking up.",
+  "fa07_lane_slain_pig": "In a moonlit lane of the Cossack village an officer who has stumbled stands over the carcass of a pig cut in two while two Cossacks run from a side lane.",
+  "fa09_village_crowd_before_hut": "Early morning in the Cossack village: officers, Cossacks and wailing women crowd round a hut whose doors and shutters are bolted from inside, an old woman with a haggard face sitting on a thick log with her head in her hands.",
+  "fa10_hut_door_esaul_parley": "At the barred door of the hut an old grey esaul calls to the man inside, the major and officers stand in a half circle and three Cossacks wait by the door, while the narrator quietly walks round the corner of the hut toward a shuttered window.",
+  "fa11_fortress_maxim_maximych": "In a fortress room an old staff-captain in a plain coat sits by the stove with his pipe and a glass of tea, shaking his head gravely as a younger officer tells his story.",
+  "pm01_pechorin_window_morning": "A young officer in a plain coat leans on the sill of an open window in a small room, looking out over cherry blossom at blue mountains and distant snow peaks.",
+  "pm02_boulevard_walk_to_spring": "On a sunny morning, shabby provincial families and fashionable ladies with parasols and dandies in pale-blue neckties climb a path toward the spring.",
+  "pm03_grushnitsky_at_spring": "Two young army men embrace beside the little bath-house at the spring; one, a cadet in a grey greatcoat, has a crutch.",
+  "pm04_two_ladies_pass_the_spring": "An older lady and a slim young girl in pearl-grey walk toward the well while two army men watch from the corner of the house.",
+  "pm05_dramatic_pose_at_the_well": "A lame cadet strikes a dramatic pose on his crutch beside the well while a young princess turns her head and his friend stands smiling.",
+  "pm06_the_dropped_glass": "A slim girl in grey bends to pick up a glass from the sand and hand it to a cadet on a crutch, while an older princess sits on a bench in the gallery.",
+  "pm07_werner_the_doctor_calls": "A small frail doctor in yellow gloves sits by the open window across a small table from the officer who talks with him.",
+  "pm08_flies_and_news": "In a hot room the officer lies on the divan with hands behind his head staring at the ceiling while the doctor sits in an armchair; flies drift in the sunlight.",
+  "pm09_werner_tells_the_gossip": "In the afternoon the doctor leans forward in his armchair to tell the officer on the divan the gossip; the officer smiles at the ceiling.",
+  "pm10_the_mole_on_her_cheek": "The doctor lays a hand on the pale officer's chest while the officer looks away toward the window.",
+  "pm11_boulevard_evening_mockery": "On the evening boulevard a haughty young princess sits with her mother among admirers on one bench, while on another an officer entertains a laughing circle.",
+  "pm12_grushnitsky_in_my_room": "A cadet in a soldier's greatcoat talks eagerly and self-importantly while the officer sits at ease in an armchair, listening with a hidden smile.",
+  "pm13_advice_and_the_silver_ring": "The cadet, red in the face, thumps the table with his fist, a silver ring on his finger, while the officer sits calmly watching.",
+  "pm14_grotto_vera": "In a rocky grotto a pale woman in a straw hat and black shawl sits on a stone bench beside an officer who holds her hand, with a storm gathering outside.",
+  "pm15_vera_husband_and_past": "In the grotto during the thunderstorm the pale woman sits close to the officer while outside the dark sky and bending bushes show the gusts.",
+  "pm16_gallop_on_the_steppe": "An officer in Circassian dress gallops a spirited horse through tall grass on the steppe beneath blue mountains, with Cossack lookout towers on either side.",
+  "pm17_ravine_cavalcade": "A party of riders in a grassy ravine halts by a brook; a cadet leads a young princess's horse by the bridle as an officer in Circassian dress emerges from behind a bush.",
+  "pm18_night_boulevard_lindens": "At night on the lime-tree boulevard a lone officer sits on a bench under the rising moon as a lame cadet hurries toward him along the path.",
+  "pm19_restaurant_ball_hall": "Seen from the dark outside, a cadet presses his face to a window glass looking at ladies waltzing in a candle-lit ballroom.",
+  "pm20_waltz_and_the_drunken_gentleman": "An officer waltzes with a young princess in a pale gown while a flushed drunken gentleman with long moustaches approaches and a dragoon captain and comrades laugh at the edge of the floor.",
+  "pm21_mazurka_conversation": "During the mazurka an officer and a young princess sit side by side on a settee at the edge of the floor, while a small doctor in black stands by the supper table.",
+  "pm22_boulevard_grushnitsky_thanks": "On the evening boulevard a cadet grips an officer's hand with theatrical rapture while strollers pass under the trees.",
+  "pm23_evening_at_the_ligovskoys": "In the Ligovskoys' drawing-room guests take tea while a young princess sits at the piano, a cadet leans on it gazing at her, and a pale woman speaks to an officer at the window.",
+  "pm24_the_gastronomic_remark": "A young princess rises from the piano with a teasing face toward an officer who stands apart smiling, while a cadet watches her from a chair.",
+  "pm25_may29_well_yawn": "On a bright morning at the spring a young princess sits turned away from a talkative cadet, yawning into her gloved hand, while an officer watches from beside a column.",
+  "pm26_journal_by_the_window": "An officer sits alone at a writing desk by the window, head on his hand, with an open journal and a pen, looking out at the garden and the slope.",
+  "pm27_grushnitsky_promoted": "A delighted young man bursts in and embraces the officer, a bottle of champagne and glasses on the table, while the small doctor in black stands in the doorway with a dry smile.",
+  "pm28_the_chasm_walk": "At evening a company climbs a narrow path on the slope of Mashuk between bushes and rocks while an officer helps a young princess up the path.",
+  "pm29_compassion_at_the_halt": "At dusk at the edge of the Chasm a young princess stands on an officer's arm with wet eyes while other ladies cover their eyes a little way off.",
+  "pm30_the_evening_at_the_princess": "Late in the evening in the drawing-room an officer tells stories to a young princess who listens intently, while a pale woman sits in the shadow of an armchair by the window.",
+  "pm31_grushnitsky_dressing_for_ball": "Grushnitsky in a green dress uniform with huge gold epaulets and a chain admires himself before a tall mirror while Pechorin watches coolly from an armchair.",
+  "pm32_walk_to_the_assembly_and_ballroom": "In the lit ballroom Princess Mary in white holds a fan to her lips while Grushnitsky talks to her and Pechorin comes up behind.",
+  "pm33_mazurka_and_supper_after_ball": "Couples dance the mazurka under chandeliers; Pechorin dances with Mary in white while Grushnitsky glowers at the edge and officers whisper at a supper table.",
+  "pm34_veras_carriage_on_the_road": "On a morning street a carriage with Vera and her elderly husband drives away while Pechorin stands in the road watching it pass.",
+  "pm36_werner_visits_pechorin": "Doctor Werner and Pechorin sit at a tea table by a sunny window in Pechorin's lodging, Werner smiling slyly.",
+  "pm37_kislovodsk_narzan_valley": "A green valley at Kislovodsk with lime avenues and a stream; Pechorin at a window raises a lorgnette toward a distant balcony.",
+  "pm38_vera_and_the_women": "At dusk the Ligovskoys' carriage has arrived at the Kislovodsk house; the princess, Mary and Vera stand on the steps and Pechorin greets them.",
+  "pm39_ring_rock_and_the_ford": "Pechorin leads Mary's horse across a shallow river at sunset, with the rock called the Ring glowing behind and the cavalcade on the far bank.",
+  "pm40_mary_declares_on_the_ride_home": "At dusk on the mountain road Mary reins in her horse beside Pechorin while the rest of the party trots away ahead.",
+  "pm42_conspiracy_overheard_at_the_window": "Through an open window, drunken officers around a table with bottles, the dragoon captain and Grushnitsky among them, while a cloaked Pechorin listens in the dark outside.",
+  "pm44_mary_at_the_well_rejected": "At the Narzan well Mary clasps Pechorin's hands while Princess Ligovskaya and Vera's husband walk away among the promenaders.",
+  "pm46_conjurer_poster_at_restaurant": "Visitors in summer clothes read a long poster announcing a conjurer beside the restaurant door in the sun.",
+  "pm49_marys_lit_window_from_the_balcony": "At night Pechorin stands in the dark garden outside a lit window where Mary sits on her bed in a crimson shawl over a book; knotted shawls hang from the balcony above.",
+  "pm51_breakfast_overheard_at_restaurant_door": "Pechorin and Vera's husband breakfast at a table beside the open door of a room where young men talk; invalids with glasses walk the lime avenue.",
+  "pm52_grushnitskys_slander_and_challenge": "Grushnitsky, red-faced, stands before a table of young men with the dragoon captain beside him while Pechorin appears in the doorway.",
+  "pm53_porch_challenge_and_vera_husband": "On the restaurant steps Pechorin speaks calmly to the dragoon captain while Vera's husband takes his hand.",
+  "pm55_werner_reports_the_conspiracy": "In the afternoon sun Werner, in coat and galoshes, reports to a calm Pechorin who lounges on a sofa with a pipe.",
+  "pm56_night_before_the_duel_reflections": "At two in the morning Pechorin sits alone at a table by one candle, writing in his journal in a locked room.",
+  "pm57_fortress_n_rainy_window": "On a rainy autumn day Pechorin sits at a window of a fortress room with a notebook; grey cloud hides the mountains and the coat of the absent Maxim Maximych hangs on a peg.",
+  "pm59_morning_ride_into_the_gorge": "At dawn Pechorin and Werner ride into a green gorge across a stream, with a small fortress behind them and snow peaks beyond.",
+  "pm61_meeting_at_foot_of_the_rock": "At the foot of a steep rock a path zigzags to a ledge where three men wait; Pechorin looks at his watch below, with horses tied in the bushes.",
+  "pm62_conditions_set_at_the_cliff_foot": "Pechorin points up at a narrow ledge on the cliff while Grushnitsky stands pale and the seconds and doctor look on.",
+  "pm64_the_ledge_before_the_shots": "Six men stand on a sandy ledge over a chasm among golden mist and a sea of peaks while the doctor holds up a silver coin.",
+  "pm65_ledge_after_the_first_shot": "On the ledge a thin drift of smoke rises over the edge as Pechorin steps back and the seconds embrace Grushnitsky.",
+  "pm66_the_pistol_reloaded": "The doctor crouches to reload a pistol while the dragoon captain protests and Grushnitsky stands with bowed head on the sunlit ledge.",
+  "pm68_two_notes_werner_and_vera": "Pechorin sits at a candlelit table with two folded notes, a servant waiting in the lit doorway.",
+  "pm69_veras_letter_continued": "At dusk Pechorin gallops a foaming horse along a stony road by a roaring river under a black cloud.",
+  "pm71_dead_horse_and_tears_on_the_steppe": "On a moonlit steppe the fallen horse lies on the road and Pechorin lies face down in the wet grass, weeping.",
+  "pm72_werners_warning_at_night": "Pechorin sits by the open night window above the river and the dark house of the princess while Werner leaves through the lit doorway.",
+  "pm73_princess_ligovskaya_proposes": "In a morning drawing-room the stout princess drums her fingers on the table and speaks tearfully to the silent Pechorin.",
+  "pm74_last_talk_with_mary": "Mary, thin and pale, sits with folded hands and looks up at Pechorin who stands stiff and cold before her."
+ },
+ "focus": {
+  "fw_preface_desk": [
+   [
+    0.42,
+    0.6
+   ],
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.8,
+    0.45
+   ]
+  ],
+  "b01_koishaur_valley_dusk": [
+   [
+    0.6,
+    0.7
+   ],
+   [
+    0.3,
+    0.3
+   ],
+   [
+    0.82,
+    0.5
+   ]
+  ],
+  "b03_ascent_conversation": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.2,
+    0.5
+   ]
+  ],
+  "b05_station_blizzard": [
+   [
+    0.74,
+    0.5
+   ],
+   [
+    0.35,
+    0.72
+   ],
+   [
+    0.55,
+    0.35
+   ]
+  ],
+  "b06_hut_conversation_ossetians": [
+   [
+    0.52,
+    0.6
+   ],
+   [
+    0.3,
+    0.68
+   ],
+   [
+    0.8,
+    0.5
+   ]
+  ],
+  "b08_fortress_new_officer": [
+   [
+    0.45,
+    0.62
+   ],
+   [
+    0.7,
+    0.72
+   ],
+   [
+    0.22,
+    0.5
+   ]
+  ],
+  "b10_aul_arrival": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.85,
+    0.6
+   ]
+  ],
+  "b12_bela_and_kazbich_portrait": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.72,
+    0.62
+   ],
+   [
+    0.14,
+    0.55
+   ]
+  ],
+  "b14_kazbich_tells_of_horse": [
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.52,
+    0.52
+   ],
+   [
+    0.82,
+    0.6
+   ]
+  ],
+  "b15_azamat_pleads": [
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.62,
+    0.5
+   ],
+   [
+    0.14,
+    0.6
+   ]
+  ],
+  "b16_quarrel_song_chase": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.8,
+    0.48
+   ],
+   [
+    0.15,
+    0.45
+   ]
+  ],
+  "b18_azamat_baited": [
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.55,
+    0.68
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "b20_kazbich_loses_horse": [
+   [
+    0.5,
+    0.58
+   ],
+   [
+    0.78,
+    0.5
+   ],
+   [
+    0.22,
+    0.6
+   ]
+  ],
+  "b21_maxim_visits_pechorin": [
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.42,
+    0.62
+   ],
+   [
+    0.15,
+    0.55
+   ]
+  ],
+  "b23_hut_bela_question_window": [
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.68,
+    0.45
+   ],
+   [
+    0.22,
+    0.5
+   ]
+  ],
+  "b25_the_wager": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.2,
+    0.62
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "b27_hut_the_prince_killed": [
+   [
+    0.4,
+    0.62
+   ],
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.88,
+    0.35
+   ]
+  ],
+  "b29_ascent_to_gud_gora": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.2,
+    0.8
+   ]
+  ],
+  "b31_descent_gud_gora": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.18,
+    0.6
+   ],
+   [
+    0.75,
+    0.3
+   ]
+  ],
+  "b33_cross_mountain_road": [
+   [
+    0.55,
+    0.3
+   ],
+   [
+    0.4,
+    0.72
+   ],
+   [
+    0.15,
+    0.6
+   ]
+  ],
+  "b34_blizzard_to_kobi": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.18,
+    0.45
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "b36_bela_dancing_memory": [
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.74,
+    0.5
+   ],
+   [
+    0.52,
+    0.75
+   ]
+  ],
+  "b38_bela_comforted": [
+   [
+    0.55,
+    0.45
+   ],
+   [
+    0.36,
+    0.5
+   ],
+   [
+    0.5,
+    0.78
+   ]
+  ],
+  "b40_sentry_shoots_at_kazbich": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.85,
+    0.38
+   ],
+   [
+    0.3,
+    0.62
+   ]
+  ],
+  "b43_pechorin_confession": [
+   [
+    0.34,
+    0.55
+   ],
+   [
+    0.56,
+    0.62
+   ],
+   [
+    0.74,
+    0.52
+   ]
+  ],
+  "b44_hut_byron_drinkers": [
+   [
+    0.32,
+    0.62
+   ],
+   [
+    0.62,
+    0.62
+   ],
+   [
+    0.9,
+    0.3
+   ]
+  ],
+  "b46_chase_across_steppe": [
+   [
+    0.3,
+    0.72
+   ],
+   [
+    0.76,
+    0.55
+   ],
+   [
+    0.1,
+    0.48
+   ]
+  ],
+  "b47_ride_back_with_wounded_bela": [
+   [
+    0.62,
+    0.58
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "b49_bela_second_day_night": [
+   [
+    0.3,
+    0.68
+   ],
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.8,
+    0.56
+   ]
+  ],
+  "b51_after_the_death_rampart": [
+   [
+    0.4,
+    0.68
+   ],
+   [
+    0.62,
+    0.62
+   ],
+   [
+    0.3,
+    0.3
+   ]
+  ],
+  "mm01_vladikavkaz_inn_window": [
+   [
+    0.3,
+    0.45
+   ],
+   [
+    0.72,
+    0.6
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "mm02_inn_yard_arrival_sunset": [
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.78,
+    0.72
+   ],
+   [
+    0.2,
+    0.35
+   ]
+  ],
+  "mm04_inn_gate_waiting_night": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.82,
+    0.35
+   ],
+   [
+    0.3,
+    0.4
+   ]
+  ],
+  "mm06_pechorin_on_bench": [
+   [
+    0.45,
+    0.5
+   ],
+   [
+    0.75,
+    0.6
+   ],
+   [
+    0.2,
+    0.3
+   ]
+  ],
+  "mm07_gate_meeting": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.34,
+    0.45
+   ],
+   [
+    0.7,
+    0.42
+   ]
+  ],
+  "mm08_carriage_leaves": [
+   [
+    0.7,
+    0.5
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.55,
+    0.8
+   ]
+  ],
+  "mm09_yard_papers": [
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.38,
+    0.62
+   ],
+   [
+    0.5,
+    0.85
+   ]
+  ],
+  "mm10_inn_parting": [
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.65,
+    0.5
+   ],
+   [
+    0.82,
+    0.35
+   ]
+  ],
+  "t01_travellers_desk_preface": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.62,
+    0.7
+   ],
+   [
+    0.3,
+    0.3
+   ]
+  ],
+  "t02_taman_arrival_night": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.88,
+    0.45
+   ]
+  ],
+  "t03_blind_boy_at_the_door": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.58,
+    0.45
+   ],
+   [
+    0.3,
+    0.6
+   ]
+  ],
+  "t04_hut_interior_night_watch": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.82,
+    0.38
+   ],
+   [
+    0.22,
+    0.8
+   ]
+  ],
+  "t05_taman_shore_storm_night": [
+   [
+    0.5,
+    0.62
+   ],
+   [
+    0.9,
+    0.78
+   ],
+   [
+    0.3,
+    0.35
+   ]
+  ],
+  "t07_taman_morning_window_and_fortress": [
+   [
+    0.35,
+    0.35
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "t09_taman_girl_on_the_roof": [
+   [
+    0.3,
+    0.3
+   ],
+   [
+    0.7,
+    0.72
+   ],
+   [
+    0.45,
+    0.55
+   ]
+  ],
+  "t10_taman_girl_and_old_woman": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.78,
+    0.5
+   ]
+  ],
+  "t11_taman_doorway_talk": [
+   [
+    0.45,
+    0.35
+   ],
+   [
+    0.65,
+    0.4
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "t12_taman_hut_candle_evening": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.8
+   ],
+   [
+    0.82,
+    0.55
+   ]
+  ],
+  "t13_taman_night_boat": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.82,
+    0.72
+   ]
+  ],
+  "t14_taman_smugglers_on_shore": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.12,
+    0.12
+   ]
+  ],
+  "t15_taman_sail_into_moonlight": [
+   [
+    0.7,
+    0.55
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.1,
+    0.45
+   ]
+  ],
+  "fa01_stanitsa_card_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.2,
+    0.5
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "fa03_major_room_the_bet": [
+   [
+    0.22,
+    0.45
+   ],
+   [
+    0.55,
+    0.62
+   ],
+   [
+    0.8,
+    0.5
+   ]
+  ],
+  "fa05_ace_of_hearts_falls": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.3
+   ],
+   [
+    0.7,
+    0.75
+   ]
+  ],
+  "fa06_stanitsa_street_moonrise": [
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.72,
+    0.78
+   ],
+   [
+    0.2,
+    0.55
+   ]
+  ],
+  "fa07_lane_slain_pig": [
+   [
+    0.42,
+    0.72
+   ],
+   [
+    0.78,
+    0.5
+   ],
+   [
+    0.2,
+    0.4
+   ]
+  ],
+  "fa09_village_crowd_before_hut": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.22,
+    0.75
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "fa10_hut_door_esaul_parley": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.9,
+    0.6
+   ]
+  ],
+  "fa11_fortress_maxim_maximych": [
+   [
+    0.7,
+    0.55
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "pm01_pechorin_window_morning": [
+   [
+    0.45,
+    0.42
+   ],
+   [
+    0.64,
+    0.3
+   ],
+   [
+    0.2,
+    0.62
+   ]
+  ],
+  "pm02_boulevard_walk_to_spring": [
+   [
+    0.2,
+    0.85
+   ],
+   [
+    0.42,
+    0.75
+   ],
+   [
+    0.7,
+    0.6
+   ]
+  ],
+  "pm03_grushnitsky_at_spring": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.35,
+    0.35
+   ],
+   [
+    0.2,
+    0.3
+   ]
+  ],
+  "pm04_two_ladies_pass_the_spring": [
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.88,
+    0.7
+   ],
+   [
+    0.2,
+    0.6
+   ]
+  ],
+  "pm05_dramatic_pose_at_the_well": [
+   [
+    0.45,
+    0.45
+   ],
+   [
+    0.74,
+    0.6
+   ],
+   [
+    0.2,
+    0.6
+   ]
+  ],
+  "pm06_the_dropped_glass": [
+   [
+    0.55,
+    0.65
+   ],
+   [
+    0.74,
+    0.55
+   ],
+   [
+    0.35,
+    0.62
+   ]
+  ],
+  "pm07_werner_the_doctor_calls": [
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.35,
+    0.6
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "pm08_flies_and_news": [
+   [
+    0.75,
+    0.7
+   ],
+   [
+    0.2,
+    0.62
+   ],
+   [
+    0.18,
+    0.25
+   ]
+  ],
+  "pm09_werner_tells_the_gossip": [
+   [
+    0.2,
+    0.72
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.85,
+    0.3
+   ]
+  ],
+  "pm10_the_mole_on_her_cheek": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.58,
+    0.5
+   ],
+   [
+    0.78,
+    0.35
+   ]
+  ],
+  "pm11_boulevard_evening_mockery": [
+   [
+    0.2,
+    0.75
+   ],
+   [
+    0.75,
+    0.7
+   ],
+   [
+    0.5,
+    0.65
+   ]
+  ],
+  "pm12_grushnitsky_in_my_room": [
+   [
+    0.38,
+    0.45
+   ],
+   [
+    0.72,
+    0.62
+   ],
+   [
+    0.2,
+    0.3
+   ]
+  ],
+  "pm13_advice_and_the_silver_ring": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.38,
+    0.35
+   ],
+   [
+    0.78,
+    0.6
+   ]
+  ],
+  "pm14_grotto_vera": [
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.6,
+    0.4
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "pm15_vera_husband_and_past": [
+   [
+    0.8,
+    0.65
+   ],
+   [
+    0.3,
+    0.35
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "pm16_gallop_on_the_steppe": [
+   [
+    0.58,
+    0.6
+   ],
+   [
+    0.15,
+    0.45
+   ],
+   [
+    0.9,
+    0.6
+   ]
+  ],
+  "pm17_ravine_cavalcade": [
+   [
+    0.55,
+    0.65
+   ],
+   [
+    0.85,
+    0.6
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "pm18_night_boulevard_lindens": [
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.68,
+    0.65
+   ],
+   [
+    0.65,
+    0.3
+   ]
+  ],
+  "pm19_restaurant_ball_hall": [
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.55,
+    0.6
+   ],
+   [
+    0.6,
+    0.25
+   ]
+  ],
+  "pm20_waltz_and_the_drunken_gentleman": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.8,
+    0.65
+   ],
+   [
+    0.14,
+    0.65
+   ]
+  ],
+  "pm21_mazurka_conversation": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.78,
+    0.7
+   ],
+   [
+    0.6,
+    0.15
+   ]
+  ],
+  "pm22_boulevard_grushnitsky_thanks": [
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.65,
+    0.45
+   ]
+  ],
+  "pm23_evening_at_the_ligovskoys": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.78,
+    0.65
+   ],
+   [
+    0.2,
+    0.65
+   ]
+  ],
+  "pm24_the_gastronomic_remark": [
+   [
+    0.62,
+    0.65
+   ],
+   [
+    0.17,
+    0.65
+   ],
+   [
+    0.85,
+    0.65
+   ]
+  ],
+  "pm25_may29_well_yawn": [
+   [
+    0.4,
+    0.62
+   ],
+   [
+    0.55,
+    0.62
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "pm26_journal_by_the_window": [
+   [
+    0.75,
+    0.62
+   ],
+   [
+    0.5,
+    0.66
+   ],
+   [
+    0.22,
+    0.35
+   ]
+  ],
+  "pm27_grushnitsky_promoted": [
+   [
+    0.35,
+    0.55
+   ],
+   [
+    0.6,
+    0.75
+   ],
+   [
+    0.87,
+    0.62
+   ]
+  ],
+  "pm28_the_chasm_walk": [
+   [
+    0.45,
+    0.68
+   ],
+   [
+    0.58,
+    0.8
+   ],
+   [
+    0.62,
+    0.55
+   ]
+  ],
+  "pm29_compassion_at_the_halt": [
+   [
+    0.36,
+    0.75
+   ],
+   [
+    0.7,
+    0.75
+   ],
+   [
+    0.5,
+    0.6
+   ]
+  ],
+  "pm30_the_evening_at_the_princess": [
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.62,
+    0.72
+   ],
+   [
+    0.88,
+    0.75
+   ]
+  ],
+  "pm31_grushnitsky_dressing_for_ball": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.3,
+    0.3
+   ],
+   [
+    0.68,
+    0.5
+   ]
+  ],
+  "pm32_walk_to_the_assembly_and_ballroom": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.28,
+    0.55
+   ],
+   [
+    0.68,
+    0.6
+   ]
+  ],
+  "pm33_mazurka_and_supper_after_ball": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.93,
+    0.6
+   ],
+   [
+    0.08,
+    0.6
+   ]
+  ],
+  "pm34_veras_carriage_on_the_road": [
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.78,
+    0.6
+   ],
+   [
+    0.52,
+    0.65
+   ]
+  ],
+  "pm36_werner_visits_pechorin": [
+   [
+    0.32,
+    0.65
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "pm37_kislovodsk_narzan_valley": [
+   [
+    0.19,
+    0.55
+   ],
+   [
+    0.75,
+    0.4
+   ],
+   [
+    0.5,
+    0.65
+   ]
+  ],
+  "pm38_vera_and_the_women": [
+   [
+    0.62,
+    0.8
+   ],
+   [
+    0.8,
+    0.8
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "pm39_ring_rock_and_the_ford": [
+   [
+    0.5,
+    0.8
+   ],
+   [
+    0.44,
+    0.45
+   ],
+   [
+    0.75,
+    0.7
+   ]
+  ],
+  "pm40_mary_declares_on_the_ride_home": [
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.62,
+    0.65
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "pm42_conspiracy_overheard_at_the_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.07,
+    0.4
+   ],
+   [
+    0.65,
+    0.65
+   ]
+  ],
+  "pm44_mary_at_the_well_rejected": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.8,
+    0.65
+   ],
+   [
+    0.5,
+    0.25
+   ]
+  ],
+  "pm46_conjurer_poster_at_restaurant": [
+   [
+    0.65,
+    0.4
+   ],
+   [
+    0.4,
+    0.8
+   ],
+   [
+    0.75,
+    0.8
+   ]
+  ],
+  "pm49_marys_lit_window_from_the_balcony": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.28,
+    0.85
+   ],
+   [
+    0.75,
+    0.3
+   ]
+  ],
+  "pm51_breakfast_overheard_at_restaurant_door": [
+   [
+    0.75,
+    0.9
+   ],
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.76,
+    0.5
+   ]
+  ],
+  "pm52_grushnitskys_slander_and_challenge": [
+   [
+    0.35,
+    0.62
+   ],
+   [
+    0.78,
+    0.55
+   ],
+   [
+    0.45,
+    0.4
+   ]
+  ],
+  "pm53_porch_challenge_and_vera_husband": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.7,
+    0.58
+   ],
+   [
+    0.45,
+    0.4
+   ]
+  ],
+  "pm55_werner_reports_the_conspiracy": [
+   [
+    0.62,
+    0.65
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.78,
+    0.25
+   ]
+  ],
+  "pm56_night_before_the_duel_reflections": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.1,
+    0.5
+   ]
+  ],
+  "pm57_fortress_n_rainy_window": [
+   [
+    0.38,
+    0.7
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.1,
+    0.35
+   ]
+  ],
+  "pm59_morning_ride_into_the_gorge": [
+   [
+    0.33,
+    0.62
+   ],
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "pm61_meeting_at_foot_of_the_rock": [
+   [
+    0.63,
+    0.6
+   ],
+   [
+    0.3,
+    0.15
+   ],
+   [
+    0.8,
+    0.8
+   ]
+  ],
+  "pm62_conditions_set_at_the_cliff_foot": [
+   [
+    0.28,
+    0.55
+   ],
+   [
+    0.8,
+    0.12
+   ],
+   [
+    0.5,
+    0.6
+   ]
+  ],
+  "pm64_the_ledge_before_the_shots": [
+   [
+    0.5,
+    0.78
+   ],
+   [
+    0.25,
+    0.55
+   ],
+   [
+    0.82,
+    0.55
+   ]
+  ],
+  "pm65_ledge_after_the_first_shot": [
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.72,
+    0.6
+   ],
+   [
+    0.82,
+    0.72
+   ]
+  ],
+  "pm66_the_pistol_reloaded": [
+   [
+    0.47,
+    0.75
+   ],
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.68,
+    0.5
+   ]
+  ],
+  "pm68_two_notes_werner_and_vera": [
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.28,
+    0.7
+   ],
+   [
+    0.83,
+    0.55
+   ]
+  ],
+  "pm69_veras_letter_continued": [
+   [
+    0.55,
+    0.55
+   ],
+   [
+    0.2,
+    0.9
+   ],
+   [
+    0.8,
+    0.3
+   ]
+  ],
+  "pm71_dead_horse_and_tears_on_the_steppe": [
+   [
+    0.28,
+    0.9
+   ],
+   [
+    0.62,
+    0.8
+   ],
+   [
+    0.1,
+    0.7
+   ]
+  ],
+  "pm72_werners_warning_at_night": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.17,
+    0.5
+   ],
+   [
+    0.8,
+    0.5
+   ]
+  ],
+  "pm73_princess_ligovskaya_proposes": [
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.84,
+    0.2
+   ]
+  ],
+  "pm74_last_talk_with_mary": [
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.7,
+    0.3
+   ]
+  ]
+ },
+ "fx": {
+  "fw_preface_desk": "flicker",
+  "b05_station_blizzard": "snow",
+  "b06_hut_conversation_ossetians": "flicker",
+  "b12_bela_and_kazbich_portrait": "flicker",
+  "b16_quarrel_song_chase": "flicker",
+  "b27_hut_the_prince_killed": "flicker",
+  "b33_cross_mountain_road": "snow",
+  "b34_blizzard_to_kobi": "snow",
+  "b36_bela_dancing_memory": "flicker",
+  "b43_pechorin_confession": "flicker",
+  "b44_hut_byron_drinkers": "flicker",
+  "b47_ride_back_with_wounded_bela": "flicker",
+  "b49_bela_second_day_night": "flicker",
+  "t01_travellers_desk_preface": "flicker",
+  "t04_hut_interior_night_watch": "flicker",
+  "t12_taman_hut_candle_evening": "flicker",
+  "fa01_stanitsa_card_table": "flicker",
+  "fa03_major_room_the_bet": "flicker",
+  "fa11_fortress_maxim_maximych": "flicker",
+  "pm19_restaurant_ball_hall": "flicker",
+  "pm20_waltz_and_the_drunken_gentleman": "flicker",
+  "pm21_mazurka_conversation": "flicker",
+  "pm23_evening_at_the_ligovskoys": "flicker",
+  "pm24_the_gastronomic_remark": "flicker",
+  "pm30_the_evening_at_the_princess": "flicker",
+  "pm31_grushnitsky_dressing_for_ball": "flicker",
+  "pm32_walk_to_the_assembly_and_ballroom": "flicker",
+  "pm33_mazurka_and_supper_after_ball": "flicker",
+  "pm42_conspiracy_overheard_at_the_window": "flicker",
+  "pm56_night_before_the_duel_reflections": "flicker",
+  "pm57_fortress_n_rainy_window": "rain",
+  "pm68_two_notes_werner_and_vera": "flicker"
+ },
+ "glossary": [
+  [
+   "Line",
+   "The Caucasian Line, the chain of Russian forts and Cossack settlements along the Terek and Kuban rivers facing the mountain peoples."
+  ],
+  [
+   "Tiflis",
+   "The Georgian capital, now Tbilisi, then the seat of Russian government in the Transcaucasus."
+  ],
+  [
+   "post-horses",
+   "Horses hired at relay stations along the road; travelling post meant changing teams at each station."
+  ],
+  [
+   "chinar",
+   "The oriental plane tree, a tall tree of the Caucasus and the Near East."
+  ],
+  [
+   "duhan",
+   "A small roadside tavern or inn in the Caucasus."
+  ],
+  [
+   "saklya",
+   "A mountaineer's low stone or clay dwelling with a flat roof."
+  ],
+  [
+   "aul",
+   "A mountain village in the Caucasus."
+  ],
+  [
+   "burka",
+   "A felt cloak of the Caucasian mountaineers, worn also by Russian officers."
+  ],
+  [
+   "beshmet",
+   "A fitted quilted coat worn by Caucasian men under the outer coat."
+  ],
+  [
+   "cherkeska, beshmet",
+   "The cherkeska is the Caucasian long coat with cartridge-pockets on the chest; the beshmet is the close-fitting quilted coat worn under it."
+  ],
+  [
+   "kunak",
+   "A friend and guest bound by the mountaineers' law of hospitality; a sworn friend."
+  ],
+  [
+   "dzhigit",
+   "A skilled mountain horseman and warrior; dzhigitovka is trick-riding."
+  ],
+  [
+   "abrek",
+   "A mountaineer outlaw who raided the Russians."
+  ],
+  [
+   "yaman",
+   "Tatar word meaning bad, evil."
+  ],
+  [
+   "gurda",
+   "A famous kind of fine steel blade of the Caucasus."
+  ],
+  [
+   "kalym",
+   "The bride-price paid by the groom to the bride's family."
+  ],
+  [
+   "bouza",
+   "A mildly alcoholic millet drink of the mountain peoples."
+  ],
+  [
+   "peri",
+   "A beautiful fairy or spirit of Persian legend."
+  ],
+  [
+   "Karagyoz",
+   "The horse's name, Turkic for \"black eye\"."
+  ],
+  [
+   "Cross Mountain",
+   "The Krestovaya Gora, the high pass on the Georgian Military Road with a stone cross."
+  ],
+  [
+   "Kabarda",
+   "The land of the Kabardian people, famed for its horses and horsemen."
+  ],
+  [
+   "Circassian",
+   "The Russian term covered several mountain peoples of the northwest Caucasus; here used for mountaineers loosely."
+  ],
+  [
+   "Ossetian",
+   "An inhabitant of Ossetia, in the central Caucasus; Ossetians were often hired as drivers and guides."
+  ],
+  [
+   "Chechen",
+   "A native of Chechnya, then the fiercest enemy of the Russians in the Caucasus."
+  ],
+  [
+   "Tatar",
+   "The Russian word for any Turkic-speaking Muslim of the Caucasus."
+  ],
+  [
+   "giaour",
+   "A Turkic term of contempt for unbelievers, here the Russians."
+  ],
+  [
+   "Yermolov",
+   "General Alexei Petrovich Yermolov, who ordered the cross restored in 1824."
+  ],
+  [
+   "Stavropol",
+   "The fortress town on the northern edge of the Caucasus, headquarters of the Line."
+  ],
+  [
+   "okazia",
+   "A convoy of infantry and a cannon escorting baggage trains along the dangerous military road; the word also means an \"occurrence\" or \"mess\", hence the pun."
+  ],
+  [
+   "Vladikavkaz",
+   "The Russian fortress town at the northern end of the Georgian Military Road."
+  ],
+  [
+   "Kazbek",
+   "The mountain, and also the post station at its foot on the Georgian Military Road."
+  ],
+  [
+   "samovar",
+   "A metal urn with a tap and a chimney, heated with charcoal, for making tea."
+  ],
+  [
+   "Kakhetian",
+   "Wine of Kakheti, the wine region of eastern Georgia."
+  ],
+  [
+   "staff-captain",
+   "Russian shtabs-kapitan, the lowest captain's rank, immediately under captain."
+  ],
+  [
+   "ensign",
+   "Russian praporshchik, the lowest commissioned officer rank."
+  ],
+  [
+   "cadet",
+   "The Russian junker: a young man of gentle birth serving in the ranks as a soldier while waiting for an officer's commission."
+  ],
+  [
+   "verst",
+   "A Russian measure of distance, about two-thirds of a mile (1.07 km)."
+  ],
+  [
+   "sazhen",
+   "A Russian measure of length, about seven feet (2.13 m)."
+  ],
+  [
+   "rouble",
+   "The Russian silver unit of currency, divided into 100 kopecks."
+  ],
+  [
+   "kopeck",
+   "One hundredth of a rouble; \"eighty kopecks\" was the price of a small tip."
+  ],
+  [
+   "ducat",
+   "The chervonets, a gold coin worth about ten roubles."
+  ],
+  [
+   "Taman",
+   "A poor port town on the Black Sea at the mouth of the Kuban, near the Kerch strait."
+  ],
+  [
+   "Gelendzhik",
+   "A Russian fort on the Black Sea coast, Pechorin's destination."
+  ],
+  [
+   "Black Sea Cossacks",
+   "Cossack troops settled on the Taman peninsula; the Line Cossacks held the northern Caucasus frontier."
+  ],
+  [
+   "undine",
+   "A water-spirit (a mermaid-like nymph) of German legend."
+  ],
+  [
+   "Mignon",
+   "The wild young dancing girl in Goethe's novel Wilhelm Meister."
+  ],
+  [
+   "stanitsa",
+   "A Cossack village; the narrator calls it simply \"the village\"."
+  ],
+  [
+   "esaul",
+   "A Cossack captain; here the elder officer of the village Cossacks."
+  ],
+  [
+   "chikhir",
+   "New or unfinished Caucasian red wine, cheap and strong."
+  ],
+  [
+   "faro",
+   "A gambling card game (shtoss/bank) in which punters bet against a dealer's bank."
+  ],
+  [
+   "Elizabeth Spring",
+   "The Elizabeth Spring at Pyatigorsk, the chief spring where the company of the waters met in the morning."
+  ],
+  [
+   "Aeolian Harp",
+   "A small open pavilion on a rock above Pyatigorsk, a favourite viewpoint."
+  ],
+  [
+   "the Chasm",
+   "The Proval, a deep natural hollow on the slope of Mashuk near Pyatigorsk, thought then to be an extinct crater."
+  ],
+  [
+   "Kislovodsk",
+   "A spa town at the foot of the Caucasus, where Pechorin goes after leaving Pyatigorsk."
+  ],
+  [
+   "Narzan",
+   "The famous mineral spring of Kislovodsk, called the \"giants' spring\" for its healing power."
+  ],
+  [
+   "Essentuki",
+   "A Cossack settlement on the road between Kislovodsk and Pyatigorsk."
+  ],
+  [
+   "numbered button, numbered cap",
+   "Army uniforms carried the regiment's number on buttons and cap; the phrase means a plain army officer."
+  ],
+  [
+   "lorgnette",
+   "A small folding eye-glass on a handle used by ladies, and by dandies, to stare at people."
+  ],
+  [
+   "aide-de-camp",
+   "An officer attached to a general as personal assistant, a fashionable post."
+  ],
+  [
+   "dragoon",
+   "A cavalry officer; the dragoon captain here is a local mischief-maker."
+  ],
+  [
+   "second",
+   "In a duel each man has a friend, the second, who sets the conditions and sees that the rules are kept."
+  ],
+  [
+   "mazurka",
+   "A lively Polish dance, the high point of a Russian ball; the partner for it is a mark of favour."
+  ],
+  [
+   "quadrille",
+   "A square dance for four couples, danced before the mazurka."
+  ],
+  [
+   "Assembly of Nobility",
+   "The Russian provincial nobles' club-house, whose ballroom was the usual place for balls."
+  ],
+  [
+   "souls",
+   "In old Russia an estate was counted by its serfs, called \"souls\"; fifty souls is a small property."
+  ],
+  [
+   "archaluk",
+   "A Caucasian soft quilted jacket worn by locals and by officers who dressed in the mountain style."
+  ],
+  [
+   "balka",
+   "The local word for a ravine with a brook."
+  ],
+  [
+   "Nogai arba",
+   "A tall two-wheeled cart used by the Nogai Tatars of the steppe."
+  ],
+  [
+   "fievre lente",
+   "French: slow, wasting fever, meaning consumption."
+  ],
+  [
+   "gris de perles",
+   "French: pearl-grey."
+  ],
+  [
+   "couleur puce",
+   "French: flea-colour, a fashionable dark purplish brown."
+  ],
+  [
+   "Mon Dieu, un Circassien!",
+   "French: \"My God, a Circassian!\""
+  ],
+  [
+   "C'est impayable",
+   "French: it is priceless, quite beyond belief."
+  ],
+  [
+   "Finita la comedia",
+   "Italian: \"The comedy is over\", the cry at the end of a farce."
+  ],
+  [
+   "Tasso",
+   "The Italian poet of \"Jerusalem Delivered,\" in which a knight must pass an enchanted forest of terrors."
+  ]
+ ],
+ "thumb_art": "b34_blizzard_to_kobi",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVEL<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#12163a",
+  "#1a1220"
+ ],
+ "summary": "A young officer on the Caucasian line, a cold-hearted, brilliant man bored with everything: five tales of Pechorin, told by a travelling writer, by a plain old captain and by Pechorin himself in his journal. The first great Russian novel of the superfluous man.",
+ "site_description": "On a mountain road in the Caucasus a young officer-writer falls in with an old staff-captain, Maxim Maximych, who tells him about a man he served with: Grigory Alexandrovich Pechorin, brave, clever, bored and cruel without meaning to be. We hear of Bela, the Circassian princess he won and lost; of a night among smugglers at Taman; and then, in Pechorin’s own journal, of the summer at the spa of Pyatigorsk and Kislovodsk, of the cadet Grushnitsky, the cold Doctor Werner, Princess Mary and a woman he once loved, and of a duel on a ledge above a gorge. The book ends with a wager on fate, ‘The Fatalist’. Lermontov wrote the novel in his twenties and was killed in a duel at twenty-six. This audiobook gives the whole text, including the author’s foreword, in a new English translation, in a full cast.",
+ "tags": [
+  "Lermontov",
+  "Mikhail Lermontov",
+  "A Hero of Our Time",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novel",
+  "Pechorin",
+  "Caucasus",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Lermontov #audiobook #classicliterature #russianliterature #AHeroOfOurTime #publicdomain",
+ "episodes": [
+  {
+   "title": "Bela, Part One: The Wedding and the Horse",
+   "from_part": "I",
+   "to_part": "I",
+   "to_paragraph": 186,
+   "thumb_art": "b14_kazbich_tells_of_horse",
+   "blurb": "On the road through the Koishaur valley the young narrator meets Staff-Captain Maxim Maximych, who tells him of Pechorin, of a wedding in a mountain village and of the finest horse in Kabarda.",
+   "title_ru": "Бэла, часть первая: свадьба и конь",
+   "blurb_ru": "На дороге через Койшаурскую долину молодой рассказчик встречает штабс-капитана Максима Максимыча, и тот рассказывает ему о Печорине, о свадьбе в горном ауле и о лучшем коне Кабарды.",
+   "chapters": [
+    [
+     "I",
+     1,
+     "Foreword"
+    ],
+    [
+     "I",
+     6,
+     "The Koishaur valley"
+    ],
+    [
+     "I",
+     58,
+     "The fortress"
+    ],
+    [
+     "I",
+     65,
+     "The wedding at the aul"
+    ],
+    [
+     "I",
+     79,
+     "Kazbich and his horse"
+    ],
+    [
+     "I",
+     134,
+     "Pechorin’s bargain"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I",
+     1,
+     "Предисловие"
+    ],
+    [
+     "I",
+     6,
+     "Койшаурская долина"
+    ],
+    [
+     "I",
+     58,
+     "Крепость"
+    ],
+    [
+     "I",
+     65,
+     "Свадьба в ауле"
+    ],
+    [
+     "I",
+     79,
+     "Казбич и его конь"
+    ],
+    [
+     "I",
+     134,
+     "Уговор Печорина"
+    ]
+   ]
+  },
+  {
+   "title": "Bela, Part Two: Over the Cross Mountain",
+   "from_part": "I",
+   "from_paragraph": 187,
+   "to_part": "I",
+   "thumb_art": "b34_blizzard_to_kobi",
+   "blurb": "Snow on the Gud-Gora pass, and the rest of the captain’s story: Bela in the fortress, Pechorin’s restlessness, Kazbich’s revenge and the end of the tale.",
+   "title_ru": "Бэла, часть вторая: через Крестовую гору",
+   "blurb_ru": "Метель на Гуд-горе, а в рассказе штабс-капитана о Бэле — крепость, скука Печорина, месть Казбича и конец повести.",
+   "chapters": [
+    [
+     "I",
+     187,
+     "Gud-Gora"
+    ],
+    [
+     "I",
+     195,
+     "The blizzard"
+    ],
+    [
+     "I",
+     209,
+     "Bela in the fortress"
+    ],
+    [
+     "I",
+     244,
+     "Pechorin’s confession"
+    ],
+    [
+     "I",
+     254,
+     "The chase"
+    ],
+    [
+     "I",
+     273,
+     "After the death"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I",
+     187,
+     "Гуд-гора"
+    ],
+    [
+     "I",
+     195,
+     "Метель"
+    ],
+    [
+     "I",
+     209,
+     "Бэла в крепости"
+    ],
+    [
+     "I",
+     244,
+     "Исповедь Печорина"
+    ],
+    [
+     "I",
+     254,
+     "Погоня"
+    ],
+    [
+     "I",
+     273,
+     "После"
+    ]
+   ]
+  },
+  {
+   "title": "Maxim Maximych and Taman",
+   "from_part": "II",
+   "to_part": "III",
+   "thumb_art": "t14_taman_smugglers_on_shore",
+   "blurb": "At Vladikavkaz the old captain waits for the man he has loved, and the narrator reads the first pages of Pechorin’s journal: a night in the worst little town of all the seaports, and a girl who is not what she seems.",
+   "title_ru": "Максим Максимыч и Тамань",
+   "blurb_ru": "Во Владикавказе старый штабс-капитан ждёт друга, а рассказчик читает первые страницы журнала Печорина: ночь в самом скверном городишке и девушка, которая совсем не то, чем кажется.",
+   "chapters": [
+    [
+     "II",
+     1,
+     "Vladikavkaz"
+    ],
+    [
+     "II",
+     42,
+     "The meeting at the gate"
+    ],
+    [
+     "II",
+     68,
+     "The papers"
+    ],
+    [
+     "III",
+     1,
+     "Pechorin’s Journal: Preface"
+    ],
+    [
+     "III",
+     9,
+     "Taman: the hut"
+    ],
+    [
+     "III",
+     40,
+     "The girl"
+    ],
+    [
+     "III",
+     48,
+     "The night boat"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "II",
+     1,
+     "Владикавказ"
+    ],
+    [
+     "II",
+     42,
+     "Встреча у ворот"
+    ],
+    [
+     "II",
+     68,
+     "Бумаги"
+    ],
+    [
+     "III",
+     1,
+     "Журнал Печорина: предисловие"
+    ],
+    [
+     "III",
+     9,
+     "Тамань: хата"
+    ],
+    [
+     "III",
+     40,
+     "Девушка"
+    ],
+    [
+     "III",
+     48,
+     "Ночная лодка"
+    ]
+   ]
+  },
+  {
+   "title": "Princess Mary, Part One: The Waters",
+   "from_part": "IV",
+   "to_part": "IV",
+   "to_paragraph": 183,
+   "thumb_art": "pm05_dramatic_pose_at_the_well",
+   "blurb": "May at Pyatigorsk: the company of the waters, the cadet Grushnitsky in his soldier’s greatcoat, Doctor Werner, and the young Princess Mary at the spring. Pechorin begins his game.",
+   "title_ru": "Княжна Мери, часть первая: воды",
+   "blurb_ru": "Май в Пятигорске: водяное общество, юнкер Грушницкий в солдатской шинели, доктор Вернер и юная княжна Мери у колодца. Печорин начинает свою игру.",
+   "chapters": [
+    [
+     "IV",
+     1,
+     "May 11th: Pyatigorsk"
+    ],
+    [
+     "IV",
+     22,
+     "The well"
+    ],
+    [
+     "IV",
+     45,
+     "Werner"
+    ],
+    [
+     "IV",
+     99,
+     "May 16th"
+    ],
+    [
+     "IV",
+     124,
+     "The grotto"
+    ],
+    [
+     "IV",
+     148,
+     "The ride"
+    ],
+    [
+     "IV",
+     161,
+     "Night on the boulevard"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "IV",
+     1,
+     "11 мая: Пятигорск"
+    ],
+    [
+     "IV",
+     22,
+     "У колодца"
+    ],
+    [
+     "IV",
+     45,
+     "Вернер"
+    ],
+    [
+     "IV",
+     99,
+     "16 мая"
+    ],
+    [
+     "IV",
+     124,
+     "Грот"
+    ],
+    [
+     "IV",
+     148,
+     "Прогулка"
+    ],
+    [
+     "IV",
+     161,
+     "Ночь на бульваре"
+    ]
+   ]
+  },
+  {
+   "title": "Princess Mary, Part Two: The Ball",
+   "from_part": "IV",
+   "from_paragraph": 184,
+   "to_part": "IV",
+   "to_paragraph": 423,
+   "thumb_art": "pm20_waltz_and_the_drunken_gentleman",
+   "blurb": "The ball at the Assembly, the mazurka, the evenings at the Ligovskoys’, the Chasm and the long supper after the second ball; Vera leaves, and the game with Mary goes on.",
+   "title_ru": "Княжна Мери, часть вторая: бал",
+   "blurb_ru": "Бал в Собрании, мазурка, вечера у Лиговских, Провал и ужин после второго бала; Вера уезжает, а игра с Мери продолжается.",
+   "chapters": [
+    [
+     "IV",
+     184,
+     "May 21st: the ball"
+    ],
+    [
+     "IV",
+     211,
+     "The mazurka"
+    ],
+    [
+     "IV",
+     250,
+     "The Ligovskoys"
+    ],
+    [
+     "IV",
+     302,
+     "The Chasm"
+    ],
+    [
+     "IV",
+     342,
+     "June 5th: the second ball"
+    ],
+    [
+     "IV",
+     393,
+     "Vera’s carriage"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "IV",
+     184,
+     "21 мая: бал"
+    ],
+    [
+     "IV",
+     211,
+     "Мазурка"
+    ],
+    [
+     "IV",
+     250,
+     "У Лиговских"
+    ],
+    [
+     "IV",
+     302,
+     "Провал"
+    ],
+    [
+     "IV",
+     342,
+     "5 июня: второй бал"
+    ],
+    [
+     "IV",
+     393,
+     "Карета Веры"
+    ]
+   ]
+  },
+  {
+   "title": "Princess Mary, Part Three: Kislovodsk",
+   "from_part": "IV",
+   "from_paragraph": 424,
+   "to_part": "IV",
+   "to_paragraph": 604,
+   "thumb_art": "pm39_ring_rock_and_the_ford",
+   "blurb": "At Kislovodsk Vera returns, the ride to the Ring Rock ends in a confession, and the cadet’s friends prepare a plot. The night before the duel and the morning ride into the gorge.",
+   "title_ru": "Княжна Мери, часть третья: Кисловодск",
+   "blurb_ru": "В Кисловодске возвращается Вера, прогулка к Кольцу-горе кончается признанием, а друзья юнкера готовят заговор. Ночь перед дуэлью и утренний путь в ущелье.",
+   "chapters": [
+    [
+     "IV",
+     424,
+     "June 10th: Kislovodsk"
+    ],
+    [
+     "IV",
+     443,
+     "The ford"
+    ],
+    [
+     "IV",
+     457,
+     "The plot"
+    ],
+    [
+     "IV",
+     484,
+     "June 14th–15th"
+    ],
+    [
+     "IV",
+     511,
+     "June 16th"
+    ],
+    [
+     "IV",
+     547,
+     "The night before"
+    ],
+    [
+     "IV",
+     561,
+     "Into the gorge"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "IV",
+     424,
+     "10 июня: Кисловодск"
+    ],
+    [
+     "IV",
+     443,
+     "Брод"
+    ],
+    [
+     "IV",
+     457,
+     "Заговор"
+    ],
+    [
+     "IV",
+     484,
+     "14–15 июня"
+    ],
+    [
+     "IV",
+     511,
+     "16 июня"
+    ],
+    [
+     "IV",
+     547,
+     "Ночь перед дуэлью"
+    ],
+    [
+     "IV",
+     561,
+     "В ущелье"
+    ]
+   ]
+  },
+  {
+   "title": "The Duel and The Fatalist",
+   "from_part": "IV",
+   "from_paragraph": 605,
+   "to_part": "V",
+   "thumb_art": "pm59_morning_ride_into_the_gorge",
+   "blurb": "The ledge above the gorge, the conditions of the duel and its aftermath; Vera’s letter, a last talk with Princess Mary, and then ‘The Fatalist’: a bet over a card table, a pistol, and a night in a Cossack village.",
+   "title_ru": "Дуэль и Фаталист",
+   "blurb_ru": "Площадка над пропастью, условия дуэли и её последствия; письмо Веры, последний разговор с княжной Мери, а затем «Фаталист»: пари за карточным столом, пистолет и ночь в казачьей станице.",
+   "chapters": [
+    [
+     "IV",
+     605,
+     "The ledge"
+    ],
+    [
+     "IV",
+     656,
+     "The two notes"
+    ],
+    [
+     "IV",
+     663,
+     "Vera’s letter"
+    ],
+    [
+     "IV",
+     680,
+     "Princess Ligovskaya"
+    ],
+    [
+     "IV",
+     693,
+     "The last talk with Mary"
+    ],
+    [
+     "V",
+     1,
+     "The Fatalist"
+    ],
+    [
+     "V",
+     64,
+     "The village crowd"
+    ],
+    [
+     "V",
+     82,
+     "The fortress"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "IV",
+     605,
+     "Площадка"
+    ],
+    [
+     "IV",
+     656,
+     "Две записки"
+    ],
+    [
+     "IV",
+     663,
+     "Письмо Веры"
+    ],
+    [
+     "IV",
+     680,
+     "Княгиня Лиговская"
+    ],
+    [
+     "IV",
+     693,
+     "Последний разговор с Мери"
+    ],
+    [
+     "V",
+     1,
+     "Фаталист"
+    ],
+    [
+     "V",
+     64,
+     "Толпа у избы"
+    ],
+    [
+     "V",
+     82,
+     "Крепость"
+    ]
+   ]
+  }
+ ],
+ "ru": {
+  "title": "Герой нашего времени",
+  "author": "Михаил Лермонтов",
+  "names": {
+   "I": "Бэла",
+   "II": "Максим Максимыч",
+   "III": "Тамань",
+   "IV": "Княжна Мери",
+   "V": "Фаталист"
+  },
+  "note": "Роман 1840 года; издание для чтения с предисловием автора ко второму изданию и оригинальными иллюстрациями.",
+  "source_note": "Текст по lib.ru (издание 1969 года; тот же текст на az.lib.ru и в русской Викитеке), сверенный слово в слово с этими двумя копиями; исправлены четыре описки сканирования и один лишний знак кавычки, примечания составителей и переводы иностранных слов опущены, тире и кавычки диалогов приведены к обычному виду. Предисловие — предисловие автора ко второму изданию (1841). Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "На горной дороге на Кавказе молодой офицер-путешественник встречает старого штабс-капитана Максима Максимыча, и тот рассказывает ему о человеке, с которым вместе служил: Григории Александровиче Печорине, храбром, умном, скучающем и жестоком, сам того не желая. Мы услышим о Бэле, черкесской княжне, которую он получил и потерял; о ночи у контрабандистов в Тамани; а затем, в собственном журнале Печорина, о лете на водах в Пятигорске и Кисловодске, о юнкере Грушницком, холодном докторе Вернере, княжне Мери и женщине, которую он когда-то любил, и о дуэли на площадке над пропастью. Книга кончается пари о судьбе — «Фаталистом». Лермонтов написал роман двадцати с небольшим лет и был убит на дуэли в двадцать шесть. Это полный текст, с предисловием автора, в исполнении артистов по ролям.",
+  "thumb_sub": "РОМАН<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Лермонтов #аудиокнига #русскаяклассика #ГеройНашегоВремени #общественноедостояние",
+  "tags": [
+   "Лермонтов",
+   "Михаил Лермонтов",
+   "Герой нашего времени",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "роман",
+   "Печорин",
+   "Кавказ",
+   "слушать книгу"
+  ]
+ }
+}

@@ -1,0 +1,586 @@
+{
+  "slug": "who-is-happy-in-russia",
+  "prefix": "Who_Is_Happy_in_Russia",
+  "lang": "en",
+  "title": "Who Is Happy in Russia?",
+  "author": "Nikolai Nekrasov",
+  "author_ru": "Николай Некрасов",
+  "year": 1877,
+  "title_original": "Кому на Руси жить хорошо",
+  "publication_note": "written from the early 1860s until the poet’s death in 1877; the parts appeared separately, A Feast for the Whole Village in full only in 1881",
+  "source_note": "Russian text from ru.wikisource.org: Parts One to Three after N. A. Nekrasov, Complete Works and Letters, vol. 5 (Nauka), Part Four after the Maxim Moshkov library text on the same site. English text: «Who Can Be Happy and Free in Russia?», translated by Juliet M. Soskice (Oxford University Press, The World’s Classics, 1917), from Project Gutenberg, ebook #9619; in the public domain. Passages missing from that translation were translated for this edition by AI (Claude); each such passage is marked † at its beginning and end.",
+  "translated_from": "the English verse translation by Juliet M. Soskice (1917), with missing passages translated by AI (Claude)",
+  "translation": {
+    "translator": "Juliet M. Soskice",
+    "year": 1917,
+    "publisher": "Oxford University Press (The World’s Classics)",
+    "source": "Project Gutenberg",
+    "gutenberg_id": 9619,
+    "gutenberg_url": "https://www.gutenberg.org/ebooks/9619",
+    "status": "public domain",
+    "additions": "AI (Claude), 440 lines",
+    "verse": "mostly unrhymed short lines, after the metre of the original"
+  },
+  "text_note": "The English is Juliet M. Soskice’s verse translation of 1917. Where it lacks or garbles lines of the Russian text used here (mostly songs and passages of Part Four that the censor had removed from older editions), AI (Claude) translated them: 440 English lines in all, each passage marked † at its beginning and end. One song of Soskice’s in “Old and New” was moved to its place in the Russian order. By Russian line numbers within each part, the passages translated by AI are: Part One, Prologue: 316-320; Part One, II. The Village Fair: 130-138, 265, 309-313; Part One, III. The Drunken Night: 57-60, 67-73, 224-225, 230-231, 445-450, 451-453; Part One, IV. The Happy Ones: 426-431, 555-562, 697-704; The Last Landowner, I. Haymaking: 97-100; The Last Landowner, III. Klim the Elder: 172-186; The Peasant Woman, Prologue: 249-251, 286-288, 180-187; The Peasant Woman, III. Savely: 68-69, 303-307; The Peasant Woman, IV. Dyomushka: 224-225; The Peasant Woman, V. The She-Wolf: 24-29; The Peasant Woman, VI. A Hard Year: 128-139; The Peasant Woman, VII. The Governor’s Lady: 182-188; The Peasant Woman, VIII. The Woman’s Legend: 38-45; A Feast for the Whole Village, I. Bitter Songs: 1-32, 50-63, 72-75; A Feast for the Whole Village, II. Pilgrims: 68-70, 96-104; A Feast for the Whole Village, III. Old and New: 92-93, 403-449, 469-518; A Feast for the Whole Village, IV. Good Songs: 15-33, 156-161, 182-185, 195-211, 230-233, 246-249, 343-347.",
+  "parts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23"
+  ],
+  "names": {
+    "1": "Part One. Prologue",
+    "2": "I. The Priest",
+    "3": "II. The Village Fair",
+    "4": "III. The Drunken Night",
+    "5": "IV. The Happy Ones",
+    "6": "V. The Landowner",
+    "7": "The Last Landowner. I. Haymaking",
+    "8": "II. The Die-Hard",
+    "9": "III. Klim the Elder",
+    "10": "The Peasant Woman. Prologue",
+    "11": "I. The Wedding",
+    "12": "II. Songs",
+    "13": "III. Savely",
+    "14": "IV. Dyomushka",
+    "15": "V. The She-Wolf",
+    "16": "VI. A Hard Year",
+    "17": "VII. The Governor’s Lady",
+    "18": "VIII. The Woman’s Legend",
+    "19": "A Feast. Prologue",
+    "20": "I. Bitter Songs",
+    "21": "II. Pilgrims",
+    "22": "III. Old and New",
+    "23": "IV. Good Songs"
+  },
+  "art": {
+    "1": "1_dispute",
+    "2": "2_priest",
+    "3": "3_fair",
+    "4": "4_night",
+    "5": "5_happy",
+    "6": "6_landowner",
+    "7": "7_haymaking",
+    "8": "8_prince",
+    "9": "9_funeral_feast",
+    "10": "10_matrona",
+    "11": "11_wedding",
+    "12": "12_song",
+    "13": "13_savely",
+    "14": "14_demushka",
+    "15": "15_wolf",
+    "16": "16_hungry",
+    "17": "17_governor",
+    "18": "18_keys",
+    "19": "19_willow",
+    "20": "20_bitter_songs",
+    "21": "21_pilgrims",
+    "22": "22_old_new",
+    "23": "23_dawn"
+  },
+  "toc_num_mm": 10,
+  "art_alt": {
+    "1_dispute": "Seven peasants meet by a striped milestone on the high road and argue, waving their arms: who is happy in Russia?",
+    "2_priest": "On a spring road the seven stop a village priest in his cart and take off their caps; a rainbow hangs over the flooded fields",
+    "3_fair": "A village fair: stalls under striped awnings, a white church with green domes, a crowd of peasants, red cloth and earthen pots",
+    "4_night": "Night after the fair: the moon over the long road, carts and drunken peasants, one asleep in the ditch, and a gentleman writing in a notebook",
+    "5_happy": "Under an old linden the seven set up a pail of vodka, and the folk come one by one to prove that they are happy",
+    "6_landowner": "A round landowner jumps from his troika on the evening road and faces the seven peasants, pistol lowered, beside his old manor park",
+    "7_haymaking": "Haymaking on the water meadows by the Volga: mowers with scythes, round haystacks, and boats bringing an old prince to the bank",
+    "8_prince": "The old Prince Utyatin sits at table on the bank with his family, while the peasants play at being his serfs and bow to him",
+    "9_funeral_feast": "Evening by the Volga: the old prince is gone, and the village sits down to drink on the meadow by a bonfire, not yet knowing the meadows are lost",
+    "10_matrona": "Matrona Korchagina, a strong peasant woman in a red-bordered dress, stands with a sickle at the edge of a ripe rye field as the seven come to ask her",
+    "11_wedding": "A winter night: a young bride in a sleigh leaves her mother's house for a strange village beyond the snow",
+    "12_song": "Matrona and two of the wanderers sing together on a bench by her house at dusk, the others listening",
+    "13_savely": "Savely, the old giant with a grey mane of hair, sits in the dark pine forest of Korega with a knife and a half-made bast shoe",
+    "14_demushka": "Matrona kneels by a little grave with a wooden cross on a quiet evening hill, and old Savely stands apart with bowed head",
+    "15_wolf": "A hungry she-wolf howls on a winter hill at the edge of the village, while a woman holds her little son behind her",
+    "16_hungry": "The hungry year: a bare grey field under a heavy sky, a thin peasant among empty ears, and a mother dividing a last loaf among her children",
+    "17_governor": "Through the frosty night Matrona walks to the town, where the lamps of the governor's house shine above the snowbound street",
+    "18_keys": "A parable: the keys to women's happiness lie lost at the bottom of the deep blue sea, where a great fish swims past them",
+    "19_willow": "Under an old willow at the edge of the village the men sit on logs and feast, and the deacon's sons come to join them",
+    "20_bitter_songs": "The peasants sing their bitter songs: a bent serf toils past the landlord's white house under a red evening sky",
+    "21_pilgrims": "The pilgrim's tale of two great sinners: the old robber Kudeyar saws at a giant oak with a knife",
+    "22_old_new": "A wounded old soldier with a cross on his chest and his niece Justinushka by the Volga play on wooden spoons before the gathered village",
+    "23_dawn": "At sunrise young Grisha Dobrosklonov walks above the Volga composing his song, while barge haulers far below pull their load"
+  },
+  "focus": {
+    "1_dispute": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.65,
+        0.6
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "2_priest": [
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.25,
+        0.65
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "3_fair": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.62,
+        0.35
+      ],
+      [
+        0.85,
+        0.7
+      ]
+    ],
+    "4_night": [
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.7,
+        0.2
+      ]
+    ],
+    "5_happy": [
+      [
+        0.28,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "6_landowner": [
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.25,
+        0.65
+      ],
+      [
+        0.85,
+        0.6
+      ]
+    ],
+    "7_haymaking": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.45
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "8_prince": [
+      [
+        0.6,
+        0.55
+      ],
+      [
+        0.22,
+        0.65
+      ],
+      [
+        0.85,
+        0.5
+      ]
+    ],
+    "9_funeral_feast": [
+      [
+        0.5,
+        0.65
+      ],
+      [
+        0.22,
+        0.55
+      ],
+      [
+        0.75,
+        0.25
+      ]
+    ],
+    "10_matrona": [
+      [
+        0.62,
+        0.45
+      ],
+      [
+        0.2,
+        0.65
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "11_wedding": [
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.18,
+        0.55
+      ],
+      [
+        0.8,
+        0.25
+      ]
+    ],
+    "12_song": [
+      [
+        0.45,
+        0.6
+      ],
+      [
+        0.8,
+        0.65
+      ],
+      [
+        0.2,
+        0.3
+      ]
+    ],
+    "13_savely": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.15,
+        0.4
+      ],
+      [
+        0.85,
+        0.4
+      ]
+    ],
+    "14_demushka": [
+      [
+        0.45,
+        0.65
+      ],
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "15_wolf": [
+      [
+        0.68,
+        0.5
+      ],
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "16_hungry": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "17_governor": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.4
+      ],
+      [
+        0.5,
+        0.15
+      ]
+    ],
+    "18_keys": [
+      [
+        0.45,
+        0.75
+      ],
+      [
+        0.7,
+        0.35
+      ],
+      [
+        0.3,
+        0.25
+      ]
+    ],
+    "19_willow": [
+      [
+        0.45,
+        0.6
+      ],
+      [
+        0.78,
+        0.7
+      ],
+      [
+        0.2,
+        0.3
+      ]
+    ],
+    "20_bitter_songs": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.75,
+        0.45
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "21_pilgrims": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.65,
+        0.3
+      ],
+      [
+        0.2,
+        0.3
+      ]
+    ],
+    "22_old_new": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.2,
+        0.65
+      ],
+      [
+        0.8,
+        0.65
+      ]
+    ],
+    "23_dawn": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.72,
+        0.65
+      ],
+      [
+        0.6,
+        0.25
+      ]
+    ]
+  },
+  "fx": {
+    "9_funeral_feast": "flicker"
+  },
+  "glossary": [
+    [
+      "Pomyeshchick",
+      "Soskice’s spelling of pomeshchik, a landowner, the owner of serfs."
+    ],
+    [
+      "Barin",
+      "the master; what a peasant calls a gentleman."
+    ],
+    [
+      "Pope",
+      "here an Orthodox village priest, not the Pope of Rome."
+    ],
+    [
+      "Village names",
+      "the peasants’ villages have speaking names: Patched, Barefoot, Burnt-Out, Hungry."
+    ],
+    [
+      "Barschin, obrok",
+      "serf labour on the master’s land, and the money rent that could replace it."
+    ],
+    [
+      "Emancipation",
+      "the manifesto of 1861 that freed the serfs; the peasants had to pay for their land for many years."
+    ],
+    [
+      "Temporarily bound",
+      "freed serfs who still owed dues until the land settlement was complete."
+    ],
+    [
+      "Posrednik",
+      "the arbitrator who settled matters between landowners and freed peasants."
+    ],
+    [
+      "Volost, Government",
+      "a rural district, and a province of the Russian Empire."
+    ],
+    [
+      "Versta, sazhen, arshin",
+      "old measures: about 1.07 km, 2.13 m and 71 cm."
+    ],
+    [
+      "Kvass, kasha, stchee",
+      "a sour bread drink, porridge and cabbage soup."
+    ],
+    [
+      "Laput (lapti)",
+      "shoes plaited from bark."
+    ],
+    [
+      "Burlak",
+      "a barge hauler on the Volga."
+    ],
+    [
+      "Bogatyr",
+      "a mighty warrior of the old Russian epics."
+    ],
+    [
+      "Sevastopol",
+      "the siege of 1854–55 in the Crimean War."
+    ]
+  ],
+  "thumb_art": "1_dispute",
+  "thumb_position": "50% 60%",
+  "thumb_sub": "A POEM OF PEASANT RUSSIA",
+  "cover_bg": [
+    "#1c2448",
+    "#b89a48"
+  ],
+  "summary": "Seven peasants set out to learn who is happy in Russia. Nekrasov’s great poem of the village after serfdom, in Juliet Soskice’s translation of 1917.",
+  "site_description": "Seven peasants meet on a high road and quarrel over one question: who in Russia is happy and free? The priest, the landowner, the official, the merchant, the minister, the Tsar? They swear not to go home until they find out. On the way they meet a village fair, an old prince who will not believe the serfs are free, and Matrona, a peasant woman whose life is one long answer. Nekrasov’s great unfinished poem of Russia after the end of serfdom.",
+  "tags": [
+    "Nekrasov",
+    "Nikolai Nekrasov",
+    "Who Is Happy in Russia",
+    "Russian poetry",
+    "narrative poem",
+    "peasants",
+    "serfdom",
+    "classic literature",
+    "Russian literature",
+    "public domain",
+    "English translation",
+    "Soskice"
+  ],
+  "hashtags": "#Nekrasov #poetry #russianliterature #publicdomain",
+  "ru": {
+    "title": "Кому на Руси жить хорошо",
+    "author": "Николай Некрасов",
+    "names": {
+      "1": "Часть первая. Пролог",
+      "2": "I. Поп",
+      "3": "II. Сельская ярмонка",
+      "4": "III. Пьяная ночь",
+      "5": "IV. Счастливые",
+      "6": "V. Помещик",
+      "7": "Последыш. I. Петровки",
+      "8": "II. Помещик наш особенный",
+      "9": "III. Пошли за Власом",
+      "10": "Крестьянка. Пролог",
+      "11": "I. До замужества",
+      "12": "II. Песни",
+      "13": "III. Савелий",
+      "14": "IV. Дёмушка",
+      "15": "V. Волчица",
+      "16": "VI. Трудный год",
+      "17": "VII. Губернаторша",
+      "18": "VIII. Бабья притча",
+      "19": "Пир на весь мир",
+      "20": "I. Горькие песни",
+      "21": "II. Странники и богомольцы",
+      "22": "III. Старое и новое",
+      "23": "IV. Добрые песни"
+    },
+    "note": "Поэма. Издание для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org: части первая — третья по изданию: Н. А. Некрасов, Полное собрание сочинений и писем, т. 5 (Наука), часть четвёртая — по тексту библиотеки Максима Мошкова, размещённому там же.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст поэмы находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Семеро временнообязанных крестьян сходятся на столбовой дороге и спорят, кому живётся весело, вольготно на Руси: помещику, чиновнику, попу, купцу, министру или царю? Они зарекаются не возвращаться домой, пока не найдут ответ. По пути — сельская ярмонка, старый князь, не верящий в отмену крепости, крестьянка Матрёна Корчагина и пир на берегу Волги. Главная, незаконченная поэма Некрасова.",
+    "thumb_sub": "ПОЭМА О КРЕСТЬЯНСКОЙ РУСИ",
+    "hashtags": "#Некрасов #КомуНаРусиЖитьХорошо #поэзия #русскаяклассика #школьнаяпрограмма",
+    "tags": [
+      "Некрасов",
+      "Николай Некрасов",
+      "Кому на Руси жить хорошо",
+      "поэма",
+      "крестьяне",
+      "русская классика",
+      "школьная программа",
+      "поэзия"
+    ]
+  }
+}

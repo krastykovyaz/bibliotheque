@@ -1,0 +1,31 @@
+{
+"alignment_fixes": [
+{"chapter":"2.5.III","replace_groups_from_index":26,"replace_groups_to_index":26,"new_groups":[{"ru":[26],"en":[28,29]},{"ru":[27],"en":[30]}],"why":"RU[26] (Rostopchin's reply plus Pierre's realisation) matches EN[28,29]; RU[27] (the old prince's remark about quill-drivers) matches EN[30]."},
+{"chapter":"2.5.VI","replace_groups_from_index":11,"replace_groups_to_index":11,"new_groups":[{"ru":[11],"en":[11]},{"ru":[12,13],"en":[12]}],"why":"RU[11] (Natasha silent) = EN[11]; Marya Dmitrievna's speech RU[12,13] = EN[12]."},
+{"chapter":"2.5.VII","replace_groups_from_index":7,"replace_groups_to_index":7,"new_groups":[{"ru":[7],"en":[10,11]},{"ru":[8],"en":[12,13,14]}],"why":"RU[7] (prince's mutter, Bourienne, silent looks) = EN[10,11]; RU[8] (count returns, Natasha leaves, 'Wait, I must...', ironic glance) = EN[12,13,14]."}
+],
+"differences": [],
+"ru_fixes": [
+{"chapter":"2.5.V","old":"sourire de là mélancolie","new":"sourire de la mélancolie","why":"French 'la' wrongly printed with a grave accent."}
+],
+"en_fixes": [
+{"chapter":"2.5.V","old":"Julie said this was charming","new":"Julie said this was charming.","why":"Missing full stop."},
+{"chapter":"2.5.V","old":"Tender mélancholie, ah","new":"Tendre mélancolie, ah","why":"Wrong: the French source line reads 'Tendre mélancolie' (typo 'mélancholie' in English text)."}
+],
+"ru_source_decisions": [
+{"chapter":"2.5.V","ru_par":8,"decision":"ws","note":"WS has Latin 'y' in 'Il y a'; AZ has Cyrillic 'у' (error). Only WS's 'là' is a typo, fixed in ru_fixes."},
+{"chapter":"2.5.VII","ru_par":5,"decision":"ws","note":"AZ prints 'М-llе' with Cyrillic М and е and grave-accent 'чтò'; WS Latin 'M-lle' is correct."},
+{"chapter":"2.5.VII","ru_par":6,"decision":"ws","note":"Same: AZ 'm-llе' has a Cyrillic е; WS correct."},
+{"chapter":"2.5.VII","ru_par":7,"decision":"ws","note":"Same: AZ 'М-llе' with Cyrillic letters and 'чтò'; WS correct."}
+],
+"captions": {
+"2.5.III": {"en":"Name-day dinner at Prince Bolkónski's","ru":"Именинный обед у князя Болконского"},
+"2.5.IV": {"en":"Pierre and Princess Mary talk","ru":"Разговор Пьера с княжной Марьей"},
+"2.5.V": {"en":"Borís courts Julie Karágina","ru":"Борис и Жюли Карагина"},
+"2.5.VI": {"en":"The Rostóvs at Márya Dmítrievna's","ru":"Ростовы у Марьи Дмитриевны"},
+"2.5.VII": {"en":"Natásha's visit to the Bolkónskis","ru":"Визит Наташи к Болконским"}
+},
+"uncertain": [],
+"source_notes": "Chapters 2.5.III-VII: Maude is faithful throughout; no omissions or mistranslations found. AZ disagreements in V and VII are only Cyrillic/Latin lookalike letters and accent marks in AZ; WS is right (apart from 'là').",
+"coverage": "All five chapters (III to VII, every group, both languages) were read in full."
+}

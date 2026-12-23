@@ -1,0 +1,2285 @@
+{
+ "slug": "the-duel-chekhov",
+ "prefix": "The_Duel_Chekhov",
+ "lang": "en",
+ "title": "The Duel",
+ "author": "Anton Chekhov",
+ "author_ru": "Антон Чехов",
+ "year": 1891,
+ "title_original": "Дуэль",
+ "publication_note": "first published in 1891 in «Новое время» (September-October); a long story of a Caucasian seaside town",
+ "source_note": "Russian text from ru.wikisource.org («Дуэль», 1891), compared word for word with the copy at lib.ru; one clear scanning slip (дькон for дьякон) was put right, variant spellings of numerals and abbreviations were kept as in the Wikisource text. Chekhov’s chapters are numbered I-XXI; their titles were made for this edition. The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI"
+ ],
+ "names": {
+  "I": "The Bay at Morning",
+  "II": "The Heat of the Day",
+  "III": "Dinner at the Doctor’s",
+  "IV": "The Fall of Laevsky",
+  "V": "Bathing Hour",
+  "VI": "The Road to the Yellow River",
+  "VII": "Fire on the Hill",
+  "VIII": "The Drive Home",
+  "IX": "A Night Confession",
+  "X": "Marya Konstantinovna",
+  "XI": "Von Koren and the Doctor",
+  "XII": "The Name-Day Party",
+  "XIII": "The Notes",
+  "XIV": "A Walk by the Sea",
+  "XV": "The Challenge",
+  "XVI": "The Embankment",
+  "XVII": "Storm in the Night",
+  "XVIII": "The Deacon’s Walk",
+  "XIX": "The Duel",
+  "XX": "After the Shot",
+  "XXI": "Von Koren Departs"
+ },
+ "art": {
+  "I": "01_bathing_shore",
+  "II": "08_window_coffee",
+  "III": "13_samoylenko_drawing_room",
+  "IV": "17c_koren_infectious_charlatan",
+  "V": "22_shore_foreign_steamers",
+  "VI": "28_carriages_south_road",
+  "VII": "35_hill_path_kirilin",
+  "VIII": "37_carriages_homeward",
+  "IX": "39_letter_candle",
+  "X": "44_marya_arrives_hands",
+  "XI": "50_koren_study_samoylenko",
+  "XII": "54_birthday_drawing_room",
+  "XIII": "58_notes_hysterics",
+  "XIV": "60_boulevard_three_walking",
+  "XV": "64_laevsky_walks_to_doctor",
+  "XVI": "73_seafront_before_storm",
+  "XVII": "77_laevsky_night_poem",
+  "XVIII": "82_deacon_dark_road_sea",
+  "XIX": "86_green_rays_sunrise",
+  "XX": "93_koren_deacon_at_bridge",
+  "XXI": "97_rain_wind_waves"
+ },
+ "figures": [
+  {
+   "part": "II",
+   "after": 20,
+   "art": "11_dinner_rice_soup",
+   "caption": "Dinner for two",
+   "caption_ru": "Обед вдвоём"
+  },
+  {
+   "part": "III",
+   "after": 17,
+   "art": "16_dinner_argument",
+   "caption": "The argument at the doctor’s table",
+   "caption_ru": "Спор за столом у доктора"
+  },
+  {
+   "part": "V",
+   "after": 9,
+   "art": "24_bathing_hut",
+   "caption": "The ladies’ bathing hut",
+   "caption_ru": "Купальня для дам"
+  },
+  {
+   "part": "VI",
+   "after": 13,
+   "art": "29_cliff_ledge_road",
+   "caption": "The cliff road",
+   "caption_ru": "Дорога над обрывом"
+  },
+  {
+   "part": "VII",
+   "after": 18,
+   "art": "36_picnic_fish_soup",
+   "caption": "The picnic",
+   "caption_ru": "Пикник"
+  },
+  {
+   "part": "X",
+   "after": 20,
+   "art": "45_marya_sofa_confession",
+   "caption": "A confession on the sofa",
+   "caption_ru": "Признание на диване"
+  },
+  {
+   "part": "XIII",
+   "after": 19,
+   "art": "59_phosphorescent_sea",
+   "caption": "The phosphorescent sea",
+   "caption_ru": "Фосфоресцирующее море"
+  },
+  {
+   "part": "XVI",
+   "after": 18,
+   "art": "74_cloud_over_sea_talk",
+   "caption": "The cloud over the sea",
+   "caption_ru": "Туча над морем"
+  },
+  {
+   "part": "XVIII",
+   "after": 14,
+   "art": "85_carriage_clearing_waiting",
+   "caption": "The clearing at dawn",
+   "caption_ru": "Поляна на рассвете"
+  },
+  {
+   "part": "XXI",
+   "after": 36,
+   "art": "101_pier_lamps_boatmen",
+   "caption": "The pier",
+   "caption_ru": "Пристань"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_bathing_shore"
+  },
+  {
+   "id": 16,
+   "art": "02_pavilion_morning"
+  },
+  {
+   "id": 32,
+   "art": "03_boudoir_iron"
+  },
+  {
+   "id": 44,
+   "art": "06_dumbbells_and_horse"
+  },
+  {
+   "id": 61,
+   "art": "04_northern_pines"
+  },
+  {
+   "id": 71,
+   "art": "05_letter_husband_dead"
+  },
+  {
+   "id": 108,
+   "art": "07_boulevard_samoylenko"
+  },
+  {
+   "id": 120,
+   "art": "08_window_coffee"
+  },
+  {
+   "id": 126,
+   "art": "09_couch_flight_dream"
+  },
+  {
+   "id": 131,
+   "art": "10_clerk_papers"
+  },
+  {
+   "id": 150,
+   "art": "11_dinner_rice_soup"
+  },
+  {
+   "id": 164,
+   "art": "12_milk_jelly_hatred"
+  },
+  {
+   "id": 173,
+   "art": "13_samoylenko_drawing_room"
+  },
+  {
+   "id": 175,
+   "art": "14_kitchen_orderly"
+  },
+  {
+   "id": 196,
+   "art": "15_dinner_table_soup"
+  },
+  {
+   "id": 199,
+   "art": "16_dinner_argument"
+  },
+  {
+   "id": 220,
+   "art": "16b_chinese_scroll_fingers"
+  },
+  {
+   "id": 224,
+   "art": "16c_failure_superfluous_man"
+  },
+  {
+   "id": 230,
+   "art": "16d_slippers_programme"
+  },
+  {
+   "id": 240,
+   "art": "17b_spiders_sarcoma"
+  },
+  {
+   "id": 250,
+   "art": "17c_koren_infectious_charlatan"
+  },
+  {
+   "id": 255,
+   "art": "17d_spencer_book_shoulder"
+  },
+  {
+   "id": 268,
+   "art": "18_dinner_quarrel"
+  },
+  {
+   "id": 291,
+   "art": "19_garden_tea_siesta"
+  },
+  {
+   "id": 306,
+   "art": "22_shore_foreign_steamers"
+  },
+  {
+   "id": 310,
+   "art": "23_nadya_sea_whispers"
+  },
+  {
+   "id": 316,
+   "art": "24_bathing_hut"
+  },
+  {
+   "id": 343,
+   "art": "25_sea_swim_kostya_nadya"
+  },
+  {
+   "id": 363,
+   "art": "27_bityugov_parlour"
+  },
+  {
+   "id": 372,
+   "art": "28_carriages_south_road"
+  },
+  {
+   "id": 392,
+   "art": "29_cliff_ledge_road"
+  },
+  {
+   "id": 405,
+   "art": "30_black_yellow_dukhan"
+  },
+  {
+   "id": 414,
+   "art": "31_meadow_drying_shed"
+  },
+  {
+   "id": 446,
+   "art": "32_kirilin_orders_wine"
+  },
+  {
+   "id": 460,
+   "art": "33_nadya_on_the_hill_fire"
+  },
+  {
+   "id": 464,
+   "art": "34_deacon_vision_procession"
+  },
+  {
+   "id": 470,
+   "art": "35_hill_path_kirilin"
+  },
+  {
+   "id": 505,
+   "art": "36_picnic_fish_soup"
+  },
+  {
+   "id": 518,
+   "art": "37_carriages_homeward"
+  },
+  {
+   "id": 526,
+   "art": "38_koren_carriage_macaques"
+  },
+  {
+   "id": 545,
+   "art": "39_letter_candle"
+  },
+  {
+   "id": 560,
+   "art": "40_street_steamer_lights"
+  },
+  {
+   "id": 570,
+   "art": "41_samoylenko_nightcap_window"
+  },
+  {
+   "id": 600,
+   "art": "42_wine_peaches_table"
+  },
+  {
+   "id": 624,
+   "art": "43_koren_desert_vision"
+  },
+  {
+   "id": 626,
+   "art": "43b_naples_sea_poor_fauna"
+  },
+  {
+   "id": 632,
+   "art": "43c_despots_flies_picture"
+  },
+  {
+   "id": 653,
+   "art": "44_marya_arrives_hands"
+  },
+  {
+   "id": 681,
+   "art": "45_marya_sofa_confession"
+  },
+  {
+   "id": 694,
+   "art": "46_marya_untidy_house"
+  },
+  {
+   "id": 717,
+   "art": "47_nadya_fever_bed"
+  },
+  {
+   "id": 734,
+   "art": "49_doctor_parade_hall"
+  },
+  {
+   "id": 756,
+   "art": "50_koren_study_samoylenko"
+  },
+  {
+   "id": 783,
+   "art": "51_hundred_rouble_note"
+  },
+  {
+   "id": 812,
+   "art": "51b_koren_faces_samoylenko"
+  },
+  {
+   "id": 842,
+   "art": "52_bishop_on_horseback"
+  },
+  {
+   "id": 882,
+   "art": "54_birthday_drawing_room"
+  },
+  {
+   "id": 895,
+   "art": "55_study_friday"
+  },
+  {
+   "id": 918,
+   "art": "56_post_game_table"
+  },
+  {
+   "id": 929,
+   "art": "57_nadya_notes_necktie"
+  },
+  {
+   "id": 938,
+   "art": "58_notes_hysterics"
+  },
+  {
+   "id": 965,
+   "art": "59_phosphorescent_sea"
+  },
+  {
+   "id": 990,
+   "art": "60_boulevard_three_walking"
+  },
+  {
+   "id": 1027,
+   "art": "61_lane_to_muridov"
+  },
+  {
+   "id": 1036,
+   "art": "62_achmianov_bench_waits"
+  },
+  {
+   "id": 1058,
+   "art": "64_laevsky_walks_to_doctor"
+  },
+  {
+   "id": 1059,
+   "art": "65_drawing_room_album"
+  },
+  {
+   "id": 1094,
+   "art": "66_samoylenko_enters_sweating"
+  },
+  {
+   "id": 1138,
+   "art": "67_koren_accepts_challenge"
+  },
+  {
+   "id": 1155,
+   "art": "68_pavilion_cold_brandy"
+  },
+  {
+   "id": 1157,
+   "art": "69_sheshkovsky_cards_dinner"
+  },
+  {
+   "id": 1162,
+   "art": "70_achmianov_meets_laevsky"
+  },
+  {
+   "id": 1185,
+   "art": "71_muridov_back_door_candle"
+  },
+  {
+   "id": 1203,
+   "art": "73_seafront_before_storm"
+  },
+  {
+   "id": 1214,
+   "art": "73b_bees_and_drones"
+  },
+  {
+   "id": 1223,
+   "art": "74_cloud_over_sea_talk"
+  },
+  {
+   "id": 1245,
+   "art": "75_samoylenko_lightning"
+  },
+  {
+   "id": 1266,
+   "art": "76_wind_dust_embankment"
+  },
+  {
+   "id": 1287,
+   "art": "77_laevsky_night_poem"
+  },
+  {
+   "id": 1293,
+   "art": "78_lightning_window_storm"
+  },
+  {
+   "id": 1301,
+   "art": "79_laevsky_remorse_candle"
+  },
+  {
+   "id": 1307,
+   "art": "79b_fallen_star"
+  },
+  {
+   "id": 1316,
+   "art": "81_nadya_mummy_blanket"
+  },
+  {
+   "id": 1328,
+   "art": "82_deacon_dark_road_sea"
+  },
+  {
+   "id": 1338,
+   "art": "83_dukhan_wet_flag_cart"
+  },
+  {
+   "id": 1341,
+   "art": "84_drying_shed_deacon_thoughts"
+  },
+  {
+   "id": 1344,
+   "art": "85_carriage_clearing_waiting"
+  },
+  {
+   "id": 1362,
+   "art": "86_green_rays_sunrise"
+  },
+  {
+   "id": 1372,
+   "art": "87_seconds_pace_clearing"
+  },
+  {
+   "id": 1391,
+   "art": "88_sheshkovsky_pleads"
+  },
+  {
+   "id": 1422,
+   "art": "89_pistols_barrier_marked"
+  },
+  {
+   "id": 1432,
+   "art": "90_laevsky_raises_pistol"
+  },
+  {
+   "id": 1434,
+   "art": "91_koren_aims_deacon_cries"
+  },
+  {
+   "id": 1446,
+   "art": "93_koren_deacon_at_bridge"
+  },
+  {
+   "id": 1470,
+   "art": "94_dukhan_god_talk"
+  },
+  {
+   "id": 1488,
+   "art": "95_ride_home_diamonds"
+  },
+  {
+   "id": 1491,
+   "art": "96_garden_embrace"
+  },
+  {
+   "id": 1495,
+   "art": "97_rain_wind_waves"
+  },
+  {
+   "id": 1501,
+   "art": "99_laevsky_window_writing"
+  },
+  {
+   "id": 1523,
+   "art": "100_koren_farewell_room"
+  },
+  {
+   "id": 1561,
+   "art": "101_pier_lamps_boatmen"
+  },
+  {
+   "id": 1596,
+   "art": "102_boat_in_dark_waves"
+  }
+ ],
+ "art_alt": {
+  "01_bathing_shore": "Morning on the town beach: the fat Dr Samoylenko and thin Laevsky stand at the water after bathing, a bathing hut and the bay behind them",
+  "02_pavilion_morning": "In the doctor’s pavilion Samoylenko and Laevsky sit over a morning table, the sea in the window",
+  "03_boudoir_iron": "Laevsky walks up and down in a stuffy room and complains of his life to the listening doctor",
+  "06_dumbbells_and_horse": "Samoylenko, red and kindly, advises Laevsky, who shakes his head and gestures sharply",
+  "04_northern_pines": "At dusk on the shore Laevsky speaks of escaping north, to the pine woods and the mushrooms; the doctor listens",
+  "05_letter_husband_dead": "Laevsky confides in the doctor in a dim room, a candle burning between them",
+  "07_boulevard_samoylenko": "Samoylenko walks home alone along the boulevard in the heat, white houses and cypresses around",
+  "08_window_coffee": "Over morning coffee Laevsky watches Nadezhda Fyodorovna with growing irritation",
+  "09_couch_flight_dream": "Laevsky sits sunk in thought of flight while Nadezhda Fyodorovna stands near her bare-armed and uneasy",
+  "10_clerk_papers": "A clerk brings Laevsky papers to sign in his office, the sea bright in the window",
+  "11_dinner_rice_soup": "Dinner for two at two o’clock: Laevsky and Nadezhda at a bare table, the maid Olga serving",
+  "12_milk_jelly_hatred": "Laevsky loses patience at the table over the dishes; Nadezhda looks down",
+  "13_samoylenko_drawing_room": "In the doctor’s drawing-room Samoylenko looks over his plans for the evening",
+  "14_kitchen_orderly": "In the doctor’s hall the orderly Nikodim brings news while Samoylenko stands in his shirt",
+  "15_dinner_table_soup": "The hungry deacon and von Koren drum their heels under the table while Samoylenko brings the soup",
+  "16_dinner_argument": "At Samoylenko’s table von Koren speaks harshly of Laevsky, the doctor protesting and the deacon listening",
+  "16b_chinese_scroll_fingers": "Von Koren, with his sleeves rolled, explains his view of weak men to a protesting Samoylenko",
+  "16c_failure_superfluous_man": "Von Koren names Laevsky a failure and a superfluous man; the deacon stares at him",
+  "16d_slippers_programme": "Von Koren lays out his plans for the expedition while the lamp is lit",
+  "17b_spiders_sarcoma": "Von Koren speaks of woman and the weak, Samoylenko shaking his head",
+  "17c_koren_infectious_charlatan": "Von Koren calls Laevsky infectious like cholera and the deacon laughs and then stops",
+  "17d_spencer_book_shoulder": "Von Koren leans toward Samoylenko over a book, the argument growing hotter",
+  "18_dinner_quarrel": "The dinner quarrel: Samoylenko raises his hand and von Koren answers him coldly",
+  "19_garden_tea_siesta": "Garden after dinner: the deacon dozes with his guitar, Koren with his tea under the trees",
+  "22_shore_foreign_steamers": "Nadezhda Fyodorovna walks on the shore with a girl, a foreign steamer far out on the bay",
+  "23_nadya_sea_whispers": "Nadezhda Fyodorovna and Marya Konstantinovna whisper on the shore, the sea rippling behind",
+  "24_bathing_hut": "The ladies’ bathing hut on the beach; Nadezhda, Marya and Katya come out in their wraps",
+  "25_sea_swim_kostya_nadya": "Kostya and Katya paddle at the water’s edge, a small boat drawn up on the shingle",
+  "27_bityugov_parlour": "In Marya’s parlour the two women talk, the room untidy and hot",
+  "28_carriages_south_road": "Two carriages drive along the dusty southern road in the sun, the sea blue below",
+  "29_cliff_ledge_road": "The carriage creeps along a ledge on the cliff road above the water; the ladies cry out",
+  "30_black_yellow_dukhan": "At the tavern where the Black River meets the Yellow the dukhan keeper stands by his door",
+  "31_meadow_drying_shed": "The party arrives in a green meadow by an old drying shed and spreads out",
+  "32_kirilin_orders_wine": "Kirilin and young Achmianov sit with the wine at a log table; Kirilin gives orders",
+  "33_nadya_on_the_hill_fire": "Nadezhda Fyodorovna stands on the hill by the fire in the evening, merry and playful",
+  "34_deacon_vision_procession": "The deacon at the fire looks at the people, the stones and the twilight, moved",
+  "35_hill_path_kirilin": "Kirilin and Achmianov climb the mountain path in the dusk",
+  "36_picnic_fish_soup": "Down below the fish soup is ladled out and the picnickers eat in the twilight",
+  "37_carriages_homeward": "Late at night the carriages drive home along the dark road",
+  "38_koren_carriage_macaques": "In the night carriage von Koren speaks of the macaques; the deacon listens in silence",
+  "39_letter_candle": "Back home in the dark room Laevsky and Nadezhda face each other over a letter and a candle",
+  "40_street_steamer_lights": "Laevsky walks the night street, the lights of a steamer out on the bay",
+  "41_samoylenko_nightcap_window": "Samoylenko in his nightcap at the window in lamp-light, woken by a knock",
+  "42_wine_peaches_table": "At night Samoylenko and Laevsky sit at the table with wine and peaches",
+  "43_koren_desert_vision": "Laevsky speaks about von Koren and his despotic nature while Samoylenko listens by candle",
+  "43b_naples_sea_poor_fauna": "Laevsky paces, speaking of Naples and the sea, the doctor seated",
+  "43c_despots_flies_picture": "Laevsky argues that despots’ ideals kill like flies, the doctor deep in thought",
+  "44_marya_arrives_hands": "Marya Konstantinovna arrives unexpectedly and takes Nadezhda’s hands",
+  "45_marya_sofa_confession": "On the sofa Nadezhda Fyodorovna confesses to Marya, who listens with pity",
+  "46_marya_untidy_house": "Marya speaks sharply of the untidy house while Nadezhda bows her head",
+  "47_nadya_fever_bed": "Nadezhda lies feverish in bed and Marya bends over her to kiss her forehead",
+  "49_doctor_parade_hall": "The next morning Samoylenko in gala dress goes through the hall",
+  "50_koren_study_samoylenko": "Samoylenko visits von Koren in his study, the zoologist with his maps and instruments",
+  "51_hundred_rouble_note": "At the desk Samoylenko holds up a hundred-rouble note to von Koren",
+  "51b_koren_faces_samoylenko": "Von Koren draws close to the doctor and looks him in the eyes",
+  "52_bishop_on_horseback": "Von Koren tells how the bishop travels his diocese on horseback",
+  "54_birthday_drawing_room": "Kostya’s birthday: Marya’s drawing-room with children and a cake",
+  "55_study_friday": "Samoylenko and Laevsky in the study on a Thursday, the guests expected",
+  "56_post_game_table": "At the post game table the men play cards while the ladies talk",
+  "57_nadya_notes_necktie": "Nadezhda reads the little note, her face frightened, and ties a necktie",
+  "58_notes_hysterics": "Laevsky holds two notes while Nadezhda breaks into tears",
+  "59_phosphorescent_sea": "By the phosphorescent sea at night Laevsky and Nadezhda walk along the shore",
+  "60_boulevard_three_walking": "Three walk the boulevard under lamps: Laevsky, Nadezhda and young Achmianov",
+  "61_lane_to_muridov": "Nadezhda goes along a dark lane toward Muridov’s house",
+  "62_achmianov_bench_waits": "Achmianov waits on a bench above the dark sea",
+  "64_laevsky_walks_to_doctor": "Laevsky walks through the sunlit street to the doctor’s house",
+  "65_drawing_room_album": "Laevsky meets von Koren in the doctor’s drawing-room, an album open on the table",
+  "66_samoylenko_enters_sweating": "Samoylenko enters without his coat, sweaty and crimson from the heat",
+  "67_koren_accepts_challenge": "Von Koren accepts the challenge coldly; Laevsky stands white",
+  "68_pavilion_cold_brandy": "Laevsky alone in the pavilion over cold brandy",
+  "69_sheshkovsky_cards_dinner": "Laevsky asks Sheshkovsky to act as his second at the card table",
+  "70_achmianov_meets_laevsky": "Near his lodging Laevsky meets breathless Achmianov",
+  "71_muridov_back_door_candle": "Laevsky and Achmianov pass through a narrow lane to a back door with a candle",
+  "73_seafront_before_storm": "On the embankment before the storm von Koren, the deacon and Samoylenko talk as clouds gather",
+  "73b_bees_and_drones": "Von Koren speaks of bees and drones; the deacon listens under the darkening sky",
+  "74_cloud_over_sea_talk": "A cloud grows over the sea while von Koren and the deacon quarrel about reason and science",
+  "75_samoylenko_lightning": "The doctor appears on the embankment as the first lightning crosses the sky",
+  "76_wind_dust_embankment": "The wind lifts the dust on the embankment and the sea turns dark",
+  "77_laevsky_night_poem": "Laevsky at his desk at night, a throng of heavy thoughts",
+  "78_lightning_window_storm": "Lightning flashes in the three windows of the room, Laevsky standing in the glare",
+  "79_laevsky_remorse_candle": "Laevsky remembers, the candle burning down",
+  "79b_fallen_star": "Laevsky stands under a sky where a star has fallen, silent",
+  "81_nadya_mummy_blanket": "Nadezhda lies wrapped to her head in a blanket, small and still in the night",
+  "82_deacon_dark_road_sea": "The deacon with his thick knotty stick goes down the dark road in the rain, the sea beyond",
+  "83_dukhan_wet_flag_cart": "The valley of the Yellow River in the wet, a dukhan, its flag and a cart",
+  "84_drying_shed_deacon_thoughts": "The deacon waits by the old shed in the grey morning, deep in thought",
+  "85_carriage_clearing_waiting": "A carriage arrives at the dawn clearing and the deacon hides to watch",
+  "86_green_rays_sunrise": "For the first time the deacon sees green rays at sunrise over the clearing",
+  "87_seconds_pace_clearing": "The seconds pace out the distance on the clearing in the first light",
+  "88_sheshkovsky_pleads": "Sheshkovsky pleads with the seconds to stop it",
+  "89_pistols_barrier_marked": "Two small figures stand far apart across the clearing as the barrier is marked",
+  "90_laevsky_raises_pistol": "Laevsky lifts his arm in the grey light, far from von Koren",
+  "91_koren_aims_deacon_cries": "Von Koren turns toward Laevsky as the deacon cries from the corn",
+  "93_koren_deacon_at_bridge": "Afterwards von Koren and the deacon meet by the little bridge",
+  "94_dukhan_god_talk": "At the dukhan Kerbalay serves tea as theology is talked",
+  "95_ride_home_diamonds": "Laevsky rides home in the carriage, the world suddenly bright",
+  "96_garden_embrace": "At home in the garden Laevsky and Nadezhda embrace",
+  "97_rain_wind_waves": "Rain, wind and waves on the day von Koren sails away",
+  "99_laevsky_window_writing": "Laevsky writing at his window in the little house with three windows",
+  "100_koren_farewell_room": "Von Koren comes to say goodbye to Laevsky",
+  "101_pier_lamps_boatmen": "At the pier under lamps von Koren is rowed out by boatmen",
+  "102_boat_in_dark_waves": "A small boat rounds the pier and vanishes into the dark waves"
+ },
+ "focus": {
+  "01_bathing_shore": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_pavilion_morning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_boudoir_iron": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_dumbbells_and_horse": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_northern_pines": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_letter_husband_dead": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_boulevard_samoylenko": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "08_window_coffee": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_couch_flight_dream": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_clerk_papers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_dinner_rice_soup": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_milk_jelly_hatred": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_samoylenko_drawing_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_kitchen_orderly": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_dinner_table_soup": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_dinner_argument": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16b_chinese_scroll_fingers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16c_failure_superfluous_man": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16d_slippers_programme": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17b_spiders_sarcoma": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17c_koren_infectious_charlatan": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17d_spencer_book_shoulder": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_dinner_quarrel": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_garden_tea_siesta": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_shore_foreign_steamers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_nadya_sea_whispers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_bathing_hut": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_sea_swim_kostya_nadya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "27_bityugov_parlour": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_carriages_south_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "29_cliff_ledge_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_black_yellow_dukhan": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "31_meadow_drying_shed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_kirilin_orders_wine": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_nadya_on_the_hill_fire": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_deacon_vision_procession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35_hill_path_kirilin": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36_picnic_fish_soup": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_carriages_homeward": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "38_koren_carriage_macaques": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_letter_candle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40_street_steamer_lights": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_samoylenko_nightcap_window": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "42_wine_peaches_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_koren_desert_vision": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43b_naples_sea_poor_fauna": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43c_despots_flies_picture": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_marya_arrives_hands": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "45_marya_sofa_confession": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "46_marya_untidy_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_nadya_fever_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "49_doctor_parade_hall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "50_koren_study_samoylenko": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "51_hundred_rouble_note": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "51b_koren_faces_samoylenko": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "52_bishop_on_horseback": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "54_birthday_drawing_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "55_study_friday": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "56_post_game_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "57_nadya_notes_necktie": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "58_notes_hysterics": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "59_phosphorescent_sea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "60_boulevard_three_walking": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "61_lane_to_muridov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "62_achmianov_bench_waits": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "64_laevsky_walks_to_doctor": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "65_drawing_room_album": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "66_samoylenko_enters_sweating": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "67_koren_accepts_challenge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "68_pavilion_cold_brandy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "69_sheshkovsky_cards_dinner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "70_achmianov_meets_laevsky": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "71_muridov_back_door_candle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "73_seafront_before_storm": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "73b_bees_and_drones": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "74_cloud_over_sea_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "75_samoylenko_lightning": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "76_wind_dust_embankment": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "77_laevsky_night_poem": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "78_lightning_window_storm": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "79_laevsky_remorse_candle": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "79b_fallen_star": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "81_nadya_mummy_blanket": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "82_deacon_dark_road_sea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "83_dukhan_wet_flag_cart": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "84_drying_shed_deacon_thoughts": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "85_carriage_clearing_waiting": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "86_green_rays_sunrise": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "87_seconds_pace_clearing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "88_sheshkovsky_pleads": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "89_pistols_barrier_marked": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "90_laevsky_raises_pistol": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "91_koren_aims_deacon_cries": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "93_koren_deacon_at_bridge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "94_dukhan_god_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "95_ride_home_diamonds": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "96_garden_embrace": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "97_rain_wind_waves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "99_laevsky_window_writing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "100_koren_farewell_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "101_pier_lamps_boatmen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "102_boat_in_dark_waves": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ "fx": {
+  "75_samoylenko_lightning": "rain",
+  "76_wind_dust_embankment": "rain",
+  "74_cloud_over_sea_talk": "rain",
+  "78_lightning_window_storm": "rain",
+  "102_boat_in_dark_waves": "rain",
+  "82_deacon_dark_road_sea": "rain",
+  "97_rain_wind_waves": "rain",
+  "83_dukhan_wet_flag_cart": "rain",
+  "41_samoylenko_nightcap_window": "flicker",
+  "77_laevsky_night_poem": "flicker",
+  "33_nadya_on_the_hill_fire": "flicker",
+  "39_letter_candle": "flicker",
+  "42_wine_peaches_table": "flicker",
+  "43b_naples_sea_poor_fauna": "flicker",
+  "71_muridov_back_door_candle": "flicker",
+  "56_post_game_table": "flicker",
+  "16_dinner_argument": "flicker",
+  "36_picnic_fish_soup": "flicker",
+  "05_letter_husband_dead": "flicker",
+  "81_nadya_mummy_blanket": "flicker",
+  "18_dinner_quarrel": "flicker",
+  "58_notes_hysterics": "flicker",
+  "34_deacon_vision_procession": "flicker",
+  "43_koren_desert_vision": "flicker",
+  "43c_despots_flies_picture": "flicker",
+  "47_nadya_fever_bed": "flicker",
+  "68_pavilion_cold_brandy": "flicker",
+  "79_laevsky_remorse_candle": "flicker"
+ },
+ "glossary": [
+  [
+   "vint",
+   "a Russian card game close to whist, played for small stakes in the evenings; the men of the town are never out of it."
+  ],
+  [
+   "dukhan",
+   "a roadside tavern of the Caucasus, here kept by the Abkhazian Kerbalay, where the picnic party stops on the Yellow River."
+  ],
+  [
+   "deacon",
+   "a junior cleric of the Orthodox Church, here the young and cheerful Pobyedov, a guest and a listener at von Koren’s table."
+  ],
+  [
+   "zoologist",
+   "von Koren is a naturalist preparing a scientific expedition to the Pacific coast; his talk of the survival of the fittest runs through the story."
+  ],
+  [
+   "second",
+   "a friend who acts for a man in a duel, arranges terms and keeps the rules of the field."
+  ],
+  [
+   "verst",
+   "an old Russian measure of distance, about a kilometre."
+  ],
+  [
+   "Black River and Yellow River",
+   "two mountain streams of the Caucasian coast that meet near the tavern; the water of the first is dark, of the second pale."
+  ],
+  [
+   "superfluous man",
+   "a figure of Russian literature, an educated and idle man who finds no use for his gifts; Laevsky is its late example."
+  ],
+  [
+   "Spencer",
+   "Herbert Spencer, the English philosopher whose ideas of social evolution von Koren quotes."
+  ],
+  [
+   "name-day",
+   "the feast of the saint whose name a person bears, kept like a birthday."
+  ]
+ ],
+ "thumb_art": "86_green_rays_sunrise",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "A NOVELLA<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#26304f",
+  "#14241a"
+ ],
+ "summary": "In a Caucasian seaside town an idle official, an honest doctor, a hard zoologist and a young deacon live through one summer that ends at dawn on the Yellow River. Chekhov’s long story of weakness, judgement and the chance of a second life.",
+ "site_description": "Laevsky, a government clerk in a hot Caucasian port, has run out of love for the woman he took from her husband and run out of faith in himself. The good Dr Samoylenko tries to patch things up; the zoologist von Koren, a man of iron theories, thinks such people should be done away with. A summer of dinners, bathing, gossip and a picnic on the Yellow River brings the three to a challenge and a duel at dawn, watched by a young deacon from the corn. What happens at the barrier, and in the weeks after it, is one of the most humane endings in Chekhov: people turn out to be neither as bad nor as fixed as their judges said.",
+ "tags": [
+  "Chekhov",
+  "Anton Chekhov",
+  "The Duel",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novella",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Chekhov #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Bay at Morning",
+   "from_part": "I",
+   "to_part": "III",
+   "thumb_art": "04_northern_pines",
+   "blurb": "In a hot Caucasian seaside town the idle official Laevsky tires of his life and of the woman who followed him. Dr Samoylenko tries to help, and at dinner the zoologist von Koren says plainly what he thinks of such men.",
+   "title_ru": "Утро у залива",
+   "blurb_ru": "В жарком кавказском приморском городке праздный чиновник Лаевский тяготится жизнью и женщиной, которая поехала за ним. Доктор Самойленко старается помочь, а за обедом зоолог фон Корен прямо говорит, что думает о таких людях."
+  },
+  {
+   "title": "The Road to the Yellow River",
+   "from_part": "IV",
+   "to_part": "VII",
+   "thumb_art": "31_meadow_drying_shed",
+   "blurb": "The quarrel at table goes on, the town bathes and gossips, and a picnic party drives out along the cliff road to the Yellow River, where an evening on the hill shows what each of them is made of.",
+   "title_ru": "Дорога к Жёлтой реке",
+   "blurb_ru": "Ссора за столом продолжается, город купается и сплетничает, а компания пикника едет по дороге над обрывом к Жёлтой реке; вечер на горе показывает, чего стоит каждый."
+  },
+  {
+   "title": "A Night Confession",
+   "from_part": "VIII",
+   "to_part": "XII",
+   "thumb_art": "43_koren_desert_vision",
+   "blurb": "After the drive home Laevsky goes to the doctor at night with a confession. Marya Konstantinovna speaks her mind, von Koren will not give way, and the name-day party ends with two small notes.",
+   "title_ru": "Ночное признание",
+   "blurb_ru": "После возвращения Лаевский ночью идёт к доктору с признанием. Марья Константиновна говорит, что думает, фон Корен не уступает, а именины заканчиваются двумя маленькими записками."
+  },
+  {
+   "title": "The Challenge",
+   "from_part": "XIII",
+   "to_part": "XVI",
+   "thumb_art": "74_cloud_over_sea_talk",
+   "blurb": "A walk by the sea ends in a discovery. Laevsky challenges von Koren, the seconds are found, and on the embankment before the storm von Koren and the deacon argue about reason and mercy.",
+   "title_ru": "Вызов",
+   "blurb_ru": "Прогулка у моря заканчивается открытием. Лаевский вызывает фон Корена, находятся секунданты, а на набережной перед грозой фон Корен и дьякон спорят о разуме и милосердии."
+  },
+  {
+   "title": "The Duel at Dawn",
+   "from_part": "XVII",
+   "to_part": "XXI",
+   "thumb_art": "86_green_rays_sunrise",
+   "blurb": "A storm in the night, the deacon’s walk to the Yellow River, the duel in the grey light and a quiet, changed morning after it. Von Koren sails away, and the sea shows who was right.",
+   "title_ru": "Дуэль на рассвете",
+   "blurb_ru": "Гроза ночью, путь дьякона к Жёлтой реке, дуэль в сером свете и тихое, изменившееся утро после неё. Фон Корен уезжает, и море показывает, кто был прав."
+  }
+ ],
+ "ru": {
+  "title": "Дуэль",
+  "author": "Антон Чехов",
+  "names": {
+   "I": "Утро у залива",
+   "II": "Дневной зной",
+   "III": "Обед у доктора",
+   "IV": "Падение Лаевского",
+   "V": "Купальный час",
+   "VI": "Дорога к Жёлтой реке",
+   "VII": "Костёр на горе",
+   "VIII": "Возвращение",
+   "IX": "Ночное признание",
+   "X": "Марья Константиновна",
+   "XI": "Фон Корен и доктор",
+   "XII": "Именины",
+   "XIII": "Записки",
+   "XIV": "Прогулка у моря",
+   "XV": "Вызов",
+   "XVI": "Набережная",
+   "XVII": "Гроза ночью",
+   "XVIII": "Прогулка дьякона",
+   "XIX": "Дуэль",
+   "XX": "После выстрела",
+   "XXI": "Отъезд фон Корена"
+  },
+  "note": "Повесть 1891 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки («Дуэль», 1891), сверенный слово в слово с копией на lib.ru; исправлена одна явная опечатка распознавания (дькон вместо дьякон), варианты написания числительных и сокращений оставлены, как в Викитеке. Главы у Чехова пронумерованы I-XXI; названия глав сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Лаевский, мелкий чиновник в жарком кавказском порту, разлюбил женщину, которую увёз от мужа, и потерял веру в себя. Добрый доктор Самойленко пытается всё уладить; зоолог фон Корен, человек железных теорий, считает, что таких людей нужно уничтожать. Лето обедов, купаний, сплетен и пикник на Жёлтой реке приводят троих к вызову и дуэли на рассвете, за которой из кукурузы наблюдает молодой дьякон. Чем кончается всё у барьера и в недели после него, одна из самых человечных развязок у Чехова: люди оказываются не такими дурными и не такими окостенелыми, как говорили их судьи.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Чехов #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Чехов",
+   "Антон Чехов",
+   "Дуэль",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

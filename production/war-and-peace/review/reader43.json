@@ -1,0 +1,43 @@
+{
+  "alignment_fixes": [],
+  "differences": [
+    {"chapter": "3.2.IV", "ru_par": 11, "en_par": 13, "kind": "mistranslation", "ru": "Ферапонтов двенадцать лет тому назад, с легкой руки Алпатыча, купив рощу у князя", "en": "Some thirty years ago Ferapóntov, by Alpátych's advice, had bought a wood", "note": "Russian says twelve years ago; Maude has thirty (the English repeats the thirty of the previous sentence)."},
+    {"chapter": "3.2.V", "ru_par": 2, "en_par": 2, "kind": "omission", "ru": "10-го августа колонна, в которой был его полк, поровнялась с Лысыми Горами.", "en": "(absent between 'entirely apart from general questions' and 'Two days previously he had received news')", "note": "One sentence missing in English: on the tenth of August the column with his regiment came level with Bald Hills."},
+    {"chapter": "3.2.V", "ru_par": 8, "en_par": 6, "kind": "mistranslation", "ru": "Хлеб, до 100 четвертей, тоже был вывезен", "en": "Seventy quarters of grain had also been carted away", "note": "Russian says up to 100 quarters; English has seventy."}
+  ],
+  "ru_fixes": [
+    {"chapter": "3.2.IV", "old": "дальних криков п треска пожаров", "new": "дальних криков и треска пожаров", "why": "WS has Latin/typo 'п' for 'и'; AZ reads 'и'."},
+    {"chapter": "3.2.IV", "old": "Написав п передав листок", "new": "Написав и передав листок", "why": "WS has 'п' for 'и'; AZ reads 'и'."},
+    {"chapter": "3.2.V", "old": "а пехота оп щиколку в мягкой", "new": "а пехота по щиколку в мягкой", "why": "WS has 'оп' for 'по'; AZ reads 'по'."},
+    {"chapter": "3.2.V", "old": "ведущего в Лысые Горы, Жара и засуха", "new": "ведущего в Лысые Горы. Жара и засуха", "why": "Comma before a capital letter starting a new sentence; obvious punctuation slip."},
+    {"chapter": "3.2.V", "old": "уехали в Москву, Хотя князю Андрею", "new": "уехали в Москву. Хотя князю Андрею", "why": "Comma before a capital letter starting a new sentence; obvious punctuation slip."},
+    {"chapter": "3.2.V", "old": "догнал свод полк на привале", "new": "догнал свой полк на привале", "why": "Typo: 'свод' for 'свой'."},
+    {"chapter": "3.2.V", "old": "что дерзко типу. Видно", "new": "что дерзко пишу. Видно", "why": "Typo: 'типу' for 'пишу'."},
+    {"chapter": "3.2.VI", "old": "жизнь петербургского в особенности", "new": "жизнь петербургскую в особенности", "why": "WS has a wrong case ending; AZ 'петербургскую' agrees with 'жизнь' and Maude's 'Petersburg life'."},
+    {"chapter": "3.2.VI", "old": "— повторил он. [Э, вздор, он достаточно видит, поверьте,]— И чему", "new": "— повторил он. — И чему", "why": "WS prints the bracketed translation twice; AZ has it once (after the first phrase). Remove the duplicate."},
+    {"chapter": "3.2.VI", "old": "Хорош будет генерал слепой !", "new": "Хорош будет генерал слепой!", "why": "Stray space before the exclamation mark."}
+  ],
+  "en_fixes": [
+    {"chapter": "3.2.VI", "old": "To play blindman’s bulff?", "new": "To play blindman’s buff?", "why": "Typo: 'bulff' for 'buff'."}
+  ],
+  "ru_source_decisions": [
+    {"chapter": "3.2.IV", "ru_par": 65, "decision": "az", "note": "WS 'криков п треска' is a typo; AZ 'и треска' is right."},
+    {"chapter": "3.2.IV", "ru_par": 85, "decision": "az", "note": "WS 'Написав п передав' is a typo; AZ 'и передав' is right."},
+    {"chapter": "3.2.V", "ru_par": 0, "decision": "az", "note": "WS 'пехота оп щиколку' is a typo; AZ 'по щиколку' is right. (The accent mark in 'хлебà' in the disagreement display is not in the paragraph text and is not a difference worth fixing.)"},
+    {"chapter": "3.2.VI", "ru_par": 0, "decision": "az", "note": "WS 'жизнь петербургского' is wrong; AZ 'жизнь петербургскую' is right."},
+    {"chapter": "3.2.VI", "ru_par": 13, "decision": "other", "note": "WS has the correct Latin 'y' in 'il y voit' (AZ has a Cyrillic 'у' there, a scan error) but WS also repeats the bracketed translation after the second 'Allez, il y voit assez'; AZ has it once and Maude has the sense once. Keep WS spelling, drop the duplicate bracket."}
+  ],
+  "captions": {
+    "3.2.IV": {"en": "Alpátych in bombarded Smolénsk", "ru": "Алпатыч в осаждённом Смоленске"},
+    "3.2.V": {"en": "Prince Andrew at deserted Bald Hills", "ru": "Князь Андрей в опустевших Лысых Горах"},
+    "3.2.VI": {"en": "Petersburg salons and Kutúzov's appointment", "ru": "Петербургские салоны и назначение Кутузова"}
+  },
+  "uncertain": [
+    {"chapter": "3.2.VI", "en_par": 6, "note": "'but at a time like this how they appoint a decrepit, blind old man' looks like a missing 'can' (how can they appoint), but may be as printed in the Gutenberg text; left unchanged."},
+    {"chapter": "3.2.VI", "en_par": 17, "note": "Maude renders the quoted words as 'Your Emperor and the Fatherland award you this honor'; Russian is 'государь и отечество награждают вас' (the sovereign and the fatherland). Minor, not reported as a difference."},
+    {"chapter": "3.2.V", "ru_par": 37, "note": "Russian reads 'нежели наш и он советует' (comma probably missing before 'и') and 'таким славную армию'; both look like Tolstoy's rendering of Bagration's rough letter style, left alone."},
+    {"chapter": "3.2.IV", "en_par": 0, "note": "English adds 'east' ('forty miles east from Smolénsk'); Russian says 'позади его' (behind it). Maude's choice, not reported."}
+  ],
+  "source_notes": "The Russian printed translations in brackets after French phrases (e.g. 3.2.VI) are Tolstoy's footnotes and match Maude's English plain text. In 3.2.VI WS and AZ differ in the Latin/Cyrillic 'y' of 'il y voit' (AZ has the Cyrillic letter). Maude converts versts to miles in 3.2.IV (60 versts = forty miles, 3 versts = two miles), which is correct.",
+  "coverage": "All three chapters (3.2.IV, 3.2.V, 3.2.VI) read in full, every group, both languages; alignment checked group by group and no fixes were needed."
+}

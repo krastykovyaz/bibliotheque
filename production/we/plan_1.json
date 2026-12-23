@@ -1,0 +1,182 @@
+[
+ {
+  "part": "1",
+  "paragraph": 1,
+  "name": "101_state_gazette",
+  "func": "gazette",
+  "people": true,
+  "desc": "D-503 at his glass table copying the State Gazette announcement of the INTEGRAL.",
+  "minutes": 1.8
+ },
+ {
+  "part": "1",
+  "paragraph": 8,
+  "name": "102_integral_on_the_dock",
+  "func": "integral_dock",
+  "people": false,
+  "desc": "Wide, low-angle view of the INTEGRAL on its slip at the dock in clear spring morning light. Use dock(ship=True) as the base layer (sky, glass city behind, gantries, glass floor, ship via integral_ship). Then add on top: a pale blue-white sun haze behind the ship's nose (glow), a few long diagonal light rays (sunrays) falling from the upper left, bright glints on the hull, and the glass floor reflecting the ship as a faint blurred mirror image (the ship flipped vertically at low opacity below the keel line y~650). Add small red warning lamps on the gantries and a thin trail of white steam from a pipe at the right gantry. Mood: proud, silvery, hopeful, the great ship about to fly. Blue-grey and glass colours only, with the red lamps as the one warm accent.",
+  "minutes": 3.0
+ },
+ {
+  "part": "2",
+  "paragraph": 1,
+  "name": "103_spring_over_green_wall",
+  "func": "spring_green_wall",
+  "people": false,
+  "desc": "The Green Wall seen from the city on a windy spring afternoon, built on green_wall_scene('day'). The wild forest beyond the wall is bending in the wind: draw wind(seed=4, n=26) streaks across the upper half and many tiny flying leaves, white petals and yellow pollen specks drifting over the wall INTO the glass city (small ellipses/circles with random rotation, 40 or so, concentrated in the middle band y 250-600, some reaching the pavement). Add 2-3 clouds-free bright blue sky (the One State says the sky has not a single cloud) but a faint golden haze above the wall. In the foreground (y 700-880) the glass pavement with one tiny stray tuft of green grass pushing between two glass slabs at the right (use a few green path blades) and nothing else. No people, no animals except 3-4 small black birds (birds()) high above the forest. Mood: the wild springs pressing at the wall, ordered glass versus living green; green and gold against pale blue.",
+  "minutes": 3.0
+ },
+ {
+  "part": "2",
+  "paragraph": 11,
+  "name": "104_avenue_four_abreast",
+  "func": "avenue_four_abreast",
+  "people": true,
+  "desc": "D-503, O-90 and two more numbers walking four abreast along the Avenue in a column, hymn, spring.",
+  "minutes": 3.2
+ },
+ {
+  "part": "2",
+  "paragraph": 16,
+  "name": "105_i330_laughs",
+  "func": "i330_laughs",
+  "people": true,
+  "desc": "I-330 laughs at D-503 on the Avenue, O-90 beside him; X brows, sharp smile.",
+  "minutes": 3.0
+ },
+ {
+  "part": "2",
+  "paragraph": 34,
+  "name": "106_hairy_hands",
+  "func": "hairy_hands",
+  "people": true,
+  "desc": "Close detail: D-503's hairy hands, I-330 looking at them, O-90 pink in the background.",
+  "minutes": 2.6
+ },
+ {
+  "part": "3",
+  "paragraph": 1,
+  "name": "107_writing_for_the_unknown_reader",
+  "func": "writing_reader",
+  "people": true,
+  "desc": "D-503 from behind at the glass table writing his records, city beyond the glass wall in afternoon light.",
+  "minutes": 3.0
+ },
+ {
+  "part": "3",
+  "paragraph": 5,
+  "name": "108_table_of_hours",
+  "func": "table_of_hours_wall",
+  "people": false,
+  "desc": "Close, frontal view of the Table of Hours on the wall of D-503's glass room, late afternoon. Use glass_room(view=True) as the base, but then cover the right two-thirds with a plain pale grey-blue wall rectangle (rect(430,0,1170,640,'#cfdceb')) so that the glass table and bed are gone and only a strip of the glass wall and the city with a few cubes remain at the far left (x 0-430); then draw table_of_hours(1000, 340, 2.0) (the golden tablet, purple/dark-blue field with gold lines) as the centrepiece, a soft golden glow behind it (glow(1000,340,520,'#ffe9a0',.5)), and long warm light shafts coming in from the glass wall at left across the floor (translucent slanted light polygons, white at opacity .15, and long soft blue shadows). In front, on the floor at the lower left, a plain glass chair (glass_chair) and the edge of the glass table (glass_table(380,860,1.3)) with a small pad of paper and a pen on top. Floor: a pale glass floor with perspective lines as in glass_room (y 640..900). Mood: calm, strict, the rule of the day made visible. No people.",
+  "minutes": 3.0
+ },
+ {
+  "part": "3",
+  "paragraph": 8,
+  "name": "109_ancient_night_street",
+  "func": "ancient_night_street",
+  "people": false,
+  "desc": "A dim memory of the ancients' night street, 20th century: a narrow dirty street at night seen in one-point perspective (vanishing point ~(800,420)), crooked brick houses of different heights with tiny irregular lit windows (yellow squares, some with curtains in orange or red), tall smoking chimneys, tangled power wires, old streetlamps (lamp_post-like but drawn in dark iron with dirty yellow light and warm glow()), a lit shop-window with coloured blobs, a parked boxy old car and a tram-like cart in dark shapes, wet cobbles reflecting yellow lamps, a sooty brown-violet sky with a few stars via stars() and thick smoke() rising. Palette: brown, soot black, dirty yellow, brick red, violet. The opposite of the glass city: chaotic, crowded, crooked, never switched off. NO people and no figures at all, but empty doorways and a lit lamp at every corner.",
+  "minutes": 3.0
+ },
+ {
+  "part": "4",
+  "paragraph": 1,
+  "name": "110_auditorium_112",
+  "func": "auditorium_112",
+  "people": true,
+  "desc": "The Auditorium: D-503 among rows of shorn numbers, the phonolecturer plapa on the stage, sun in the glass.",
+  "minutes": 5.0
+ },
+ {
+  "part": "4",
+  "paragraph": 9,
+  "name": "111_black_dress_piano",
+  "func": "black_dress_piano",
+  "people": true,
+  "desc": "I-330 in the black ancient dress playing the red piano on the Auditorium stage; D-503 and numbers watch.",
+  "minutes": 4.0
+ },
+ {
+  "part": "4",
+  "paragraph": 16,
+  "name": "112_pink_ticket_blinds",
+  "func": "pink_ticket_blinds",
+  "people": false,
+  "desc": "D-503's glass room at 21:00 in the evening, blinds lowered. Use glass_room(view=True) as the base and then draw grey-blue opaque blinds (slightly translucent rects with horizontal slat lines, colour #7e91ab to #a6b6cc) covering the whole glass wall from y=26 to y=620 on the left half and back wall, so only a thin strip of dusk-violet sky shows at the very top; dim the whole room with a rect of #1a2040 at opacity .35 and add a warm pool of lamp light (glow(780,560,420,'#ffe2a0',.55)) over the glass table. On the glass table (glass_table at the centre, around (780,700,1.4), top at y~518) put pink_ticket(740,500,1.0,rot=-8) and a second pink_ticket(850,508,.8,rot=12,num='O-90') and a small white certificate card; on the floor near the table a pair of lady's small pale-blue shoes is not allowed (no people traces), so instead put a folding chair pulled out. The Table of Hours (table_of_hours) stays on the wall but darker. Pink must be the one warm accent in a blue-grey room. Mood: intimate, evening, quietly clerical. No people.",
+  "minutes": 3.0
+ },
+ {
+  "part": "5",
+  "paragraph": 1,
+  "name": "113_the_square_speaks",
+  "func": "square_speaks",
+  "people": true,
+  "desc": "D-503 pondering at his glass desk, a drawn square with four equal angles on the sheet; evening, pink tickets in a pile.",
+  "minutes": 3.5
+ },
+ {
+  "part": "5",
+  "paragraph": 6,
+  "name": "114_sex_bureau",
+  "func": "sex_bureau",
+  "people": true,
+  "desc": "The Sex Bureau laboratory: the doctor in his blue-white gown at a glass bench taking D-503's blood sample, then the pink little book of tickets.",
+  "minutes": 3.5
+ },
+ {
+  "part": "6",
+  "paragraph": 1,
+  "name": "115_cube_square_festival_eve",
+  "func": "cube_square_eve",
+  "people": false,
+  "desc": "Cube Square empty on the eve of the Festival of Justice, in the golden-pink light of late afternoon. Use cube_square(crowd=False) as the base (concentric tribunes and the glass Cube in the centre). Over it: a warm low sun glow at the horizon (glow(1200,260,700,'#ffd49a',.5)), long soft violet shadows of the tribunes, a few tall slender glass flagpoles with long white pennants around the outer ring at both sides (drawn as thin lines with triangular flags, 6 of them), and two or three slender searchlight beams crossing above the Cube (translucent white triangles). Focus on the Cube: a tall pale glass platform with a short stair, and on top of it a small glass pedestal. Mood: solemn, cold, ritual, waiting; blue-grey with a warm light on the Cube. No people at all.",
+  "minutes": 3.5
+ },
+ {
+  "part": "6",
+  "paragraph": 10,
+  "name": "116_aero_flight",
+  "func": "aero_flight",
+  "people": true,
+  "desc": "D-503 and I-330 in the golden aero flying over the glass city toward the Green Wall; wind, sun at their side.",
+  "minutes": 3.0
+ },
+ {
+  "part": "6",
+  "paragraph": 27,
+  "name": "117_ancient_apartment",
+  "func": "ancient_apartment",
+  "people": true,
+  "desc": "I-330 and D-503 stand in the colourful ancient apartment: the red piano, Buddha, yellow lamp.",
+  "minutes": 3.0
+ },
+ {
+  "part": "6",
+  "paragraph": 35,
+  "name": "118_mirror_eyes",
+  "func": "mirror_eyes",
+  "people": true,
+  "desc": "I-330 and D-503 reflected before a tall ancient mirror; her dark eyes, 'windows', his stunned look.",
+  "minutes": 3.0
+ },
+ {
+  "part": "6",
+  "paragraph": 41,
+  "name": "119_yellow_dress",
+  "func": "yellow_dress",
+  "people": true,
+  "desc": "I-330 in the short yellow dress and black hat by the bust of the snub-nosed poet, D-503 sitting stiff.",
+  "minutes": 3.0
+ },
+ {
+  "part": "6",
+  "paragraph": 66,
+  "name": "120_old_woman_at_the_exit",
+  "func": "old_woman_exit",
+  "people": true,
+  "desc": "The old woman dozing in the sun at the glass door of the Ancient House; D-503 leaving, dusk beginning.",
+  "minutes": 3.5
+ }
+]

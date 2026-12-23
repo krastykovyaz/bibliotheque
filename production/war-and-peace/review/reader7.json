@@ -1,0 +1,50 @@
+{
+  "alignment_fixes": [
+    {"chapter": "1.1.XXII", "replace_groups_from_index": 26, "replace_groups_to_index": 27,
+     "new_groups": [{"ru": [27], "en": [25]}, {"ru": [28], "en": [26]}, {"ru": [29], "en": [27]}],
+     "why": "EN[26] (Mary looks in the mirror) translates RU[28], not RU[27]; RU[27] is only Julie's opening paragraph (EN[25]). RU[29] is Julie's letter, EN[27]."},
+    {"chapter": "1.1.XXII", "replace_groups_from_index": 32, "replace_groups_to_index": 36,
+     "new_groups": [{"ru": [34], "en": [33]}, {"ru": [35, 36], "en": [34, 35]}, {"ru": [37], "en": [36, 37]}, {"ru": [38], "en": [38, 39]}, {"ru": [39], "en": [40]}, {"ru": [40], "en": [41]}, {"ru": [41], "en": [42]}],
+     "why": "Machine pairing is shifted by one from RU[34] on (RU[34] had no English, EN[41] was set against RU[40]). Mary's letter: RU[34]=EN[33]; RU[35]+RU[36] (the English paragraph break falls inside Russian RU[35], after 'beggar') = EN[34,35]; RU[37]=EN[36,37]; RU[38] 'Adieu' + signature = EN[38,39]; Bourienne's entry RU[39]=EN[40]; her warning RU[40]=EN[41]; Mary's answer RU[41]=EN[42]."}
+  ],
+  "differences": [
+    {"chapter": "1.1.XXII", "ru_par": 16, "en_par": 14, "kind": "mistranslation",
+     "ru": "треугольники эти подобны", "en": "these triangles are equal",
+     "note": "Russian says 'similar' (подобны); Maude has 'equal'. Minor, the old prince is explaining similar triangles."},
+    {"chapter": "1.1.XXII", "ru_par": 0, "en_par": null, "kind": "other",
+     "ru": "В Лысых Горах, имении князя Николая Андреевича Болконского ... (whole opening paragraph)", "en": "(no English in this chapter)",
+     "note": "Maude's chapter begins at 'On the morning of the day...'; her description of the old prince and the Bald Hills household sits at the end of the previous English chapter (28-v-25 re-cutting). Alignment of chapter boundary, not a translation omission."}
+  ],
+  "ru_fixes": [
+    {"chapter": "1.1.XXII", "old": "Je vous embrasse comme je vous aime.", "new": "Je vous embrasse comme je vous aime. Julie", "why": "Source disagreement: signature 'Julie' present in AZ and in Maude (EN[30] JULIE), missing in WS."},
+    {"chapter": "1.1.XXII", "old": "en Leur sainte et puissante garde.", "new": "en Leur sainte et puissante garde. Marie", "why": "Source disagreement: signature 'Marie' present in AZ and in Maude (EN[39] MARY), missing in WS."},
+    {"chapter": "1.1.XXII", "old": "Gomme on s’amuse depuis", "new": "Comme on s’amuse depuis", "why": "Obvious typo: Cyrillic-looking/mistyped G for C in 'Comme'."},
+    {"chapter": "1.1.XXII", "old": "le prince Basile rien, est que c’est", "new": "le prince Basile rien, et que c’est", "why": "Typo in French: 'est que' should be 'et que' (Maude: 'Prince Vasíli nothing, and it is Monsieur Pierre')."},
+    {"chapter": "1.1.XXII", "old": "все эти делапо духовным", "new": "все эти дела по духовным", "why": "Missing spaces (words run together)."},
+    {"chapter": "1.1.XXII", "old": "Будем читатьлучше Апостолов", "new": "Будем читать лучше Апостолов", "why": "Missing space (words run together)."},
+    {"chapter": "1.1.XXII", "old": "слишким свежо", "new": "слишком свежо", "why": "Typo: слишким -> слишком."}
+  ],
+  "en_fixes": [
+    {"chapter": "1.1.XXIII", "old": "grasping his by the hand", "new": "grasping his son by the hand", "why": "Missing word 'son'."},
+    {"chapter": "1.1.XXIII", "old": "three times unexpectedly interrupted.", "new": "three times unexpectedly interrupted it.", "why": "Missing object 'it' (transitive verb left hanging)."}
+  ],
+  "ru_source_decisions": [
+    {"chapter": "1.1.XXII", "ru_par": 31, "decision": "az", "note": "AZ has the closing signature 'Julie'; Maude also has JULIE. WS dropped it. Apply AZ reading (ru_fix)."},
+    {"chapter": "1.1.XXII", "ru_par": 38, "decision": "az", "note": "AZ has the closing signature 'Marie'; Maude has MARY. WS dropped it. Apply AZ reading (ru_fix)."}
+  ],
+  "captions": {
+    "1.1.XXII": {"en": "Old Bolkónski, Mary's lessons, Julie's letter", "ru": "Старый князь, уроки Марьи, письма"},
+    "1.1.XXIII": {"en": "Prince Andrew and Lise reach Bald Hills", "ru": "Князь Андрей с женой в Лысых Горах"}
+  },
+  "uncertain": [
+    "1.1.XXII RU[29]: 'чудовише' (old-style or typo for 'чудовище'); left unchanged as possibly original spelling.",
+    "1.1.XXII RU[29]/RU[30]/RU[34]/RU[37]: Russian names printed in Cyrillic inside the French text (Безухов, Анна Михайловна, Лысые Горы, m-lle Бурьен in XXIII RU[14]); left unchanged as this is how the 1937 edition prints them.",
+    "1.1.XXII RU[29]: the Russian bracketed translation of Julie's whole letter is placed in the middle of the French (before 'L’un de mes deux frères'); this is the source structure (footnote translation), not an English discrepancy. The same applies to RU[34] (Mary's letter).",
+    "1.1.XXIII RU[48]: stray closing guillemet after 'quand reviendra»'; left as printed in source."
+  ],
+  "source_notes": [
+    "In 1.1.XXII the paragraph breaks of the two texts differ inside the two letters (the Russian bundles letter text plus its bracketed footnote translation; Maude breaks the letters differently), so the machine pairing was shifted by one in two places and had RU[34] with no English; corrected by the two alignment_fixes.",
+    "Maude's English of 1.1.XXII has no counterpart for RU[0] (belongs to end of previous English chapter)."
+  ],
+  "coverage": "Both chapters (1.1.XXII and 1.1.XXIII) read completely, every group, Russian and English; the long French letters were compared against the Maude text section by section rather than word by word."
+}

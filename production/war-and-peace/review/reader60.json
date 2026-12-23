@@ -1,0 +1,124 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "4.2.II",
+   "replace_groups_from_index": 8,
+   "replace_groups_to_index": 9,
+   "new_groups": [
+    {
+     "ru": [
+      8
+     ],
+     "en": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "ru": [
+      9,
+      10
+     ],
+     "en": [
+      11,
+      12
+     ]
+    }
+   ],
+   "why": "EN[9] 'NAPOLEON' and EN[10] 'MOSCOW, OCTOBER 30, 1812' are the signature and dateline of Napoleon's letter (RU[8], once the missing ending is restored from AZ), not of Kutuzov's reply."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "4.2.I",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "в Тульской и Калужской губерниях",
+   "en": "in the Túla and Ryazán provinces",
+   "note": "Russian says Tula and Kaluga provinces; Maude has Ryazan instead of Kaluga (the supplies lay between the roads, as the text goes on to say)."
+  },
+  {
+   "chapter": "4.2.V",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "addition",
+   "ru": "",
+   "en": "having given orders to be called early",
+   "note": "Maude's small addition; Russian only has 'рано утром ... встал'."
+  },
+  {
+   "chapter": "4.2.VII",
+   "ru_par": 15,
+   "en_par": 15,
+   "kind": "omission",
+   "ru": "среднее, кратчайшее направление",
+   "en": "always be a mean",
+   "note": "'кратчайшее' (shortest) not rendered; minor."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "4.2.II",
+   "old": "Sa sainte et digne garde.",
+   "new": "Sa sainte et digne garde. Moscou, le 30 Octobre, 1812. Signé: Napoléon». [«Князь Кутузов, посылаю к вам одного из моих генерал-адъютантов, для переговоров с вами о многих важных предметах. Прошу вашу светлость верить всему, чтò он вам скажет, особенно когда станет выражать вам чувствования уважения и особенного почтения, питаемые мною к вам с давнего времени. За сим молю Бога о сохранении вас под Своим священным кровом. Москва, 30 октября, 1812. Наполеон».]",
+   "why": "WS text of Napoleon's letter is cut off: the dateline, signature, closing quote and Tolstoy's footnote translation (present in AZ and rendered by Maude as NAPOLEON / MOSCOW, OCTOBER 30, 1812) are missing."
+  }
+ ],
+ "en_fixes": [],
+ "ru_source_decisions": [
+  {
+   "chapter": "4.2.II",
+   "ru_par": 8,
+   "decision": "az",
+   "note": "AZ is complete (dateline, signature, closing quote, bracketed Russian translation); WS truncates. AZ has a typo 'quej'ai' (WS 'que j’ai' is right), so only the missing ending is taken from AZ."
+  },
+  {
+   "chapter": "4.1.XVI",
+   "ru_par": 1,
+   "decision": "other",
+   "note": "WS has a paragraph consisting only of dots (a typographic break mark of the 1937 edition, also trailing RU[0]); AZ has nothing. Harmless, left unchanged; the editor may drop it."
+  }
+ ],
+ "captions": {
+  "4.1.XVI": {
+   "en": "Prince Andrew's last days and death",
+   "ru": "Последние дни и смерть князя Андрея"
+  },
+  "4.2.I": {
+   "en": "On the causes of the flank march",
+   "ru": "О причинах флангового марша"
+  },
+  "4.2.II": {
+   "en": "Kutúzov and Lauriston's peace overture",
+   "ru": "Кутузов и мирное предложение Лористона"
+  },
+  "4.2.III": {
+   "en": "Intrigues at headquarters; the Emperor's letter",
+   "ru": "Интриги в штабе; письмо государя"
+  },
+  "4.2.IV": {
+   "en": "Orders delivered to Ermólov at the ball",
+   "ru": "Диспозиция и кутеж у Ермолова"
+  },
+  "4.2.V": {
+   "en": "Kutúzov's wrath at the failed advance",
+   "ru": "Гнев Кутузова на неудавшийся выход"
+  },
+  "4.2.VI": {
+   "en": "Orlóv-Denísov's Cossacks attack Murat's camp",
+   "ru": "Казаки Орлова-Денисова нападают на лагерь Мюрата"
+  },
+  "4.2.VII": {
+   "en": "The battle of Tarútino and its outcome",
+   "ru": "Тарутинское сражение и его итоги"
+  }
+ },
+ "uncertain": [
+  "4.2.VI G12-13: the closing words of EN[14] ('Forward, with God's aid!') correspond to RU[13] 'С Богом!', but they sit inside one English paragraph, so no alignment fix is possible.",
+  "4.1.XVI RU[0]/RU[1]: rows of dots; see ru_source_decisions."
+ ],
+ "source_notes": "No systematic problems; Maude is faithful throughout these chapters. Only real Russian source error: Napoleon's letter in 4.2.II truncated in WS.",
+ "coverage": "All eight chapters (4.1.XVI, 4.2.I-VII) read in full, every group, both languages."
+}

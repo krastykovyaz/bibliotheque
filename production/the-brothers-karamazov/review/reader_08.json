@@ -1,0 +1,18 @@
+{"splits": [],
+"realign": [
+{"chapter":"5.V","ru_from":2,"ru_to":9,"spans":[["22","23","24","25","26","27","28","29","30","31","32","33"],["34"],[],[],[],["35","36","37"],[],["38","39","40","41","42","43","44","45","46","47","48","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","65","66","67","68","69","70","71","72","73","74","75","76","77","78","79","80","81","82","83","84","85","86","87","88","89","90","91","92"]],"why":"Fyodor-to-Tyutchev lead-in sentences 32-33 belong to RU 2; verse sentence 34 goes to the verse; 35-37 translate RU 7 (verse RU 8 is merged into 37); RU 9 starts at 38"},
+{"chapter":"5.VI","ru_from":3,"ru_to":4,"spans":[["24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48"],["49","50"]],"why":"'Ivan shook.' translates the last sentence of RU 3 (Иван Федорович затрясся:)"}
+],
+"differences": [
+{"chapter":"5.V","ru_index":9,"kind":"other","ru":"«Талифа куми»","en":"'Maiden, arise!'","note":"Aramaic words of Christ lost, only the translation given"},
+{"chapter":"5.V","ru_index":7,"kind":"compressed","ru":"В великолепных автодафе Сжигали злых еретиков","en":"in the splendid auto da fé the wicked heretics were burnt","note":"Tyutchev verse (RU 3-6) is one prose-like sentence; the verse RU 8 is folded into the previous sentence"},
+{"chapter":"5.VII","ru_index":8,"kind":"omitted","ru":"в Бегичеве да в Дячкине","en":"two pieces of copse land","note":"place names and 'стотысячники' (Maslovs hundred-thousandaires) omitted, 'из Погребова' omitted"},
+{"chapter":"5.VII","ru_index":10,"kind":"mistranslated","ru":"бьет каждые три дня по разу","en":"gives him a beating twice a week","note":"once every three days becomes twice a week"}
+],
+"ru_fixes": [
+{"chapter":"5.V","ru_index":19,"old":"о. тогда он","new":"о, тогда он"}
+],
+"en_fixes": [
+{"chapter":"5.V","sentence":139,"old":"non- existence","new":"non-existence"}
+],
+"summary": "Alignment is good: the aligner only went wrong at the Tyutchev verse in 5.V (verse paragraphs and lead-in sentences shifted) and one sentence boundary at the start of 5.VI RU 4; the rest of the Grand Inquisitor, the Alyosha dialogue, Smerdyakov scene and Ivan's departure match paragraph by paragraph. Garnett is very faithful in this chunk (almost no omissions even in the long Inquisitor monologue), with only a few small losses (Aramaic phrase, verse form, some names) and one slip (beating every three days)."}

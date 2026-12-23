@@ -1,0 +1,408 @@
+{
+ "alignment_fixes": [
+  {
+   "chapter": "1.I",
+   "replace_groups_from_index": 62,
+   "replace_groups_to_index": 63,
+   "new_groups": [
+    {
+     "ru": [
+      67,
+      68
+     ],
+     "en": [
+      83
+     ]
+    },
+    {
+     "ru": [
+      69
+     ],
+     "en": [
+      84,
+      85
+     ]
+    }
+   ],
+   "why": "RU[68] 'Липутин обижался.' is the end of EN[83] ('Liputin was offended.'), not part of the Lebyadkin story."
+  },
+  {
+   "chapter": "1.I",
+   "replace_groups_from_index": 77,
+   "replace_groups_to_index": 78,
+   "new_groups": [
+    {
+     "ru": [
+      86,
+      87
+     ],
+     "en": [
+      102,
+      103
+     ]
+    }
+   ],
+   "why": "RU[87] first sentence 'В бога учитель наш веровал.' is the last sentence of EN[102] ('Our teacher believed in God.'); the paragraph break sits in a different place."
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.I",
+   "ru_par": 10,
+   "en_par": 9,
+   "kind": "omission",
+   "ru": "Видевшие же рассказали им, как исцелился бесновавшийся.",
+   "en": "(absent; the quotation ends \"and they were afraid\")",
+   "note": "Last sentence of the Gospel epigraph missing in English (English also cites verses 32-37, Russian 32-36)."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 16,
+   "en_par": 16,
+   "kind": "mistranslation",
+   "ru": "человек в тринадцать",
+   "en": "conspiracy of thirty people",
+   "note": "Thirteen became thirty."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 18,
+   "en_par": 20,
+   "kind": "mistranslation",
+   "ru": "на руках каких-то отдаленных теток",
+   "en": "in the charge of distant cousins",
+   "note": "\"aunts\" became \"cousins\" (EN 67 later says aunts)."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 48,
+   "en_par": 53,
+   "kind": "other",
+   "ru": "об уничтожении цензуры и буквы ъ; о каком-то скандале в Пассаже",
+   "en": "of the abolition of the censorship, and of phonetic spelling; of some scandal",
+   "note": "The abolition of the letter ъ turned into \"phonetic spelling\"; \"scandal in the Passage\" generalised."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 56,
+   "en_par": 67,
+   "kind": "other",
+   "ru": "за семьсот верст от Скворешников",
+   "en": "nearly six hundred miles from Skvoreshniki",
+   "note": "700 versts is about 465 miles, not six hundred."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 56,
+   "en_par": 69,
+   "kind": "mistranslation",
+   "ru": "Надежда Николаевна даже до сих пор",
+   "en": "Lizaveta Nikolaevna is even now",
+   "note": "Name changed (Nadezhda to Lizaveta); confusing with Liza Tushin later."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 62,
+   "en_par": 75,
+   "kind": "mistranslation",
+   "ru": "Человек был беспокойный, притом в маленьком чине",
+   "en": "He was an uncomfortable sort of man, and had not been in the service.",
+   "note": "\"of low rank\" became \"had not been in the service\" (contradicts the preceding sentence about his salary)."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 63,
+   "en_par": 76,
+   "kind": "mistranslation",
+   "ru": "всего только в последний год ставшего членом кружка",
+   "en": "who became one of our circle during the last years of this period",
+   "note": "\"only in the last year\" became \"last years\"."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 71,
+   "en_par": 87,
+   "kind": "softening",
+   "ru": "жидок Лямшин",
+   "en": "a Jew, called Lyamshin",
+   "note": "Pejorative \"жидок\" rendered neutrally."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 73,
+   "en_par": 90,
+   "kind": "softening",
+   "ru": "жидок Лямшин (маленький почтамтский чиновник)",
+   "en": "the Jew, Lyamshin (a little post-office clerk)",
+   "note": "Pejorative \"жидок\" rendered neutrally."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 87,
+   "en_par": 103,
+   "kind": "mistranslation",
+   "ru": "не потворствовать ему в известных понятиях",
+   "en": "did not filch certain ideas from them",
+   "note": "\"not to pander to them in certain notions\" became \"did not filch\"."
+  },
+  {
+   "chapter": "1.I",
+   "ru_par": 45,
+   "en_par": 46,
+   "kind": "other",
+   "ru": "Степан Трофимович всё еще помышлял ... но во вторую половину он, должно быть, и зады позабыл",
+   "en": "he must have forgotten even what he had done",
+   "note": "\"зады\" means the rudiments he had learned; minor."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 8,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "Павел Павлович Гаганов",
+   "en": "Pyotr Pavlovitch Gaganov",
+   "note": "First name changed (Pavel Pavlovitch); same in EN 12 and 34."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 33,
+   "en_par": 32,
+   "kind": "softening",
+   "ru": "был в сильнейшей белой горячке",
+   "en": "he was suffering from acute brain fever",
+   "note": "Delirium tremens softened to \"brain fever\"."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 85,
+   "en_par": 85,
+   "kind": "mistranslation",
+   "ru": "Лембке — это фальшь, а Прасковья — глупость",
+   "en": "falseness, and Praskovya's folly",
+   "note": "Sentence garbled; \"Lembke is falseness\" lost its subject."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 156,
+   "en_par": 155,
+   "kind": "addition",
+   "ru": "Повеситься захочет, грозить будет — не верь ... неровен час и повесится",
+   "en": "It's not through strength of will but through weakness that people hang themselves ... It does happen with people like that.",
+   "note": "Two sentences have no Russian counterpart."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 199,
+   "en_par": 200,
+   "kind": "other",
+   "ru": "Наконец сухо объявила ему",
+   "en": "At last she informed him airily",
+   "note": "\"сухо\" (dryly, curtly) became \"airily\"."
+  },
+  {
+   "chapter": "1.II",
+   "ru_par": 3,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "может быть, до сотни писем",
+   "en": "perhaps hundreds of letters",
+   "note": "\"up to a hundred\" became \"hundreds\"."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.I",
+   "old": "под конец его. все и везде",
+   "new": "под конец его все и везде",
+   "why": "stray full stop"
+  },
+  {
+   "chapter": "1.I",
+   "old": "красноречивеиших",
+   "new": "красноречивейших",
+   "why": "и instead of й"
+  },
+  {
+   "chapter": "1.I",
+   "old": "чго-нибудь",
+   "new": "что-нибудь",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.I",
+   "old": "ни в чем, не бывало",
+   "new": "ни в чем не бывало",
+   "why": "stray comma"
+  },
+  {
+   "chapter": "1.I",
+   "old": "их них трое",
+   "new": "из них трое",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.I",
+   "old": "гиганта Лебедкина",
+   "new": "гиганта Лебядкина",
+   "why": "name spelled Лебядкин everywhere else"
+  },
+  {
+   "chapter": "1.I",
+   "old": "К. тому же Россия",
+   "new": "К тому же Россия",
+   "why": "stray full stop"
+  },
+  {
+   "chapter": "1.I",
+   "old": "не раздается, ли",
+   "new": "не раздается ли",
+   "why": "stray comma"
+  },
+  {
+   "chapter": "1.I",
+   "old": "так нe сидит же",
+   "new": "так не сидит же",
+   "why": "Latin e inside Cyrillic word"
+  },
+  {
+   "chapter": "1.II",
+   "old": "очень любил ее сад",
+   "new": "очень любил ее сам",
+   "why": "OCR: сад for сам (sense)"
+  },
+  {
+   "chapter": "1.II",
+   "old": "столичного \"бретера, вверенною",
+   "new": "столичного \"бретера\", вверенною",
+   "why": "closing quote missing"
+  },
+  {
+   "chapter": "1.II",
+   "old": "Ко все общему изумлению",
+   "new": "Ко всеобщему изумлению",
+   "why": "broken word"
+  },
+  {
+   "chapter": "1.II",
+   "old": "самой ceбe",
+   "new": "самой себе",
+   "why": "Latin c and e inside Cyrillic word"
+  },
+  {
+   "chapter": "1.II",
+   "old": "только к осеки",
+   "new": "только к осени",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.II",
+   "old": "к Варвара Петровна уже встречались",
+   "new": "и Варвара Петровна уже встречались",
+   "why": "OCR: к for и"
+  },
+  {
+   "chapter": "1.II",
+   "old": "vous savez ceschants",
+   "new": "vous savez ces chants",
+   "why": "missing space"
+  },
+  {
+   "chapter": "1.II",
+   "old": "mais s'est très curieux",
+   "new": "mais c'est très curieux",
+   "why": "s'est for c'est"
+  },
+  {
+   "chapter": "1.II",
+   "old": "По кранней мере",
+   "new": "По крайней мере",
+   "why": "typo"
+  },
+  {
+   "chapter": "1.II",
+   "old": "Эго, может быть",
+   "new": "Это, может быть",
+   "why": "OCR: Эго for Это"
+  },
+  {
+   "chapter": "1.II",
+   "old": "не enfant, a женщина",
+   "new": "не enfant, а женщина",
+   "why": "Latin a instead of Cyrillic а"
+  },
+  {
+   "chapter": "1.II",
+   "old": "zapoï... a я еще",
+   "new": "zapoï... а я еще",
+   "why": "Latin a instead of Cyrillic а"
+  },
+  {
+   "chapter": "1.II",
+   "old": "очень куда- то",
+   "new": "очень куда-то",
+   "why": "stray space"
+  },
+  {
+   "chapter": "1.II",
+   "old": "не поду мала тебя",
+   "new": "не подумала тебя",
+   "why": "broken word"
+  },
+  {
+   "chapter": "1.II",
+   "old": "Ваше блаженство- беспорядок",
+   "new": "Ваше блаженство — беспорядок",
+   "why": "dash spacing"
+  },
+  {
+   "chapter": "1.II",
+   "old": "чистоту, поря док",
+   "new": "чистоту, порядок",
+   "why": "broken word"
+  },
+  {
+   "chapter": "1.II",
+   "old": "Qui, j'ai pris",
+   "new": "Oui, j'ai pris",
+   "why": "Q for O"
+  },
+  {
+   "chapter": "1.II",
+   "old": "невозможные ежегодный",
+   "new": "невозможный ежегодный",
+   "why": "agreement typo"
+  },
+  {
+   "chapter": "1.II",
+   "old": "нe совсем же",
+   "new": "не совсем же",
+   "why": "Latin e inside Cyrillic word"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.II",
+   "old": "Ach, Stephan Trofimovitch",
+   "new": "Ach, Stepan Trofimovitch",
+   "why": "name spelled Stepan everywhere else"
+  },
+  {
+   "chapter": "1.II",
+   "old": "Laputin say",
+   "new": "Liputin say",
+   "why": "name typo"
+  }
+ ],
+ "uncertain": [
+  "1.I RU[15]: 'имя ... произносились' (plural verb with singular subject) is probably 'произносилось' in the original; not sure, left alone.",
+  "1.I RU[18]: 'самоициозничал' is a strange word (original likely 'самоциозничал'/'ломался'?); left alone.",
+  "1.I EN[102]: stray opening double quote before 'Alas!' in narrator speech (probably Garnett/scan); left alone.",
+  "1.II EN[120]: \"c'est un histoire\" (RU has 'une histoire'); may be a Garnett/scan slip, left alone.",
+  "1.II EN[211]: 'giddy-woman' with a hyphen looks odd; left alone.",
+  "1.II RU[16]: 'неказистый но разбитной' and RU[33] 'заснувший; вдруг' have odd punctuation (missing comma, semicolon); left alone.",
+  "1.II RU[91] EN[91]: 'Von Lembke' used for the wife ('the Von Lembke'); Garnett style, left alone.",
+  "1.II RU[58]/RU[60] 'shez ces séminaristes' (1.I RU[65]) vs EN 'chez': probably intentional mispronunciation in the original, left alone."
+ ],
+ "source_notes": "No footnote markers or stray page numbers seen in 1.I and 1.II. Russian text: several Latin letters hidden in Cyrillic words (нe, ceбe, a) fixed. Garnett systematically anglicises names and swaps a few names/numbers (Pavel->Pyotr Gaganov, Nadezhda->Lizaveta, 13->30). Paragraph groups are mostly right; EN paragraphs are often split differently from RU (G15, G44, G52, G59), handled correctly by the machine groups.",
+ "coverage": "Read every group of both 1.I (374 lines) and 1.II (831 lines) in full in both languages, with a script check for mixed Latin/Cyrillic letters and doubled words; Garnett-versus-Russian comparison done sentence by sentence but quick on long paragraphs (1.I G15, G44, G59), so small omissions inside them may have been missed."
+}

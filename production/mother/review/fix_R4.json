@@ -1,0 +1,883 @@
+{
+ "boundaries": {
+  "1.XXII": {
+   "en": "1.XIV:36",
+   "note": ""
+  },
+  "1.XXIII": {
+   "en": "1.XV:0",
+   "note": "EN para 0 is one long paragraph covering RU 0; 'They were preparing to celebrate the first of May' (RU 1) starts EN 1.XV:1."
+  },
+  "1.XXIV": {
+   "en": "1.XVI:4",
+   "note": "English chapter XVI begins (paras 0-3) with the END of Russian 1.XXIII (RU 131-136); Russian XXIV starts at EN 1.XVI:4 ('The next day, early in the morning...')."
+  },
+  "1.XXV": {
+   "en": "1.XVI:116",
+   "note": "RU 1.XXV:0 'В сенях кто-то громко завозился' = EN 1.XVI:116; English adds two lines (EN 1.XVI:117-118) after it. English chapter XVII starts with RU 1.XXV:1 (Rybin enters)."
+  },
+  "1.XXVI": {
+   "en": "1.XVIII:26",
+   "note": "EN 1.XVIII:25 is a '* * *' separator paragraph; EN 1.XVIII:24 ('She turned off the lamp...') is the end of the previous chapter."
+  },
+  "1.XXVII": {
+   "en": "1.XVIII:82",
+   "note": "Clean start. English chapter break XVIII/XIX falls inside Russian XXVII (EN 1.XIX:0 = RU 1.XXVII:40)."
+  },
+  "1.XXVIII": {
+   "en": "1.XX:2",
+   "note": "English chapter break XIX/XX falls inside Russian XXVII: RU 1.XXVII:114-115 = EN 1.XX:0-1; RU 1.XXVIII:0 = EN 1.XX:2."
+  }
+ },
+ "anchors": [
+  [
+   "1.XXII:20",
+   "1.XIV:58"
+  ],
+  [
+   "1.XXII:33",
+   "1.XIV:74"
+  ],
+  [
+   "1.XXIII:14",
+   "1.XV:14"
+  ],
+  [
+   "1.XXIII:16",
+   "1.XV:16"
+  ],
+  [
+   "1.XXIII:27",
+   "1.XV:26"
+  ],
+  [
+   "1.XXIII:30",
+   "1.XV:27"
+  ],
+  [
+   "1.XXIII:33",
+   "1.XV:30"
+  ],
+  [
+   "1.XXIII:42",
+   "1.XV:39"
+  ],
+  [
+   "1.XXIII:43",
+   "1.XV:40"
+  ],
+  [
+   "1.XXIII:46",
+   "1.XV:42"
+  ],
+  [
+   "1.XXIII:48",
+   "1.XV:45"
+  ],
+  [
+   "1.XXIII:69",
+   "1.XV:63"
+  ],
+  [
+   "1.XXIII:70",
+   "1.XV:64"
+  ],
+  [
+   "1.XXIII:72",
+   "1.XV:66"
+  ],
+  [
+   "1.XXIII:77",
+   "1.XV:71"
+  ],
+  [
+   "1.XXIII:78",
+   "1.XV:72"
+  ],
+  [
+   "1.XXIII:110",
+   "1.XV:103"
+  ],
+  [
+   "1.XXIII:113",
+   "1.XV:106"
+  ],
+  [
+   "1.XXIII:115",
+   "1.XV:108"
+  ],
+  [
+   "1.XXIII:120",
+   "1.XV:115"
+  ],
+  [
+   "1.XXIII:126",
+   "1.XV:122"
+  ],
+  [
+   "1.XXIII:129",
+   "1.XV:126"
+  ],
+  [
+   "1.XXIII:130",
+   "1.XV:127"
+  ],
+  [
+   "1.XXIII:131",
+   "1.XVI:0"
+  ],
+  [
+   "1.XXIII:133",
+   "1.XVI:1"
+  ],
+  [
+   "1.XXIII:134",
+   "1.XVI:2"
+  ],
+  [
+   "1.XXIII:136",
+   "1.XVI:3"
+  ],
+  [
+   "1.XXIV:0",
+   "1.XVI:4"
+  ],
+  [
+   "1.XXIV:12",
+   "1.XVI:16"
+  ],
+  [
+   "1.XXIV:13",
+   "1.XVI:17"
+  ],
+  [
+   "1.XXIV:16",
+   "1.XVI:20"
+  ],
+  [
+   "1.XXIV:17",
+   "1.XVI:25"
+  ],
+  [
+   "1.XXIV:18",
+   "1.XVI:26"
+  ],
+  [
+   "1.XXIV:21",
+   "1.XVI:29"
+  ],
+  [
+   "1.XXIV:23",
+   "1.XVI:31"
+  ],
+  [
+   "1.XXIV:25",
+   "1.XVI:32"
+  ],
+  [
+   "1.XXIV:37",
+   "1.XVI:44"
+  ],
+  [
+   "1.XXIV:41",
+   "1.XVI:50"
+  ],
+  [
+   "1.XXIV:43",
+   "1.XVI:52"
+  ],
+  [
+   "1.XXIV:46",
+   "1.XVI:56"
+  ],
+  [
+   "1.XXIV:50",
+   "1.XVI:60"
+  ],
+  [
+   "1.XXIV:56",
+   "1.XVI:66"
+  ],
+  [
+   "1.XXIV:66",
+   "1.XVI:76"
+  ],
+  [
+   "1.XXIV:67",
+   "1.XVI:77"
+  ],
+  [
+   "1.XXIV:70",
+   "1.XVI:79"
+  ],
+  [
+   "1.XXIV:71",
+   "1.XVI:81"
+  ],
+  [
+   "1.XXIV:73",
+   "1.XVI:83"
+  ],
+  [
+   "1.XXIV:76",
+   "1.XVI:84"
+  ],
+  [
+   "1.XXIV:77",
+   "1.XVI:86"
+  ],
+  [
+   "1.XXIV:79",
+   "1.XVI:88"
+  ],
+  [
+   "1.XXIV:97",
+   "1.XVI:100"
+  ],
+  [
+   "1.XXIV:98",
+   "1.XVI:101"
+  ],
+  [
+   "1.XXIV:100",
+   "1.XVI:103"
+  ],
+  [
+   "1.XXIV:101",
+   "1.XVI:104"
+  ],
+  [
+   "1.XXIV:110",
+   "1.XVI:113"
+  ],
+  [
+   "1.XXIV:111",
+   "1.XVI:114"
+  ],
+  [
+   "1.XXIV:112",
+   "1.XVI:115"
+  ],
+  [
+   "1.XXV:0",
+   "1.XVI:116"
+  ],
+  [
+   "1.XXV:1",
+   "1.XVII:0"
+  ],
+  [
+   "1.XXV:3",
+   "1.XVII:2"
+  ],
+  [
+   "1.XXV:4",
+   "1.XVII:3"
+  ],
+  [
+   "1.XXV:5",
+   "1.XVII:4"
+  ],
+  [
+   "1.XXV:9",
+   "1.XVII:5"
+  ],
+  [
+   "1.XXV:14",
+   "1.XVII:9"
+  ],
+  [
+   "1.XXV:15",
+   "1.XVII:11"
+  ],
+  [
+   "1.XXV:16",
+   "1.XVII:14"
+  ],
+  [
+   "1.XXV:17",
+   "1.XVII:15"
+  ],
+  [
+   "1.XXV:18",
+   "1.XVII:16"
+  ],
+  [
+   "1.XXV:28",
+   "1.XVII:29"
+  ],
+  [
+   "1.XXV:30",
+   "1.XVII:31"
+  ],
+  [
+   "1.XXV:32",
+   "1.XVII:33"
+  ],
+  [
+   "1.XXV:35",
+   "1.XVII:36"
+  ],
+  [
+   "1.XXV:38",
+   "1.XVII:39"
+  ],
+  [
+   "1.XXV:43",
+   "1.XVII:40"
+  ],
+  [
+   "1.XXV:60",
+   "1.XVII:58"
+  ],
+  [
+   "1.XXV:64",
+   "1.XVII:62"
+  ],
+  [
+   "1.XXV:65",
+   "1.XVII:64"
+  ],
+  [
+   "1.XXV:95",
+   "1.XVII:92"
+  ],
+  [
+   "1.XXV:97",
+   "1.XVII:94"
+  ],
+  [
+   "1.XXV:99",
+   "1.XVII:96"
+  ],
+  [
+   "1.XXV:100",
+   "1.XVII:97"
+  ],
+  [
+   "1.XXV:102",
+   "1.XVII:99"
+  ],
+  [
+   "1.XXV:104",
+   "1.XVII:100"
+  ],
+  [
+   "1.XXV:105",
+   "1.XVII:101"
+  ],
+  [
+   "1.XXV:106",
+   "1.XVII:102"
+  ],
+  [
+   "1.XXV:107",
+   "1.XVII:103"
+  ],
+  [
+   "1.XXV:114",
+   "1.XVII:107"
+  ],
+  [
+   "1.XXV:139",
+   "1.XVII:128"
+  ],
+  [
+   "1.XXV:148",
+   "1.XVIII:0"
+  ],
+  [
+   "1.XXV:151",
+   "1.XVIII:3"
+  ],
+  [
+   "1.XXV:154",
+   "1.XVIII:6"
+  ],
+  [
+   "1.XXV:155",
+   "1.XVIII:7"
+  ],
+  [
+   "1.XXV:167",
+   "1.XVIII:17"
+  ],
+  [
+   "1.XXVI:0",
+   "1.XVIII:26"
+  ],
+  [
+   "1.XXVI:8",
+   "1.XVIII:34"
+  ],
+  [
+   "1.XXVI:9",
+   "1.XVIII:35"
+  ],
+  [
+   "1.XXVI:10",
+   "1.XVIII:36"
+  ],
+  [
+   "1.XXVI:12",
+   "1.XVIII:37"
+  ],
+  [
+   "1.XXVI:14",
+   "1.XVIII:39"
+  ],
+  [
+   "1.XXVI:44",
+   "1.XVIII:64"
+  ],
+  [
+   "1.XXVI:45",
+   "1.XVIII:66"
+  ],
+  [
+   "1.XXVII:0",
+   "1.XVIII:82"
+  ],
+  [
+   "1.XXVII:1",
+   "1.XVIII:83"
+  ],
+  [
+   "1.XXVII:8",
+   "1.XVIII:90"
+  ],
+  [
+   "1.XXVII:9",
+   "1.XVIII:91"
+  ],
+  [
+   "1.XXVII:10",
+   "1.XVIII:92"
+  ],
+  [
+   "1.XXVII:11",
+   "1.XVIII:93"
+  ],
+  [
+   "1.XXVII:25",
+   "1.XVIII:106"
+  ],
+  [
+   "1.XXVII:35",
+   "1.XVIII:116"
+  ],
+  [
+   "1.XXVII:36",
+   "1.XVIII:117"
+  ],
+  [
+   "1.XXVII:38",
+   "1.XVIII:118"
+  ],
+  [
+   "1.XXVII:42",
+   "1.XIX:4"
+  ],
+  [
+   "1.XXVII:44",
+   "1.XIX:6"
+  ],
+  [
+   "1.XXVII:46",
+   "1.XIX:8"
+  ],
+  [
+   "1.XXVII:47",
+   "1.XIX:10"
+  ],
+  [
+   "1.XXVII:48",
+   "1.XIX:11"
+  ],
+  [
+   "1.XXVII:54",
+   "1.XIX:17"
+  ],
+  [
+   "1.XXVII:55",
+   "1.XIX:20"
+  ],
+  [
+   "1.XXVII:56",
+   "1.XIX:21"
+  ],
+  [
+   "1.XXVII:57",
+   "1.XIX:22"
+  ],
+  [
+   "1.XXVII:59",
+   "1.XIX:24"
+  ],
+  [
+   "1.XXVII:61",
+   "1.XIX:26"
+  ],
+  [
+   "1.XXVII:62",
+   "1.XIX:27"
+  ],
+  [
+   "1.XXVII:63",
+   "1.XIX:28"
+  ],
+  [
+   "1.XXVII:75",
+   "1.XIX:39"
+  ],
+  [
+   "1.XXVII:76",
+   "1.XIX:43"
+  ],
+  [
+   "1.XXVII:78",
+   "1.XIX:45"
+  ],
+  [
+   "1.XXVII:80",
+   "1.XIX:47"
+  ],
+  [
+   "1.XXVII:83",
+   "1.XIX:48"
+  ],
+  [
+   "1.XXVII:86",
+   "1.XIX:51"
+  ],
+  [
+   "1.XXVII:88",
+   "1.XIX:53"
+  ],
+  [
+   "1.XXVII:90",
+   "1.XIX:54"
+  ],
+  [
+   "1.XXVII:91",
+   "1.XIX:55"
+  ],
+  [
+   "1.XXVII:94",
+   "1.XIX:59"
+  ],
+  [
+   "1.XXVII:96",
+   "1.XIX:61"
+  ],
+  [
+   "1.XXVII:97",
+   "1.XIX:62"
+  ],
+  [
+   "1.XXVII:99",
+   "1.XIX:63"
+  ],
+  [
+   "1.XXVII:101",
+   "1.XIX:67"
+  ],
+  [
+   "1.XXVII:105",
+   "1.XIX:71"
+  ],
+  [
+   "1.XXVII:106",
+   "1.XIX:72"
+  ],
+  [
+   "1.XXVII:107",
+   "1.XIX:73"
+  ],
+  [
+   "1.XXVII:109",
+   "1.XIX:74"
+  ],
+  [
+   "1.XXVII:113",
+   "1.XIX:76"
+  ],
+  [
+   "1.XXVII:114",
+   "1.XX:0"
+  ],
+  [
+   "1.XXVII:115",
+   "1.XX:1"
+  ],
+  [
+   "1.XXVIII:0",
+   "1.XX:2"
+  ],
+  [
+   "1.XXVIII:1",
+   "1.XX:3"
+  ],
+  [
+   "1.XXVIII:2",
+   "1.XX:5"
+  ],
+  [
+   "1.XXVIII:3",
+   "1.XX:6"
+  ],
+  [
+   "1.XXVIII:4",
+   "1.XX:7"
+  ],
+  [
+   "1.XXVIII:5",
+   "1.XX:8"
+  ],
+  [
+   "1.XXVIII:6",
+   "1.XX:9"
+  ],
+  [
+   "1.XXVIII:7",
+   "1.XX:11"
+  ],
+  [
+   "1.XXVIII:8",
+   "1.XX:12"
+  ],
+  [
+   "1.XXVIII:11",
+   "1.XX:13"
+  ],
+  [
+   "1.XXVIII:12",
+   "1.XX:14"
+  ],
+  [
+   "1.XXVIII:13",
+   "1.XX:15"
+  ],
+  [
+   "1.XXVIII:44",
+   "1.XX:40"
+  ],
+  [
+   "1.XXVIII:45",
+   "1.XX:41"
+  ],
+  [
+   "1.XXVIII:46",
+   "1.XX:42"
+  ],
+  [
+   "1.XXVIII:49",
+   "1.XX:43"
+  ],
+  [
+   "1.XXVIII:51",
+   "1.XX:44"
+  ]
+ ],
+ "differences": [
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XIV:56-57",
+   "note": "English adds a short exchange ('Never mind! There's time enough!' / 'All right! I'm coming!') around RU 1.XXII:19-20."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XIV:72-73",
+   "note": "English gives Pavel's question and Andrey's reply as separate paragraphs; the Russian has them only summarized inside RU 1.XXII:32-33."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XV:44",
+   "note": "English adds Andrey's line 'Then he'll hand over those who speak to him to the authorities' (not in RU 1.XXIII:46-48)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XV:113-114",
+   "note": "English adds the mother's thought 'It's all the same!' and a reflection on commonplace words (after RU 1.XXIII:119)."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.XXIII:125-129",
+   "en": "1.XV:120-126",
+   "note": "English expands the Little Russian's speech (EN 120 is about 3 times longer than RU 125), adds 'And I do, too!' (EN 121) and a new paragraph EN 123 ('When I lie in bed at night...'); order of paragraphs differs."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.XXIII:137",
+   "en": "",
+   "note": "Last sentence of the chapter (the mother's faint hope that something will be left to her) is not translated."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XVI:21-24",
+   "note": "English adds the stout woman's question to the gendarme, 'Maybe he is still alive?', and replies (after RU 1.XXIV:16)."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.XXIV:38-40",
+   "en": "1.XVI:45-49",
+   "note": "English inserts Pavel's 'I know.' (EN 48) and moves the mosquito remark after it; wording differs from the Russian."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.XXIV:62-75",
+   "en": "1.XVI:72-85",
+   "note": "English text is a variant: Andrey says 'I struck Isay' (RU: 'Я видел... Знаю...'), the killer is Ivan Gusev (RU: Dragunov), RU 68-70 are reordered (mother's denial comes after 'Wait!'), RU 74-75 are merged into EN 83 and EN 85 'I understand how hard it is for you' is extra."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.XXIV:91-96",
+   "en": "1.XVI:96-99",
+   "note": "English text differs: Pavel asks 'What do you think of doing?' and Andrey makes a longer speech about being ashamed to go to prison; Russian has Pavel's 'Я этого совсем не понимаю... понять могу, но почувствовать — нет' (RU 93-96), not in English."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XVI:117-118",
+   "note": "English adds Pavel's whisper 'If it's the police coming for Andrey--' and the mother's reply, after RU 1.XXV:0."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.XXV:7-8",
+   "en": "",
+   "note": "Pavel smiles at Rybin: 'Хорош мужичок!' is not translated."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XVII:12-13",
+   "note": "English adds the mother's offer of tea and Rybin's reply (after RU 1.XXV:14-15)."
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.XXV:28-31",
+   "en": "1.XVII:23-32",
+   "note": "English has an extra preliminary exchange (EN 23-28: 'We'll let you have the books, but what you want to do is not right...') before the teachers/prison dialogue, which then follows in a different order (EN 29-32)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XVII:57",
+   "note": "English adds Rybin's long monologue 'Ah, me, if I were a Jew! The Jew... is the most believing man in the world!' (not in the Russian)."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.XXV:143-147",
+   "en": "",
+   "note": "The Little Russian returns late, lies down, 'Верст десять пробежал я...' exchange with Pavel is not translated; English chapter XVIII jumps from the end of RU 142 to Vyesovshchikov's visit (RU 148)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XVIII:24",
+   "note": "English adds 'She turned off the lamp and began to pray alone in the moonlit room.' (RU 175 'Господи — помоги им!' is merged into EN 23)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XVIII:65",
+   "note": "English adds Pavel's reply 'Everything's been arranged' before the Little Russian's line (RU 1.XXVI:45)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XVIII:107",
+   "note": "English adds the mother's reply 'I don't mind,' after 'Oh, you'll get into prison, mother!' (RU 1.XXVII:25)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XIX:2-3",
+   "note": "English adds policemen's questions 'What sort of talking is going on?' / 'Who's speaking?' after RU 1.XXVII:41."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XIX:9",
+   "note": "English adds the mother's 'All right,' murmured (after RU 1.XXVII:46)."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XIX:19",
+   "note": "English adds a paragraph of Pavel's speech ('Brothers! The hour has come to give up this life of ours...') before RU 1.XXVII:55-56."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XIX:40-42",
+   "note": "English adds three paragraphs about the song (the mother had heard it before; 'We march to join our suffering mates.'; 'The song flowed on...') after RU 1.XXVII:75."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XIX:58",
+   "note": "English adds a very long paragraph (about 1270 characters) describing the crowd and the song between RU 1.XXVII:93 and 94."
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.XX:10",
+   "note": "English repeats 'None but Pavel, Andrey, Samoylov, and Mazin advanced beyond the crowd.' as a separate paragraph (RU says this at the end of RU 1.XXVIII:6)."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.XXVIII:14-15",
+   "en": "",
+   "note": "Song line 'За свободу...' and the comrades singing it are not translated."
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.XXVIII:50",
+   "en": "",
+   "note": "Pavel's 'Прочь руки!' is not translated (EN 43 'Drop it!' then jumps to the flag trembling)."
+  }
+ ],
+ "source_errors": [
+  {
+   "key": "1.XXVII:26",
+   "old": "со стен и крыт, скуку с лиц",
+   "new": "со стен и крыш, скуку с лиц"
+  },
+  {
+   "key": "1.XXVII:36",
+   "old": "подходило народа, я один за другим люди",
+   "new": "подходило народа, и один за другим люди"
+  },
+  {
+   "key": "1.XXVII:40",
+   "old": "прямо на люден ехали",
+   "new": "прямо на людей ехали"
+  },
+  {
+   "key": "1.XXVII:84",
+   "old": "поразила си своей ясной",
+   "new": "поразила ее своей ясной"
+  },
+  {
+   "key": "1.XXVII:113",
+   "old": "осматривала их липа, ее глаза",
+   "new": "осматривала их лица, ее глаза"
+  },
+  {
+   "key": "1.XXVIII:18",
+   "old": "За ними гало несколько десятков",
+   "new": "За ними шло несколько десятков"
+  },
+  {
+   "key": "1.XXVIII:18",
+   "old": "отскакивать г, сторону",
+   "new": "отскакивать в сторону"
+  }
+ ]
+}

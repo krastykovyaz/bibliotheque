@@ -1,0 +1,59 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "There’s a fine riddle! I’m in nobody’s way.",
+   "new": "There’s a fine business! I’m in nobody’s way.",
+   "why": "'Эка притча!' = what a to-do, not 'riddle'",
+   "severity": "minor"
+  },
+  {
+   "old": "No ill luck will carry me off!",
+   "new": "Why won’t the devil just carry me off!",
+   "why": "'Нелегкая меня не приберет!' is a wish for death (why doesn't the devil take me); current says the opposite/nothing",
+   "severity": "serious"
+  },
+  {
+   "old": "with great enlightenment one may be a great skinflint.",
+   "new": "with great enlightenment one may be a thoroughly vile creature.",
+   "why": "18th-c. 'скаред' = base, vile person; no miserliness involved",
+   "severity": "serious"
+  },
+  {
+   "old": "they all go round by a crook, hoping to get there the quicker.",
+   "new": "they all take a roundabout way, hoping to get there the quicker.",
+   "why": "'крюком' = detour; 'by a crook' is not English",
+   "severity": "minor"
+  },
+  {
+   "old": "A crook it may be, but is the road a roomy one?",
+   "new": "Roundabout it may be, but is the road a roomy one?",
+   "why": "same: 'крюк' = detour",
+   "severity": "minor"
+  },
+  {
+   "old": "you ought to have an icon blessed for this gentleman officer;",
+   "new": "you ought to get an icon painted of this gentleman officer and pray to it;",
+   "why": "'образ выменять господина офицера' = buy his image as an icon to venerate",
+   "severity": "minor"
+  },
+  {
+   "old": "Where the devil!",
+   "new": "Not a chance, devil take it!",
+   "why": "'Да где к чорту!' = impossible; current is broken English",
+   "severity": "minor"
+  },
+  {
+   "old": "a throng of niggardly flatterers",
+   "new": "a throng of vile flatterers",
+   "why": "'скаредные' here = vile, not niggardly",
+   "severity": "serious"
+  },
+  {
+   "old": "Who’s all this from, my dear?",
+   "new": "Whose doing is all this, my dear?",
+   "why": "'От кого это' = whose fault/doing; broken English",
+   "severity": "minor"
+  }
+ ]
+}

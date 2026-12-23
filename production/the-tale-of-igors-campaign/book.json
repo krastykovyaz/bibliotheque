@@ -1,0 +1,344 @@
+{
+  "slug": "the-tale-of-igors-campaign",
+  "prefix": "The_Tale_of_Igors_Campaign",
+  "lang": "en",
+  "title": "The Tale of Igor’s Campaign",
+  "author": "Anonymous",
+  "author_ru": "Неизвестный автор",
+  "year": 1185,
+  "title_original": "Слово о пълку Игоревѣ",
+  "publication_note": "composed in the late twelfth century, after the campaign of 1185; first printed in 1800",
+  "source_note": "English translation made with AI (Claude) for this edition from the Old East Slavic original, as printed in the first edition of 1800 (ru.wikisource.org), following accepted modern readings where that printing is faulty.",
+  "translated_from": "the Old East Slavic original",
+  "text_note": "A new English translation made with AI (Claude) from the Old East Slavic original. It has not been revised by a human translator; many passages of the original are obscure and are read differently by scholars. The division into nine parts was made for this edition.",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX"
+  ],
+  "names": {
+    "I": "Boyan",
+    "II": "The Campaign",
+    "III": "The Battle",
+    "IV": "The Defeat",
+    "V": "The Dream and the Golden Word",
+    "VI": "The Call to the Princes",
+    "VII": "Yaroslavna’s Lament",
+    "VIII": "The Escape",
+    "IX": "The Return"
+  },
+  "art": {
+    "I": "1_boyan",
+    "II": "3_march",
+    "IV": "5_kayala",
+    "VII": "8_yaroslavna",
+    "VIII": "9_escape",
+    "IX": "10_return"
+  },
+  "figures": [
+    {
+      "part": "II",
+      "after": 1,
+      "after_ru": 1,
+      "art": "2_eclipse",
+      "caption": "“The sun barred his way with darkness.”",
+      "caption_ru": "«Солнце дорогу ему тьмой заступило»."
+    },
+    {
+      "part": "III",
+      "after": 5,
+      "after_ru": 4,
+      "art": "4_battle",
+      "caption": "“With their crimson shields.”",
+      "caption_ru": "«Щитами червлеными»."
+    },
+    {
+      "part": "V",
+      "after": 2,
+      "after_ru": 2,
+      "art": "6_dream",
+      "caption": "“And Svyatoslav saw a troubled dream.”",
+      "caption_ru": "«И Святославу смутный сон привиделся»."
+    },
+    {
+      "part": "VI",
+      "after": 2,
+      "after_ru": 1,
+      "art": "7_word",
+      "caption": "“Set foot, my lords, in the golden stirrup.”",
+      "caption_ru": "«Вступите, вступите в стремя златое»."
+    }
+  ],
+  "art_alt": {
+    "1_boyan": "Boyan the old singer plays his gusli on a hill while falcons sweep down toward a flock of white swans",
+    "2_eclipse": "Igor and his host look up as the sun turns dark over the steppe",
+    "3_march": "Igor and his brother Vsevolod ride side by side across the open steppe at the head of their red shields",
+    "4_battle": "The sons of Rus bar the field with their crimson shields under black clouds and a rain of arrows",
+    "5_kayala": "Evening on the river Kayala: broken lances and fallen banners in the bowing grass, a tree bent low to the earth",
+    "6_dream": "Svyatoslav, great prince of Kiev, troubled by his dream: by candlelight he sits upon his bed while grey ravens cry at the window",
+    "7_word": "The great Svyatoslav speaks his golden word, mingled with tears, to the boyars in his hall",
+    "8_yaroslavna": "Early in the morning Yaroslavna weeps on the rampart at Putivl, stretching her arms to the wind, as a cuckoo flies toward the river",
+    "9_escape": "In the night Igor gallops from the Polovtsian tents through the reeds toward the Donets, a white ermine darting beside him",
+    "10_return": "Sunrise over Kiev: Igor rides up to the church of the Mother of God while the people rejoice and maidens sing"
+  },
+  "focus": {
+    "1_boyan": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.72,
+        0.3
+      ],
+      [
+        0.5,
+        0.75
+      ]
+    ],
+    "2_eclipse": [
+      [
+        0.62,
+        0.22
+      ],
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.8,
+        0.7
+      ]
+    ],
+    "3_march": [
+      [
+        0.33,
+        0.55
+      ],
+      [
+        0.66,
+        0.55
+      ],
+      [
+        0.85,
+        0.75
+      ]
+    ],
+    "4_battle": [
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.7,
+        0.7
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "5_kayala": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.68,
+        0.7
+      ],
+      [
+        0.8,
+        0.25
+      ]
+    ],
+    "6_dream": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.75,
+        0.3
+      ],
+      [
+        0.6,
+        0.75
+      ]
+    ],
+    "7_word": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.22,
+        0.6
+      ],
+      [
+        0.8,
+        0.6
+      ]
+    ],
+    "8_yaroslavna": [
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.75,
+        0.4
+      ],
+      [
+        0.7,
+        0.75
+      ]
+    ],
+    "9_escape": [
+      [
+        0.62,
+        0.55
+      ],
+      [
+        0.15,
+        0.6
+      ],
+      [
+        0.8,
+        0.2
+      ]
+    ],
+    "10_return": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.75,
+        0.35
+      ],
+      [
+        0.2,
+        0.7
+      ]
+    ]
+  },
+  "fx": {
+    "1_boyan": "leaves",
+    "5_kayala": "leaves",
+    "6_dream": "flicker",
+    "7_word": "flicker",
+    "8_yaroslavna": "leaves"
+  },
+  "glossary": [
+    [
+      "Rus",
+      "the old lands of the eastern Slavs, ruled by many princes under Kiev."
+    ],
+    [
+      "Polovtsians",
+      "the Cumans, nomads of the southern steppe."
+    ],
+    [
+      "Boyan",
+      "a court poet of an earlier age, known chiefly from this work."
+    ],
+    [
+      "Veles, Stribog, Dazhbog, Khors",
+      "gods of the old Slavs: of cattle and song, of the winds, and of the sun."
+    ],
+    [
+      "Div",
+      "a creature of ill omen."
+    ],
+    [
+      "Troyan",
+      "a figure of the ancient past whose meaning is disputed."
+    ],
+    [
+      "Karna and Zhlya",
+      "personified lament and grief."
+    ],
+    [
+      "Kayala",
+      "the river of the defeat; which river it was is not known."
+    ],
+    [
+      "nogata, rezana",
+      "small coins: at such a price captives would be cheap."
+    ],
+    [
+      "eight minds",
+      "Yaroslav of Galich is called Osmomysl, a man of great wisdom."
+    ],
+    [
+      "Huns",
+      "a bookish name for the peoples of the steppe."
+    ],
+    [
+      "Bus, Sharokan",
+      "a ruler of the ancient past, and a Polovtsian khan beaten by the Rus."
+    ],
+    [
+      "Pirogoshcha",
+      "a church of the Mother of God in Kiev."
+    ],
+    [
+      "Ovlur",
+      "the Polovtsian who helped Igor to escape."
+    ]
+  ],
+  "thumb_art": "3_march",
+  "cover_bg": [
+    "#1a1c40",
+    "#4a3a26"
+  ],
+  "summary": "In 1185 Prince Igor leads his regiments into the steppe against the Polovtsians, in spite of an eclipse of the sun. He is beaten and taken captive, and escapes. The great poem of old Rus.",
+  "site_description": "Prince Igor rides out against the Polovtsians although the sun has darkened over his army. The poem follows him through battle, defeat and captivity: the dream and the golden word of the great prince of Kiev, the lament of Yaroslavna on the wall of Putivl, and the flight home across the steppe. The great poem of old Rus, composed in the late twelfth century, in a new English translation made with AI (Claude) from the Old East Slavic.",
+  "tags": [
+    "The Tale of Igor’s Campaign",
+    "Slovo",
+    "Old Russian literature",
+    "Prince Igor",
+    "epic poem",
+    "classic literature",
+    "Russian literature",
+    "public domain"
+  ],
+  "hashtags": "#PrinceIgor #epic #poetry #russianliterature",
+  "ru": {
+    "title": "Слово о полку Игореве",
+    "author": "Неизвестный автор",
+    "names": {
+      "I": "Боян",
+      "II": "Поход",
+      "III": "Битва",
+      "IV": "Поражение",
+      "V": "Сон и золотое слово",
+      "VI": "Призыв к князьям",
+      "VII": "Плач Ярославны",
+      "VIII": "Бегство",
+      "IX": "Возвращение"
+    },
+    "note": "Переложение В. А. Жуковского (1817—1819) и древнерусский подлинник по первому изданию 1800 года. Деление на части сделано для этого издания.",
+    "source_note": "Переложение Жуковского и древнерусский текст (по изданию 1800 года) с ru.wikisource.org.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Тексты находятся в общественном достоянии. Названия частей и иллюстрации сделаны для этого издания.",
+    "description": "Князь Игорь ведёт полки в степь на половцев, хотя солнце померкло над войском. Битва, поражение и плен, сон и золотое слово великого князя киевского, плач Ярославны на стене Путивля и бегство домой. Великая поэма Древней Руси в переложении Жуковского и в подлиннике.",
+    "tags": [
+      "Слово о полку Игореве",
+      "Жуковский",
+      "князь Игорь",
+      "древнерусская литература",
+      "русская классика",
+      "школьная программа"
+    ]
+  }
+}

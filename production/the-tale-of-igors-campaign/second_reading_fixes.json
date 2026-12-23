@@ -1,0 +1,23 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "the son of Vsevolod,\nand Vladimir every morning\nstopped his ears",
+   "new": "and Vsevolod’s son,\nVladimir, every morning\nstopped his ears",
+   "why": "Accepted reading: the son of Vsevolod is Vladimir (Monomakh); Yaroslav the Wise was Vladimir's son, so the English gives a false parentage",
+   "severity": "serious"
+  },
+  {
+   "old": "and of gold and silver\nwe shall never again",
+   "new": "and gold and silver\nwe shall never again",
+   "why": "broken English ('of gold and silver ... handle')",
+   "severity": "minor"
+  },
+  {
+   "old": "and they sank it in the sea,",
+   "new": "and the two lights sank in the sea,",
+   "why": "'погрузиста' is dual and intransitive: the two (suns) sank; the Polovtsians did not sink the land",
+   "severity": "minor"
+  }
+ ]
+}

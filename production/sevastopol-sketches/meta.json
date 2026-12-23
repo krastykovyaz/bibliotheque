@@ -1,0 +1,613 @@
+{
+ "names": {
+  "I": "Morning in Sevastopol",
+  "II.1": "A Madness of Reason",
+  "II.2": "A Walk to the Boulevard",
+  "II.3": "The Vanity Walk",
+  "II.4": "A Letter Left on the Table",
+  "II.5": "Tea Before the Attack",
+  "II.6": "Women on the Porch",
+  "II.7": "Wounded on the Road",
+  "II.8": "The Hall of the Wounded",
+  "II.9": "Kalugin Under Fire",
+  "II.10": "Out of the Rifle-Pits",
+  "II.11": "The Baron's Bayonet",
+  "II.12": "The Shell",
+  "II.13": "The Staff-Captain Turns Back",
+  "II.14": "Dawn over the Valley",
+  "II.15": "Back on the Boulevard",
+  "II.16": "Under White Flags",
+  "III.1": "The Officer's Cart",
+  "III.2": "The Melon by the Roadside",
+  "III.3": "The Post Station",
+  "III.4": "The Young Officers",
+  "III.5": "The Traveller from P.",
+  "III.6": "Brothers Meet",
+  "III.7": "The Debt",
+  "III.8": "The Dream of Glory",
+  "III.9": "The Convoy Officer's Hut",
+  "III.10": "The Bridge Over the Bay",
+  "III.11": "The Dressing Station",
+  "III.12": "Alone in the Dark Streets",
+  "III.13": "The Battery Commander",
+  "III.14": "Volodya's Prayer",
+  "III.15": "The New Colonel",
+  "III.16": "The Ninth Company",
+  "III.17": "The Card Game in the Barracks",
+  "III.18": "A Circle of Officers",
+  "III.19": "Talk of Horses and Profits",
+  "III.20": "The Lots",
+  "III.21": "Up the Hill",
+  "III.22": "Night in the Shelter",
+  "III.23": "The Morning of the Twenty-Seventh",
+  "III.24": "Watching from the Hill",
+  "III.25": "The Elder Brother's Wound",
+  "III.26": "The Younger Brother's Fate",
+  "III.27": "Across the Bridge"
+ },
+ "names_ru": {
+  "I": "Утро в Севастополе",
+  "II.1": "Безумие разумных",
+  "II.2": "Прогулка на бульвар",
+  "II.3": "Прогулка тщеславия",
+  "II.4": "Письмо на столе",
+  "II.5": "Чай перед штурмом",
+  "II.6": "Женщины на крыльце",
+  "II.7": "Раненые на дороге",
+  "II.8": "Зал раненых",
+  "II.9": "Калугин под огнём",
+  "II.10": "Из ложементов",
+  "II.11": "Штык барона",
+  "II.12": "Бомба",
+  "II.13": "Михайлов возвращается",
+  "II.14": "Заря над долиной",
+  "II.15": "Снова на бульваре",
+  "II.16": "Под белыми флагами",
+  "III.1": "Офицерская тележка",
+  "III.2": "Арбуз у дороги",
+  "III.3": "Почтовая станция",
+  "III.4": "Молодые офицеры",
+  "III.5": "Офицер из П.",
+  "III.6": "Братья",
+  "III.7": "Долг",
+  "III.8": "Мечты о подвиге",
+  "III.9": "Обозный офицер",
+  "III.10": "Мост через бухту",
+  "III.11": "Перевязочный пункт",
+  "III.12": "Одни в темных улицах",
+  "III.13": "Командир батареи",
+  "III.14": "Молитва Володи",
+  "III.15": "Новый полковник",
+  "III.16": "Девятая рота",
+  "III.17": "Карты в казарме",
+  "III.18": "Круг батарейных офицеров",
+  "III.19": "Разговор о лошадях и доходах",
+  "III.20": "Жребий",
+  "III.21": "На Малахов курган",
+  "III.22": "Ночь в блиндаже",
+  "III.23": "Утро двадцать седьмого",
+  "III.24": "С телеграфного холма",
+  "III.25": "Рана старшего брата",
+  "III.26": "Участь Володи",
+  "III.27": "Через мост"
+ },
+ "art_desc": {
+  "d01_dawn_pier": "Winter dawn over the Northern side of Sevastopol: a frosty landing stage with piled firewood and flour sacks, a steamer smoking, and a few soldiers and ferry boats under a pink sky.",
+  "d02_crossing_bay": "Morning on the bay of Sevastopol: an old boatman in a camel-hair coat and a fair-haired boy row a small skiff past large ships, with the town glowing pink in the distance.",
+  "d03_quay_square": "A busy stone quay and square in Sevastopol at morning, with grey-coated soldiers, black-coated sailors, women selling rolls, rusted cannonballs on the steps, and a soldier watering horses.",
+  "d04_hospital_soldier": "Inside the large hall of the Assembly Rooms turned hospital, an old thin soldier sits on a cot with a blanket over his missing leg, talking quietly with a visitor.",
+  "d05_hospital_wards": "A woman in a grey striped dress and black headscarf stands among the cots of the hospital hall beside a pale dying man on the floor and a one-armed old soldier changing his shirt.",
+  "d06_operating_room": "Seen from the doorway, a dim hospital room with two doctors in bloodied sleeves bent over a cot, and outside a visitor stepping into a cloudy street with a church and a funeral procession.",
+  "d07_street_tavern": "A lively town street with shop signs and an inn, where a fair-haired young naval officer in a green scarf talks loudly across a table with another officer.",
+  "d08_inn_corner": "At the corner table of a tavern two infantry officers sit over plates of cutlets and a bottle of wine; the younger one talks eagerly with his hands, the older one listens.",
+  "d09_ruined_street": "A wet uphill street of abandoned, shell-damaged houses with boarded doors and broken windows; four soldiers carry a stretcher past, and a sailor's wife in an old sheepskin walks by.",
+  "d10_mud_slope": "A wet clay hillside churned into mud, with earthworks, cannon on platforms, a broken gun half sunk in mud, and one soldier trudging with a rifle on the grey rainy slope.",
+  "d11_fourth_bastion": "On a muddy earthwork battery a naval officer sits on a cannon rolling a cigarette, while five sailors play cards under the parapet and a few others walk to a gun.",
+  "d12_gun_fires": "On a smoky battery platform a gun has just fired; sailors bend over a wounded comrade on a stretcher while a naval officer rolls a cigarette and another sailor puts a cap on the wounded man's head.",
+  "d13_homeward_sunset": "Evening over Sevastopol: sunset breaks through grey clouds, lighting the sea with ships and the white town; a military band plays on the boulevard as people stroll.",
+  "m01a_fortress_view": "A clear evening: on a hill a French camp with tents and columns looks across at the yellow earthworks of the Sevastopol bastions, where small black figures of sailors move by their guns.",
+  "m02a_boulevard_walk": "Spring evening on the Sevastopol boulevard: a regimental band by a pavilion, strolling officers and women, and a tall slightly stooped infantry officer in a lilac greatcoat walking up the hill alone.",
+  "m02b_letter_home": "A provincial country house parlour with a landowner's wife, pale and blue-eyed, reading a newspaper aloud with enthusiasm while her retired lancer husband listens beside a table of cards.",
+  "m02c_pale_friend": "Captain Mikhailov walks slowly up a lane, smiling, with one hand on the letter in his breast pocket; a warm pink glow of memory suggests a summerhouse and a card table behind him.",
+  "m02d_daydream": "Mikhailov in his worn boots walks down a narrow lane toward the sound of the boulevard band, imagining himself a general; crowds of strollers come into view ahead, and he seems small and shy.",
+  "m03a_boulevard_band": "An early evening on the Sevastopol boulevard: a military band plays by a pavilion while officers, women in headscarves and children stroll under flowering acacias.",
+  "m03b_vanity_reflection": "Staff-captain Mikhailov, alone in a worn greatcoat, hesitates on a sunny boulevard path while groups of strolling officers and ladies pass by in the distance.",
+  "m03c_circle_of_aristocrats": "Mikhailov approaches a small circle of well-dressed officers in white gloves on the boulevard; the adjutant Kalugin greets him with a cool smile while a prince looks away.",
+  "m03d_walk_with_girl": "Four officers walk arm in arm along a shady boulevard path past a girl in a red kerchief, while a young junker salutes stiffly in the background at dusk.",
+  "m04a_mikhailov_room": "Mikhailov stands in the doorway of his poor little room with an earth floor and paper-patched windows, looking at his packed bundle on the table in lamplight.",
+  "m04b_the_letter": "Mikhailov sits at his rough table writing a farewell letter by candlelight, his face in his hands, a small icon peeping from his open jacket.",
+  "m04c_farewell_porch": "On a small porch, a tearful servant kisses the hand of his officer in a long coat, while an old sailor's widow in a headscarf wipes her eyes with her sleeve.",
+  "m04d_march_to_bastion": "At dusk, a company of soldiers marches in file toward a bastion under a darkening sky, with Mikhailov walking at the head, his hand on his chest, and the first stars appearing.",
+  "m05a_kalugin_room": "In Kalugin's comfortable lodging, officers in unbuttoned coats sit at the window and a piano; a servant brings tea on a silver tray in evening light.",
+  "m05b_song_and_tea": "Prince Galtsin sings at the piano while a cavalry captain stands behind him and joins in; others hold glasses of tea by the window; a lamp is lit.",
+  "m05c_officer_at_door": "A shy infantry officer stands stiffly in the middle of a lamplit room while the adjutant Kalugin turns away to speak with his guest in a sofa corner.",
+  "m05d_window_watching_shells": "Two officers lie along an open window sill at night, watching glowing shell trails and flashes arc over distant bastions against a dark blue sky.",
+  "m05e_orderly_arrives": "An orderly officer and a Cossack ride up to the porch of a lodging at night; the officer jumps from his horse and hurries to the door, lantern glowing.",
+  "m06a_dark_street_porch": "A dark street at night with distant flashes in the sky; an old woman, a drunken servant and a small girl stand on a porch watching shells, a stretcher passing below.",
+  "m06b_porch_officers_carouse": "Three young officers come out laughing onto a lit porch of a small house at night to watch the distant firing; below them an old woman and a child look up.",
+  "m07a_wounded_on_street": "At night, Prince Galtsin stands in the dark street speaking with a tall soldier carrying two rifles; behind them wounded men on stretchers and on foot move slowly.",
+  "m07b_wounded_soldier_checked": "Prince Galtsin stops a tall wounded soldier in the dark road, noticing blood on his arm; a lieutenant gestures sternly beside them as stretchers pass.",
+  "m08a_hospital_hall": "A large dim hall seen from the doorway: rows of bandaged figures lying on the floor, a few candles, doctors and sisters moving between them, stretcher-bearers waiting at the entrance.",
+  "m09a_kalugin_riding": "Kalugin rides a horse at dusk up a rough path toward a bastion, a Cossack behind him, wounded men limping the other way and bright shell trails in the sky.",
+  "m09b_trench_fear": "Kalugin crouches in a narrow dark trench at night as a glowing shell arcs overhead; a sapper officer and a sailor stand calmly ahead in the lantern-like glow.",
+  "m09c_commander_bombproof": "In a snug blue-papered underground room with a sofa, table, wall clock and a lit icon-lamp, a general and officers talk while Kalugin drinks a glass of wine.",
+  "m09d_battery_inspection": "Kalugin and a young naval lieutenant look out through an embrasure of a night battery with cannon in dim light, while a bearded captain turns away wearily.",
+  "m10a_trench_march": "Night on the bastion approach, a weary column of soldiers with bayonets marches along a dusty road past a parapet while flashes light the sky; a staff-captain and an orderly officer walk at its head.",
+  "m10b_blindage": "Inside a lamplit bomb-proof shelter with a low timber ceiling, a young adjutant with a sabre stands in the doorway while another officer sits alone at a table eating supper.",
+  "m11a_wall": "Night in open ground outside the fortress, a battalion of soldiers lies flat in the grass behind a low stone wall while a short officer with a drawn sword paces in front of them.",
+  "m11b_assault": "A dark night battlefield with soldiers charging forward in silhouette with bayonets, flashes of light ahead, and a young junker in the middle of the crowd stumbling over a fallen figure.",
+  "m12a_kalugin_room": "Late night in a plain officer's room, a handsome adjutant lies in bed in a nightshirt telling his story while a prince in uniform sits by a candle with a novel in his hands.",
+  "m12b_shell": "In the dark, a marching battalion halts as a glowing shell with a trail of sparks falls toward it, and two officers drop to the ground in the dusty road.",
+  "m12c_dying": "A young officer lies on his side on a dark road at night with his sabre beside him, soldiers' legs passing by him in silhouette, and a red glow in the sky above.",
+  "m13a_stretcher": "A staff-captain with a bandaged head lies on his back on a trench path at night, looking up at the stars while a young drummer and soldiers with a stretcher bend over him.",
+  "m13b_turning_back": "On a dim trench road at night a bandaged staff-captain argues with a sullen young ensign beside the marching company, while a small drummer stands anxiously at his elbow.",
+  "m13c_going_back": "A bandaged officer crouches and creeps alone along the dark trench toward a pale shape on the ground, one hand holding his coat, the other at a small icon on his chest.",
+  "m14a_dawn": "Dawn over the sea and the valley, a pale mist rolling in from the dark water, a red sunrise behind the hills, and tiny dark figures scattered across the flowering ground below the bastion.",
+  "m15a_boulevard": "Evening on the Boulevard by a bandstand, officers, junkers and women strolling under blossoming white acacias while three officers walk arm in arm near the pavilion, talking and gesturing.",
+  "m15b_mikhailov_alone": "At the far end of the Boulevard a lonely staff-captain in worn boots with a bandaged head sits down by a monument and lights a cigarette while elegant adjutants walk away.",
+  "m15c_pests_tale": "A young junker boasts to a circle of listeners on the Boulevard at dusk, while far off two soldiers lift a body from the ground onto a stretcher in the fading light.",
+  "m16a_exchange": "Under the white flags on the valley floor a young Russian officer and a French soldier in a blue coat examine a cartridge pouch together, with a crowd of Russians and Frenchmen standing around them.",
+  "m16b_soldiers_talk": "Russian soldiers in a pink shirt and greatcoat laugh with French zouaves in baggy trousers on the grass while a cavalry officer chats with a French officer nearby under a white flag.",
+  "m16c_boy": "A ten-year-old boy in an oversized cap and bare ankles stands among blue wildflowers in the valley, holding a bouquet over his nose, staring at a group of laid-out figures on the ground.",
+  "m16d_reflection": "A quiet empty shore at sunset where a lone narrator figure sits thinking on a rock above the calm bay, with the distant fortress and a single white flag small on the horizon.",
+  "a01a_dusty_road": "A hot August afternoon on a dusty valley road: a small cart drawn at a walk, an orderly sitting in front and a broad-shouldered, bandaged officer behind on the bundles.",
+  "a01b_wounded_cart": "On the same road a peasant wagon carrying bandaged soldiers passes the halted officer's cart; one wounded soldier in a cap speaks to the officer.",
+  "a01c_lieutenant_thinking": "Close to the cart in the dust, the lieutenant sits hunched with a frown, the orderly on the box cheerfully urging the horse forward again.",
+  "a02a_melon_soldiers": "Beside a broken stone wall in a ruined village, two seated soldiers share a melon and bread while a third with a small sack stands listening; carts crowd the road behind.",
+  "a03a_station_porch": "At the doorstep of a low post-station house, a thin young stationmaster throws up his hands while two travelling officers, one holding a glass of tea, argue with him.",
+  "a03b_smoky_room": "A smoky station room crowded with young officers, trunks and sleeping men; two samovars on a greasy table, a one-armed captain eating, and Kozeltsov sitting on a window-sill rolling a cigarette.",
+  "a04a_young_officers_tea": "Around the tea table, a talkative young officer in a quilted coat pours tea for a calm, one-armed captain while Lieutenant Kozeltsov looks on with interest.",
+  "a04b_money_worries": "Close to Kozeltsov, the eager young officer lowers his voice and speaks anxiously about money while his comrade glances aside, the sleepy room around them.",
+  "a05a_officer_from_p": "In the crowded station room, an anxious officer with a travel bag explains himself earnestly to the young officers while the one-armed captain listens, calm and still.",
+  "a05b_comfortable_life": "A cosy provincial room with soft armchairs, a window and an officer sitting at a desk with a letter, dreaming of glory, later turning pale on the road.",
+  "a06a_borscht_brothers": "In the middle of the station room, a sleep-rumpled black-eyed boy with rosy cheeks greets his older brother, the lieutenant, while a stout hostess holds a steaming bowl.",
+  "a06b_porch_talk": "On the wooden steps of the station house in afternoon light, two brothers stand close, the younger blushing and talking eagerly, the older smoking and listening.",
+  "a06c_young_volodya": "The slim, fair-haired boy in an open greatcoat and red shirt leans on the porch rail with a cigarette, smiling shyly at his elder brother, who looks away.",
+  "a07a_brothers_silence": "On the station steps, two brothers stand quietly side by side after long talk; the younger hesitates at the door, head bowed, hand on the latch.",
+  "a07b_counting_money": "On the station steps in evening light, the elder brother takes banknotes from a purse while the younger stands with lowered eyes, deeply embarrassed.",
+  "a08a_cart_to_sevastopol": "Along the shady stony road beside the Belbek river, the small cart rolls on; two brothers sit side by side in silence, the younger lost in a daydream of glory.",
+  "a08b_the_apology": "In the swaying cart under shade trees, the younger brother turns his face away to hide tears while the elder, looking at him, pats his knee kindly.",
+  "a09a_northern_hut": "Evening on a hill above the bay of Sevastopol, two young officers by a cart looking at white batteries and smoke, then a green branch hut with rugs and a cluttered bed.",
+  "a09b_porter_talk": "Inside the leafy hut at dusk, a big sweating officer in a dirty shirt pours porter for two guests, a shy young ensign sits modestly on a sofa.",
+  "a09c_commissary": "In the same hut, a small neat man in a blue satin dressing-gown sits at the table, mocking the visitors, while a music box stands on it and the ensign listens uneasily.",
+  "a10a_to_the_bridge": "Night at the start of a long pontoon bridge by a white battery, stars and distant flashes in the sky, a sentry stopping two young officers and a loaded cart.",
+  "a10b_pontoon_bridge": "Night on a swaying floating bridge across the dark bay, waves lapping the planks, a steamer with gabions passing, small flashes of bursting shells lighting the water.",
+  "a10c_the_adjutant_on_the_bridge": "Night on the bridge, a mounted officer in a long coat talks down to the elder brother, the young ensign stands apart with his hand on his chest, wet boots, dark water.",
+  "a11a_dressing_station": "Inside a dim ward of cots with bandaged wounded, two Sisters of Mercy in white caps walk toward two officers at the door by lamplight; seen from the doorway.",
+  "a11b_officers_ward": "A narrow officers' ward at night, a pale man lying on his back with a blanket and a stockinged foot, a nurse tending his pillow, the two brothers standing at the bed.",
+  "a12a_street_at_night": "A broad empty street at night with white broken house walls, a stone pavement and dusty acacias beside an Admiralty wall, a young ensign walking with a silent orderly behind him.",
+  "a12b_the_square": "Night in a lane of shattered little houses lit by bursting shells, a drunken woman and a sailor at a gate, a boy ensign stopping alone on a dark square.",
+  "a13a_commanders_room": "A bare room with a candle, a table of papers under a cracked mirror and an iron bed; a stout officer with a bandaged cheek paces, a moustached sergeant stands, a boy ensign sits on a chair.",
+  "a13b_the_lodging": "A bare dirty cellar room with an iron bed, a sleeper in a pink shirt under a greatcoat, a tall junker rising sleepily, the orderly pointing, a candle.",
+  "a14a_sleepless": "A bare room at night, a young ensign tossing under a greatcoat on an iron bed, a single window with a faint glow of distant shell-flashes, a saddle and samovar on the floor.",
+  "a14b_the_prayer": "A young ensign kneeling by an iron bed in a small dark room, hands folded, a pale window and warm candle-free dusk light; a calm quiet scene of prayer.",
+  "a15a_to_the_fifth_bastion": "Night streets near the Fifth Bastion, a veteran lieutenant striding down the middle of the road beside a soldier who points to the wall; trenches, a battalion waiting in the shadow.",
+  "a15b_the_blindage": "An elegant bomb-proof shelter with parquet floor, folding screen and gilded icon with a pink lamp; a colonel in a loose coat and an adjutant at a table with wine, a veteran standing before them.",
+  "a15c_after_the_audience": "Outside the shelter at night in a trench, a veteran officer pauses with a frown and a shrug, a sailor with his pipe and the lit chink of the door behind him.",
+  "a16a_company_blindage": "Inside a long crowded bomb-proof shelter lit by one tallow candle, a young soldier reads aloud from a primer while many soldiers listen; an officer enters at the opening.",
+  "a16b_greeting_the_men": "In the same crowded shelter by candlelight, a sturdy officer greets rows of soldiers, a smiling sergeant-major at his side and a young drummer looking up admiringly.",
+  "a17a_card_game": "In a big vaulted barracks room at night, a ring of officers sit on spread cloaks around a pile of banknotes and bottles of porter playing cards; others sleep on a gun carriage.",
+  "a17b_the_quarrel": "The same vaulted barracks at night, a grey-haired drunken major rising unsteadily from the cloak with a raised hand, the sweating young officer and the thin dealer facing him, others holding him back.",
+  "a18a_officers_room": "Morning in a bare, low barracks room: young Volodya sits among artillery officers around a table, a shy junker pouring tea in the corner.",
+  "a18b_kraut_arrives": "Before dinner, a tall fair-whiskered staff-captain strides cheerfully into the officers' room, spurs jingling, while the red-haired captain greets him with a teacup.",
+  "a19a_horses_and_profit": "The officers argue warmly around the table; red-faced Volodya, standing a little apart, listens in embarrassment while Kraut counts off points on his fingers.",
+  "a20a_colonels_dinner": "The battery commander's dinner: officers around a plain table with a soup tureen and a chipped carafe, a window filled with gunsmoke behind them.",
+  "a20b_the_lots": "Officers crowd round a table where a paper slip is drawn from a cap; young Volodya holds the folded lot, pale but smiling, in the lamplit room.",
+  "a21a_setting_out": "Evening before sunset: Volodya leads a file of artillerymen in plain cutlasses past a barracks corner, Vlang beside him, smoke rising over the town.",
+  "a21b_kornilov_battery": "Dusk on the Kornilov battery: sailors at the parapet heaving a lifeless figure toward the ditch, seen as a dark silhouette, while Volodya stands rooted, small and pale.",
+  "a22a_shelter_talk": "Inside the log shelter by candlelight: soldiers sit along the walls, a stout red-haired man laughs in the doorway, two sergeants smoke beside the young officer's cot.",
+  "a22b_night_outside": "Starry night on the bastion: Volodya sits on the shelter threshold beside a broad soldier pulling on a boot, flashes of shells crossing the sky, a dark figure standing on the powder magazine.",
+  "a23a_morning_trench": "Morning on the bastion: soldiers sit near the shelter door while one carves a small cross from a flattened bullet, a stout red-haired man listening, smoke drifting behind them.",
+  "a23b_mortars_firing": "Midday on the battery: a cheerful boy-officer in an unbuttoned greatcoat and red shirt stands on the firing step directing two small mortars as smoke rolls over the parapet.",
+  "a24a_telegraph_hill": "Noon on the telegraph hill: a naval officer with a spyglass and a mounted hussar look across the sunlit bay toward Sevastopol, white smoke puffs rising over the hills.",
+  "a24b_assault_seen": "The same hillside: the two men stare toward the far shore where dark columns creep forward through violet smoke, and a general's carriage with riders hurries along the road behind them.",
+  "a25a_the_run_to_the_company": "Dawn-grey bastion with a smoky traverse: a bareheaded lieutenant runs along it with a small sword raised, soldiers streaming behind him toward blue-coated figures far off.",
+  "a25b_stretcher_and_priest": "Beside a whitewashed barracks, a wounded officer lies on a stretcher with a calm face; a stout doctor with dark whiskers turns away, and a red-bearded priest holds out a cross.",
+  "a26a_french_are_coming": "Daylight on the mortar battery: a boyish officer runs through gunsmoke between two small mortars, a frightened junker at his heels, blue-coated soldiers crossing the open field beyond the parapet.",
+  "a26b_surrounded": "On the battery in thick smoke: a few figures in red fezzes and blue coats pour over the parapet while a lone junker swings a long iron lever and a lone small figure lies in a greatcoat.",
+  "a27a_steamer_crossing": "Night on a crowded steamer crossing the bay: soldiers, horses and wounded on deck, red fires burning on the shore behind, a weeping junker chewing bread while two soldiers watch him.",
+  "a27b_empty_bastions": "Night over the abandoned bastions: broken gun carriages, shattered logs and silent dark shapes lie in churned earth, lit red by distant explosions, with no living person in sight.",
+  "a27c_the_bridge": "A packed floating bridge across the dark bay at night: columns of soldiers, wagons and stretchers press toward the far shore, a general on horseback, fire glowing red behind them."
+ },
+ "glossary": [
+  [
+   "Sapun Hill",
+   "A ridge east of Sevastopol, on the besiegers' side of the bay, over which the sun rises."
+  ],
+  [
+   "eight bells",
+   "The ship's bell that marks eight o'clock in the morning watch."
+  ],
+  [
+   "the Count's Quay",
+   "The main landing stage of Sevastopol, a stone pier with steps on the south shore of the bay."
+  ],
+  [
+   "the Fourth Bastion",
+   "One of the most exposed fortifications of the city, under constant enemy fire."
+  ],
+  [
+   "the Yazonovsky Redoubt",
+   "A forward earthwork before the Fourth Bastion, named after a naval officer, comparatively safe."
+  ],
+  [
+   "gabions",
+   "Cylindrical wicker baskets filled with earth, used to build parapets and shelter guns."
+  ],
+  [
+   "amputation",
+   "The cutting off of a wounded limb, done in the hospital rooms with chloroform and a knife."
+  ],
+  [
+   "sentry's cry",
+   "Sentries shouted \"Gun!\" for a cannonball and \"Markela!\" for a mortar shell, so men could take cover."
+  ],
+  [
+   "staff-captain",
+   "A junior officer rank in the Russian army, just below captain."
+  ],
+  [
+   "junker",
+   "A young man of good family serving in the ranks as an officer cadet, not yet commissioned."
+  ],
+  [
+   "adjutant",
+   "An officer who carries the orders of a general and works at his headquarters; often a vain young man in these sketches."
+  ],
+  [
+   "rifle-pits",
+   "Shallow forward trenches dug in front of a bastion, where riflemen lay at night to watch the enemy."
+  ],
+  [
+   "sortie",
+   "A sudden attack made by the defenders out of their own lines."
+  ],
+  [
+   "bomb-proof shelter",
+   "A dugout roofed with heavy beams and earth, giving cover from shells."
+  ],
+  [
+   "dressing station",
+   "The first place behind the lines where the wounded were bandaged and sorted."
+  ],
+  [
+   "sisters",
+   "Sisters of mercy, women volunteers who nursed the wounded in the Sevastopol hospitals."
+  ],
+  [
+   "golden sword",
+   "A decoration for gallantry, a sword with a gilded hilt, much coveted by officers."
+  ],
+  [
+   "flag of truce",
+   "A white flag raised on both sides so that the dead could be collected from the field during a pause in the fighting."
+  ],
+  [
+   "zouave",
+   "A French colonial infantryman in a showy oriental uniform, recruited in North Africa."
+  ],
+  [
+   "Kazarsky monument",
+   "A monument on the Boulevard to a naval captain who fought a famous action against two Turkish ships in 1829."
+  ],
+  [
+   "Duvanka",
+   "The last post station on the road before Sevastopol, a village of ruined Tatar houses."
+  ],
+  [
+   "nankeen",
+   "A sturdy yellowish cotton cloth used for common work coats."
+  ],
+  [
+   "orderly",
+   "A soldier assigned as a personal servant to an officer; he drives, cooks, and carries baggage."
+  ],
+  [
+   "post station",
+   "A stage on the road where travellers had to get fresh horses from the stationmaster; shortages could keep them waiting for days."
+  ],
+  [
+   "travel allowance",
+   "Money paid to an officer for travel expenses when he was posted to a new place; officers often had to wait for it."
+  ],
+  [
+   "cadet corps",
+   "A military boarding school where boys were trained to become army officers."
+  ],
+  [
+   "Totleben",
+   "The brilliant military engineer who directed the fortification of Sevastopol and rose rapidly in rank."
+  ],
+  [
+   "Pelissier",
+   "The French commander-in-chief before Sevastopol, as Gorchakov was the Russian one."
+  ],
+  [
+   "gabion",
+   "A tall wicker basket filled with earth, used to build parapets and shelter guns and men."
+  ],
+  [
+   "ensign",
+   "The lowest officer rank in the Russian army of the time."
+  ],
+  [
+   "Sister of Mercy",
+   "A nurse of the Orthodox sisterhood who tended the wounded at the Sevastopol dressing stations and hospitals."
+  ],
+  [
+   "commissary agent",
+   "A civilian or semi-official contractor who supplied the army, and often made a good deal of money doing it."
+  ],
+  [
+   "bank",
+   "A card game in which one player deals as the bank and the others stake money against him; officers often played it for high sums."
+  ],
+  [
+   "Cross of St. George",
+   "The most coveted Russian military decoration, worn on the neck or breast."
+  ],
+  [
+   "blindage",
+   "A shelter dug in the ground and roofed with heavy logs and earth, to protect men from shells."
+  ],
+  [
+   "mortar",
+   "A short, thick gun that lobs heavy shells high into the air over a wall."
+  ],
+  [
+   "traverse",
+   "A bank of earth built across a trench to stop shell splinters flying along it."
+  ],
+  [
+   "Malakhov Kurgan",
+   "The mound overlooking Sevastopol; the key position of the whole defence."
+  ],
+  [
+   "bastion",
+   "A strong earthwork with guns, one of the fortified points ringing Sevastopol."
+  ]
+ ],
+ "cast": {
+  "OLD_SAILOR": [
+   "old retired boatman, gruff, weathered, calm and practical"
+  ],
+  "BOY": [
+   "fair-haired boy rowing the skiff, young, curious, shy"
+  ],
+  "SAILORS": [
+   "retired sailors touting for fares, rough, friendly voices"
+  ],
+  "SOLDIER": [
+   "middle-aged soldier who lost a leg, plain, steady, modest",
+   "wounded Russian soldier, plain, tired, colloquial",
+   "any Russian soldier, man, 20-40, plain colloquial voice",
+   "young infantry soldier resting by the road, plain, friendly",
+   "ordinary Russian soldier, plain colloquial speech",
+   "one ordinary soldier, plain colloquial, man's voice"
+  ],
+  "WOMAN": [
+   "soldier's wife nursing in the hospital, middle-aged, warm, talkative",
+   "old sailor's widow, sixty, plaintive, sighing, gossiping",
+   "drunken woman in the street, slurred, coarse"
+  ],
+  "WOUNDED": [
+   "dying fair-haired soldier, faint, feverish, dialect murmur"
+  ],
+  "MIDSHIPMAN": [
+   "young fair-haired naval officer, loud, swaggering, boyish"
+  ],
+  "OFFICER": [
+   "naval or army officer, young man, casual, matter-of-fact",
+   "infantry officer, young, timid, then breathless and angry",
+   "any minor Russian officer, man, 25-40, plain voice",
+   "an unnamed officer in the station room, ordinary male voice",
+   "unnamed officer, brisk, tired, businesslike",
+   "an unnamed officer, young or middle-aged man"
+  ],
+  "SENTRY": [
+   "sailor on lookout on the bastion, loud deep shout"
+  ],
+  "SAILOR": [
+   "wounded sailor, young man, weak, solemn voice",
+   "sailor in the trench, calm, dry, mocking",
+   "sailor on guard at the shelter door, brief, calm",
+   "naval observer on the hill, anxious man"
+  ],
+  "KORNILOV": [
+   "Admiral Kornilov, middle-aged commander, firm, ringing"
+  ],
+  "SOLDIERS": [
+   "crowd of soldiers and sailors answering together, loud, cheerful",
+   "several soldiers together, gruff, hearty",
+   "several soldiers speaking together, plain men"
+  ],
+  "MIKHAILOV": [
+   "staff-captain, about thirty-five, shy, anxious, honest, plain voice",
+   "staff-captain, shy, decent, about 40, tired low voice"
+  ],
+  "KALUGIN": [
+   "adjutant, young, vain, smooth, breezy and condescending",
+   "adjutant, elegant, self-satisfied, about 30, smooth confident voice"
+  ],
+  "GALTSIN": [
+   "prince, adjutant from Petersburg, young, languid, lisping society drawl",
+   "aristocratic adjutant prince, haughty, about 30, languid drawl"
+  ],
+  "NEFERDOV": [
+   "lieutenant colonel, old club bachelor, grumbling, weary"
+  ],
+  "PRASKUKHIN": [
+   "cavalry captain, young, eager hanger-on, fawning",
+   "young orderly officer, vain, nervous, about 28, quick light voice"
+  ],
+  "PEST": [
+   "baron, junker, about eighteen, boyish, swaggering, nervous",
+   "young junker baron, boastful, excitable, about 20, eager voice"
+  ],
+  "NIKITA": [
+   "Mikhailov's drunken orderly, middle-aged, sullen, then maudlin"
+  ],
+  "GIRL": [
+   "her ten-year-old daughter, singsong, chatty child"
+  ],
+  "NEPSHITSHETSKY": [
+   "lieutenant, Polish-born, middle-aged, pompous and fawning"
+  ],
+  "ZHVADCHEVSKY": [
+   "junker, young, merry, cheeky, fond of drink"
+  ],
+  "ORDERLY": [
+   "orderly officer, young, hurried, breathless",
+   "colonel's orderly, plain, a little rough"
+  ],
+  "DOCTOR": [
+   "surgeon, middle-aged, curt, brisk, worn out"
+  ],
+  "GENERAL": [
+   "general at the bastion, calm, brisk, courteous command voice"
+  ],
+  "CAPTAIN": [
+   "naval battery commander, bearded veteran, gruff, tired",
+   "Dmitry Gavrilych, senior battery officer, kindly, fatherly, red-haired, fifty"
+  ],
+  "NAPOLEON": [
+   "the emperor Napoleon, brief, calm command voice"
+  ],
+  "ADJUTANT": [
+   "Napoleon's wounded adjutant, dying, calm, formal",
+   "regimental adjutant, idle, smug, young"
+  ],
+  "LISINKOVSKY": [
+   "company commander, hot-headed, coarse, about 35, loud shouting voice"
+  ],
+  "IGNATYEV": [
+   "company drummer, timid, simple soldier, about 25, anxious voice"
+  ],
+  "ENSIGN": [
+   "young ensign, Mikhail Ivanovich, sullen, grudging, about 22"
+  ],
+  "COLONEL": [
+   "regimental colonel, pompous, about 50, official solemn voice",
+   "Batrishchev, new regiment commander, proud, cold, rich",
+   "Apollon Sergeyich, battery commander, gruff but hospitable, fifties"
+  ],
+  "MAJOR": [
+   "major, battalion commander, kindly, about 45, brief friendly voice",
+   "grey-haired major, drunk, quarrelsome, shrill when angry"
+  ],
+  "FRENCH": [
+   "any French soldier or officer, man, 25-40, polite lively voice"
+  ],
+  "KOZELTSOV": [
+   "Lieutenant Mikhail Kozeltsov, about 30, gruff, proud, curt, secretly warm",
+   "Mikhail Kozeltsov, elder brother, veteran lieutenant, hearty, firm",
+   "Mikhail Kozeltsov, the elder brother, lieutenant, thirty, weary, proud"
+  ],
+  "VOLODYA": [
+   "Volodya Kozeltsov, 17, bright, eager, blushing, silvery boyish voice",
+   "young ensign, 17, nervous, eager, boyish, soft voice",
+   "Vladimir Kozeltsov, nineteen, shy, eager young ensign, bright voice"
+  ],
+  "NIKOLAYEV": [
+   "Kozeltsov's orderly, middle-aged peasant, deferential, plain-spoken",
+   "Volodya's orderly, middle-aged peasant, gloomy, grumbling, sighing"
+  ],
+  "DOLZHNIKOV": [
+   "wounded soldier on the cart, booming abrupt bass, weary"
+  ],
+  "OLD_SOLDIER": [
+   "old army-train soldier, gruff, fatalistic, slow voice"
+  ],
+  "WALKER": [
+   "soldier walking to rejoin his company, quiet, resigned, mild"
+  ],
+  "STATIONMASTER": [
+   "thin young post-station keeper, sour, harassed, ironic"
+  ],
+  "SENIOR_OFFICER": [
+   "irritable travelling officer, bossy, then suddenly calm"
+  ],
+  "YOUNG_OFFICER": [
+   "nervous young officer at the station, stammering, anxious"
+  ],
+  "TALKATIVE_YOUTH": [
+   "chatty young officer fresh from cadet school, eager, naive"
+  ],
+  "ONE_ARMED": [
+   "one-armed captain, calm, knowing, quiet, faintly smiling"
+  ],
+  "P_OFFICER": [
+   "officer travelling from P., middle-aged, anxious, over-explaining"
+  ],
+  "HOSTESS": [
+   "stout dirty innkeeper's wife, about forty, loud, coarse"
+  ],
+  "FEDERSON": [
+   "Volodya's young comrade, polite, quiet"
+  ],
+  "VASILY": [
+   "Vasily Mikhailych, convoy officer, heavy, lazy, smug, hoarse"
+  ],
+  "OSIP": [
+   "Osip Ignatyich, commissary agent, small, soft thin voice, whining, sneering"
+  ],
+  "SISTER": [
+   "young Sister of Mercy, about 20, gentle, tearful"
+  ],
+  "ELDER_SISTER": [
+   "elder Sister of Mercy, about 50, stern, brisk"
+  ],
+  "MARTSOV": [
+   "wounded officer, lost a leg, bitter, gasping with pain"
+  ],
+  "BATTERY_COMMANDER": [
+   "lieutenant colonel, stout, 40, dry, careless, hoarse"
+  ],
+  "SERGEANT": [
+   "battery sergeant-major, respectful, businesslike, deep voice",
+   "sergeant-major, plain gruff soldier, middle-aged"
+  ],
+  "OBANCHUK": [
+   "company sergeant-major, warm, hearty, manly voice"
+  ],
+  "READER": [
+   "young soldier reading aloud, slow, halting, by syllables"
+  ],
+  "DRUMMER": [
+   "company drummer, simple, earnest, admiring"
+  ],
+  "DEALER": [
+   "officer dealing the bank, thin, dark, nervous, edgy"
+  ],
+  "ZAKHAR": [
+   "Zakhar Ivanych, sweaty small officer who owes money, flustered"
+  ],
+  "DYADENKO": [
+   "young second lieutenant, loud, quarrelsome, Ukrainian accent, good-hearted"
+  ],
+  "CHERNOVITSKY": [
+   "lieutenant, polished, affected patriot, smooth artificial voice"
+  ],
+  "KRAUT": [
+   "staff-captain, Russian German, brisk, cheerful, correct, thirties"
+  ],
+  "VLANG": [
+   "junker, timid, adoring young man, tearful voice"
+  ],
+  "VASIN": [
+   "gunnery sergeant, small, slow, calm, wry storyteller"
+  ],
+  "OLD_GUNNER": [
+   "old gunnery sergeant, grey, steady, weary elder"
+  ],
+  "MELNIKOV": [
+   "stout red-haired soldier, fearless, laughing, simple"
+  ],
+  "PRIEST": [
+   "army priest, big red beard, calm, broad northern accent"
+  ],
+  "HUSSAR": [
+   "hussar officer on horseback, restless young man"
+  ]
+ }
+}

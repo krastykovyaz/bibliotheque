@@ -1,0 +1,167 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "what on the earth",
+   "new": "what on this earth",
+   "why": "broken idiom",
+   "severity": "minor"
+  },
+  {
+   "old": "What remembers? He is good",
+   "new": "Remember what? He is good",
+   "why": "'Что помнится?' = remember what?; broken English",
+   "severity": "serious"
+  },
+  {
+   "old": "Moved out, it seems with us he grew quite heavy-hearted,",
+   "new": "Moved out, it seems he found us dull, and so departed,",
+   "why": "'скучно' = he found it dull at our house, not heavy-hearted",
+   "severity": "minor"
+  },
+  {
+   "old": "For goodness’ sake, you’re not one! Who’s to be surprised by what?",
+   "new": "For goodness’ sake, not you! What’s there to wonder at, or what?",
+   "why": "'не вам... чему же удивляться?' garbled",
+   "severity": "serious"
+  },
+  {
+   "old": "In dining rooms and drawing rooms, and on the dregs?",
+   "new": "In dining rooms and drawing rooms, on spindly pegs?",
+   "why": "'on the dregs' is meaningless padding",
+   "severity": "minor"
+  },
+  {
+   "old": "What a roundabout way I blew!",
+   "new": "How far off the track I flew!",
+   "why": "'дал крюку' = went badly astray; broken idiom",
+   "severity": "minor"
+  },
+  {
+   "old": "Did I myself not give it up with tenderness, not long ago?!",
+   "new": "Did I myself not shed my fondness for it, not so long ago?!",
+   "why": "'от нежности отрёкся' = renounced my tenderness for it",
+   "severity": "serious"
+  },
+  {
+   "old": "That’s him, he’s wed.",
+   "new": "He’s the match to be wed.",
+   "why": "'Тот и жених' = he counts as an eligible suitor, not married",
+   "severity": "minor"
+  },
+  {
+   "old": "He cannot raise his arm, ideal.",
+   "new": "He cannot raise his arm, I feel.",
+   "why": "'ideal' is meaningless",
+   "severity": "minor"
+  },
+  {
+   "old": "No, stay where your own wishes guide him.",
+   "new": "No, stay, and let your wish abide with him.",
+   "why": "'оставайтесь при желании' = keep that wish to yourself",
+   "severity": "minor"
+  },
+  {
+   "old": "And I… I’m the only one that fears of love to die, beware. —",
+   "new": "And I… I’m the only one who’s scared to death of love, beware. —",
+   "why": "'любви до смерти трушу' = mortally afraid of love",
+   "severity": "minor"
+  },
+  {
+   "old": "He’s guiltless in the whole, and you’re a hundredfold the more.",
+   "new": "He’s guiltless in the whole; your guilt’s a hundredfold the more.",
+   "why": "'вы во сто раз грешнее' = you are far more to blame; current reads as more guiltless",
+   "severity": "serious"
+  },
+  {
+   "old": "At six, at dawn, and what good so!",
+   "new": "At six, at dawn — a nice hour to go!",
+   "why": "'и кстати ль!' garbled",
+   "severity": "minor"
+  },
+  {
+   "old": "And Zagoretsky couldn’t stand it, off he came.",
+   "new": "And Zagoretsky couldn’t stand it, fled in shame.",
+   "why": "'пропал' = vanished, not 'came'",
+   "severity": "minor"
+  },
+  {
+   "old": "My Maker! Deafened me, much louder than a tube!",
+   "new": "My Maker! Deafened me, far worse than horn or tube!",
+   "why": "'труб' = trumpets, not a 'tube'",
+   "severity": "minor"
+  },
+  {
+   "old": "My tear, my ears are shtopped, I fear;",
+   "new": "My frient, my ears are shtopped, I fear;",
+   "why": "'Мой труг' is lisped 'мой друг' (my friend), not 'tear'",
+   "severity": "serious"
+  },
+  {
+   "old": "He’s deaf, my father; get your little horn.",
+   "new": "You’re deaf, my dear sir; get your little horn.",
+   "why": "'мой отец' is a form of address",
+   "severity": "minor"
+  },
+  {
+   "old": "Tell me, what angers you, like a book?",
+   "new": "Tell me, what angers you? Why that look?",
+   "why": "'like a book' is meaningless",
+   "severity": "minor"
+  },
+  {
+   "old": "Whoever is a foe to hired faces,",
+   "new": "Whoever is a foe to foreign faces,",
+   "why": "'выписных' = imported from abroad, not hired",
+   "severity": "minor"
+  },
+  {
+   "old": "From pitiful sickness after things of foreign role.",
+   "new": "From pitiful sick longing for a foreign goal.",
+   "why": "'foreign role' is meaningless",
+   "severity": "minor"
+  },
+  {
+   "old": "To drive you out, you and your secrets, by the hair.",
+   "new": "To drive you out, you and your secrets, by the ear.",
+   "why": "'взашеи' = by the scruff, not hair",
+   "severity": "minor"
+  },
+  {
+   "old": "Let me rub my eyes; where from? My friend, my mate, or",
+   "new": "Let me rub my eyes; you here! My friend, none greater!",
+   "why": "dangling 'or', broken English",
+   "severity": "minor"
+  },
+  {
+   "old": "I think he’s nothing but a Jacobin, a beater,",
+   "new": "I think he’s nothing but a Jacobin, no better,",
+   "why": "'a beater' is invented nonsense",
+   "severity": "minor"
+  },
+  {
+   "old": "Tell me, what are we fussing for on earth, all seven!",
+   "new": "Tell me, what are we fussing for on earth, from morn till even!",
+   "why": "'all seven' is meaningless",
+   "severity": "minor"
+  },
+  {
+   "old": "The porter, and the yardman, to avoid a sore throat,",
+   "new": "The porter, and the yardman, lest some trouble they promote,",
+   "why": "'для избежанья зла' = to avoid trouble; 'sore throat' invented",
+   "severity": "serious"
+  },
+  {
+   "old": "Don’t cringe so, get up, by the book.",
+   "new": "Don’t cringe so, get up, I cannot brook!",
+   "why": "'by the book' is meaningless",
+   "severity": "minor"
+  },
+  {
+   "old": "This man so dear to you, this paramour of yore?..",
+   "new": "This man so dear to you, whom you adore?..",
+   "why": "'of yore' wrong: he is her present love",
+   "severity": "minor"
+  }
+ ]
+}

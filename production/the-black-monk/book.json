@@ -1,0 +1,708 @@
+{
+ "slug": "the-black-monk",
+ "prefix": "The_Black_Monk",
+ "lang": "en",
+ "title": "The Black Monk",
+ "author": "Anton Chekhov",
+ "author_ru": "Антон Чехов",
+ "year": 1894,
+ "title_original": "Чёрный монах",
+ "publication_note": "written at Melikhovo in 1893, first published in the journal «Артист», 1894, No. 1",
+ "source_note": "Russian text from ru.wikisource.org (the academic Complete Works, vol. 8), checked against ilibrary.ru. The nine chapters are Chekhov's; the chapter titles belong to this edition.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX"
+ ],
+ "names": {
+  "I": "The Great Garden",
+  "II": "The Legend",
+  "III": "The Gardener's Request",
+  "IV": "The Quarrel",
+  "V": "The Chosen One",
+  "VI": "The Wedding",
+  "VII": "The Armchair",
+  "VIII": "The Cure",
+  "IX": "Sevastopol"
+ },
+ "art": {
+  "I": "02_house_and_park",
+  "II": "11_black_column",
+  "III": "13_old_gardener",
+  "IV": "15b_comforting",
+  "V": "17_monk_on_bench",
+  "VI": "21_peaches",
+  "VII": "25_winter_bedroom",
+  "VIII": "30_reaped_field",
+  "IX": "36_sevastopol_bay"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 4,
+   "art": "03_whimsical_garden",
+   "caption": "Espaliers, an umbrella of apple, and the year 1862 in plum trees.",
+   "caption_ru": "Шпалеры, зонт из яблони и 1862 из слив."
+  },
+  {
+   "part": "I",
+   "after": 6,
+   "art": "04_smoke_orchard",
+   "caption": "Smoke in the orchard saves the blossom from the frost.",
+   "caption_ru": "Дым в саду спасает цвет от мороза."
+  },
+  {
+   "part": "II",
+   "after": 4,
+   "art": "09_legend_mirages",
+   "caption": "The legend of the black monk.",
+   "caption_ru": "Легенда о черном монахе."
+  },
+  {
+   "part": "V",
+   "after": 20,
+   "art": "19_monk_close",
+   "caption": "“Only the ordinary people, the people of the herd, are healthy and normal.”",
+   "caption_ru": "«Здоровы и нормальны только заурядные, стадные люди»."
+  },
+  {
+   "part": "VI",
+   "after": 12,
+   "art": "24_wedding",
+   "caption": "The wedding is celebrated “with a flourish”.",
+   "caption_ru": "Свадьбу отпраздновали «с треском»."
+  },
+  {
+   "part": "VII",
+   "after": 13,
+   "art": "27_empty_armchair",
+   "caption": "“Andryusha, whom are you talking to?”",
+   "caption_ru": "«Андрюша, с кем ты говоришь?»"
+  },
+  {
+   "part": "VIII",
+   "after": 14,
+   "art": "32_moonlit_hall",
+   "caption": "Moonlight in the dark hall.",
+   "caption_ru": "Лунный свет в темном зале."
+  },
+  {
+   "part": "IX",
+   "after": 5,
+   "art": "35_torn_pages",
+   "caption": "He had once torn up his dissertation and thrown it out of the window.",
+   "caption_ru": "Однажды он рвал свою диссертацию и бросал в окно."
+  },
+  {
+   "part": "IX",
+   "after": 13,
+   "art": "38_column_over_bay",
+   "caption": "Across the bay.",
+   "caption_ru": "Через бухту."
+  },
+  {
+   "part": "IX",
+   "after": 20,
+   "art": "39_garden_in_memory",
+   "caption": "The great garden with its flowers sprinkled with dew.",
+   "caption_ru": "Большой сад с роскошными цветами, обрызганными росой."
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_road_to_borisovka"
+  },
+  {
+   "id": 3,
+   "art": "02_house_and_park"
+  },
+  {
+   "id": 4,
+   "art": "03_whimsical_garden"
+  },
+  {
+   "id": 6,
+   "art": "04_smoke_orchard"
+  },
+  {
+   "id": 15,
+   "art": "04b_two_in_smoke"
+  },
+  {
+   "id": 36,
+   "art": "05_dawn_walk"
+  },
+  {
+   "id": 53,
+   "art": "06_horse_apple_tree"
+  },
+  {
+   "id": 65,
+   "art": "07_morning_tea"
+  },
+  {
+   "id": 68,
+   "art": "08_music_evening"
+  },
+  {
+   "id": 70,
+   "art": "09_legend_mirages"
+  },
+  {
+   "id": 78,
+   "art": "10_evening_rye"
+  },
+  {
+   "id": 83,
+   "art": "11_black_column"
+  },
+  {
+   "id": 91,
+   "art": "12_pamphlets"
+  },
+  {
+   "id": 109,
+   "art": "13_old_gardener"
+  },
+  {
+   "id": 118,
+   "art": "13b_fiddler"
+  },
+  {
+   "id": 127,
+   "art": "14_reading_night"
+  },
+  {
+   "id": 135,
+   "art": "14b_wine_at_dawn"
+  },
+  {
+   "id": 138,
+   "art": "15_locked_door"
+  },
+  {
+   "id": 146,
+   "art": "15b_comforting"
+  },
+  {
+   "id": 160,
+   "art": "16_bread_and_salt"
+  },
+  {
+   "id": 162,
+   "art": "17_monk_on_bench"
+  },
+  {
+   "id": 182,
+   "art": "18_eternal_truth"
+  },
+  {
+   "id": 192,
+   "art": "19_monk_close"
+  },
+  {
+   "id": 203,
+   "art": "20_tanya_in_park"
+  },
+  {
+   "id": 230,
+   "art": "21_peaches"
+  },
+  {
+   "id": 231,
+   "art": "22_trousseau"
+  },
+  {
+   "id": 232,
+   "art": "22b_two_yegors"
+  },
+  {
+   "id": 238,
+   "art": "23_monk_at_dinner"
+  },
+  {
+   "id": 240,
+   "art": "24_wedding"
+  },
+  {
+   "id": 241,
+   "art": "25_winter_bedroom"
+  },
+  {
+   "id": 256,
+   "art": "26_ring_of_polycrates"
+  },
+  {
+   "id": 263,
+   "art": "27_empty_armchair"
+  },
+  {
+   "id": 293,
+   "art": "28_winter_carriage"
+  },
+  {
+   "id": 294,
+   "art": "29_summer_milk"
+  },
+  {
+   "id": 296,
+   "art": "30_reaped_field"
+  },
+  {
+   "id": 305,
+   "art": "31_terrace_quarrel"
+  },
+  {
+   "id": 320,
+   "art": "32_moonlit_hall"
+  },
+  {
+   "id": 330,
+   "art": "33_two_apart"
+  },
+  {
+   "id": 342,
+   "art": "34_empty_lecture_hall"
+  },
+  {
+   "id": 346,
+   "art": "35_torn_pages"
+  },
+  {
+   "id": 347,
+   "art": "36_sevastopol_bay"
+  },
+  {
+   "id": 352,
+   "art": "37_table_and_letter"
+  },
+  {
+   "id": 355,
+   "art": "38_column_over_bay"
+  },
+  {
+   "id": 363,
+   "art": "39_garden_in_memory"
+  }
+ ],
+ "art_alt": {
+  "02_house_and_park": "A large house with columns and two stone lions, flower beds before it, and a park with pines falling to a river",
+  "03_whimsical_garden": "Fruit trees clipped into globes, an umbrella, arches, a candelabrum and the year 1862, with gardeners at work",
+  "04_smoke_orchard": "A blossoming orchard in straight rows at night, wrapped in the smoke of small fires",
+  "09_legend_mirages": "A monk in black walks in the desert; his image rises from a lake again and again into the starry sky",
+  "11_black_column": "A tall black whirlwind crosses a field of rye at sunset and a monk floats out of it towards a young man",
+  "13_old_gardener": "A broad old gardener with grey whiskers grafting a branch among young trees",
+  "15b_comforting": "A girl weeps on a sofa while a young man leans to comfort her",
+  "17_monk_on_bench": "A young man and the black monk sit on a bench under a pine at dusk",
+  "19_monk_close": "The face of the black monk: grey hair, black brows, a kind and sly smile",
+  "21_peaches": "Peaches ripening in a glass orangery and being packed into crates",
+  "24_wedding": "A noisy wedding feast with toasts and hired musicians",
+  "25_winter_bedroom": "A winter night: the black monk sits in an armchair beside the bed by candlelight",
+  "27_empty_armchair": "A man talks and gestures to an empty armchair while his wife looks on from the bed in alarm",
+  "30_reaped_field": "A man with cropped hair stands alone in a reaped field under a red evening sky",
+  "32_moonlit_hall": "Green moonlight lies on the floor and the piano of a great dark hall",
+  "35_torn_pages": "A man throws torn pages out of a window, and the scraps fly into the blossoming garden",
+  "36_sevastopol_bay": "A man on a hotel balcony above a moonlit bay with the lights of a town",
+  "38_column_over_bay": "The black column and the monk come across the moonlit bay to the balcony",
+  "39_garden_in_memory": "The garden in morning light, full of dewy flowers, and a girl in white on the path"
+ },
+ "focus": {
+  "01_road_to_borisovka": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.8,
+    0.75
+   ],
+   [
+    0.2,
+    0.45
+   ]
+  ],
+  "02_house_and_park": [
+   [
+    0.28,
+    0.5
+   ],
+   [
+    0.8,
+    0.75
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "03_whimsical_garden": [
+   [
+    0.73,
+    0.5
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "04b_two_in_smoke": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.4,
+    0.45
+   ],
+   [
+    0.15,
+    0.75
+   ]
+  ],
+  "06_horse_apple_tree": [
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.75,
+    0.55
+   ],
+   [
+    0.55,
+    0.4
+   ]
+  ],
+  "08_music_evening": [
+   [
+    0.65,
+    0.55
+   ],
+   [
+    0.23,
+    0.7
+   ],
+   [
+    0.82,
+    0.5
+   ]
+  ],
+  "09_legend_mirages": [
+   [
+    0.18,
+    0.7
+   ],
+   [
+    0.65,
+    0.45
+   ],
+   [
+    0.62,
+    0.72
+   ]
+  ],
+  "11_black_column": [
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.2
+   ]
+  ],
+  "17_monk_on_bench": [
+   [
+    0.56,
+    0.65
+   ],
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.7,
+    0.4
+   ]
+  ],
+  "19_monk_close": [
+   [
+    0.5,
+    0.42
+   ],
+   [
+    0.46,
+    0.42
+   ],
+   [
+    0.54,
+    0.58
+   ]
+  ],
+  "21_peaches": [
+   [
+    0.3,
+    0.35
+   ],
+   [
+    0.55,
+    0.7
+   ],
+   [
+    0.78,
+    0.65
+   ]
+  ],
+  "23_monk_at_dinner": [
+   [
+    0.8,
+    0.55
+   ],
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.6
+   ]
+  ],
+  "25_winter_bedroom": [
+   [
+    0.6,
+    0.55
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.82,
+    0.3
+   ]
+  ],
+  "26_ring_of_polycrates": [
+   [
+    0.35,
+    0.72
+   ],
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.3,
+    0.45
+   ]
+  ],
+  "36_sevastopol_bay": [
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.68,
+    0.35
+   ],
+   [
+    0.45,
+    0.55
+   ]
+  ],
+  "38_column_over_bay": [
+   [
+    0.58,
+    0.45
+   ],
+   [
+    0.25,
+    0.75
+   ],
+   [
+    0.62,
+    0.72
+   ]
+  ],
+  "39_garden_in_memory": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.2,
+    0.8
+   ],
+   [
+    0.8,
+    0.75
+   ]
+  ]
+ },
+ "fx": {
+  "28_winter_carriage": "snow",
+  "12_pamphlets": "flicker",
+  "14_reading_night": "flicker",
+  "14b_wine_at_dawn": "flicker",
+  "25_winter_bedroom": "flicker",
+  "37_table_and_letter": "flicker"
+ },
+ "episodes": [
+  {
+   "title": "The Legend",
+   "title_ru": "Легенда",
+   "from_part": "I",
+   "to_part": "V",
+   "thumb_art": "11_black_column",
+   "blurb": "Kovrin, a young scholar with tired nerves, spends the summer with an old gardener and his daughter Tanya. A legend comes into his head about a black monk who will return to earth after a thousand years. Then, one evening in a field of rye, he sees him.",
+   "blurb_ru": "Магистр Коврин, расстроивший себе нервы, приезжает на лето к старому садоводу и его дочери Тане. Ему вспоминается легенда о черном монахе, который через тысячу лет вернется на землю. И однажды вечером, в ржаном поле, он его видит."
+  },
+  {
+   "title": "The Cure",
+   "title_ru": "Выздоровление",
+   "from_part": "VI",
+   "to_part": "IX",
+   "thumb_art": "36_sevastopol_bay",
+   "blurb": "The wedding, the town, the winter night when Tanya sees her husband talking to an empty armchair. Kovrin is cured, and finds that something has gone that he cannot live without.",
+   "blurb_ru": "Свадьба, город, зимняя ночь, когда Таня видит, что муж разговаривает с пустым креслом. Коврина вылечивают, и вместе с болезнью уходит то, без чего он не может жить."
+  }
+ ],
+ "glossary": [
+  [
+   "Master of Arts",
+   "in Russia a high research degree, the step before a doctorate."
+  ],
+  [
+   "verst, sazhen",
+   "a verst is 1.07 km; a sazhen is 2.13 m."
+  ],
+  [
+   "desiatina",
+   "about 1.09 hectares."
+  ],
+  [
+   "Aport, Rennet, Borovinka, Antonovka",
+   "varieties of apple."
+  ],
+  [
+   "Onegin, why should I deny it",
+   "adapted from Tchaikovsky's opera Eugene Onegin."
+  ],
+  [
+   "Braga's serenade",
+   "“The Angel's Serenade” by Gaetano Braga, a drawing-room favourite."
+  ],
+  [
+   "Kochubey",
+   "“Rich and renowned is Kochubey” opens Pushkin's poem Poltava."
+  ],
+  [
+   "Gaucher",
+   "Nicolas Gaucher, a French-born writer on fruit growing."
+  ],
+  [
+   "audiatur altera pars",
+   "Latin: let the other side be heard."
+  ],
+  [
+   "sapienti sat",
+   "Latin: enough for the wise."
+  ],
+  [
+   "mens sana in corpore sano",
+   "Latin: a healthy mind in a healthy body."
+  ],
+  [
+   "many mansions",
+   "John 14:2. “Rejoice evermore” is 1 Thessalonians 5:16."
+  ],
+  [
+   "Polycrates",
+   "tyrant of Samos who threw away his ring to appease the gods; a fish brought it back."
+  ],
+  [
+   "Dormition Fast",
+   "an Orthodox fast in the first half of August."
+  ],
+  [
+   "Elijah's Day",
+   "20 July by the old calendar."
+  ],
+  [
+   "bromide",
+   "potassium bromide, then the usual sedative."
+  ]
+ ],
+ "thumb_art": "11_black_column",
+ "thumb_sub": "A STORY<br>FULL-CAST AUDIOBOOK",
+ "thumb_position": "20% 50%",
+ "cover_bg": [
+  "#12163a",
+  "#3c3c26"
+ ],
+ "summary": "A young scholar comes to rest at a famous orchard, and a black monk out of an old legend tells him he is one of God's chosen. Chekhov's strange and beautiful story of genius, madness and what it costs to be cured.",
+ "site_description": "Andrei Kovrin, a young philosopher with worn-out nerves, goes to stay with the horticulturist who brought him up. There are smoke fires against the May frost, the old man's beloved garden, and his daughter Tanya. And there is a legend Kovrin cannot get out of his head: a black monk, a mirage a thousand years old, who is due to return. When the monk does come, he brings Kovrin joy, and the certainty that he is a genius. Then those who love him set about curing him. Chekhov's story of 1894 in a new English translation with original illustrations.",
+ "tags": [
+  "Chekhov",
+  "Anton Chekhov",
+  "The Black Monk",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "public domain",
+  "English audiobook",
+  "short story"
+ ],
+ "hashtags": "#Chekhov #audiobook #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "Чёрный монах",
+  "author": "Антон Чехов",
+  "names": {
+   "I": "Большой сад",
+   "II": "Легенда",
+   "III": "Просьба садовода",
+   "IV": "Ссора",
+   "V": "Избранник",
+   "VI": "Свадьба",
+   "VII": "Кресло",
+   "VIII": "Выздоровление",
+   "IX": "Севастополь"
+  },
+  "note": "Повесть, напечатанная в 1894 году. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст с ru.wikisource.org (по Полному собранию сочинений, том 8), сверен с ilibrary.ru. Девять глав принадлежат Чехову; названия глав даны в этом издании.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Магистр Андрей Коврин утомился, расстроил себе нервы и уезжает на лето в деревню, к садоводу, который его вырастил. Там дымные костры спасают сад от майского мороза, там растет Таня, дочь садовода. И там Коврину не дает покоя легенда о черном монахе, мираже, который через тысячу лет должен вернуться на землю. Монах приходит и приносит с собой радость и уверенность, что Коврин гений. А потом близкие начинают его лечить. Повесть Чехова о гении, безумии и цене выздоровления.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Чехов #аудиокнига #русскаяклассика #чёрныймонах #общественноедостояние",
+  "tags": [
+   "Чехов",
+   "Антон Чехов",
+   "Чёрный монах",
+   "Коврин",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

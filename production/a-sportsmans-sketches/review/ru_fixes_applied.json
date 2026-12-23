@@ -1,0 +1,132 @@
+{
+ "applied": [
+  {
+   "story": "I",
+   "n": 60,
+   "old": "которого; вероятно",
+   "new": "которого, вероятно",
+   "why": "stray semicolon"
+  },
+  {
+   "story": "VII",
+   "n": 103,
+   "old": "охотником у, зазевавшейся бабы",
+   "new": "охотником у зазевавшейся бабы",
+   "why": "stray comma after preposition"
+  },
+  {
+   "story": "VIII",
+   "n": 3,
+   "old": "Странно»! Теперь опять нужно вправо взять».",
+   "new": "Странно! Теперь опять нужно вправо взять.»",
+   "why": "misplaced closing guillemet after 'Странно'"
+  },
+  {
+   "story": "VIII",
+   "n": 10,
+   "old": "Всех мальчиков был пять",
+   "new": "Всех мальчиков было пять",
+   "why": "agreement misprint"
+  },
+  {
+   "story": "VIII",
+   "n": 57,
+   "old": "уродил он руку",
+   "new": "уронил он руку",
+   "why": "misprint (non-word in context)"
+  },
+  {
+   "story": "IX",
+   "n": 57,
+   "old": "рощу-то, ж контору",
+   "new": "рощу-то, и контору",
+   "why": "stray letter 'ж' (misprint for 'и')"
+  },
+  {
+   "story": "IX",
+   "n": 134,
+   "old": "Кучер твой справедливый человек",
+   "new": "— Кучер твой справедливый человек",
+   "why": "opening dash of the reply is missing at the start of the paragraph"
+  },
+  {
+   "story": "X",
+   "n": 1,
+   "old": "Mais c'est impauable",
+   "new": "Mais c'est impayable",
+   "why": "misprint in French phrase"
+  },
+  {
+   "story": "X",
+   "n": 21,
+   "old": "какого вяло",
+   "new": "как-то вяло",
+   "why": "scan error"
+  },
+  {
+   "story": "XIX",
+   "n": 1,
+   "old": "когда, ж ясный ветреный день",
+   "new": "когда, в ясный ветреный день",
+   "why": "scan error: stray 'ж' for 'в'"
+  },
+  {
+   "story": "XX",
+   "n": 1,
+   "old": "я приехал к пять",
+   "new": "я приехал к пяти",
+   "why": "misprint: case ending missing"
+  },
+  {
+   "story": "XXIV",
+   "n": 115,
+   "old": ": Топор разбойника презренный...",
+   "new": "Топор разбойника презренный...",
+   "why": "stray leading colon"
+  },
+  {
+   "story": "XXV",
+   "n": 5,
+   "old": "воротником шипели",
+   "new": "воротником шинели",
+   "why": "scan error (шипели is not the word; greatcoat collar)"
+  }
+ ],
+ "rejected": [
+  {
+   "story": "X",
+   "n": 2,
+   "old": "красивый фее",
+   "new": "красивый фес",
+   "why": "scan error"
+  },
+  {
+   "story": "XI",
+   "n": 229,
+   "old": "— Николай Еремеев вошел в контору.",
+   "new": "Николай Еремеев вошел в контору.",
+   "why": "stray leading dash (narration, not dialogue)"
+  },
+  {
+   "story": "XI",
+   "n": 69,
+   "old": "Коскенкин Наркизов",
+   "new": "Константин Наркизов",
+   "why": "garbled name; n188 has Константин Наркизыч"
+  },
+  {
+   "story": "XI",
+   "n": 88,
+   "old": "На то Коскенкин мастер",
+   "new": "На то Константин мастер",
+   "why": "garbled name; n188 has Константин"
+  },
+  {
+   "story": "XX",
+   "n": 75,
+   "old": "schreklich",
+   "new": "schrecklich",
+   "why": "misprint in Schiller quotation (Garnett prints schrecklich)"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "note": "second reading against the original, 2026-12-23",
+ "fixes": [
+  {
+   "old": "“She’ll be the death of me! She’ll gnaw me to death!”",
+   "new": "“She’ll gnaw me to death!”",
+   "why": "I: Russian has only one sentence (заест она меня); translated twice",
+   "severity": "minor"
+  },
+  {
+   "old": "Yevpraksyushka would be weaving red linen…",
+   "new": "Yevpraksyushka would be weaving homespun linen…",
+   "why": "III: красно ткать = to weave linen on the loom; красно here is not 'red'",
+   "severity": "minor"
+  },
+  {
+   "old": "a worn-away mouth, touched with",
+   "new": "an indistinct mouth, touched with",
+   "why": "III: рот стертый = faint, ill-defined mouth, not 'worn away'",
+   "severity": "minor"
+  },
+  {
+   "old": "We would gladly even the capital…",
+   "new": "As for the capital, we would with the greatest pleas…",
+   "why": "III: letter breaks off mid-word (с удово…); English reads as broken and loses the cut word",
+   "severity": "minor"
+  },
+  {
+   "old": "There at Mazulino Pelageyushka lives",
+   "new": "There at Mazulino Palageyushka lives",
+   "why": "VI: inconsistent name; same woman is Palageyushka everywhere else",
+   "severity": "minor"
+  },
+  {
+   "old": "And that's all your truth, Porfiry Vladimirych.",
+   "new": "And that's all true as you say, Porfiry Vladimirych.",
+   "why": "VI: calque of the peasant idiom of agreement; unintelligible in English",
+   "severity": "minor"
+  },
+  {
+   "old": "and a seven-incher, and some lesser timber",
+   "new": "and a seven-vershok log, and some lesser timber",
+   "why": "VI: semerik is measured in vershoks (about 12 in.), not inches",
+   "severity": "minor"
+  },
+  {
+   "old": "and the log, and the seven-incher, and firewood",
+   "new": "and the log, and the seven-vershok one, and firewood",
+   "why": "VI: same wrong unit",
+   "severity": "minor"
+  },
+  {
+   "old": "what a building log, a seven-incher, firewood",
+   "new": "what a building log, a seven-vershok log, firewood",
+   "why": "VI: same wrong unit",
+   "severity": "minor"
+  },
+  {
+   "old": "Yevpraksia stared at her with all her eyes",
+   "new": "Yevpraksyushka stared at her with all her eyes",
+   "why": "VII: name form differs from the Russian and from usage elsewhere",
+   "severity": "minor"
+  },
+  {
+   "old": "with the corresponding number of benefits, yes indeed!",
+   "new": "with the corresponding number of benefit performances, yes indeed!",
+   "why": "VII: theatrical benefit performances, not 'benefits' (perks)",
+   "severity": "minor"
+  },
+  {
+   "old": "Here was papa, Vladimir Mikhailych, in a white night-cap, mocking with his tongue and quoting Barkov",
+   "new": "Here was papa, Vladimir Mikhailych, in a white night-cap, sticking out his tongue and quoting Barkov",
+   "why": "VII: 'дразнящийся языком' = sticking out his tongue",
+   "severity": "minor"
+  },
+  {
+   "old": "“I must be forgiven!” he went on. “For everyone… And for yourself… and for those who are no more…",
+   "new": "“You must forgive me!” he went on. “On behalf of all… And for yourself… and on behalf of those who are no more…",
+   "why": "VII: he asks her to forgive him in everyone's name; 'for everyone' reads as 'for everyone's sake'",
+   "severity": "minor"
+  }
+ ]
+}

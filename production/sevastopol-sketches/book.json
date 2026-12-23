@@ -1,0 +1,2706 @@
+{
+ "slug": "sevastopol-sketches",
+ "prefix": "Sevastopol_Sketches",
+ "lang": "en",
+ "title": "Sevastopol Sketches",
+ "author": "Leo Tolstoy",
+ "author_ru": "Лев Толстой",
+ "year": 1855,
+ "title_original": "Севастопольские рассказы",
+ "publication_note": "three sketches written during the siege of Sevastopol: «Sevastopol in December» (1855), «Sevastopol in May» (1855) and «Sevastopol in August 1855» (1856); Tolstoy served as an artillery officer in the besieged city",
+ "source_note": "Russian text from ru.wikisource.org (the three sketches: «Севастополь в декабре месяце» after the 12-volume Collected Works of 1972-76, «Севастополь в мае» and «Севастополь в августе 1855 года» after lib.ru), compared word for word with the lib.ru copies; the editors' Russian renderings of the French, Polish and Latin phrases and the rows of dots between sections were left out, Tolstoy's own footnotes are kept in square brackets; two typing slips were mended. The sketches are parts I (December), II.1-16 (May) and III.1-27 (August); the chapters are numbered as in the original (December has none), the chapter titles were made for this edition. The English translation was made for this edition, paragraph for paragraph, and the foreign phrases are given in English.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I",
+  "II.1",
+  "II.2",
+  "II.3",
+  "II.4",
+  "II.5",
+  "II.6",
+  "II.7",
+  "II.8",
+  "II.9",
+  "II.10",
+  "II.11",
+  "II.12",
+  "II.13",
+  "II.14",
+  "II.15",
+  "II.16",
+  "III.1",
+  "III.2",
+  "III.3",
+  "III.4",
+  "III.5",
+  "III.6",
+  "III.7",
+  "III.8",
+  "III.9",
+  "III.10",
+  "III.11",
+  "III.12",
+  "III.13",
+  "III.14",
+  "III.15",
+  "III.16",
+  "III.17",
+  "III.18",
+  "III.19",
+  "III.20",
+  "III.21",
+  "III.22",
+  "III.23",
+  "III.24",
+  "III.25",
+  "III.26",
+  "III.27"
+ ],
+ "names": {
+  "I": "Morning in Sevastopol",
+  "II.1": "A Madness of Reason",
+  "II.2": "A Walk to the Boulevard",
+  "II.3": "The Vanity Walk",
+  "II.4": "A Letter Left on the Table",
+  "II.5": "Tea Before the Attack",
+  "II.6": "Women on the Porch",
+  "II.7": "Wounded on the Road",
+  "II.8": "The Hall of the Wounded",
+  "II.9": "Kalugin Under Fire",
+  "II.10": "Out of the Rifle-Pits",
+  "II.11": "The Baron's Bayonet",
+  "II.12": "The Shell",
+  "II.13": "The Staff-Captain Turns Back",
+  "II.14": "Dawn over the Valley",
+  "II.15": "Back on the Boulevard",
+  "II.16": "Under White Flags",
+  "III.1": "The Officer's Cart",
+  "III.2": "The Melon by the Roadside",
+  "III.3": "The Post Station",
+  "III.4": "The Young Officers",
+  "III.5": "The Traveller from P.",
+  "III.6": "Brothers Meet",
+  "III.7": "The Debt",
+  "III.8": "The Dream of Glory",
+  "III.9": "The Convoy Officer's Hut",
+  "III.10": "The Bridge Over the Bay",
+  "III.11": "The Dressing Station",
+  "III.12": "Alone in the Dark Streets",
+  "III.13": "The Battery Commander",
+  "III.14": "Volodya's Prayer",
+  "III.15": "The New Colonel",
+  "III.16": "The Ninth Company",
+  "III.17": "The Card Game in the Barracks",
+  "III.18": "A Circle of Officers",
+  "III.19": "Talk of Horses and Profits",
+  "III.20": "The Lots",
+  "III.21": "Up the Hill",
+  "III.22": "Night in the Shelter",
+  "III.23": "The Morning of the Twenty-Seventh",
+  "III.24": "Watching from the Hill",
+  "III.25": "The Elder Brother's Wound",
+  "III.26": "The Younger Brother's Fate",
+  "III.27": "Across the Bridge"
+ },
+ "art": {
+  "I": "d01_dawn_pier",
+  "II.1": "m01a_fortress_view",
+  "II.3": "m03a_boulevard_band",
+  "II.5": "m05a_kalugin_room",
+  "II.9": "m09a_kalugin_riding",
+  "II.10": "m10a_trench_march",
+  "II.12": "m12a_kalugin_room",
+  "II.13": "m13a_stretcher",
+  "II.15": "m15a_boulevard",
+  "II.16": "m16a_exchange",
+  "III.1": "a01a_dusty_road",
+  "III.3": "a03a_station_porch",
+  "III.6": "a06a_borscht_brothers",
+  "III.9": "a09a_northern_hut",
+  "III.10": "a10a_to_the_bridge",
+  "III.12": "a12a_street_at_night",
+  "III.15": "a15a_to_the_fifth_bastion",
+  "III.17": "a17a_card_game",
+  "III.18": "a18a_officers_room",
+  "III.21": "a21a_setting_out",
+  "III.22": "a22a_shelter_talk",
+  "III.25": "a25a_the_run_to_the_company",
+  "III.27": "a27a_steamer_crossing"
+ },
+ "figures": [
+  {
+   "part": "I",
+   "after": 10,
+   "art": "d03_quay_square",
+   "caption": "The Count's Quay",
+   "caption_ru": "Графская пристань"
+  },
+  {
+   "part": "I",
+   "after": 25,
+   "art": "d05_hospital_wards",
+   "caption": "The hospital",
+   "caption_ru": "Госпиталь"
+  },
+  {
+   "part": "I",
+   "after": 52,
+   "art": "d10_mud_slope",
+   "caption": "The slope to the Fourth Bastion",
+   "caption_ru": "Склон к четвёртому бастиону"
+  },
+  {
+   "part": "I",
+   "after": 55,
+   "art": "d12_gun_fires",
+   "caption": "On the battery",
+   "caption_ru": "На батарее"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "d01_dawn_pier"
+  },
+  {
+   "id": 5,
+   "art": "d02_crossing_bay"
+  },
+  {
+   "id": 20,
+   "art": "d03_quay_square"
+  },
+  {
+   "id": 22,
+   "art": "d04_hospital_soldier"
+  },
+  {
+   "id": 39,
+   "art": "d05_hospital_wards"
+  },
+  {
+   "id": 59,
+   "art": "d06_operating_room"
+  },
+  {
+   "id": 63,
+   "art": "d07_street_tavern"
+  },
+  {
+   "id": 79,
+   "art": "d08_inn_corner"
+  },
+  {
+   "id": 81,
+   "art": "d09_ruined_street"
+  },
+  {
+   "id": 82,
+   "art": "d10_mud_slope"
+  },
+  {
+   "id": 83,
+   "art": "d11_fourth_bastion"
+  },
+  {
+   "id": 87,
+   "art": "d12_gun_fires"
+  },
+  {
+   "id": 106,
+   "art": "d13_homeward_sunset"
+  },
+  {
+   "id": 113,
+   "art": "m01a_fortress_view"
+  },
+  {
+   "id": 118,
+   "art": "m02a_boulevard_walk"
+  },
+  {
+   "id": 120,
+   "art": "m02b_letter_home"
+  },
+  {
+   "id": 121,
+   "art": "m02c_pale_friend"
+  },
+  {
+   "id": 122,
+   "art": "m02d_daydream"
+  },
+  {
+   "id": 124,
+   "art": "m03a_boulevard_band"
+  },
+  {
+   "id": 127,
+   "art": "m03b_vanity_reflection"
+  },
+  {
+   "id": 129,
+   "art": "m03c_circle_of_aristocrats"
+  },
+  {
+   "id": 147,
+   "art": "m03d_walk_with_girl"
+  },
+  {
+   "id": 150,
+   "art": "m04a_mikhailov_room"
+  },
+  {
+   "id": 151,
+   "art": "m04b_the_letter"
+  },
+  {
+   "id": 152,
+   "art": "m04c_farewell_porch"
+  },
+  {
+   "id": 175,
+   "art": "m04d_march_to_bastion"
+  },
+  {
+   "id": 177,
+   "art": "m05a_kalugin_room"
+  },
+  {
+   "id": 193,
+   "art": "m05b_song_and_tea"
+  },
+  {
+   "id": 214,
+   "art": "m05c_officer_at_door"
+  },
+  {
+   "id": 241,
+   "art": "m05d_window_watching_shells"
+  },
+  {
+   "id": 265,
+   "art": "m05e_orderly_arrives"
+  },
+  {
+   "id": 278,
+   "art": "m06a_dark_street_porch"
+  },
+  {
+   "id": 294,
+   "art": "m06b_porch_officers_carouse"
+  },
+  {
+   "id": 310,
+   "art": "m07a_wounded_on_street"
+  },
+  {
+   "id": 349,
+   "art": "m07b_wounded_soldier_checked"
+  },
+  {
+   "id": 370,
+   "art": "m08a_hospital_hall"
+  },
+  {
+   "id": 383,
+   "art": "m09a_kalugin_riding"
+  },
+  {
+   "id": 403,
+   "art": "m09b_trench_fear"
+  },
+  {
+   "id": 409,
+   "art": "m09c_commander_bombproof"
+  },
+  {
+   "id": 415,
+   "art": "m09d_battery_inspection"
+  },
+  {
+   "id": 439,
+   "art": "m10a_trench_march"
+  },
+  {
+   "id": 461,
+   "art": "m10b_blindage"
+  },
+  {
+   "id": 480,
+   "art": "m11a_wall"
+  },
+  {
+   "id": 490,
+   "art": "m11b_assault"
+  },
+  {
+   "id": 502,
+   "art": "m12a_kalugin_room"
+  },
+  {
+   "id": 510,
+   "art": "m12b_shell"
+  },
+  {
+   "id": 520,
+   "art": "m12c_dying"
+  },
+  {
+   "id": 523,
+   "art": "m13a_stretcher"
+  },
+  {
+   "id": 529,
+   "art": "m13b_turning_back"
+  },
+  {
+   "id": 552,
+   "art": "m13c_going_back"
+  },
+  {
+   "id": 566,
+   "art": "m14a_dawn"
+  },
+  {
+   "id": 567,
+   "art": "m15a_boulevard"
+  },
+  {
+   "id": 581,
+   "art": "m15b_mikhailov_alone"
+  },
+  {
+   "id": 595,
+   "art": "m15c_pests_tale"
+  },
+  {
+   "id": 609,
+   "art": "m16a_exchange"
+  },
+  {
+   "id": 623,
+   "art": "m16b_soldiers_talk"
+  },
+  {
+   "id": 655,
+   "art": "m16c_boy"
+  },
+  {
+   "id": 657,
+   "art": "m16d_reflection"
+  },
+  {
+   "id": 661,
+   "art": "a01a_dusty_road"
+  },
+  {
+   "id": 663,
+   "art": "a01b_wounded_cart"
+  },
+  {
+   "id": 681,
+   "art": "a01c_lieutenant_thinking"
+  },
+  {
+   "id": 689,
+   "art": "a02a_melon_soldiers"
+  },
+  {
+   "id": 710,
+   "art": "a03a_station_porch"
+  },
+  {
+   "id": 727,
+   "art": "a03b_smoky_room"
+  },
+  {
+   "id": 731,
+   "art": "a04a_young_officers_tea"
+  },
+  {
+   "id": 752,
+   "art": "a04b_money_worries"
+  },
+  {
+   "id": 781,
+   "art": "a05a_officer_from_p"
+  },
+  {
+   "id": 791,
+   "art": "a05b_comfortable_life"
+  },
+  {
+   "id": 793,
+   "art": "a06a_borscht_brothers"
+  },
+  {
+   "id": 818,
+   "art": "a06b_porch_talk"
+  },
+  {
+   "id": 834,
+   "art": "a06c_young_volodya"
+  },
+  {
+   "id": 841,
+   "art": "a07a_brothers_silence"
+  },
+  {
+   "id": 861,
+   "art": "a07b_counting_money"
+  },
+  {
+   "id": 877,
+   "art": "a08a_cart_to_sevastopol"
+  },
+  {
+   "id": 879,
+   "art": "a08b_the_apology"
+  },
+  {
+   "id": 893,
+   "art": "a09a_northern_hut"
+  },
+  {
+   "id": 898,
+   "art": "a09b_porter_talk"
+  },
+  {
+   "id": 940,
+   "art": "a09c_commissary"
+  },
+  {
+   "id": 971,
+   "art": "a10a_to_the_bridge"
+  },
+  {
+   "id": 990,
+   "art": "a10b_pontoon_bridge"
+  },
+  {
+   "id": 999,
+   "art": "a10c_the_adjutant_on_the_bridge"
+  },
+  {
+   "id": 1020,
+   "art": "a11a_dressing_station"
+  },
+  {
+   "id": 1042,
+   "art": "a11b_officers_ward"
+  },
+  {
+   "id": 1069,
+   "art": "a12a_street_at_night"
+  },
+  {
+   "id": 1075,
+   "art": "a12b_the_square"
+  },
+  {
+   "id": 1094,
+   "art": "a13a_commanders_room"
+  },
+  {
+   "id": 1111,
+   "art": "a13b_the_lodging"
+  },
+  {
+   "id": 1136,
+   "art": "a14a_sleepless"
+  },
+  {
+   "id": 1138,
+   "art": "a14b_the_prayer"
+  },
+  {
+   "id": 1141,
+   "art": "a15a_to_the_fifth_bastion"
+  },
+  {
+   "id": 1165,
+   "art": "a15b_the_blindage"
+  },
+  {
+   "id": 1174,
+   "art": "a15c_after_the_audience"
+  },
+  {
+   "id": 1178,
+   "art": "a16a_company_blindage"
+  },
+  {
+   "id": 1187,
+   "art": "a16b_greeting_the_men"
+  },
+  {
+   "id": 1208,
+   "art": "a17a_card_game"
+  },
+  {
+   "id": 1222,
+   "art": "a17b_the_quarrel"
+  },
+  {
+   "id": 1258,
+   "art": "a18a_officers_room"
+  },
+  {
+   "id": 1259,
+   "art": "a18b_kraut_arrives"
+  },
+  {
+   "id": 1290,
+   "art": "a19a_horses_and_profit"
+  },
+  {
+   "id": 1351,
+   "art": "a20a_colonels_dinner"
+  },
+  {
+   "id": 1360,
+   "art": "a20b_the_lots"
+  },
+  {
+   "id": 1386,
+   "art": "a21a_setting_out"
+  },
+  {
+   "id": 1391,
+   "art": "a21b_kornilov_battery"
+  },
+  {
+   "id": 1392,
+   "art": "a22a_shelter_talk"
+  },
+  {
+   "id": 1429,
+   "art": "a22b_night_outside"
+  },
+  {
+   "id": 1448,
+   "art": "a23a_morning_trench"
+  },
+  {
+   "id": 1470,
+   "art": "a23b_mortars_firing"
+  },
+  {
+   "id": 1472,
+   "art": "a24a_telegraph_hill"
+  },
+  {
+   "id": 1475,
+   "art": "a24b_assault_seen"
+  },
+  {
+   "id": 1500,
+   "art": "a25a_the_run_to_the_company"
+  },
+  {
+   "id": 1514,
+   "art": "a25b_stretcher_and_priest"
+  },
+  {
+   "id": 1527,
+   "art": "a26a_french_are_coming"
+  },
+  {
+   "id": 1530,
+   "art": "a26b_surrounded"
+  },
+  {
+   "id": 1531,
+   "art": "a27a_steamer_crossing"
+  },
+  {
+   "id": 1547,
+   "art": "a27b_empty_bastions"
+  },
+  {
+   "id": 1549,
+   "art": "a27c_the_bridge"
+  }
+ ],
+ "art_alt": {
+  "a01a_dusty_road": "A hot August afternoon on a dusty valley road: a small cart drawn at a walk, an orderly sitting in front and a broad-shouldered, bandaged officer behind on the bundles.",
+  "a01b_wounded_cart": "On the same road a peasant wagon carrying bandaged soldiers passes the halted officer's cart; one wounded soldier in a cap speaks to the officer.",
+  "a01c_lieutenant_thinking": "Close to the cart in the dust, the lieutenant sits hunched with a frown, the orderly on the box cheerfully urging the horse forward again.",
+  "a02a_melon_soldiers": "Beside a broken stone wall in a ruined village, two seated soldiers share a melon and bread while a third with a small sack stands listening; carts crowd the road behind.",
+  "a03a_station_porch": "At the doorstep of a low post-station house, a thin young stationmaster throws up his hands while two travelling officers, one holding a glass of tea, argue with him.",
+  "a03b_smoky_room": "A smoky station room crowded with young officers, trunks and sleeping men; two samovars on a greasy table, a one-armed captain eating, and Kozeltsov sitting on a window-sill rolling a cigarette.",
+  "a04a_young_officers_tea": "Around the tea table, a talkative young officer in a quilted coat pours tea for a calm, one-armed captain while Lieutenant Kozeltsov looks on with interest.",
+  "a04b_money_worries": "Close to Kozeltsov, the eager young officer lowers his voice and speaks anxiously about money while his comrade glances aside, the sleepy room around them.",
+  "a05a_officer_from_p": "In the crowded station room, an anxious officer with a travel bag explains himself earnestly to the young officers while the one-armed captain listens, calm and still.",
+  "a05b_comfortable_life": "A cosy provincial room with soft armchairs, a window and an officer sitting at a desk with a letter, dreaming of glory, later turning pale on the road.",
+  "a06a_borscht_brothers": "In the middle of the station room, a sleep-rumpled black-eyed boy with rosy cheeks greets his older brother, the lieutenant, while a stout hostess holds a steaming bowl.",
+  "a06b_porch_talk": "On the wooden steps of the station house in afternoon light, two brothers stand close, the younger blushing and talking eagerly, the older smoking and listening.",
+  "a06c_young_volodya": "The slim, fair-haired boy in an open greatcoat and red shirt leans on the porch rail with a cigarette, smiling shyly at his elder brother, who looks away.",
+  "a07a_brothers_silence": "On the station steps, two brothers stand quietly side by side after long talk; the younger hesitates at the door, head bowed, hand on the latch.",
+  "a07b_counting_money": "On the station steps in evening light, the elder brother takes banknotes from a purse while the younger stands with lowered eyes, deeply embarrassed.",
+  "a08a_cart_to_sevastopol": "Along the shady stony road beside the Belbek river, the small cart rolls on; two brothers sit side by side in silence, the younger lost in a daydream of glory.",
+  "a08b_the_apology": "In the swaying cart under shade trees, the younger brother turns his face away to hide tears while the elder, looking at him, pats his knee kindly.",
+  "a09a_northern_hut": "Evening on a hill above the bay of Sevastopol, two young officers by a cart looking at white batteries and smoke, then a green branch hut with rugs and a cluttered bed.",
+  "a09b_porter_talk": "Inside the leafy hut at dusk, a big sweating officer in a dirty shirt pours porter for two guests, a shy young ensign sits modestly on a sofa.",
+  "a09c_commissary": "In the same hut, a small neat man in a blue satin dressing-gown sits at the table, mocking the visitors, while a music box stands on it and the ensign listens uneasily.",
+  "a10a_to_the_bridge": "Night at the start of a long pontoon bridge by a white battery, stars and distant flashes in the sky, a sentry stopping two young officers and a loaded cart.",
+  "a10b_pontoon_bridge": "Night on a swaying floating bridge across the dark bay, waves lapping the planks, a steamer with gabions passing, small flashes of bursting shells lighting the water.",
+  "a10c_the_adjutant_on_the_bridge": "Night on the bridge, a mounted officer in a long coat talks down to the elder brother, the young ensign stands apart with his hand on his chest, wet boots, dark water.",
+  "a11a_dressing_station": "Inside a dim ward of cots with bandaged wounded, two Sisters of Mercy in white caps walk toward two officers at the door by lamplight; seen from the doorway.",
+  "a11b_officers_ward": "A narrow officers' ward at night, a pale man lying on his back with a blanket and a stockinged foot, a nurse tending his pillow, the two brothers standing at the bed.",
+  "a12a_street_at_night": "A broad empty street at night with white broken house walls, a stone pavement and dusty acacias beside an Admiralty wall, a young ensign walking with a silent orderly behind him.",
+  "a12b_the_square": "Night in a lane of shattered little houses lit by bursting shells, a drunken woman and a sailor at a gate, a boy ensign stopping alone on a dark square.",
+  "a13a_commanders_room": "A bare room with a candle, a table of papers under a cracked mirror and an iron bed; a stout officer with a bandaged cheek paces, a moustached sergeant stands, a boy ensign sits on a chair.",
+  "a13b_the_lodging": "A bare dirty cellar room with an iron bed, a sleeper in a pink shirt under a greatcoat, a tall junker rising sleepily, the orderly pointing, a candle.",
+  "a14a_sleepless": "A bare room at night, a young ensign tossing under a greatcoat on an iron bed, a single window with a faint glow of distant shell-flashes, a saddle and samovar on the floor.",
+  "a14b_the_prayer": "A young ensign kneeling by an iron bed in a small dark room, hands folded, a pale window and warm candle-free dusk light; a calm quiet scene of prayer.",
+  "a15a_to_the_fifth_bastion": "Night streets near the Fifth Bastion, a veteran lieutenant striding down the middle of the road beside a soldier who points to the wall; trenches, a battalion waiting in the shadow.",
+  "a15b_the_blindage": "An elegant bomb-proof shelter with parquet floor, folding screen and gilded icon with a pink lamp; a colonel in a loose coat and an adjutant at a table with wine, a veteran standing before them.",
+  "a15c_after_the_audience": "Outside the shelter at night in a trench, a veteran officer pauses with a frown and a shrug, a sailor with his pipe and the lit chink of the door behind him.",
+  "a16a_company_blindage": "Inside a long crowded bomb-proof shelter lit by one tallow candle, a young soldier reads aloud from a primer while many soldiers listen; an officer enters at the opening.",
+  "a16b_greeting_the_men": "In the same crowded shelter by candlelight, a sturdy officer greets rows of soldiers, a smiling sergeant-major at his side and a young drummer looking up admiringly.",
+  "a17a_card_game": "In a big vaulted barracks room at night, a ring of officers sit on spread cloaks around a pile of banknotes and bottles of porter playing cards; others sleep on a gun carriage.",
+  "a17b_the_quarrel": "The same vaulted barracks at night, a grey-haired drunken major rising unsteadily from the cloak with a raised hand, the sweating young officer and the thin dealer facing him, others holding him back.",
+  "a18a_officers_room": "Morning in a bare, low barracks room: young Volodya sits among artillery officers around a table, a shy junker pouring tea in the corner.",
+  "a18b_kraut_arrives": "Before dinner, a tall fair-whiskered staff-captain strides cheerfully into the officers' room, spurs jingling, while the red-haired captain greets him with a teacup.",
+  "a19a_horses_and_profit": "The officers argue warmly around the table; red-faced Volodya, standing a little apart, listens in embarrassment while Kraut counts off points on his fingers.",
+  "a20a_colonels_dinner": "The battery commander's dinner: officers around a plain table with a soup tureen and a chipped carafe, a window filled with gunsmoke behind them.",
+  "a20b_the_lots": "Officers crowd round a table where a paper slip is drawn from a cap; young Volodya holds the folded lot, pale but smiling, in the lamplit room.",
+  "a21a_setting_out": "Evening before sunset: Volodya leads a file of artillerymen in plain cutlasses past a barracks corner, Vlang beside him, smoke rising over the town.",
+  "a21b_kornilov_battery": "Dusk on the Kornilov battery: sailors at the parapet heaving a lifeless figure toward the ditch, seen as a dark silhouette, while Volodya stands rooted, small and pale.",
+  "a22a_shelter_talk": "Inside the log shelter by candlelight: soldiers sit along the walls, a stout red-haired man laughs in the doorway, two sergeants smoke beside the young officer's cot.",
+  "a22b_night_outside": "Starry night on the bastion: Volodya sits on the shelter threshold beside a broad soldier pulling on a boot, flashes of shells crossing the sky, a dark figure standing on the powder magazine.",
+  "a23a_morning_trench": "Morning on the bastion: soldiers sit near the shelter door while one carves a small cross from a flattened bullet, a stout red-haired man listening, smoke drifting behind them.",
+  "a23b_mortars_firing": "Midday on the battery: a cheerful boy-officer in an unbuttoned greatcoat and red shirt stands on the firing step directing two small mortars as smoke rolls over the parapet.",
+  "a24a_telegraph_hill": "Noon on the telegraph hill: a naval officer with a spyglass and a mounted hussar look across the sunlit bay toward Sevastopol, white smoke puffs rising over the hills.",
+  "a24b_assault_seen": "The same hillside: the two men stare toward the far shore where dark columns creep forward through violet smoke, and a general's carriage with riders hurries along the road behind them.",
+  "a25a_the_run_to_the_company": "Dawn-grey bastion with a smoky traverse: a bareheaded lieutenant runs along it with a small sword raised, soldiers streaming behind him toward blue-coated figures far off.",
+  "a25b_stretcher_and_priest": "Beside a whitewashed barracks, a wounded officer lies on a stretcher with a calm face; a stout doctor with dark whiskers turns away, and a red-bearded priest holds out a cross.",
+  "a26a_french_are_coming": "Daylight on the mortar battery: a boyish officer runs through gunsmoke between two small mortars, a frightened junker at his heels, blue-coated soldiers crossing the open field beyond the parapet.",
+  "a26b_surrounded": "On the battery in thick smoke: a few figures in red fezzes and blue coats pour over the parapet while a lone junker swings a long iron lever and a lone small figure lies in a greatcoat.",
+  "a27a_steamer_crossing": "Night on a crowded steamer crossing the bay: soldiers, horses and wounded on deck, red fires burning on the shore behind, a weeping junker chewing bread while two soldiers watch him.",
+  "a27b_empty_bastions": "Night over the abandoned bastions: broken gun carriages, shattered logs and silent dark shapes lie in churned earth, lit red by distant explosions, with no living person in sight.",
+  "a27c_the_bridge": "A packed floating bridge across the dark bay at night: columns of soldiers, wagons and stretchers press toward the far shore, a general on horseback, fire glowing red behind them.",
+  "d01_dawn_pier": "Winter dawn over the Northern side of Sevastopol: a frosty landing stage with piled firewood and flour sacks, a steamer smoking, and a few soldiers and ferry boats under a pink sky.",
+  "d02_crossing_bay": "Morning on the bay of Sevastopol: an old boatman in a camel-hair coat and a fair-haired boy row a small skiff past large ships, with the town glowing pink in the distance.",
+  "d03_quay_square": "A busy stone quay and square in Sevastopol at morning, with grey-coated soldiers, black-coated sailors, women selling rolls, rusted cannonballs on the steps, and a soldier watering horses.",
+  "d04_hospital_soldier": "Inside the large hall of the Assembly Rooms turned hospital, an old thin soldier sits on a cot with a blanket over his missing leg, talking quietly with a visitor.",
+  "d05_hospital_wards": "A woman in a grey striped dress and black headscarf stands among the cots of the hospital hall beside a pale dying man on the floor and a one-armed old soldier changing his shirt.",
+  "d06_operating_room": "Seen from the doorway, a dim hospital room with two doctors in bloodied sleeves bent over a cot, and outside a visitor stepping into a cloudy street with a church and a funeral procession.",
+  "d07_street_tavern": "A lively town street with shop signs and an inn, where a fair-haired young naval officer in a green scarf talks loudly across a table with another officer.",
+  "d08_inn_corner": "At the corner table of a tavern two infantry officers sit over plates of cutlets and a bottle of wine; the younger one talks eagerly with his hands, the older one listens.",
+  "d09_ruined_street": "A wet uphill street of abandoned, shell-damaged houses with boarded doors and broken windows; four soldiers carry a stretcher past, and a sailor's wife in an old sheepskin walks by.",
+  "d10_mud_slope": "A wet clay hillside churned into mud, with earthworks, cannon on platforms, a broken gun half sunk in mud, and one soldier trudging with a rifle on the grey rainy slope.",
+  "d11_fourth_bastion": "On a muddy earthwork battery a naval officer sits on a cannon rolling a cigarette, while five sailors play cards under the parapet and a few others walk to a gun.",
+  "d12_gun_fires": "On a smoky battery platform a gun has just fired; sailors bend over a wounded comrade on a stretcher while a naval officer rolls a cigarette and another sailor puts a cap on the wounded man's head.",
+  "d13_homeward_sunset": "Evening over Sevastopol: sunset breaks through grey clouds, lighting the sea with ships and the white town; a military band plays on the boulevard as people stroll.",
+  "m01a_fortress_view": "A clear evening: on a hill a French camp with tents and columns looks across at the yellow earthworks of the Sevastopol bastions, where small black figures of sailors move by their guns.",
+  "m02a_boulevard_walk": "Spring evening on the Sevastopol boulevard: a regimental band by a pavilion, strolling officers and women, and a tall slightly stooped infantry officer in a lilac greatcoat walking up the hill alone.",
+  "m02b_letter_home": "A provincial country house parlour with a landowner's wife, pale and blue-eyed, reading a newspaper aloud with enthusiasm while her retired lancer husband listens beside a table of cards.",
+  "m02c_pale_friend": "Captain Mikhailov walks slowly up a lane, smiling, with one hand on the letter in his breast pocket; a warm pink glow of memory suggests a summerhouse and a card table behind him.",
+  "m02d_daydream": "Mikhailov in his worn boots walks down a narrow lane toward the sound of the boulevard band, imagining himself a general; crowds of strollers come into view ahead, and he seems small and shy.",
+  "m03a_boulevard_band": "An early evening on the Sevastopol boulevard: a military band plays by a pavilion while officers, women in headscarves and children stroll under flowering acacias.",
+  "m03b_vanity_reflection": "Staff-captain Mikhailov, alone in a worn greatcoat, hesitates on a sunny boulevard path while groups of strolling officers and ladies pass by in the distance.",
+  "m03c_circle_of_aristocrats": "Mikhailov approaches a small circle of well-dressed officers in white gloves on the boulevard; the adjutant Kalugin greets him with a cool smile while a prince looks away.",
+  "m03d_walk_with_girl": "Four officers walk arm in arm along a shady boulevard path past a girl in a red kerchief, while a young junker salutes stiffly in the background at dusk.",
+  "m04a_mikhailov_room": "Mikhailov stands in the doorway of his poor little room with an earth floor and paper-patched windows, looking at his packed bundle on the table in lamplight.",
+  "m04b_the_letter": "Mikhailov sits at his rough table writing a farewell letter by candlelight, his face in his hands, a small icon peeping from his open jacket.",
+  "m04c_farewell_porch": "On a small porch, a tearful servant kisses the hand of his officer in a long coat, while an old sailor's widow in a headscarf wipes her eyes with her sleeve.",
+  "m04d_march_to_bastion": "At dusk, a company of soldiers marches in file toward a bastion under a darkening sky, with Mikhailov walking at the head, his hand on his chest, and the first stars appearing.",
+  "m05a_kalugin_room": "In Kalugin's comfortable lodging, officers in unbuttoned coats sit at the window and a piano; a servant brings tea on a silver tray in evening light.",
+  "m05b_song_and_tea": "Prince Galtsin sings at the piano while a cavalry captain stands behind him and joins in; others hold glasses of tea by the window; a lamp is lit.",
+  "m05c_officer_at_door": "A shy infantry officer stands stiffly in the middle of a lamplit room while the adjutant Kalugin turns away to speak with his guest in a sofa corner.",
+  "m05d_window_watching_shells": "Two officers lie along an open window sill at night, watching glowing shell trails and flashes arc over distant bastions against a dark blue sky.",
+  "m05e_orderly_arrives": "An orderly officer and a Cossack ride up to the porch of a lodging at night; the officer jumps from his horse and hurries to the door, lantern glowing.",
+  "m06a_dark_street_porch": "A dark street at night with distant flashes in the sky; an old woman, a drunken servant and a small girl stand on a porch watching shells, a stretcher passing below.",
+  "m06b_porch_officers_carouse": "Three young officers come out laughing onto a lit porch of a small house at night to watch the distant firing; below them an old woman and a child look up.",
+  "m07a_wounded_on_street": "At night, Prince Galtsin stands in the dark street speaking with a tall soldier carrying two rifles; behind them wounded men on stretchers and on foot move slowly.",
+  "m07b_wounded_soldier_checked": "Prince Galtsin stops a tall wounded soldier in the dark road, noticing blood on his arm; a lieutenant gestures sternly beside them as stretchers pass.",
+  "m08a_hospital_hall": "A large dim hall seen from the doorway: rows of bandaged figures lying on the floor, a few candles, doctors and sisters moving between them, stretcher-bearers waiting at the entrance.",
+  "m09a_kalugin_riding": "Kalugin rides a horse at dusk up a rough path toward a bastion, a Cossack behind him, wounded men limping the other way and bright shell trails in the sky.",
+  "m09b_trench_fear": "Kalugin crouches in a narrow dark trench at night as a glowing shell arcs overhead; a sapper officer and a sailor stand calmly ahead in the lantern-like glow.",
+  "m09c_commander_bombproof": "In a snug blue-papered underground room with a sofa, table, wall clock and a lit icon-lamp, a general and officers talk while Kalugin drinks a glass of wine.",
+  "m09d_battery_inspection": "Kalugin and a young naval lieutenant look out through an embrasure of a night battery with cannon in dim light, while a bearded captain turns away wearily.",
+  "m10a_trench_march": "Night on the bastion approach, a weary column of soldiers with bayonets marches along a dusty road past a parapet while flashes light the sky; a staff-captain and an orderly officer walk at its head.",
+  "m10b_blindage": "Inside a lamplit bomb-proof shelter with a low timber ceiling, a young adjutant with a sabre stands in the doorway while another officer sits alone at a table eating supper.",
+  "m11a_wall": "Night in open ground outside the fortress, a battalion of soldiers lies flat in the grass behind a low stone wall while a short officer with a drawn sword paces in front of them.",
+  "m11b_assault": "A dark night battlefield with soldiers charging forward in silhouette with bayonets, flashes of light ahead, and a young junker in the middle of the crowd stumbling over a fallen figure.",
+  "m12a_kalugin_room": "Late night in a plain officer's room, a handsome adjutant lies in bed in a nightshirt telling his story while a prince in uniform sits by a candle with a novel in his hands.",
+  "m12b_shell": "In the dark, a marching battalion halts as a glowing shell with a trail of sparks falls toward it, and two officers drop to the ground in the dusty road.",
+  "m12c_dying": "A young officer lies on his side on a dark road at night with his sabre beside him, soldiers' legs passing by him in silhouette, and a red glow in the sky above.",
+  "m13a_stretcher": "A staff-captain with a bandaged head lies on his back on a trench path at night, looking up at the stars while a young drummer and soldiers with a stretcher bend over him.",
+  "m13b_turning_back": "On a dim trench road at night a bandaged staff-captain argues with a sullen young ensign beside the marching company, while a small drummer stands anxiously at his elbow.",
+  "m13c_going_back": "A bandaged officer crouches and creeps alone along the dark trench toward a pale shape on the ground, one hand holding his coat, the other at a small icon on his chest.",
+  "m14a_dawn": "Dawn over the sea and the valley, a pale mist rolling in from the dark water, a red sunrise behind the hills, and tiny dark figures scattered across the flowering ground below the bastion.",
+  "m15a_boulevard": "Evening on the Boulevard by a bandstand, officers, junkers and women strolling under blossoming white acacias while three officers walk arm in arm near the pavilion, talking and gesturing.",
+  "m15b_mikhailov_alone": "At the far end of the Boulevard a lonely staff-captain in worn boots with a bandaged head sits down by a monument and lights a cigarette while elegant adjutants walk away.",
+  "m15c_pests_tale": "A young junker boasts to a circle of listeners on the Boulevard at dusk, while far off two soldiers lift a body from the ground onto a stretcher in the fading light.",
+  "m16a_exchange": "Under the white flags on the valley floor a young Russian officer and a French soldier in a blue coat examine a cartridge pouch together, with a crowd of Russians and Frenchmen standing around them.",
+  "m16b_soldiers_talk": "Russian soldiers in a pink shirt and greatcoat laugh with French zouaves in baggy trousers on the grass while a cavalry officer chats with a French officer nearby under a white flag.",
+  "m16c_boy": "A ten-year-old boy in an oversized cap and bare ankles stands among blue wildflowers in the valley, holding a bouquet over his nose, staring at a group of laid-out figures on the ground.",
+  "m16d_reflection": "A quiet empty shore at sunset where a lone narrator figure sits thinking on a rock above the calm bay, with the distant fortress and a single white flag small on the horizon."
+ },
+ "focus": {
+  "a01a_dusty_road": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a01b_wounded_cart": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a01c_lieutenant_thinking": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a02a_melon_soldiers": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a03a_station_porch": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a03b_smoky_room": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a04a_young_officers_tea": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a04b_money_worries": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a05a_officer_from_p": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a05b_comfortable_life": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a06a_borscht_brothers": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a06b_porch_talk": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a06c_young_volodya": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a07a_brothers_silence": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a07b_counting_money": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a08a_cart_to_sevastopol": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a08b_the_apology": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a09a_northern_hut": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a09b_porter_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a09c_commissary": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a10a_to_the_bridge": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a10b_pontoon_bridge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a10c_the_adjutant_on_the_bridge": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a11a_dressing_station": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a11b_officers_ward": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a12a_street_at_night": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a12b_the_square": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a13a_commanders_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a13b_the_lodging": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a14a_sleepless": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a14b_the_prayer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a15a_to_the_fifth_bastion": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a15b_the_blindage": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a15c_after_the_audience": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a16a_company_blindage": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a16b_greeting_the_men": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a17a_card_game": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a17b_the_quarrel": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a18a_officers_room": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a18b_kraut_arrives": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a19a_horses_and_profit": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a20a_colonels_dinner": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a20b_the_lots": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a21a_setting_out": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a21b_kornilov_battery": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a22a_shelter_talk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a22b_night_outside": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a23a_morning_trench": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a23b_mortars_firing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a24a_telegraph_hill": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a24b_assault_seen": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a25a_the_run_to_the_company": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a25b_stretcher_and_priest": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a26a_french_are_coming": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a26b_surrounded": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "a27a_steamer_crossing": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "a27b_empty_bastions": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "a27c_the_bridge": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "d01_dawn_pier": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "d02_crossing_bay": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "d03_quay_square": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "d04_hospital_soldier": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "d05_hospital_wards": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "d06_operating_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "d07_street_tavern": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "d08_inn_corner": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "d09_ruined_street": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "d10_mud_slope": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "d11_fourth_bastion": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "d12_gun_fires": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "d13_homeward_sunset": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m01a_fortress_view": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m02a_boulevard_walk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m02b_letter_home": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m02c_pale_friend": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m02d_daydream": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m03a_boulevard_band": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m03b_vanity_reflection": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m03c_circle_of_aristocrats": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m03d_walk_with_girl": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m04a_mikhailov_room": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m04b_the_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m04c_farewell_porch": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m04d_march_to_bastion": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m05a_kalugin_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m05b_song_and_tea": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m05c_officer_at_door": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m05d_window_watching_shells": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m05e_orderly_arrives": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m06a_dark_street_porch": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m06b_porch_officers_carouse": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m07a_wounded_on_street": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m07b_wounded_soldier_checked": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m08a_hospital_hall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m09a_kalugin_riding": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m09b_trench_fear": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m09c_commander_bombproof": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m09d_battery_inspection": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m10a_trench_march": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m10b_blindage": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m11a_wall": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m11b_assault": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m12a_kalugin_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m12b_shell": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m12c_dying": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m13a_stretcher": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m13b_turning_back": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m13c_going_back": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m14a_dawn": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m15a_boulevard": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m15b_mikhailov_alone": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m15c_pests_tale": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m16a_exchange": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ],
+  "m16b_soldiers_talk": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.8,
+    0.65
+   ]
+  ],
+  "m16c_boy": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "m16d_reflection": [
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.7,
+    0.62
+   ],
+   [
+    0.28,
+    0.58
+   ]
+  ]
+ },
+ "fx": {
+  "a03b_smoky_room": "flicker",
+  "a04a_young_officers_tea": "flicker",
+  "a09a_northern_hut": "flicker",
+  "a09b_porter_talk": "flicker",
+  "a09c_commissary": "flicker",
+  "a11a_dressing_station": "flicker",
+  "a11b_officers_ward": "flicker",
+  "a13a_commanders_room": "flicker",
+  "a13b_the_lodging": "flicker",
+  "a14a_sleepless": "flicker",
+  "a14b_the_prayer": "flicker",
+  "a15b_the_blindage": "flicker",
+  "a16a_company_blindage": "flicker",
+  "a17a_card_game": "flicker",
+  "a17b_the_quarrel": "flicker",
+  "a18a_officers_room": "flicker",
+  "a20a_colonels_dinner": "flicker",
+  "a20b_the_lots": "flicker",
+  "a22a_shelter_talk": "flicker",
+  "a27a_steamer_crossing": "flicker",
+  "d04_hospital_soldier": "flicker",
+  "d05_hospital_wards": "flicker",
+  "d06_operating_room": "flicker",
+  "d08_inn_corner": "flicker",
+  "d13_homeward_sunset": "flicker",
+  "m02b_letter_home": "flicker",
+  "m04a_mikhailov_room": "flicker",
+  "m04b_the_letter": "flicker",
+  "m05a_kalugin_room": "flicker",
+  "m05b_song_and_tea": "flicker",
+  "m08a_hospital_hall": "flicker",
+  "m09a_kalugin_riding": "flicker",
+  "m10b_blindage": "flicker",
+  "m12a_kalugin_room": "flicker"
+ },
+ "glossary": [
+  [
+   "the siege of Sevastopol",
+   "In the Crimean War Britain, France, Turkey and Sardinia besieged the Russian naval base of Sevastopol from October 1854 until the Russians left the southern part of the city on 8 September 1855 (new style: 9 September). Tolstoy served there as an artillery officer and wrote the three sketches while the siege was still going on."
+  ],
+  [
+   "Admiral Kornilov",
+   "The commander of the naval defence, mortally wounded on the first day of the bombardment, 5 October 1854; his words «We shall die, lads, but we shall not give up Sevastopol» are quoted in the December sketch."
+  ],
+  [
+   "staff-captain",
+   "A junior officer rank in the Russian army, just below captain."
+  ],
+  [
+   "ensign",
+   "The lowest officer rank in the Russian army of the time."
+  ],
+  [
+   "junker",
+   "A young man of good family serving in the ranks as an officer cadet, not yet commissioned."
+  ],
+  [
+   "adjutant",
+   "An officer who carries the orders of a general and works at his headquarters; often a vain young man in these sketches."
+  ],
+  [
+   "orderly",
+   "A soldier assigned as a personal servant to an officer; he drives, cooks, and carries baggage."
+  ],
+  [
+   "Sister of Mercy",
+   "A nurse of the Orthodox sisterhood who tended the wounded at the Sevastopol dressing stations and hospitals."
+  ],
+  [
+   "the Fourth Bastion",
+   "One of the most exposed fortifications of the city, under constant enemy fire."
+  ],
+  [
+   "Malakhov Kurgan",
+   "The mound overlooking Sevastopol; the key position of the whole defence."
+  ],
+  [
+   "Sapun Hill",
+   "A ridge east of Sevastopol, on the besiegers' side of the bay, over which the sun rises."
+  ],
+  [
+   "the Count's Quay",
+   "The main landing stage of Sevastopol, a stone pier with steps on the south shore of the bay."
+  ],
+  [
+   "Duvanka",
+   "The last post station on the road before Sevastopol, a village of ruined Tatar houses."
+  ],
+  [
+   "rifle-pits",
+   "Shallow forward trenches dug in front of a bastion, where riflemen lay at night to watch the enemy."
+  ],
+  [
+   "sortie",
+   "A sudden attack made by the defenders out of their own lines."
+  ],
+  [
+   "gabions",
+   "Cylindrical wicker baskets filled with earth, used to build parapets and shelter guns."
+  ],
+  [
+   "traverse",
+   "A bank of earth built across a trench to stop shell splinters flying along it."
+  ],
+  [
+   "blindage",
+   "A shelter dug in the ground and roofed with heavy logs and earth, to protect men from shells."
+  ],
+  [
+   "mortar",
+   "A short, thick gun that lobs heavy shells high into the air over a wall."
+  ],
+  [
+   "sentry's cry",
+   "Sentries shouted \"Gun!\" for a cannonball and \"Markela!\" for a mortar shell, so men could take cover."
+  ],
+  [
+   "dressing station",
+   "The first place behind the lines where the wounded were bandaged and sorted."
+  ],
+  [
+   "flag of truce",
+   "A white flag raised on both sides so that the dead could be collected from the field during a pause in the fighting."
+  ],
+  [
+   "zouave",
+   "A French colonial infantryman in a showy oriental uniform, recruited in North Africa."
+  ],
+  [
+   "golden sword",
+   "A decoration for gallantry, a sword with a gilded hilt, much coveted by officers."
+  ],
+  [
+   "Cross of St. George",
+   "The most coveted Russian military decoration, worn on the neck or breast."
+  ],
+  [
+   "post station",
+   "A stage on the road where travellers had to get fresh horses from the stationmaster; shortages could keep them waiting for days."
+  ],
+  [
+   "travel allowance",
+   "Money paid to an officer for travel expenses when he was posted to a new place; officers often had to wait for it."
+  ],
+  [
+   "commissary agent",
+   "A civilian or semi-official contractor who supplied the army, and often made a good deal of money doing it."
+  ],
+  [
+   "bank",
+   "A card game in which one player deals as the bank and the others stake money against him; officers often played it for high sums."
+  ],
+  [
+   "Kazarsky monument",
+   "A monument on the Boulevard to a naval captain who fought a famous action against two Turkish ships in 1829."
+  ],
+  [
+   "Totleben",
+   "The brilliant military engineer who directed the fortification of Sevastopol and rose rapidly in rank."
+  ],
+  [
+   "Pelissier",
+   "The French commander-in-chief before Sevastopol, as Gorchakov was the Russian one."
+  ],
+  [
+   "cadet corps",
+   "A military boarding school where boys were trained to become army officers."
+  ],
+  [
+   "eight bells",
+   "The ship's bell that marks eight o'clock in the morning watch."
+  ],
+  [
+   "nankeen",
+   "A sturdy yellowish cotton cloth used for common work coats."
+  ],
+  [
+   "the Yazonovsky Redoubt",
+   "A forward earthwork before the Fourth Bastion, named after a naval officer, comparatively safe."
+  ]
+ ],
+ "thumb_art": "d13_homeward_sunset",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "THREE SKETCHES<br>OF THE SIEGE",
+ "cover_bg": [
+  "#10142c",
+  "#0e1020"
+ ],
+ "summary": "Three sketches of the siege of Sevastopol, written by Tolstoy on the spot: a winter morning in the hospitals and bastions, a May night in which vain officers go under fire, and the August days of two brothers who lose each other on the day the city falls. War without glory, and with a hero Tolstoy names at the end: truth.",
+ "site_description": "In 1855 the young artillery officer Leo Tolstoy sent from the besieged city of Sevastopol three sketches that made him famous. «Sevastopol in December» walks the reader from the Count's Quay through the hospital to the Fourth Bastion. «Sevastopol in May» follows the vain officers of the Boulevard and the shy staff-captain Mikhailov through a night attack, a wounded man's crawl back for a comrade, and the truce when the two armies talk across the white flags. «Sevastopol in August 1855» is the story of the Kozeltsov brothers, the young ensign Volodya and the veteran Mikhail, until the day the army leaves the city. Spoken in a full cast, in six episodes of about fifty minutes each. Content note: the siege is shown without glory, with wounded men, hospitals, and the deaths of soldiers and officers; nothing is shown graphically, but the subject is war.",
+ "tags": [
+  "Tolstoy",
+  "Leo Tolstoy",
+  "Sevastopol Sketches",
+  "Sevastopol in December",
+  "Sevastopol in May",
+  "Sevastopol in August",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "war stories",
+  "Crimean War",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Tolstoy #audiobook #classicliterature #russianliterature #crimeanwar #publicdomain",
+ "episodes": [
+  {
+   "title": "Sevastopol in December",
+   "from_part": "I",
+   "to_part": "II.2",
+   "thumb_art": "d11_fourth_bastion",
+   "blurb": "A winter morning in the besieged town: the ferry across the bay, the hospital, the tavern, the Fourth Bastion under fire. Then the first spring evening of the second sketch, on the Boulevard, with Staff-Captain Mikhailov.",
+   "title_ru": "Севастополь в декабре",
+   "blurb_ru": "Зимнее утро в осаждённом городе: ялик через бухту, госпиталь, трактир, четвёртый бастион под огнём. Затем первый весенний вечер второго рассказа, на бульваре, со штабс-капитаном Михайловым."
+  },
+  {
+   "title": "Vanity and Fear",
+   "from_part": "II.3",
+   "to_part": "II.9",
+   "thumb_art": "m05d_window_watching_shells",
+   "blurb": "In May the Boulevard is full of vain officers, and the night brings the attack. Mikhailov writes his last letter, the officers drink tea at the window, the wounded stream back and the adjutant Kalugin goes under fire.",
+   "title_ru": "Тщеславие и страх",
+   "blurb_ru": "В мае бульвар полон тщеславных офицеров, а ночью начинается штурм. Михайлов пишет последнее письмо, офицеры пьют чай у окна, с позиций несут раненых, и адъютант Калугин идёт под огонь."
+  },
+  {
+   "title": "The Sortie and the Truce",
+   "from_part": "II.10",
+   "to_part": "III.2",
+   "thumb_art": "m16b_soldiers_talk",
+   "blurb": "The night battle in the rifle-pits and the long walk of the wounded Mikhailov, the morning of the truce when French and Russian soldiers talk across the white flags. The August sketch opens on a hot dusty road.",
+   "title_ru": "Вылазка и перемирие",
+   "blurb_ru": "Ночной бой в ложементах и долгий путь раненого Михайлова; утро перемирия, когда французы и русские разговаривают под белыми флагами. Рассказ об августе начинается на жаркой пыльной дороге."
+  },
+  {
+   "title": "The Brothers",
+   "from_part": "III.3",
+   "to_part": "III.10",
+   "thumb_art": "a06b_porch_talk",
+   "blurb": "At a post station in August the two Kozeltsov brothers meet. The elder is going back to the war, the younger, Volodya, has asked to be sent into the siege, and together they drive to Sevastopol.",
+   "title_ru": "Братья",
+   "blurb_ru": "На почтовой станции в августе встречаются братья Козельцовы: старший возвращается на войну, младший, Володя, сам попросился в осаждённый город; и вместе они едут в Севастополь."
+  },
+  {
+   "title": "The Young Ensign",
+   "from_part": "III.11",
+   "to_part": "III.19",
+   "thumb_art": "a16a_company_blindage",
+   "blurb": "Volodya's first night in Sevastopol: the dressing station, the dark streets, a prayer, the bastion, the card game and the long argument among the artillery officers over horses and profits.",
+   "title_ru": "Юный прапорщик",
+   "blurb_ru": "Первая ночь Володи в Севастополе: перевязочный пункт, тёмные улицы, молитва, бастион, карточная игра и долгий спор батарейных офицеров о лошадях и доходах."
+  },
+  {
+   "title": "The Twenty-Seventh of August",
+   "from_part": "III.20",
+   "to_part": "III.27",
+   "thumb_art": "a25a_the_run_to_the_company",
+   "blurb": "The lots are drawn, Volodya goes up to the Kornilov battery, and on the morning of the assault the brothers are separated. The last chapter crosses the bridge of boats with the retreating army.",
+   "title_ru": "Двадцать седьмое августа",
+   "blurb_ru": "Бросают жребий, Володя идёт на батарею Корнилова, и утром, в день штурма, братья разлучаются. Последняя глава переходит с отступающей армией по мосту."
+  }
+ ],
+ "ru": {
+  "title": "Севастопольские рассказы",
+  "author": "Лев Толстой",
+  "names": {
+   "I": "Утро в Севастополе",
+   "II.1": "Безумие разумных",
+   "II.2": "Прогулка на бульвар",
+   "II.3": "Прогулка тщеславия",
+   "II.4": "Письмо на столе",
+   "II.5": "Чай перед штурмом",
+   "II.6": "Женщины на крыльце",
+   "II.7": "Раненые на дороге",
+   "II.8": "Зал раненых",
+   "II.9": "Калугин под огнём",
+   "II.10": "Из ложементов",
+   "II.11": "Штык барона",
+   "II.12": "Бомба",
+   "II.13": "Михайлов возвращается",
+   "II.14": "Заря над долиной",
+   "II.15": "Снова на бульваре",
+   "II.16": "Под белыми флагами",
+   "III.1": "Офицерская тележка",
+   "III.2": "Арбуз у дороги",
+   "III.3": "Почтовая станция",
+   "III.4": "Молодые офицеры",
+   "III.5": "Офицер из П.",
+   "III.6": "Братья",
+   "III.7": "Долг",
+   "III.8": "Мечты о подвиге",
+   "III.9": "Обозный офицер",
+   "III.10": "Мост через бухту",
+   "III.11": "Перевязочный пункт",
+   "III.12": "Одни в темных улицах",
+   "III.13": "Командир батареи",
+   "III.14": "Молитва Володи",
+   "III.15": "Новый полковник",
+   "III.16": "Девятая рота",
+   "III.17": "Карты в казарме",
+   "III.18": "Круг батарейных офицеров",
+   "III.19": "Разговор о лошадях и доходах",
+   "III.20": "Жребий",
+   "III.21": "На Малахов курган",
+   "III.22": "Ночь в блиндаже",
+   "III.23": "Утро двадцать седьмого",
+   "III.24": "С телеграфного холма",
+   "III.25": "Рана старшего брата",
+   "III.26": "Участь Володи",
+   "III.27": "Через мост"
+  },
+  "note": "Три рассказа 1855-1856 годов, написанные во время обороны Севастополя. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (три рассказа: «Севастополь в декабре месяце» по двенадцатитомному Собранию сочинений 1972-1976, «Севастополь в мае» и «Севастополь в августе 1855 года» по lib.ru), сверенный слово в слово с копиями lib.ru; русские переводы французских, польских и латинских фраз, сделанные издателями, и ряды точек между разделами опущены, собственные сноски Толстого оставлены в квадратных скобках; исправлены две опечатки. Рассказы обозначены так: I (декабрь), II.1-16 (май), III.1-27 (август); главы пронумерованы, как у автора (в «Декабре» их нет), названия глав сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем, иноязычные фразы даны по-английски.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "В 1855 году молодой артиллерийский офицер Лев Толстой прислал из осаждённого Севастополя три очерка, которые сделали его известным. «Севастополь в декабре месяце» ведёт читателя от Графской пристани через госпиталь на четвёртый бастион. «Севастополь в мае» следует за тщеславными офицерами бульвара и робким штабс-капитаном Михайловым через ночной бой, возвращение за раненым товарищем и перемирие, когда две армии разговаривают под белыми флагами. «Севастополь в августе 1855 года» рассказывает о братьях Козельцовых, юном прапорщике Володе и бывалом Михаиле, вплоть до дня, когда армия оставляет город. Читают по ролям, шесть серий примерно по пятьдесят минут. Примечание: осада показана без славы, с ранеными, госпиталями и гибелью солдат и офицеров; ничего не показано натуралистично, но тема произведения - война.",
+  "thumb_sub": "ТРИ РАССКАЗА<br>ОБ ОСАДЕ",
+  "hashtags": "#Толстой #аудиокнига #русскаяклассика #Севастополь #общественноедостояние",
+  "tags": [
+   "Толстой",
+   "Лев Толстой",
+   "Севастопольские рассказы",
+   "Севастополь в декабре месяце",
+   "Севастополь в мае",
+   "Севастополь в августе 1855 года",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "Крымская война",
+   "слушать книгу"
+  ]
+ }
+}

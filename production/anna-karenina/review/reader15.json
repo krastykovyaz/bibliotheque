@@ -1,0 +1,96 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "5.VIII",
+   "ru_par": 6,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "У него была способность понимать искусство и верно, со вкусом подражать искусству, и он подумал, что у него есть то самое",
+   "en": "probably, with a taste for imitating art, he supposed himself to have the real thing",
+   "note": "RU states he had the ability to understand art and imitate it accurately and tastefully; EN turns this into a hedged 'probably' and shifts the sense."
+  },
+  {
+   "chapter": "5.IX",
+   "ru_par": 0,
+   "en_par": 0,
+   "kind": "mistranslation",
+   "ru": "егермейстер без службы",
+   "en": "a retired army officer",
+   "note": "RU: Master of the Hunt (court rank) without service; EN renders as retired army officer."
+  },
+  {
+   "chapter": "5.XI",
+   "ru_par": 10,
+   "en_par": 11,
+   "kind": "omission",
+   "ru": "И опять лицо его просияло восторгом.",
+   "en": "",
+   "note": "Last sentence of the paragraph is missing in EN."
+  },
+  {
+   "chapter": "5.XII",
+   "ru_par": 9,
+   "en_par": 9,
+   "kind": "mistranslation",
+   "ru": "уверенности в совершенстве",
+   "en": "conviction of the perfectibility",
+   "note": "RU: conviction of the perfection of his picture; EN says perfectibility."
+  },
+  {
+   "chapter": "5.XIII",
+   "ru_par": 7,
+   "en_par": 6,
+   "kind": "mistranslation",
+   "ru": "придворный и богатый человек, еще граф",
+   "en": "a wealthy man of the highest society, and a count",
+   "note": "'придворный' (courtier) rendered as 'of the highest society'."
+  },
+  {
+   "chapter": "5.XIV",
+   "ru_par": 2,
+   "en_par": 2,
+   "kind": "softened",
+   "ru": "капусты с квасом или конфет",
+   "en": "some favorite dish, or sweets",
+   "note": "Specific homely dish (cabbage with kvass) generalized."
+  },
+  {
+   "chapter": "5.XV",
+   "ru_par": 19,
+   "en_par": 20,
+   "kind": "omission",
+   "ru": "И давай в четыре руки играть.",
+   "en": "",
+   "note": "Kitty's closing line about playing four-hand duets is missing."
+  },
+  {
+   "chapter": "5.XV",
+   "ru_par": 21,
+   "en_par": 22,
+   "kind": "mistranslation",
+   "ru": "Ни интереса к моему делу",
+   "en": "No interest in her work",
+   "note": "RU: my work (Levin's); EN says her work."
+  },
+  {
+   "chapter": "5.XVII",
+   "ru_par": 10,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "концы платка",
+   "en": "the ends of her apron",
+   "note": "Kerchief/shawl rendered as apron."
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "5.XVI",
+   "old": "расскаиваешься",
+   "new": "раскаиваешься",
+   "why": "doubled letter (раскаиваться)"
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "Read every group of all ten chapters (5.VIII-5.XVII) in full, both languages, comparing paragraph by paragraph. Machine alignment looked correct everywhere (the 2:1, 1:2, 2:3 groups are genuine Garnett repagination); one soft spot: 5.XVII R14 ends 'Левин пошел к брату' which Garnett puts at the start of E15 (sentence-level shift, left as is). Ran a script for Latin/Cyrillic mixing, digits, doubled words and odd characters in both texts: only one RU typo found; EN clean (mediæval/Mæcenas are intended). Smaller wording drifts (e.g. 'общего несчастия' -> 'common defect', 'ложного направления' -> 'misdirected reforms') were judged style and not listed; subtle omissions of single clauses in long paragraphs (5.XI R0, 5.XIV R1, 5.XV R0) could have been missed."
+}

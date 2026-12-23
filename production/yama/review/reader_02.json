@@ -1,0 +1,282 @@
+{
+ "splits": [
+  {
+   "chapter": "1.XI",
+   "sentence": 6,
+   "cut_before": "EGMONT—LAVRETZKI"
+  },
+  {
+   "chapter": "1.XI",
+   "sentence": 6,
+   "cut_before": "Dramatic Artist"
+  }
+ ],
+ "realign": [
+  {
+   "chapter": "1.X",
+   "ru_from": 17,
+   "ru_to": 18,
+   "spans": [
+    [
+     "38",
+     "39",
+     "40",
+     "41",
+     "42"
+    ],
+    []
+   ],
+   "why": "Sentences 41-42 continue Sobashnikov's speech (RU 17); Lichonin's reply in RU 18 is not translated"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_from": 5,
+   "ru_to": 7,
+   "spans": [
+    [
+     "6"
+    ],
+    [
+     "6b"
+    ],
+    [
+     "6c"
+    ]
+   ],
+   "why": "Calling-card: one English sentence holds name, surname and title; one line per Russian paragraph"
+  }
+ ],
+ "differences": [
+  {
+   "chapter": "1.IX",
+   "ru_index": 83,
+   "kind": "mistranslated",
+   "ru": "у Нинки был красный флаг",
+   "en": "Ninka had the flowers",
+   "note": "Euphemism for menstruation lost; \"flowers\" does not convey it"
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": 93,
+   "kind": "mistranslated",
+   "ru": "спросил с любопытством Рамзес",
+   "en": "asked Yarchenko with curiosity",
+   "note": "Speaker is Ramses, not Yarchenko"
+  },
+  {
+   "chapter": "1.IX",
+   "ru_index": 98,
+   "kind": "compressed",
+   "ru": "«Ро-о-гами забоду, ногами затопу!..»",
+   "en": "reciting an appropriate nursery rhyme",
+   "note": "The rhyme words (goat game) are not given"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 18,
+   "kind": "omitted",
+   "ru": "Ну какая тебе, Боря, опасность от шпика? — добродушно возразил Лихонин.",
+   "en": "(no English)",
+   "note": "Lichonin's retort to Sobashnikov is left out"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 36,
+   "kind": "mistranslated",
+   "ru": "синим отечным отливом",
+   "en": "a bluish cast as though the blood had run off",
+   "note": "Russian: bluish puffy/swollen look; English suggests pallor from blood loss"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 7,
+   "kind": "other",
+   "ru": "Евгений Полуэктович",
+   "en": "Eumenii Poluectovich",
+   "note": "Name rendered as Eumenii (Eugene) with odd spelling; name and title run into one line"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 34,
+   "kind": "added",
+   "ru": "строго спросила знавшая и любившая эту шутку",
+   "en": "severely asked fat Kate",
+   "note": "Russian names no speaker; Guerney supplies Kate and 'fat'"
+  },
+  {
+   "chapter": "2.I",
+   "ru_index": 6,
+   "kind": "mistranslated",
+   "ru": "увеличилось чуть ли не втрое",
+   "en": "increased well-nigh fourfold",
+   "note": "'Втрое' is threefold"
+  }
+ ],
+ "ru_fixes": [
+  {
+   "chapter": "1.IX",
+   "ru_index": 100,
+   "old": "не пришло ь голову",
+   "new": "не пришло в голову"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 3,
+   "old": "муж чины",
+   "new": "мужчины"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 22,
+   "old": "особенность!:",
+   "new": "особенность:"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 22,
+   "old": "на язык но приводило",
+   "new": "на язык, но приводило"
+  },
+  {
+   "chapter": "1.X",
+   "ru_index": 22,
+   "old": "публичного дома Но еще",
+   "new": "публичного дома. Но еще"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 4,
+   "old": "сверх. громадной",
+   "new": "сверху громадной"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 29,
+   "old": "ему Не бросилось",
+   "new": "ему не бросилось"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 66,
+   "old": "историк», какую",
+   "new": "историю, какую"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 71,
+   "old": "гак же",
+   "new": "так же"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 71,
+   "old": "в -вечер",
+   "new": "в вечер"
+  },
+  {
+   "chapter": "1.XI",
+   "ru_index": 81,
+   "old": "со стороны Ярченки",
+   "new": "со стороны Ярченко"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 30,
+   "old": "и заговорит дрожащим",
+   "new": "и заговорил дрожащим"
+  },
+  {
+   "chapter": "1.XII",
+   "ru_index": 71,
+   "old": "да собою дверь",
+   "new": "за собою дверь"
+  }
+ ],
+ "en_fixes": [
+  {
+   "chapter": "1.IX",
+   "sentence": 117,
+   "old": "Platanov",
+   "new": "Platonov"
+  },
+  {
+   "chapter": "1.IX",
+   "sentence": 125,
+   "old": "Sobashkinov",
+   "new": "Sobashnikov"
+  },
+  {
+   "chapter": "1.IX",
+   "sentence": 223,
+   "old": "shot oat",
+   "new": "shot out"
+  },
+  {
+   "chapter": "1.X",
+   "sentence": 97,
+   "old": "with, a bluish",
+   "new": "with a bluish"
+  },
+  {
+   "chapter": "1.X",
+   "sentence": 135,
+   "old": "neligently",
+   "new": "negligently"
+  },
+  {
+   "chapter": "1.XI",
+   "sentence": 7,
+   "old": "Epimhakov",
+   "new": "Epimakhov"
+  },
+  {
+   "chapter": "1.XI",
+   "sentence": 53,
+   "old": "Yarchenka",
+   "new": "Yarchenko"
+  },
+  {
+   "chapter": "1.XI",
+   "sentence": 100,
+   "old": "Petrovski",
+   "new": "Petrovsky"
+  },
+  {
+   "chapter": "1.XI",
+   "sentence": 121,
+   "old": "Nhira",
+   "new": "Niura"
+  },
+  {
+   "chapter": "1.XI",
+   "sentence": 135,
+   "old": "souteners",
+   "new": "souteneurs"
+  },
+  {
+   "chapter": "1.XI",
+   "sentence": 151,
+   "old": "and—, in general",
+   "new": "and, in general"
+  },
+  {
+   "chapter": "1.XI",
+   "sentence": 236,
+   "old": "without conception",
+   "new": "without exception"
+  },
+  {
+   "chapter": "2.I",
+   "sentence": 36,
+   "old": "four of five",
+   "new": "four or five"
+  },
+  {
+   "chapter": "2.I",
+   "sentence": 51,
+   "old": "Federov",
+   "new": "Fedorov"
+  }
+ ],
+ "summary": "Alignment is very good: of about 340 Russian paragraphs only two blocks needed repair (1.X paragraphs 17-18, where Lichonin's untranslated retort shifted two sentences, and the 1.XI calling-card lines 5-7 sharing one sentence). Guerney is faithful and complete in this chunk, even in the long monologues of Platonov, with very few omissions; the real faults are a handful of misreadings (the euphemism 'red flag', the speaker Ramses vs Yarchenko, 'fourfold' for 'втрое'), the odd rendering of names, and many small typos on both sides, listed above."
+}

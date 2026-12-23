@@ -1,0 +1,1427 @@
+{
+  "slug": "mumu",
+  "prefix": "Mumu",
+  "lang": "en",
+  "title": "Mumu",
+  "author": "Ivan Turgenev",
+  "author_ru": "Иван Тургенев",
+  "year": 1854,
+  "title_original": "Муму",
+  "publication_note": "written in 1852; first published in 1854 in the magazine Sovremennik (The Contemporary), No. 3",
+  "source_note": "Russian text from ilibrary.ru (https://ilibrary.ru/text/1250/), checked against the Russian Wikisource copy. The division into parts and the part titles were made for this edition, and so were the pictures.",
+  "translated_from": "the Russian original",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+    "X"
+  ],
+  "names": {
+    "I": "The Yard-Keeper",
+    "II": "Tatyana",
+    "III": "The Butler's Trouble",
+    "IV": "The Trick",
+    "V": "Mumu",
+    "VI": "The Mistress",
+    "VII": "Lost and Found",
+    "VIII": "The Promise",
+    "IX": "On the River",
+    "X": "The Road Home"
+  },
+  "art": {
+    "I": "01_house",
+    "II": "06_mistress",
+    "III": "10_butler",
+    "IV": "14_council",
+    "V": "18_farewell",
+    "VI": "23_roses",
+    "VII": "28_cab",
+    "VIII": "33_lights",
+    "IX": "37_walk",
+    "X": "43_road"
+  },
+  "art_alt": {
+    "01_house": "A grey house with white columns and a crooked balcony in a quiet Moscow street, an old lady at an upper window and the yard-keeper with his broom at the gate",
+    "02_plough": "Gerasim ploughing his field in the village with a small horse, the dark earth turning behind him",
+    "03_yard": "Gerasim sweeping the courtyard clean, the water barrel and a neat pile of logs beside him",
+    "49_chores": "Gerasim chopping firewood so strongly that the logs fly apart, while the old water-cart horse watches",
+    "04_geese": "Gerasim feeding the geese in the yard, as grave and steady as an old gander himself",
+    "05_room": "Gerasim's little room over the kitchen: the huge oak bed, the stout chest, the small table and the three-legged stool",
+    "06_mistress": "The old lady in her armchair, taking a pinch of snuff and talking to her head butler Gavrila",
+    "07_laundry": "Tatyana, the quiet laundress, ironing the fine linen in the wash-house",
+    "08_gingerbread": "Gerasim, smiling, holds out a gingerbread cockerel with gold on its wings to the startled Tatyana in the yard",
+    "09_table": "At the servants' dinner table Gerasim rises, stern, beside Tatyana, and the scolding wardrobe keeper ducks her head in surprise",
+    "10_butler": "Gavrila sitting by his window among the iron-bound chests, rubbing his chin and wondering what to do",
+    "11_kapiton": "Kapiton the shoemaker leaning jauntily against the doorpost in his patched coat and boots full of holes",
+    "12_plea": "Kapiton waving his hands and pleading with Gavrila, while he imagines the huge yard-keeper's fist",
+    "13_threshold": "Tatyana standing quietly at the door with lowered eyes while Gavrila speaks to her",
+    "14_council": "The servants gathered round a table in the morning, heads together, thinking hard about what to do",
+    "15_gate": "Gerasim waits by the post at the gate, poking the ground with his shovel, while the household peeps out from every window",
+    "16_pushed": "Gerasim turns away with a sad wave of his hand, leaving Tatyana beside the astonished Kapiton",
+    "17_alone": "Gerasim sitting alone on his great bed, cheek on his hand, rocking to a silent song by the evening window",
+    "18_farewell": "Gerasim gives Tatyana a red kerchief as she sits in the cart that will take her to a far village",
+    "19_rescue": "By the river in the evening Gerasim stoops and lifts a shivering little white puppy out of the mud",
+    "20_milk": "On Gerasim's bed the puppy laps milk from a little cup while Gerasim, bending close, laughs with joy",
+    "21_grown": "Mumu, now a handsome little spaniel, trots proudly beside Gerasim and the water-cart horse on the way to the river",
+    "22_watch": "At night Mumu keeps watch by the brooms and shovels, ears pricked, while the old yellow dog Volchok dozes in his kennel",
+    "23_roses": "Mumu lies under a rose bush in the middle flower bed, happily gnawing a bone, as the old lady looks out of the window",
+    "50_window": "The lady at the drawing-room window asks whose dog that is, and her companions crowd round her in a flutter",
+    "51_chase": "The footman Stepan tries to catch Mumu, who slips between his fingers and runs to Gerasim with her tail in the air",
+    "24_parlour": "Little Mumu stands on the shining parquet of the drawing room, shy and frightened, while the lady calls her",
+    "25_shy": "Mumu draws back and shows her little teeth, and the lady quickly pulls her hand away while the companions throw up their hands",
+    "26_sofa": "The lady sits cross and gloomy on her sofa in the candlelight, a handkerchief to her forehead",
+    "27_order": "The next morning the lady tells Gavrila that the dog must be gone that very day, and he bows his head",
+    "28_cab": "Stepan drives away in a cab with Mumu held in his arms, and she looks back over his shoulder",
+    "29_search": "Gerasim searches the Moscow streets at dusk, showing passers-by with his hand how small his dog is",
+    "30_return": "In the moonlit hayloft Mumu has come back, a piece of broken cord on her neck, and Gerasim gathers her joyfully in his arms",
+    "31_hidden": "Gerasim hides Mumu in his little room, feeding her bread, with the hole in the door stuffed up with his old coat",
+    "32_barking": "In the night yard Mumu barks loudly at the fence, and Gerasim hurries to call her away",
+    "48_drops": "The household doctor in soft-soled boots brings the fainting lady her drops on a little silver tray while the maids fuss",
+    "33_lights": "Lights spring up in all the windows of the house, and Gerasim runs to his room with Mumu safe under his arm",
+    "34_stairs": "The butler holds on his cap and leads footmen, cooks and small boys up the narrow stair to Gerasim's door",
+    "35_doorway": "Gerasim stands in his doorway in his red shirt, a giant above the little people who have tumbled down the stairs",
+    "36_promise": "Gerasim strikes his own breast to promise, while Mumu stands beside him wagging her tail and Gavrila looks up doubtfully",
+    "37_walk": "Gerasim in his holiday coat walks slowly out of the gate, leading Mumu on a string",
+    "38_soup": "In the eating house Gerasim sets a plate of soup on the floor for Mumu and watches her tenderly",
+    "39_boat": "A little boat goes up the river away from the city, and we see Gerasim's broad back as he rows",
+    "40_stillboat": "Far from the city, among quiet meadows, the boat rests on the evening river; Gerasim sits with his back to us and his head bowed",
+    "41_water": "Wide rings spread slowly over the water towards the bank, and Gerasim sits alone in the boat with his back to us",
+    "42_supper": "At supper Stepan rubs the back of his neck and tells the others that Gerasim has been and gone",
+    "43_road": "Gerasim strides along the highway with a bundle on his shoulder and a long stick, going home",
+    "44_nightfields": "A warm summer night: stars over the ripening rye, and Gerasim walks on along the pale straight road towards home",
+    "45_mowing": "At home in the village Gerasim mows the hay with great sweeping strokes while the other peasants look on in wonder",
+    "46_news": "Back in Moscow the lady dabs her eyes and scolds Gavrila, who shakes his head, while old Uncle Tail looks in",
+    "47_hut": "Gerasim sits quietly on the bench by his own little hut in the village as the sun goes down over the fields"
+  },
+  "figures": [
+    {
+      "part": "I",
+      "after": 1,
+      "art": "02_plough",
+      "caption": "In the village Gerasim worked for four.",
+      "caption_ru": "В деревне Герасим работал за четверых."
+    },
+    {
+      "part": "I",
+      "after": 2,
+      "art": "04_geese",
+      "caption": "Gerasim looks after the geese.",
+      "caption_ru": "Герасим ходит за гусями."
+    },
+    {
+      "part": "I",
+      "after": 3,
+      "art": "05_room",
+      "caption": "His own little room, with a giant's bed.",
+      "caption_ru": "Своя каморка с богатырской кроватью."
+    },
+    {
+      "part": "II",
+      "after": 10,
+      "art": "08_gingerbread",
+      "caption": "A gingerbread cockerel for Tatyana.",
+      "caption_ru": "Пряничный петушок для Татьяны."
+    },
+    {
+      "part": "II",
+      "after": 11,
+      "art": "09_table",
+      "caption": "No one may tease her now.",
+      "caption_ru": "Теперь никто не смеет её обижать."
+    },
+    {
+      "part": "III",
+      "after": 2,
+      "art": "11_kapiton",
+      "caption": "“Here I am. What might you be wanting?”",
+      "caption_ru": "«Вот, мол, я. Чего вам потребно?»"
+    },
+    {
+      "part": "III",
+      "after": 27,
+      "art": "12_plea",
+      "caption": "“Why, he'll kill me!”",
+      "caption_ru": "«Ведь он меня убьет!»"
+    },
+    {
+      "part": "III",
+      "after": 41,
+      "art": "13_threshold",
+      "caption": "“What are your orders?”",
+      "caption_ru": "«Что прикажете?»"
+    },
+    {
+      "part": "IV",
+      "after": 2,
+      "art": "15_gate",
+      "caption": "Gerasim at the gate. Everyone is watching.",
+      "caption_ru": "Герасим у ворот. Все на него смотрят."
+    },
+    {
+      "part": "IV",
+      "after": 3,
+      "art": "17_alone",
+      "caption": "Alone with his silent song.",
+      "caption_ru": "Один со своей беззвучной песней."
+    },
+    {
+      "part": "V",
+      "after": 1,
+      "art": "19_rescue",
+      "caption": "A puppy in the mud by the bank.",
+      "caption_ru": "Щенок в тине у самого берега."
+    },
+    {
+      "part": "V",
+      "after": 2,
+      "art": "20_milk",
+      "caption": "The first cup of milk.",
+      "caption_ru": "Первая чашечка молока."
+    },
+    {
+      "part": "V",
+      "after": 3,
+      "art": "22_watch",
+      "caption": "Mumu keeps watch.",
+      "caption_ru": "Муму сторожит."
+    },
+    {
+      "part": "VI",
+      "after": 2,
+      "art": "50_window",
+      "caption": "“What dog is that?”",
+      "caption_ru": "«Что это за собака?»"
+    },
+    {
+      "part": "VI",
+      "after": 11,
+      "art": "24_parlour",
+      "caption": "“Mumu, Mumu, come here to me.”",
+      "caption_ru": "«Муму, Муму, подойди же ко мне»."
+    },
+    {
+      "part": "VI",
+      "after": 18,
+      "art": "25_shy",
+      "caption": "Mumu is frightened.",
+      "caption_ru": "Муму испугалась."
+    },
+    {
+      "part": "VI",
+      "after": 24,
+      "art": "26_sofa",
+      "caption": "The mistress is out of humour.",
+      "caption_ru": "Барыня не в духе."
+    },
+    {
+      "part": "VI",
+      "after": 30,
+      "art": "27_order",
+      "caption": "A hard order.",
+      "caption_ru": "Жестокий приказ."
+    },
+    {
+      "part": "VII",
+      "after": 1,
+      "art": "29_search",
+      "caption": "Gerasim looks everywhere.",
+      "caption_ru": "Герасим ищет повсюду."
+    },
+    {
+      "part": "VII",
+      "after": 3,
+      "art": "30_return",
+      "caption": "Mumu has come back!",
+      "caption_ru": "Муму вернулась!"
+    },
+    {
+      "part": "VII",
+      "after": 4,
+      "art": "32_barking",
+      "caption": "A bark in the night.",
+      "caption_ru": "Лай среди ночи."
+    },
+    {
+      "part": "VIII",
+      "after": 4,
+      "art": "34_stairs",
+      "caption": "Up the stairs they go.",
+      "caption_ru": "Все лезут по лестнице."
+    },
+    {
+      "part": "VIII",
+      "after": 21,
+      "art": "35_doorway",
+      "caption": "He seemed a giant beside them.",
+      "caption_ru": "Он казался перед ними великаном."
+    },
+    {
+      "part": "VIII",
+      "after": 28,
+      "art": "36_promise",
+      "caption": "Gerasim gives his promise.",
+      "caption_ru": "Герасим даёт обещание."
+    },
+    {
+      "part": "IX",
+      "after": 1,
+      "art": "38_soup",
+      "caption": "The last dinner together.",
+      "caption_ru": "Последний обед вдвоём."
+    },
+    {
+      "part": "IX",
+      "after": 3,
+      "art": "39_boat",
+      "caption": "Up the river, away from the city.",
+      "caption_ru": "Вверх по реке, прочь от города."
+    },
+    {
+      "part": "IX",
+      "after": 4,
+      "art": "41_water",
+      "caption": "Circles on the water.",
+      "caption_ru": "Круги на воде."
+    },
+    {
+      "part": "IX",
+      "after": 11,
+      "art": "42_supper",
+      "caption": "“Gerasim's been here.”",
+      "caption_ru": "«Герасим был здесь»."
+    },
+    {
+      "part": "X",
+      "after": 1,
+      "art": "44_nightfields",
+      "caption": "The road home, straight as an arrow.",
+      "caption_ru": "Дорога домой, прямая как стрела."
+    },
+    {
+      "part": "X",
+      "after": 2,
+      "art": "45_mowing",
+      "caption": "Mowing in the good old way.",
+      "caption_ru": "Косить по-старинному."
+    },
+    {
+      "part": "X",
+      "after": 4,
+      "art": "47_hut",
+      "caption": "In his own little hut.",
+      "caption_ru": "В своей одинокой избе."
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "art": "01_house"
+    },
+    {
+      "id": 3,
+      "art": "02_plough"
+    },
+    {
+      "id": 4,
+      "art": "03_yard"
+    },
+    {
+      "id": 5,
+      "art": "49_chores"
+    },
+    {
+      "id": 6,
+      "art": "04_geese"
+    },
+    {
+      "id": 7,
+      "art": "05_room"
+    },
+    {
+      "id": 9,
+      "art": "06_mistress"
+    },
+    {
+      "id": 25,
+      "art": "10_butler"
+    },
+    {
+      "id": 26,
+      "art": "07_laundry"
+    },
+    {
+      "id": 27,
+      "art": "08_gingerbread"
+    },
+    {
+      "id": 28,
+      "art": "09_table"
+    },
+    {
+      "id": 31,
+      "art": "10_butler"
+    },
+    {
+      "id": 37,
+      "art": "11_kapiton"
+    },
+    {
+      "id": 64,
+      "art": "11_kapiton"
+    },
+    {
+      "id": 74,
+      "art": "10_butler"
+    },
+    {
+      "id": 84,
+      "art": "12_plea"
+    },
+    {
+      "id": 90,
+      "art": "11_kapiton"
+    },
+    {
+      "id": 106,
+      "art": "10_butler"
+    },
+    {
+      "id": 122,
+      "art": "13_threshold"
+    },
+    {
+      "id": 138,
+      "art": "07_laundry"
+    },
+    {
+      "id": 140,
+      "art": "14_council"
+    },
+    {
+      "id": 141,
+      "art": "15_gate"
+    },
+    {
+      "id": 142,
+      "art": "16_pushed"
+    },
+    {
+      "id": 143,
+      "art": "17_alone"
+    },
+    {
+      "id": 144,
+      "art": "18_farewell"
+    },
+    {
+      "id": 145,
+      "art": "19_rescue"
+    },
+    {
+      "id": 146,
+      "art": "20_milk"
+    },
+    {
+      "id": 147,
+      "art": "21_grown"
+    },
+    {
+      "id": 148,
+      "art": "22_watch"
+    },
+    {
+      "id": 150,
+      "art": "23_roses"
+    },
+    {
+      "id": 151,
+      "art": "50_window"
+    },
+    {
+      "id": 171,
+      "art": "51_chase"
+    },
+    {
+      "id": 172,
+      "art": "24_parlour"
+    },
+    {
+      "id": 186,
+      "art": "25_shy"
+    },
+    {
+      "id": 202,
+      "art": "26_sofa"
+    },
+    {
+      "id": 210,
+      "art": "27_order"
+    },
+    {
+      "id": 216,
+      "art": "28_cab"
+    },
+    {
+      "id": 217,
+      "art": "29_search"
+    },
+    {
+      "id": 220,
+      "art": "30_return"
+    },
+    {
+      "id": 221,
+      "art": "31_hidden"
+    },
+    {
+      "id": 223,
+      "art": "03_yard"
+    },
+    {
+      "id": 224,
+      "art": "32_barking"
+    },
+    {
+      "id": 225,
+      "art": "48_drops"
+    },
+    {
+      "id": 236,
+      "art": "33_lights"
+    },
+    {
+      "id": 243,
+      "art": "34_stairs"
+    },
+    {
+      "id": 274,
+      "art": "35_doorway"
+    },
+    {
+      "id": 283,
+      "art": "36_promise"
+    },
+    {
+      "id": 305,
+      "art": "37_walk"
+    },
+    {
+      "id": 306,
+      "art": "38_soup"
+    },
+    {
+      "id": 307,
+      "art": "39_boat"
+    },
+    {
+      "id": 308,
+      "art": "40_stillboat"
+    },
+    {
+      "id": 309,
+      "art": "41_water"
+    },
+    {
+      "id": 315,
+      "art": "42_supper"
+    },
+    {
+      "id": 327,
+      "art": "43_road"
+    },
+    {
+      "id": 328,
+      "art": "44_nightfields"
+    },
+    {
+      "id": 329,
+      "art": "45_mowing"
+    },
+    {
+      "id": 330,
+      "art": "46_news"
+    },
+    {
+      "id": 335,
+      "art": "47_hut"
+    }
+  ],
+  "focus": {
+    "01_house": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.2,
+        0.7
+      ],
+      [
+        0.82,
+        0.72
+      ]
+    ],
+    "02_plough": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.72,
+        0.62
+      ],
+      [
+        0.5,
+        0.25
+      ]
+    ],
+    "03_yard": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.8,
+        0.7
+      ],
+      [
+        0.2,
+        0.35
+      ]
+    ],
+    "49_chores": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.8,
+        0.6
+      ],
+      [
+        0.2,
+        0.75
+      ]
+    ],
+    "04_geese": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.72,
+        0.75
+      ],
+      [
+        0.2,
+        0.8
+      ]
+    ],
+    "05_room": [
+      [
+        0.35,
+        0.6
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.15,
+        0.3
+      ]
+    ],
+    "06_mistress": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.72,
+        0.45
+      ],
+      [
+        0.5,
+        0.75
+      ]
+    ],
+    "07_laundry": [
+      [
+        0.45,
+        0.5
+      ],
+      [
+        0.75,
+        0.65
+      ],
+      [
+        0.2,
+        0.35
+      ]
+    ],
+    "08_gingerbread": [
+      [
+        0.52,
+        0.55
+      ],
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.75,
+        0.55
+      ]
+    ],
+    "09_table": [
+      [
+        0.45,
+        0.4
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.2,
+        0.6
+      ]
+    ],
+    "10_butler": [
+      [
+        0.45,
+        0.45
+      ],
+      [
+        0.8,
+        0.65
+      ],
+      [
+        0.2,
+        0.35
+      ]
+    ],
+    "11_kapiton": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.75,
+        0.5
+      ],
+      [
+        0.4,
+        0.85
+      ]
+    ],
+    "12_plea": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.75,
+        0.3
+      ],
+      [
+        0.65,
+        0.75
+      ]
+    ],
+    "13_threshold": [
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.7,
+        0.5
+      ],
+      [
+        0.5,
+        0.75
+      ]
+    ],
+    "14_council": [
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.2,
+        0.55
+      ],
+      [
+        0.8,
+        0.55
+      ]
+    ],
+    "15_gate": [
+      [
+        0.65,
+        0.6
+      ],
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.9,
+        0.35
+      ]
+    ],
+    "16_pushed": [
+      [
+        0.28,
+        0.5
+      ],
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.88,
+        0.5
+      ]
+    ],
+    "17_alone": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.18,
+        0.3
+      ],
+      [
+        0.75,
+        0.6
+      ]
+    ],
+    "18_farewell": [
+      [
+        0.45,
+        0.45
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.15,
+        0.55
+      ]
+    ],
+    "19_rescue": [
+      [
+        0.45,
+        0.65
+      ],
+      [
+        0.6,
+        0.7
+      ],
+      [
+        0.8,
+        0.3
+      ]
+    ],
+    "20_milk": [
+      [
+        0.55,
+        0.65
+      ],
+      [
+        0.3,
+        0.4
+      ],
+      [
+        0.8,
+        0.3
+      ]
+    ],
+    "21_grown": [
+      [
+        0.1,
+        0.7
+      ],
+      [
+        0.4,
+        0.75
+      ],
+      [
+        0.75,
+        0.55
+      ]
+    ],
+    "22_watch": [
+      [
+        0.35,
+        0.7
+      ],
+      [
+        0.75,
+        0.65
+      ],
+      [
+        0.55,
+        0.2
+      ]
+    ],
+    "23_roses": [
+      [
+        0.76,
+        0.5
+      ],
+      [
+        0.45,
+        0.7
+      ],
+      [
+        0.2,
+        0.55
+      ]
+    ],
+    "50_window": [
+      [
+        0.4,
+        0.5
+      ],
+      [
+        0.7,
+        0.5
+      ],
+      [
+        0.12,
+        0.35
+      ]
+    ],
+    "51_chase": [
+      [
+        0.55,
+        0.65
+      ],
+      [
+        0.25,
+        0.45
+      ],
+      [
+        0.85,
+        0.5
+      ]
+    ],
+    "24_parlour": [
+      [
+        0.5,
+        0.7
+      ],
+      [
+        0.2,
+        0.5
+      ],
+      [
+        0.82,
+        0.5
+      ]
+    ],
+    "25_shy": [
+      [
+        0.45,
+        0.65
+      ],
+      [
+        0.25,
+        0.4
+      ],
+      [
+        0.8,
+        0.45
+      ]
+    ],
+    "26_sofa": [
+      [
+        0.45,
+        0.5
+      ],
+      [
+        0.8,
+        0.55
+      ],
+      [
+        0.15,
+        0.35
+      ]
+    ],
+    "27_order": [
+      [
+        0.35,
+        0.45
+      ],
+      [
+        0.72,
+        0.45
+      ],
+      [
+        0.5,
+        0.75
+      ]
+    ],
+    "28_cab": [
+      [
+        0.45,
+        0.4
+      ],
+      [
+        0.75,
+        0.6
+      ],
+      [
+        0.15,
+        0.4
+      ]
+    ],
+    "29_search": [
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.2,
+        0.45
+      ],
+      [
+        0.8,
+        0.45
+      ]
+    ],
+    "30_return": [
+      [
+        0.52,
+        0.45
+      ],
+      [
+        0.2,
+        0.25
+      ],
+      [
+        0.8,
+        0.7
+      ]
+    ],
+    "31_hidden": [
+      [
+        0.4,
+        0.65
+      ],
+      [
+        0.78,
+        0.45
+      ],
+      [
+        0.2,
+        0.3
+      ]
+    ],
+    "32_barking": [
+      [
+        0.55,
+        0.7
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.8,
+        0.25
+      ]
+    ],
+    "48_drops": [
+      [
+        0.4,
+        0.5
+      ],
+      [
+        0.75,
+        0.5
+      ],
+      [
+        0.15,
+        0.5
+      ]
+    ],
+    "33_lights": [
+      [
+        0.65,
+        0.55
+      ],
+      [
+        0.3,
+        0.35
+      ],
+      [
+        0.85,
+        0.4
+      ]
+    ],
+    "34_stairs": [
+      [
+        0.65,
+        0.4
+      ],
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.2,
+        0.75
+      ]
+    ],
+    "35_doorway": [
+      [
+        0.55,
+        0.3
+      ],
+      [
+        0.3,
+        0.75
+      ],
+      [
+        0.8,
+        0.75
+      ]
+    ],
+    "36_promise": [
+      [
+        0.4,
+        0.35
+      ],
+      [
+        0.55,
+        0.75
+      ],
+      [
+        0.78,
+        0.55
+      ]
+    ],
+    "37_walk": [
+      [
+        0.45,
+        0.5
+      ],
+      [
+        0.65,
+        0.75
+      ],
+      [
+        0.2,
+        0.35
+      ]
+    ],
+    "38_soup": [
+      [
+        0.55,
+        0.7
+      ],
+      [
+        0.35,
+        0.4
+      ],
+      [
+        0.8,
+        0.3
+      ]
+    ],
+    "39_boat": [
+      [
+        0.45,
+        0.65
+      ],
+      [
+        0.15,
+        0.4
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "40_stillboat": [
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.2,
+        0.35
+      ],
+      [
+        0.8,
+        0.4
+      ]
+    ],
+    "41_water": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.5
+      ],
+      [
+        0.5,
+        0.2
+      ]
+    ],
+    "42_supper": [
+      [
+        0.4,
+        0.45
+      ],
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.15,
+        0.55
+      ]
+    ],
+    "43_road": [
+      [
+        0.45,
+        0.5
+      ],
+      [
+        0.75,
+        0.55
+      ],
+      [
+        0.2,
+        0.25
+      ]
+    ],
+    "44_nightfields": [
+      [
+        0.5,
+        0.6
+      ],
+      [
+        0.5,
+        0.2
+      ],
+      [
+        0.2,
+        0.7
+      ]
+    ],
+    "45_mowing": [
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.78,
+        0.55
+      ],
+      [
+        0.15,
+        0.35
+      ]
+    ],
+    "46_news": [
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.65,
+        0.45
+      ],
+      [
+        0.88,
+        0.5
+      ]
+    ],
+    "47_hut": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.75,
+        0.35
+      ],
+      [
+        0.15,
+        0.75
+      ]
+    ]
+  },
+  "fx": {
+    "33_lights": "flicker"
+  },
+  "shot_seconds": 20,
+  "episodes": [
+    {
+      "title": "Gerasim and the Puppy",
+      "title_ru": "Герасим и щенок",
+      "from_part": "I",
+      "to_part": "V",
+      "thumb_art": "19_rescue",
+      "blurb": "Gerasim, a deaf and dumb giant from the country, is made yard-keeper in a Moscow house. He loses the girl he loves, and then, by the river, he finds a puppy.",
+      "blurb_ru": "Глухонемого богатыря Герасима привезли из деревни и сделали дворником в московском доме. Он теряет ту, кого полюбил, а потом находит у реки щенка."
+    },
+    {
+      "title": "Mumu and the Mistress",
+      "title_ru": "Муму и барыня",
+      "from_part": "VI",
+      "to_part": "X",
+      "thumb_art": "23_roses",
+      "blurb": "The mistress sees Mumu from her window, and from that day there is no peace. The second half of the story; its ending is sad.",
+      "blurb_ru": "Барыня замечает Муму из окна, и с этого дня покоя больше нет. Вторая половина рассказа; конец у него грустный."
+    }
+  ],
+  "glossary": [
+    [
+      "Mumu",
+      "the dog's name, taken from the only kind of sound Gerasim could make."
+    ],
+    [
+      "serfs, house serfs",
+      "peasants who belonged to their owner and could not leave; house serfs worked as servants in the owner's house."
+    ],
+    [
+      "mistress, the lady",
+      "the woman who owns the house and its serfs (in Russian, barynya)."
+    ],
+    [
+      "yard-keeper",
+      "a man who sweeps the yard, carries water and wood and keeps watch (dvornik)."
+    ],
+    [
+      "Andreich, Garaska",
+      "Andreich is a polite second name, “son of Andrei”; Garaska is a rough short form of Gerasim."
+    ],
+    [
+      "butler",
+      "the head servant, who gives the others their orders."
+    ],
+    [
+      "wood goblin",
+      "in Russian, leshy: a spirit of the forest in folk tales."
+    ],
+    [
+      "Minin and Pozharsky",
+      "two heroes of 1612; their giant statues stand in Moscow."
+    ],
+    [
+      "Kolomna pot",
+      "a plain clay pot made in the town of Kolomna."
+    ],
+    [
+      "St Peter's Day",
+      "a summer feast, when haymaking began."
+    ],
+    [
+      "samovar",
+      "a metal urn that heats water for tea."
+    ],
+    [
+      "rouble, copeck",
+      "Russian money; there are a hundred copecks in a rouble."
+    ],
+    [
+      "Crimean Ford",
+      "a crossing of the Moscow River."
+    ],
+    [
+      "Okhotny Ryad",
+      "a busy market in the middle of Moscow."
+    ],
+    [
+      "cherry-laurel drops",
+      "an old medicine for calming the nerves."
+    ],
+    [
+      "washing bats",
+      "flat wooden paddles for beating wet laundry."
+    ],
+    [
+      "yearly due",
+      "obrok: money a serf paid his owner to be allowed to work elsewhere."
+    ]
+  ],
+  "thumb_art": "21_grown",
+  "thumb_position": "8% 50%",
+  "thumb_sub": "A CLASSIC STORY<br>FULL-CAST AUDIOBOOK",
+  "cover_bg": [
+    "#2c3a72",
+    "#a8cc74"
+  ],
+  "kids": true,
+  "summary": "Gerasim, a deaf and dumb yard-keeper of enormous strength, rescues a puppy from the river and calls her Mumu. Turgenev's famous story, which Russian children read at school: about love, loneliness and the cruelty of having power over other people. Its ending is sad, so it is good to listen together and talk about it.",
+  "site_description": "In a Moscow house ruled by a capricious old lady lives Gerasim, a yard-keeper who is deaf and dumb and as strong as a giant. He is a serf, and nothing he loves is safe: first Tatyana, the quiet laundress, is married to someone else, and then there is Mumu, the little spaniel he saved from the mud by the river. Ivan Turgenev's story of 1854, complete, newly translated and with many illustrations. Schoolchildren read it; the ending is sad, so it is a story to read or hear together and talk about afterwards.",
+  "tags": [
+    "Turgenev",
+    "Ivan Turgenev",
+    "Mumu",
+    "Mumu audiobook",
+    "dog story",
+    "school reading",
+    "children's audiobook",
+    "audiobook",
+    "full cast audiobook",
+    "Russian literature",
+    "classic stories for children",
+    "public domain",
+    "English audiobook"
+  ],
+  "hashtags": "#Turgenev #Mumu #audiobook #classics #publicdomain",
+  "ru": {
+    "title": "Муму",
+    "author": "Иван Тургенев",
+    "names": {
+      "I": "Дворник Герасим",
+      "II": "Татьяна",
+      "III": "Хлопоты дворецкого",
+      "IV": "Хитрость",
+      "V": "Муму",
+      "VI": "Барыня",
+      "VII": "Пропажа",
+      "VIII": "Обещание",
+      "IX": "На реке",
+      "X": "Дорога домой"
+    },
+    "note": "Рассказ, который читают в школе. Конец у него грустный. Издание для чтения вслух, с иллюстрациями.",
+    "source_note": "Текст с ilibrary.ru (https://ilibrary.ru/text/1250/), сверен с ru.wikisource.org. Деление на части, их названия и иллюстрации сделаны для этого издания.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Текст рассказа находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Глухонемой дворник Герасим, человек богатырской силы, спасает из реки щенка и называет его Муму. Знаменитый рассказ Ивана Тургенева (1854), который читают в школе: о привязанности, одиночестве и о жестокости власти над людьми. Конец у рассказа грустный, поэтому его хорошо читать и слушать вместе и потом обсудить.",
+    "thumb_sub": "ШКОЛЬНОЕ ЧТЕНИЕ<br>АУДИОКНИГА",
+    "hashtags": "#Муму #Тургенев #аудиокнига #школьнаяпрограмма #длядетей",
+    "tags": [
+      "Тургенев",
+      "Иван Тургенев",
+      "Муму",
+      "Муму слушать",
+      "Муму Тургенев аудиокнига",
+      "аудиокнига для детей",
+      "школьная программа 5 класс",
+      "внеклассное чтение",
+      "рассказ о собаке",
+      "русская классика"
+    ]
+  }
+}

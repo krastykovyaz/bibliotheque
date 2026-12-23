@@ -1,0 +1,125 @@
+{
+ "alignment_fixes": [],
+ "differences": [
+  {
+   "chapter": "6.III",
+   "ru_par": 1,
+   "en_par": 1,
+   "kind": "mistranslation",
+   "ru": "усыпанную ржаными колосьями и зернами",
+   "en": "marked with rusty wheels and sprinkled with grains of corn",
+   "note": "The road is strewn with ears of rye and grains; 'rusty wheels' has no basis in the Russian."
+  },
+  {
+   "chapter": "6.VI",
+   "ru_par": 13,
+   "en_par": 13,
+   "kind": "mistranslation",
+   "ru": "Левину досадно было и на Степана Аркадьича",
+   "en": "Levin was amazed both at Stepan Arkadyevitch",
+   "note": "'досадно' is vexed/annoyed, not amazed (the English then says 'amazed ... and at the teachers', losing the irritation)."
+  },
+  {
+   "chapter": "6.VI",
+   "ru_par": 22,
+   "en_par": 22,
+   "kind": "mistranslation",
+   "ru": "двух свояков",
+   "en": "two sons-in-law",
+   "note": "'свояки' are husbands of sisters (brothers-in-law); Garnett's later R23/E24 correctly says brothers-in-law."
+  },
+  {
+   "chapter": "6.VII",
+   "ru_par": 14,
+   "en_par": 14,
+   "kind": "addition",
+   "ru": "между Долли, Кити и Весловским",
+   "en": "between Stepan Arkadyevitch, Dolly, Kitty, and Veslovsky",
+   "note": "Stepan Arkadyevitch added to the group in the English."
+  },
+  {
+   "chapter": "6.VIII",
+   "ru_par": 9,
+   "en_par": 10,
+   "kind": "mistranslation",
+   "ru": "Пусти в холостое стадо ... с вопросом о валушках",
+   "en": "Put it with the herd of oxen",
+   "note": "'холостое стадо' (the barren/non-milking herd) and 'валушки' (wethers) are rendered as oxen; the herdsman's question about the wethers is turned into 'some question'."
+  },
+  {
+   "chapter": "6.VIII",
+   "ru_par": 31,
+   "en_par": 30,
+   "kind": "mistranslation",
+   "ru": "В бумажнике было триста семьдесят рублей",
+   "en": "In the pocketbook there were thirty-seven pounds",
+   "note": "Roubles converted into pounds (370 roubles -> 37 pounds), a loose conversion."
+  },
+  {
+   "chapter": "6.IX",
+   "ru_par": 4,
+   "en_par": 4,
+   "kind": "mistranslation",
+   "ru": "рассмотрел видную с дороги мочежину",
+   "en": "detected reeds visible from the road",
+   "note": "'мочежина' is a wet, boggy spot, not reeds."
+  },
+  {
+   "chapter": "6.IX",
+   "ru_par": 21,
+   "en_par": 20,
+   "kind": "mistranslation",
+   "ru": "к надежному, знакомому Левину кочкарнику",
+   "en": "to a hopeful place that Levin knew well",
+   "note": "'кочкарник' (tussock/hummock ground) rendered vaguely; the same word is rendered 'breeding places' in E23 and in 6.X."
+  },
+  {
+   "chapter": "6.IX",
+   "ru_par": 25,
+   "en_par": 24,
+   "kind": "mistranslation",
+   "ru": "хрупкий звук оторвавшегося с кореньями угла кочки",
+   "en": "the brittle sound of the twigs on which he had trodden",
+   "note": "It is the corner of a hummock torn off with its roots, not twigs."
+  },
+  {
+   "chapter": "6.X",
+   "ru_par": 3,
+   "en_par": 3,
+   "kind": "mistranslation",
+   "ru": "там кочки, дупеля бывают",
+   "en": "there are breeding places there, and grouse",
+   "note": "'кочки' = hummocks/tussocks, not 'breeding places'."
+  },
+  {
+   "chapter": "6.X",
+   "ru_par": 16,
+   "en_par": 17,
+   "kind": "mistranslation",
+   "ru": "Чмоканье по земле и карканье в вышине",
+   "en": "Their whirring wings close to the earth, and their harsh cries high in the air",
+   "note": "The sound is the smacking/squelching cry of snipe on the ground (cf. 'чмоканье' elsewhere), not whirring wings."
+  },
+  {
+   "chapter": "6.X",
+   "ru_par": 33,
+   "en_par": 33,
+   "kind": "mistranslation",
+   "ru": "Палец его прижимал гашетку",
+   "en": "His finger pressed the cock",
+   "note": "'гашетка' is the trigger, not the cock."
+  },
+  {
+   "chapter": "6.XI",
+   "ru_par": 18,
+   "en_par": 19,
+   "kind": "mistranslation",
+   "ru": "Мальтус получает больше дорожного мастера",
+   "en": "Malthus getting more than a station-master",
+   "note": "'дорожный мастер' is a railway track/road foreman, not a station-master."
+  }
+ ],
+ "ru_fixes": [],
+ "en_fixes": [],
+ "coverage": "Read every alignment group of chapters 6.III-6.XI (about 330 RU paragraphs) in full, RU against EN, via show.py --group 17. All machine alignment groups looked correct (the 2:1 and 1:2 groups in 6.V, 6.VI, 6.VII, 6.VIII, 6.X, 6.XI were checked against the text), so no alignment fixes. Differences are limited to substantive mistranslations/additions; Garnett's free style and unit conversions of distance were not listed, nor were small trims. I also ran a script for mixed Latin/Cyrillic words, stray digits, doubled words and odd punctuation in the Russian and doubled words in the English; the only hits were legitimate (что что-то, так так и делай, had had), so no ru_fixes or en_fixes. Subtle omissions inside long paragraphs may have been missed because comparison was by reading, not by tool."
+}

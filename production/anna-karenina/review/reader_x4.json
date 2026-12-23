@@ -1,0 +1,37 @@
+{
+ "alignment_fixes": [],
+ "differences": [],
+ "ru_fixes": [
+  {
+   "chapter": "4.XIV",
+   "old": "не найденной в Европе",
+   "new": "не найденное в Европе",
+   "why": "'найти что-нибудь не найденной' is ungrammatical (feminine genitive after accusative object); lib.ru has 'найденное'. Likely a scan/ending error."
+  }
+ ],
+ "en_fixes": [],
+ "coverage": "215 entries in part 4 (chapters 4.I-4.XXIII). About 48 entries show a Wikisource-side word that is no longer in source_clean.json, because earlier passes already corrected it (мыщц, встретилисъ, mademoisellee, немножно, на нею, секретаря, славу/слава and similar); these were (a) but need no new fix. Remaining: roughly 4 (a) counting the one new fix and already-fixed ones aside, about 70 (b) lib.ru OCR/typos (Latin letters inside Russian words such as pазговаривая, split words like ра дость, чевовек, ндти, фыгуру, счастие for участие, песков for Песцов, мены, 'красивую красивую'), and about 135 (c) edition variants (чрез/через, чтоб/чтобы, Степан Аркадьевич/Аркадьич, order of words, extra or dropped да/же/что, -ою/-ой endings, French accents dropped). Not changed: 'биноколь' (4.II; 10 other 'бинокль' in Wikisource, lib.ru has 'бинокль', but could be Tolstoy's own variant), 'определенно' (4.II), 'тысячи тысяч раз' (4.XXII), 'трип' (4.VII, real fabric name, lib 'репс' is the variant). Could not decide with certainty only on the 'биноколь' spelling.",
+ "variants": {
+  "kinds_count": {
+   "a": 4,
+   "b": 70,
+   "c": 141
+  },
+  "examples": [
+   "чрез снег / через снег",
+   "чтоб / чтобы",
+   "Степан Аркадьевич / Аркадьич",
+   "каких / какие жена никогда не видала",
+   "изволите / извольте видеть",
+   "славу богу / слава богу",
+   "пустыни / пустыня",
+   "дарьи александровны / долли (волнение Долли)"
+  ],
+  "passages": [
+   "4.XVII: sentence 'Он был подавлен.' present in Wikisource, missing in lib.ru",
+   "4.XVII: lib.ru 'Вронский тоже поднялся' vs Wikisource 'Вронский встал' (wording only)",
+   "4.V: lib.ru adds 'алексея александровича' after 'наклонение головы' and 'да' before 'именно' (minor additions in lib.ru)",
+   "4.XV: lib.ru lacks 'шаги' in 'послышались шаги, шорох платья' (lib 'послышался шорох платья')"
+  ]
+ }
+}

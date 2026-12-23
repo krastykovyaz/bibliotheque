@@ -1,0 +1,8 @@
+# A Hero of Our Time (Lermontov, 1840/41): progress notes (resume here)
+Slug a-hero-of-our-time, prefix A_Hero_of_Our_Time. Source: lib.ru geroi.txt (koi8-r, paragraphs by indent) compared word for word with az.lib.ru text_0410 and ru.wikisource 1969 (СО) - see compare_source.py; all three agree except the fixes below.
+Parts: Foreword, I Bela (+ "§ Часть первая"), II Maxim Maximych, III Taman (+ Journal heading + Preface), IV Princess Mary (+ "§ Часть вторая"), V The Fatalist.
+Done: raw/, clean_source.py -> source_clean.json; tr/A1..A4.txt (EN, by 4 translators; SPEC in tr/SPEC.md); build_inputs.py (+cuts.py) -> translation_en.json, scenes.json, scene_briefs.json, voice scripts EN/RU, voices_gemini*.json, glossary_raw.json; art make_art_a..d.py -> art/*.svg (120).
+To do: make_art.py (aggregator + covers), render.py -> art/png, make_book_json.py, build_all.sh, run_pipe.py, PDFs EN/RU + booklets, video_assets(+ru), episode thumbs, series card/square, checks.
+Source fixes (the only ones): "на находит" -> "не находит" (Foreword); "их границ" -> "из границ" (Mary); "второй у ушел" -> "второй и ушел" (Maxim Maximych); "было/парт забыл" -> "было забыл" (junk token removed); a stray closing quote after «надежды...» removed (Mary).
+Typography only: hyphen dialogue dashes -> em dash, straight quotes -> « », " ." -> ".", ". . ." -> "...", footnote marks/footnote lines of the lib.ru edition (author's notes and editors' translations) dropped, rows of dots between journal entries dropped, verse lines joined, date lines made "§" headings, "Конец"/"Конец первой части." end marks dropped.
+Hand-set voices in voices_gemini*.json are never overwritten.

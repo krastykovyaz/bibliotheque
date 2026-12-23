@@ -1,0 +1,1903 @@
+{
+ "slug": "notes-from-underground",
+ "prefix": "Notes_from_Underground",
+ "lang": "en",
+ "title": "Notes from Underground",
+ "author": "Fyodor Dostoevsky",
+ "author_ru": "Фёдор Достоевский",
+ "year": 1864,
+ "title_original": "Записки из подполья",
+ "publication_note": "published in 1864 in the journal «Эпоха» (nos. 1-2 and 4); Part One, «Underground», is the confession of a retired petty official; Part Two, «Apropos of the Wet Snow», tells the episode from his youth",
+ "source_note": "Russian text from ru.wikisource.org («Записки из подполья», Collected Works), compared word for word with az.lib.ru (Collected Works in ten volumes, Moscow, 1957): the two agree except for the scanning slips of az.lib.ru (Latin letters inside Russian words, a few stray commas), so no correction to the text was needed. The editors’ French translations in the footnotes were left out; the author’s own note on the title, the epigraph from Nekrasov and the chapter numbers are kept as published (Part One, chapters 1-11; Part Two, chapters 1-10). The chapter titles were made for this edition. The English translation was made for this edition, paragraph for paragraph.",
+ "translated_from": "the Russian original",
+ "parts": [
+  "I.1",
+  "I.2",
+  "I.3",
+  "I.4",
+  "I.5",
+  "I.6",
+  "I.7",
+  "I.8",
+  "I.9",
+  "I.10",
+  "I.11",
+  "II.1",
+  "II.2",
+  "II.3",
+  "II.4",
+  "II.5",
+  "II.6",
+  "II.7",
+  "II.8",
+  "II.9",
+  "II.10"
+ ],
+ "names": {
+  "I.1": "A Sick, Spiteful Man",
+  "I.2": "Not Even an Insect",
+  "I.3": "The Mouse and the Wall",
+  "I.4": "The Pleasure of Toothache",
+  "I.5": "The Fruit of Consciousness",
+  "I.6": "Laziness",
+  "I.7": "Advantages",
+  "I.8": "Caprice and Free Will",
+  "I.9": "The Ant-Hill",
+  "I.10": "The Crystal Palace",
+  "I.11": "Long Live the Underground",
+  "II.1": "The Officer",
+  "II.2": "Dreams",
+  "II.3": "The Farewell Dinner Is Arranged",
+  "II.4": "The Hôtel de Paris",
+  "II.5": "The Chase",
+  "II.6": "Liza",
+  "II.7": "The Sermon",
+  "II.8": "Apollon",
+  "II.9": "Liza Comes",
+  "II.10": "The Crumpled Note"
+ },
+ "art": {
+  "I.1": "01_garret_fog",
+  "I.2": "04_insect_shadow",
+  "I.3": "06_man_and_wall",
+  "I.4": "10_toothache",
+  "I.5": "11_armchair_dust",
+  "I.6": "13_toast_to_picture",
+  "I.7": "14_golden_age_dream",
+  "I.8": "19_piano_key",
+  "I.9": "23_road_builder",
+  "I.10": "26_crystal_palace",
+  "I.11": "28_forty_years_cellar",
+  "II.1": "31_snow_street_lamp",
+  "II.2": "40_dream_hero",
+  "II.3": "42_simonov_room",
+  "II.4": "47_empty_private_room",
+  "II.5": "52_night_cab",
+  "II.6": "54_dark_room_eyes",
+  "II.7": "57_preaching_lamp",
+  "II.8": "62_letter_to_simonov",
+  "II.9": "67_liza_in_the_doorway",
+  "II.10": "71_behind_the_screen"
+ },
+ "figures": [
+  {
+   "part": "I.3",
+   "after": 1,
+   "art": "07_mouse_hole",
+   "caption": "The mouse",
+   "caption_ru": "Мышь"
+  },
+  {
+   "part": "I.3",
+   "after": 2,
+   "art": "09_twice_two",
+   "caption": "Twice two is four",
+   "caption_ru": "Дважды два четыре"
+  },
+  {
+   "part": "I.9",
+   "after": 1,
+   "art": "24_anthill",
+   "caption": "The ant-hill",
+   "caption_ru": "Муравейник"
+  },
+  {
+   "part": "I.10",
+   "after": 3,
+   "art": "27_fig_in_pocket",
+   "caption": "The crystal palace and the hen-house",
+   "caption_ru": "Хрустальный дворец и курятник"
+  },
+  {
+   "part": "II.1",
+   "after": 13,
+   "art": "35_tavern_billiards",
+   "caption": "The officer in the tavern",
+   "caption_ru": "Офицер в трактире"
+  },
+  {
+   "part": "II.1",
+   "after": 22,
+   "art": "39_officer_steps_aside",
+   "caption": "On the Nevsky Prospect",
+   "caption_ru": "На Невском"
+  },
+  {
+   "part": "II.4",
+   "after": 13,
+   "art": "49_dinner_table",
+   "caption": "The farewell dinner",
+   "caption_ru": "Прощальный обед"
+  },
+  {
+   "part": "II.4",
+   "after": 76,
+   "art": "51_pacing_the_wall",
+   "caption": "Along the wall",
+   "caption_ru": "Вдоль стены"
+  },
+  {
+   "part": "II.6",
+   "after": 48,
+   "art": "56_coffin_cellar",
+   "caption": "The coffin from the Haymarket cellar",
+   "caption_ru": "Гроб из подвала на Сенной"
+  },
+  {
+   "part": "II.7",
+   "after": 1,
+   "art": "59_grave_in_mud",
+   "caption": "The grave in the mud",
+   "caption_ru": "Могила в грязи"
+  },
+  {
+   "part": "II.8",
+   "after": 19,
+   "art": "65_apollon_portrait",
+   "caption": "Apollon",
+   "caption_ru": "Аполлон"
+  },
+  {
+   "part": "II.9",
+   "after": 33,
+   "art": "70_embrace",
+   "caption": "Liza",
+   "caption_ru": "Лиза"
+  },
+  {
+   "part": "II.10",
+   "after": 12,
+   "art": "73_snowy_yard_run",
+   "caption": "After her",
+   "caption_ru": "Вслед за ней"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_garret_fog"
+  },
+  {
+   "id": 5,
+   "art": "02_petitioner"
+  },
+  {
+   "id": 7,
+   "art": "03_empty_chairs"
+  },
+  {
+   "id": 12,
+   "art": "04_insect_shadow"
+  },
+  {
+   "id": 14,
+   "art": "05_shame_bed"
+  },
+  {
+   "id": 16,
+   "art": "06_man_and_wall"
+  },
+  {
+   "id": 17,
+   "art": "07_mouse_hole"
+  },
+  {
+   "id": 18,
+   "art": "08_gentlemen_jeer"
+  },
+  {
+   "id": 24,
+   "art": "09_twice_two"
+  },
+  {
+   "id": 29,
+   "art": "10_toothache"
+  },
+  {
+   "id": 33,
+   "art": "11_armchair_dust"
+  },
+  {
+   "id": 34,
+   "art": "12_cobweb_laziness"
+  },
+  {
+   "id": 36,
+   "art": "13_toast_to_picture"
+  },
+  {
+   "id": 40,
+   "art": "14_golden_age_dream"
+  },
+  {
+   "id": 41,
+   "art": "15_lecturer_tables"
+  },
+  {
+   "id": 42,
+   "art": "16_cleopatra_pins"
+  },
+  {
+   "id": 44,
+   "art": "17_conquerors"
+  },
+  {
+   "id": 46,
+   "art": "18_gentleman_kicks_tables"
+  },
+  {
+   "id": 48,
+   "art": "19_piano_key"
+  },
+  {
+   "id": 55,
+   "art": "20_caprice_gingerbread"
+  },
+  {
+   "id": 57,
+   "art": "21_colossus_motley"
+  },
+  {
+   "id": 58,
+   "art": "22_free_will_signpost"
+  },
+  {
+   "id": 61,
+   "art": "23_road_builder"
+  },
+  {
+   "id": 63,
+   "art": "24_anthill"
+  },
+  {
+   "id": 64,
+   "art": "25_laughing_on_ruins"
+  },
+  {
+   "id": 65,
+   "art": "26_crystal_palace"
+  },
+  {
+   "id": 68,
+   "art": "27_fig_in_pocket"
+  },
+  {
+   "id": 70,
+   "art": "28_forty_years_cellar"
+  },
+  {
+   "id": 78,
+   "art": "29_writing_desk"
+  },
+  {
+   "id": 82,
+   "art": "30_yellow_snow_window"
+  },
+  {
+   "id": 90,
+   "art": "31_snow_street_lamp"
+  },
+  {
+   "id": 95,
+   "art": "32_office_colleagues"
+  },
+  {
+   "id": 97,
+   "art": "32_office_colleagues"
+  },
+  {
+   "id": 100,
+   "art": "33_broad_romantic"
+  },
+  {
+   "id": 101,
+   "art": "33_broad_romantic"
+  },
+  {
+   "id": 103,
+   "art": "34_night_reading"
+  },
+  {
+   "id": 106,
+   "art": "35_tavern_billiards"
+  },
+  {
+   "id": 112,
+   "art": "36_unsent_letter"
+  },
+  {
+   "id": 114,
+   "art": "36_unsent_letter"
+  },
+  {
+   "id": 115,
+   "art": "37_nevsky_prospect"
+  },
+  {
+   "id": 117,
+   "art": "37_nevsky_prospect"
+  },
+  {
+   "id": 118,
+   "art": "38_borrowing_antonych"
+  },
+  {
+   "id": 119,
+   "art": "39_officer_steps_aside"
+  },
+  {
+   "id": 120,
+   "art": "05_shame_bed"
+  },
+  {
+   "id": 122,
+   "art": "40_dream_hero"
+  },
+  {
+   "id": 124,
+   "art": "38_borrowing_antonych"
+  },
+  {
+   "id": 125,
+   "art": "41_simonov_stairs"
+  },
+  {
+   "id": 127,
+   "art": "42_simonov_room"
+  },
+  {
+   "id": 129,
+   "art": "43_school_zverkov"
+  },
+  {
+   "id": 130,
+   "art": "44_ferfichkin_trudolyubov"
+  },
+  {
+   "id": 148,
+   "art": "42_simonov_room"
+  },
+  {
+   "id": 185,
+   "art": "31_snow_street_lamp"
+  },
+  {
+   "id": 190,
+   "art": "31_snow_street_lamp"
+  },
+  {
+   "id": 193,
+   "art": "45_mirror_dressing"
+  },
+  {
+   "id": 194,
+   "art": "45_mirror_dressing"
+  },
+  {
+   "id": 196,
+   "art": "47_empty_private_room"
+  },
+  {
+   "id": 198,
+   "art": "48_zverkov_enters"
+  },
+  {
+   "id": 219,
+   "art": "49_dinner_table"
+  },
+  {
+   "id": 253,
+   "art": "49_dinner_table"
+  },
+  {
+   "id": 269,
+   "art": "49_dinner_table"
+  },
+  {
+   "id": 294,
+   "art": "50_zverkov_toast"
+  },
+  {
+   "id": 316,
+   "art": "51_pacing_the_wall"
+  },
+  {
+   "id": 328,
+   "art": "51_pacing_the_wall"
+  },
+  {
+   "id": 357,
+   "art": "52_night_cab"
+  },
+  {
+   "id": 369,
+   "art": "52_night_cab"
+  },
+  {
+   "id": 382,
+   "art": "52_night_cab"
+  },
+  {
+   "id": 390,
+   "art": "53_brothel_hall_mirror"
+  },
+  {
+   "id": 395,
+   "art": "54_dark_room_eyes"
+  },
+  {
+   "id": 400,
+   "art": "55_liza_in_the_dark"
+  },
+  {
+   "id": 448,
+   "art": "56_coffin_cellar"
+  },
+  {
+   "id": 483,
+   "art": "55_liza_in_the_dark"
+  },
+  {
+   "id": 491,
+   "art": "55_liza_in_the_dark"
+  },
+  {
+   "id": 514,
+   "art": "55_liza_in_the_dark"
+  },
+  {
+   "id": 520,
+   "art": "54_dark_room_eyes"
+  },
+  {
+   "id": 533,
+   "art": "57_preaching_lamp"
+  },
+  {
+   "id": 535,
+   "art": "58_hospital_ward"
+  },
+  {
+   "id": 536,
+   "art": "58_hospital_ward"
+  },
+  {
+   "id": 540,
+   "art": "59_grave_in_mud"
+  },
+  {
+   "id": 545,
+   "art": "60_liza_sobbing"
+  },
+  {
+   "id": 553,
+   "art": "61_liza_letter"
+  },
+  {
+   "id": 556,
+   "art": "01_garret_fog"
+  },
+  {
+   "id": 560,
+   "art": "62_letter_to_simonov"
+  },
+  {
+   "id": 563,
+   "art": "63_waiting_for_liza"
+  },
+  {
+   "id": 568,
+   "art": "63_waiting_for_liza"
+  },
+  {
+   "id": 572,
+   "art": "64_daydream_redeemer"
+  },
+  {
+   "id": 576,
+   "art": "65_apollon_portrait"
+  },
+  {
+   "id": 578,
+   "art": "66_wages_standoff"
+  },
+  {
+   "id": 582,
+   "art": "66_wages_standoff"
+  },
+  {
+   "id": 610,
+   "art": "67_liza_in_the_doorway"
+  },
+  {
+   "id": 622,
+   "art": "67_liza_in_the_doorway"
+  },
+  {
+   "id": 638,
+   "art": "68_tea_silence"
+  },
+  {
+   "id": 646,
+   "art": "69_the_tirade"
+  },
+  {
+   "id": 648,
+   "art": "69_the_tirade"
+  },
+  {
+   "id": 649,
+   "art": "70_embrace"
+  },
+  {
+   "id": 657,
+   "art": "71_behind_the_screen"
+  },
+  {
+   "id": 659,
+   "art": "72_note_on_table"
+  },
+  {
+   "id": 670,
+   "art": "73_snowy_yard_run"
+  },
+  {
+   "id": 675,
+   "art": "71_behind_the_screen"
+  },
+  {
+   "id": 678,
+   "art": "30_yellow_snow_window"
+  }
+ ],
+ "art_alt": {
+  "01_garret_fog": "Petersburg garret at night: the underground man (, in a faded dressing gown) sits at a small table by a single lamp, writing; window with yellow fog and a faint street lamp; cramped bare room, a screen, cold. A wide, lonely establishing picture.",
+  "02_petitioner": "A government office counter in Petersburg (his old post): behind the counter the narrator as a petty official (, in a uniform coat), glowering and gnashing his teeth; a timid petitioner in a shabby coat bowing before him with a paper; grey light; another man waiting.",
+  "03_empty_chairs": "The narrator in his dim room addressing an audience that is not there: a half circle of empty chairs facing him, with the dark silhouettes of gentleman figures like shadows on the wall behind them, a lamp on the table; he gestures.",
+  "04_insect_shadow": "The narrator at his table under the lamp; on the wall behind him his shadow has become a huge beetle/cockroach with antennae (dark flat shape); he could not even become an insect. Eerie, ironic.",
+  "05_shame_bed": "Night: the narrator lies awake on a narrow bed, hands behind his head, bitter smile, staring at the ceiling; a candle stub guttering on a chair; a clock on the wall; a moonless window; faint pale faces of remembered shames in the dark corners.",
+  "06_man_and_wall": "A huge grey stone wall filling most of the picture, and in front of it a broad strong direct man of action (a gentleman in a coat) who has stopped and bowed his head, peacefully reconciled; the narrator small at the side, in a corner, watching with contempt.",
+  "07_mouse_hole": "A detailed little grey mouse at the mouth of a hole in a skirting board, huge in the picture; inside the hole a tiny underground lair seen in cross-section with a candle stub and crumbs: the mouse brooding on revenge. Cross-section of the floorboards.",
+  "08_gentlemen_jeer": "A circle of five or six gentleman gentlemen (varied n, top hats) laughing and pointing at the lone narrator on the left, who stands with clenched fists; one gentleman in a mocking pose with a hand on his lapel; dusk street or drawing room.",
+  "09_twice_two": "A heavy stone wall slab with chalk marks (two pairs of vertical strokes then four strokes; no letters) and the narrator before it shaking his fist; gentleman gentlemen with folded arms behind him; dusk.",
+  "10_toothache": "The narrator at night in a lit room, cheek bandaged with a white cloth, groaning, one hand on his jaw, in a nightshirt; through an ajar door another room with a lamp where a woman and a child stir, annoyed; moans drawn as little wavy lines.",
+  "11_armchair_dust": "The narrator sunk in an old armchair in the dim room, motionless, dust motes in a beam from the window, cobwebs in the corners, a burnt-down candle, books gathering dust; a feeling of inertia.",
+  "12_cobweb_laziness": "A man lying on a sofa under a plaid, doing nothing, a glass and a bottle on a small table, raising the glass in a toast to himself; a finished painting leaning on a chair; the room sunny, dusty, shabby.",
+  "13_toast_to_picture": "A picture gallery: the narrator raising a wine glass to a large dark painting (figures in a landscape, no text); a small group of gentleman visitors behind him; someone passing by remarking; warm lamplight.",
+  "14_golden_age_dream": "A golden dream: a bright idyllic city of the future at sunset, a crystal-roofed hall, a banquet garden, tiny dancing figures, a fountain, all gold; in the foreground the narrator at a dark window looking at it, bitter.",
+  "15_lecturer_tables": "A lecture room: a self-assured gentleman with a pointer at a big board covered in columns of tick-marks (no letters); the narrator among the audience rising with a raised hand; other GENTs in rows with folded arms.",
+  "16_cleopatra_pins": "Cleopatra at a banquet in her palace, dark hair, gold diadem, white gown, holding a golden pin and looking down at a kneeling slave girl whose face is turned away (tasteful, no wounds shown); Egyptian pillars, torches, red and gold.",
+  "17_conquerors": "A panorama of conquerors in silhouette on a hill at dusk against a red sky: Attila on horseback, Stenka Razin standing with a cloak, Napoleon in a bicorne with hands behind his back, smoking battlefield and tiny armies below.",
+  "18_gentleman_kicks_tables": "A gentleman (gentleman) with a mocking, jeering face, hands on hips, in a bright room, has just kicked over a table with heavy books of tables of logarithms: books and papers flying; other GENTs stand shocked; the narrator smiling at the edge.",
+  "19_piano_key": "A great piano keyboard seen close, with a tiny man standing on one key and being pressed down; a large cuffed hand from above playing; in the background a dim lecture theatre with a dissecting table, a skeleton on a stand and gentlemen in coats. Surreal but clean.",
+  "20_caprice_gingerbread": "A gentleman in a neat parlour deliberately sweeping a heap of gingerbread cakes and sweets off a table onto the floor in a caprice; scattered coins and neat ledgers; the narrator watching delighted from a door.",
+  "21_colossus_motley": "A vast, motley historical vista at sunset: the Colossus of Rhodes straddling a harbour with ships beneath, a Roman column on the left, a pyramid on the right, a tiny crowd below; restless sky.",
+  "22_free_will_signpost": "A crossroads on a bleak plain at dusk with a signpost whose arrows (no letters) point to three neat paved roads leading to rosy, rational places; the narrator walking away on a muddy path into the dark, his own way; small GENTs on the neat road looking back aghast.",
+  "23_road_builder": "A plain worker in shirtsleeves building a long straight road across a plain toward the horizon: surveyor's stick, wheelbarrow, stones; at the far end an unfinished cottage; orange sky; the narrator at the side with a smile.",
+  "24_anthill": "A huge ant-hill cut away to show tunnels and galleries full of ants, a few tiny human figures in coats walking in lines up and down it like ants; in front the narrator lying and observing with a magnifying glass. Geometric, elegant.",
+  "25_laughing_on_ruins": "The narrator standing on a heap of rubble and broken columns of a half-built building in a grey dawn, laughing with arms spread; broken wall and tools; the sky pink; the perverse pleasure of destruction.",
+  "26_crystal_palace": "The crystal palace: an enormous glittering palace of glass and iron at night, lit from within, with tiny figures; seen across a wet street from where the narrator stands small in the foreground in the rain, looking up.",
+  "27_fig_in_pocket": "The crystal palace glittering in the background at night in rain; in the foreground the narrator with one hand in his coat pocket (a hidden fig) with a sly sour smile; on the right a poor wooden hen-house with a hen sheltering from the rain, contrasting with the palace.",
+  "28_forty_years_cellar": "A deep cellar room under the street: an old white-haired man at a table among forty years of dust, candle burnt low, a wall covered with scratched tally marks; above, a barred window at pavement level where the boots of passers-by go; stairs down with faint light and shadows of gentleman looking.",
+  "29_writing_desk": "Close view of the narrator's table: a hand writing with a quill on loose sheets, an inkwell, a burnt-down candle, a bundle of old papers, a mouse nibbling a corner, the window behind with the first yellow snowflakes; his thin face half visible in profile on the left.",
+  "30_yellow_snow_window": "The window of his garret at dusk with yellow, murky wet snow falling thickly outside; across the street the yellow glow of a lamp; snow melting on the glass; the narrator's shadowy figure at the window, very small; interior dark. A quiet closing image used again at the end of the book.",
+  "31_snow_street_lamp": "Petersburg street at dusk in thick wet snow: yellow gas lamps, a cab, passers-by with collars up, dirty slush, a lone thin young man hurrying along with his head down; sky yellow-grey.",
+  "32_office_colleagues": "The government office: rows of desks, clerks in uniform coats scribbling; one with a hideous pock-marked, almost bandit-like face; another in a shiny worn uniform coat; the young narrator at the end desk in a corner staring at his papers, shrinking from their glances; cold daylight.",
+  "33_broad_romantic": "A 'broad' Russian romantic of the 1840s: an official (gentleman) in a cloak and large hat posing grandly with a wineglass at a table by a window with a view of an embankment at dusk, a bust on a shelf (Schiller), books; the young narrator at the corner of the picture listening sourly.",
+  "34_night_reading": "The narrator's room at night: a candle on a table, a pile of books, he in a worn dressing gown sitting on the edge of the bed with a book, half-eaten bread, tin tea things; wet snow on the window.",
+  "35_tavern_billiards": "A shabby tavern: a billiard table with cues, lamplight, men drinking at tables; a tall officer seizing the young narrator by the shoulders and lifting him aside to pass, the narrator limp and humiliated; onlookers smirking; a window with snow outside.",
+  "36_unsent_letter": "The narrator at night at his desk writing a letter by candle, crumpled paper balls on the floor, his anguished face; on the wall behind him a huge shadow of the officer's figure; a clock.",
+  "37_nevsky_prospect": "The Nevsky Prospect at four in the afternoon on a winter holiday: a wide avenue, sleighs, fashionable people, officers, lamps lit, shops (no lettering); the narrator in his shabby coat creeping along the edge, glancing at a tall officer walking in the middle of the pavement; a dusting of snow.",
+  "38_borrowing_antonych": "A cosy dim room: a mild elderly chief clerk, Anton Antonych (grey, balding, kindly, in a dressing gown, drawing out a purse) at a card table with a lamp and laid-out cards; the young narrator standing meekly before him with a request; samovar; warm light.",
+  "39_officer_steps_aside": "The Nevsky Prospect: the narrator, in a new overcoat with a beaver collar, walks straight toward the tall officer in the middle of the pavement; the officer, surprised, steps aside without noticing him; passers-by; the narrator's triumphant face; wet snow and lamps.",
+  "40_dream_hero": "The narrator's dream: a vast bright hall where a crowd weeps and kisses him; he stands in golden light with a laurel wreath, arms wide, on a low pedestal, surrounded by weeping admirers in coats and dresses; golden mist; ironic and gilded.",
+  "41_simonov_stairs": "A dim narrow staircase of a Petersburg house: the narrator climbing hesitantly, hat in hand, toward a door with a small lamp at the top; peeling walls, sagging railing, light from a landing window; yellow evening light.",
+  "42_simonov_room": "A modest room: Simonov at a table by a lamp with a paper; Trudolyubov and Ferfichkin beside him, three men at a small table with cups and a paper; the young narrator at the door in his coat, awkward, uninvited; a stove and a window with snow.",
+  "43_school_zverkov": "A memory of school: a boys' school classroom (benches, stove, a map) where a handsome fair boy (, school jacket, scale about .55) is surrounded by laughing boys; a thin lonely boy (, scale about .55) at a desk in the corner looking at him with envy.",
+  "44_ferfichkin_trudolyubov": "Ferfichkin (, small, red hair, monkey-like sneering grin) and Trudolyubov (, stout, plodding) with Simonov counting roubles on a table, three piles of banknotes; the narrator in the corner holding his hat.",
+  "45_mirror_dressing": "Morning in his room: the narrator dressing before a small cracked mirror, examining his sallow face, his one shabby coat and a stained trousers leg on a chair; an old wall clock; cold winter light from the window; he is pinching his cravat.",
+  "46_wall_clock_hurry": "The old wall clock (pointing to five) in his room, and the narrator rushing to the door pulling his coat on, hat in hand; the window dark with wet snow; the room in disorder; hurry.",
+  "47_empty_private_room": "A private dining room of a fashionable hotel (Hôtel de Paris): a long table partly laid with white cloth, glasses, a waiter bringing plates, tall mirrors, a candelabra; the narrator standing alone in the middle with a watch in hand and a flushed face; a wall clock nearly six.",
+  "48_zverkov_enters": "The same room: Zverkov enters first at the head of the party, with Simonov, Trudolyubov and Ferfichkin behind laughing; Zverkov offering the narrator a limp patronizing hand, bending at the waist; the narrator by the window, stiff.",
+  "49_dinner_table": "The dinner: a long table with five: Zverkov at the head with a champagne glass, Trudolyubov, Simonov, Ferfichkin laughing; the narrator at the end of the table with an untouched plate and a glass, red-faced, everyone turned away from him; bottles, candles, mirrors, a waiter.",
+  "50_zverkov_toast": "Zverkov rising with a glass, bowing with a sneer to the narrator at the other end; others smirking; the narrator holds a glass in a trembling hand; closer, dramatic, candle glow.",
+  "51_pacing_the_wall": "The same private room later: the narrator pacing alone along the far wall from the wall to the stove with hands behind his back, while the others at the table ignore him, drinking and singing, smoke in the air; the narrator very small and lonely against the long wall.",
+  "52_night_cab": "A night sleigh ride through wet snow: a hired cab (an old droshky on runners) with a thin horse and a driver in a padded coat, the narrator leaning forward urgently; blurred lamps, falling snow, tall buildings; speed.",
+  "53_brothel_hall_mirror": "The hall of a house of ill repute at night (suggested only): lamp-lit hall with a mirror in a gilded frame, a sofa, a red curtain; the narrator looking at his own pale distorted face in the mirror with snow on his hat; a woman's shadow at a door (nothing explicit).",
+  "54_dark_room_eyes": "A narrow, low, dark room with a huge wardrobe, boxes and rags piled up; a guttering candle; behind a screen a bed; on the pillow two open eyes of Liza watching coldly, the narrator lying awake beside; shadows; a clock on the wall. Only suggestion: shoulders under a blanket, nothing more.",
+  "55_liza_in_the_dark": "Close two-figure picture: the narrator and Liza sitting on the edge of a bed in the dim room, a shawl round her shoulders, she hugging her knees and looking at the floor, he talking; a candle stub on a box, a screen; warm gold light on faces; modest.",
+  "56_coffin_cellar": "The narrator's tale: a Haymarket cellar in wet snow, a pine coffin hauled up out of a flooded basement by two men in dirty clothes, water streaming, a lantern, grey dawn; wretched.",
+  "57_preaching_lamp": "The narrator sitting up on the bed passionately preaching, one hand raised, lamp glow on his face; Liza with her back half-turned, listening; a wavering shadow on the wall; a dim room.",
+  "58_hospital_ward": "A cold poor-ward of a hospital at night: a young pale woman (like Liza, hair loose) on a cot with a thin blanket, nobody beside her; a lamp far at the end, a nurse asleep on a chair; rows of empty cots; dark blue light.",
+  "59_grave_in_mud": "A frozen graveyard in wet snow: two gravediggers with spades (rough men in padded coats) standing in a muddy water-filled grave, a cheap coffin let down on ropes; a lantern; dark mourners in the background; heavy mist.",
+  "60_liza_sobbing": "Liza face down on the bed, shoulders shaking, her face in the pillow, the candle burning low; the narrator on the edge of the bed with an awkward hand over her shoulder, ashamed, face turned away; screen and wardrobe.",
+  "61_liza_letter": "Liza proudly showing the narrator a letter from a medical student, taking it from a wooden box by candlelight; she smiles for the first time; the narrator looks at the letter with a mixed face; the dim room; a small mirror on the wall.",
+  "62_letter_to_simonov": "The narrator's room in the morning: he (, dressing gown) at his table sealing a letter with six rouble notes beside it; the tall solemn servant Apollon standing in the door with arms folded, looking contemptuous; wet snow on the window; the screen; the samovar.",
+  "63_waiting_for_liza": "The narrator at the door of his poor flat listening, every nerve strained, a hand on the latch; behind him the shabby room: the screen, the oilcloth sofa; a dim lamp; the clock.",
+  "64_daydream_redeemer": "His daydream: a rose-lit parlour where a noble in a splendid smoking-jacket stands tall holding the hands of Liza, who kneels weeping with gratitude; books and flowers; a golden halo; ironic, over-romantic; hazy edges.",
+  "65_apollon_portrait": "The servant Apollon at his table behind a partition in the corner of the tiny flat, reading a psalter aloud in a measured sing-song with the calm of a martyr; tall, grey, upright, spectacles; a candle; the narrator fuming, glaring at him from the other side of the partition.",
+  "66_wages_standoff": "The narrator standing by his table with a banknote in his hand, Apollon standing very erect, arms by his sides, looking at a point above his head; the wages on the table; the narrator's face red with fury; the dusty little room with a window.",
+  "67_liza_in_the_doorway": "Liza standing in the doorway of his poor flat in coat and hat, snow on her shoulders, uncertain; the narrator on the sofa, hastily wrapped in a shabby dressing gown, caught and ashamed, looking away; Apollon behind her at the back, stern; the clock.",
+  "68_tea_silence": "A small table with a samovar and two untouched glasses of tea; Liza and the narrator at opposite sides in tense silence; Apollon peering through a door on the left; lamp, window with wet snow, oilcloth sofa; five minutes of silence.",
+  "69_the_tirade": "The narrator in a frenzy, tousled, flapping his arms, shouting at Liza, who sits on the sofa pale, staring at him in amazement; a chair knocked over; the dim room; heavy dramatic shadows; the clock.",
+  "70_embrace": "Liza rushing to throw her arms around the sobbing narrator, who hides his face in the sofa cushion, lamplight; the tea things behind; the tenderness of the moment; warm light; close two-figure picture.",
+  "71_behind_the_screen": "The rear of the room in dim light: the narrator peering through a slit of the screen at Liza, who sits on the floor in her coat with her head on the bed; his eye and fingers at the edge of the screen; angry nervous mood; candle; clock on the wall.",
+  "72_note_on_table": "The room empty: on the table a crumpled five-rouble note, the door half open with a wedge of light; the narrator in the doorway reaching out, seen from behind; the screen; dark snowy stairs below; his coat half on.",
+  "73_snowy_yard_run": "A snowy courtyard and street at night: the narrator in a dressing gown and without a coat runs in the wet snow after Liza, a tiny figure vanishing down the dark street under a lamp; a heavy snowfall, yellow lamplight, the narrator reaching out. A lyrical, desolate closing image."
+ },
+ "focus": {
+  "01_garret_fog": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.28,
+    0.45
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "02_petitioner": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "03_empty_chairs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "04_insect_shadow": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "05_shame_bed": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "06_man_and_wall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "07_mouse_hole": [
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.8
+   ]
+  ],
+  "08_gentlemen_jeer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "09_twice_two": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "10_toothache": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "11_armchair_dust": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "12_cobweb_laziness": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "13_toast_to_picture": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "14_golden_age_dream": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "15_lecturer_tables": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "16_cleopatra_pins": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "17_conquerors": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "18_gentleman_kicks_tables": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "19_piano_key": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "20_caprice_gingerbread": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "21_colossus_motley": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "22_free_will_signpost": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "23_road_builder": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "24_anthill": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "25_laughing_on_ruins": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "26_crystal_palace": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.2,
+    0.8
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "27_fig_in_pocket": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "28_forty_years_cellar": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.2,
+    0.2
+   ],
+   [
+    0.8,
+    0.5
+   ]
+  ],
+  "29_writing_desk": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "30_yellow_snow_window": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.7,
+    0.4
+   ]
+  ],
+  "31_snow_street_lamp": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "32_office_colleagues": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "33_broad_romantic": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "34_night_reading": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "35_tavern_billiards": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "36_unsent_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "37_nevsky_prospect": [
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.85,
+    0.7
+   ]
+  ],
+  "38_borrowing_antonych": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "39_officer_steps_aside": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "40_dream_hero": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "41_simonov_stairs": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "42_simonov_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "43_school_zverkov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "44_ferfichkin_trudolyubov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "45_mirror_dressing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "46_wall_clock_hurry": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "47_empty_private_room": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "48_zverkov_enters": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "49_dinner_table": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.25,
+    0.55
+   ],
+   [
+    0.8,
+    0.6
+   ]
+  ],
+  "50_zverkov_toast": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "51_pacing_the_wall": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "52_night_cab": [
+   [
+    0.4,
+    0.65
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.2,
+    0.5
+   ]
+  ],
+  "53_brothel_hall_mirror": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "54_dark_room_eyes": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "55_liza_in_the_dark": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "56_coffin_cellar": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "57_preaching_lamp": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "58_hospital_ward": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "59_grave_in_mud": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "60_liza_sobbing": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "61_liza_letter": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "62_letter_to_simonov": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "63_waiting_for_liza": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "64_daydream_redeemer": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "65_apollon_portrait": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "66_wages_standoff": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "67_liza_in_the_doorway": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "68_tea_silence": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "69_the_tirade": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "70_embrace": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "71_behind_the_screen": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "72_note_on_table": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.3,
+    0.62
+   ],
+   [
+    0.72,
+    0.6
+   ]
+  ],
+  "73_snowy_yard_run": [
+   [
+    0.55,
+    0.7
+   ],
+   [
+    0.2,
+    0.55
+   ],
+   [
+    0.8,
+    0.45
+   ]
+  ]
+ },
+ "fx": {
+  "30_yellow_snow_window": "snow",
+  "31_snow_street_lamp": "snow",
+  "37_nevsky_prospect": "snow",
+  "39_officer_steps_aside": "snow",
+  "52_night_cab": "snow",
+  "59_grave_in_mud": "snow",
+  "73_snowy_yard_run": "snow",
+  "56_coffin_cellar": "snow",
+  "01_garret_fog": "flicker",
+  "05_shame_bed": "flicker",
+  "10_toothache": "flicker",
+  "11_armchair_dust": "flicker",
+  "28_forty_years_cellar": "flicker",
+  "29_writing_desk": "flicker",
+  "34_night_reading": "flicker",
+  "36_unsent_letter": "flicker",
+  "38_borrowing_antonych": "flicker",
+  "45_mirror_dressing": "flicker",
+  "54_dark_room_eyes": "flicker",
+  "55_liza_in_the_dark": "flicker",
+  "57_preaching_lamp": "flicker",
+  "60_liza_sobbing": "flicker",
+  "61_liza_letter": "flicker",
+  "62_letter_to_simonov": "flicker",
+  "63_waiting_for_liza": "flicker",
+  "65_apollon_portrait": "flicker",
+  "68_tea_silence": "flicker",
+  "69_the_tirade": "flicker",
+  "70_embrace": "flicker",
+  "71_behind_the_screen": "flicker",
+  "72_note_on_table": "flicker",
+  "47_empty_private_room": "flicker",
+  "49_dinner_table": "flicker",
+  "50_zverkov_toast": "flicker"
+ },
+ "glossary": [
+  [
+   "the underground",
+   "the narrator’s name for his hidden, embittered inner life: a mouse’s hole under the floor of society, from which he talks back to the world. Dostoevsky’s note on the title says that such a man must exist in the society of his time."
+  ],
+  [
+   "collegiate assessor",
+   "a civil-service rank (eighth of fourteen in the Table of Ranks). The narrator was a petty official in a government office; he has since retired on a small inheritance."
+  ],
+  [
+   "twice two is four",
+   "the narrator’s emblem of the iron laws of nature and mathematics, the stone wall that the ‘direct’ man respects and that he himself cannot bear."
+  ],
+  [
+   "the crystal palace",
+   "the glass-and-iron Palace of the 1851 London exhibition, and in the Russian radical thought of the 1860s (Chernyshevsky’s novel What Is To Be Done?) the image of a reasonable, perfectly arranged future society, which the narrator refuses."
+  ],
+  [
+   "the beautiful and the lofty",
+   "the stock phrase of 1840s idealism (after Schiller and German aesthetics); the narrator mocks it and, in his dreams, takes refuge in it."
+  ],
+  [
+   "Nekrasov",
+   "Nikolai Nekrasov (1821-78); the epigraph is from his poem of 1845, “When from the dark of error’s night…”, about a man who redeems a fallen woman. The narrator’s dream of ‘saving’ Liza comes from it; the poem’s last two lines are quoted again in Part Two."
+  ],
+  [
+   "Ge’s picture",
+   "the painter Nikolai Ge (1831-94), whose large canvas “The Last Supper” made a stir in 1863."
+  ],
+  [
+   "Cleopatra’s pins; Attila; Stenka Razin",
+   "examples of refined or wild cruelty in history: Cleopatra, it was said, stuck golden pins into her slave girls; Attila, king of the Huns; Stenka Razin, the seventeenth-century Cossack rebel."
+  ],
+  [
+   "Silvio and the ‘Masquerade’",
+   "Silvio is the avenger of Pushkin’s tale “The Shot”; the Unknown Man in Lermontov’s drama “Masquerade” also lives for revenge. The narrator sees that his own revenge is out of a book."
+  ],
+  [
+   "George Sand",
+   "the French novelist whose heroines inspired the high-minded Russian romantics; ‘in a George Sandish way’ means with unspeakable nobility of feeling."
+  ],
+  [
+   "the Nevsky Prospect; the Haymarket",
+   "the main avenue of St Petersburg, where the officer is met; the Haymarket (Sennaya) was the poorest, roughest quarter, with its cellars and taverns."
+  ],
+  [
+   "Hôtel de Paris",
+   "a fashionable restaurant-hotel in the centre of the capital, where the farewell dinner is held."
+  ],
+  [
+   "souls",
+   "the old way of counting serf-owners’ wealth: ‘three thousand souls’ means three thousand serf peasants (men)."
+  ],
+  [
+   "rouble, kopeck",
+   "the Russian money; a rouble is a hundred kopecks. Seven roubles was a good dinner; the six roubles borrowed from Simonov are a large sum for the narrator."
+  ],
+  [
+   "vershok",
+   "an old Russian measure, about 4.4 cm (1¾ inches). A man’s height was given in vershoks above two arshins (about 142 cm), so an officer ‘ten vershoks tall’ stands about six foot two; ‘six vershoks’ of water in a grave is about ten inches."
+  ],
+  [
+   "l’homme de la nature et de la vérité; aux animaux domestiques; droit de seigneur; point d’honneur; à la Napoléon",
+   "French phrases the narrator uses, as the educated Russian of his day did: the man of nature and truth (Rousseau’s ideal); to the domestic animals; the lord’s right; a point of honour; in the manner of Napoleon (arms folded)."
+  ],
+  [
+   "Apollon",
+   "the narrator’s servant, whom he hates and cannot do without; the name is that of the Greek god, which the narrator finds grotesque."
+  ]
+ ],
+ "thumb_art": "30_yellow_snow_window",
+ "thumb_position": "50% 55%",
+ "thumb_sub": "A NOVELLA<br>FULL-CAST AUDIOBOOK",
+ "cover_bg": [
+  "#1c1c24",
+  "#0e0e12"
+ ],
+ "summary": "A retired petty official, bitter and over-clever, shuts himself in his “underground” and tells us why. Then, in the wet snow of Petersburg, we see the episode that made him: a humiliating dinner and a young woman he could have saved.",
+ "site_description": "Dostoevsky’s 1864 confession, the book that begins modern Russian fiction of the inner life. In Part One, “Underground”, a forty-year-old former clerk addresses an imaginary crowd of “gentlemen”: he is sick, spiteful, unattractive, and will not be reconciled with the stone wall of twice two is four, the crystal palace of the reasonable future, or his own good sense. In Part Two, “Apropos of the Wet Snow”, he goes back to the winter when he was twenty-four: a strutting officer who would not notice him, a farewell dinner for an old schoolfellow to which he forced himself and where he was humiliated, a night with a young woman named Liza, and his cruelty to the one person who offered him love.",
+ "tags": [
+  "Dostoevsky",
+  "Fyodor Dostoevsky",
+  "Notes from Underground",
+  "audiobook",
+  "full cast audiobook",
+  "Russian literature",
+  "classic literature",
+  "novella",
+  "philosophical fiction",
+  "public domain",
+  "English audiobook"
+ ],
+ "hashtags": "#Dostoevsky #NotesFromUnderground #audiobook #classicliterature #russianliterature #publicdomain",
+ "episodes": [
+  {
+   "title": "The Sick Man and the Wall",
+   "from_part": "I.1",
+   "to_part": "I.6",
+   "thumb_art": "07_mouse_hole",
+   "blurb": "“I am a sick man… I am a spiteful man.” The underground man introduces himself to his imagined readers: consciousness as an illness, the mouse in its hole, the stone wall, the pleasure of a toothache.",
+   "title_ru": "Больной человек и стена",
+   "blurb_ru": "«Я человек больной… Я злой человек». Подпольный человек представляется воображаемым читателям: сознание как болезнь, мышь в норе, каменная стена, наслаждение зубной болью."
+  },
+  {
+   "title": "Twice Two and the Crystal Palace",
+   "from_part": "I.7",
+   "to_part": "I.11",
+   "thumb_art": "26_crystal_palace",
+   "blurb": "Advantages, caprice and free will, the ant-hill and the crystal palace: the underground man argues with the gentlemen of reason and ends by arguing with himself.",
+   "title_ru": "Дважды два и хрустальный дворец",
+   "blurb_ru": "Выгоды, каприз и свободная воля, муравейник и хрустальный дворец: подпольный человек спорит с господами разума и кончает спором с самим собой."
+  },
+  {
+   "title": "Apropos of the Wet Snow",
+   "from_part": "II.1",
+   "to_part": "II.2",
+   "thumb_art": "39_officer_steps_aside",
+   "blurb": "A winter long ago: the young clerk, the officer in the tavern, the Nevsky Prospect and the dreams that never end well.",
+   "title_ru": "По поводу мокрого снега",
+   "blurb_ru": "Давняя зима: молодой чиновник, офицер в трактире, Невский проспект и мечты, которые плохо кончаются."
+  },
+  {
+   "title": "The Farewell Dinner",
+   "from_part": "II.3",
+   "to_part": "II.4",
+   "thumb_art": "49_dinner_table",
+   "blurb": "Zverkov is leaving for the provinces, and the underground man forces himself on the party. A dinner at the Hôtel de Paris.",
+   "title_ru": "Прощальный обед",
+   "blurb_ru": "Зверков уезжает служить в провинцию, и подпольный человек навязывается в компанию. Обед в Hôtel de Paris."
+  },
+  {
+   "title": "Liza",
+   "from_part": "II.5",
+   "to_part": "II.7",
+   "thumb_art": "55_liza_in_the_dark",
+   "blurb": "After the dinner he chases the others through the snow, ends up in a brothel, and in the dark room talks to a girl called Liza as no one has ever talked to her.",
+   "title_ru": "Лиза",
+   "blurb_ru": "После обеда он гонится за компанией по снегу, оказывается в публичном доме и в тёмной комнате говорит с девушкой по имени Лиза так, как с ней никто никогда не говорил."
+  },
+  {
+   "title": "Apollon and the Crumpled Note",
+   "from_part": "II.8",
+   "to_part": "II.10",
+   "thumb_art": "70_embrace",
+   "blurb": "Days of shame and fear that she will come; Apollon and the wages; then Liza does come, and the underground man does the worst he can.",
+   "title_ru": "Аполлон и смятая бумажка",
+   "blurb_ru": "Дни стыда и страха, что она придёт; Аполлон и жалованье; потом Лиза приходит, и подпольный человек делает худшее, что может."
+  }
+ ],
+ "ru": {
+  "title": "Записки из подполья",
+  "author": "Фёдор Достоевский",
+  "names": {
+   "I.1": "Больной и злой человек",
+   "I.2": "Даже не насекомое",
+   "I.3": "Мышь и стена",
+   "I.4": "Наслаждение зубной болью",
+   "I.5": "Плод сознания",
+   "I.6": "Лень",
+   "I.7": "Выгоды",
+   "I.8": "Каприз и свободная воля",
+   "I.9": "Муравейник",
+   "I.10": "Хрустальный дворец",
+   "I.11": "Да здравствует подполье",
+   "II.1": "Офицер",
+   "II.2": "Мечты",
+   "II.3": "Прощальный обед",
+   "II.4": "Hôtel de Paris",
+   "II.5": "Погоня",
+   "II.6": "Лиза",
+   "II.7": "Проповедь",
+   "II.8": "Аполлон",
+   "II.9": "Лиза приходит",
+   "II.10": "Смятая бумажка"
+  },
+  "note": "Повесть 1864 года. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки («Записки из подполья», Полное собрание сочинений), сверенный слово в слово с az.lib.ru (Собрание сочинений в десяти томах, М., 1957): тексты совпадают, кроме опечаток распознавания в az.lib.ru (латинские буквы внутри русских слов, лишние запятые), поэтому исправлений не потребовалось. Переводы французских слов, сделанные составителями в сносках, опущены; примечание автора к заглавию, эпиграф из Некрасова и нумерация глав сохранены как в издании (часть первая, главы 1-11; часть вторая, главы 1-10). Названия глав сделаны для этого издания. Перевод на английский сделан для этого издания, абзац за абзацем.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Названия глав и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Исповедь Достоевского 1864 года. В первой части, «Подполье», сорокалетний бывший чиновник обращается к воображаемой толпе «господ»: он болен, зол, непривлекателен и не желает мириться ни с каменной стеной «дважды два четыре», ни с хрустальным дворцом разумного будущего, ни со своим собственным здравым смыслом. Во второй части, «По поводу мокрого снега», он возвращается к зиме, когда ему было двадцать четыре: самодовольный офицер, который его не замечал, прощальный обед для старого школьного товарища, на который он навязался и где его унизили, ночь с девушкой по имени Лиза и его жестокость к единственному человеку, который предложил ему любовь.",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА ПО РОЛЯМ",
+  "hashtags": "#Достоевский #Записки_из_подполья #аудиокнига #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Достоевский",
+   "Фёдор Достоевский",
+   "Записки из подполья",
+   "аудиокнига",
+   "аудиокнига на русском",
+   "аудиокнига по ролям",
+   "русская классика",
+   "повесть",
+   "слушать книгу"
+  ]
+ }
+}

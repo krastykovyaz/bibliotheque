@@ -1,0 +1,425 @@
+{
+ "boundaries": {
+  "1.I": {
+   "en": "1.I:0",
+   "note": ""
+  },
+  "1.II": {
+   "en": "1.I:16",
+   "note": "EN 1.I:15 is a '* * *' separator line; EN 1.I:16 begins the chapter, and 1.I:17 also still belongs to RU 1.II:0"
+  },
+  "1.III": {
+   "en": "1.II:0",
+   "note": "EN chapter II starts here"
+  },
+  "1.IV": {
+   "en": "1.II:51",
+   "note": "mid-chapter in EN; clean paragraph start"
+  },
+  "1.V": {
+   "en": "1.III:0",
+   "note": "EN 1.III:0 translates RU 1.V:0-1 together (two RU paragraphs in one EN paragraph)"
+  },
+  "1.VI": {
+   "en": "1.III:101",
+   "note": "mid-chapter in EN; clean paragraph start ('When the samovar boiled')"
+  },
+  "1.VII": {
+   "en": "1.IV:0",
+   "note": "EN chapter IV starts here"
+  }
+ },
+ "anchors": [
+  [
+   "1.II:10",
+   "1.I:25"
+  ],
+  [
+   "1.II:11",
+   "1.I:26"
+  ],
+  [
+   "1.II:12",
+   "1.I:27"
+  ],
+  [
+   "1.II:16",
+   "1.I:29"
+  ],
+  [
+   "1.II:17",
+   "1.I:30"
+  ],
+  [
+   "1.II:18",
+   "1.I:31"
+  ],
+  [
+   "1.II:19",
+   "1.I:32"
+  ],
+  [
+   "1.III:32",
+   "1.II:36"
+  ],
+  [
+   "1.III:36",
+   "1.II:40"
+  ],
+  [
+   "1.III:37",
+   "1.II:41"
+  ],
+  [
+   "1.III:38",
+   "1.II:42"
+  ],
+  [
+   "1.III:39",
+   "1.II:43"
+  ],
+  [
+   "1.III:40",
+   "1.II:44"
+  ],
+  [
+   "1.III:41",
+   "1.II:45"
+  ],
+  [
+   "1.III:42",
+   "1.II:46"
+  ],
+  [
+   "1.III:44",
+   "1.II:47"
+  ],
+  [
+   "1.III:45",
+   "1.II:48"
+  ],
+  [
+   "1.III:49",
+   "1.II:49"
+  ],
+  [
+   "1.IV:47",
+   "1.II:96"
+  ],
+  [
+   "1.IV:48",
+   "1.II:97"
+  ],
+  [
+   "1.IV:49",
+   "1.II:98"
+  ],
+  [
+   "1.V:5",
+   "1.III:6"
+  ],
+  [
+   "1.V:6",
+   "1.III:7"
+  ],
+  [
+   "1.V:8",
+   "1.III:10"
+  ],
+  [
+   "1.V:9",
+   "1.III:11"
+  ],
+  [
+   "1.V:10",
+   "1.III:12"
+  ],
+  [
+   "1.V:12",
+   "1.III:14"
+  ],
+  [
+   "1.V:13",
+   "1.III:15"
+  ],
+  [
+   "1.V:15",
+   "1.III:16"
+  ],
+  [
+   "1.V:27",
+   "1.III:27"
+  ],
+  [
+   "1.V:28",
+   "1.III:28"
+  ],
+  [
+   "1.V:29",
+   "1.III:29"
+  ],
+  [
+   "1.V:30",
+   "1.III:30"
+  ],
+  [
+   "1.V:72",
+   "1.III:73"
+  ],
+  [
+   "1.V:73",
+   "1.III:74"
+  ],
+  [
+   "1.V:74",
+   "1.III:75"
+  ],
+  [
+   "1.V:75",
+   "1.III:76"
+  ],
+  [
+   "1.V:76",
+   "1.III:77"
+  ],
+  [
+   "1.V:77",
+   "1.III:80"
+  ],
+  [
+   "1.V:78",
+   "1.III:82"
+  ],
+  [
+   "1.V:79",
+   "1.III:83"
+  ],
+  [
+   "1.V:80",
+   "1.III:84"
+  ],
+  [
+   "1.V:81",
+   "1.III:85"
+  ],
+  [
+   "1.V:82",
+   "1.III:86"
+  ],
+  [
+   "1.V:83",
+   "1.III:87"
+  ],
+  [
+   "1.VI:18",
+   "1.III:116"
+  ],
+  [
+   "1.VI:19",
+   "1.III:117"
+  ],
+  [
+   "1.VI:20",
+   "1.III:118"
+  ],
+  [
+   "1.VI:21",
+   "1.III:119"
+  ],
+  [
+   "1.VI:22",
+   "1.III:120"
+  ],
+  [
+   "1.VI:23",
+   "1.III:122"
+  ],
+  [
+   "1.VI:24",
+   "1.III:123"
+  ],
+  [
+   "1.VI:26",
+   "1.III:125"
+  ],
+  [
+   "1.VI:27",
+   "1.III:127"
+  ],
+  [
+   "1.VI:28",
+   "1.III:128"
+  ],
+  [
+   "1.VI:29",
+   "1.III:129"
+  ],
+  [
+   "1.VI:30",
+   "1.III:131"
+  ],
+  [
+   "1.VI:41",
+   "1.III:144"
+  ],
+  [
+   "1.VI:42",
+   "1.III:145"
+  ],
+  [
+   "1.VI:43",
+   "1.III:146"
+  ],
+  [
+   "1.VI:44",
+   "1.III:147"
+  ],
+  [
+   "1.VI:45",
+   "1.III:148"
+  ],
+  [
+   "1.VI:47",
+   "1.III:149"
+  ],
+  [
+   "1.VI:48",
+   "1.III:150"
+  ],
+  [
+   "1.VI:49",
+   "1.III:151"
+  ],
+  [
+   "1.VI:50",
+   "1.III:152"
+  ],
+  [
+   "1.VI:51",
+   "1.III:153"
+  ],
+  [
+   "1.VI:52",
+   "1.III:154"
+  ],
+  [
+   "1.VI:53",
+   "1.III:155"
+  ],
+  [
+   "1.VI:55",
+   "1.III:156"
+  ],
+  [
+   "1.VI:58",
+   "1.III:157"
+  ],
+  [
+   "1.VII:42",
+   "1.IV:44"
+  ],
+  [
+   "1.VII:43",
+   "1.IV:45"
+  ],
+  [
+   "1.VII:46",
+   "1.IV:48"
+  ],
+  [
+   "1.VII:49",
+   "1.IV:51"
+  ],
+  [
+   "1.VII:50",
+   "1.IV:52"
+  ],
+  [
+   "1.VII:51",
+   "1.IV:53"
+  ],
+  [
+   "1.VII:52",
+   "1.IV:54"
+  ],
+  [
+   "1.VII:58",
+   "1.IV:56"
+  ]
+ ],
+ "differences": [
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.I:15",
+   "note": "'* * *' separator line between the general description and the story of Michael Vlasov (not in RU)"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.II:32",
+   "en": "1.I:32",
+   "note": "EN says 'three years' where RU says 'almost two years' (translator's change)"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.III:30",
+   "en": "1.II:32",
+   "note": "EN adds 'Everybody is like a machine' to Pavel's line"
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.III:35",
+   "en": "1.II:35",
+   "note": "EN puts Pavel bringing books home BEFORE the short dialogue 'Aren't you well? / You are so thin' (RU puts it after); EN also adds 'He was silent.' (1.II:39)"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.V:7",
+   "en": "1.III:8",
+   "note": "EN adds 'He paced up and down the room, then halting before her, said:'"
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.V:10",
+   "en": "1.III:13",
+   "note": "'It's all the same ... they'll meet in my house anyway' placed as separate EN paragraph before the mother's reply"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "",
+   "en": "1.III:126",
+   "note": "'* * *' separator line inside chapter (not in RU)"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.VI:28",
+   "en": "1.III:130",
+   "note": "EN adds a reply 'True, true!' said the curly-headed youth"
+  },
+  {
+   "kind": "en_adds",
+   "ru": "1.VI:40-41",
+   "en": "1.III:143",
+   "note": "EN adds the Little Russian's merry retort 'There will be enough breaking of our bones before we get to fighting!' (no such line in this RU text)"
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.VI:54",
+   "en": "1.III:155",
+   "note": "mother's 'Why are you laughing?' and her 'Of course I'm old and stupid...' (1.VI:56) are not translated as separate lines"
+  },
+  {
+   "kind": "en_omits",
+   "ru": "1.VII:54-56",
+   "en": "1.IV:55",
+   "note": "description of the new song (what it did not contain, the mother's feeling, 'sung quieter... like air of a March day') is omitted in EN; the song is only briefly mentioned in 1.IV:42"
+  },
+  {
+   "kind": "en_merges_or_reorders",
+   "ru": "1.VII:53",
+   "en": "1.IV:42",
+   "note": "the paragraph about songs is moved earlier in EN (before the paragraph about boisterous joy); RU 1.VII:57 (Vyesovshchikov: time to sing it in the street) is EN 1.IV:43 right after it"
+  }
+ ],
+ "source_errors": []
+}
