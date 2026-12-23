@@ -106,24 +106,33 @@ PIPE = os.path.dirname(os.path.abspath(__file__))
 env = dict(os.environ, BOOK_DIR=bdir, **({"BOOK_LANG": "ru"} if RU else {}))
 # a verse book keeps its own build_pdf_verse.py (it keeps the line breaks of the Russian text)
 BUILDER = os.path.join(bdir, "build_pdf_verse.py") if os.path.exists(os.path.join(bdir, "build_pdf_verse.py")) else os.path.join(PIPE, "build_pdf.py")
-subprocess.run([sys.executable, "-W", "ignore", BUILDER], cwd=bdir, env=env, check=True, capture_output=True)
+subprocess.run([sys.executable, "-W", "ignore", BUILDER], cwd=bdir, env=env, check=True)  # output kept, so a failure shows its reason
 if not NOBOOK:
     subprocess.run([sys.executable, os.path.join(PIPE, "make_booklet.py"), os.path.join(bdir, A5), os.path.join(bdir, A4)], check=True, capture_output=True)
     subprocess.run([sys.executable, os.path.join(PIPE, "make_booklet.py"), os.path.join(bdir, A5), os.path.join(bdir, A4.replace("_A4_booklet", "_A4_booklet_duplex")), "--fold"], check=True, capture_output=True)
-shutil.copy(os.path.join(bdir, A5), os.path.join(ROOT, "public/pdf", f"{slug}-{lang}.pdf"))
-subprocess.run([sys.executable, os.path.join(PIPE, "make_a4.py"), os.path.join(bdir, A5), os.path.join(ROOT, "public/pdf", f"{slug}-{lang}-a4.pdf")], check=True, capture_output=True)   # Reading (A4): the A5 pages scaled up
+# Local copies of the PDFs: public/pdf if that folder exists, else a folder beside the project, so site builds do not copy gigabytes.
+# (The build checks books.json against public/pdf only when the folder is there.)
+PDFDIR = os.path.join(ROOT, "public/pdf")
+if not os.path.isdir(PDFDIR):
+    PDFDIR = os.path.join(os.path.dirname(ROOT), "bibliotheque-pdf")
+    os.makedirs(PDFDIR, exist_ok=True)
+shutil.copy(os.path.join(bdir, A5), os.path.join(PDFDIR, f"{slug}-{lang}.pdf"))
+subprocess.run([sys.executable, os.path.join(PIPE, "make_a4.py"), os.path.join(bdir, A5), os.path.join(PDFDIR, f"{slug}-{lang}-a4.pdf")], check=True, capture_output=True)   # Reading (A4): the A5 pages scaled up
 if not NOBOOK:
-    shutil.copy(os.path.join(bdir, A4), os.path.join(ROOT, "public/pdf", f"{slug}-{lang}-booklet.pdf"))
-    shutil.copy(os.path.join(bdir, A4.replace("_A4_booklet", "_A4_booklet_duplex")), os.path.join(ROOT, "public/pdf", f"{slug}-{lang}-booklet-duplex.pdf"))
+    shutil.copy(os.path.join(bdir, A4), os.path.join(PDFDIR, f"{slug}-{lang}-booklet.pdf"))
+    shutil.copy(os.path.join(bdir, A4.replace("_A4_booklet", "_A4_booklet_duplex")), os.path.join(PDFDIR, f"{slug}-{lang}-booklet-duplex.pdf"))
 
-print("validating the site build ...")
-out = sh(["npm", "run", "build"])
-if "Complete!" not in out:
-    sys.exit("the site build did not complete:\n" + out[-600:])
-print("build ok")
+if a.no_deploy:   # a batch of books: the one deploy at the end builds the site, so it is not built here for every book
+    print("site build skipped (--no-deploy)")
+else:
+    print("validating the site build ...")
+    out = sh(["npm", "run", "build"])
+    if "Complete!" not in out:
+        sys.exit("the site build did not complete:\n" + out[-600:])
+    print("build ok")
 
 # PDFs are not kept in git any more (the repository was near GitHub's size advice): they go to the "pdf" release, and the site links there (src/lib/i18n.ts)
-_pdfs = [f"public/pdf/{slug}-{lang}.pdf", f"public/pdf/{slug}-{lang}-a4.pdf"] + ([] if NOBOOK else [f"public/pdf/{slug}-{lang}-booklet.pdf", f"public/pdf/{slug}-{lang}-booklet-duplex.pdf"])
+_pdfs = [f"{PDFDIR}/{slug}-{lang}.pdf", f"{PDFDIR}/{slug}-{lang}-a4.pdf"] + ([] if NOBOOK else [f"{PDFDIR}/{slug}-{lang}-booklet.pdf", f"{PDFDIR}/{slug}-{lang}-booklet-duplex.pdf"])
 _env = dict(os.environ); _env.pop("GH_TOKEN", None); _env.pop("GITHUB_TOKEN", None)
 # The first "pdf" release is full (GitHub allows 1000 assets): books listed in data/pdf2-slugs.json go to "pdf2" (see src/lib/i18n.ts).
 _p2 = os.path.join(ROOT, "data", "pdf2-slugs.json")

@@ -93,6 +93,7 @@ CREDITS = (R["source_note"] + " Текст находится в обществ�
 COMPACT = False
 BACK = lastpage.section(LANG, B["slug"], B["title"], GLOSSARY, CREDITS)
 CSS += lastpage.CSS
+CSS = CSS.replace(".toc .n{width:12mm", ".toc .n{width:%smm" % B.get("toc_num_mm", 12))   # optional per-book width of the contents' number column (long part keys like 4.XVIII)
 
 
 def page_html(page_numbers):
@@ -109,7 +110,7 @@ def page_html(page_numbers):
         figs = {}
         for f in B.get("figures", []):
             if f["part"] == p:
-                figs.setdefault(f["after"], []).append(f)
+                figs.setdefault(f["after_ru"] if (LANG == "ru" and "after_ru" in f) else f["after"], []).append(f)   # optional "after_ru": the paragraph number in the Russian text when it differs
         for t in T[p]:
             if t.startswith("§ "):       # a letter heading (its date) or a section marker
                 ps.append(f'<p class="lh">{html.escape(t[2:])}</p>')
