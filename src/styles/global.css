@@ -251,6 +251,41 @@ main.wrap {
   padding: 0.6rem 0.9rem;
   margin: 1rem 0 0;
 }
+.season {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  background: var(--card);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  margin: 0 0 1.5rem;
+}
+.season[hidden] {
+  display: none;
+}
+.season img {
+  width: clamp(6rem, 24vw, 10rem);
+  height: auto;
+  border-radius: 0.5rem;
+}
+.season h2,
+.season p {
+  margin: 0 0 0.4rem;
+}
+.season-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+@media (max-width: 30rem) {
+  .season {
+    flex-direction: column;
+    text-align: center;
+  }
+  .season-actions {
+    justify-content: center;
+  }
+}
 .panel {
   padding-top: 1.25rem;
 }
