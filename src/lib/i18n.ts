@@ -3,6 +3,7 @@ export type UiLang = 'en' | 'ru';
 export const UI_LANGS: UiLang[] = ['en', 'ru'];
 
 import pdf2Slugs from '../../data/pdf2-slugs.json';
+import pdf3Slugs from '../../data/pdf3-slugs.json';
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -12,10 +13,12 @@ export const asset = (p: string) => BASE + p;
 // PDFs are downloaded from the "pdf" release of the GitHub repository (not in git, not on the site's server). Override with PUBLIC_PDF_BASE.
 const PDF_RELEASE = 'https://github.com/krastykovyaz/bibliotheque/releases/download/pdf';
 const PDF_BASE = import.meta.env.PUBLIC_PDF_BASE || 'https://raw.githubusercontent.com/krastykovyaz/bibliotheque/main/public';
-// The first release hit GitHub's limit of 1000 assets: books listed in data/pdf2-slugs.json are in the "pdf2" release.
+// GitHub allows 1000 files in a release: books listed in data/pdf2-slugs.json are in "pdf2", in pdf3-slugs.json in "pdf3".
 const PDF_RELEASE2 = 'https://github.com/krastykovyaz/bibliotheque/releases/download/pdf2';
-const inRelease2 = (p: string) => (pdf2Slugs as string[]).some((s) => p.startsWith('/pdf/' + s + '-'));
-export const pdfLink = (p: string) => (import.meta.env.PUBLIC_PDF_BASE ? PDF_BASE + p : p.startsWith('/pdf/') ? (inRelease2(p) ? PDF_RELEASE2 : PDF_RELEASE) + p.slice(4) : PDF_BASE + p);
+const PDF_RELEASE3 = 'https://github.com/krastykovyaz/bibliotheque/releases/download/pdf3';
+const listed = (slugs: string[], p: string) => slugs.some((s) => p.startsWith('/pdf/' + s + '-'));
+const release = (p: string) => (listed(pdf3Slugs as string[], p) ? PDF_RELEASE3 : listed(pdf2Slugs as string[], p) ? PDF_RELEASE2 : PDF_RELEASE);
+export const pdfLink = (p: string) => (import.meta.env.PUBLIC_PDF_BASE ? PDF_BASE + p : p.startsWith('/pdf/') ? release(p) + p.slice(4) : PDF_BASE + p);
 
 /** URL of a page ("/", "/about/", "/book/<id>/") in the given interface language. */
 export const pageUrl = (lang: UiLang, p: string) => BASE + (lang === 'ru' ? '/ru' : '') + p;

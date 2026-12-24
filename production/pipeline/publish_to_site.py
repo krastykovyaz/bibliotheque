@@ -134,13 +134,27 @@ else:
 # PDFs are not kept in git any more (the repository was near GitHub's size advice): they go to the "pdf" release, and the site links there (src/lib/i18n.ts)
 _pdfs = [f"{PDFDIR}/{slug}-{lang}.pdf", f"{PDFDIR}/{slug}-{lang}-a4.pdf"] + ([] if NOBOOK else [f"{PDFDIR}/{slug}-{lang}-booklet.pdf", f"{PDFDIR}/{slug}-{lang}-booklet-duplex.pdf"])
 _env = dict(os.environ); _env.pop("GH_TOKEN", None); _env.pop("GITHUB_TOKEN", None)
-# The first "pdf" release is full (GitHub allows 1000 assets): books listed in data/pdf2-slugs.json go to "pdf2" (see src/lib/i18n.ts).
-_p2 = os.path.join(ROOT, "data", "pdf2-slugs.json")
-_slugs2 = json.load(open(_p2)) if os.path.exists(_p2) else []
-_rel = "pdf2" if slug in _slugs2 else "pdf"
+# GitHub allows 1000 files in a release. A book stays in the release it is listed in (data/pdf2-slugs.json, data/pdf3-slugs.json);
+# a book that is in neither goes to "pdf" if its files are already there, otherwise to the first later release with room, and is listed.
+def _assets(rel):
+    q = lambda path, jq: subprocess.run(["gh", "api", "--paginate", path, "-q", jq], env=_env, check=True, capture_output=True, text=True).stdout.split()
+    return set(q(f"repos/krastykovyaz/bibliotheque/releases/{q(f'repos/krastykovyaz/bibliotheque/releases/tags/{rel}', '.id')[0]}/assets?per_page=100", ".[].name"))
+_lists = {r: os.path.join(ROOT, "data", f"{r}-slugs.json") for r in ("pdf2", "pdf3")}
+_names = {os.path.basename(f) for f in _pdfs}
+_rel = next((r for r, f in _lists.items() if slug in json.load(open(f))), None)
+if _rel is None and _names & _assets("pdf"):
+    _rel = "pdf"
+if _rel is None:
+    for r, f in _lists.items():
+        if len(_assets(r) | _names) <= 1000:
+            _rel = r
+            json.dump(json.load(open(f)) + [slug], open(f, "w"))
+            break
+    else:
+        sys.exit("every PDF release is full: add another one (see src/lib/i18n.ts)")
 subprocess.run(["gh", "release", "upload", _rel, "--repo", "krastykovyaz/bibliotheque", "--clobber"] + _pdfs, cwd=ROOT, env=_env, check=True)
-print("PDFs uploaded to the pdf release")
-sh(["git", "add", "data/books.json", "data/queue.json", f"data/texts/{slug}-{lang}.txt", f"public/covers/{slug}.webp"] + ([f"public/covers/{slug}-ru.webp"] if RU and os.path.exists(RUCOVER) else []))
+print(f"PDFs uploaded to the {_rel} release")
+sh(["git", "add", "data/books.json", "data/queue.json", "data/pdf2-slugs.json", "data/pdf3-slugs.json", f"data/texts/{slug}-{lang}.txt", f"public/covers/{slug}.webp"] + ([f"public/covers/{slug}-ru.webp"] if RU and os.path.exists(RUCOVER) else []))
 sh(["git", "commit", "-q", "-m", f"Add {B['title']} by {B['author']} to the shelf\n\nCover, reading text and PDFs, made with the book pipeline.\n\nCo-Authored-By: Claude <noreply@anthropic.com>"])
 env = dict(os.environ)
 env.pop("GH_TOKEN", None)
