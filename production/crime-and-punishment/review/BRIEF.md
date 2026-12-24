@@ -1,0 +1,18 @@
+# Second reader brief (Crime and Punishment: Dostoevsky RU vs Garnett EN)
+
+Folder: production/crime-and-punishment (run commands from there). Write ONLY your own file review/readerN.json. Do not edit any other file, do not touch other folders, no network, no git.
+
+Data: source_clean.json = Russian text (chapter keys like "1.I" = Part One, chapter I; "E.I" = Epilogue). raw/en_paras.json = English (Constance Garnett, 1914, Gutenberg), paragraph lists per chapter.
+alignment_machine.json = automatic paragraph alignment: per chapter a list of groups {"ru":[RU paragraph indexes], "en":[EN paragraph indexes]} (0-based). The aligner is length-based and is often wrong where Garnett splits or joins paragraphs differently (dialogue!).
+`python3 showal.py <chapter key>` prints one chapter group by group with the full text of both languages (group numbers are the indexes you use). A paragraph "§ * * *" is a section break present in both texts.
+
+Your job, for each chapter assigned to you, READ BOTH TEXTS IN FULL, group by group:
+1. alignment_fixes: where the groups are wrong (an EN paragraph attached to the wrong RU paragraph, a RU paragraph left with no EN, EN left with no RU, groups that should be merged or split), give replacements. Format:
+   {"chapter": "2.I", "replace_groups_from_index": 7, "replace_groups_to_index": 9, "new_groups": [{"ru":[7],"en":[8,9]}, ...], "why": "..."}
+   (indexes are group numbers of alignment_machine.json, inclusive range; the union of RU indexes and the union of EN indexes in new_groups MUST equal exactly the union in the replaced groups, in order, no paragraph lost or added, no overlap between your fixes in the same chapter). A group with "ru":[] or "en":[] is allowed ONLY when that paragraph truly has no counterpart (Garnett omitted it, or, rarely, added it). When Garnett merges or splits paragraphs, use n:m groups (several RU with several EN). Keep groups as small as the texts allow.
+2. differences: where Garnett omits, softens, adds or mistranslates: {"chapter","ru_par","en_par","kind":"omission|softening|addition|mistranslation","ru":"short Russian quote","en":"the English (or '(none)')","note":"one line"}. Record the real ones: omitted sentences or longer, changed meaning, softened religious/sexual/political/physical detail, wrong facts, names; do NOT list ordinary free phrasing. Be exact: quote what is really there; if unsure, say so in note. Paragraph numbers are the 0-based paragraph indexes (RU index in source_clean.json, EN index in raw/en_paras.json).
+3. ru_fixes: ONLY obvious scan errors in the Russian (letters wrong, Latin/Cyrillic mixes, doubled words, a word cut in half, missing space/punctuation that is clearly an error). {"chapter","old","new","why"}; "old" must be an exact substring that occurs in exactly ONE paragraph of that chapter; keep it short. Do not modernise or "correct" Dostoevsky's own spelling, dialect, stammering, repeated words or odd punctuation. When in doubt, do not fix; mention it in "uncertain".
+4. en_fixes: ONLY obvious typos or Gutenberg transcription errors in the English (same format, "old" exact and unique within the chapter). Never retranslate or improve Garnett.
+5. "uncertain": list of strings for anything you could not decide. "coverage": a plain statement of exactly what you read (chapters, group counts) and how.
+
+Output file review/readerN.json: {"alignment_fixes": [...], "differences": [...], "ru_fixes": [...], "en_fixes": [...], "uncertain": [...], "coverage": "..."}. Valid JSON (write it with python json.dump, ensure_ascii=False). Check your own alignment fixes by script (coverage equality) before finishing. Final answer to the caller: 3-6 lines: counts of fixes/differences and anything alarming.
