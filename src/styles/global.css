@@ -1106,3 +1106,5 @@ body.has-deck .reader-text p { scroll-margin-top: calc(var(--deck-h) + env(safe-
 .fav-grid img { max-width: 100%; height: auto; }
 [data-ico='heart'] { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M12 20.5S3.5 15.4 3.5 9.2A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 8.5 2.8c0 6.2-8.5 11.3-8.5 11.3z'/%3E%3C/svg%3E"); }
 [data-ico='heart-on'] { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 20.5S3.5 15.4 3.5 9.2A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 8.5 2.8c0 6.2-8.5 11.3-8.5 11.3z'/%3E%3C/svg%3E"); }
+/* verse keeps its lines */
+.reader-text p { white-space: pre-line; }

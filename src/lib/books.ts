@@ -66,7 +66,7 @@ function readText(file: string): ReadingPart[] {
     if (m) parts.push({ title: m[1], paragraphs: [] });
     else {
       if (!parts.length) parts.push({ title: '', paragraphs: [] });
-      parts[parts.length - 1].paragraphs.push(t.replace(/\s*\n\s*/g, ' '));
+      parts[parts.length - 1].paragraphs.push(t.replace(/[^\S\n]*\n\s*/g, '\n')); // a line break inside a paragraph is a line of verse
     }
   }
   return parts;
