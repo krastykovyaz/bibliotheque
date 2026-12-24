@@ -1,22 +1,14 @@
 ---
 import Read from '../../../../../views/Read.astro';
-import { books } from '../../../../../lib/books';
-import { paginate } from '../../../../../lib/reader';
+import { readingPage } from '../../../../../lib/reading-page';
 
-// One static page for every page of every book text: /read/<id>/<language>/ is page 1, then .../2/, .../3/ and so on.
-export function getStaticPaths() {
-  return books.flatMap((book) =>
-    Object.entries(book.languages)
-      .filter(([, l]) => l.readingParts && l.readingParts.length)
-      .flatMap(([code, l]) =>
-        paginate(l.readingParts!).pages.map((_, i) => ({
-          params: { id: book.id, code, page: i === 0 ? undefined : String(i + 1) },
-          props: { book, code, pageNo: i + 1 },
-        })),
-      ),
-  );
-}
-const { book, code, pageNo } = Astro.props;
+// Built when someone opens it, not in advance: over 100,000 prebuilt pages did not fit on the server's disk.
+// /read/<id>/<language>/ is page 1, then .../2/, .../3/ and so on.
+export const prerender = false;
+
+const found = readingPage(Astro.params);
+if (!found) return new Response(null, { status: 404 });
+Astro.response.headers.set('cache-control', 'public, max-age=300');
 ---
 
-<Read lang="ru" book={book} code={code} pageNo={pageNo} />
+<Read lang="ru" book={found.book} code={found.code} pageNo={found.pageNo} />

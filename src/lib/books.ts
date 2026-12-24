@@ -72,6 +72,16 @@ function readText(file: string): ReadingPart[] {
   return parts;
 }
 
+// the texts read most recently, so that turning pages does not read the file every time
+const recent = new Map<string, ReadingPart[]>();
+function cachedText(file: string): ReadingPart[] {
+  const parts = recent.get(file) ?? readText(file);
+  recent.delete(file);
+  recent.set(file, parts);
+  if (recent.size > 8) recent.delete(recent.keys().next().value!);
+  return parts;
+}
+
 export const books: Book[] = (raw as any[]).map((b) => {
   const size = imageSize(fs.readFileSync(path.join(publicDir, b.cover)));
   const languages: Record<string, BookLanguage> = {};
@@ -79,7 +89,11 @@ export const books: Book[] = (raw as any[]).map((b) => {
     const previewParagraphs = l.preview
       ? fs.readFileSync(path.join(publicDir, l.preview), 'utf8').split(/\n\s*\n/).map((x: string) => x.trim()).filter(Boolean)
       : undefined;
-    languages[code] = { ...l, videoId: parseYouTubeId(l.youtube)!, parts: l.parts?.map((x: any) => ({ ...x, videoId: parseYouTubeId(x.youtube)! })), previewParagraphs, readingParts: l.text ? readText(l.text) : undefined };
+    const language = { ...l, videoId: parseYouTubeId(l.youtube)!, parts: l.parts?.map((x: any) => ({ ...x, videoId: parseYouTubeId(x.youtube)! })), previewParagraphs };
+    // The full text is read only when a page asks for it: the site service builds reading pages on request,
+    // and holding every book in memory would not fit on the server.
+    if (l.text) Object.defineProperty(language, 'readingParts', { enumerable: true, get: () => cachedText(l.text) });
+    languages[code] = language;
   }
   return { ...b, coverWidth: size.width, coverHeight: size.height, languages };
 });
