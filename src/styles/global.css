@@ -95,6 +95,7 @@ p {
 }
 .nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.25rem;
 }
 .nav a {
@@ -102,6 +103,7 @@ p {
   font-weight: 600;
   font-size: 0.95rem;
   padding: 0.5rem 0.4rem;
+  white-space: nowrap;
 }
 .shelf {
   display: flex;

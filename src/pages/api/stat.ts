@@ -13,7 +13,7 @@ export const prerender = false;
 // .data is the one folder the site service may write to; it survives deploys.
 const FILE = process.env.STATS_FILE || path.resolve('.data/stats.json');
 const BOOKS = new Set<string>(books.map((b) => b.id));
-const PAGES = new Set(['', 'children', 'gift', 'about', 'settings']);
+const PAGES = new Set(['', 'children', 'paintings', 'gift', 'about', 'settings']);
 const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'give', 'gift-copy', 'gift-see', 'gift-postcard', 'gift-download']);
 const BOTS = /bot|crawl|spider|slurp|headless|preview|facebookexternal|curl|wget|python|monitor/i;
 
