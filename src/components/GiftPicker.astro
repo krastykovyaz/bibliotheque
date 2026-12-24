@@ -1,0 +1,70 @@
+---
+// "Not sure what to give?" for music and paintings, in the style of the book picker: who it is for, what mood,
+// then three suggestions. A tap on one chooses it in the page's own list (<select data-pick>).
+import type { UiLang } from '../lib/i18n';
+interface Props { lang: UiLang; picks: Record<string, Record<string, string[]>> }
+const { lang, picks } = Astro.props;
+const ru = lang === 'ru';
+const h = ru
+  ? { head: 'Не знаете, что подарить?', who: 'Кому', child: 'Ребёнку', adult: 'Взрослому', mood: 'Что любит' }
+  : { head: 'Not sure what to give?', who: 'For', child: 'A child', adult: 'A grown-up', mood: 'They like' };
+const moods: Record<string, string> = ru
+  ? { fairy: 'Сказки и чудеса', calm: 'Тихое', festive: 'Праздничное', love: 'Про любовь', deep: 'Подумать о жизни', nature: 'Природу', sea: 'Море', history: 'Историю' }
+  : { fairy: 'Fairy tales', calm: 'Something quiet', festive: 'Something festive', love: 'Love', deep: 'Big questions', nature: 'Nature', sea: 'The sea', history: 'History' };
+const used = [...new Set(Object.values(picks).flatMap((m) => Object.keys(m)))];
+---
+
+<fieldset class="picker" data-picker data-picks={JSON.stringify(picks)}>
+  <legend>{h.head}</legend>
+  <p><b>{h.who}</b>
+    <label><input type="radio" name="who" value="child" />{h.child}</label>
+    <label><input type="radio" name="who" value="adult" />{h.adult}</label></p>
+  <p data-moods hidden><b>{h.mood}</b>
+    {used.map((m) => <label data-mood={m}><input type="radio" name="mood" value={m} />{moods[m]}</label>)}</p>
+  <div class="picker-out" data-out></div>
+</fieldset>
+
+<script>
+  const picker = document.querySelector<HTMLElement>('[data-picker]')!;
+  const select = document.querySelector<HTMLSelectElement>('select[data-pick]')!;
+  const picks: Record<string, Record<string, string[]>> = JSON.parse(picker.dataset.picks!);
+  const out = picker.querySelector<HTMLElement>('[data-out]')!;
+  const chosen = (n: string) => picker.querySelector<HTMLInputElement>(`input[name="${n}"]:checked`)?.value;
+  picker.addEventListener('change', () => {
+    const who = chosen('who');
+    if (!who) return;
+    picker.querySelector<HTMLElement>('[data-moods]')!.hidden = false;
+    picker.querySelectorAll<HTMLElement>('[data-mood]').forEach((el) => (el.hidden = !picks[who][el.dataset.mood!]));
+    const mood = chosen('mood');
+    const ids = (mood && picks[who][mood]) || [];
+    const options = ids.map((id) => [...select.options].find((o) => o.value === id)).filter((o) => o !== undefined);
+    out.replaceChildren(...options.sort(() => Math.random() - 0.5).slice(0, 3).map((o) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = o.textContent;
+      b.setAttribute('aria-pressed', String(select.value === o.value));
+      b.addEventListener('click', () => {
+        select.value = o.value;
+        select.dispatchEvent(new Event('input', { bubbles: true }));
+        for (const x of out.children) x.setAttribute('aria-pressed', String(x === b));
+      });
+      return b;
+    }));
+  });
+</script>
+
+<style is:global>
+  .fields .picker { border: 1px dashed var(--line); border-radius: 0.8rem; padding: 0.5rem 1rem 0.75rem; margin: 0 0 0.75rem; min-width: 0; }
+  .fields .picker p[hidden] { display: none; }
+  .fields .picker legend { font: 700 1.5rem var(--font-title); padding: 0 0.35rem; }
+  .fields .picker p { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin: 0.5rem 0; }
+  .fields .picker p b { flex: 1 0 100%; }
+  .fields .picker label { display: inline-flex; align-items: center; gap: 0.35rem; margin: 0; font-weight: 400; border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.75rem; background: var(--card); cursor: pointer; }
+  .fields .picker label[hidden] { display: none; }
+  .fields .picker label:has(:checked) { background: var(--accent); color: var(--on-accent); }
+  .fields .picker input { width: auto; position: absolute; opacity: 0; }
+  .fields .picker label:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .fields .picker-out { display: grid; gap: 0.4rem; }
+  .fields .picker-out button { font: inherit; font-weight: 700; text-align: left; padding: 0.55rem 0.9rem; border-radius: 0.6rem; border: 2px solid var(--accent); background: var(--card); color: var(--accent); cursor: pointer; }
+  .fields .picker-out button[aria-pressed='true'] { background: var(--accent); color: var(--on-accent); }
+</style>

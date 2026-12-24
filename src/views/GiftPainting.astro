@@ -7,6 +7,8 @@ import { paintings as list } from '../lib/paintings';
 import { music, track } from '../lib/music';
 import moods from '../../data/painting_music.json';
 import GiftKinds from '../components/GiftKinds.astro';
+import GiftPicker from '../components/GiftPicker.astro';
+import { paintingPicks } from '../lib/picks';
 
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
@@ -27,6 +29,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
   <GiftKinds current="painting" lang={lang} />
   <div class="demo" data-demo data-cards={JSON.stringify(cards)} data-words={JSON.stringify(s)}>
     <form class="fields" onsubmit="return false">
+      <GiftPicker lang={lang} picks={paintingPicks} />
       <label>{s.pick}<select data-pick>{cards.map((c, i) => <option value={c.id}>{c.title} · {c.artist}</option>)}</select></label>
       <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
       <label>{s.msg}<textarea data-in="msg" rows="3" maxlength="200">{s.msgValue}</textarea></label>

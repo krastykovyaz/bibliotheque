@@ -6,6 +6,8 @@ import { asset, type UiLang } from '../lib/i18n';
 import { music, colour, track } from '../lib/music';
 import '../styles/records.css';
 import GiftKinds from '../components/GiftKinds.astro';
+import GiftPicker from '../components/GiftPicker.astro';
+import { musicPicks } from '../lib/picks';
 
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
@@ -23,6 +25,7 @@ const sizes = ['big', '', 'small'];
   <GiftKinds current="music" lang={lang} />
   <div class="demo" data-demo data-works={JSON.stringify(works)} data-words={JSON.stringify(s)}>
     <form class="fields" onsubmit="return false">
+      <GiftPicker lang={lang} picks={musicPicks} />
       <label>{s.pick}<select data-pick>{works.map((c, i) => <option value={c.id}>{c.title} · {c.composer}</option>)}</select></label>
       <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
       <label>{s.msg}<textarea data-in="msg" rows="3" maxlength="200">{s.msgValue}</textarea></label>
