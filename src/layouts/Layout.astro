@@ -24,6 +24,15 @@ const ruUrl = pageUrl('ru', path);
 const abs = (p: string) => new URL(p, Astro.site).href;
 const canonical = abs(lang === 'ru' ? ruUrl : enUrl);
 
+// Bottom bar on phones (and in the installed app): the five main sections.
+const tabs = [
+  { path: '/', label: t.home, icon: 'M5 4h4v16H5zM11 7h4v13h-4zM17 5l3-.5 1.5 15-3 .5zM3 21h19' },
+  { path: '/children/', label: t.children, icon: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z' },
+  { path: '/paintings/', label: lang === 'ru' ? 'Картины' : 'Paintings', icon: 'M3 4h18v16H3zM3 17l5-5 4 4 3-3 6 6M15.5 8.5h.01' },
+  { path: '/music/', label: lang === 'ru' ? 'Музыка' : 'Music', icon: 'M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z' },
+  { path: '/gift/', label: lang === 'ru' ? 'Подарить' : 'Gift', icon: 'M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7C9 7 7 6 7 4.5S9 3 10 4s2 3 2 3zm0 0c3 0 5-1 5-2.500S15 3 14 4s-2 3-2 3z' },
+];
+
 // Decorative shelf of book spines under the header.
 const spineColors = ['#7a2e22', '#2f4a3a', '#b9824a', '#28405c', '#5a3b26', '#a63d4a'];
 const spineHeights = [30, 24, 32, 20, 28, 34, 22, 30, 26];
@@ -38,7 +47,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
 <html lang={lang} data-base={pageUrl('en', '/')}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
@@ -48,6 +57,9 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     <link rel="alternate" hreflang="x-default" href={abs(enUrl)} />
     <link rel="icon" type="image/svg+xml" href={asset('/favicon.svg')} />
     <meta name="theme-color" content="#f6e0d8" />
+    <link rel="manifest" href={asset(`/app/${lang}.webmanifest`)} />
+    <link rel="apple-touch-icon" href={asset('/app/icon-180.png')} />
+    <meta name="apple-mobile-web-app-title" content="Bibliothèque" />
     <meta property="og:site_name" content={t.site} />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={share?.title ?? title} />
@@ -98,6 +110,14 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     <main id="main" class="wrap">
       <slot />
     </main>
+    <nav class="tabbar" aria-label={lang === 'ru' ? 'Разделы' : 'Sections'}>
+      {tabs.map((tab) => (
+        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path.startsWith('/book/') : path.startsWith(tab.path)) ? 'page' : undefined}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d={tab.icon} /></svg>
+          <span>{tab.label}</span>
+        </a>
+      ))}
+    </nav>
     <Booka lang={lang} />
     <div class="deck" data-deck hidden>
       <div class="deck-head">
@@ -126,6 +146,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     import '../scripts/booka.ts';
     import '../scripts/stats.ts';
     import '../scripts/player.ts';
+    import '../scripts/app.ts';
   </script>
   </body>
 </html>

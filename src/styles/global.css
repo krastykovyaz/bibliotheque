@@ -1069,3 +1069,16 @@ body.in-shell { overflow: hidden; }
 .nest.open::after { content: ''; position: absolute; left: 50%; bottom: 0; width: 170%; aspect-ratio: 1; translate: -50% 15%; border-radius: 50%; background: radial-gradient(circle, rgb(255 196 92 / 0.55), rgb(255 196 92 / 0) 65%); pointer-events: none; z-index: -1; opacity: 0; animation: doll-glow 2.2s ease-out; }
 @keyframes doll-glow { 30% { opacity: 1; transform: scale(1.05); } from { opacity: 0; transform: scale(0.5); } }
 @media (prefers-reduced-motion: reduce) { .nest.open::after { animation: none; } }
+
+/* Phones and the installed app: the main sections sit in a bar under the thumb. */
+.tabbar { display: none; }
+@media (max-width: 719px) {
+  .tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: grid; grid-template-columns: repeat(5, 1fr); padding: 0.25rem max(0.25rem, env(safe-area-inset-right)) calc(0.25rem + env(safe-area-inset-bottom)) max(0.25rem, env(safe-area-inset-left)); background: var(--card); border-top: 2px solid var(--line); }
+  .tabbar a { display: flex; flex-direction: column; align-items: center; gap: 0.1rem; min-height: 3rem; justify-content: center; font-size: 0.72rem; color: var(--text); text-decoration: none; border-radius: 12px; }
+  .tabbar svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .tabbar a[aria-current="page"] { font-weight: 800; background: var(--line); }
+  body { padding-bottom: calc(4rem + env(safe-area-inset-bottom)); }
+  /* the same sections are not listed twice */
+  .site-header .nav a:nth-child(-n+5) { display: none; }
+  html.js body .booka { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+}
