@@ -83,7 +83,7 @@ def section(lang, slug, title_en, glossary, credits, compact=False):
     shown = lambda u: html.escape(u.replace("https://www.", "").replace("https://", "").rstrip("/"))
     row = "".join(f'<div class="item"><img src="{qr_png(u)}" alt=""><b>{html.escape(lbl)}</b><span>{shown(u)}</span></div>' for lbl, u in items)
     gl = "".join(f"<dt>{html.escape(k)}</dt><dd>{v}</dd>" for k, v in glossary)
-    nb = next_book(title_en, lang)
+    nb = None     # the site no longer announces the next book (user, 2026-12-24), so the PDFs do not either
     nxt = f'<div class="next"><small>{t["next"]}</small><i>{html.escape(nb[0])}</i><em>{html.escape(nb[1])} · biblio.unilu.space</em></div>' if nb else ""
     cls = " compact tight" if compact == 2 else " compact" if compact else ""
     return (f'<section class="back{cls}"><h2>{t["notes"]}</h2><div class="qr"><div class="row">{row}</div></div>'
