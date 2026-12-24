@@ -15,7 +15,7 @@ ST=$(mktemp -d)
 for i in $(seq 1 $NEP); do mkdir -p $ST/$INC$i && cp ${PREFIX}_EP${i}_thumbnail.png $ST/$INC$i/${PREFIX}_thumbnail.png; done
 OK=0
 for t in 1 2 3 4 5 6; do
-  if COPYFILE_DISABLE=1 tar --no-xattrs -C $ST -cf - . | ssh -i $K -o IdentitiesOnly=yes -o ConnectTimeout=25 root@31.207.7.3 "tar -C /srv/bibliotheque-incoming --no-same-owner -xf - && chown -R deliver:deliver /srv/bibliotheque-incoming/$INC* && ls -d /srv/bibliotheque-incoming/$INC*/${PREFIX}_thumbnail.png | wc -l"; then OK=1; break; fi
+  if COPYFILE_DISABLE=1 tar --no-xattrs -C $ST -cf - . | ssh -i $K -o IdentitiesOnly=yes -o ConnectTimeout=25 root@$(cat "$HOME/.bibliotheque-server") "tar -C /srv/bibliotheque-incoming --no-same-owner -xf - && chown -R deliver:deliver /srv/bibliotheque-incoming/$INC* && ls -d /srv/bibliotheque-incoming/$INC*/${PREFIX}_thumbnail.png | wc -l"; then OK=1; break; fi
   echo "the main server did not take the thumbnails (try $t), waiting 2 minutes"; sleep 120
 done
 rm -rf $ST

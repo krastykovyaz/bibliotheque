@@ -7,13 +7,20 @@ import { readFileSync } from 'node:fs';
 import { mkdir, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { books } from '../../lib/books';
+import { music } from '../../lib/music';
+import { paintings } from '../../lib/paintings';
 
 export const prerender = false;
 
 // .data is the one folder the site service may write to; it survives deploys.
 const FILE = process.env.STATS_FILE || path.resolve('.data/stats.json');
 const BOOKS = new Set<string>(books.map((b) => b.id));
-const PAGES = new Set(['', 'children', 'paintings', 'gift', 'about', 'settings']);
+const PAGES = new Set(['', 'children', 'paintings', 'music', 'favorites', 'gift', 'about', 'settings']);
+// the pages of one painting and of one piece of music
+const PIECES: Record<string, Set<string>> = { paintings: new Set(paintings.map((p) => p.id)), music: new Set(music.map((w) => w.id)) };
+// a ceiling on what one minute can add, so a script cannot run the numbers up without limit
+const PER_MINUTE = 300;
+let minute = 0, inMinute = 0;
 const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'give', 'gift-copy', 'gift-see', 'gift-postcard', 'gift-download', 'gift-open']);
 const BOTS = /bot|crawl|spider|slurp|headless|preview|facebookexternal|curl|wget|python|monitor/i;
 
@@ -46,6 +53,7 @@ function page(p: string): [string, string, string] | null {
   if ((s[0] === 'book' || s[0] === 'read') && BOOKS.has(s[1])) return [s[0], s[1], ui];
   // gifts of music and of a painting are counted apart from gifts of a book
   if (s.length === 2 && s[0] === 'gift' && (s[1] === 'music' || s[1] === 'painting')) return [`gift-${s[1]}`, '', ui];
+  if (s.length === 2 && PIECES[s[0]]?.has(s[1])) return [s[0] === 'music' ? 'piece' : 'painting', s[1], ui];
   if (s.length <= 1 && PAGES.has(s[0] ?? '')) return [s[0] || 'home', '', ui];
   return null;
 }
@@ -68,6 +76,9 @@ export const POST: APIRoute = async ({ request }) => {
   if (body.c === undefined) key = `view|${kind}|${id}|${ui}`;
   else if (CLICKS.has(String(body.c))) key = `click|${String(body.c)}|${BOOKS.has(String(body.b)) ? body.b : kind.startsWith('gift-') ? kind : id}|${ui}`;
   else return done;
+  const now = Math.floor(Date.now() / 60_000);
+  if (now !== minute) [minute, inMinute] = [now, 0];
+  if (++inMinute > PER_MINUTE) return done;
   const day = (days[new Date().toISOString().slice(0, 10)] ??= {});
   day[key] = (day[key] ?? 0) + 1;
   save();

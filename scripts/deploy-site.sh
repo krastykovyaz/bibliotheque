@@ -2,9 +2,11 @@
 # Deploys the site to the main server: builds the main branch from a fresh clone for the real address,
 # copies the result over and restarts the service. Commit and push first.
 #   scripts/deploy-site.sh
-# Settings (defaults are for this project): SERVER, SERVER_KEY, SITE_URL, REPO_URL
+# Settings: SERVER (or the file ~/.bibliotheque-server with the server's address; it is not kept in git), SERVER_KEY, SITE_URL, REPO_URL
 set -euo pipefail
-SERVER=${SERVER:-root@31.207.7.3}
+SERVER=${SERVER:-root@$(cat "$HOME/.bibliotheque-server")}
+# the site generator needs Node 22.23.4 or newer
+node -e 'const [a,b,c]=process.versions.node.split(".").map(Number);process.exit(a>22||(a===22&&(b>23||(b===23&&c>=4)))?0:1)' || export PATH="/opt/homebrew/bin:$PATH"
 KEY=${SERVER_KEY:-$HOME/.ssh/id_ed25519_bibliotheque_server}
 URL=${SITE_URL:-https://biblio.unilu.space}
 REPO=${REPO_URL:-https://github.com/krastykovyaz/bibliotheque.git}
@@ -21,6 +23,8 @@ ssh_ 'git -C /opt/bibliotheque pull --ff-only -q; rm -rf /opt/bibliotheque/dist.
 send() { rsync -rlz --checksum "$@" -e "ssh -i $KEY -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 -o ServerAliveInterval=30 -o ServerAliveCountMax=10" "$TMP/src/dist/" "$SERVER:/opt/bibliotheque/dist/"; }
 send --include=/client/ --include='/client/_astro/***' --exclude='*'
 send
+# the server code loads its libraries from the checkout: reinstall them when the lock file has changed
+ssh_ 'cd /opt/bibliotheque && if ! cmp -s package-lock.json node_modules/.deployed-lock; then PATH=/opt/node/bin:$PATH npm ci --omit=dev --no-audit --no-fund >/dev/null && cp package-lock.json node_modules/.deployed-lock && echo "libraries: updated"; fi'
 ssh_ 'systemctl restart bibliotheque && sleep 3 && echo "service: $(systemctl is-active bibliotheque)"'
 send --delete
 # The PDFs and pictures are in the checkout (public/) and again in the build (dist/client): keep one copy on disk, hard-linked.

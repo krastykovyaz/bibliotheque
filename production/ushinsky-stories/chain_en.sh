@@ -36,7 +36,7 @@ KEY=~/.ssh/id_ed25519_bibliotheque_deliver
 SSHO="ssh -i $KEY -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20"
 FILES="${PREFIX}_YouTube.mp4 ${PREFIX}_youtube_description.txt ${PREFIX}.srt ${PREFIX}_thumbnail.png"
 say "sending to the main server (no READY)"
-for t in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" $FILES deliver@31.207.7.3:$SLUG/ && break; sleep 30; done
-DIFF=$(rsync -ac --dry-run -i -e "$SSHO" $FILES deliver@31.207.7.3:$SLUG/ | grep -c '^[<>]')
+for t in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" $FILES deliver@$(cat "$HOME/.bibliotheque-server"):$SLUG/ && break; sleep 30; done
+DIFF=$(rsync -ac --dry-run -i -e "$SSHO" $FILES deliver@$(cat "$HOME/.bibliotheque-server"):$SLUG/ | grep -c '^[<>]')
 [ "$DIFF" = "0" ] || fail "the copy on the main server differs ($DIFF files)"
 say "done: delivered and verified in the incoming folder WITHOUT READY; nothing uploaded"

@@ -22,4 +22,6 @@ export default defineConfig({
   build: { format: 'directory' },
   adapter: node({ mode: 'standalone' }),
   devToolbar: { enabled: false },
+  compressHTML: true, // keep the spaces between elements: newer Astro drops line breaks by default
+
 });

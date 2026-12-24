@@ -37,7 +37,7 @@ for i in $(seq 1 $N); do
   if [ $i -gt 1 ]; then
     say "waiting until part $((i-1)) has been uploaded and removed on the main server"
     for t in $(seq 1 360); do
-      L=$(rsync --list-only -e "$SSHO" deliver@31.207.7.3:$SLUG-ep$((i-1))/ 2>/dev/null); rc=$?
+      L=$(rsync --list-only -e "$SSHO" deliver@$(cat "$HOME/.bibliotheque-server"):$SLUG-ep$((i-1))/ 2>/dev/null); rc=$?
       [ $rc -eq 0 ] && ! echo "$L" | grep -q 'YouTube.mp4' && break
       sleep 60
     done
@@ -45,10 +45,10 @@ for i in $(seq 1 $N); do
   fi
   mkdir -p stage_ep$i && cp ${PREFIX}_EP$i.mp4 stage_ep$i/${PREFIX}_YouTube.mp4 && cp ${PREFIX}_EP${i}_youtube_description.txt stage_ep$i/${PREFIX}_youtube_description.txt && echo $SERIES > stage_ep$i/playlist.id
   say "sending part $i"
-  for t in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" stage_ep$i/ deliver@31.207.7.3:$D/ && break; sleep 30; done
-  DIFF=$(rsync -ac --dry-run -i -e "$SSHO" stage_ep$i/ deliver@31.207.7.3:$D/ | grep -c '^[<>]')
+  for t in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" stage_ep$i/ deliver@$(cat "$HOME/.bibliotheque-server"):$D/ && break; sleep 30; done
+  DIFF=$(rsync -ac --dry-run -i -e "$SSHO" stage_ep$i/ deliver@$(cat "$HOME/.bibliotheque-server"):$D/ | grep -c '^[<>]')
   [ "$DIFF" = "0" ] || fail "the copy of part $i differs ($DIFF files)"
-  : > READY; rsync -a -e "$SSHO" READY deliver@31.207.7.3:$D/; rm -f READY
+  : > READY; rsync -a -e "$SSHO" READY deliver@$(cat "$HOME/.bibliotheque-server"):$D/; rm -f READY
   say "part $i delivered and marked READY"
   rm -rf stage_ep$i
 done

@@ -67,11 +67,11 @@ for i in $(seq 1 $N); do
   ln ${PREFIX}_EP$i.mp4 stage_ep$i/${PREFIX}_YouTube.mp4
   cp ${PREFIX}_EP${i}_youtube_description.txt stage_ep$i/${PREFIX}_youtube_description.txt
   say "sending part $i"
-  for t in 1 2 3 4 5; do rsync -rt --partial -e "$SSHO" stage_ep$i/ deliver@31.207.7.3:$INC$i/ && break; sleep 30; done
-  DIFF=$(rsync -rtc --dry-run -i -e "$SSHO" stage_ep$i/ deliver@31.207.7.3:$INC$i/ | grep -c '^[<>]')
+  for t in 1 2 3 4 5; do rsync -rt --partial -e "$SSHO" stage_ep$i/ deliver@$(cat "$HOME/.bibliotheque-server"):$INC$i/ && break; sleep 30; done
+  DIFF=$(rsync -rtc --dry-run -i -e "$SSHO" stage_ep$i/ deliver@$(cat "$HOME/.bibliotheque-server"):$INC$i/ | grep -c '^[<>]')
   [ "$DIFF" = "0" ] || fail "the copy of part $i differs ($DIFF files); the parts are kept here"
   : > stage_ep$i/READY
-  rsync -rt -e "$SSHO" stage_ep$i/READY deliver@31.207.7.3:$INC$i/ || fail "could not drop READY for part $i"
+  rsync -rt -e "$SSHO" stage_ep$i/READY deliver@$(cat "$HOME/.bibliotheque-server"):$INC$i/ || fail "could not drop READY for part $i"
   ../pipeline/wait_uploaded.sh $INC$i || fail "part $i was not uploaded; the video is kept here"
   : > UPLOADED_EP$i; rm -rf stage_ep$i ${PREFIX}_EP$i.mp4
   say "part $i uploaded (private), local video removed"

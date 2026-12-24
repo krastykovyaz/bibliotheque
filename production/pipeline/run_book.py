@@ -23,7 +23,7 @@ PIPE = os.path.join(ROOT, "production", "pipeline")
 PY = os.path.join(PIPE, ".venv", "bin", "python")
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 REMOTE, REMOTE_DIR = "aak-llm", "bibliotheque-production"          # the production machine, folder in its home
-MAIN, MAIN_KEY, INBOX = "root@31.207.7.3", os.path.expanduser("~/.ssh/id_ed25519_bibliotheque_server"), "/srv/bibliotheque-incoming"
+MAIN, MAIN_KEY, INBOX = "root@" + open(os.path.expanduser("~/.bibliotheque-server")).read().strip(), os.path.expanduser("~/.ssh/id_ed25519_bibliotheque_server"), "/srv/bibliotheque-incoming"
 STAGES = ["check", "assets", "pdf", "audio", "video", "package", "deliver", "upload", "publish"]
 DEFAULT = STAGES[:7]
 
@@ -217,7 +217,7 @@ def st_deliver(k):
     say("aak-llm sends the video and the audio (restricted delivery key)")
     key = "~/.ssh/id_ed25519_bibliotheque_deliver"
     files = f"{k.prefix}_YouTube.mp4 {k.prefix}_audiobook.mp3 {k.prefix}_audiobook_timing.json"
-    ok, out = remote(f"cd ~/{REMOTE_DIR}/{k.slug} && sha256sum {files} > /tmp/{k.slug}.sums && rsync -a --partial -e 'ssh -i {key} -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20' {files} deliver@31.207.7.3:{k.slug}/ && cat /tmp/{k.slug}.sums", timeout=1500)
+    ok, out = remote(f"cd ~/{REMOTE_DIR}/{k.slug} && sha256sum {files} > /tmp/{k.slug}.sums && rsync -a --partial -e 'ssh -i {key} -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20' {files} deliver@$(cat ~/.bibliotheque-server):{k.slug}/ && cat /tmp/{k.slug}.sums", timeout=1500)
     if not ok:
         sys.exit("sending from aak-llm failed:\n" + out[-500:])
     sums_remote = out.strip() + "\n"

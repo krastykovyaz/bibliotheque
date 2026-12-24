@@ -10,12 +10,12 @@ ssh -n -o ConnectTimeout=25 -o BatchMode=yes aak-llm 'echo aak-llm is up' || { e
 [ -d video_assets ] || BOOK_DIR=$PWD $PY ../pipeline/make_video_assets.py
 BOOK_DIR=$PWD $PY ../pipeline/make_episode_thumbs.py >/dev/null
 for i in 1 2 3 4 5 6; do
-  ssh -n -i $K -o IdentitiesOnly=yes root@31.207.7.3 "mkdir -p /srv/bibliotheque-incoming/$SLUG-ep$i && chown deliver:deliver /srv/bibliotheque-incoming/$SLUG-ep$i"
-  scp -q -i $K -o IdentitiesOnly=yes ${PREFIX}_EP${i}_thumbnail.png root@31.207.7.3:/srv/bibliotheque-incoming/$SLUG-ep$i/${PREFIX}_thumbnail.png
-  ssh -n -i $K -o IdentitiesOnly=yes root@31.207.7.3 "chown -R deliver:deliver /srv/bibliotheque-incoming/$SLUG-ep$i"
+  ssh -n -i $K -o IdentitiesOnly=yes root@$(cat "$HOME/.bibliotheque-server") "mkdir -p /srv/bibliotheque-incoming/$SLUG-ep$i && chown deliver:deliver /srv/bibliotheque-incoming/$SLUG-ep$i"
+  scp -q -i $K -o IdentitiesOnly=yes ${PREFIX}_EP${i}_thumbnail.png root@$(cat "$HOME/.bibliotheque-server"):/srv/bibliotheque-incoming/$SLUG-ep$i/${PREFIX}_thumbnail.png
+  ssh -n -i $K -o IdentitiesOnly=yes root@$(cat "$HOME/.bibliotheque-server") "chown -R deliver:deliver /srv/bibliotheque-incoming/$SLUG-ep$i"
 done
 # free space on the main server, keeping 700 MB for the site
-BUDGET_MB=$(ssh -n -i $K -o IdentitiesOnly=yes root@31.207.7.3 "df --output=avail -BM /srv | tail -1 | tr -dc 0-9")
+BUDGET_MB=$(ssh -n -i $K -o IdentitiesOnly=yes root@$(cat "$HOME/.bibliotheque-server") "df --output=avail -BM /srv | tail -1 | tr -dc 0-9")
 BUDGET_MB=$((BUDGET_MB > 700 ? BUDGET_MB - 700 : 0))
 echo "main server: room for $BUDGET_MB MB of video"
 ssh -n aak-llm "mkdir -p ~/bibliotheque-production/pipeline ~/bibliotheque-production/$SLUG && cd ~/bibliotheque-production/$SLUG && ln -sfn ../models models"

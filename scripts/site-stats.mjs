@@ -7,12 +7,13 @@ import { homedir } from 'node:os';
 const n = Number(process.argv.find((a) => /^\d+$/.test(a)) || 30);
 const raw = process.argv.includes('--local')
   ? readFileSync('.data/stats.json', 'utf8')
-  : execFileSync('ssh', ['-n', '-i', process.env.SERVER_KEY || `${homedir()}/.ssh/id_ed25519_bibliotheque_server`, '-o', 'IdentitiesOnly=yes', '-o', 'BatchMode=yes', process.env.SERVER || 'root@31.207.7.3', 'cat /opt/bibliotheque/.data/stats.json 2>/dev/null || echo "{}"'], { encoding: 'utf8' });
+  : execFileSync('ssh', ['-n', '-i', process.env.SERVER_KEY || `${homedir()}/.ssh/id_ed25519_bibliotheque_server`, '-o', 'IdentitiesOnly=yes', '-o', 'BatchMode=yes', process.env.SERVER || `root@${readFileSync(`${homedir()}/.bibliotheque-server`, 'utf8').trim()}`, 'cat /opt/bibliotheque/.data/stats.json 2>/dev/null || echo "{}"'], { encoding: 'utf8' });
 const days = Object.entries(JSON.parse(raw)).sort().slice(-n);
 if (!days.length) {
   console.log('Nothing counted yet.');
   process.exit(0);
 }
+const pictures = {}, pieces = {};
 const views = {}, books = {}, clicks = {}, clicked = {}, perDay = {};
 const add = (o, k, v) => (o[k] = (o[k] || 0) + v);
 for (const [day, keys] of days)
@@ -21,7 +22,7 @@ for (const [day, keys] of days)
     if (type === 'view') {
       add(views, what, v);
       add(perDay, day, v);
-      if (book) add(books, book, v);
+      if (book) add(what === 'painting' ? pictures : what === 'piece' ? pieces : books, book, v);
     } else {
       add(clicks, what, v);
       if (book) add(clicked, `${what}  ${book}`, v);
@@ -36,5 +37,7 @@ console.log('\nPage views per day');
 for (const [d, v] of Object.entries(perDay).sort()) console.log(`${String(v).padStart(7)}  ${d}`);
 table('Pages', views);
 table('Books (book and reading pages)', books);
+table('Paintings (their own pages)', pictures);
+table('Music (their own pages)', pieces);
 table('Buttons', clicks);
 table('Buttons by book', clicked, 30);

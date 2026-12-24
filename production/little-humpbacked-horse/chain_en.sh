@@ -42,8 +42,8 @@ for i in $(seq 1 $N); do
   SZ=$(du -m stage_ep$i/${PREFIX}_YouTube.mp4 | cut -f1)
   if [ "$SZ" -gt 1000 ] || [ $i -gt 1 ]; then say "part $i staged in stage_ep$i ($SZ MB), NOT sent: the main server has little free disk (1.6 GB on 2026-11-28); send it by hand when the previous part is uploaded and removed"; continue; fi
   say "sending part $i (no READY)"
-  for t in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" stage_ep$i/ deliver@31.207.7.3:$D/ && break; sleep 30; done
-  DIFF=$(rsync -ac --dry-run -i -e "$SSHO" stage_ep$i/ deliver@31.207.7.3:$D/ | grep -c '^[<>]')
+  for t in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" stage_ep$i/ deliver@$(cat "$HOME/.bibliotheque-server"):$D/ && break; sleep 30; done
+  DIFF=$(rsync -ac --dry-run -i -e "$SSHO" stage_ep$i/ deliver@$(cat "$HOME/.bibliotheque-server"):$D/ | grep -c '^[<>]')
   [ "$DIFF" = "0" ] || fail "the copy of part $i differs ($DIFF files)"
   say "part $i delivered and verified"
 done

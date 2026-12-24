@@ -30,12 +30,12 @@ KEY=~/.ssh/id_ed25519_bibliotheque_deliver
 SSHO="ssh -i $KEY -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20"
 FILES="${PREFIX}_YouTube.mp4 ${PREFIX}_youtube_description.txt"
 say "sending to the main server"
-for i in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" $FILES deliver@31.207.7.3:$SLUG/ && break; sleep 30; done
+for i in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" $FILES deliver@$(cat "$HOME/.bibliotheque-server"):$SLUG/ && break; sleep 30; done
 # verify the copy with checksums (a dry run that reports any file that differs)
-DIFF=$(rsync -ac --dry-run -i -e "$SSHO" $FILES deliver@31.207.7.3:$SLUG/ | grep -c '^[<>]')
+DIFF=$(rsync -ac --dry-run -i -e "$SSHO" $FILES deliver@$(cat "$HOME/.bibliotheque-server"):$SLUG/ | grep -c '^[<>]')
 [ "$DIFF" = "0" ] || fail "the copy on the main server differs ($DIFF files)"
 say "delivered and verified; handing over to the main server (upload and cleanup)"
 : > READY
-rsync -a -e "$SSHO" READY deliver@31.207.7.3:$SLUG/ || fail "could not drop the READY marker"
+rsync -a -e "$SSHO" READY deliver@$(cat "$HOME/.bibliotheque-server"):$SLUG/ || fail "could not drop the READY marker"
 rm -f READY
 say "done: the main server takes it from here"

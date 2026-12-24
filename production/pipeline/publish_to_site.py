@@ -141,7 +141,7 @@ _rel = "pdf2" if slug in _slugs2 else "pdf"
 subprocess.run(["gh", "release", "upload", _rel, "--repo", "krastykovyaz/bibliotheque", "--clobber"] + _pdfs, cwd=ROOT, env=_env, check=True)
 print("PDFs uploaded to the pdf release")
 sh(["git", "add", "data/books.json", "data/queue.json", f"data/texts/{slug}-{lang}.txt", f"public/covers/{slug}.webp"] + ([f"public/covers/{slug}-ru.webp"] if RU and os.path.exists(RUCOVER) else []))
-sh(["git", "commit", "-q", "-m", f"Add {B['title']} by {B['author']} to the shelf\n\nCover, reading text and PDFs, made with the book pipeline.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"])
+sh(["git", "commit", "-q", "-m", f"Add {B['title']} by {B['author']} to the shelf\n\nCover, reading text and PDFs, made with the book pipeline.\n\nCo-Authored-By: Claude <noreply@anthropic.com>"])
 env = dict(os.environ)
 env.pop("GH_TOKEN", None)
 env.pop("GITHUB_TOKEN", None)

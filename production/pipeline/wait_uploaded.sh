@@ -4,7 +4,7 @@
 SSHO="ssh -i $HOME/.ssh/id_ed25519_bibliotheque_deliver -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20"
 for i in $(seq 1 240); do
   sleep 30
-  L=$(rsync --list-only -e "$SSHO" deliver@31.207.7.3:$1/ 2>/dev/null) || continue
+  L=$(rsync --list-only -e "$SSHO" deliver@$(cat "$HOME/.bibliotheque-server"):$1/ 2>/dev/null) || continue
   echo "$L" | grep -q ' UPLOAD_FAILED$' && exit 1
   echo "$L" | grep -qE '(_YouTube\.mp4| READY)$' || exit 0
 done

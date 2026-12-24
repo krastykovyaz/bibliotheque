@@ -46,11 +46,11 @@ INBOX=$SLUG-gemini
 SSHO="ssh -i $HOME/.ssh/id_ed25519_bibliotheque_deliver -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20"
 FILES="${PREFIX}_GEMINI_YouTube.mp4 ${PREFIX}_GEMINI_youtube_description.txt ${PREFIX}_thumbnail.png"
 say "sending to the main server: $INBOX"
-for i in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" $FILES deliver@31.207.7.3:$INBOX/ && break; sleep 30; done
-DIFF=$(rsync -ac --dry-run -i -e "$SSHO" $FILES deliver@31.207.7.3:$INBOX/ | grep -c '^[<>]')
+for i in 1 2 3 4 5; do rsync -a --partial -e "$SSHO" $FILES deliver@$(cat "$HOME/.bibliotheque-server"):$INBOX/ && break; sleep 30; done
+DIFF=$(rsync -ac --dry-run -i -e "$SSHO" $FILES deliver@$(cat "$HOME/.bibliotheque-server"):$INBOX/ | grep -c '^[<>]')
 [ "$DIFF" = "0" ] || fail "the copy on the main server differs ($DIFF files)"
 : > READY
-rsync -a -e "$SSHO" READY deliver@31.207.7.3:$INBOX/ || fail "could not drop the READY marker"
+rsync -a -e "$SSHO" READY deliver@$(cat "$HOME/.bibliotheque-server"):$INBOX/ || fail "could not drop the READY marker"
 rm -f READY
 ../pipeline/wait_uploaded.sh $INBOX || fail "not uploaded; the video is kept here"
 : > UPLOADED_EN_GEMINI; rm -f ${PREFIX}_GEMINI_YouTube.mp4
