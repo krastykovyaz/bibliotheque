@@ -6687,5 +6687,27 @@
       }
     },
     "coverRu": "/covers/pushkin-poems-ru.webp"
+  },
+  {
+    "id": "nekrasov-poems",
+    "author": {
+      "en": "Nikolai Nekrasov",
+      "ru": "Николай Некрасов"
+    },
+    "year": 1845,
+    "cover": "/covers/nekrasov-poems.webp",
+    "languages": {
+      "en": {
+        "title": "Selected Poems",
+        "description": "A coachman tells of his unhappy wife, peasant children peep into a barn, a bear rides to a posting station, old Mazai saves hares from the spring flood: fifteen poems by Nikolai Nekrasov, written between 1845 and 1874, in an English translation made for this edition with AI (Claude), line for line.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/nekrasov-poems-en.pdf",
+        "text": "texts/nekrasov-poems-en.txt",
+        "booklet": "/pdf/nekrasov-poems-en-booklet.pdf",
+        "bookletDuplex": "/pdf/nekrasov-poems-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/nekrasov-poems-en-a4.pdf",
+        "textNote": "A new English translation made with AI (Claude), line for line."
+      }
+    }
   }
 ]
