@@ -27,7 +27,7 @@ const s = ru
         <input type="range" min="0" max="1000" value="0" step="1" aria-label={`${s.seek}: ${t.name}`} />
         <span class="time">0:00</span>
       </div>
-      <button type="button" class="play" data-src={t.src} data-name={t.name} data-who={t.who} data-performer={t.performer} aria-label={`${s.play}: ${t.name}`}>▶</button>
+      <button type="button" class="play" data-src={t.src} data-name={t.name} data-who={t.who} data-performer={t.performer} aria-label={`${s.play}: ${t.name}`} data-ico="play"></button>
     </div>
     <h1>{t.name}</h1>
     <p class="card-author">{t.who}{w.year && ` · ${w.year}`}</p>

@@ -21,7 +21,7 @@ const s = ru
   <h1>{s.title}</h1>
   <p>{s.intro}</p>
   <SeasonBlock kind="painting" lang={lang} />
-  <SortBar lang={lang}><a class="btn btn-secondary" href={pageUrl(lang, '/gift/painting/')}>{lang === 'ru' ? 'Подарить картину' : 'Give a painting'}</a></SortBar>
+  <SortBar lang={lang} />
   <ul class="grid" data-sort-grid data-show="all">
     {list.map((p, i) => (
       <li data-title={ru ? p.title_ru : p.title_en} data-author={ru ? p.artist_ru : p.artist_en} data-year={yearOf(p.year)}>

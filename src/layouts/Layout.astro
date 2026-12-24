@@ -127,19 +127,18 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
           <p class="deck-who" data-who></p>
           <p class="deck-performer" data-performer></p>
         </div>
-        <button type="button" data-close aria-label={lang === 'ru' ? 'Выключить плеер' : 'Close the player'}>✕</button>
+        <button type="button" data-close aria-label={lang === 'ru' ? 'Выключить плеер' : 'Close the player'} data-ico="close"></button>
       </div>
       <div class="deck-controls">
-        <button type="button" data-prev aria-label={lang === 'ru' ? 'Предыдущая' : 'Previous'}>⏮</button>
-        <button type="button" class="main" data-toggle aria-label={lang === 'ru' ? 'Пуск или пауза' : 'Play or pause'}>▶</button>
-        <button type="button" data-next-track aria-label={lang === 'ru' ? 'Следующая' : 'Next'}>⏭</button>
-        <button type="button" data-shuffle aria-pressed="false" aria-label={lang === 'ru' ? 'Вперемешку' : 'Shuffle'} title={lang === 'ru' ? 'Вперемешку' : 'Shuffle'}>⇄</button>
+        <button type="button" data-prev aria-label={lang === 'ru' ? 'Предыдущая' : 'Previous'} data-ico="prev"></button>
+        <button type="button" class="main" data-toggle aria-label={lang === 'ru' ? 'Пуск или пауза' : 'Play or pause'} data-ico="play"></button>
+        <button type="button" data-next-track aria-label={lang === 'ru' ? 'Следующая' : 'Next'} data-ico="next"></button>
+        <button type="button" data-shuffle aria-pressed="false" aria-label={lang === 'ru' ? 'Вперемешку' : 'Shuffle'} title={lang === 'ru' ? 'Вперемешку' : 'Shuffle'} data-ico="shuffle"></button>
       </div>
       <div class="deck-seek">
         <input type="range" min="0" max="1000" value="0" step="1" aria-label={lang === 'ru' ? 'Перемотка' : 'Seek'} />
         <span class="time">0:00</span>
       </div>
-      <span class="deck-corner" data-corner title={lang === 'ru' ? 'Потяните, чтобы увеличить' : 'Drag to resize'} aria-hidden="true"></span>
     </div>
   <script>
     import '../scripts/search.ts';
@@ -147,6 +146,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     import '../scripts/stats.ts';
     import '../scripts/player.ts';
     import '../scripts/app.ts';
+    import '../scripts/place.ts';
   </script>
   </body>
 </html>

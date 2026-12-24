@@ -157,7 +157,7 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
                   {l.parts.map((x, k) => (
                     <div class="player js-only" data-video={x.videoId} lang={lang} hidden={!partLive[code][k]}>
                       <button class="btn" type="button" data-play>
-                        <span aria-hidden="true">▶</span> {x.title}
+                        <span data-ico="play" aria-hidden="true"></span> {x.title}
                       </button>
                       <p class="player-hint">{t.playHint}</p>
                     </div>
@@ -169,7 +169,7 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
                   {l.videoId !== 'PLACEHOLDER' && (
                     <div class="player js-only" data-video={l.videoId} lang={lang} hidden={!live[code]}>
                       <button class="btn" type="button" data-play>
-                        <span aria-hidden="true">▶</span> {t.play}
+                        <span data-ico="play" aria-hidden="true"></span> {t.play}
                       </button>
                       <p class="player-hint">{t.playHint}</p>
                     </div>

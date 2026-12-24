@@ -1,9 +1,11 @@
 // One music player for the whole site. While it plays, links open in a frame that covers the page above the player,
 // so the page that holds the sound is never left. A page inside that frame talks to the player of the page around it.
+import { member as isMember } from './member';
+
 export interface Track { src: string; name: string; who: string; performer: string }
 export interface State { src: string; playing: boolean; time: number; duration: number }
 export interface Player {
-  // card: show the floating player at once; a record played on its own page does without it
+  // card: show the player bar at once; a record played on its own page does without it
   play(queue: Track[], src: string, card?: boolean): void;
   toggle(): void;
   seek(part: number): void;
@@ -29,10 +31,28 @@ function create(): Player {
   let queue: Track[] = [], at = -1, failures = 0, dragging = false, wanted = false;
   let frame: HTMLIFrameElement | null = null;
 
+  // --- for a reader connected to Grandlivre: shuffle does not repeat, and the music goes on from where it stopped ---
+  // (kept in this browser; nothing about what was heard is sent anywhere)
+  const MEMORY = 'player-memory';
+  interface Memory { src: string; time: number; heard: string[]; shuffle: boolean }
+  let member = false, saved = 0;
+  const memory = (): Memory => {
+    try { return { src: '', time: 0, heard: [], shuffle: false, ...JSON.parse(localStorage.getItem(MEMORY) ?? '{}') }; } catch { return { src: '', time: 0, heard: [], shuffle: false }; }
+  };
+  const remember = (part: Partial<Memory>) => {
+    if (!member) return;
+    try { localStorage.setItem(MEMORY, JSON.stringify({ ...memory(), ...part })); } catch { /* not remembered */ }
+  };
+  const keepPlace = () => { if (at >= 0 && audio.currentTime > 0) remember({ src: queue[at].src, time: audio.currentTime }); };
+  isMember.then((yes) => {
+    member = yes;
+    if (member) shuffle.setAttribute('aria-pressed', String(memory().shuffle));
+  });
+
   const state = (): State => ({ src: queue[at]?.src ?? '', playing: at >= 0 && !audio.paused, time: audio.currentTime, duration: audio.duration });
   const tell = () => {
     const s = state();
-    main.textContent = s.playing ? '❚❚' : '▶';
+    main.dataset.ico = s.playing ? 'pause' : 'play';
     deck.classList.toggle('playing', s.playing);
     if (!dragging) bar.value = String(s.duration ? Math.round((s.time / s.duration) * 1000) : 0);
     time.textContent = `${clock(s.time)} / ${clock(s.duration)}`;
@@ -41,9 +61,12 @@ function create(): Player {
   };
   for (const e of ['play', 'pause', 'timeupdate', 'loadedmetadata']) audio.addEventListener(e, tell);
   audio.addEventListener('playing', () => (failures = 0));
+  audio.addEventListener('timeupdate', () => { if (Math.abs(audio.currentTime - saved) >= 5) { saved = audio.currentTime; keepPlace(); } });
+  audio.addEventListener('pause', keepPlace);
+  addEventListener('pagehide', keepPlace);
 
-  function start(i: number, remember = true) {
-    if (remember && at >= 0 && i !== at) heard.push(at);
+  function start(i: number, keepBack = true) {
+    if (keepBack && at >= 0 && i !== at) heard.push(at);
     at = i;
     if (wanted || frame) reveal();
     const track = queue[at];
@@ -52,7 +75,13 @@ function create(): Player {
     q('[data-label]').textContent = track.who;
     q('[data-performer]').textContent = track.performer;
     deck.title = `${track.name} · ${track.who}`;
-    audio.src = queue[at].src;
+    const before = memory();
+    audio.src = track.src;
+    // the recording that was broken off goes on from the same second
+    if (member && before.src === track.src && before.time > 5) audio.addEventListener('loadedmetadata', () => {
+      if (audio.src.endsWith(track.src) || audio.currentSrc.endsWith(track.src)) { if (before.time < audio.duration - 5) audio.currentTime = before.time; }
+    }, { once: true });
+    remember({ src: track.src, time: before.src === track.src ? before.time : 0, heard: [...new Set([...before.heard, track.src])] });
     audio.play().catch(tell);
     if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: track.name, artist: track.who });
     tell();
@@ -60,12 +89,21 @@ function create(): Player {
   function reveal() {
     if (!deck.hidden) return;
     deck.hidden = false;
-    restore();
+    document.body.classList.add('has-deck'); // the bar at the top: the page and the frame move down by its height
   }
   function next() {
     if (!queue.length) return;
     let i = at + 1;
-    if (shuffle.getAttribute('aria-pressed') === 'true' && queue.length > 1) do i = Math.floor(Math.random() * queue.length); while (i === at);
+    if (shuffle.getAttribute('aria-pressed') === 'true' && queue.length > 1) {
+      let fresh = queue.map((_, n) => n).filter((n) => n !== at);
+      if (member) {
+        const played = new Set(memory().heard);
+        const unheard = fresh.filter((n) => !played.has(queue[n].src));
+        if (unheard.length) fresh = unheard;
+        else remember({ heard: [] }); // all have been heard: a new round
+      }
+      i = fresh[Math.floor(Math.random() * fresh.length)];
+    }
     start(i % queue.length); // after the last one, the first again
   }
   function previous() {
@@ -85,84 +123,23 @@ function create(): Player {
   main.addEventListener('click', toggle);
   q('[data-next-track]').addEventListener('click', next);
   q('[data-prev]').addEventListener('click', previous);
-  shuffle.addEventListener('click', () => shuffle.setAttribute('aria-pressed', String(shuffle.getAttribute('aria-pressed') !== 'true')));
+  shuffle.addEventListener('click', () => {
+    const on = shuffle.getAttribute('aria-pressed') !== 'true';
+    shuffle.setAttribute('aria-pressed', String(on));
+    remember({ shuffle: on });
+  });
   bar.addEventListener('input', () => { dragging = true; seek(Number(bar.value) / 1000); });
   bar.addEventListener('change', () => (dragging = false));
   q('[data-close]').addEventListener('click', () => {
+    keepPlace();
     audio.pause();
     at = -1;
     wanted = false;
     deck.hidden = true;
+    document.body.classList.remove('has-deck');
     tell();
     if (frame) location.reload(); // the address is already that of the page on show
   });
-
-  // --- pulled by its corner the card grows: the whole title, the performer, and the composer on the record ---
-  const corner = q('[data-corner]');
-  const SMALL = 272, BIG = 310; // its own width, and the width from which the large record is shown
-  function size(width: number) {
-    // never wider than the screen, nor so large that the buttons would leave it at the bottom
-    const most = Math.max(SMALL, Math.min(480, innerWidth - 8, (innerHeight - 210) / 0.55));
-    const w = Math.round(Math.max(SMALL, Math.min(width, most)));
-    deck.style.width = w > SMALL ? `${w}px` : '';
-    deck.classList.toggle('big', w >= BIG);
-  }
-  let pull: { x: number; y: number; width: number } | null = null;
-  corner.addEventListener('pointerdown', (e) => {
-    e.stopPropagation(); // pulling the corner is not moving the card
-    const box = deck.getBoundingClientRect();
-    place(box.left, box.top);
-    pull = { x: e.clientX, y: e.clientY, width: box.width };
-    corner.setPointerCapture(e.pointerId);
-  });
-  corner.addEventListener('pointermove', (e) => {
-    if (!pull) return;
-    // sideways or downwards, whichever is further: at the right edge of the screen only "down" is left
-    const dx = e.clientX - pull.x, dy = e.clientY - pull.y;
-    size(pull.width + (Math.abs(dx) > Math.abs(dy) ? dx : dy));
-    place(deck.offsetLeft, deck.offsetTop);
-  });
-  for (const end of ['pointerup', 'pointercancel']) corner.addEventListener(end, (e) => {
-    e.stopPropagation();
-    if (!pull) return;
-    pull = null;
-    try {
-      localStorage.setItem('deck-width', String(deck.offsetWidth));
-      localStorage.setItem(KEY, JSON.stringify({ x: deck.offsetLeft, y: deck.offsetTop }));
-    } catch { /* not remembered */ }
-  });
-
-  // --- dragging the card out of the way; the place is remembered in this browser ---
-  const KEY = 'deck-place';
-  function place(left: number, top: number) {
-    const x = Math.max(4, Math.min(left, innerWidth - deck.offsetWidth - 4));
-    const y = Math.max(4, Math.min(top, innerHeight - deck.offsetHeight - 4));
-    Object.assign(deck.style, { left: `${x}px`, top: `${y}px`, right: 'auto' });
-  }
-  function restore() {
-    try {
-      size(Number(localStorage.getItem('deck-width')) || SMALL);
-      const at = JSON.parse(localStorage.getItem(KEY) ?? 'null');
-      if (at) place(at.x, at.y);
-    } catch { /* private window: the card stays in its usual corner */ }
-  }
-  let grip: { x: number; y: number } | null = null;
-  deck.addEventListener('pointerdown', (e) => {
-    if ((e.target as HTMLElement).closest('button, input, [data-corner]')) return;
-    const box = deck.getBoundingClientRect();
-    grip = { x: e.clientX - box.left, y: e.clientY - box.top };
-    deck.setPointerCapture(e.pointerId);
-    deck.classList.add('dragged');
-  });
-  deck.addEventListener('pointermove', (e) => { if (grip) place(e.clientX - grip.x, e.clientY - grip.y); });
-  for (const end of ['pointerup', 'pointercancel']) deck.addEventListener(end, () => {
-    if (!grip) return;
-    grip = null;
-    deck.classList.remove('dragged');
-    const box = deck.getBoundingClientRect();
-    try { localStorage.setItem(KEY, JSON.stringify({ x: box.left, y: box.top })); } catch { /* not remembered */ }
-  });
-  addEventListener('resize', () => { if (!deck.hidden && deck.style.left) place(deck.offsetLeft, deck.offsetTop); });
 
   // --- moving about the site while the music plays ---
   // a record paused on its own page, with no card up, does not hold the page
@@ -207,7 +184,13 @@ function create(): Player {
   });
 
   return {
-    play(list, src, card = false) { queue = list; wanted ||= card; heard.length = 0; const i = list.findIndex((t) => t.src === src); if (i >= 0) { at = -1; start(i, false); } },
+    play(list, src, card = false) {
+      queue = list; wanted ||= card; heard.length = 0;
+      // "play all": a connected reader goes on with the recording heard last
+      const last = card && member ? list.findIndex((t) => t.src === memory().src) : -1;
+      const i = last >= 0 ? last : list.findIndex((t) => t.src === src);
+      if (i >= 0) { at = -1; start(i, false); }
+    },
     toggle,
     seek,
     state,

@@ -16,7 +16,7 @@ const stop = player.subscribe((s: State) => {
     const record = play.closest('.record')!;
     const mine = play.dataset.src === s.src;
     const seek = record.querySelector<HTMLElement>('.seek')!;
-    play.textContent = mine && s.playing ? '❚❚' : '▶';
+    play.dataset.ico = mine && s.playing ? 'pause' : 'play';
     record.classList.toggle('playing', mine && s.playing);
     seek.hidden = !mine;
     if (!mine) continue;

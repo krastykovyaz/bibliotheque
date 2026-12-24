@@ -12,15 +12,15 @@ interface Props { lang: UiLang }
 const { lang } = Astro.props;
 const ru = lang === 'ru';
 const s = ru
-  ? { title: 'Музыка', intro: 'Знакомая музыка и короткая история каждой вещи. Нажмите на кнопку, чтобы услышать.', play: 'Слушать', all: '▶ Слушать всё подряд', shuffle: 'Вперемешку', prev: 'Предыдущая', next: 'Следующая', toggle: 'Пуск или пауза', seek: 'Перемотка', story: 'Читать историю' }
-  : { title: 'Music', intro: 'Well-known music, each piece with its short story. Press the button to listen.', play: 'Play', all: '▶ Play all', shuffle: 'Shuffle', prev: 'Previous', next: 'Next', toggle: 'Play or pause', seek: 'Seek', story: 'Read the story' };
+  ? { title: 'Музыка', intro: 'Знакомая музыка и короткая история каждой вещи. Нажмите на кнопку, чтобы услышать.', play: 'Слушать', all: 'Слушать всё подряд', shuffle: 'Вперемешку', prev: 'Предыдущая', next: 'Следующая', toggle: 'Пуск или пауза', seek: 'Перемотка', story: 'Читать историю' }
+  : { title: 'Music', intro: 'Well-known music, each piece with its short story. Press the button to listen.', play: 'Play', all: 'Play all', shuffle: 'Shuffle', prev: 'Previous', next: 'Next', toggle: 'Play or pause', seek: 'Seek', story: 'Read the story' };
 ---
 
 <Layout lang={lang} path="/music/" title={s.title} description={s.intro}>
   <h1>{s.title}</h1>
   <p>{s.intro}</p>
   <SeasonBlock kind="music" lang={lang} />
-  <SortBar lang={lang}><button type="button" class="btn" data-all>{s.all}</button><a class="btn btn-secondary" href={pageUrl(lang, '/gift/music/')}>{ru ? 'Подарить музыку' : 'Give music'}</a></SortBar>
+  <SortBar lang={lang}><button type="button" class="btn" data-all><span data-ico="play" aria-hidden="true"></span> {s.all}</button></SortBar>
   <ul class="grid" data-sort-grid data-show="all">
     {list.map((w: any) => (
       <li data-title={ru ? w.title_ru : w.title_en} data-author={ru ? w.composer_ru : w.composer_en} data-year={w.year || undefined}>
@@ -34,7 +34,7 @@ const s = ru
           </div>
           <div class="row">
             <a class="more" href={pageUrl(lang, `/music/${w.id}/`)}>{s.story}</a>
-            <button type="button" class="play" data-src={track(w, ru).src} data-name={track(w, ru).name} data-who={track(w, ru).who} data-performer={track(w, ru).performer} aria-label={`${s.play}: ${track(w, ru).name}`}>▶</button>
+            <button type="button" class="play" data-src={track(w, ru).src} data-name={track(w, ru).name} data-who={track(w, ru).who} data-performer={track(w, ru).performer} aria-label={`${s.play}: ${track(w, ru).name}`} data-ico="play"></button>
           </div>
         </article>
       </li>

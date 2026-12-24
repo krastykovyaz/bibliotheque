@@ -33,7 +33,7 @@ const childHaystack = ({ a, w }: (typeof childWorks)[number]) =>
   <SeasonBlock kind="book" lang={lang} />
   <p class="visually-hidden" role="status" data-search-status data-template={t.searchStatus}></p>
   <p class="note js-only" data-search-empty hidden>{t.searchEmpty}</p>
-  <SortBar lang={lang}><a class="btn btn-secondary" href={`${pageUrl(lang, '/gift/')}?kind=book`}>{lang === 'ru' ? 'Подарить книгу' : 'Give a book'}</a></SortBar>
+  <SortBar lang={lang} />
   <ul class="grid" data-search-grid>
     {
       books.map((book, i) => {

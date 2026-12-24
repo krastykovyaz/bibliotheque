@@ -1,6 +1,6 @@
 // Offline support for the installed app. Pages: the network first, the saved copy when there is none.
 // Pictures, styles and scripts: the saved copy first. Audio, video, PDFs and the server routes are left to the network.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const PAGES = 'pages-' + VERSION;
 const FILES = 'files-' + VERSION;
 const BASE = new URL('./', self.location).pathname;
