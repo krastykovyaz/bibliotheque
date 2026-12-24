@@ -6786,5 +6786,27 @@
       }
     },
     "coverRu": "/covers/lermontov-poems-ru.webp"
+  },
+  {
+    "id": "tyutchev-poems",
+    "author": {
+      "en": "Fyodor Tyutchev",
+      "ru": "Фёдор Тютчев"
+    },
+    "year": "1828–1870",
+    "cover": "/covers/tyutchev-poems.webp",
+    "languages": {
+      "en": {
+        "title": "Selected Poems",
+        "description": "Twenty lyric poems by Fyodor Tyutchev (1803–1873), from “Spring Thunderstorm” and “Silentium!” to “Russia Cannot Be Grasped” and “I met you”, in an English translation made for this edition with AI (Claude), line for line.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/tyutchev-poems-en.pdf",
+        "text": "texts/tyutchev-poems-en.txt",
+        "booklet": "/pdf/tyutchev-poems-en-booklet.pdf",
+        "bookletDuplex": "/pdf/tyutchev-poems-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/tyutchev-poems-en-a4.pdf",
+        "textNote": "A new English translation made with AI (Claude), line for line."
+      }
+    }
   }
 ]
