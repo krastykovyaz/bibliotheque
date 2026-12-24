@@ -21,7 +21,7 @@ const planned = childAuthors.flatMap((a) => a.works.filter((w) => !onShelf.has(n
 <Layout lang={lang} path="/children/" title={`${t.childrenTitle} | ${t.site}`} description={t.childrenIntro.slice(0, 155).replace(/\s+\S*$/, '') + '…'}>
   <h1>{t.childrenTitle}</h1>
   <SeasonBlock kind="children" lang={lang} />
-  <SortBar lang={lang}><a class="btn btn-secondary" href={`${pageUrl(lang, '/gift/')}?kind=book`}>{lang === 'ru' ? 'Подарить книгу' : 'Give a book'}</a></SortBar>
+  <SortBar lang={lang} />
   <ul class="grid" data-sort-grid>
     {
       shelf.map((book, i) => {

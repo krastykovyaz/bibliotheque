@@ -3,6 +3,8 @@
 // (she turns toward it) and touch her (she jumps and says something). All her words are static, written here.
 import { asset, pageUrl, type UiLang } from '../lib/i18n';
 import { books, inLang } from '../lib/books';
+import { paintings } from '../lib/paintings';
+import { music } from '../lib/music';
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
 const T = {
@@ -25,7 +27,34 @@ const T = {
 const PICKS = ['lady-with-the-little-dog', 'the-overcoat', 'how-much-land', 'the-queen-of-spades', 'the-nose', 'mumu', 'kashtanka', 'the-bronze-horseman', 'the-scarlet-flower', 'childhood', 'the-gentleman-from-san-francisco', 'the-blizzard', 'vanka', 'olesya', 'the-three-bears'];
 const offers = PICKS.map((id) => books.find((b) => b.id === id)).filter((b) => b !== undefined)
   .map((b, i) => ({ text: T.offers[i % T.offers.length].replace('{b}', inLang(b!, lang).title.replace(/[.!?…]+$/, '')), url: pageUrl(lang, '/book/' + b!.id + '/') }));
-const cfg = { hello: T.hello, tips: T.tips, offers, gift: { text: T.gift, textThis: T.giftThis, url: pageUrl(lang, '/gift/') } };
+// In the music and painting sections she speaks about music and paintings.
+const ru = lang === 'ru';
+const spread = <X,>(a: X[], n: number) => a.filter((_, i) => i % Math.max(1, Math.floor(a.length / n)) === 0).slice(0, n);
+const SECTIONS = {
+  music: {
+    gift: ru ? 'Подарить кому-нибудь музыку в матрёшке?' : 'Give someone music in a matryoshka?',
+    giftThis: ru ? 'Подарить эту музыку в матрёшке?' : 'Give this music in a matryoshka?',
+    tips: ru ? ['Нажмите на пластинку, и она заиграет.', 'Можно слушать всё подряд, пока вы читаете.', 'Сердечко сохранит музыку в избранное.']
+      : ['Press a record and it starts to play.', 'You can play them all while you read.', 'The heart keeps a piece in your favourites.'],
+    offers: spread(music, 14).map((w) => ({ text: ru ? `Послушайте «${w.title_ru}». ${w.composer_ru}.` : `Listen to “${w.title_en}”, ${w.composer_en}.`, url: pageUrl(lang, `/music/${w.id}/`) })),
+  },
+  painting: {
+    gift: ru ? 'Подарить кому-нибудь картину открыткой?' : 'Give someone a painting as a postcard?',
+    giftThis: ru ? 'Подарить эту картину открыткой?' : 'Give this painting as a postcard?',
+    tips: ru ? ['Нажмите на картину, чтобы рассмотреть поближе.', 'У каждой картины есть своя короткая история.', 'Сердечко сохранит картину в избранное.']
+      : ['Tap a painting to look closer.', 'Every painting has its short story.', 'The heart keeps a painting in your favourites.'],
+    offers: spread(paintings, 14).map((p) => ({ text: ru ? `Посмотрите «${p.title_ru}». ${p.artist_ru}.` : `See “${p.title_en}” by ${p.artist_en}.`, url: pageUrl(lang, `/paintings/${p.id}/`) })),
+  },
+};
+const path = Astro.url.pathname;
+const section = /\/(gift\/)?music(\/|$)/.test(path) ? 'music' : /\/(gift\/)?painting(s)?(\/|$)/.test(path) ? 'painting' : null;
+const S = section && SECTIONS[section];
+const cfg = {
+  hello: T.hello, tips: S ? S.tips : T.tips, offers: S ? S.offers : offers,
+  gift: S
+    ? { text: S.gift, textThis: S.giftThis, url: pageUrl(lang, `/gift/${section}/`), item: section === 'music' ? '/music/([^/]+)' : '/paintings/([^/]+)', param: 'w' }
+    : { text: T.gift, textThis: T.giftThis, url: pageUrl(lang, '/gift/'), item: '/(?:book|read)/([^/]+)', param: 'book' },
+};
 ---
 
 <aside class="booka" data-booka data-cfg={JSON.stringify(cfg)} aria-label={T.name}>

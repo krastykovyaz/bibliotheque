@@ -2,7 +2,7 @@
 // Visitors cannot talk to her. They can only move the mouse (she turns toward it, mouse left: left, right: right)
 // and touch her (hover or tap: she jumps and says something). Everything she says is static text from the page.
 interface Offer { text: string; url: string }
-interface Cfg { hello: string[]; tips: string[]; offers: Offer[]; gift: { text: string; textThis: string; url: string } }
+interface Cfg { hello: string[]; tips: string[]; offers: Offer[]; gift: { text: string; textThis: string; url: string; item: string; param: string } }
 
 const root = document.querySelector<HTMLElement>('[data-booka]');
 const reopen = document.querySelector<HTMLElement>('[data-booka-reopen]');
@@ -69,9 +69,9 @@ if (root && reopen) {
   // A click or tap on her: she offers to give a book as a present (this one, on a book's own pages).
   const offerGift = () => {
     if (location.pathname.includes('/gift/')) return say();
-    const id = location.pathname.match(/\/(?:book|read)\/([^/]+)/)?.[1];
+    const id = location.pathname.match(new RegExp(cfg.gift.item))?.[1];
     speaking = false;
-    speak(id ? cfg.gift.textThis : cfg.gift.text, id ? `${cfg.gift.url}?book=${id}` : cfg.gift.url);
+    speak(id ? cfg.gift.textThis : cfg.gift.text, id ? `${cfg.gift.url}?${cfg.gift.param}=${id}` : cfg.gift.url);
   };
   const jump = () => { if (calm) return; hero.classList.add('jump'); setTimeout(() => hero.classList.remove('jump'), 1200); };
 
@@ -122,7 +122,7 @@ if (root && reopen) {
   let greeted = false;
   try { greeted = sessionStorage.getItem('booka-hello') === '1'; sessionStorage.setItem('booka-hello', '1'); } catch {}
   // On a book's page she pops up with the offer to give it, after a short pause; elsewhere she greets once.
-  const onBook = /\/book\/[^/]+/.test(location.pathname);
+  const onBook = /\/(book|music|paintings)\/[^/]+/.test(location.pathname) && !location.pathname.includes('/gift/');
   if (onBook) setTimeout(() => { if (!root.hasAttribute('data-off')) { jump(); offerGift(); } }, 3000);
   else if (!greeted && !root.hasAttribute('data-off')) setTimeout(() => { n = 0; say(); }, 2500);
 }
