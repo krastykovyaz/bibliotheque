@@ -35,6 +35,7 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
   title={`${main.title}, ${author} | ${t.site}`}
   description={short(main.description)}
   image={asset(coverIn(book, lang))}
+  large
   ogType="book"
 >
   <article

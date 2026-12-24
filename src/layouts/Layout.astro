@@ -16,8 +16,9 @@ interface Props {
   share?: { title: string; description: string };
   ogType?: string;
   noindex?: boolean;
+  large?: boolean; // the link preview shows the picture large (a book, a painting, a piece of music)
 }
-const { lang, path, title, description, image, ogType = 'website', noindex = false, share } = Astro.props;
+const { lang, path, title, description, image, ogType = 'website', noindex = false, share, large = false } = Astro.props;
 const t = ui[lang];
 const enUrl = pageUrl('en', path);
 const ruUrl = pageUrl('ru', path);
@@ -67,7 +68,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === 'ru' ? 'ru_RU' : 'en_US'} />
     {image && <meta property="og:image" content={abs(image)} />}
-    <meta name="twitter:card" content={share ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:card" content={share || large ? 'summary_large_image' : 'summary'} />
     {share && <meta property="og:image:width" content="1200" />}
     {share && <meta property="og:image:height" content="630" />}
     {

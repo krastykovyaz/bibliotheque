@@ -18,7 +18,7 @@ const s = ru
   : { all: '← All paintings', from: 'Source', full: 'The picture on Wikimedia Commons', look: 'Click the picture to look closer', back: 'Whole picture', prev: 'Previous', next: 'Next' };
 ---
 
-<Layout lang={lang} path={`/paintings/${p.id}/`} title={`${title} · ${artist}`} description={(ru ? p.hook_ru : p.hook_en) || title} image={p.image}>
+<Layout lang={lang} path={`/paintings/${p.id}/`} title={`${title} · ${artist}`} description={(ru ? p.hook_ru : p.hook_en) || title} image={p.image} large>
   <article class="painting">
     <p><a href={pageUrl(lang, '/paintings/')}>{s.all}</a></p>
     <div class="look" data-zoom tabindex="0" aria-label={s.look}>

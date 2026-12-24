@@ -33,6 +33,31 @@ export function heart(item: Favorite, after?: () => void) {
   return b;
 }
 
+// one "share" button: the phone's own sheet, or else the link is copied; the preview comes from the page itself
+export function share(item: Favorite) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'fav share';
+  b.dataset.ico = 'share';
+  b.title = ru ? 'Поделиться' : 'Share';
+  b.setAttribute('aria-label', `${b.title}: ${item.title}`);
+  b.addEventListener('click', async (e) => {
+    e.preventDefault(); e.stopPropagation();
+    const url = new URL(favoriteUrl(item), location.origin).href;
+    try {
+      if (navigator.share) { await navigator.share({ title: item.title, url }); return; }
+      await navigator.clipboard.writeText(url);
+      const done = document.createElement('span');
+      done.className = 'copied';
+      done.setAttribute('role', 'status');
+      done.textContent = ru ? 'Ссылка скопирована' : 'Link copied';
+      b.after(done);
+      setTimeout(() => done.remove(), 2500);
+    } catch { /* the sheet was closed */ }
+  });
+  return b;
+}
+
 const text = (root: ParentNode, selector: string) => root.querySelector(selector)?.textContent?.trim() ?? '';
 
 // the cards on the shelves
@@ -40,7 +65,8 @@ for (const li of document.querySelectorAll<HTMLElement>('.grid > li')) {
   const path = [...li.querySelectorAll<HTMLAnchorElement>('a[href]')].map((a) => itemPath(a.href)).find(Boolean);
   if (!path) continue;
   li.classList.add('has-fav');
-  li.append(heart({ path, title: li.dataset.title ?? text(li, 'h2, h3'), sub: li.dataset.author ?? '', img: li.querySelector('img')?.getAttribute('src') ?? '' }));
+  const item = { path, title: li.dataset.title ?? text(li, 'h2, h3'), sub: li.dataset.author ?? '', img: li.querySelector('img')?.getAttribute('src') ?? '' };
+  li.append(heart(item), share(item));
 }
 
 // the page of one book, painting or piece
@@ -51,6 +77,7 @@ if (here && title) {
   const sub = document.title.split(/[,·|]/)[1]?.trim() ?? '';
   const line = document.createElement('p');
   line.className = 'fav-line';
-  line.append(heart({ path: here, title: title.textContent!.trim(), sub, img }));
+  const item = { path: here, title: title.textContent!.trim(), sub, img };
+  line.append(heart(item), share(item));
   title.after(line);
 }

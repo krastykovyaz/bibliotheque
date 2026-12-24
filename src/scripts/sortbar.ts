@@ -112,26 +112,55 @@ if (bar && grid && count) {
   const limits = ['6', '12', '24', '48', 'all'];
   let sort = 'shelf';
   let show = 'all';
+  let page = 0;
+
+  // previous and next, under the cards, when they do not all fit
+  const ru = lang === 'ru';
+  const turn = (label: string, step: number) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn-secondary';
+    b.textContent = label;
+    b.addEventListener('click', () => {
+      page += step;
+      remember();
+      refresh();
+      bar.scrollIntoView({ block: 'start' });
+    });
+    return b;
+  };
+  const prev = turn(ru ? '← Назад' : '← Previous', -1);
+  const next = turn(ru ? 'Дальше →' : 'Next →', 1);
+  const pager = document.createElement('div');
+  pager.className = 'pager';
+  pager.append(prev, next);
+  foot.prepend(pager);
+  const remember = () => {
+    const url = new URL(location.href);
+    if (page) url.searchParams.set('page', String(page + 1));
+    else url.searchParams.delete('page');
+    history.replaceState(null, '', url);
+  };
 
   // the limit hides the cards beyond the first N of those that match the search; the count says how many are shown of how many match
   const refresh = () => {
     const limit = show === 'all' ? Infinity : Number(show);
-    let matching = 0;
-    let shown = 0;
+    const visible: HTMLElement[] = [];
     for (const item of [...items].sort(sorters[sort])) {
-      const x = item.el;
-      if (x.hidden) {
-        x.removeAttribute('data-cut');
-        continue;
-      }
-      matching++;
-      if (matching > limit) x.setAttribute('data-cut', '');
-      else {
-        x.removeAttribute('data-cut');
-        shown++;
-      }
+      if (item.el.hidden) item.el.removeAttribute('data-cut');
+      else visible.push(item.el);
     }
-    count.textContent = (bar.dataset.showing ?? '{n}').replace('{n}', String(shown)).replace('{total}', String(matching));
+    const matching = visible.length;
+    const pages = limit === Infinity ? 1 : Math.max(1, Math.ceil(matching / limit));
+    page = Math.min(Math.max(0, page), pages - 1);
+    const from = limit === Infinity ? 0 : page * limit;
+    visible.forEach((x, k) => x.toggleAttribute('data-cut', k < from || k >= from + limit));
+    const to = Math.min(matching, from + limit);
+    const shown = pages > 1 ? `${from + 1}–${to}` : String(matching);
+    count.textContent = (bar.dataset.showing ?? '{n}').replace('{n}', shown).replace('{total}', String(matching));
+    pager.hidden = pages < 2;
+    prev.disabled = page === 0;
+    next.disabled = page >= pages - 1;
   };
   const apply = () => {
     // Sort with the CSS order property, not by moving the cards: moving a card with a lazy-loaded picture can make the picture fail to load.
@@ -149,8 +178,13 @@ if (bar && grid && count) {
   sort = sorters[params.get('sort') ?? ''] ? (params.get('sort') as string) : 'shelf';
   const usual = grid.dataset.show ?? '48'; // a grid may ask for its own default
   show = limits.includes(params.get('show') ?? '') ? (params.get('show') as string) : usual;
-  dropdown(bar.querySelector<HTMLElement>('[data-dd=sort]')!, sort, (v) => ((sort = v), apply()));
-  dropdown(bar.querySelector<HTMLElement>('[data-dd=show]')!, show, (v) => ((show = v), apply()));
-  grid.addEventListener('cardschange', refresh);
+  page = Math.max(0, (Number(params.get('page')) || 1) - 1);
+  dropdown(bar.querySelector<HTMLElement>('[data-dd=sort]')!, sort, (v) => ((sort = v), (page = 0), remember(), apply()));
+  dropdown(bar.querySelector<HTMLElement>('[data-dd=show]')!, show, (v) => ((show = v), (page = 0), remember(), apply()));
+  grid.addEventListener('cardschange', () => {
+    page = 0;
+    remember();
+    refresh();
+  });
   apply();
 }

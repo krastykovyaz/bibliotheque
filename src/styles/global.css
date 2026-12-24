@@ -1108,3 +1108,15 @@ body.has-deck .reader-text p { scroll-margin-top: calc(var(--deck-h) + env(safe-
 [data-ico='heart-on'] { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 20.5S3.5 15.4 3.5 9.2A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 8.5 2.8c0 6.2-8.5 11.3-8.5 11.3z'/%3E%3C/svg%3E"); }
 /* verse keeps its lines */
 .reader-text p { white-space: pre-line; }
+/* Share: beside the heart */
+.grid > li > .fav.share { right: auto; left: 0.4rem; }
+.fav-line { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.copied { font-size: 0.8rem; font-weight: 700; background: var(--card); border: 2px solid var(--line); border-radius: 10px; padding: 0.3rem 0.6rem; }
+.grid > li > .copied { position: absolute; top: 3.4rem; left: 0.4rem; z-index: 3; }
+[data-ico='share'] { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 15V3M8 7l4-4 4 4M5 11v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9'/%3E%3C/svg%3E"); }
+/* previous / next under a list */
+.pager { display: flex; gap: 0.6rem; margin-right: auto; }
+.pager[hidden] { display: none; }
+.pager .btn:disabled { opacity: 0.4; cursor: default; }
+.sort-foot { flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+[data-sortbar] { scroll-margin-top: 6rem; }
