@@ -14,14 +14,17 @@ const next = paintings[(at + 1) % paintings.length];
 const title = ru ? p.title_ru : p.title_en;
 const artist = ru ? p.artist_ru : p.artist_en;
 const s = ru
-  ? { all: '← Все картины', from: 'Источник', full: 'Картина на Викискладе', prev: 'Предыдущая', next: 'Следующая' }
-  : { all: '← All paintings', from: 'Source', full: 'The picture on Wikimedia Commons', prev: 'Previous', next: 'Next' };
+  ? { all: '← Все картины', from: 'Источник', full: 'Картина на Викискладе', look: 'Нажмите на картину, чтобы приблизить', back: 'Вся картина', prev: 'Предыдущая', next: 'Следующая' }
+  : { all: '← All paintings', from: 'Source', full: 'The picture on Wikimedia Commons', look: 'Click the picture to look closer', back: 'Whole picture', prev: 'Previous', next: 'Next' };
 ---
 
 <Layout lang={lang} path={`/paintings/${p.id}/`} title={`${title} · ${artist}`} description={(ru ? p.hook_ru : p.hook_en) || title} image={p.image}>
   <article class="painting">
     <p><a href={pageUrl(lang, '/paintings/')}>{s.all}</a></p>
-    <img src={p.image} alt={`${title}, ${artist}`} />
+    <div class="look" data-zoom tabindex="0" aria-label={s.look}>
+      <img src={p.image} alt={`${title}, ${artist}`} draggable="false" />
+      <button type="button" class="btn btn-secondary" data-zoom-out hidden>{s.back}</button>
+    </div>
     <h1>{title}</h1>
     <p class="card-author">{artist} · {p.year}</p>
     <p>{ru ? p.story_ru : p.story_en}</p>
@@ -36,9 +39,18 @@ const s = ru
   </article>
 </Layout>
 
+<script>
+  import { zoomable } from '../scripts/zoom';
+  document.querySelectorAll<HTMLElement>('[data-zoom]').forEach(zoomable);
+</script>
+
 <style>
   .painting { max-width: 46rem; margin: 0 auto; }
-  img { display: block; max-width: 100%; max-height: 75vh; margin: 0 auto; border-radius: 14px; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); }
+  .look { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; overflow: hidden; border-radius: 14px; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); cursor: zoom-in; touch-action: pan-y; user-select: none; }
+  .look.zoomed { cursor: grab; touch-action: none; }
+  img { display: block; max-width: 100%; max-height: 75vh; transform-origin: 0 0; }
+  .look button { position: absolute; top: 0.6rem; right: 0.6rem; background: var(--card); }
+  .look button[hidden] { display: none; }
   .file { text-decoration: none; font-size: 1.1rem; padding: 0 0.3rem; }
   .walk { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 </style>
