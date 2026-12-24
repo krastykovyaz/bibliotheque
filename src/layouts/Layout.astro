@@ -35,7 +35,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-base={pageUrl('en', '/')}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -103,6 +103,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
   <script>
     import '../scripts/search.ts';
     import '../scripts/booka.ts';
+    import '../scripts/stats.ts';
   </script>
   </body>
 </html>

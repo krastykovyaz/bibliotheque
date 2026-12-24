@@ -1,0 +1,73 @@
+// POST /api/stat  {"p": "<page path>", "c": "<button name, optional>"}
+// The site's own visit counter: daily totals only. No cookies, and no IP address, browser name or other
+// trace of the visitor is stored. Every key is built here from a known page and a known button, so the
+// file cannot be filled with arbitrary text. Read it with: node scripts/site-stats.mjs
+import type { APIRoute } from 'astro';
+import { readFileSync } from 'node:fs';
+import { mkdir, rename, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { books } from '../../lib/books';
+
+export const prerender = false;
+
+// .data is the one folder the site service may write to; it survives deploys.
+const FILE = process.env.STATS_FILE || path.resolve('.data/stats.json');
+const BOOKS = new Set<string>(books.map((b) => b.id));
+const PAGES = new Set(['', 'children', 'gift', 'about', 'settings']);
+const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'give', 'gift-copy', 'gift-see', 'gift-postcard', 'gift-download']);
+const BOTS = /bot|crawl|spider|slurp|headless|preview|facebookexternal|curl|wget|python|monitor/i;
+
+type Days = Record<string, Record<string, number>>;
+let days: Days = {};
+try {
+  days = JSON.parse(readFileSync(FILE, 'utf8'));
+} catch {
+  // no file yet
+}
+
+let timer: NodeJS.Timeout | undefined;
+function save() {
+  timer ??= setTimeout(async () => {
+    timer = undefined;
+    try {
+      await mkdir(path.dirname(FILE), { recursive: true });
+      await writeFile(`${FILE}.tmp`, JSON.stringify(days));
+      await rename(`${FILE}.tmp`, FILE);
+    } catch (e) {
+      console.error('stats not saved:', (e as Error).message);
+    }
+  }, 5000);
+}
+
+// "/ru/book/<id>/" -> ["book", "<id>", "ru"]; unknown pages give null
+function page(p: string): [string, string, string] | null {
+  const s = p.split('/').filter(Boolean);
+  const ui = s[0] === 'ru' ? (s.shift(), 'ru') : 'en';
+  if ((s[0] === 'book' || s[0] === 'read') && BOOKS.has(s[1])) return [s[0], s[1], ui];
+  if (s.length <= 1 && PAGES.has(s[0] ?? '')) return [s[0] || 'home', '', ui];
+  return null;
+}
+
+export const POST: APIRoute = async ({ request }) => {
+  const done = new Response(null, { status: 204 });
+  if (BOTS.test(request.headers.get('user-agent') || '')) return done;
+  let body: { p?: unknown; c?: unknown; b?: unknown };
+  try {
+    const text = await request.text();
+    if (text.length > 300) return done;
+    body = JSON.parse(text);
+  } catch {
+    return done;
+  }
+  const at = page(String(body.p ?? ''));
+  if (!at) return done;
+  const [kind, id, ui] = at;
+  let key: string;
+  if (body.c === undefined) key = `view|${kind}|${id}|${ui}`;
+  else if (CLICKS.has(String(body.c))) key = `click|${String(body.c)}|${BOOKS.has(String(body.b)) ? body.b : id}|${ui}`;
+  else return done;
+  const day = (days[new Date().toISOString().slice(0, 10)] ??= {});
+  day[key] = (day[key] ?? 0) + 1;
+  save();
+  return done;
+};

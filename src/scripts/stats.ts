@@ -1,0 +1,52 @@
+// Tells our own counter (src/pages/api/stat.ts) which page was opened and which button was pressed.
+// No cookies. A browser that opened any page with ?nostats=1 is not counted (?nostats=0 counts it again).
+const base = document.documentElement.dataset.base ?? '/';
+const off = () => {
+  try {
+    const q = new URLSearchParams(location.search).get('nostats');
+    if (q === '1') localStorage.setItem('nostats', '1');
+    if (q === '0') localStorage.removeItem('nostats');
+    return localStorage.getItem('nostats') === '1';
+  } catch {
+    return false;
+  }
+};
+
+if (!off() && !navigator.webdriver) {
+  const here = () => '/' + location.pathname.slice(base.length).replace(/^\//, '');
+  const send = (c?: string, b?: string) =>
+    navigator.sendBeacon?.(`${base}api/stat`, new Blob([JSON.stringify({ p: here(), c, b })], { type: 'application/json' }));
+  send();
+
+  // the first rule that matches names the button
+  const rules: [string, string][] = [
+    ['[data-season] a[href*="/gift/"]', 'season-gift'],
+    ['[data-season] a', 'season-read'],
+    ['a.card-link', 'cover'],
+    ['a[download][href*="booklet"]', 'pdf-booklet'],
+    ['a[download][href*="-a4"]', 'pdf-a4'],
+    ['a[download]', 'pdf-screen'],
+    ['.download summary', 'download-open'],
+    ['details summary.btn', 'preview'],
+    ['[data-play], a.watch-btn', 'listen'],
+    ['[data-copy]', 'gift-copy'],
+    ['[data-see]', 'gift-see'],
+    ['[data-postcard]', 'gift-postcard'],
+    ['[data-download]', 'gift-download'],
+    ['main a[href*="/gift/?book="]', 'give'],
+    ['main a[href*="/read/"]', 'read'],
+  ];
+  document.addEventListener(
+    'click',
+    (e) => {
+      const el = e.target as Element;
+      const hit = rules.find(([sel]) => el.closest(sel));
+      if (!hit) return;
+      // on the front page and the gift page the book is not in the address
+      const href = el.closest('a')?.getAttribute('href') ?? '';
+      const book = href.match(/\/book\/([a-z0-9-]+)\//)?.[1] ?? href.match(/[?&]book=([a-z0-9-]+)/)?.[1] ?? document.querySelector<HTMLInputElement>('[data-gift] [name="b"]')?.value;
+      send(hit[1], book);
+    },
+    true,
+  );
+}

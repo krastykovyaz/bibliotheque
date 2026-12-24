@@ -14,5 +14,10 @@ const t = ui[lang];
     <h1>{t.aboutTitle}</h1>
     <p>{t.aboutP1}</p>
     <p>{t.aboutP2}</p>
+    <p>
+      {lang === 'ru'
+        ? 'Мы считаем, какие страницы открывают и какие кнопки нажимают: только общие числа за день, без cookie и без сведений о посетителе.'
+        : 'We count which pages are opened and which buttons are pressed: daily totals only, with no cookies and nothing about the visitor.'}
+    </p>
   </div>
 </Layout>

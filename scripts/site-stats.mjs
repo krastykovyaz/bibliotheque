@@ -1,0 +1,40 @@
+#!/usr/bin/env node
+// Prints what visitors opened and pressed:  node scripts/site-stats.mjs [days, default 30] [--local]
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { homedir } from 'node:os';
+
+const n = Number(process.argv.find((a) => /^\d+$/.test(a)) || 30);
+const raw = process.argv.includes('--local')
+  ? readFileSync('.data/stats.json', 'utf8')
+  : execFileSync('ssh', ['-n', '-i', process.env.SERVER_KEY || `${homedir()}/.ssh/id_ed25519_bibliotheque_server`, '-o', 'IdentitiesOnly=yes', '-o', 'BatchMode=yes', process.env.SERVER || 'root@31.207.7.3', 'cat /opt/bibliotheque/.data/stats.json 2>/dev/null || echo "{}"'], { encoding: 'utf8' });
+const days = Object.entries(JSON.parse(raw)).sort().slice(-n);
+if (!days.length) {
+  console.log('Nothing counted yet.');
+  process.exit(0);
+}
+const views = {}, books = {}, clicks = {}, clicked = {}, perDay = {};
+const add = (o, k, v) => (o[k] = (o[k] || 0) + v);
+for (const [day, keys] of days)
+  for (const [key, v] of Object.entries(keys)) {
+    const [type, what, book] = key.split('|');
+    if (type === 'view') {
+      add(views, what, v);
+      add(perDay, day, v);
+      if (book) add(books, book, v);
+    } else {
+      add(clicks, what, v);
+      if (book) add(clicked, `${what}  ${book}`, v);
+    }
+  }
+const table = (title, o, top = 20) => {
+  console.log(`\n${title}`);
+  for (const [k, v] of Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, top)) console.log(`${String(v).padStart(7)}  ${k}`);
+};
+console.log(`${days[0][0]} to ${days.at(-1)[0]} (UTC days)`);
+console.log('\nPage views per day');
+for (const [d, v] of Object.entries(perDay).sort()) console.log(`${String(v).padStart(7)}  ${d}`);
+table('Pages', views);
+table('Books (book and reading pages)', books);
+table('Buttons', clicks);
+table('Buttons by book', clicked, 30);
