@@ -1,82 +1,68 @@
 ---
-// Paintings with a short story each. Nothing is stored on our server but this list: the picture and the text
-// come from Wikipedia in the visitor's browser when the card comes into view. Text is CC BY-SA, so every card
-// names its source and licence.
+// Paintings as tiles like the books, each with a short story. Our server keeps only data/paintings.json (the story
+// and where the picture is); the picture itself comes from Wikimedia Commons in the visitor's browser.
 import Layout from '../layouts/Layout.astro';
+import list from '../../data/paintings.json';
+import SortBar from '../components/SortBar.astro';
 import type { UiLang } from '../lib/i18n';
 
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
 const ru = lang === 'ru';
-// [Russian article, English article or '', artist RU, artist EN]
-const list = [
-  ['Грачи прилетели', 'The Rooks Have Returned', 'Алексей Саврасов', 'Alexei Savrasov'],
-  ['Утро в сосновом лесу', 'Morning in a Pine Forest', 'Иван Шишкин', 'Ivan Shishkin'],
-  ['Девочка с персиками', 'Girl with Peaches', 'Валентин Серов', 'Valentin Serov'],
-  ['Бурлаки на Волге', 'Barge Haulers on the Volga', 'Илья Репин', 'Ilya Repin'],
-  ['Богатыри (картина Васнецова)', '', 'Виктор Васнецов', 'Viktor Vasnetsov'],
-  ['Неизвестная (картина)', 'Portrait of an Unknown Woman', 'Иван Крамской', 'Ivan Kramskoi'],
-  ['Девятый вал (картина Айвазовского)', 'The Ninth Wave', 'Иван Айвазовский', 'Ivan Aivazovsky'],
-  ['Боярыня Морозова', 'Boyaryna Morozova (painting)', 'Василий Суриков', 'Vasily Surikov'],
-  ['Тройка (картина)', '', 'Василий Перов', 'Vasily Perov'],
-  ['Алёнушка', '', 'Виктор Васнецов', 'Viktor Vasnetsov'],
-].filter((p) => ru || p[1]);
+// the first year in the text, for sorting ("1880-1881" counts as 1880)
+const yearOf = (year: unknown) => Number(/[0-9]{4}/.exec(String(year))?.[0]) || undefined;
 const s = ru
-  ? { title: 'Картины', intro: 'Знакомые картины и короткая история каждой.', loading: 'Загружаем…', failed: 'Не удалось загрузить из Википедии.', source: 'Текст: Википедия, CC BY-SA 4.0' }
-  : { title: 'Paintings', intro: 'Well-known Russian paintings, each with its short story.', loading: 'Loading…', failed: 'Could not load it from Wikipedia.', source: 'Text: Wikipedia, CC BY-SA 4.0' };
+  ? { title: 'Картины', intro: 'Знакомые картины и короткая история каждой. Нажмите на картину.', close: 'Закрыть', more: 'Читать историю →', from: 'Источник', full: 'Картина на Викискладе' }
+  : { title: 'Paintings', intro: 'Well-known Russian paintings, each with its short story. Tap a painting.', close: 'Close', more: 'Read the story →', from: 'Source', full: 'The picture on Wikimedia Commons' };
 ---
 
 <Layout lang={lang} path="/paintings/" title={s.title} description={s.intro}>
   <h1>{s.title}</h1>
   <p>{s.intro}</p>
-  <ul class="paintings" data-wiki={ru ? 'ru' : 'en'} data-failed={s.failed}>
-    {list.map((p) => (
-      <li class="painting" data-title={p[ru ? 0 : 1]}>
-        <a data-art target="_blank" rel="noopener noreferrer"></a>
-        <h2>{ru ? p[0].replace(/ \(.*\)/, '') : p[1].replace(/ \(.*\)/, '')}</h2>
-        <p class="card-author">{ru ? p[2] : p[3]}</p>
-        <p data-story>{s.loading}</p>
-        <p class="label"><a data-source target="_blank" rel="noopener noreferrer">{s.source}</a></p>
+  <SortBar lang={lang} />
+  <ul class="grid" data-sort-grid data-show="all">
+    {list.map((p, i) => (
+      <li data-title={ru ? p.title_ru : p.title_en} data-author={ru ? p.artist_ru : p.artist_en} data-year={yearOf(p.year)}>
+        <button type="button" class="tile" data-open={i}>
+          <img src={p.image} alt="" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />
+          <span class="over">
+            <span class="hook">{(ru ? p.hook_ru : p.hook_en) || (ru ? p.title_ru : p.title_en)}</span>
+            <span>{(ru ? p.hook_ru : p.hook_en) && `${ru ? p.title_ru : p.title_en}, `}{ru ? p.artist_ru : p.artist_en}</span>
+          </span>
+        </button>
+        <dialog data-story={i} aria-labelledby={`painting-${i}`}>
+          <img src={p.image} alt={ru ? p.title_ru : p.title_en} loading="lazy" />
+          <h2 id={`painting-${i}`}>{ru ? p.title_ru : p.title_en}</h2>
+          <p class="card-author">{ru ? p.artist_ru : p.artist_en} · {p.year}</p>
+          <p>{ru ? p.story_ru : p.story_en}</p>
+          <p class="label">
+            {s.from}: {p.sources.map((x, k) => <>{k > 0 && ', '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a></>)}
+            <br /><a href={p.commons_page} target="_blank" rel="noopener noreferrer">{s.full}</a>
+          </p>
+          <form method="dialog"><button class="btn">{s.close}</button></form>
+        </dialog>
       </li>
     ))}
   </ul>
 </Layout>
 
 <script>
-  const root = document.querySelector<HTMLElement>('.paintings')!;
-  const load = async (card: HTMLElement) => {
-    const story = card.querySelector<HTMLElement>('[data-story]')!;
-    try {
-      const r = await fetch(`https://${root.dataset.wiki}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(card.dataset.title!.replaceAll(' ', '_'))}`);
-      if (!r.ok) throw new Error(String(r.status));
-      const d = await r.json();
-      story.textContent = d.extract;
-      const page = d.content_urls.desktop.page;
-      card.querySelector<HTMLAnchorElement>('[data-source]')!.href = page;
-      if (d.thumbnail) {
-        const img = new Image();
-        img.alt = card.querySelector('h2')!.textContent ?? '';
-        img.onerror = () => { img.onerror = null; img.src = d.thumbnail.source; };
-        // Wikimedia serves fixed widths only; 960 is one of them
-        img.src = d.thumbnail.source.replace(/\/\d+px-/, '/960px-');
-        const art = card.querySelector<HTMLAnchorElement>('[data-art]')!;
-        art.href = d.originalimage?.source ?? page;
-        art.append(img);
-      }
-    } catch {
-      story.textContent = root.dataset.failed!;
-    }
-  };
-  const seen = new IntersectionObserver((entries) => {
-    for (const e of entries) if (e.isIntersecting) { seen.unobserve(e.target); load(e.target as HTMLElement); }
-  }, { rootMargin: '300px' });
-  root.querySelectorAll('.painting').forEach((c) => seen.observe(c));
+  document.addEventListener('click', (e) => {
+    const el = e.target as HTMLElement;
+    const open = el.closest<HTMLElement>('[data-open]');
+    if (open) document.querySelector<HTMLDialogElement>(`[data-story="${open.dataset.open}"]`)?.showModal();
+    // a click on the darkened page around the story closes it
+    else if (el instanceof HTMLDialogElement) el.close();
+  });
 </script>
 
 <style>
-  .paintings { list-style: none; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
-  .painting { background: var(--card); border-radius: 1rem; padding: 1rem; }
-  .painting h2 { margin: 0.75rem 0 0; }
-  /* the picture is added by the script, so it needs a global selector */
-  .painting :global(img) { display: block; width: 100%; height: 16rem; object-fit: contain; }
+  .tile { position: relative; display: block; width: 100%; border: 0; padding: 0; border-radius: 14px; overflow: hidden; background: #2b211c; color: #fff; font: inherit; text-align: left; cursor: pointer; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); }
+  .tile img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; transition: transform 0.3s ease; }
+  .tile:hover img, .tile:focus-visible img { transform: scale(1.04); }
+  .over { position: absolute; inset: auto 0 0 0; display: flex; flex-direction: column; gap: 0.35rem; padding: 3.5rem 0.9rem 0.9rem; background: linear-gradient(transparent, rgb(0 0 0 / 0.65) 35%, rgb(0 0 0 / 0.88)); font-size: 0.95rem; }
+  .hook { font-weight: 800; font-size: 1.15rem; line-height: 1.35; }
+  dialog { width: min(40rem, 92vw); max-height: 90vh; border: 0; border-radius: 1rem; padding: 1.25rem; background: var(--card); color: var(--text); }
+  dialog::backdrop { background: rgb(0 0 0 / 0.55); }
+  dialog img { display: block; max-width: 100%; max-height: 55vh; margin: 0 auto; }
 </style>
