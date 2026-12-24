@@ -7,14 +7,20 @@ import { paintings } from '../lib/paintings';
 import { music, colour } from '../lib/music';
 import { holidays } from '../lib/holidays';
 import '../styles/records.css';
-interface Props { kind: 'book' | 'painting' | 'music'; lang?: UiLang }
+interface Props { kind: 'book' | 'children' | 'painting' | 'music'; lang?: UiLang }
 const { kind, lang = 'ru' } = Astro.props;
 const ru = lang === 'ru';
+// the children's page has its own book for each holiday
+const forChildren: Record<string, string> = {
+  newyear: 'moroz-ivanovich', valentine: 'the-scarlet-flower', defender: 'the-tale-of-tsar-saltan', march8: 'the-sleeping-princess',
+  easter: 'the-alyonushka-tales', victory: 'grey-neck', children: 'the-three-bears', pushkin: 'the-tale-of-the-golden-cockerel',
+  school: 'filipok', teacher: 'ushinsky-stories', mother: 'the-alyonushka-tales',
+};
 
 const blocks = holidays.map((h) => {
   const head = { key: h.key, label: ru ? h.label : h.labelEn };
-  if (kind === 'book') {
-    const b = books.find((x) => x.id === h.book.id);
+  if (kind === 'book' || kind === 'children') {
+    const b = books.find((x) => x.id === (kind === 'children' ? forChildren[h.key] : h.book.id));
     return b && { ...head, book: b, title: inLang(b, lang).title, who: authorIn(b, lang), disc: undefined,
       text: `${ru ? h.book.ru : h.book.en} ${ru ? 'Прочитайте сами или подарите с открыткой.' : 'Read it yourself, or give it with a postcard.'}`,
       img: asset(coverIn(b, lang)), read: ru ? 'Читать книгу' : 'Read the book', more: pageUrl(lang, `/book/${b.id}/`),
@@ -31,19 +37,12 @@ const blocks = holidays.map((h) => {
 }).filter((x) => !!x);
 ---
 {blocks.map((s) => (
-  <aside class="season" data-season={s.key} hidden aria-labelledby={`season-${s.key}`}>
-    {s.disc ? <span class="disc" style={`--c:${s.disc}`} aria-hidden="true"><span>{s.who}</span></span>
-      : <img class={s.book ? undefined : 'wide'} src={s.img} width={s.book?.coverWidth} height={s.book?.coverHeight} alt="" loading="lazy" />}
-    <div>
-      <p class="label">{s.label}</p>
-      <h2 id={`season-${s.key}`}>{s.title}</h2>
-      <p class="card-author">{s.who}</p>
-      <p>{s.text}</p>
-      <p class="season-actions">
-        <a class="btn" href={s.more}>{s.read}</a>
-        <a class="btn btn-secondary" href={s.send}>{s.gift}</a>
-      </p>
-    </div>
+  <aside class="season-strip" data-season={s.key} hidden>
+    <a href={s.more} aria-label={`${s.label}: ${s.title}, ${s.who}`} title={`${s.title} · ${s.who}`}>
+      {s.disc ? <span class="disc" style={`--c:${s.disc}`} aria-hidden="true"></span>
+        : <img class={s.book ? undefined : 'wide'} src={s.img} alt="" />}
+      <span class="words"><b>{s.label}</b>{(kind === 'music' || kind === 'children') && <span>{kind === 'music' ? s.who : s.title}</span>}</span>
+    </a>
   </aside>
 ))}
 
@@ -56,7 +55,12 @@ const blocks = holidays.map((h) => {
 </script>
 
 <style>
-  .season img.wide { width: clamp(7rem, 28vw, 13rem); }
-  .disc { flex: none; width: clamp(6rem, 24vw, 10rem); aspect-ratio: 1; }
-  .disc span { font-size: 0.75rem; }
+  /* one line, so it does not look like an advertisement: a small picture and the occasion */
+  .season-strip a { display: flex; align-items: center; gap: 0.75rem; margin: 0.5rem 0 0.75rem; padding: 0.4rem 0.75rem; border-radius: 16px; background: var(--card); border: 2px solid var(--line); color: var(--text); text-decoration: none; }
+  img { width: 3rem; height: 3rem; object-fit: cover; border-radius: 8px; flex: none; }
+  img.wide { width: 4.25rem; }
+  .disc { flex: none; width: 3rem; height: 3rem; }
+  .words { display: flex; flex-direction: column; line-height: 1.25; }
+  .words b { font: 700 1.3rem/1.1 var(--font-title); }
+  .words span { font-size: 0.9rem; color: var(--muted); }
 </style>

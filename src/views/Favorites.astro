@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { ui, type UiLang } from '../lib/i18n';
+
+interface Props { lang: UiLang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const title = ru ? 'Избранное' : 'Favourites';
+const empty = ru ? 'Здесь пока пусто. Нажмите сердечко на книге, картине или музыке.' : 'Nothing here yet. Press the heart on a book, a painting or a piece of music.';
+const note = ru ? 'Избранное хранится в этом браузере.' : 'Favourites are kept in this browser.';
+---
+<Layout lang={lang} path="/favorites/" title={`${title} | ${ui[lang].site}`} description={note} noindex>
+  <h1>{title}</h1>
+  <p class="note" data-fav-empty hidden>{empty}</p>
+  <ul class="grid fav-grid" data-fav-grid></ul>
+  <p class="note">{note}</p>
+</Layout>
+
+<script>
+  import { favorites, favoriteUrl, heart } from '../scripts/favorites';
+  const grid = document.querySelector<HTMLElement>('[data-fav-grid]')!;
+  const empty = document.querySelector<HTMLElement>('[data-fav-empty]')!;
+  function draw() {
+    const list = favorites();
+    empty.hidden = list.length > 0;
+    grid.replaceChildren(...list.map((f) => {
+      const li = document.createElement('li');
+      li.className = 'has-fav';
+      const card = document.createElement('article');
+      card.className = 'card';
+      const link = document.createElement('a');
+      link.className = 'card-link';
+      link.href = favoriteUrl(f);
+      if (f.img) { const img = new Image(); img.src = f.img; img.alt = ''; img.loading = 'lazy'; link.append(img); }
+      const name = document.createElement('h2');
+      name.className = 'card-title';
+      name.textContent = f.title;
+      const who = document.createElement('span');
+      who.className = 'card-author';
+      who.textContent = f.sub;
+      link.append(name, who);
+      card.append(link);
+      li.append(card, heart(f, draw));
+      return li;
+    }));
+  }
+  draw();
+</script>

@@ -93,6 +93,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
           <a href={pageUrl(lang, '/paintings/')}>{lang === 'ru' ? 'Картины' : 'Paintings'}</a>
           <a href={pageUrl(lang, '/music/')}>{lang === 'ru' ? 'Музыка' : 'Music'}</a>
           <a href={pageUrl(lang, '/gift/')}>{lang === 'ru' ? 'Подарить' : 'Gift'}</a>
+          <a href={pageUrl(lang, '/favorites/')}>{lang === 'ru' ? 'Избранное' : 'Favourites'}</a>
           <a href={pageUrl(lang, '/about/')}>{t.about}</a>
           <a href={pageUrl(lang, '/settings/')}>{t.settings}</a>
         </nav>
@@ -147,6 +148,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     import '../scripts/player.ts';
     import '../scripts/app.ts';
     import '../scripts/place.ts';
+    import '../scripts/favorites.ts';
   </script>
   </body>
 </html>

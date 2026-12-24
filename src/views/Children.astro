@@ -4,6 +4,7 @@ import { ui, pageUrl, asset, langName, fill, type UiLang } from '../lib/i18n';
 import { books, inLang, authorIn, coverIn } from '../lib/books';
 import { childAuthors } from '../lib/children';
 import SortBar from '../components/SortBar.astro';
+import SeasonBlock from '../components/SeasonBlock.astro';
 
 interface Props {
   lang: UiLang;
@@ -19,6 +20,7 @@ const planned = childAuthors.flatMap((a) => a.works.filter((w) => !onShelf.has(n
 
 <Layout lang={lang} path="/children/" title={`${t.childrenTitle} | ${t.site}`} description={t.childrenIntro.slice(0, 155).replace(/\s+\S*$/, '') + '…'}>
   <h1>{t.childrenTitle}</h1>
+  <SeasonBlock kind="children" lang={lang} />
   <SortBar lang={lang}><a class="btn btn-secondary" href={`${pageUrl(lang, '/gift/')}?kind=book`}>{lang === 'ru' ? 'Подарить книгу' : 'Give a book'}</a></SortBar>
   <ul class="grid" data-sort-grid>
     {
