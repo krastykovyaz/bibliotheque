@@ -29,4 +29,6 @@ ssh_ 'systemctl restart bibliotheque && sleep 3 && echo "service: $(systemctl is
 send --delete
 # The PDFs and pictures are in the checkout (public/) and again in the build (dist/client): keep one copy on disk, hard-linked.
 ssh_ 'cd /opt/bibliotheque && find public -type f -size +64k -print0 | while IFS= read -r -d "" f; do t="dist/client/${f#public/}"; if [ -f "$t" ] && ! [ "$t" -ef "$f" ] && cmp -s "$f" "$t"; then ln -f "$f" "$t"; fi; done'
+# keep a copy of the site's data (the server makes one every night) away from the server
+mkdir -p -m 700 "$HOME/bibliotheque-server-backups" && rsync -a --ignore-existing -e "ssh -i $KEY -o IdentitiesOnly=yes -o BatchMode=yes" "$SERVER:bibliotheque-backups/" "$HOME/bibliotheque-server-backups/" || echo "data copy: not fetched"
 curl -s -o /dev/null -m 20 -w "live site $URL/: %{http_code}\n" "$URL/"
