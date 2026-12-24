@@ -17,6 +17,11 @@ if (!off() && !navigator.webdriver) {
   const send = (c?: string, b?: string) =>
     navigator.sendBeacon?.(`${base}api/stat`, new Blob([JSON.stringify({ p: here(), c, b })], { type: 'application/json' }));
   send();
+  // a gift link that someone opened: only the fact and the book, never the names or words in the link
+  if (/\/gift\//.test(here())) {
+    const got = new URLSearchParams(location.hash.slice(1));
+    if (got.get('b') || got.get('p')) send('gift-open', got.get('b') ?? undefined);
+  }
 
   // the first rule that matches names the button
   const rules: [string, string][] = [
@@ -33,6 +38,7 @@ if (!off() && !navigator.webdriver) {
     ['[data-see]', 'gift-see'],
     ['[data-postcard]', 'gift-postcard'],
     ['[data-download]', 'gift-download'],
+    ['[data-save]', 'gift-download'],
     ['main a[href*="/gift/?book="]', 'give'],
     ['main a[href*="/read/"]', 'read'],
   ];

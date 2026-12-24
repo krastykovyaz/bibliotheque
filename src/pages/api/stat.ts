@@ -14,7 +14,7 @@ export const prerender = false;
 const FILE = process.env.STATS_FILE || path.resolve('.data/stats.json');
 const BOOKS = new Set<string>(books.map((b) => b.id));
 const PAGES = new Set(['', 'children', 'paintings', 'gift', 'about', 'settings']);
-const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'give', 'gift-copy', 'gift-see', 'gift-postcard', 'gift-download']);
+const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'give', 'gift-copy', 'gift-see', 'gift-postcard', 'gift-download', 'gift-open']);
 const BOTS = /bot|crawl|spider|slurp|headless|preview|facebookexternal|curl|wget|python|monitor/i;
 
 type Days = Record<string, Record<string, number>>;
@@ -44,6 +44,8 @@ function page(p: string): [string, string, string] | null {
   const s = p.split('/').filter(Boolean);
   const ui = s[0] === 'ru' ? (s.shift(), 'ru') : 'en';
   if ((s[0] === 'book' || s[0] === 'read') && BOOKS.has(s[1])) return [s[0], s[1], ui];
+  // gifts of music and of a painting are counted apart from gifts of a book
+  if (s.length === 2 && s[0] === 'gift' && (s[1] === 'music' || s[1] === 'painting')) return [`gift-${s[1]}`, '', ui];
   if (s.length <= 1 && PAGES.has(s[0] ?? '')) return [s[0] || 'home', '', ui];
   return null;
 }
@@ -64,7 +66,7 @@ export const POST: APIRoute = async ({ request }) => {
   const [kind, id, ui] = at;
   let key: string;
   if (body.c === undefined) key = `view|${kind}|${id}|${ui}`;
-  else if (CLICKS.has(String(body.c))) key = `click|${String(body.c)}|${BOOKS.has(String(body.b)) ? body.b : id}|${ui}`;
+  else if (CLICKS.has(String(body.c))) key = `click|${String(body.c)}|${BOOKS.has(String(body.b)) ? body.b : kind.startsWith('gift-') ? kind : id}|${ui}`;
   else return done;
   const day = (days[new Date().toISOString().slice(0, 10)] ??= {});
   day[key] = (day[key] ?? 0) + 1;
