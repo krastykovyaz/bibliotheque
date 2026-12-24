@@ -6654,5 +6654,27 @@
       }
     },
     "coverRu": "/covers/the-malefactor-ru.webp"
+  },
+  {
+    "id": "pushkin-poems",
+    "author": {
+      "en": "Alexander Pushkin",
+      "ru": "Александр Пушкин"
+    },
+    "year": 1836,
+    "cover": "/covers/pushkin-poems.webp",
+    "languages": {
+      "en": {
+        "title": "Selected Poems",
+        "description": "The poems every Russian reader knows by heart, from “To Chaadaev” of 1818 to “The Monument” of 1836: love and friendship, exile and freedom, winter roads and snowstorms. The Russian text, with English translations by Ivan Panin (1888) and new ones made for this edition, and a new illustration for every poem.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/pushkin-poems-en.pdf",
+        "text": "texts/pushkin-poems-en.txt",
+        "booklet": "/pdf/pushkin-poems-en-booklet.pdf",
+        "bookletDuplex": "/pdf/pushkin-poems-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/pushkin-poems-en-a4.pdf",
+        "textNote": "Ivan Panin’s translation of 1888 and new line-for-line translations made with AI (Claude)."
+      }
+    }
   }
 ]
