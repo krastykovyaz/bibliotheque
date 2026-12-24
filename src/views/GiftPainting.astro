@@ -1,0 +1,392 @@
+---
+// A painting given the way a book is given: three matryoshkas, then an envelope. The words travel only after "#"
+// in the link, so they never reach the server.
+import Layout from '../layouts/Layout.astro';
+import { asset, type UiLang } from '../lib/i18n';
+import { paintings as list } from '../lib/paintings';
+import { music, track } from '../lib/music';
+import moods from '../../data/painting_music.json';
+import GiftKinds from '../components/GiftKinds.astro';
+
+interface Props { lang: UiLang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const s = ru
+  ? { title: 'Подарить картину открыткой', intro: 'Выберите картину, напишите пару слов и отправьте ссылку.', shareTitle: 'Вам подарок в матрёшке', shareText: 'Откройте матрёшку: внутри поздравление и картина.', pick: 'Картина', to: 'Кому', msg: 'Поздравление', from: 'От кого', by: 'От', toValue: 'Маша', msgValue: 'С Новым годом! Пусть будет много света.', fromValue: 'дедушка Саша', copy: 'Скопировать ссылку на подарок', copied: 'Ссылка скопирована, отправьте её.', restart: 'Начать вручение заново', link: 'Ссылка на подарок', open: 'Открыть матрёшку', tap: 'Нажмите на матрёшку', next: 'Следующая матрёшка', painter: 'Художник', pack: 'Убрать в конверт', how: 'Как забрать подарок', screen: 'Электронная открытка', paper: 'Для печати', paperHint: 'Лист A4: распечатайте с одной стороны и сложите пополам по пунктиру. С одной стороны будет картина, с другой поздравление и QR-код электронного подарка.', download: 'Скачать', again: 'Открыть ещё раз', see: 'Посмотреть, что увидят', own: 'Подарить свою открытку', present: 'Вам подарок', hello: 'С праздником!', making: 'Готовим…', ready: 'Открытка скачана.', failed: 'Не получилось скачать. Попробуйте ещё раз.', received: 'Вам открытка', file: 'otkrytka', quietOff: 'Выключить музыку', quietOn: 'Включить музыку' }
+  : { title: 'Give a painting as a postcard', intro: 'Choose a painting, write a few words and send the link.', shareTitle: 'A present in a matryoshka', shareText: 'Open the matryoshka: a greeting and a painting are inside.', pick: 'Painting', to: 'For', msg: 'Greeting', from: 'From', by: 'From', toValue: 'Masha', msgValue: 'Happy New Year! May it be full of light.', fromValue: 'Grandpa Sasha', copy: 'Copy the gift link', copied: 'Link copied, now send it.', restart: 'Start over', link: 'Gift link', open: 'Open the matryoshka', tap: 'Tap the matryoshka', next: 'The next matryoshka', painter: 'Painter', pack: 'Put it in the envelope', how: 'How to keep your present', screen: 'Electronic postcard', paper: 'To print', paperHint: 'One A4 sheet: print it on one side and fold in half along the dashed line. The painting is on one side, the greeting and a QR code of the electronic gift on the other.', download: 'Download', again: 'Open again', see: 'See what they will get', own: 'Send a postcard yourself', present: 'A present for you', hello: 'Best wishes!', making: 'Preparing…', ready: 'The postcard is downloaded.', failed: 'The download failed. Please try again.', received: 'A postcard for you', file: 'postcard', quietOff: 'Turn the music off', quietOn: 'Turn the music on' };
+// the quiet piece under each painting, chosen for its mood
+const quiet = (title: string) => {
+  const w = music.find((x) => x.title_ru === ((moods as Record<string, string>)[title] ?? 'Времена года: Июнь (Баркарола)'))!;
+  return { src: track(w, ru).src, name: `${ru ? w.composer_ru : w.composer_en}: ${ru ? w.title_ru : w.title_en}` };
+};
+const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, artist: ru ? p.artist_ru : p.artist_en, year: p.year, image: p.image, quiet: quiet(p.title_ru) }));
+---
+
+<Layout lang={lang} path="/gift/painting/" title={s.title} description={s.intro} noindex image={asset(`/gift-og-${lang}.jpg`)} share={{ title: s.shareTitle, description: s.shareText }}>
+  <h1>{s.title}</h1>
+  <GiftKinds current="painting" lang={lang} />
+  <div class="demo" data-demo data-cards={JSON.stringify(cards)} data-words={JSON.stringify(s)}>
+    <form class="fields" onsubmit="return false">
+      <label>{s.pick}<select data-pick>{cards.map((c, i) => <option value={c.id}>{c.title} · {c.artist}</option>)}</select></label>
+      <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
+      <label>{s.msg}<textarea data-in="msg" rows="3" maxlength="200">{s.msgValue}</textarea></label>
+      <label>{s.from}<input data-in="from" value={s.fromValue} maxlength="60" /></label>
+      <p><button type="button" class="btn" data-copy>{s.copy}</button></p>
+      <p><a class="btn btn-secondary" data-see target="_blank" rel="noopener">{s.see}</a></p>
+      <input data-link readonly hidden aria-label={s.link} />
+      <p role="status" data-status></p>
+    </form>
+    <div class="stagecol">
+    <div class="unwrap" data-unwrap aria-live="polite">
+      <div class="scene" data-scene="0">
+        <div class="nest big" data-nest>
+          <div class="inside"><div>
+            <p class="u-line" data-u-to></p>
+            <p class="u-hello" data-u-msg></p>
+            <p class="u-line" data-u-from></p>
+          </div></div>
+          <button type="button" class="doll head" data-doll aria-label={s.open}><span class="half top"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+          <button type="button" class="doll" data-doll tabindex="-1" aria-hidden="true"><span class="half bottom"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+        </div>
+        <button type="button" class="btn" data-hint data-open-doll>{s.open}</button>
+        <button type="button" class="btn after" data-next hidden>{s.next}</button>
+      </div>
+      <div class="scene" data-scene="1" hidden>
+        <div class="nest" data-nest>
+          <div class="inside"><div>
+            <p class="u-label">{s.painter}</p>
+            <p class="u-big" data-u-author></p>
+          </div></div>
+          <button type="button" class="doll head" data-doll aria-label={s.tap}><span class="half top"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+          <button type="button" class="doll" data-doll tabindex="-1" aria-hidden="true"><span class="half bottom"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+        </div>
+        <button type="button" class="btn" data-hint data-open-doll>{s.open}</button>
+        <button type="button" class="btn after" data-next hidden>{s.next}</button>
+      </div>
+      <div class="scene" data-scene="2" hidden>
+        <div class="nest small" data-nest>
+          <div class="inside"><div>
+                      </div></div>
+          <button type="button" class="doll head" data-doll aria-label={s.tap}><span class="half top"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+          <button type="button" class="doll" data-doll tabindex="-1" aria-hidden="true"><span class="half bottom"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+        </div>
+        <button type="button" class="btn" data-hint data-open-doll>{s.open}</button>
+        <button type="button" class="full" data-full hidden aria-label={s.pack}><img data-u-cover alt="" /></button>
+        <button type="button" class="btn after" data-pack hidden>{s.pack}</button>
+      </div>
+      <div class="scene" data-scene="3" hidden>
+        <div class="stage">
+          <div class="paint">
+            <div class="side front"><img data-u-cover2 alt="" /></div>
+            <div class="side reverse"><p data-u-back-to></p><p data-u-back-msg></p><p data-u-back-from></p></div>
+          </div>
+          <div class="env env-back" aria-hidden="true"></div>
+          <div class="env env-front" aria-hidden="true"><span data-u-address></span></div>
+          <div class="env flap" aria-hidden="true"></div>
+          <div class="seal" aria-hidden="true"><img src={asset('/booka.webp')} alt="" /></div>
+        </div>
+      </div>
+    </div>
+    <p class="quiet" data-quiet-row hidden><button type="button" class="btn btn-secondary" data-quiet-off>{s.quietOff}</button><span data-quiet-title></span></p>
+    <div class="take" data-take hidden>
+      <fieldset class="gift-format">
+        <legend>{s.how}</legend>
+        <label><input type="radio" name="format" value="screen" checked />{s.screen}</label>
+        <label><input type="radio" name="format" value="paper" />{s.paper}</label>
+        <p data-paper-hint hidden>{s.paperHint}</p>
+      </fieldset>
+      <button type="button" class="btn" data-download>{s.download}</button>
+      <p data-download-status aria-live="polite"></p>
+      <p data-received hidden><button type="button" class="btn btn-secondary" data-again>{s.again}</button> <a href="?">{s.own}</a></p>
+    </div>
+    </div>
+  </div>
+</Layout>
+
+<script>
+  import { knock } from '../scripts/chime';
+  import { softStart, softStop } from '../scripts/softmusic';
+  const root = document.querySelector<HTMLElement>('[data-demo]')!;
+  const cards: { id: string; title: string; artist: string; year: string; image: string; quiet: { src: string; name: string } }[] = JSON.parse(root.dataset.cards!);
+  const t: Record<string, string> = JSON.parse(root.dataset.words!);
+  const q = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!;
+  const box = q('[data-unwrap]'), pick = q<HTMLSelectElement>('[data-pick]');
+  const fresh = box.innerHTML; // "start again" puts the matryoshkas back as they were
+
+  const form = q<HTMLFormElement>('.fields'), take = q('[data-take]');
+  const link = () => q<HTMLInputElement>('[data-link]').value;
+  let sealed: ReturnType<typeof setTimeout> | undefined;
+
+  const mood = () => cards.find((x) => x.id === pick.value)!.quiet;
+  function draw() {
+    const c = cards.find((x) => x.id === pick.value)!;
+    const v = (n: string) => q<HTMLInputElement>(`[data-in="${n}"]`).value.trim();
+    q('[data-u-to]').textContent = v('to') ? `${v('to')}!` : t.present;
+    q('[data-u-msg]').textContent = v('msg') || t.hello;
+    q('[data-u-from]').textContent = v('from') ? `— ${v('from')}` : '';
+    q('[data-u-author]').textContent = c.artist;
+    for (const sel of ['[data-u-cover]', '[data-u-cover2]']) {
+      q<HTMLImageElement>(sel).src = c.image;
+      q<HTMLImageElement>(sel).alt = `${c.title}, ${c.artist}`;
+    }
+    q('[data-u-back-to]').textContent = v('to') ? `${v('to')}!` : '';
+    q('[data-u-back-msg]').textContent = v('msg') || t.hello;
+    q('[data-u-back-from]').textContent = v('from') ? `— ${v('from')}` : '';
+    q('.reverse').classList.toggle('long', v('msg').length > 90);
+    q('[data-u-address]').textContent = [v('to') && `${t.to}: ${v('to')}`, v('from') && `${t.by}: ${v('from')}`].filter(Boolean).join('\n');
+    // Everything about the gift is after "#", which the browser never sends to the server.
+    const p = new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x));
+    q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
+    q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
+  }
+
+  function bind() {
+    clearTimeout(sealed);
+    softStop();
+    silent = false;
+    q('[data-quiet-row]').hidden = true;
+    take.hidden = true;
+    q('[data-download-status]').textContent = '';
+    draw();
+    box.querySelectorAll('button[data-next]').forEach((btn) => btn.addEventListener('click', () => {
+      // The next step follows from the step the button is on, so a repeated press cannot skip past the last one.
+      const step = Number(btn.closest<HTMLElement>('[data-scene]')!.dataset.scene) + 1;
+      const body = btn.closest('[data-scene]')!.querySelector<HTMLElement>('.doll:not(.head)')!;
+      const from = body.getBoundingClientRect();
+      box.querySelectorAll<HTMLElement>('[data-scene]').forEach((el) => (el.hidden = el.dataset.scene !== String(step)));
+      passOn(box.querySelector<HTMLElement>(`[data-scene="${step}"]`)!, body, from);
+    }));
+    // The next, smaller doll jumps up out of the big one and lands where it will be opened.
+    function passOn(scene: HTMLElement, body: HTMLElement, from: DOMRect) {
+      scene.style.animation = 'none';
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const nest = scene.querySelector<HTMLElement>('[data-nest]')!;
+      const to = nest.getBoundingClientRect();
+      const dx = from.left + from.width / 2 - (to.left + to.width / 2);
+      const dy = from.bottom - to.bottom; // the dolls scale from their feet, so this is the same floor
+      const at = (x: number, y: number, rest: string) => `translate(${x}px, ${y}px) ${rest}`;
+      // The big doll's body stays for a moment while the small one leaves it.
+      const ghost = body.cloneNode(true) as HTMLElement;
+      Object.assign(ghost.style, { position: 'fixed', left: `${from.left}px`, top: `${from.top}px`, width: `${from.width}px`, zIndex: '3', pointerEvents: 'none' });
+      box.append(ghost);
+      // The old body stays in front while the small doll climbs out of it, then leaves it the floor.
+      ghost.animate(
+        [{ transform: 'none', opacity: 1 }, { transform: 'scale(1.07, 0.9)', opacity: 1, offset: 0.1 }, { transform: 'none', opacity: 1, offset: 0.25 }, { transform: 'none', opacity: 1, offset: 0.55 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0, offset: 0.75 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0 }],
+        { duration: 2600, fill: 'forwards' }).finished.then(() => ghost.remove());
+      nest.style.position = 'relative';
+      nest.style.zIndex = '2';
+      nest.animate(
+        [{ transform: at(dx, dy - 20, 'scale(0.4)') }, { transform: at(dx, dy - 20, 'scale(0.4)'), offset: 0.1, easing: 'ease-out' }, { transform: at(0, dy - from.height, 'scale(0.85)'), offset: 0.55, easing: 'ease-in' }, { transform: at(0, 0, 'scale(1.06, 0.94)'), offset: 0.88 }, { transform: at(0, 0, 'scale(1)') }],
+        { duration: 2600 });
+    }
+    // A tap opens the matryoshka: the halves part and what was inside comes out.
+    box.querySelectorAll<HTMLButtonElement>('[data-doll]').forEach((doll) => doll.addEventListener('click', () => {
+      const scene = doll.closest<HTMLElement>('[data-scene]')!;
+      const nest = doll.closest('[data-nest]')!;
+      if (nest.classList.contains('open')) return;
+      nest.classList.add('open');
+      knock();
+      scene.querySelector<HTMLElement>('[data-hint]')!.hidden = true;
+      scene.querySelector<HTMLElement>('.after')!.hidden = false;
+      if (scene.dataset.scene === '2') {
+        grow(scene);
+        softStart(mood().src); // at once, while this is still the visitor's own tap
+        q('[data-quiet-row]').hidden = false;
+        q('[data-quiet-off]').textContent = t.quietOff;
+        q('[data-quiet-title]').textContent = mood().name;
+      }
+    }));
+    // The last present, the painting, is inside the doll: it rises out of the body and only then fills the frame.
+    function grow(scene: HTMLElement) {
+      const full = scene.querySelector<HTMLElement>('[data-full]')!;
+      const body = scene.querySelector<HTMLElement>('.doll:not(.head)')!;
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      setTimeout(() => {
+        full.hidden = false;
+        if (still) return;
+        // The picture comes up out of the rim of the body: what is still below the rim is cut off, so it never lies
+        // on top of the doll. Only when it is completely out does it grow to fill the frame.
+        const frame = scene.getBoundingClientRect(), doll = body.getBoundingClientRect();
+        const part = (doll.width * 0.62) / frame.width, tall = frame.height * part;
+        const rim = doll.top + 1, lift = 0; // the body is cut flat at its top: the picture rests exactly on that edge
+        const dx = doll.left + doll.width / 2 - (frame.left + frame.width / 2);
+        const at = (middle: number) => `translate(${dx}px, ${middle - (frame.top + frame.height / 2)}px) scale(${part})`;
+        const below = { transform: at(rim + tall / 2), clipPath: 'inset(0 0 100% 0)' };
+        const above = { transform: at(rim - tall / 2 - lift), clipPath: 'inset(0 0 0% 0)' };
+        full.animate([{ ...below, easing: 'ease-in-out' }, { ...above, offset: 0.52 }, { ...above, offset: 0.64, easing: 'ease-in-out' }, { transform: 'none', clipPath: 'inset(0 0 0% 0)' }], { duration: 5200, fill: 'backwards' });
+        body.animate([{ opacity: 1 }, { opacity: 0 }], { delay: 3400, duration: 1200, fill: 'forwards' });
+      }, still ? 0 : 2400);
+    }
+
+    box.querySelectorAll('[data-open-doll]').forEach((b) => b.addEventListener('click', () => b.closest('[data-scene]')!.querySelector<HTMLButtonElement>('[data-doll]')!.click()));
+    // The painting has grown out of the last doll: a tap on it (or the button) puts it into the envelope.
+    const pack = () => {
+      box.querySelectorAll<HTMLElement>('[data-scene]').forEach((el) => (el.hidden = el.dataset.scene !== '3'));
+      sealed = setTimeout(() => (take.hidden = false), 6000); // once the envelope is sealed
+    };
+    const offer = q('[data-pack]');
+    offer.addEventListener('click', pack);
+    q('[data-full]').addEventListener('click', pack);
+    q('[data-scene="2"]').querySelectorAll('[data-doll]').forEach((d) => d.addEventListener('click', () => {
+      offer.hidden = true;
+      setTimeout(() => (offer.hidden = false), 7800); // after the painting has filled the frame
+    }));
+  }
+
+  let silent = false;
+  q('[data-quiet-off]').addEventListener('click', () => {
+    silent = !silent;
+    if (silent) softStop(); else softStart(mood().src);
+    q('[data-quiet-off]').textContent = silent ? t.quietOn : t.quietOff;
+  });
+  addEventListener('pagehide', softStop);
+  root.addEventListener('input', (e) => ((e.target as HTMLElement).matches('[data-pick]') ? (box.innerHTML = fresh, bind()) : draw()));
+  q('[data-again]').addEventListener('click', () => { box.innerHTML = fresh; bind(); });
+  q('[data-copy]').addEventListener('click', async () => {
+    const field = q<HTMLInputElement>('[data-link]');
+    try { await navigator.clipboard.writeText(field.value); q('[data-status]').textContent = t.copied; } catch { field.hidden = false; field.select(); }
+  });
+  take.addEventListener('change', () => {
+    q('[data-paper-hint]').hidden = !q<HTMLInputElement>('input[value="paper"]').checked;
+    q('[data-download-status]').textContent = '';
+  });
+  q('[data-download]').addEventListener('click', async () => {
+    const c = cards.find((x) => x.id === pick.value)!, status = q('[data-download-status]');
+    const v = (n: string) => q<HTMLInputElement>(`[data-in="${n}"]`).value.trim();
+    status.textContent = t.making;
+    try {
+      const { downloadScreenCard, downloadPrintCard } = await import('../scripts/paintcard');
+      const make = q<HTMLInputElement>('input[value="paper"]').checked ? downloadPrintCard : downloadScreenCard;
+      await make({ image: c.image, title: c.title, artist: c.artist, to: v('to'), from: v('from'), message: v('msg') || t.hello, link: link(), file: t.file });
+      status.textContent = t.ready;
+    } catch (e) {
+      console.error(e);
+      status.textContent = t.failed;
+    }
+  });
+  // Opened by a gift link: only the matryoshka, then the choice of how to take it.
+  const got = new URLSearchParams(location.hash.slice(1));
+  if (cards.some((x) => x.id === got.get('p'))) {
+    pick.value = got.get('p')!;
+    for (const n of ['to', 'msg', 'from']) q<HTMLInputElement>(`[data-in="${n}"]`).value = (got.get(n) ?? '').slice(0, n === 'msg' ? 200 : 60);
+    form.hidden = true;
+    root.classList.add('received');
+    q('[data-received]').hidden = false;
+    document.querySelector('h1')!.textContent = t.received;
+  }
+  const want = new URLSearchParams(location.search).get('w');
+  if (!got.get('p') && cards.some((x) => x.id === want)) pick.value = want!;
+  if (got.get('p')) document.querySelector('[data-kinds]')?.setAttribute('hidden', '');
+  addEventListener('hashchange', () => location.reload());
+  document.querySelector('[data-booka]')?.setAttribute('data-off', ''); // one matryoshka on the screen at a time
+  bind();
+</script>
+
+<style>
+  .demo { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); align-items: start; }
+  .fields label { display: block; margin-bottom: 0.6rem; font-weight: 800; }
+  .fields input, .fields textarea, .fields select { display: block; width: 100%; font: inherit; padding: 0.5rem; border: 2px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); }
+  .fields input[hidden] { display: none; }
+  .quiet { text-align: center; margin: 1rem 0; }
+  .quiet[hidden] { display: none; }
+  .quiet span { display: block; margin-top: 0.4rem; font-size: 0.8rem; color: var(--muted); }
+  .scene[hidden] { display: none; }
+.stagecol { width: 100%; max-width: 28rem; margin: 0 auto; }
+  .take { margin-top: 1rem; }
+  .take[hidden] { display: none; }
+  .take .gift-format label { display: block; }
+  /* fields on the left, the frame on the right (one column only on a phone) */
+  @media (min-width: 600px) { .demo:not(.received) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+  .demo.received { grid-template-columns: minmax(0, 1fr); }
+  .unwrap .scene[data-scene='3'] { padding: 0; }
+  .full { position: absolute; inset: 0; z-index: 5; padding: 0; border: 0; background: #2b211c; cursor: pointer; }
+  .full[hidden] { display: none; }
+  .scene > .after { z-index: 8; }
+  .full img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  .unwrap { max-width: 28rem; margin: 1.5rem auto; text-align: center; overflow-wrap: anywhere; }
+  .scene { overflow: hidden; background: var(--card); border: 2px solid var(--line); border-radius: 1rem; padding: 2rem 1.25rem; animation: appear 0.5s ease-out; }
+  .u-line { font-size: 1.25rem; margin: 0.25rem 0; }
+  .u-hello { font: 700 2.4rem/1.2 var(--font-title); white-space: pre-line; margin: 1rem 0; }
+  .u-label { color: var(--muted); margin: 0.75rem 0 0; }
+  .u-big { font: 700 2.4rem/1.15 var(--font-title); margin: 0; }
+  .u-hint { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 0; }
+  .u-cover { width: 11rem; margin: 0 auto; border-radius: 0.3rem; }
+  .scene .btn { margin-top: 1.5rem; }
+  .scene:not([hidden]) { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; position: relative; min-height: 28rem; padding-top: 1rem; padding-bottom: 5.25rem; }
+  .scene > [data-hint], .scene > .after { position: absolute; bottom: 1rem; left: 50%; translate: -50% 0; margin: 0; white-space: nowrap; }
+  .scene > [data-hint][hidden], .scene > .after[hidden] { display: none; }
+  .nest { --w: 11rem; width: var(--w); margin: 0 auto; }
+  .nest.big { --w: 16.5rem; }
+  .nest.small { --w: 8rem; }
+  .doll { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; transform-origin: 50% 100%; transition: transform 0.7s cubic-bezier(0.3, 1.5, 0.5, 1); }
+  .nest:not(.open) { animation: wobble 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
+  .half { display: block; overflow: hidden; }
+  .half img { display: block; width: 100%; max-width: none; height: auto; }
+  .half.top { aspect-ratio: 283 / 176; }
+  .half.bottom { aspect-ratio: 283 / 164; }
+  .half.bottom img { margin-top: -62.19%; } /* show only the lower part of the same picture */
+  .inside { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 1.2s ease 1.1s, margin 1.2s ease 1.1s; width: max(100%, 16rem); margin-inline: calc((100% - max(100%, 16rem)) / 2); }
+  .inside > div { overflow: hidden; min-height: 0; opacity: 0; transform: scale(0.4); transition: opacity 1s ease 1.5s, transform 1.2s cubic-bezier(0.3, 1.5, 0.5, 1) 1.5s; }
+  .nest.open .inside { grid-template-rows: 1fr; }
+  .nest.open .inside > div { opacity: 1; transform: none; }
+  .nest.open .doll { cursor: default; outline: none; pointer-events: none; }
+  /* The head tips over the right edge of the seam and drops beside the body. */
+  .doll.head { position: relative; z-index: 2; transform-origin: 96% 100%; }
+  .nest.open .doll.head { animation: head-off 1.9s cubic-bezier(0.45, 0, 0.7, 1) forwards; }
+  @keyframes head-off { 20% { transform: rotate(-8deg); } 55% { transform: translate(8%, 10%) rotate(70deg); } 80% { transform: translate(-8%, 112%) rotate(120deg) scale(0.82); } 90% { transform: translate(-8%, 104%) rotate(108deg) scale(0.82); } 100% { transform: translate(-8%, 112%) rotate(115deg) scale(0.82); } }
+  .nest.open .inside { margin-bottom: calc(0.75rem - var(--w) * 176 / 283); position: relative; z-index: 1; } /* right above the doll */
+  .nest.open:not(.big):not(.small) .inside { margin-bottom: calc(5.25rem - var(--w) * 176 / 283); } /* the author: a little higher */
+  .doll:focus, .doll:focus-visible { outline: none !important; box-shadow: none; }
+  .doll:focus-visible img { filter: brightness(1.12); }
+  .after[hidden] { display: none; }
+  .u-link { display: block; width: fit-content; margin: 0 auto; position: relative; }
+  .scene.grown .inside { z-index: 4; }
+  .scene.grown .inside > div { overflow: visible; }
+  .scene .doll { transition: opacity 3s ease, transform 0.7s cubic-bezier(0.3, 1.5, 0.5, 1); }
+  .scene.grown .doll { opacity: 0; pointer-events: none; }
+  .scene.grown .doll.head { animation-fill-mode: forwards; }
+  @keyframes appear { from { opacity: 0; transform: scale(0.85); } }
+  @media (prefers-reduced-motion: reduce) { .nest, .scene { animation: none !important; } .nest.open .doll.head { animation-duration: 0.01s !important; } .doll, .inside, .inside > div { transition: none !important; } }
+  /* the last step: the painting goes into the envelope and the flap closes over it */
+  /* The painting becomes a postcard, the open envelope comes up, the card slides into its pocket, the flap folds over and is sealed. */
+  .stage { position: absolute; inset: 0; overflow: hidden; perspective: 900px; }
+  .paint { position: absolute; z-index: 3; left: 0; top: 0; width: 100%; height: 100%; transform-style: preserve-3d; animation: card 0.9s cubic-bezier(.4, 0, .2, 1) forwards, flip 0.9s cubic-bezier(.45, 0, .3, 1) 1.1s forwards, slip 1.3s cubic-bezier(.5, 0, .3, 1) 2.3s forwards; }
+  .side { position: absolute; inset: 0; box-sizing: border-box; border: 0 solid #fffaf1; backface-visibility: hidden; box-shadow: 0 10px 22px rgb(0 0 0 / 0.28); animation: frame 0.9s ease forwards; }
+  .side img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .front { background: #2b211c; }
+  .reverse { transform: rotateY(180deg); background: #fffaf1; color: #3a2a22; display: flex; flex-direction: column; justify-content: center; overflow: hidden; padding: 0 0.6rem; text-align: center; font: 700 1.15rem/1.15 var(--font-title); }
+  .reverse p { margin: 0.1rem 0; }
+  .reverse.long { font-size: 0.9rem; }
+  @keyframes frame { to { border-width: 7px; } }
+  @keyframes card { to { left: 11%; top: 6%; width: 78%; height: 38%; rotate: -3deg; } }
+  @keyframes flip { 50% { transform: translateY(-3%) rotateY(90deg) scale(1.06); } to { transform: rotateY(180deg); } }
+  @keyframes slip { from { left: 11%; top: 6%; width: 78%; height: 38%; rotate: -3deg; } 25% { top: 3%; rotate: -1deg; } to { left: 11%; top: 52%; width: 78%; height: 37%; rotate: 0deg; } }
+  .envelope, .env { position: absolute; left: 4%; right: 4%; bottom: 8%; height: 44%; pointer-events: none; }
+  .env { animation: arrive 0.8s cubic-bezier(.2, .8, .3, 1) 0.5s backwards, settle 0.5s ease 4.5s; }
+  .env-back { background: #c29c69; z-index: 1; border-radius: 0 0 8px 8px; }
+  .env-front { z-index: 6; border-radius: 0 0 8px 8px; background: linear-gradient(to top right, #e2c496 49.5%, #ecd4ab 50%); clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%); display: flex; align-items: flex-end; box-sizing: border-box; padding: 0.7rem 0.9rem; text-align: left; color: #3a2a22; font: 700 1.25rem/1.2 var(--font-title); white-space: pre-line; }
+  .flap { background: #d8b789; z-index: 1; clip-path: polygon(0 0, 100% 0, 50% 58%); transform-origin: top; transform: rotateX(180deg); animation: arrive 0.8s cubic-bezier(.2, .8, .3, 1) 0.5s backwards, close 0.8s cubic-bezier(.5, 0, .4, 1) 3.7s forwards, settle 0.5s ease 4.5s; }
+  .seal { position: absolute; z-index: 8; left: 50%; top: 73.5%; width: 3.4rem; height: 3.4rem; border-radius: 50%; translate: -50% -50%; display: flex; align-items: center; justify-content: center; background: #9b3f4a; box-shadow: 0 3px 8px rgb(0 0 0 / 0.3); animation: stamp 0.45s cubic-bezier(.3, 1.6, .5, 1) 4.4s backwards; }
+  .seal img { width: 68%; }
+  @keyframes arrive { from { translate: 0 140%; } }
+  @keyframes close { from { transform: rotateX(180deg); z-index: 1; } 49% { z-index: 1; } 50% { z-index: 7; } to { transform: rotateX(0deg); z-index: 7; } }
+  @keyframes settle { 40% { scale: 1.03 0.97; } 70% { scale: 0.99 1.01; } }
+  @keyframes stamp { from { scale: 2.2; opacity: 0; } }
+  /* once sealed, the envelope (bottom 8%, height 44%) rises to the middle of the frame; the card is inside it */
+  .env { animation: arrive 0.8s cubic-bezier(.2, .8, .3, 1) 0.5s backwards, settle 0.5s ease 4.5s, middle 0.8s ease-in-out 5s forwards; }
+  .flap { animation: arrive 0.8s cubic-bezier(.2, .8, .3, 1) 0.5s backwards, close 0.8s cubic-bezier(.5, 0, .4, 1) 3.7s forwards, settle 0.5s ease 4.5s, middle 0.8s ease-in-out 5s forwards; }
+  .seal { animation: stamp 0.45s cubic-bezier(.3, 1.6, .5, 1) 4.4s backwards, seal-middle 0.8s ease-in-out 5s forwards; }
+  .paint { animation: card 0.9s cubic-bezier(.4, 0, .2, 1) forwards, flip 0.9s cubic-bezier(.45, 0, .3, 1) 1.1s forwards, slip 1.3s cubic-bezier(.5, 0, .3, 1) 2.3s forwards, inside 0s 4.6s forwards; }
+  @keyframes middle { to { translate: 0 -45.5%; } }
+  @keyframes seal-middle { to { top: 53.5%; } }
+  @keyframes inside { to { visibility: hidden; } }
+  @media (prefers-reduced-motion: reduce) { .paint, .side, .env, .seal { animation-duration: 1ms !important; animation-delay: 0ms !important; } }
+  /* one size of the gift frame for a book, a painting and music */
+  .unwrap .scene:not([hidden]) { box-sizing: border-box; width: 100%; margin: 0; aspect-ratio: 4 / 5; min-height: 32rem; }
+  .demo { margin-top: 0.75rem; }
+  .stagecol .unwrap { margin: 0; max-width: none; }
+  .demo:not(.received) { max-width: 56rem; }
+  @media (max-width: 599px) { .demo { max-width: 28rem; margin-inline: auto; } }
+  .fields a.btn { display: inline-block; text-decoration: none; }
+</style>

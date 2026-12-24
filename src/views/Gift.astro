@@ -7,6 +7,10 @@ import { books, inLang, authorIn, coverIn } from '../lib/books';
 import { asset } from '../lib/i18n';
 import { statSync } from 'node:fs';
 import { picks } from '../lib/picks';
+import GiftKinds from '../components/GiftKinds.astro';
+import { paintings } from '../lib/paintings';
+import { music, colour } from '../lib/music';
+import '../styles/records.css';
 
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
@@ -33,6 +37,12 @@ const list = books
   <div class="gift" data-gift data-copied={s.copied} data-books={JSON.stringify(list)}>
     <h1 data-heading data-gave={s.gave}>{s.title}</h1>
     <p data-intro data-short={s.short}>{s.intro}</p>
+    <GiftKinds current="book" lang={lang} />
+    <ul class="choose" data-choose data-ask={ru ? 'Что вы хотите подарить?' : 'What would you like to give?'} hidden>
+        <li><a href="?kind=book"><span class="pic"><img src={asset(coverIn(books.find((b) => b.id === 'night-before-christmas') ?? books[0], lang))} alt="" /></span><b>{ru ? 'Книгу в матрёшке' : 'A book in a matryoshka'}</b><span>{ru ? 'Поздравление и книга, которую можно читать или напечатать.' : 'A greeting and a book to read or print.'}</span></a></li>
+        <li><a href={pageUrl(lang, '/gift/painting/')}><span class="pic"><img src={paintings.find((p) => p.title_ru === 'Взятие снежного городка')!.image} alt="" /></span><b>{ru ? 'Картину открыткой' : 'A painting as a postcard'}</b><span>{ru ? 'Известная картина и ваши слова на обороте, в конверте.' : 'A famous painting with your words on the back, in an envelope.'}</span></a></li>
+        <li><a href={pageUrl(lang, '/gift/music/')}><span class="pic"><span class="disc" style={`--c:${colour(music[0])}`}><span>{ru ? music[0].composer_ru : music[0].composer_en}</span></span></span><b>{ru ? 'Музыку в матрёшке' : 'Music in a matryoshka'}</b><span>{ru ? 'Одна композиция, которая заиграет из последней матрёшки.' : 'One piece that starts playing from the last matryoshka.'}</span></a></li>
+    </ul>
     <div class="unwrap" data-unwrap data-words={JSON.stringify(w)} hidden aria-live="polite">
       <div class="scene" data-scene="0">
         <div class="nest big" data-nest>
@@ -115,7 +125,7 @@ const list = books
         <input class="gift-link" data-link readonly hidden aria-label={s.copy} />
         <p role="status" data-status></p>
       </form>
-      <div>
+      <div class="gift-side">
         <div class="gift-page" data-page>
           <img data-cover alt="" />
           <p class="gift-book" data-title></p>
@@ -143,6 +153,7 @@ const list = books
 </Layout>
 
 <script>
+  import { knock } from '../scripts/chime';
   const root = document.querySelector<HTMLElement>('[data-gift]')!;
   const books: { id: string; title: string; author: string; cover: string; href: string; read: string; size: number }[] = JSON.parse(root.dataset.books!);
   const form = root.querySelector<HTMLFormElement>('[data-form]')!;
@@ -189,16 +200,17 @@ const list = books
       // The old body stays in front while the small doll climbs out of it, then leaves it the floor.
       ghost.animate(
         [{ transform: 'none', opacity: 1 }, { transform: 'scale(1.07, 0.9)', opacity: 1, offset: 0.1 }, { transform: 'none', opacity: 1, offset: 0.25 }, { transform: 'none', opacity: 1, offset: 0.55 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0, offset: 0.75 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0 }],
-        { duration: 1600, fill: 'forwards' }).finished.then(() => ghost.remove());
+        { duration: 2600, fill: 'forwards' }).finished.then(() => ghost.remove());
       nest.style.position = 'relative';
       nest.style.zIndex = '2';
       nest.animate(
         [{ transform: at(dx, dy - 20, 'scale(0.4)') }, { transform: at(dx, dy - 20, 'scale(0.4)'), offset: 0.1, easing: 'ease-out' }, { transform: at(0, dy - from.height, 'scale(0.85)'), offset: 0.55, easing: 'ease-in' }, { transform: at(0, 0, 'scale(1.06, 0.94)'), offset: 0.88 }, { transform: at(0, 0, 'scale(1)') }],
-        { duration: 1600 });
+        { duration: 2600 });
     }
     // A tap opens the matryoshka: the halves part and what was inside comes out.
     box.querySelectorAll<HTMLButtonElement>('[data-doll]').forEach((doll) => doll.addEventListener('click', () => {
       const scene = doll.closest<HTMLElement>('[data-scene]')!;
+      if (!doll.closest('[data-nest]')!.classList.contains('open')) knock();
       doll.closest('[data-nest]')!.classList.add('open');
       scene.querySelector<HTMLElement>('[data-hint]')!.hidden = true;
       scene.querySelector<HTMLElement>('.after')!.hidden = false;
@@ -228,17 +240,25 @@ const list = books
       setTimeout(() => {
         inside.style.zIndex = '4';
         scene.classList.add('grown'); // the doll gives way
-      }, still ? 0 : 1900);
+      }, still ? 0 : 3200);
       link.animate(
         [{ transform: at(x, from, doll.width * 0.3) }, { transform: at(x, from - doll.height, doll.width * 0.85), offset: 0.3 }, { transform: at(0, to, side) }],
-        { duration: still ? 1 : 4500, delay: still ? 0 : 600, easing: 'ease-in-out', fill: 'both' });
+        { duration: still ? 1 : 6000, delay: still ? 0 : 1500, easing: 'ease-in-out', fill: 'both' });
     }
     box.querySelector('[data-open-doll]')!.addEventListener('click', () => box.querySelector<HTMLButtonElement>('[data-scene="0"] [data-doll]')!.click());
     box.hidden = false;
     for (const sel of ['.gift-grid', '[data-heading]', '[data-intro]']) q(sel).hidden = true;
+    root.querySelector('[data-kinds]')?.setAttribute('hidden', '');
     document.querySelector('[data-booka]')?.setAttribute('data-off', ''); // one matryoshka on the screen at a time
   }
   const wanted = new URLSearchParams(location.search).get('book');
+  // Coming to "give" with nothing chosen yet: first ask what to give.
+  const chooser = root.querySelector<HTMLElement>('[data-choose]');
+  if (chooser && !received.get('b') && !wanted && !new URLSearchParams(location.search).get('kind')) {
+    chooser.hidden = false;
+    for (const sel of ['.gift-grid', '[data-intro]', '[data-kinds]']) root.querySelector<HTMLElement>(sel)!.hidden = true;
+    root.querySelector('[data-heading]')!.textContent = chooser.dataset.ask!;
+  }
   if (!received.get('b') && books.some((b) => b.id === wanted)) {
     field('b').value = wanted!;
     q('[data-bookfield]').hidden = true; // came from a book page: the book is already chosen
@@ -429,6 +449,15 @@ const list = books
   .picker-out { display: grid; gap: 0.4rem; }
   .picker-out :global(button) { font: inherit; font-weight: 700; text-align: left; padding: 0.55rem 0.9rem; border-radius: 0.6rem; border: 2px solid var(--accent); background: var(--card); color: var(--accent); cursor: pointer; }
   .picker-out :global(button[aria-pressed='true']) { background: var(--accent); color: var(--on-accent); }
+  .choose { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); padding: 0; margin: 1.5rem 0; list-style: none; }
+  .choose[hidden] { display: none; }
+  .choose a { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; height: 100%; box-sizing: border-box; padding: 1.25rem; border: 2px solid var(--line); border-radius: 1rem; background: var(--card); color: var(--text); text-align: center; text-decoration: none; }
+  .choose a:hover, .choose a:focus-visible { border-color: var(--accent); }
+  .choose .pic { display: flex; align-items: center; justify-content: center; height: 11rem; width: 100%; }
+  .choose img { max-width: 100%; max-height: 100%; border-radius: 0.4rem; }
+  .choose .disc { width: 10rem; aspect-ratio: 1; }
+  .choose .disc span { font-size: 0.75rem; }
+  .choose b { font: 700 1.6rem/1.15 var(--font-title); }
   .gift-grid[hidden], .unwrap[hidden], .scene[hidden], h1[hidden], p[hidden] { display: none; }
   .unwrap { max-width: 28rem; margin: 1.5rem auto; text-align: center; overflow-wrap: anywhere; }
   .scene { overflow: hidden; background: var(--card); border: 2px solid var(--line); border-radius: 1rem; padding: 2rem 1.25rem; animation: appear 0.5s ease-out; }
@@ -452,14 +481,14 @@ const list = books
   .half.top { aspect-ratio: 283 / 176; }
   .half.bottom { aspect-ratio: 283 / 164; }
   .half.bottom img { margin-top: -62.19%; } /* show only the lower part of the same picture */
-  .inside { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.6s ease 0.45s, margin 0.6s ease 0.45s; width: max(100%, 16rem); margin-inline: calc((100% - max(100%, 16rem)) / 2); }
-  .inside > div { overflow: hidden; min-height: 0; opacity: 0; transform: scale(0.4); transition: opacity 0.5s ease 0.65s, transform 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) 0.65s; }
+  .inside { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 1.2s ease 1.1s, margin 1.2s ease 1.1s; width: max(100%, 16rem); margin-inline: calc((100% - max(100%, 16rem)) / 2); }
+  .inside > div { overflow: hidden; min-height: 0; opacity: 0; transform: scale(0.4); transition: opacity 1s ease 1.5s, transform 1.2s cubic-bezier(0.3, 1.5, 0.5, 1) 1.5s; }
   .nest.open .inside { grid-template-rows: 1fr; }
   .nest.open .inside > div { opacity: 1; transform: none; }
   .nest.open .doll { cursor: default; outline: none; pointer-events: none; }
   /* The head tips over the right edge of the seam and drops beside the body. */
   .doll.head { position: relative; z-index: 2; transform-origin: 96% 100%; }
-  .nest.open .doll.head { animation: head-off 0.8s cubic-bezier(0.45, 0, 0.7, 1) forwards; }
+  .nest.open .doll.head { animation: head-off 1.9s cubic-bezier(0.45, 0, 0.7, 1) forwards; }
   @keyframes head-off { 20% { transform: rotate(-8deg); } 55% { transform: translate(8%, 10%) rotate(70deg); } 80% { transform: translate(-8%, 112%) rotate(120deg) scale(0.82); } 90% { transform: translate(-8%, 104%) rotate(108deg) scale(0.82); } 100% { transform: translate(-8%, 112%) rotate(115deg) scale(0.82); } }
   .nest.open .inside { margin-bottom: calc(0.75rem - var(--w) * 176 / 283); position: relative; z-index: 1; } /* right above the doll */
   .nest.open:not(.big):not(.small) .inside { margin-bottom: calc(5.25rem - var(--w) * 176 / 283); } /* the author: a little higher */
@@ -506,4 +535,11 @@ const list = books
   .gift-msg { font: 700 1.6rem/1.25 var(--font-title); white-space: pre-line; margin: 1rem 0 !important; }
   .gift-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: center; margin-top: 1.25rem; }
   .gift-form .btn { justify-content: center; }
+  /* one size of the gift frame for a book, a painting and music */
+  .unwrap .scene:not([hidden]) { box-sizing: border-box; width: 100%; margin: 0; aspect-ratio: 4 / 5; min-height: 32rem; }
+  /* the preview card has the size of the frames of the painting and the music */
+  .gift-side { container-type: inline-size; width: 100%; max-width: 28rem; margin: 0 auto; }
+  .gift-page { box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-height: max(32rem, 125cqw); border-width: 2px; border-radius: 1rem; }
+  .gift-page img { width: 9rem; }
+  .gift:not(.is-received) .gift-grid { max-width: 56rem; margin-inline: auto; }
 </style>

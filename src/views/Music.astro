@@ -1,0 +1,56 @@
+---
+// Public-domain music as record tiles, each with a short story. Our server keeps only data/music.json; the recording
+// plays from Wikimedia Commons in the visitor's browser, and nothing is loaded until Play is pressed.
+import Layout from '../layouts/Layout.astro';
+import { music as list, colour, track } from '../lib/music';
+import '../styles/records.css';
+import SortBar from '../components/SortBar.astro';
+import SeasonBlock from '../components/SeasonBlock.astro';
+import { pageUrl, type UiLang } from '../lib/i18n';
+
+interface Props { lang: UiLang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const s = ru
+  ? { title: 'Музыка', intro: 'Знакомая музыка и короткая история каждой вещи. Нажмите на кнопку, чтобы услышать.', play: 'Слушать', all: '▶ Слушать всё подряд', shuffle: 'Вперемешку', prev: 'Предыдущая', next: 'Следующая', toggle: 'Пуск или пауза', seek: 'Перемотка', story: 'Читать историю' }
+  : { title: 'Music', intro: 'Well-known music, each piece with its short story. Press the button to listen.', play: 'Play', all: '▶ Play all', shuffle: 'Shuffle', prev: 'Previous', next: 'Next', toggle: 'Play or pause', seek: 'Seek', story: 'Read the story' };
+---
+
+<Layout lang={lang} path="/music/" title={s.title} description={s.intro}>
+  <h1>{s.title}</h1>
+  <p>{s.intro}</p>
+  <SeasonBlock kind="music" lang={lang} />
+  <SortBar lang={lang}><button type="button" class="btn" data-all>{s.all}</button><a class="btn btn-secondary" href={pageUrl(lang, '/gift/music/')}>{ru ? 'Подарить музыку' : 'Give music'}</a></SortBar>
+  <ul class="grid" data-sort-grid data-show="all">
+    {list.map((w: any) => (
+      <li data-title={ru ? w.title_ru : w.title_en} data-author={ru ? w.composer_ru : w.composer_en} data-year={w.year || undefined}>
+        <article class="record" style={`--c:${colour(w)}`}>
+          <span class="disc" aria-hidden="true"><span>{ru ? w.composer_ru : w.composer_en}</span></span>
+          <p class="hook">{ru ? w.hook_ru : w.hook_en}</p>
+          <p class="name">{ru ? w.title_ru : w.title_en} · {ru ? w.composer_ru : w.composer_en}</p>
+          <div class="seek" hidden>
+            <input type="range" min="0" max="1000" value="0" step="1" aria-label={`${s.seek}: ${ru ? w.title_ru : w.title_en}`} />
+            <span class="time">0:00</span>
+          </div>
+          <div class="row">
+            <a class="more" href={pageUrl(lang, `/music/${w.id}/`)}>{s.story}</a>
+            <button type="button" class="play" data-src={track(w, ru).src} data-name={track(w, ru).name} data-who={track(w, ru).who} data-performer={track(w, ru).performer} aria-label={`${s.play}: ${track(w, ru).name}`}>▶</button>
+          </div>
+        </article>
+      </li>
+    ))}
+  </ul>
+</Layout>
+
+<script>
+  import '../scripts/records.ts';
+</script>
+
+<style>
+  [data-all] { background: #34496b; border-color: #34496b; color: #fdf4ee; } /* the blue of the books on the shelf */
+  .record { height: 100%; display: flex; flex-direction: column; gap: 0.5rem; padding: 0.9rem; border-radius: 14px; background: var(--card); border: 2px solid var(--line); }
+  .hook { margin: 0; font: 700 1.45rem/1.1 var(--font-title); }
+  .name { margin: 0; font-size: 0.85rem; font-weight: 700; }
+  .row { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+  .more { font-size: 0.85rem; font-weight: 800; color: var(--accent); text-decoration: none; }
+</style>

@@ -1,0 +1,62 @@
+---
+// The holiday block at the top of a page. All holidays are in the page, hidden; the browser shows today's, if there is one.
+// To look at another day, add ?date=2027-02-10 to the address.
+import { pageUrl, asset, type UiLang } from '../lib/i18n';
+import { books, inLang, authorIn, coverIn } from '../lib/books';
+import { paintings } from '../lib/paintings';
+import { music, colour } from '../lib/music';
+import { holidays } from '../lib/holidays';
+import '../styles/records.css';
+interface Props { kind: 'book' | 'painting' | 'music'; lang?: UiLang }
+const { kind, lang = 'ru' } = Astro.props;
+const ru = lang === 'ru';
+
+const blocks = holidays.map((h) => {
+  const head = { key: h.key, label: ru ? h.label : h.labelEn };
+  if (kind === 'book') {
+    const b = books.find((x) => x.id === h.book.id);
+    return b && { ...head, book: b, title: inLang(b, lang).title, who: authorIn(b, lang), disc: undefined,
+      text: `${ru ? h.book.ru : h.book.en} ${ru ? 'Прочитайте сами или подарите с открыткой.' : 'Read it yourself, or give it with a postcard.'}`,
+      img: asset(coverIn(b, lang)), read: ru ? 'Читать книгу' : 'Read the book', more: pageUrl(lang, `/book/${b.id}/`),
+      gift: ru ? 'Подарить с открыткой' : 'Give it with a postcard', send: `${pageUrl(lang, '/gift/')}?book=${b.id}` };
+  }
+  if (kind === 'painting') {
+    const i = paintings.findIndex((p) => p.title_ru === h.painting.title), p = paintings[i];
+    return p && { ...head, book: undefined, title: ru ? p.title_ru : p.title_en, who: ru ? p.artist_ru : p.artist_en, disc: undefined, text: ru ? `${h.painting.text} Посмотрите сами или подарите открыткой.` : `${h.painting.en} See it yourself, or give it as a postcard.`,
+      img: p.image, read: ru ? 'Смотреть картину' : 'See the painting', more: pageUrl(lang, `/paintings/${p.id}/`), gift: ru ? 'Подарить открыткой' : 'Give it as a postcard', send: `${pageUrl(lang, '/gift/painting/')}?w=${p.id}` };
+  }
+  const w = music[h.music.index];
+  return w && { ...head, book: undefined, title: ru ? w.title_ru : w.title_en, who: ru ? w.composer_ru : w.composer_en, disc: colour(w), text: ru ? `${h.music.text} Послушайте сами или подарите в матрёшке.` : `${h.music.en} Listen yourself, or give it in a matryoshka.`,
+    img: '', read: ru ? 'Слушать и читать' : 'Listen and read', more: pageUrl(lang, `/music/${w.id}/`), gift: ru ? 'Подарить в матрёшке' : 'Give it in a matryoshka', send: `${pageUrl(lang, '/gift/music/')}?w=${w.id}` };
+}).filter((x) => !!x);
+---
+{blocks.map((s) => (
+  <aside class="season" data-season={s.key} hidden aria-labelledby={`season-${s.key}`}>
+    {s.disc ? <span class="disc" style={`--c:${s.disc}`} aria-hidden="true"><span>{s.who}</span></span>
+      : <img class={s.book ? undefined : 'wide'} src={s.img} width={s.book?.coverWidth} height={s.book?.coverHeight} alt="" loading="lazy" />}
+    <div>
+      <p class="label">{s.label}</p>
+      <h2 id={`season-${s.key}`}>{s.title}</h2>
+      <p class="card-author">{s.who}</p>
+      <p>{s.text}</p>
+      <p class="season-actions">
+        <a class="btn" href={s.more}>{s.read}</a>
+        <a class="btn btn-secondary" href={s.send}>{s.gift}</a>
+      </p>
+    </div>
+  </aside>
+))}
+
+<script>
+  import { holidayOn } from '../lib/holidays';
+  const asked = new URLSearchParams(location.search).get('date');
+  const when = asked && !Number.isNaN(Date.parse(asked)) ? new Date(`${asked}T12:00`) : new Date();
+  const block = document.querySelector<HTMLElement>(`[data-season="${holidayOn(when)}"]`);
+  if (block) block.hidden = false;
+</script>
+
+<style>
+  .season img.wide { width: clamp(7rem, 28vw, 13rem); }
+  .disc { flex: none; width: clamp(6rem, 24vw, 10rem); aspect-ratio: 1; }
+  .disc span { font-size: 0.75rem; }
+</style>

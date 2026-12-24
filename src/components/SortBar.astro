@@ -31,6 +31,7 @@ const dropdowns = [
 ---
 
 <div class="sortbar js-only" data-sortbar data-showing={t.showing}>
+  {Astro.slots.has('default') && <div class="sort-lead"><slot /></div>}
   {dropdowns.map((d) => (
     <div class="sort-field">
       <span id={`${d.key}-label`}>{d.label}</span>
@@ -51,6 +52,17 @@ const dropdowns = [
   ))}
   <p class="sort-count" data-count aria-live="polite"></p>
 </div>
+
+<style>
+  /* the page's own buttons share the line with "Sort by" and "Show" */
+  .sort-lead { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-right: auto; }
+  /* a little smaller, so that all of it fits on one line; on a narrow screen it still wraps */
+  .sortbar:has(.sort-lead) { gap: 0.5rem 0.7rem; font-size: 0.84rem; }
+  .sortbar:has(.sort-lead) .sort-field { gap: 0.35rem; }
+  .sortbar:has(.sort-lead) :global(:is(.btn, .dd-btn)) { font-size: 0.84rem; padding: 0.4rem 0.75rem; min-height: 2.5rem; white-space: nowrap; }
+  .sortbar:has(.sort-lead) :global(.dd-btn) { min-width: 0; gap: 0.4rem; }
+  .sort-lead { gap: 0.4rem; }
+</style>
 
 <script>
   import '../scripts/sortbar.ts';

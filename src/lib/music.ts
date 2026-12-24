@@ -1,0 +1,16 @@
+// Each piece of music has its own page; its address is made from the English title.
+import list from '../../data/music.json';
+
+const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const seen = new Map<string, number>();
+export const music = (list as any[]).map((w) => {
+  const base = slug(w.title_en), n = (seen.get(base) ?? 0) + 1;
+  seen.set(base, n);
+  return { ...w, id: n > 1 ? `${base}-${n}` : base };
+});
+
+// the colour of the record's label, one for each composer
+const colours = ['#2f4a68', '#3d3153', '#8a5a12', '#2f5d45', '#8c3a42'];
+const composers = [...new Set(music.map((w) => w.composer_en))];
+export const colour = (w: any) => colours[composers.indexOf(w.composer_en) % colours.length];
+export const track = (w: any, ru: boolean) => ({ src: w.audio_url as string, name: (ru ? w.title_ru : w.title_en) as string, who: (ru ? w.composer_ru : w.composer_en) as string, performer: (w.performer ?? '') as string });

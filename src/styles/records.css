@@ -1,0 +1,11 @@
+/* a record with its button, on the shelf of music and on the page of one piece */
+.disc { align-self: center; width: 80%; aspect-ratio: 1; border-radius: 50%; background: repeating-radial-gradient(#241c19 0 2px, #3a302c 3px 4px); display: flex; align-items: center; justify-content: center; }
+.disc span { width: 46%; aspect-ratio: 1; border-radius: 50%; background: var(--c); color: #fff; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; font: 800 0.62rem/1.1 sans-serif; }
+.playing .disc { animation: record-spin 3s linear infinite; }
+@keyframes record-spin { to { rotate: 1turn; } }
+.record .seek { display: flex; flex-direction: column; gap: 0.15rem; }
+.record .seek[hidden] { display: none; }
+.record .seek input { width: 100%; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.record .time { font-size: 0.75rem; font-weight: 700; color: var(--muted); }
+.record .play { flex: none; width: 3rem; height: 3rem; border-radius: 50%; border: 0; background: var(--accent); color: #fff; font-size: 1rem; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .playing .disc { animation: none; } }

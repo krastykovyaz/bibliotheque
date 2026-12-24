@@ -1,0 +1,7 @@
+---
+import Piece from '../../../views/Piece.astro';
+import { music } from '../../../lib/music';
+export const getStaticPaths = () => music.map((w) => ({ params: { id: w.id } }));
+---
+
+<Piece lang="ru" id={Astro.params.id!} />

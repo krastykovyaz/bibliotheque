@@ -1027,3 +1027,45 @@ main.wrap {
 .gift-row {
   margin: 0.75rem 0 0;
 }
+
+/* the music player: a small card that floats over every page, is dragged out of the way and pulled larger by its
+   corner; and the frame that other pages open in while it plays */
+.deck { position: fixed; top: 0.5rem; right: 0.5rem; width: min(17rem, calc(100% - 1rem)); z-index: 60; box-sizing: border-box; padding: 0.7rem 0.8rem 0.65rem; border-radius: 16px; background: var(--card); color: var(--text); border: 2px solid var(--line); box-shadow: 0 8px 22px rgb(0 0 0 / 0.25); cursor: grab; touch-action: none; user-select: none; }
+.deck[hidden] { display: none; }
+.deck.dragged { cursor: grabbing; }
+.deck button { display: flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--accent); cursor: pointer; font: inherit; line-height: 1; padding: 0; width: 2rem; height: 2rem; border-radius: 50%; }
+.deck [data-close] { position: absolute; top: 0.3rem; right: 0.35rem; width: 1.7rem; height: 1.7rem; }
+.deck-head { display: flex; align-items: center; gap: 0.65rem; padding-right: 1.3rem; }
+/* plain rings look the same when turned: the glints show the turning; the composer is written on the label */
+.deck-disc { flex: none; width: 5rem; height: 5rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle closest-side, var(--accent) 0 66%, transparent 67%), conic-gradient(rgb(255 255 255 / 0.45), transparent 50deg 180deg, rgb(255 255 255 / 0.45) 180deg, transparent 230deg), repeating-radial-gradient(#241c19 0 1px, #4a3d36 2px 3px); }
+.deck-disc span { max-width: 62%; overflow-wrap: anywhere; hyphens: auto; text-align: center; color: #fff; font: 800 0.45rem/1.2 sans-serif; }
+.deck.playing .deck-disc { animation: deck-spin 2s linear infinite; }
+@keyframes deck-spin { to { rotate: 1turn; } }
+.deck-text { flex: 1; min-width: 0; }
+.deck-text p { margin: 0; }
+.deck-now { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font: 700 1.1rem/1.15 var(--font-title); }
+.deck-who, .deck-performer { display: none; }
+/* five columns, the last one empty, so that Play is exactly in the middle */
+.deck-controls { display: grid; grid-template-columns: repeat(5, 2.4rem); justify-content: center; justify-items: center; align-items: center; margin: 0.5rem 0 0.35rem; }
+.deck .deck-controls [data-shuffle] { order: -1; }
+.deck .deck-controls .main { width: 2.4rem; height: 2.4rem; background: var(--accent); color: #fff; }
+.deck [data-shuffle][aria-pressed='true'] { background: var(--accent); color: #fff; }
+.deck-seek { display: flex; align-items: center; gap: 0.5rem; padding-right: 0.55rem; }
+.deck-seek input { flex: 1; min-width: 0; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.deck-seek .time { flex: none; min-width: 4.6rem; text-align: right; font-size: 0.68rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--muted); }
+.deck-corner { position: absolute; right: 0; bottom: 0; width: 1.1rem; height: 1.1rem; cursor: nwse-resize; touch-action: none; border-bottom-right-radius: 14px; background: linear-gradient(135deg, transparent 55%, var(--line) 55% 63%, transparent 63% 74%, var(--line) 74% 82%, transparent 82%); }
+.deck.big .deck-head { flex-direction: column; gap: 0.5rem; padding: 1.4rem 0 0; }
+.deck.big .deck-disc { width: 55%; height: auto; aspect-ratio: 1; background: radial-gradient(circle closest-side, var(--accent) 0 48%, transparent 48.5%), conic-gradient(rgb(255 255 255 / 0.35), transparent 45deg 180deg, rgb(255 255 255 / 0.35) 180deg, transparent 225deg), repeating-radial-gradient(#241c19 0 2px, #4a3d36 3px 4px); }
+.deck.big .deck-disc span { max-width: 44%; font-size: 0.75rem; }
+.deck.big .deck-text { flex: none; width: 100%; text-align: center; }
+.deck.big .deck-now { display: block; font-size: 1.35rem; }
+.deck.big .deck-performer { display: block; margin-top: 0.15rem; font-size: 0.7rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .deck.playing .deck-disc { animation: none; } }
+body.in-shell { overflow: hidden; }
+.shell-frame { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; z-index: 55; background: var(--bg); }
+
+/* A warm light behind a matryoshka as it opens. */
+.nest.open { position: relative; }
+.nest.open::after { content: ''; position: absolute; left: 50%; bottom: 0; width: 170%; aspect-ratio: 1; translate: -50% 15%; border-radius: 50%; background: radial-gradient(circle, rgb(255 196 92 / 0.55), rgb(255 196 92 / 0) 65%); pointer-events: none; z-index: -1; opacity: 0; animation: doll-glow 2.2s ease-out; }
+@keyframes doll-glow { 30% { opacity: 1; transform: scale(1.05); } from { opacity: 0; transform: scale(0.5); } }
+@media (prefers-reduced-motion: reduce) { .nest.open::after { animation: none; } }

@@ -2,9 +2,10 @@
 // Paintings as tiles like the books, each with a short story. Our server keeps only data/paintings.json (the story
 // and where the picture is); the picture itself comes from Wikimedia Commons in the visitor's browser.
 import Layout from '../layouts/Layout.astro';
-import list from '../../data/paintings.json';
+import { paintings as list } from '../lib/paintings';
 import SortBar from '../components/SortBar.astro';
-import type { UiLang } from '../lib/i18n';
+import SeasonBlock from '../components/SeasonBlock.astro';
+import { pageUrl, type UiLang } from '../lib/i18n';
 
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
@@ -12,57 +13,34 @@ const ru = lang === 'ru';
 // the first year in the text, for sorting ("1880-1881" counts as 1880)
 const yearOf = (year: unknown) => Number(/[0-9]{4}/.exec(String(year))?.[0]) || undefined;
 const s = ru
-  ? { title: 'Картины', intro: 'Знакомые картины и короткая история каждой. Нажмите на картину.', close: 'Закрыть', more: 'Читать историю →', from: 'Источник', full: 'Картина на Викискладе' }
-  : { title: 'Paintings', intro: 'Well-known Russian paintings, each with its short story. Tap a painting.', close: 'Close', more: 'Read the story →', from: 'Source', full: 'The picture on Wikimedia Commons' };
+  ? { title: 'Картины', intro: 'Знакомые картины и короткая история каждой. Нажмите на картину.' }
+  : { title: 'Paintings', intro: 'Well-known Russian paintings, each with its short story. Tap a painting.' };
 ---
 
 <Layout lang={lang} path="/paintings/" title={s.title} description={s.intro}>
   <h1>{s.title}</h1>
   <p>{s.intro}</p>
-  <SortBar lang={lang} />
+  <SeasonBlock kind="painting" lang={lang} />
+  <SortBar lang={lang}><a class="btn btn-secondary" href={pageUrl(lang, '/gift/painting/')}>{lang === 'ru' ? 'Подарить картину' : 'Give a painting'}</a></SortBar>
   <ul class="grid" data-sort-grid data-show="all">
     {list.map((p, i) => (
       <li data-title={ru ? p.title_ru : p.title_en} data-author={ru ? p.artist_ru : p.artist_en} data-year={yearOf(p.year)}>
-        <button type="button" class="tile" data-open={i}>
+        <a class="tile" href={pageUrl(lang, `/paintings/${p.id}/`)}>
           <img src={p.image} alt="" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />
           <span class="over">
             <span class="hook">{(ru ? p.hook_ru : p.hook_en) || (ru ? p.title_ru : p.title_en)}</span>
             <span>{(ru ? p.hook_ru : p.hook_en) && `${ru ? p.title_ru : p.title_en}, `}{ru ? p.artist_ru : p.artist_en}</span>
           </span>
-        </button>
-        <dialog data-story={i} aria-labelledby={`painting-${i}`}>
-          <img src={p.image} alt={ru ? p.title_ru : p.title_en} loading="lazy" />
-          <h2 id={`painting-${i}`}>{ru ? p.title_ru : p.title_en}</h2>
-          <p class="card-author">{ru ? p.artist_ru : p.artist_en} · {p.year}</p>
-          <p>{ru ? p.story_ru : p.story_en}</p>
-          <p class="label">
-            {s.from}: {p.sources.map((x, k) => <>{k > 0 && ', '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a></>)}
-            <br /><a href={p.commons_page} target="_blank" rel="noopener noreferrer">{s.full}</a>
-          </p>
-          <form method="dialog"><button class="btn">{s.close}</button></form>
-        </dialog>
+        </a>
       </li>
     ))}
   </ul>
 </Layout>
 
-<script>
-  document.addEventListener('click', (e) => {
-    const el = e.target as HTMLElement;
-    const open = el.closest<HTMLElement>('[data-open]');
-    if (open) document.querySelector<HTMLDialogElement>(`[data-story="${open.dataset.open}"]`)?.showModal();
-    // a click on the darkened page around the story closes it
-    else if (el instanceof HTMLDialogElement) el.close();
-  });
-</script>
-
 <style>
-  .tile { position: relative; display: block; width: 100%; border: 0; padding: 0; border-radius: 14px; overflow: hidden; background: #2b211c; color: #fff; font: inherit; text-align: left; cursor: pointer; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); }
+  .tile { position: relative; display: block; width: 100%; border: 0; padding: 0; border-radius: 14px; overflow: hidden; background: #2b211c; color: #fff; font: inherit; text-align: left; text-decoration: none; cursor: pointer; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); }
   .tile img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; transition: transform 0.3s ease; }
   .tile:hover img, .tile:focus-visible img { transform: scale(1.04); }
   .over { position: absolute; inset: auto 0 0 0; display: flex; flex-direction: column; gap: 0.35rem; padding: 3.5rem 0.9rem 0.9rem; background: linear-gradient(transparent, rgb(0 0 0 / 0.65) 35%, rgb(0 0 0 / 0.88)); font-size: 0.95rem; }
   .hook { font-weight: 800; font-size: 1.15rem; line-height: 1.35; }
-  dialog { width: min(40rem, 92vw); max-height: 90vh; border: 0; border-radius: 1rem; padding: 1.25rem; background: var(--card); color: var(--text); }
-  dialog::backdrop { background: rgb(0 0 0 / 0.55); }
-  dialog img { display: block; max-width: 100%; max-height: 55vh; margin: 0 auto; }
 </style>

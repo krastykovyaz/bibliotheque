@@ -8,7 +8,7 @@ export interface Gift { url: string; fileName: string; doll: string; to: string;
 
 const W = 1240, H = 1754; // A5 at 210 dpi
 
-function lines(c: CanvasRenderingContext2D, text: string, width: number): string[] {
+export function lines(c: CanvasRenderingContext2D, text: string, width: number): string[] {
   const out: string[] = [];
   for (const paragraph of text.split('\n')) {
     let line = '';
@@ -92,7 +92,7 @@ export async function downloadGiftBook(g: Gift): Promise<void> {
   save(new Blob([bytes as BlobPart], { type: 'application/pdf' }), g.fileName);
 }
 
-function save(blob: Blob, fileName: string) {
+export function save(blob: Blob, fileName: string) {
   const link = document.createElement('a');
   link.href = URL.createObjectURL(blob);
   link.download = fileName;
@@ -103,7 +103,7 @@ function save(blob: Blob, fileName: string) {
 }
 
 /** The QR code of the first address that stays readable on a printed card (a long greeting makes a gift link too dense). */
-function qr(links: string[]) {
+export function qr(links: string[]) {
   for (const [i, link] of links.entries()) {
     try {
       const code = qrcode(0, 'M'); // still covers the small picture in the middle, with fewer squares

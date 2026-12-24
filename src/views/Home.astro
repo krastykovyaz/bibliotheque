@@ -1,8 +1,8 @@
 ---
+import SeasonBlock from '../components/SeasonBlock.astro';
 import Layout from '../layouts/Layout.astro';
 import { ui, pageUrl, asset, langName, fill, type UiLang } from '../lib/i18n';
 import { books, inLang, authorIn, coverIn } from '../lib/books';
-import { nextBook } from '../lib/queue';
 import { childAuthors } from '../lib/children';
 import SortBar from '../components/SortBar.astro';
 
@@ -26,37 +26,14 @@ const onShelf = new Set(books.flatMap((b) => Object.values(b.languages).map((l) 
 const childWorks = childAuthors.flatMap((a) => a.works.filter((w) => !onShelf.has(norm(w.titleEn)) && !onShelf.has(norm(w.titleRu))).map((w) => ({ a, w })));
 const childHaystack = ({ a, w }: (typeof childWorks)[number]) =>
   [w.titleEn, w.titleRu, a.nameEn, a.nameRu, String(a.born), String(a.died), 'children for children детям дети для детей'].join(' ');
-const { item: next } = nextBook();
-// New Year and Christmas block: shown by the browser from 1 December to 14 January (Orthodox Christmas and the Old New Year).
-const xmas = books.find((b) => b.id === 'night-before-christmas');
-const season =
-  lang === 'ru'
-    ? { label: 'К Новому году и Рождеству', text: 'Морозная ночь, украденный месяц и черевички от царицы. Прочитайте сами или подарите с открыткой.', read: 'Читать книгу', gift: 'Подарить с открыткой' }
-    : { label: 'For New Year and Christmas', text: 'A frosty night, a stolen moon and a pair of slippers from the Empress. Read it yourself, or give it with a postcard.', read: 'Read the book', gift: 'Give it with a postcard' };
 ---
 
 <Layout lang={lang} path="/" title={`${t.site}: ${t.tagline}`} description={t.intro}>
   <h1>{t.tagline}</h1>
-  {
-    xmas && (
-      <aside class="season" data-season hidden aria-labelledby="season-title">
-        <img src={asset(coverIn(xmas, lang))} width={xmas.coverWidth} height={xmas.coverHeight} alt="" />
-        <div>
-          <p class="label">{season.label}</p>
-          <h2 id="season-title">{inLang(xmas, lang).title}</h2>
-          <p class="card-author">{authorIn(xmas, lang)}</p>
-          <p>{season.text}</p>
-          <p class="season-actions">
-            <a class="btn" href={pageUrl(lang, `/book/${xmas.id}/`)}>{season.read}</a>
-            <a class="btn btn-secondary" href={`${pageUrl(lang, '/gift/')}?book=${xmas.id}`}>{season.gift}</a>
-          </p>
-        </div>
-      </aside>
-    )
-  }
+  <SeasonBlock kind="book" lang={lang} />
   <p class="visually-hidden" role="status" data-search-status data-template={t.searchStatus}></p>
   <p class="note js-only" data-search-empty hidden>{t.searchEmpty}</p>
-  <SortBar lang={lang} />
+  <SortBar lang={lang}><a class="btn btn-secondary" href={`${pageUrl(lang, '/gift/')}?kind=book`}>{lang === 'ru' ? 'Подарить книгу' : 'Give a book'}</a></SortBar>
   <ul class="grid" data-search-grid>
     {
       books.map((book, i) => {
@@ -111,17 +88,4 @@ const season =
         ))
       }
   </ul>
-  <section class="next" aria-labelledby="next-title">
-    <p class="label" id="next-title">{t.nextTitle}</p>
-    <p class="next-book">
-      <span class="next-name">{lang === 'ru' ? next.title_ru : next.title_en}</span>
-      <span class="card-author">{lang === 'ru' ? next.author_ru : next.author_en}</span>
-    </p>
-  </section>
 </Layout>
-
-<script>
-  const block = document.querySelector<HTMLElement>('[data-season]');
-  const now = new Date();
-  if (block && (now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 14))) block.hidden = false;
-</script>

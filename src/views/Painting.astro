@@ -1,0 +1,44 @@
+---
+// One painting: the picture, its short story and where the story comes from, with the neighbours to walk on to.
+import Layout from '../layouts/Layout.astro';
+import { paintings } from '../lib/paintings';
+import { pageUrl, type UiLang } from '../lib/i18n';
+
+interface Props { lang: UiLang; id: string }
+const { lang, id } = Astro.props;
+const ru = lang === 'ru';
+const at = paintings.findIndex((x) => x.id === id);
+const p = paintings[at];
+const prev = paintings[(at - 1 + paintings.length) % paintings.length];
+const next = paintings[(at + 1) % paintings.length];
+const title = ru ? p.title_ru : p.title_en;
+const artist = ru ? p.artist_ru : p.artist_en;
+const s = ru
+  ? { all: '← Все картины', from: 'Источник', full: 'Картина на Викискладе', prev: 'Предыдущая', next: 'Следующая' }
+  : { all: '← All paintings', from: 'Source', full: 'The picture on Wikimedia Commons', prev: 'Previous', next: 'Next' };
+---
+
+<Layout lang={lang} path={`/paintings/${p.id}/`} title={`${title} · ${artist}`} description={(ru ? p.hook_ru : p.hook_en) || title} image={p.image}>
+  <article class="painting">
+    <p><a href={pageUrl(lang, '/paintings/')}>{s.all}</a></p>
+    <img src={p.image} alt={`${title}, ${artist}`} />
+    <h1>{title}</h1>
+    <p class="card-author">{artist} · {p.year}</p>
+    <p>{ru ? p.story_ru : p.story_en}</p>
+    <p class="label">
+      {s.from}: {p.sources.map((x, k) => <>{k > 0 && ', '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a></>)}
+      {' '}<a class="file" href={p.commons_page} target="_blank" rel="noopener noreferrer" title={s.full} aria-label={s.full}>🔗</a>
+    </p>
+    <nav class="walk">
+      <a class="btn btn-secondary" href={pageUrl(lang, `/paintings/${prev.id}/`)}>← {s.prev}</a>
+      <a class="btn" href={pageUrl(lang, `/paintings/${next.id}/`)}>{s.next} →</a>
+    </nav>
+  </article>
+</Layout>
+
+<style>
+  .painting { max-width: 46rem; margin: 0 auto; }
+  img { display: block; max-width: 100%; max-height: 75vh; margin: 0 auto; border-radius: 14px; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); }
+  .file { text-decoration: none; font-size: 1.1rem; padding: 0 0.3rem; }
+  .walk { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+</style>

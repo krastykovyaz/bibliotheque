@@ -1,0 +1,289 @@
+---
+// One piece of music given in three matryoshkas. The words travel only after "#" in the link, so they never reach
+// the server; the recording plays from Wikimedia Commons.
+import Layout from '../layouts/Layout.astro';
+import { asset, type UiLang } from '../lib/i18n';
+import { music, colour, track } from '../lib/music';
+import '../styles/records.css';
+import GiftKinds from '../components/GiftKinds.astro';
+
+interface Props { lang: UiLang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+const s = ru
+  ? { title: 'Подарить музыкальную матрёшку', intro: 'Выберите музыку, напишите пару слов и отправьте ссылку.', shareTitle: 'Вам подарок в матрёшке', shareText: 'Откройте матрёшку: внутри поздравление и музыка.', pick: 'Композиция', to: 'Кому', msg: 'Поздравление', from: 'От кого', toValue: 'Маша', msgValue: 'С Новым годом! Пусть будет много музыки.', fromValue: 'дедушка Саша', copy: 'Скопировать ссылку на подарок', copied: 'Ссылка скопирована, отправьте её.', restart: 'Начать вручение заново', link: 'Ссылка на подарок', open: 'Открыть матрёшку', next: 'Следующая матрёшка', composer: 'Композитор', toggle: 'Пуск или пауза', hint: 'Нажмите на пластинку, чтобы слушать или остановить.', save: 'Скачать на телефон', saving: 'Скачиваем…', saved: 'Готово: файл сохранён.', failed: 'Не получилось скачать. Попробуйте ещё раз чуть позже.', performer: 'Исполняет', file: 'Запись на Викискладе', see: 'Посмотреть, что увидят', own: 'Подарить свою музыкальную матрёшку', present: 'Вам подарок', hello: 'С праздником!' }
+  : { title: 'Give music in a matryoshka', intro: 'Choose a piece, write a few words and send the link.', shareTitle: 'A present in a matryoshka', shareText: 'Open the matryoshka: a greeting and music are inside.', pick: 'Piece', to: 'For', msg: 'Greeting', from: 'From', toValue: 'Masha', msgValue: 'Happy New Year! May it be full of music.', fromValue: 'Grandpa Sasha', copy: 'Copy the gift link', copied: 'Link copied, now send it.', restart: 'Start over', link: 'Gift link', open: 'Open the matryoshka', next: 'The next matryoshka', composer: 'Composer', toggle: 'Play or pause', hint: 'Tap the record to play or pause.', save: 'Download to your phone', saving: 'Downloading…', saved: 'Done: the file is saved.', failed: 'The download failed. Please try again a little later.', performer: 'Performed by', file: 'The recording on Wikimedia Commons', see: 'See what they will get', own: 'Give music yourself', present: 'A present for you', hello: 'Best wishes!' };
+// one gift, one piece of music: fields on the left, the three matryoshkas on the right
+const works = music.map((w) => ({ id: w.id, composer: ru ? w.composer_ru : w.composer_en, hook: ru ? w.hook_ru : w.hook_en, title: ru ? w.title_ru : w.title_en, c: colour(w), track: track(w, ru), performer: w.performer, license: w.license, page: w.commons_page }));
+const sizes = ['big', '', 'small'];
+---
+
+<Layout lang={lang} path="/gift/music/" title={s.title} description={s.intro} noindex image={asset(`/gift-og-${lang}.jpg`)} share={{ title: s.shareTitle, description: s.shareText }}>
+  <h1>{s.title}</h1>
+  <GiftKinds current="music" lang={lang} />
+  <div class="demo" data-demo data-works={JSON.stringify(works)} data-words={JSON.stringify(s)}>
+    <form class="fields" onsubmit="return false">
+      <label>{s.pick}<select data-pick>{works.map((c, i) => <option value={c.id}>{c.title} · {c.composer}</option>)}</select></label>
+      <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
+      <label>{s.msg}<textarea data-in="msg" rows="3" maxlength="200">{s.msgValue}</textarea></label>
+      <label>{s.from}<input data-in="from" value={s.fromValue} maxlength="60" /></label>
+      <p><button type="button" class="btn" data-copy>{s.copy}</button></p>
+      <p><a class="btn btn-secondary" data-see target="_blank" rel="noopener">{s.see}</a></p>
+      <input data-link readonly hidden aria-label={s.link} />
+      <p role="status" data-status></p>
+    </form>
+    <div class="stagecol">
+    <div class="unwrap" data-unwrap aria-live="polite">
+    {sizes.map((size, i) => (
+      <div class="scene" data-scene={i} hidden={i > 0} >
+        {i === 0 && <div class="said" data-said hidden><p class="u-line" data-u-to></p><p class="u-hello" data-u-msg></p><p class="u-line" data-u-from></p></div>}
+        {i === 1 && <div class="said" data-said hidden><p class="u-label">{s.composer}</p><p class="u-big" data-u-author></p></div>}
+        {i === 2 && <button type="button" class="rec" data-rec hidden aria-label={s.toggle}><span class="disc"><span data-u-author></span></span></button>}
+        <div class={`nest ${size}`} data-nest>
+          <button type="button" class="doll head" data-doll aria-label={s.open}><span class="half top"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+          <button type="button" class="doll" data-doll tabindex="-1" aria-hidden="true"><span class="half bottom"><img src={asset('/booka.webp')} width="283" height="340" alt="" /></span></button>
+        </div>
+        {i === 2 && <div class="told" data-told hidden><p class="hook" data-u-hook></p><p class="name" data-u-title></p></div>}
+        <button type="button" class="btn foot" data-open>{s.open}</button>
+        <button type="button" class="btn foot" data-next hidden>{i < 2 ? s.next : s.restart}</button>
+      </div>
+    ))}
+    </div>
+    <div class="take" data-take hidden>
+      <p>{s.hint}</p>
+      <p><button type="button" class="btn" data-save>{s.save}</button></p>
+      <p data-save-status role="status"></p>
+      <p class="credit">{s.performer}: <span data-u-performer></span>. <span data-u-license></span>. <a data-u-page target="_blank" rel="noopener noreferrer" title={s.file} aria-label={s.file}>🔗</a></p>
+    </div>
+    <p data-received hidden><a href="?">{s.own}</a></p>
+    </div>
+  </div>
+</Layout>
+
+<script>
+  import { player, type Track } from '../scripts/player';
+  import { knock } from '../scripts/chime';
+  const root = document.querySelector<HTMLElement>('[data-demo]')!;
+  const works: { performer: string; license: string; page: string; composer: string; hook: string; title: string; c: string; track: Track }[] = JSON.parse(root.dataset.works!);
+  const t: Record<string, string> = JSON.parse(root.dataset.words!);
+  const q = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!;
+  const box = q('[data-unwrap]'), pick = q<HTMLSelectElement>('[data-pick]');
+  const fresh = box.innerHTML;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelector('[data-booka]')?.setAttribute('data-off', ''); // one matryoshka on the screen at a time
+  const chosen = () => works.find((w) => w.id === pick.value)!;
+  const v = (n: string) => q<HTMLInputElement>(`[data-in="${n}"]`).value.trim();
+  const playing = () => player.state().playing && player.state().src === chosen().track.src;
+  const start = () => player.play([chosen().track], chosen().track.src); // the gift is this one piece
+
+  function draw() {
+    const w = chosen();
+    box.style.setProperty('--c', w.c);
+    q('[data-u-to]').textContent = v('to') ? `${v('to')}!` : t.present;
+    q('[data-u-msg]').textContent = v('msg') || t.hello;
+    q('[data-u-from]').textContent = v('from') ? `— ${v('from')}` : '';
+    box.querySelectorAll('[data-u-author]').forEach((el) => (el.textContent = w.composer));
+    q('[data-u-hook]').textContent = w.hook;
+    q('[data-u-title]').textContent = w.title;
+    q('[data-u-performer]').textContent = w.performer;
+    q('[data-u-license]').textContent = w.license.replace(/ \(https?:[^)]*\)/, '');
+    q<HTMLAnchorElement>('[data-u-page]').href = w.page;
+    // Everything about the gift is after "#", which the browser never sends to the server.
+    const p = new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x));
+    q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
+    q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
+  }
+  function again() { if (playing()) player.toggle(); q('[data-take]').hidden = true; q('[data-save-status]').textContent = ''; box.innerHTML = fresh; draw(); }
+
+  const stop = player.subscribe((s) => {
+    box.querySelectorAll<HTMLElement>('[data-scene]').forEach((scene, i) => scene.querySelector('.rec')?.classList.toggle('playing', s.playing && s.src === chosen().track.src));
+  });
+  addEventListener('pagehide', stop);
+
+  function open(scene: HTMLElement) {
+    const i = Number(scene.dataset.scene);
+    if (scene.querySelector('.nest')!.classList.contains('open')) return;
+    scene.querySelector('.nest')!.classList.add('open');
+    knock();
+    scene.querySelector<HTMLElement>('[data-open]')!.hidden = true;
+    const body = scene.querySelector<HTMLElement>('.doll:not(.head)')!;
+    const later = (ms: number, run: () => void) => setTimeout(run, still ? 0 : ms);
+    const said = scene.querySelector<HTMLElement>('[data-said]');
+    if (said) {
+      later(2000, () => { const f = scene.getBoundingClientRect(); said.style.bottom = `${(f.bottom - body.getBoundingClientRect().top) / (f.height / scene.offsetHeight) + 24}px`; /* the frame may still be growing in */ said.hidden = false; });
+      later(3400, () => (scene.querySelector<HTMLElement>('[data-next]')!.hidden = false));
+      return;
+    }
+    start(); // at once, while this is still the visitor's own tap
+    const rec = scene.querySelector<HTMLElement>('[data-rec]')!;
+    setTimeout(() => {
+      // It comes up out of the cut edge of the body no wider than the doll, then grows to its full size above the doll, which stays.
+      const frame = scene.getBoundingClientRect(), doll = body.getBoundingClientRect();
+      // In layout pixels: the frame may still be growing in. The record sits in the middle of the room
+      // between the title above and the doll below, so it never covers either.
+      const k = frame.height / scene.offsetHeight;
+      const told = scene.querySelector<HTMLElement>('[data-told]')!;
+      told.style.visibility = 'hidden'; // measured now, shown when the record has arrived
+      told.hidden = false;
+      const rim = (frame.bottom - doll.top) / k - 2;
+      const room = scene.offsetHeight - rim - (told.offsetTop + told.offsetHeight);
+      const full = Math.round(Math.min(scene.offsetWidth * 0.78, 280, room - 24));
+      const rest = Math.round(rim + (room - full) / 2);
+      rec.hidden = false;
+      rec.style.width = `${full}px`;
+      rec.style.bottom = `${rest}px`;
+      rec.querySelector<HTMLElement>('.disc span')!.style.fontSize = `${Math.round(full * 0.055)}px`;
+      if (still) return;
+      const small = (doll.width / k * 0.72) / full;
+      const down = rest - rim; // from the resting place to the edge of the doll
+      const at = (y: number) => `translate(0, ${y}px) scale(${small})`;
+      rec.animate([
+        { transform: at(down + full * small), clipPath: 'inset(0 0 100% 0)', easing: 'ease-in-out' },
+        { transform: at(down), clipPath: 'inset(0 0 0 0)', offset: 0.45 },
+        { transform: at(down), clipPath: 'inset(0 0 0 0)', offset: 0.55, easing: 'ease-in-out' },
+        { transform: 'none', clipPath: 'inset(0 0 0 0)' },
+      ], { duration: 4400, fill: 'backwards' });
+    }, still ? 0 : 1900);
+    setTimeout(() => {
+      const told = scene.querySelector<HTMLElement>('[data-told]')!; told.style.visibility = ''; told.hidden = false; q('[data-take]').hidden = false;
+      scene.querySelector<HTMLElement>('[data-next]')!.hidden = false;
+    }, still ? 0 : 6400);
+  }
+
+  box.addEventListener('click', (e) => {
+    const el = e.target as HTMLElement, scene = el.closest<HTMLElement>('[data-scene]');
+    if (!scene) return;
+    const i = Number(scene.dataset.scene);
+    if (el.closest('[data-doll], [data-open]')) open(scene);
+    else if (el.closest('[data-rec]')) player.state().src === chosen().track.src ? player.toggle() : start();
+    else if (el.closest('[data-next]')) {
+      if (i === 2) return again();
+      box.querySelectorAll<HTMLElement>('[data-scene]').forEach((s) => (s.hidden = Number(s.dataset.scene) !== i + 1));
+    }
+  });
+  // The recipient keeps the recording: it is fetched from Wikimedia Commons and saved as a file.
+  q('[data-save]').addEventListener('click', async () => {
+    const w = chosen(), status = q('[data-save-status]'), button = q<HTMLButtonElement>('[data-save]');
+    status.textContent = t.saving;
+    button.disabled = true;
+    try {
+      const got = await fetch(w.track.src);
+      if (!got.ok) throw new Error(String(got.status));
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(await got.blob());
+      a.download = `${w.composer} - ${w.title}.${w.track.src.split('.').pop()}`.replace(/[\/:*?"<>|«»]/g, '');
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+      status.textContent = t.saved;
+    } catch (e) {
+      console.error(e);
+      status.textContent = t.failed;
+    }
+    button.disabled = false;
+  });
+  root.querySelector('.fields')!.addEventListener('input', (e) => ((e.target as HTMLElement).matches('[data-pick]') ? again() : draw()));
+  q('[data-copy]').addEventListener('click', async () => {
+    const field = q<HTMLInputElement>('[data-link]');
+    try { await navigator.clipboard.writeText(field.value); q('[data-status]').textContent = t.copied; } catch { field.hidden = false; field.select(); }
+  });
+  // Opened by a gift link: only the matryoshka.
+  const got = new URLSearchParams(location.hash.slice(1));
+  if (works.some((w) => w.id === got.get('p'))) {
+    pick.value = got.get('p')!;
+    for (const n of ['to', 'msg', 'from']) q<HTMLInputElement>(`[data-in="${n}"]`).value = (got.get(n) ?? '').slice(0, n === 'msg' ? 200 : 60);
+    q('.fields').hidden = true;
+    root.classList.add('received');
+    q('[data-received]').hidden = false;
+    document.querySelector('h1')!.textContent = t.present;
+  }
+  const want = new URLSearchParams(location.search).get('w');
+  if (!got.get('p') && works.some((w) => w.id === want)) pick.value = want!;
+  if (got.get('p')) document.querySelector('[data-kinds]')?.setAttribute('hidden', '');
+  addEventListener('hashchange', () => location.reload());
+  draw();
+</script>
+
+<style>
+  .unwrap { max-width: 28rem; margin: 1.5rem auto; text-align: center; overflow-wrap: anywhere; }
+  .scene { overflow: hidden; background: var(--card); border: 2px solid var(--line); border-radius: 1rem; padding: 2rem 1.25rem; animation: appear 0.5s ease-out; }
+  .u-line { font-size: 1.25rem; margin: 0.25rem 0; }
+  .u-hello { font: 700 2.4rem/1.2 var(--font-title); white-space: pre-line; margin: 1rem 0; }
+  .u-label { color: var(--muted); margin: 0.75rem 0 0; }
+  .u-big { font: 700 2.4rem/1.15 var(--font-title); margin: 0; }
+  .u-hint { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 0; }
+  .u-cover { width: 11rem; margin: 0 auto; border-radius: 0.3rem; }
+  .scene .btn { margin-top: 1.5rem; }
+  .scene:not([hidden]) { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; position: relative; min-height: 28rem; padding-top: 1rem; padding-bottom: 5.25rem; }
+  .scene > [data-hint], .scene > .after { position: absolute; bottom: 1rem; left: 50%; translate: -50% 0; margin: 0; white-space: nowrap; }
+  .scene > [data-hint][hidden], .scene > .after[hidden] { display: none; }
+  .nest { --w: 11rem; width: var(--w); margin: 0 auto; }
+  .nest.big { --w: 16.5rem; }
+  .nest.small { --w: 8rem; }
+  .doll { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; transform-origin: 50% 100%; transition: transform 0.7s cubic-bezier(0.3, 1.5, 0.5, 1); }
+  .nest:not(.open) { animation: wobble 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
+  .half { display: block; overflow: hidden; }
+  .half img { display: block; width: 100%; max-width: none; height: auto; }
+  .half.top { aspect-ratio: 283 / 176; }
+  .half.bottom { aspect-ratio: 283 / 164; }
+  .half.bottom img { margin-top: -62.19%; } /* show only the lower part of the same picture */
+  .inside { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 1.2s ease 1.1s, margin 1.2s ease 1.1s; width: max(100%, 16rem); margin-inline: calc((100% - max(100%, 16rem)) / 2); }
+  .inside > div { overflow: hidden; min-height: 0; opacity: 0; transform: scale(0.4); transition: opacity 1s ease 1.5s, transform 1.2s cubic-bezier(0.3, 1.5, 0.5, 1) 1.5s; }
+  .nest.open .inside { grid-template-rows: 1fr; }
+  .nest.open .inside > div { opacity: 1; transform: none; }
+  .nest.open .doll { cursor: default; outline: none; pointer-events: none; }
+  /* The head tips over the right edge of the seam and drops beside the body. */
+  .doll.head { position: relative; z-index: 2; transform-origin: 96% 100%; }
+  .nest.open .doll.head { animation: head-off 1.9s cubic-bezier(0.45, 0, 0.7, 1) forwards; }
+  @keyframes head-off { 20% { transform: rotate(-8deg); } 55% { transform: translate(8%, 10%) rotate(70deg); } 80% { transform: translate(-8%, 112%) rotate(120deg) scale(0.82); } 90% { transform: translate(-8%, 104%) rotate(108deg) scale(0.82); } 100% { transform: translate(-8%, 112%) rotate(115deg) scale(0.82); } }
+  .nest.open .inside { margin-bottom: calc(0.75rem - var(--w) * 176 / 283); position: relative; z-index: 1; } /* right above the doll */
+  .nest.open:not(.big):not(.small) .inside { margin-bottom: calc(5.25rem - var(--w) * 176 / 283); } /* the author: a little higher */
+  .doll:focus, .doll:focus-visible { outline: none !important; box-shadow: none; }
+  .doll:focus-visible img { filter: brightness(1.12); }
+  .after[hidden] { display: none; }
+  .u-link { display: block; width: fit-content; margin: 0 auto; position: relative; }
+  .scene.grown .inside { z-index: 4; }
+  .scene.grown .inside > div { overflow: visible; }
+  .scene .doll { transition: opacity 3s ease, transform 0.7s cubic-bezier(0.3, 1.5, 0.5, 1); }
+  .scene.grown .doll { opacity: 0; pointer-events: none; }
+  .scene.grown .doll.head { animation-fill-mode: forwards; }
+  @keyframes appear { from { opacity: 0; transform: scale(0.85); } }
+  @media (prefers-reduced-motion: reduce) { .nest, .scene { animation: none !important; } .nest.open .doll.head { animation-duration: 0.01s !important; } .doll, .inside, .inside > div { transition: none !important; } }
+
+  .demo { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .fields label { display: block; margin-bottom: 0.6rem; font-weight: 800; }
+  .fields input, .fields textarea, .fields select { display: block; width: 100%; font: inherit; padding: 0.5rem; border: 2px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); }
+  .fields input[hidden] { display: none; }
+  .demo { margin-top: 0.75rem; }
+  .stagecol { width: 100%; max-width: 28rem; margin: 0 auto; }
+  .stagecol .unwrap { margin: 0; max-width: none; }
+  .demo:not(.received) { max-width: 56rem; }
+  /* in one column the fields and the frame have the same width */
+  @media (max-width: 599px) { .demo { max-width: 28rem; margin-inline: auto; } }
+  .fields p:last-of-type:empty { margin: 0; }
+  .fields label:first-child { margin-top: 0; }
+  .scene[hidden] { display: none; }
+  /* fields on the left, the gift on the right (one column only on a phone) */
+  @media (min-width: 600px) { .demo:not(.received) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+  /* the frame of the gift, with the record above the doll */
+  .unwrap .scene:not([hidden]) { justify-content: flex-end; padding-bottom: 5.25rem; }
+  .rec { position: absolute; left: 50%; translate: -50% 0; transform-origin: 50% 100%; aspect-ratio: 1; padding: 0; border: 0; background: none; cursor: pointer; z-index: 1; }
+  .rec[hidden] { display: none; }
+  .rec .disc { width: 100%; }
+  .rec.playing .disc { animation: record-spin 3s linear infinite; }
+  .take { margin-top: 1rem; text-align: center; }
+  .take[hidden] { display: none; }
+  .credit { font-size: 0.8rem; color: var(--muted); }
+  .said { position: absolute; left: 1rem; right: 1rem; animation: appear 0.6s ease-out; }
+  .said[hidden] { display: none; }
+  .said p { margin: 0.25rem 0; }
+  .told { position: absolute; top: 0.9rem; left: 1rem; right: 1rem; animation: appear 0.6s ease-out; }
+  .told[hidden] { display: none; }
+  .told .hook { margin: 0; font: 700 1.7rem/1.15 var(--font-title); }
+  .told .name { margin: 0.3rem 0 0; font-weight: 800; font-size: 0.9rem; color: var(--muted); }
+  .scene > .foot { position: absolute; bottom: 1rem; left: 50%; translate: -50% 0; margin: 0; white-space: nowrap; z-index: 3; }
+  .scene > .foot[hidden] { display: none; }
+  @media (prefers-reduced-motion: reduce) { .rec.playing .disc { animation: none; } }
+  /* one size of the gift frame for a book, a painting and music */
+  .unwrap .scene:not([hidden]) { box-sizing: border-box; width: 100%; margin: 0; aspect-ratio: 4 / 5; min-height: 32rem; }
+  .fields a.btn { display: inline-block; text-decoration: none; }
+</style>

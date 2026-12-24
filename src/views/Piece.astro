@@ -1,0 +1,59 @@
+---
+// One piece of music: the record, its short story and where the story comes from, with the neighbours to walk on to.
+import Layout from '../layouts/Layout.astro';
+import { music, colour, track } from '../lib/music';
+import { pageUrl, type UiLang } from '../lib/i18n';
+import '../styles/records.css';
+
+interface Props { lang: UiLang; id: string }
+const { lang, id } = Astro.props;
+const ru = lang === 'ru';
+const at = music.findIndex((x) => x.id === id);
+const w = music[at];
+const prev = music[(at - 1 + music.length) % music.length];
+const next = music[(at + 1) % music.length];
+const t = track(w, ru);
+const s = ru
+  ? { all: '← Вся музыка', play: 'Слушать', seek: 'Перемотка', by: 'Исполняет', from: 'Источник', file: 'Запись на Викискладе', prev: 'Предыдущая', next: 'Следующая' }
+  : { all: '← All music', play: 'Play', seek: 'Seek', by: 'Performed by', from: 'Source', file: 'The recording on Wikimedia Commons', prev: 'Previous', next: 'Next' };
+---
+
+<Layout lang={lang} path={`/music/${w.id}/`} title={`${t.name} · ${t.who}`} description={(ru ? w.hook_ru : w.hook_en) || t.name}>
+  <article class="piece" data-queue={JSON.stringify(music.map((x) => track(x, ru)))}>
+    <p><a href={pageUrl(lang, '/music/')}>{s.all}</a></p>
+    <div class="record" style={`--c:${colour(w)}`}>
+      <span class="disc" aria-hidden="true"><span>{t.who}</span></span>
+      <div class="seek" hidden>
+        <input type="range" min="0" max="1000" value="0" step="1" aria-label={`${s.seek}: ${t.name}`} />
+        <span class="time">0:00</span>
+      </div>
+      <button type="button" class="play" data-src={t.src} data-name={t.name} data-who={t.who} data-performer={t.performer} aria-label={`${s.play}: ${t.name}`}>▶</button>
+    </div>
+    <h1>{t.name}</h1>
+    <p class="card-author">{t.who}{w.year && ` · ${w.year}`}</p>
+    <p>{ru ? w.story_ru : w.story_en}</p>
+    <p class="label">
+      {s.from}: {w.sources.map((x: any, k: number) => <>{k > 0 && ', '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a></>)}
+      <br />{w.performer && `${s.by}: ${w.performer}. `}{w.license.replace(/ \(https?:[^)]*\)/, '')}
+      {' '}<a class="file" href={w.commons_page} target="_blank" rel="noopener noreferrer" title={s.file} aria-label={s.file}>🔗</a>
+    </p>
+    <nav class="walk">
+      <a class="btn btn-secondary" href={pageUrl(lang, `/music/${prev.id}/`)}>← {s.prev}</a>
+      <a class="btn" href={pageUrl(lang, `/music/${next.id}/`)}>{s.next} →</a>
+    </nav>
+  </article>
+</Layout>
+
+<script>
+  import '../scripts/records.ts';
+</script>
+
+<style>
+  .piece { max-width: 40rem; margin: 0 auto; }
+  .record { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+  .record .disc { width: min(18rem, 80%); }
+  .record .disc span { font-size: 0.95rem; }
+  .record .seek { width: min(24rem, 100%); }
+  .file { text-decoration: none; font-size: 1.1rem; padding: 0 0.3rem; }
+  .walk { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+</style>

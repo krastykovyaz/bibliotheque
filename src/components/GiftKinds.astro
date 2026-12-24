@@ -1,0 +1,18 @@
+---
+// The three things that can be given in a matryoshka.
+import { pageUrl, type UiLang } from '../lib/i18n';
+interface Props { current: 'book' | 'painting' | 'music'; lang: UiLang }
+const { current, lang } = Astro.props;
+const ru = lang === 'ru';
+const kinds = [['book', ru ? 'Книгу' : 'A book', '/gift/?kind=book'], ['painting', ru ? 'Картину' : 'A painting', '/gift/painting/'], ['music', ru ? 'Музыку' : 'Music', '/gift/music/']] as const;
+---
+<nav class="kinds" aria-label={ru ? 'Что подарить' : 'What to give'} data-kinds>
+  {kinds.map(([k, label, path]) => <a href={pageUrl(lang, path)} aria-current={k === current ? 'page' : undefined}>{label}</a>)}
+</nav>
+
+<style>
+  .kinds { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1rem; }
+  .kinds[hidden] { display: none; }
+  a { padding: 0.45rem 1.1rem; border: 2px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-weight: 800; text-decoration: none; }
+  a[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--card); }
+</style>
