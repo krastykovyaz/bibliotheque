@@ -1,0 +1,288 @@
+{
+  "slug": "tyutchev-poems",
+  "prefix": "Tyutchev_Poems",
+  "lang": "en",
+  "title": "Selected Poems",
+  "author": "Fyodor Tyutchev",
+  "author_ru": "Фёдор Тютчев",
+  "year": 1828,
+  "title_original": "Избранные стихи",
+  "publication_note": "written between 1828 and 1870",
+  "source_note": "The English translation, line for line, was made for this edition with AI (Claude) from the Russian originals; it keeps the lines and stanzas of each poem and seldom rhymes. The choice of the poems and their order were made for this edition.",
+  "translated_from": "the Russian originals, with AI (Claude) for this edition",
+  "note": "Twenty lyric poems by Fyodor Tyutchev, among them the ones every Russian schoolchild reads: the seasons, nature, silence, Russia and love.",
+  "text_note": "A new English translation made with AI (Claude), line for line.",
+  "parts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "names": {
+    "1": "Spring Thunderstorm",
+    "2": "Spring Waters",
+    "3": "Not for Nothing Winter Rages",
+    "4": "Morning in the Mountains",
+    "5": "Reluctantly and Timidly",
+    "6": "Summer Evening",
+    "7": "In the Quiet of Late Summer",
+    "8": "There Is in Early Autumn",
+    "9": "Autumn Evening",
+    "10": "Leaves",
+    "11": "By the Enchantress Winter",
+    "12": "The Fountain",
+    "13": "Silentium!",
+    "14": "Nature Is Not What You Suppose",
+    "15": "These Poor Villages",
+    "16": "Russia Cannot Be Grasped",
+    "17": "It Is Not Given Us to Foresee",
+    "18": "Oh, How Murderously We Love",
+    "19": "Last Love",
+    "20": "To K. B."
+  },
+  "art": {
+    "1": "01_storm",
+    "2": "02_waters",
+    "3": "03_winter_spring",
+    "4": "04_mountains",
+    "5": "05_road_storm",
+    "6": "06_evening",
+    "7": "07_night_fields",
+    "8": "08_early_autumn",
+    "9": "09_autumn_evening",
+    "10": "10_leaves",
+    "11": "11_forest",
+    "12": "12_fountain",
+    "13": "13_silence",
+    "14": "14_nature",
+    "15": "15_villages",
+    "16": "16_russia",
+    "17": "17_word",
+    "18": "18_rose",
+    "19": "19_last_love",
+    "20": "20_meeting"
+  },
+  "art_alt": {
+    "01_storm": "A May thunderstorm over green fields: lightning, slanting rain, a rainbow, the sun and young birches by a stream",
+    "02_waters": "Snowy fields with a fast blue stream of meltwater, bare birches with buds and returning birds",
+    "03_winter_spring": "Winter, an old woman running off, flings snow at Spring, a girl with a wreath of flowers",
+    "04_mountains": "Snow peaks veiled to the middle in mist above a green valley with a winding stream",
+    "05_road_storm": "A storm over green cornfields: blue lightning, a dusty road, the sun looking from under the clouds",
+    "06_evening": "The sun sinking into the sea as the first stars come out; the poet stands on the shore",
+    "07_night_fields": "A still night of late summer: reddish stars and the moon over silvery fields of ripening grain",
+    "08_early_autumn": "A clear day of early autumn: stubble, sheaves, a sickle and a spider’s web over an empty field",
+    "09_autumn_evening": "An autumn evening: crimson and yellow trees by the water, falling leaves, the poet walking",
+    "10_leaves": "The wind tears the leaves from a branch and carries them past dark firs",
+    "11_forest": "A forest under a fringe of snow, sparkling in the low winter sun",
+    "12_fountain": "A tall fountain in a park, its spray falling back in the sunlight, with a rainbow",
+    "13_silence": "The poet sits with closed eyes in a dim room by a window full of stars",
+    "14_nature": "A great tree on a river island under sun, moon and storm clouds",
+    "15_villages": "A poor village with thatched huts; a humble figure carries a cross along the muddy road",
+    "16_russia": "A wide plain with birches, a river, a ripe field and a far church under a great sky",
+    "17_word": "The poet writes by lamplight; his pages turn into white birds and fly out of the window",
+    "18_rose": "A woman alone by a rainy window; a fallen rose and petals lie on the floor",
+    "19_last_love": "An old man on a bench and a young woman beside him in the glow of the western sky",
+    "20_meeting": "The poet meets a lady in an autumn park where a branch has broken into blossom"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "art": "01_storm"
+    },
+    {
+      "id": 6,
+      "art": "02_waters"
+    },
+    {
+      "id": 10,
+      "art": "03_winter_spring"
+    },
+    {
+      "id": 15,
+      "art": "04_mountains"
+    },
+    {
+      "id": 18,
+      "art": "05_road_storm"
+    },
+    {
+      "id": 23,
+      "art": "06_evening"
+    },
+    {
+      "id": 28,
+      "art": "07_night_fields"
+    },
+    {
+      "id": 29,
+      "art": "08_early_autumn"
+    },
+    {
+      "id": 32,
+      "art": "09_autumn_evening"
+    },
+    {
+      "id": 34,
+      "art": "10_leaves"
+    },
+    {
+      "id": 39,
+      "art": "11_forest"
+    },
+    {
+      "id": 42,
+      "art": "12_fountain"
+    },
+    {
+      "id": 45,
+      "art": "13_silence"
+    },
+    {
+      "id": 49,
+      "art": "14_nature"
+    },
+    {
+      "id": 55,
+      "art": "15_villages"
+    },
+    {
+      "id": 58,
+      "art": "16_russia"
+    },
+    {
+      "id": 59,
+      "art": "17_word"
+    },
+    {
+      "id": 60,
+      "art": "18_rose"
+    },
+    {
+      "id": 70,
+      "art": "19_last_love"
+    },
+    {
+      "id": 74,
+      "art": "20_meeting"
+    }
+  ],
+  "focus": {},
+  "fx": {
+    "01_storm": "rain",
+    "05_road_storm": "rain",
+    "10_leaves": "leaves",
+    "11_forest": "snow",
+    "13_silence": "flicker"
+  },
+  "shot_seconds": 15,
+  "glossary": [
+    [
+      "Hebe",
+      "in Greek myth the goddess of youth, cup-bearer of the gods."
+    ],
+    [
+      "Zeus’s eagle",
+      "the bird of the king of the gods, which Hebe is feeding."
+    ],
+    [
+      "zephyrs",
+      "soft, warm west winds."
+    ],
+    [
+      "Silentium!",
+      "Latin for “Silence!”."
+    ],
+    [
+      "the lines of dots",
+      "in “Nature Is Not What You Suppose” they stand for two stanzas that the censor removed from the first printing (1836); they have not survived."
+    ],
+    [
+      "a servant’s form",
+      "Christ, who in the Christian phrase took upon himself the form of a servant."
+    ],
+    [
+      "K. B.",
+      "the initials over the poem; they are usually read as Baroness Krüdener, whom Tyutchev had known since his youth."
+    ],
+    [
+      "Carlsbad",
+      "a spa town in Bohemia, now Karlovy Vary."
+    ]
+  ],
+  "thumb_art": "01_storm",
+  "cover_bg": [
+    "#161e40",
+    "#4b6f3a"
+  ],
+  "summary": "Twenty of Tyutchev’s best-known lyrics: spring thunder, autumn leaves, the winter forest, silence, Russia and late love.",
+  "site_description": "Twenty lyric poems by Fyodor Tyutchev (1803–1873), from “Spring Thunderstorm” and “Silentium!” to “Russia Cannot Be Grasped” and “I met you”, in an English translation made for this edition with AI (Claude), line for line.",
+  "tags": [
+    "Tyutchev",
+    "Fyodor Tyutchev",
+    "Russian poetry",
+    "lyric poems",
+    "Silentium",
+    "classic literature",
+    "Russian literature",
+    "public domain"
+  ],
+  "hashtags": "#Tyutchev #poetry #russianliterature #publicdomain",
+  "ru": {
+    "title": "Избранные стихи",
+    "author": "Фёдор Тютчев",
+    "names": {
+      "1": "Весенняя гроза",
+      "2": "Весенние воды",
+      "3": "«Зима недаром злится…»",
+      "4": "Утро в горах",
+      "5": "«Неохотно и несмело…»",
+      "6": "Летний вечер",
+      "7": "«Тихой ночью, поздним летом…»",
+      "8": "«Есть в осени первоначальной…»",
+      "9": "Осенний вечер",
+      "10": "Листья",
+      "11": "«Чародейкою Зимою…»",
+      "12": "Фонтан",
+      "13": "Silentium!",
+      "14": "«Не то, что мните вы, природа…»",
+      "15": "«Эти бедные селенья…»",
+      "16": "«Умом Россию не понять…»",
+      "17": "«Нам не дано предугадать…»",
+      "18": "«О, как убийственно мы любим…»",
+      "19": "Последняя любовь",
+      "20": "К. Б."
+    },
+    "note": "Двадцать стихотворений, среди них любимые со школы: о временах года, о природе, молчании, России и любви.",
+    "source_note": "Тексты по русской Викитеке: по Полному собранию сочинений и писем Ф. И. Тютчева (2002—2005); «Весенняя гроза», «Тихой ночью, поздним летом…» и «Есть в осени первоначальной…» — по изданию «Лирика» (1966). Подбор и порядок стихотворений сделаны для этого издания.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Стихотворения находятся в общественном достоянии. Подбор и иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "Двадцать стихотворений Фёдора Тютчева (1803—1873): «Весенняя гроза», «Весенние воды», «Чародейкою Зимою…», «Есть в осени первоначальной…», «Silentium!», «Умом Россию не понять…», «Я встретил вас…» и другие.",
+    "hashtags": "#Тютчев #стихи #поэзия #русскаяклассика",
+    "tags": [
+      "Тютчев",
+      "Фёдор Тютчев",
+      "стихи Тютчева",
+      "Весенняя гроза",
+      "русская поэзия",
+      "русская классика",
+      "школьная программа"
+    ]
+  }
+}

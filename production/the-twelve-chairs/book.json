@@ -1,0 +1,439 @@
+{
+  "slug": "the-twelve-chairs",
+  "prefix": "The_Twelve_Chairs",
+  "lang": "en",
+  "title": "The Twelve Chairs",
+  "author": "Ilya Ilf and Yevgeny Petrov",
+  "author_ru": "Илья Ильф и Евгений Петров",
+  "year": 1928,
+  "title_original": "Двенадцать стульев",
+  "publication_note": "serialised in «30 дней», 1928; first separate edition Moscow and Leningrad, «Земля и фабрика», 1928",
+  "source_note": "Translated from the Russian for this edition with the help of AI (Claude). The Russian text is that of the first separate edition (Moscow and Leningrad: Zemlya i Fabrika, 1928), from ru.wikisource.org.",
+  "dedication": "Dedicated to Valentin Petrovich Katayev",
+  "parts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+    "X",
+    "XI",
+    "XII",
+    "XIII",
+    "XIV",
+    "XV",
+    "XVI",
+    "XVII",
+    "XVIII",
+    "XIX",
+    "XX",
+    "XXI",
+    "XXII",
+    "XXIII",
+    "XXIV",
+    "XXV",
+    "XXVI",
+    "XXVII",
+    "XXVIII",
+    "XXIX",
+    "XXX",
+    "XXXI",
+    "XXXII",
+    "XXXIII",
+    "XXXIV",
+    "XXXV",
+    "XXXVI",
+    "XXXVII",
+    "XXXVIII",
+    "XXXIX",
+    "XL",
+    "XLI"
+  ],
+  "names": {
+    "I": "Bezenchuk and the Nymphs",
+    "II": "The Demise of Madame Petukhova",
+    "III": "“The Mirror of the Sinner”",
+    "IV": "The Muse of Distant Travel",
+    "V": "The Grand Schemer",
+    "VI": "The Diamond Smoke",
+    "VII": "Traces of the “Titanic”",
+    "VIII": "The Bashful Pilferer",
+    "IX": "Where Are Your Curls?",
+    "X": "The Mechanic, the Parrot and the Fortune Teller",
+    "XI": "The Alphabetical “Mirror of Life”",
+    "XII": "A Torrid Woman, a Poet’s Dream",
+    "XIII": "Breathe Deeper, You Are Excited!",
+    "XIV": "The Union of the Sword and Ploughshare",
+    "XV": "Amid an Ocean of Chairs",
+    "XVI": "The Monk Berthold Schwarz Hostel",
+    "XVII": "Respect Your Mattresses, Citizens!",
+    "XVIII": "The Museum of Furniture",
+    "XIX": "A European-Style Ballot",
+    "XX": "From Seville to Granada",
+    "XXI": "The Execution",
+    "XXII": "Ellochka the Cannibal",
+    "XXIII": "Avessalom Vladimirovich Iznurenkov",
+    "XXIV": "The Motorists’ Club",
+    "XXV": "A Conversation with a Naked Engineer",
+    "XXVI": "Two Visits",
+    "XXVII": "The Remarkable Prison Basket",
+    "XXVIII": "The Little Hen and the Pacific Cockerel",
+    "XXIX": "The Author of the Gavriliad",
+    "XXX": "The Mighty Handful, or the Gold Seekers",
+    "XXXI": "At the Columbus Theatre",
+    "XXXII": "A Magic Night on the Volga",
+    "XXXIII": "An Unclean Pair",
+    "XXXIV": "Expulsion from Paradise",
+    "XXXV": "The Interplanetary Chess Congress",
+    "XXXVI": "And Others",
+    "XXXVII": "A View of the Malachite Puddle",
+    "XXXVIII": "Green Cape",
+    "XXXIX": "Under the Clouds",
+    "XL": "The Earthquake",
+    "XLI": "The Treasure"
+  },
+  "sections": {
+    "I": "Part One. The Lion of Stargorod",
+    "XV": "Part Two. In Moscow",
+    "XXXII": "Part Three. Madame Petukhova’s Treasure"
+  },
+  "art": {
+    "I": "01_street",
+    "V": "02_arrival",
+    "VI": "03_suite",
+    "XIV": "04_union",
+    "XXI": "05_auction",
+    "XXIII": "06_ripped",
+    "XXXI": "07_theatre",
+    "XXXIII": "08_steamer",
+    "XXXV": "09_chess",
+    "XXXIX": "10_gorge",
+    "XL": "11_quake",
+    "XLI": "12_club"
+  },
+  "art_alt": {
+    "01_street": "A street of a district town: a coffin maker beside a coffin, the signs Nymph and Pierre and Constantine, and a grey-haired man in pince-nez walking by",
+    "02_arrival": "A young man in a white-topped cap walks into town carrying himself like a conqueror, an astrolabe on a tripod beside him",
+    "03_suite": "A suite of twelve flowered chairs standing in a drawing room",
+    "04_union": "A secret meeting round a lamp-lit table",
+    "05_auction": "An auctioneer raising his hammer over a row of chairs",
+    "06_ripped": "Two men beside a ripped-open chair in a moonlit room",
+    "07_theatre": "A theatre stage: an actress with a parasol walking a wire above two chairs",
+    "08_steamer": "A lit paddle steamer on the Volga at night",
+    "09_chess": "A chess grandmaster among giant knights, with skyscrapers and an airship behind",
+    "10_gorge": "A priest stranded on a ledge above a mountain gorge while two men look on from below",
+    "11_quake": "Houses cracking in an earthquake, a chair tumbling through the air",
+    "12_club": "A grey-haired man before the new railwaymen’s club on an autumn morning"
+  },
+  "focus": {
+    "01_street": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "02_arrival": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "03_suite": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "04_union": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "05_auction": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "06_ripped": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "07_theatre": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "08_steamer": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "09_chess": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "10_gorge": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "11_quake": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "12_club": [
+      [
+        0.3,
+        0.65
+      ],
+      [
+        0.7,
+        0.65
+      ],
+      [
+        0.5,
+        0.4
+      ]
+    ]
+  },
+  "glossary": [
+    [
+      "verst",
+      "a Russian measure of distance, about 1.07 kilometres."
+    ],
+    [
+      "sazhen",
+      "about 2.13 metres."
+    ],
+    [
+      "arshin",
+      "about 71 centimetres; a vershok is a sixteenth of it, about 4.4 cm."
+    ],
+    [
+      "desyatina",
+      "a measure of land, about 1.09 hectares."
+    ],
+    [
+      "pood",
+      "about 16.4 kilograms."
+    ],
+    [
+      "NEP",
+      "the New Economic Policy (from 1921), which allowed private trade again; a “Nepman” is a trader of those years."
+    ],
+    [
+      "marshal of the nobility",
+      "the elected head of the gentry of a district before 1917."
+    ],
+    [
+      "Gambs",
+      "a well-known firm of St Petersburg furniture makers."
+    ],
+    [
+      "Narzan",
+      "mineral water from the springs of Kislovodsk."
+    ],
+    [
+      "dukhan",
+      "a small Caucasian tavern."
+    ],
+    [
+      "lezginka",
+      "a fast dance of the Caucasus."
+    ]
+  ],
+  "thumb_art": "06_ripped",
+  "thumb_position": "50% 60%",
+  "cover_bg": [
+    "#122f36",
+    "#3a1a19"
+  ],
+  "toc_num_mm": 17,
+  "summary": "In 1927 a former marshal of the nobility learns from his dying mother-in-law that she hid her diamonds in one of the twelve chairs of her drawing-room suite. He sets out to find them together with Ostap Bender, the most resourceful swindler in Russian literature, and a priest who is after the same treasure.",
+  "site_description": "Ilf and Petrov’s comic novel of 1928. A former marshal of the nobility, now a registry clerk, learns that the family diamonds were sewn into one of twelve chairs. With the “grand schemer” Ostap Bender he chases the chairs from a district town to Moscow, down the Volga, through the Caucasus to the Crimea, while a priest hunts for them too.",
+  "tags": [
+    "Ilf and Petrov",
+    "The Twelve Chairs",
+    "Ostap Bender",
+    "satire",
+    "comic novel",
+    "classic literature",
+    "Russian literature",
+    "public domain"
+  ],
+  "hashtags": "#TwelveChairs #IlfAndPetrov #OstapBender #classicliterature #publicdomain",
+  "translated_from": "the Russian original",
+  "ru": {
+    "title": "Двенадцать стульев",
+    "author": "Илья Ильф и Евгений Петров",
+    "names": {
+      "I": "Безенчук и «нимфы»",
+      "II": "Кончина мадам Петуховой",
+      "III": "«Зерцало грешного»",
+      "IV": "Муза дальних странствий",
+      "V": "Великий комбинатор",
+      "VI": "Бриллиантовый дым",
+      "VII": "Следы «Титаника»",
+      "VIII": "Голубой воришка",
+      "IX": "Где ваши локоны?",
+      "X": "Слесарь, попугай и гадалка",
+      "XI": "Алфавит «Зеркало жизни»",
+      "XII": "Знойная женщина — мечта поэта",
+      "XIII": "Дышите глубже, вы взволнованы!",
+      "XIV": "«Союз меча и орала»",
+      "XV": "Среди океана стульев",
+      "XVI": "Общежитие имени монаха Бертольда Шварца",
+      "XVII": "Уважайте матрацы, граждане!",
+      "XVIII": "Музей мебели",
+      "XIX": "Баллотировка по-европейски",
+      "XX": "От Севильи до Гренады",
+      "XXI": "Экзекуция",
+      "XXII": "Людоедка Эллочка",
+      "XXIII": "Авессалом Владимирович Изнуренков",
+      "XXIV": "Клуб автомобилистов",
+      "XXV": "Разговор с голым инженером",
+      "XXVI": "Два визита",
+      "XXVII": "Замечательная допровская корзинка",
+      "XXVIII": "Курочка и тихоокеанский петушок",
+      "XXIX": "Автор Гаврилиады",
+      "XXX": "Могучая кучка, или золотоискатели",
+      "XXXI": "В театре Колумба",
+      "XXXII": "Волшебная ночь на Волге",
+      "XXXIII": "Нечистая пара",
+      "XXXIV": "Изгнание из рая",
+      "XXXV": "Междупланетный шахматный конгресс",
+      "XXXVI": "И др.",
+      "XXXVII": "Вид на малахитовую лужу",
+      "XXXVIII": "Зеленый мыс",
+      "XXXIX": "Под облаками",
+      "XL": "Землетрясение",
+      "XLI": "Сокровище"
+    },
+    "sections": {
+      "I": "Часть первая. Старгородский лев",
+      "XV": "Часть вторая. В Москве",
+      "XXXII": "Часть третья. Сокровище мадам Петуховой"
+    },
+    "dedication": "Посвящается Валентину Петровичу Катаеву",
+    "note": "Роман в тексте первого отдельного издания 1928 года. Издание для чтения с оригинальными иллюстрациями.",
+    "source_note": "Текст с ru.wikisource.org, по первому отдельному изданию: И. Ильф, Е. Петров. Двенадцать стульев. М.—Л.: «Земля и фабрика», 1928.",
+    "contents": "Содержание",
+    "back": "О тексте",
+    "small": "Роман находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+    "description": "1927 год. Бывший предводитель дворянства узнаёт, что тёща зашила бриллианты в один из двенадцати стульев гостиного гарнитура. Вместе с Остапом Бендером он пускается в погоню за стульями.",
+    "thumb_sub": "РОМАН<br>ИЛЬФ И ПЕТРОВ",
+    "hashtags": "#ИльфИПетров #ДвенадцатьСтульев #ОстапБендер #русскаяклассика",
+    "tags": [
+      "Ильф и Петров",
+      "Двенадцать стульев",
+      "Остап Бендер",
+      "сатира",
+      "роман",
+      "русская классика",
+      "читаем вслух"
+    ]
+  }
+}

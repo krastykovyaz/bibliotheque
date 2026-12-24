@@ -1,0 +1,1334 @@
+{
+ "slug": "in-bad-company",
+ "prefix": "In_Bad_Company",
+ "lang": "en",
+ "title": "In Bad Company",
+ "author": "Vladimir Korolenko",
+ "author_ru": "Владимир Короленко",
+ "year": 1885,
+ "title_original": "В дурном обществе",
+ "publication_note": "first published in the magazine «Русская мысль», 1885, No. 10; a shortened version for children appeared in 1886 as «Дети подземелья»",
+ "source_note": "Russian text from ru.wikisource.org (after the Complete Works of 1914, in modern spelling), the full story, not the shortened «Дети подземелья»; the wiki footnotes are left out. English translation by Marian Fell from «Makar’s Dream and Other Stories» (1916), Project Gutenberg ebook #62555. It was compared with the Russian: one paragraph of Part II and most of one line of Part VII that are missing there were translated anew, one short cry was given in full, and two slips were corrected.",
+ "translated_from": "the Russian original, in Marian Fell’s English translation",
+ "translation_credit": {
+  "translator": "Marian Fell",
+  "gutenberg_id": 62555,
+  "url": "https://www.gutenberg.org/ebooks/62555",
+  "status": "public domain in the United States (published 1916)"
+ },
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X"
+ ],
+ "names": {
+  "I": "The Ruins",
+  "II": "Queer Characters",
+  "III": "My Father and I",
+  "IV": "I Make Some New Acquaintances",
+  "V": "My Acquaintanceship Is Continued",
+  "VI": "Among the “Grey Stones”",
+  "VII": "Tiburtsi Appears on the Scene",
+  "VIII": "Autumn",
+  "IX": "The Doll",
+  "X": "Conclusion"
+ },
+ "art": {
+  "I": "1_castle",
+  "II": "2_street",
+  "III": "3_garden",
+  "IV": "4_window",
+  "V": "5_meadow",
+  "VI": "6_crypt",
+  "VII": "7_caught",
+  "VIII": "8_autumn",
+  "IX": "9_doll",
+  "X": "10_grave"
+ },
+ "figures": [
+  {
+   "part": "II",
+   "after": 30,
+   "art": "2_barrel",
+   "caption": "Tiburtsi on his barrel",
+   "caption_ru": "Пан Тыбурций на бочке"
+  },
+  {
+   "part": "III",
+   "after": 6,
+   "art": "3_mill",
+   "caption": "The town wakes by the mill",
+   "caption_ru": "Утро у мельницы"
+  },
+  {
+   "part": "IV",
+   "after": 49,
+   "art": "4_chapel",
+   "caption": "A meeting in the chapel",
+   "caption_ru": "Встреча в часовне"
+  },
+  {
+   "part": "VII",
+   "after": 54,
+   "art": "7_supper",
+   "caption": "Supper in the vault",
+   "caption_ru": "Обед в подземелье"
+  },
+  {
+   "part": "IX",
+   "after": 40,
+   "art": "9_study",
+   "caption": "“Here is your doll”",
+   "caption_ru": "«Вот твоя кукла, малый!..»"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "1b_town"
+  },
+  {
+   "id": 6,
+   "art": "1_castle"
+  },
+  {
+   "id": 8,
+   "art": "1c_storm"
+  },
+  {
+   "id": 11,
+   "art": "1d_count"
+  },
+  {
+   "id": 12,
+   "art": "1e_hill_chapel"
+  },
+  {
+   "id": 15,
+   "art": "1f_refuge"
+  },
+  {
+   "id": 17,
+   "art": "1g_expulsion"
+  },
+  {
+   "id": 19,
+   "art": "1h_janusz"
+  },
+  {
+   "id": 21,
+   "art": "2c_night_rain"
+  },
+  {
+   "id": 25,
+   "art": "2_street"
+  },
+  {
+   "id": 30,
+   "art": "2h_clerk"
+  },
+  {
+   "id": 31,
+   "art": "2d_lavrovsky"
+  },
+  {
+   "id": 36,
+   "art": "2e_general"
+  },
+  {
+   "id": 43,
+   "art": "2f_windows"
+  },
+  {
+   "id": 48,
+   "art": "1f_refuge"
+  },
+  {
+   "id": 51,
+   "art": "2_barrel"
+  },
+  {
+   "id": 58,
+   "art": "2g_children"
+  },
+  {
+   "id": 61,
+   "art": "1h_janusz"
+  },
+  {
+   "id": 66,
+   "art": "3_mill"
+  },
+  {
+   "id": 71,
+   "art": "3b_mother"
+  },
+  {
+   "id": 77,
+   "art": "3_garden"
+  },
+  {
+   "id": 81,
+   "art": "3c_sister"
+  },
+  {
+   "id": 82,
+   "art": "3d_boys"
+  },
+  {
+   "id": 89,
+   "art": "4_window"
+  },
+  {
+   "id": 108,
+   "art": "4b_belt"
+  },
+  {
+   "id": 125,
+   "art": "4_chapel"
+  },
+  {
+   "id": 141,
+   "art": "4c_apples"
+  },
+  {
+   "id": 164,
+   "art": "4d_sunset"
+  },
+  {
+   "id": 194,
+   "art": "5_meadow"
+  },
+  {
+   "id": 198,
+   "art": "5b_marusia"
+  },
+  {
+   "id": 205,
+   "art": "5c_grey_stone"
+  },
+  {
+   "id": 214,
+   "art": "5d_friends"
+  },
+  {
+   "id": 228,
+   "art": "5e_court"
+  },
+  {
+   "id": 234,
+   "art": "6a_market"
+  },
+  {
+   "id": 244,
+   "art": "6b_tomb"
+  },
+  {
+   "id": 250,
+   "art": "6_crypt"
+  },
+  {
+   "id": 258,
+   "art": "6c_confession"
+  },
+  {
+   "id": 287,
+   "art": "7a_blind_man"
+  },
+  {
+   "id": 298,
+   "art": "7_caught"
+  },
+  {
+   "id": 322,
+   "art": "7b_judges"
+  },
+  {
+   "id": 333,
+   "art": "7c_cooking"
+  },
+  {
+   "id": 338,
+   "art": "7_supper"
+  },
+  {
+   "id": 353,
+   "art": "7d_alley"
+  },
+  {
+   "id": 361,
+   "art": "8_autumn"
+  },
+  {
+   "id": 366,
+   "art": "8b_company"
+  },
+  {
+   "id": 371,
+   "art": "8c_path"
+  },
+  {
+   "id": 376,
+   "art": "8d_gossip"
+  },
+  {
+   "id": 382,
+   "art": "8e_candle"
+  },
+  {
+   "id": 391,
+   "art": "3c_sister"
+  },
+  {
+   "id": 394,
+   "art": "9_doll"
+  },
+  {
+   "id": 396,
+   "art": "9b_fever"
+  },
+  {
+   "id": 402,
+   "art": "9c_nanny"
+  },
+  {
+   "id": 405,
+   "art": "9d_anger"
+  },
+  {
+   "id": 422,
+   "art": "9g_tears"
+  },
+  {
+   "id": 426,
+   "art": "9_study"
+  },
+  {
+   "id": 441,
+   "art": "9e_reconcile"
+  },
+  {
+   "id": 451,
+   "art": "9f_farewell"
+  },
+  {
+   "id": 456,
+   "art": "10_grave"
+  }
+ ],
+ "focus": {
+  "2h_clerk": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.68,
+    0.65
+   ],
+   [
+    0.8,
+    0.3
+   ]
+  ],
+  "4c_apples": [
+   [
+    0.54,
+    0.73
+   ],
+   [
+    0.32,
+    0.65
+   ],
+   [
+    0.7,
+    0.65
+   ]
+  ],
+  "9g_tears": [
+   [
+    0.48,
+    0.5
+   ],
+   [
+    0.6,
+    0.7
+   ],
+   [
+    0.72,
+    0.62
+   ]
+  ],
+  "1_castle": [
+   [
+    0.43,
+    0.55
+   ],
+   [
+    0.13,
+    0.82
+   ],
+   [
+    0.85,
+    0.35
+   ]
+  ],
+  "2_street": [
+   [
+    0.44,
+    0.6
+   ],
+   [
+    0.72,
+    0.6
+   ],
+   [
+    0.16,
+    0.62
+   ]
+  ],
+  "2_barrel": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.25,
+    0.75
+   ],
+   [
+    0.72,
+    0.75
+   ]
+  ],
+  "3_garden": [
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.23,
+    0.72
+   ],
+   [
+    0.83,
+    0.2
+   ]
+  ],
+  "3_mill": [
+   [
+    0.57,
+    0.6
+   ],
+   [
+    0.16,
+    0.7
+   ],
+   [
+    0.2,
+    0.5
+   ]
+  ],
+  "4_window": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.6,
+    0.4
+   ],
+   [
+    0.77,
+    0.72
+   ]
+  ],
+  "4_chapel": [
+   [
+    0.27,
+    0.65
+   ],
+   [
+    0.52,
+    0.65
+   ],
+   [
+    0.66,
+    0.2
+   ]
+  ],
+  "5_meadow": [
+   [
+    0.43,
+    0.75
+   ],
+   [
+    0.26,
+    0.72
+   ],
+   [
+    0.7,
+    0.75
+   ]
+  ],
+  "6_crypt": [
+   [
+    0.67,
+    0.68
+   ],
+   [
+    0.4,
+    0.75
+   ],
+   [
+    0.15,
+    0.68
+   ]
+  ],
+  "7_caught": [
+   [
+    0.52,
+    0.45
+   ],
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.64,
+    0.5
+   ]
+  ],
+  "7_supper": [
+   [
+    0.56,
+    0.65
+   ],
+   [
+    0.14,
+    0.65
+   ],
+   [
+    0.3,
+    0.75
+   ]
+  ],
+  "8_autumn": [
+   [
+    0.62,
+    0.72
+   ],
+   [
+    0.51,
+    0.75
+   ],
+   [
+    0.81,
+    0.7
+   ]
+  ],
+  "9_doll": [
+   [
+    0.72,
+    0.7
+   ],
+   [
+    0.75,
+    0.65
+   ],
+   [
+    0.18,
+    0.65
+   ]
+  ],
+  "9_study": [
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.52,
+    0.55
+   ],
+   [
+    0.83,
+    0.55
+   ]
+  ],
+  "10_grave": [
+   [
+    0.73,
+    0.75
+   ],
+   [
+    0.32,
+    0.7
+   ],
+   [
+    0.45,
+    0.7
+   ]
+  ],
+  "1b_town": [
+   [
+    0.45,
+    0.75
+   ],
+   [
+    0.82,
+    0.4
+   ],
+   [
+    0.2,
+    0.65
+   ]
+  ],
+  "1c_storm": [
+   [
+    0.47,
+    0.55
+   ],
+   [
+    0.11,
+    0.7
+   ],
+   [
+    0.66,
+    0.22
+   ]
+  ],
+  "1d_count": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.8,
+    0.7
+   ],
+   [
+    0.1,
+    0.7
+   ]
+  ],
+  "1e_hill_chapel": [
+   [
+    0.74,
+    0.45
+   ],
+   [
+    0.24,
+    0.65
+   ],
+   [
+    0.65,
+    0.8
+   ]
+  ],
+  "1f_refuge": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.78,
+    0.7
+   ]
+  ],
+  "1g_expulsion": [
+   [
+    0.38,
+    0.62
+   ],
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.18,
+    0.5
+   ]
+  ],
+  "1h_janusz": [
+   [
+    0.4,
+    0.65
+   ],
+   [
+    0.58,
+    0.72
+   ],
+   [
+    0.87,
+    0.55
+   ]
+  ],
+  "2c_night_rain": [
+   [
+    0.47,
+    0.75
+   ],
+   [
+    0.87,
+    0.4
+   ],
+   [
+    0.3,
+    0.5
+   ]
+  ],
+  "2d_lavrovsky": [
+   [
+    0.42,
+    0.65
+   ],
+   [
+    0.8,
+    0.75
+   ],
+   [
+    0.18,
+    0.78
+   ]
+  ],
+  "2e_general": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "2f_windows": [
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.72,
+    0.35
+   ],
+   [
+    0.15,
+    0.75
+   ]
+  ],
+  "2g_children": [
+   [
+    0.47,
+    0.7
+   ],
+   [
+    0.68,
+    0.6
+   ],
+   [
+    0.2,
+    0.72
+   ]
+  ],
+  "3b_mother": [
+   [
+    0.53,
+    0.45
+   ],
+   [
+    0.27,
+    0.62
+   ],
+   [
+    0.82,
+    0.3
+   ]
+  ],
+  "3c_sister": [
+   [
+    0.49,
+    0.75
+   ],
+   [
+    0.82,
+    0.65
+   ],
+   [
+    0.18,
+    0.35
+   ]
+  ],
+  "3d_boys": [
+   [
+    0.28,
+    0.75
+   ],
+   [
+    0.83,
+    0.3
+   ],
+   [
+    0.15,
+    0.78
+   ]
+  ],
+  "4b_belt": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.48,
+    0.3
+   ],
+   [
+    0.78,
+    0.72
+   ]
+  ],
+  "4d_sunset": [
+   [
+    0.44,
+    0.72
+   ],
+   [
+    0.72,
+    0.55
+   ],
+   [
+    0.15,
+    0.6
+   ]
+  ],
+  "5b_marusia": [
+   [
+    0.52,
+    0.72
+   ],
+   [
+    0.75,
+    0.75
+   ],
+   [
+    0.81,
+    0.4
+   ]
+  ],
+  "5c_grey_stone": [
+   [
+    0.38,
+    0.73
+   ],
+   [
+    0.62,
+    0.6
+   ],
+   [
+    0.22,
+    0.75
+   ]
+  ],
+  "5d_friends": [
+   [
+    0.38,
+    0.7
+   ],
+   [
+    0.57,
+    0.65
+   ],
+   [
+    0.83,
+    0.5
+   ]
+  ],
+  "5e_court": [
+   [
+    0.48,
+    0.55
+   ],
+   [
+    0.18,
+    0.55
+   ],
+   [
+    0.82,
+    0.65
+   ]
+  ],
+  "6a_market": [
+   [
+    0.62,
+    0.65
+   ],
+   [
+    0.44,
+    0.7
+   ],
+   [
+    0.18,
+    0.72
+   ]
+  ],
+  "6b_tomb": [
+   [
+    0.71,
+    0.7
+   ],
+   [
+    0.5,
+    0.7
+   ],
+   [
+    0.2,
+    0.55
+   ]
+  ],
+  "6c_confession": [
+   [
+    0.3,
+    0.82
+   ],
+   [
+    0.73,
+    0.72
+   ],
+   [
+    0.87,
+    0.75
+   ]
+  ],
+  "7a_blind_man": [
+   [
+    0.45,
+    0.62
+   ],
+   [
+    0.68,
+    0.7
+   ],
+   [
+    0.22,
+    0.7
+   ]
+  ],
+  "7b_judges": [
+   [
+    0.55,
+    0.62
+   ],
+   [
+    0.42,
+    0.72
+   ],
+   [
+    0.2,
+    0.65
+   ]
+  ],
+  "7c_cooking": [
+   [
+    0.46,
+    0.6
+   ],
+   [
+    0.25,
+    0.75
+   ],
+   [
+    0.85,
+    0.7
+   ]
+  ],
+  "7d_alley": [
+   [
+    0.53,
+    0.7
+   ],
+   [
+    0.37,
+    0.75
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "8b_company": [
+   [
+    0.45,
+    0.68
+   ],
+   [
+    0.2,
+    0.62
+   ],
+   [
+    0.78,
+    0.65
+   ]
+  ],
+  "8c_path": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.8,
+    0.25
+   ],
+   [
+    0.18,
+    0.45
+   ]
+  ],
+  "8d_gossip": [
+   [
+    0.46,
+    0.65
+   ],
+   [
+    0.86,
+    0.75
+   ],
+   [
+    0.4,
+    0.45
+   ]
+  ],
+  "8e_candle": [
+   [
+    0.52,
+    0.62
+   ],
+   [
+    0.3,
+    0.72
+   ],
+   [
+    0.73,
+    0.65
+   ]
+  ],
+  "9b_fever": [
+   [
+    0.45,
+    0.7
+   ],
+   [
+    0.75,
+    0.65
+   ],
+   [
+    0.18,
+    0.65
+   ]
+  ],
+  "9c_nanny": [
+   [
+    0.57,
+    0.6
+   ],
+   [
+    0.39,
+    0.75
+   ],
+   [
+    0.2,
+    0.65
+   ]
+  ],
+  "9d_anger": [
+   [
+    0.57,
+    0.6
+   ],
+   [
+    0.33,
+    0.65
+   ],
+   [
+    0.8,
+    0.35
+   ]
+  ],
+  "9e_reconcile": [
+   [
+    0.68,
+    0.62
+   ],
+   [
+    0.57,
+    0.55
+   ],
+   [
+    0.23,
+    0.7
+   ]
+  ],
+  "9f_farewell": [
+   [
+    0.45,
+    0.72
+   ],
+   [
+    0.76,
+    0.6
+   ],
+   [
+    0.16,
+    0.65
+   ]
+  ]
+ },
+ "fx": {
+  "6_crypt": "flicker",
+  "7_supper": "flicker",
+  "9_doll": "flicker",
+  "1f_refuge": "flicker",
+  "3b_mother": "flicker",
+  "7b_judges": "flicker",
+  "7c_cooking": "flicker",
+  "8b_company": "flicker",
+  "8e_candle": "flicker",
+  "2h_clerk": "flicker",
+  "9b_fever": "flicker",
+  "9d_anger": "flicker",
+  "9f_farewell": "flicker",
+  "1c_storm": "rain",
+  "2c_night_rain": "rain",
+  "8_autumn": "leaves",
+  "8c_path": "leaves"
+ },
+ "episodes": [
+  {
+   "title": "The Ruins and the Outcasts",
+   "from_part": "I",
+   "to_part": "II",
+   "thumb_art": "2_barrel",
+   "blurb": "A little town among its ponds, an old castle on an island and a ruined chapel on the hill. The outcasts driven from the castle: the old Professor, Lavrovsky, General Turkevich and the mysterious Tiburtsi.",
+   "title_ru": "Развалины и изгнанники",
+   "blurb_ru": "Маленький городок среди прудов, старый замок на острове и заброшенная часовня на горе. Изгнанники из замка: старый «профессор», Лавровский, генерал Туркевич и таинственный пан Тыбурций.",
+   "chapters": [
+    [
+     "I",
+     0,
+     "The Ruins"
+    ],
+    [
+     "I",
+     13,
+     "Driven out of the castle"
+    ],
+    [
+     "II",
+     0,
+     "Queer Characters"
+    ],
+    [
+     "II",
+     9,
+     "Lavrovsky"
+    ],
+    [
+     "II",
+     15,
+     "General Turkevich"
+    ],
+    [
+     "II",
+     28,
+     "Tiburtsi"
+    ]
+   ],
+   "chapters_ru": [
+    [
+     "I",
+     0,
+     "Развалины"
+    ],
+    [
+     "I",
+     13,
+     "Изгнание из замка"
+    ],
+    [
+     "II",
+     0,
+     "Проблематические натуры"
+    ],
+    [
+     "II",
+     9,
+     "Лавровский"
+    ],
+    [
+     "II",
+     15,
+     "Генерал Туркевич"
+    ],
+    [
+     "II",
+     28,
+     "Пан Тыбурций"
+    ]
+   ]
+  },
+  {
+   "title": "Friends on the Hill",
+   "from_part": "III",
+   "to_part": "VI",
+   "thumb_art": "4_chapel",
+   "blurb": "Vasya, lonely in his father's house, climbs into the ruined chapel and meets Valek and little Marusia. A new friendship, the grey stone, and the vault under the chapel.",
+   "title_ru": "Друзья на горе",
+   "blurb_ru": "Одинокий в отцовском доме Вася забирается в заброшенную часовню и встречает Валека и маленькую Марусю. Новая дружба, «серый камень» и подземелье под часовней."
+  },
+  {
+   "title": "Tiburtsi and the Doll",
+   "from_part": "VII",
+   "to_part": "X",
+   "thumb_art": "9_doll",
+   "blurb": "Tiburtsi finds the judge's son among his children. Autumn comes, Marusia grows weaker, and Vasya carries his sister's doll to the hill.",
+   "title_ru": "Тыбурций и кукла",
+   "blurb_ru": "Пан Тыбурций застаёт сына судьи среди своих детей. Приходит осень, Маруся слабеет, и Вася несёт на гору куклу своей сестры."
+  }
+ ],
+ "art_alt": {
+  "1_castle": "At dusk a boy looks across a pond at the ruined castle among its poplars, the old chapel on the hill beyond",
+  "2_street": "The old Professor, stooped under his great cap, in a street of the little town among idlers who tease him",
+  "2_barrel": "Tiburtsi in his rags declaims from a barrel to peasants in straw hats on the market square",
+  "3_garden": "In the evening garden the father sits bowed on a bench while his son watches from behind the shrubs",
+  "3_mill": "A boy walks by the mill pond at sunrise as the great wheel begins to turn",
+  "4_window": "One boy climbs on another’s back to look through the window of the old chapel among leaning crosses",
+  "4_chapel": "In the chapel Vasya and Valek face one another; little Marusia stands by the altar and an owl flies overhead",
+  "5_meadow": "Valek lies in the grass while Marusia and Vasya sit among flowers and grey stones below the chapel",
+  "6_crypt": "Light falls into the vault under the chapel: the Professor sews, Marusia sits on the floor, Valek and Vasya come with apples",
+  "7_caught": "Tiburtsi holds Vasya upside down by one leg while Valek and Marusia look on",
+  "7_supper": "The company eats by the fire in the vault, Marusia on Tiburtsi’s knee",
+  "8_autumn": "Marusia sits in the autumn sun between Valek and Vasya while yellow birch leaves fall",
+  "9_doll": "Marusia lies on her bed in the vault holding the big doll, Vasya beside her",
+  "9_study": "In the father’s study Tiburtsi holds out the doll; the judge lays his hand on his son’s head",
+  "10_grave": "A grown brother and sister sit under the birches by a small fenced grave covered with flowers"
+ },
+ "glossary": [
+  [
+   "pan",
+   "the Polish and Ukrainian word for a gentleman, “Mr.” or “sir”."
+  ],
+  [
+   "Uniate chapel",
+   "Fell’s “dissenting chapel”: a chapel of the Uniates, Christians of the eastern rite joined to the Church of Rome."
+  ],
+  [
+   "haiduks",
+   "armed servants of a Polish magnate."
+  ],
+  [
+   "Karmeliuk",
+   "Ustim Karmeliuk (1787–1835), a Ukrainian peasant who led risings in Podolia."
+  ],
+  [
+   "Patres conscripti",
+   "Latin, “Conscript Fathers”, the form of address to the Roman Senate."
+  ],
+  [
+   "gorelka",
+   "vodka distilled from grain."
+  ],
+  [
+   "witch-ball",
+   "a tangle of twisted stalks in a field, which peasants took for sorcery."
+  ],
+  [
+   "proboszcz",
+   "Polish for a parish priest."
+  ],
+  [
+   "sub conditionem",
+   "Latin, “on condition”."
+  ],
+  [
+   "amice",
+   "Latin, “friend”."
+  ],
+  [
+   "suum cuique",
+   "Latin, “to each his own”."
+  ],
+  [
+   "curriculum vitae",
+   "Latin, “the course of a life”."
+  ],
+  [
+   "Domine",
+   "Latin, “master”, “sir”."
+  ]
+ ],
+ "thumb_art": "9_doll",
+ "thumb_position": "72% 50%",
+ "thumb_sub": "A STORY",
+ "cover_bg": [
+  "#28304e",
+  "#3a3a2c"
+ ],
+ "summary": "A judge’s lonely son finds friends among the homeless people who live under a ruined chapel, and a little girl who is slowly dying there.",
+ "site_description": "Since his mother’s death Vasya, the son of the town judge, has grown up by himself. On the hill among old graves he meets Valek and little Marusia, children of the “bad company” that has found shelter in a vault under a ruined chapel. Korolenko’s story of 1885 in full (the school version is known as “Children of the Underground”), in Marian Fell’s translation, with the Russian text and new illustrations.",
+ "tags": [
+  "Korolenko",
+  "Vladimir Korolenko",
+  "In Bad Company",
+  "Children of the Underground",
+  "Russian literature",
+  "classic literature",
+  "public domain"
+ ],
+ "hashtags": "#Korolenko #classicliterature #russianliterature #publicdomain",
+ "ru": {
+  "title": "В дурном обществе",
+  "author": "Владимир Короленко",
+  "names": {
+   "I": "Развалины",
+   "II": "Проблематические натуры",
+   "III": "Я и мой отец",
+   "IV": "Я приобретаю новое знакомство",
+   "V": "Знакомство продолжается",
+   "VI": "Среди «серых камней»",
+   "VII": "На сцену является пан Тыбурций",
+   "VIII": "Осенью",
+   "IX": "Кукла",
+   "X": "Заключение"
+  },
+  "note": "Повесть 1885 года, полный текст (сокращённая версия для детей известна как «Дети подземелья»). Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст из русской Викитеки (Полное собрание сочинений 1914 г., современная орфография). Примечания Викитеки опущены. С печатным изданием не сверялся.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "description": "После смерти матери Вася, сын городского судьи, растёт сам по себе. На горе среди старых могил он знакомится с Валеком и маленькой Марусей — детьми из «дурного общества», нашедшего приют в подземелье заброшенной часовни. Повесть Короленко 1885 года полностью, с новыми иллюстрациями.",
+  "publication_note": "Впервые напечатано в журнале «Русская мысль», 1885, № 10",
+  "thumb_sub": "ПОВЕСТЬ<br>АУДИОКНИГА",
+  "hashtags": "#Короленко #аудиокнига #русскаяклассика",
+  "tags": [
+   "Короленко",
+   "Владимир Короленко",
+   "В дурном обществе",
+   "Дети подземелья",
+   "аудиокнига",
+   "школьная программа",
+   "русская литература"
+  ]
+ },
+ "music": "calm"
+}

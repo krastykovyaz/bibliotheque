@@ -1,0 +1,625 @@
+{
+ "slug": "lermontov-poems",
+ "prefix": "Lermontov_Poems",
+ "lang": "en",
+ "title": "Selected Poems",
+ "author": "Mikhail Lermontov",
+ "author_ru": "Михаил Лермонтов",
+ "year": 1841,
+ "title_original": "Избранные стихи",
+ "publication_note": "lyric poems written between 1830 and 1841",
+ "source_note": "The English translation, line for line, is our own, made for this edition with AI (Claude) from the Russian original; it keeps the lines and stanzas of the poems and seldom rhymes.",
+ "translated_from": "the Russian original, with AI (Claude) for this edition",
+ "note": "Twenty-two lyric poems of Mikhail Lermontov, 1830–1841, many of them learnt by heart at school in Russia.",
+ "text_note": "Our own English translation made with AI (Claude), line for line.",
+ "parts": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "names": {
+  "1": "The Beggar",
+  "2": "The Angel",
+  "3": "The Sail",
+  "4": "No, I’m Not Byron",
+  "5": "The Death of the Poet",
+  "6": "The Prisoner",
+  "7": "When the Yellowing Field…",
+  "8": "A Prayer (I, Mother of God)",
+  "9": "Meditation",
+  "10": "The Poet",
+  "11": "Cossack Lullaby",
+  "12": "Three Palm Trees",
+  "13": "A Prayer (In a Hard Moment)",
+  "14": "Dreary and Dismal",
+  "15": "How Often, amid a Motley Crowd",
+  "16": "Clouds",
+  "17": "My Native Land",
+  "18": "A Dream",
+  "19": "The Cliff",
+  "20": "In the Wild North",
+  "21": "Alone I Come Out on the Road",
+  "22": "The Prophet"
+ },
+ "art": {
+  "1": "01_beggar",
+  "2": "02_angel",
+  "3": "03_sail",
+  "4": "04_byron",
+  "5": "05_death_of_the_poet",
+  "6": "06_prisoner",
+  "7": "07_cornfield",
+  "8": "08_prayer",
+  "9": "09_meditation",
+  "10": "10_dagger",
+  "11": "11_lullaby",
+  "12": "12_three_palms",
+  "13": "13_prayer_rays",
+  "14": "14_weary",
+  "15": "15_masquerade",
+  "16": "16_clouds",
+  "17": "17_native_land",
+  "18": "18_dream",
+  "19": "19_cliff",
+  "20": "20_pine",
+  "21": "21_road",
+  "22": "22_prophet"
+ },
+ "art_alt": {
+  "01_beggar": "A thin old beggar holds out his hand at the gate of a church; a stone lies in his palm, and a young man stands apart",
+  "02_angel": "An angel with wide white wings flies across the night sky above a village, carrying a small glowing soul",
+  "03_sail": "A lone white sail on a blue sea under a golden sun",
+  "04_byron": "A young man in a cloak stands alone on a dark cliff above a stormy sea",
+  "05_death_of_the_poet": "A laurel wreath and a fallen quill pen on the snow, footprints leading away",
+  "06_prisoner": "A prisoner sits with his back to us in a stone cell; beyond the barred window a black horse grazes in the steppe",
+  "07_cornfield": "A yellow field of grain before a forest, lilies of the valley and ripe crimson plums",
+  "08_prayer": "An icon of the Mother of God with candles and a hanging lamp",
+  "09_meditation": "A line of people walks away along a road at dusk past a bare tree with unripe fruit fallen beneath it",
+  "10_dagger": "A dagger with a golden hilt hanging on a patterned carpet",
+  "11_lullaby": "A Cossack mother sits by a cradle in a log house by lamplight; a sabre hangs on the wall and the moon is at the window",
+  "12_three_palms": "Three tall palms over a spring in the desert, a caravan of camels approaching",
+  "13_prayer_rays": "A kneeling figure in the dusk as rays of light break through the clouds",
+  "14_weary": "A man sits alone on a bench among falling autumn leaves and bare trees",
+  "15_masquerade": "Masked ladies at a ball around a solitary man; above him, as in a dream, a manor house and a pond",
+  "16_clouds": "White clouds sail over the steppe while a traveller raises his hand to them",
+  "17_native_land": "Two birches on a hill, a village with lit windows, a river and a cart on the road at evening",
+  "18_dream": "A wounded man lies on the sand of a rocky valley under a burning sun",
+  "19_cliff": "A great lonely cliff and a golden cloud floating away from it",
+  "20_pine": "A snow-covered pine on a northern crag dreams of a palm tree in the south",
+  "21_road": "A man walks alone along a stony road gleaming under the stars",
+  "22_prophet": "An old prophet with a staff in the wilderness, with birds and a hare beside him"
+ },
+ "focus": {
+  "01_beggar": [
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.86,
+    0.7
+   ]
+  ],
+  "02_angel": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.75,
+    0.25
+   ],
+   [
+    0.25,
+    0.82
+   ]
+  ],
+  "03_sail": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.8,
+    0.2
+   ],
+   [
+    0.3,
+    0.8
+   ]
+  ],
+  "04_byron": [
+   [
+    0.26,
+    0.4
+   ],
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "05_death_of_the_poet": [
+   [
+    0.52,
+    0.76
+   ],
+   [
+    0.15,
+    0.5
+   ],
+   [
+    0.75,
+    0.35
+   ]
+  ],
+  "06_prisoner": [
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.25,
+    0.65
+   ],
+   [
+    0.75,
+    0.7
+   ]
+  ],
+  "07_cornfield": [
+   [
+    0.84,
+    0.25
+   ],
+   [
+    0.14,
+    0.75
+   ],
+   [
+    0.5,
+    0.6
+   ]
+  ],
+  "08_prayer": [
+   [
+    0.5,
+    0.4
+   ],
+   [
+    0.8,
+    0.6
+   ],
+   [
+    0.3,
+    0.75
+   ]
+  ],
+  "09_meditation": [
+   [
+    0.2,
+    0.5
+   ],
+   [
+    0.65,
+    0.75
+   ],
+   [
+    0.8,
+    0.55
+   ]
+  ],
+  "10_dagger": [
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.68,
+    0.4
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "11_lullaby": [
+   [
+    0.38,
+    0.62
+   ],
+   [
+    0.62,
+    0.75
+   ],
+   [
+    0.73,
+    0.27
+   ]
+  ],
+  "12_three_palms": [
+   [
+    0.3,
+    0.4
+   ],
+   [
+    0.72,
+    0.6
+   ],
+   [
+    0.3,
+    0.82
+   ]
+  ],
+  "13_prayer_rays": [
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.5,
+    0.18
+   ],
+   [
+    0.25,
+    0.7
+   ]
+  ],
+  "14_weary": [
+   [
+    0.45,
+    0.65
+   ],
+   [
+    0.82,
+    0.35
+   ],
+   [
+    0.2,
+    0.75
+   ]
+  ],
+  "15_masquerade": [
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "16_clouds": [
+   [
+    0.3,
+    0.28
+   ],
+   [
+    0.75,
+    0.3
+   ],
+   [
+    0.22,
+    0.75
+   ]
+  ],
+  "17_native_land": [
+   [
+    0.18,
+    0.4
+   ],
+   [
+    0.68,
+    0.75
+   ],
+   [
+    0.82,
+    0.85
+   ]
+  ],
+  "18_dream": [
+   [
+    0.5,
+    0.8
+   ],
+   [
+    0.5,
+    0.2
+   ],
+   [
+    0.75,
+    0.55
+   ]
+  ],
+  "19_cliff": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.78,
+    0.16
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "20_pine": [
+   [
+    0.3,
+    0.45
+   ],
+   [
+    0.75,
+    0.25
+   ],
+   [
+    0.5,
+    0.75
+   ]
+  ],
+  "21_road": [
+   [
+    0.5,
+    0.72
+   ],
+   [
+    0.7,
+    0.2
+   ],
+   [
+    0.15,
+    0.5
+   ]
+  ],
+  "22_prophet": [
+   [
+    0.42,
+    0.65
+   ],
+   [
+    0.65,
+    0.82
+   ],
+   [
+    0.72,
+    0.18
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_beggar"
+  },
+  {
+   "id": 6,
+   "art": "02_angel"
+  },
+  {
+   "id": 11,
+   "art": "03_sail"
+  },
+  {
+   "id": 15,
+   "art": "04_byron"
+  },
+  {
+   "id": 17,
+   "art": "05_death_of_the_poet"
+  },
+  {
+   "id": 25,
+   "art": "06_prisoner"
+  },
+  {
+   "id": 29,
+   "art": "07_cornfield"
+  },
+  {
+   "id": 34,
+   "art": "08_prayer"
+  },
+  {
+   "id": 39,
+   "art": "09_meditation"
+  },
+  {
+   "id": 41,
+   "art": "10_dagger"
+  },
+  {
+   "id": 53,
+   "art": "11_lullaby"
+  },
+  {
+   "id": 60,
+   "art": "12_three_palms"
+  },
+  {
+   "id": 71,
+   "art": "13_prayer_rays"
+  },
+  {
+   "id": 75,
+   "art": "14_weary"
+  },
+  {
+   "id": 79,
+   "art": "15_masquerade"
+  },
+  {
+   "id": 88,
+   "art": "16_clouds"
+  },
+  {
+   "id": 92,
+   "art": "17_native_land"
+  },
+  {
+   "id": 95,
+   "art": "18_dream"
+  },
+  {
+   "id": 101,
+   "art": "19_cliff"
+  },
+  {
+   "id": 104,
+   "art": "20_pine"
+  },
+  {
+   "id": 107,
+   "art": "21_road"
+  },
+  {
+   "id": 113,
+   "art": "22_prophet"
+  }
+ ],
+ "fx": {
+  "05_death_of_the_poet": "snow",
+  "08_prayer": "flicker",
+  "11_lullaby": "flicker",
+  "14_weary": "leaves",
+  "15_masquerade": "flicker",
+  "20_pine": "snow"
+ },
+ "toc_num_mm": 9,
+ "glossary": [
+  [
+   "the Poet",
+   "in “The Death of the Poet”: Alexander Pushkin, fatally wounded in a duel with Georges d’Anthès in January 1837."
+  ],
+  [
+   "that bard",
+   "Lensky, the young poet of Pushkin’s “Eugene Onegin”, killed in a duel."
+  ],
+  [
+   "Byron",
+   "the English poet (1788–1824), much read and imitated in Russia."
+  ],
+  [
+   "Terek",
+   "a river of the North Caucasus."
+  ],
+  [
+   "Cossack",
+   "one of the free frontier soldiers of the Russian Empire, who lived in their own settlements."
+  ],
+  [
+   "Chechen",
+   "the lullaby speaks of the Caucasian war, in which the Cossacks fought the mountain peoples."
+  ],
+  [
+   "icon-lamp",
+   "a small oil lamp that burns before a holy image."
+  ],
+  [
+   "assembly tower",
+   "in old Novgorod and Pskov a bell called the townspeople to their assembly, the veche."
+  ],
+  [
+   "Dagestan",
+   "a mountain country on the Caspian Sea; Lermontov served in the Caucasus."
+  ]
+ ],
+ "thumb_art": "03_sail",
+ "thumb_position": "50% 60%",
+ "thumb_sub": "22 POEMS<br>AUDIOBOOK",
+ "cover_bg": [
+  "#122048",
+  "#10305c"
+ ],
+ "summary": "Twenty-two of Lermontov’s best-known lyric poems: The Sail, The Angel, The Death of the Poet, The Prisoner, Meditation, Three Palm Trees, My Native Land, Alone I Come Out on the Road, The Prophet and more.",
+ "site_description": "Twenty-two lyric poems of Mikhail Lermontov (1814–1841), from The Sail and The Angel, written when he was still very young, to Alone I Come Out on the Road and The Prophet, written in the last year of his life. Among them is The Death of the Poet, his cry over Pushkin, which sent him into exile. The English translation was made for this edition with AI (Claude), line for line.",
+ "tags": [
+  "Lermontov",
+  "Mikhail Lermontov",
+  "Lermontov poems",
+  "The Sail",
+  "The Death of the Poet",
+  "Russian poetry",
+  "lyric poetry",
+  "classic literature",
+  "Russian literature",
+  "public domain"
+ ],
+ "hashtags": "#Lermontov #poetry #russianliterature #publicdomain",
+ "ru": {
+  "title": "Избранные стихи",
+  "author": "Михаил Лермонтов",
+  "names": {
+   "1": "Нищий",
+   "2": "Ангел",
+   "3": "Парус",
+   "4": "«Нет, я не Байрон…»",
+   "5": "Смерть поэта",
+   "6": "Узник",
+   "7": "«Когда волнуется желтеющая нива…»",
+   "8": "Молитва («Я, матерь божия…»)",
+   "9": "Дума",
+   "10": "Поэт",
+   "11": "Казачья колыбельная песня",
+   "12": "Три пальмы",
+   "13": "Молитва («В минуту жизни трудную…»)",
+   "14": "«И скучно и грустно…»",
+   "15": "«Как часто, пестрою толпою окружен…»",
+   "16": "Тучи",
+   "17": "Родина",
+   "18": "Сон",
+   "19": "Утес",
+   "20": "«На севере диком…»",
+   "21": "«Выхожу один я на дорогу…»",
+   "22": "Пророк"
+  },
+  "note": "Двадцать два стихотворения 1830–1841 годов, многие из которых читают в школе. Издание с оригинальными иллюстрациями.",
+  "source_note": "Тексты по русской Викитеке (по изданию: М. Ю. Лермонтов, Полное собрание стихотворений в 2 томах. Л.: Советский писатель, 1989).",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Тексты стихотворений находятся в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Двадцать два стихотворения Михаила Лермонтова: «Парус», «Ангел», «Смерть поэта», «Узник», «Дума», «Три пальмы», «Родина», «Выхожу один я на дорогу…», «Пророк» и другие.",
+  "hashtags": "#Лермонтов #стихи #поэзия #русскаяклассика",
+  "tags": [
+   "Лермонтов",
+   "Михаил Лермонтов",
+   "стихи Лермонтова",
+   "Парус",
+   "Смерть поэта",
+   "русская поэзия",
+   "русская классика",
+   "школьная программа"
+  ]
+ }
+}

@@ -1,0 +1,607 @@
+{
+ "slug": "pushkin-poems",
+ "prefix": "Pushkin_Poems",
+ "lang": "en",
+ "title": "Selected Poems",
+ "author": "Alexander Pushkin",
+ "author_ru": "Александр Пушкин",
+ "year": 1836,
+ "title_original": "Избранные стихи",
+ "publication_note": "twenty-one lyric poems written between 1818 and 1836, in the order of writing",
+ "source_note": "Russian text from ru.wikisource.org, the words as there. English: eleven poems in the line-for-line translation by Ivan Panin (“Poems by Alexander Pushkin”, Boston, 1888; Project Gutenberg ebook #54991): The Little Bird, To ***: the Wondrous Moment, If Life Deceives You, Winter Evening, The Prophet, The Winter Road, I Loved You, Winter Morning, Elegy, The Cloud, The Monument. The other ten were translated for this edition with AI (Claude): To Chaadaev, The Prisoner, To the Sea, To My Nurse, To I. I. Pushchin, In the Depths of Siberian Mines, Arion, The Upas Tree, On the Hills of Georgia, Demons. The English titles were made for this edition.",
+ "translated_from": "the Russian original, partly in Ivan Panin’s translation of 1888, partly translated with AI (Claude) for this edition",
+ "translation_credit": {
+  "translator": "Ivan Panin",
+  "gutenberg_id": 54991,
+  "url": "https://www.gutenberg.org/ebooks/54991",
+  "status": "public domain"
+ },
+ "note": "Twenty-one of Pushkin’s best-known lyric poems, the ones Russian children learn at school.",
+ "text_note": "Ivan Panin’s translation of 1888 and new line-for-line translations made with AI (Claude).",
+ "parts": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "names": {
+  "1": "To Chaadaev",
+  "2": "The Prisoner",
+  "3": "The Little Bird",
+  "4": "To the Sea",
+  "5": "To ***: the Wondrous Moment",
+  "6": "If Life Deceives You",
+  "7": "Winter Evening",
+  "8": "To My Nurse",
+  "9": "The Prophet",
+  "10": "To I. I. Pushchin",
+  "11": "The Winter Road",
+  "12": "In the Depths of Siberian Mines",
+  "13": "Arion",
+  "14": "The Upas Tree",
+  "15": "I Loved You",
+  "16": "On the Hills of Georgia",
+  "17": "Winter Morning",
+  "18": "Demons",
+  "19": "Elegy",
+  "20": "The Cloud",
+  "21": "The Monument"
+ },
+ "art": {
+  "1": "01_chaadaev",
+  "2": "02_prisoner",
+  "3": "03_bird",
+  "4": "04_sea",
+  "5": "05_moment",
+  "6": "06_album",
+  "7": "07_evening",
+  "8": "08_nurse",
+  "9": "09_prophet",
+  "10": "10_friend",
+  "11": "11_road",
+  "12": "12_siberia",
+  "13": "13_arion",
+  "14": "14_anchar",
+  "15": "15_loved",
+  "16": "16_georgia",
+  "17": "17_morning",
+  "18": "18_demons",
+  "19": "19_elegy",
+  "20": "20_cloud",
+  "21": "21_monument"
+ },
+ "art_alt": {
+  "01_chaadaev": "Two young friends stand on a Petersburg embankment at dawn and look toward a bright rising star",
+  "02_prisoner": "A prisoner sits in a dark stone cell; beyond the barred window a young eagle looks in, with white mountains and blue sea far away",
+  "03_bird": "On a spring day a young man opens his hand and lets a small bird fly from the window into a sky full of blossom",
+  "04_sea": "The poet in a dark cloak stands on a rock above blue waves, a sail far off",
+  "05_moment": "A young woman in a pale dress appears in a soft light on a garden path before the astonished poet",
+  "06_album": "A girl writes in an album by a window where the sun comes out after rain over a green country garden",
+  "07_evening": "In a small log room the old nurse spins by candlelight while the poet listens and a snowstorm beats at the window",
+  "08_nurse": "An old woman in a kerchief sits with her knitting at a window and looks out at a long dark road through the pine forest",
+  "09_prophet": "A traveller kneels in a sombre desert before a shining six-winged seraph at a parting of the roads",
+  "10_friend": "A sleigh with a bell drives into a snowbound courtyard and the poet runs out of the house to meet his friend",
+  "11_road": "A troika speeds along a snowy road under a misty moon, past striped mileposts",
+  "12_siberia": "A dark mine gallery where a ray of light falls on prisoners who lift their heads",
+  "13_arion": "After a storm a singer sits on the shore beneath a cliff, drying his robe in the sun, a lyre beside him and a broken boat in the surf",
+  "14_anchar": "A lone dark tree with drooping leaves stands in a scorched yellow desert under a red sun",
+  "15_loved": "An autumn evening in a park: a man stands alone on a bridge while a lady walks away among yellow trees",
+  "16_georgia": "Night mist over the hills of Georgia, a river rushing in the valley and a traveller looking over it",
+  "17_morning": "A bright frosty morning seen through a window: blue sky, sparkling snow, a green fir and a brown mare harnessed to a sleigh",
+  "18_demons": "A sleigh stands lost in a blizzard at night while pale swirling spirits circle in the clouds",
+  "19_elegy": "At sunset the poet sits at his desk by an open window, and the sea of the future rolls in the distance",
+  "20_cloud": "A single dark cloud sails away across a clear blue sky above fresh green fields after a storm",
+  "21_monument": "The poet's monument of light rises above old Petersburg, higher than a tall column, as people of many lands look up"
+ },
+ "glossary": [
+  [
+   "Chaadaev",
+   "Pyotr Chaadaev (1794–1856), a philosopher and Pushkin’s friend."
+  ],
+  [
+   "Pushchin",
+   "Ivan Pushchin, Pushkin’s school friend, who visited him in exile and was later sent to Siberia as a Decembrist."
+  ],
+  [
+   "Lyceum",
+   "the school at Tsarskoe Selo where Pushkin and Pushchin studied."
+  ],
+  [
+   "Siberian mines",
+   "where the Decembrists, the rebels of December 1825, served hard labour."
+  ],
+  [
+   "Arion",
+   "a Greek singer of legend who was saved from the sea."
+  ],
+  [
+   "anchar",
+   "the upas, a tree of Java once believed to poison everything near it."
+  ],
+  [
+   "Aragva",
+   "a river in Georgia."
+  ],
+  [
+   "house-spirit",
+   "the domovoy of Russian folk belief."
+  ],
+  [
+   "monument of Alexander",
+   "the Alexandrian column, the tall column to Alexander I in front of the Winter Palace."
+  ],
+  [
+   "Panin’s wording",
+   "his “wife old mine” in “Winter Evening” is “my old woman” in the Russian: the poet’s nurse. His “diamond splendor” in “Winter Morning” is an amber light, and “guide” in “The Prophet” is “see”."
+  ]
+ ],
+ "thumb_art": "07_evening",
+ "thumb_position": "50% 50%",
+ "thumb_sub": "POEMS",
+ "cover_bg": [
+  "#111a3a",
+  "#2a1e28"
+ ],
+ "summary": "Twenty-one of Pushkin’s best-loved lyric poems: the sea, the winter road, the nurse’s evening, the prophet and the monument.",
+ "site_description": "The poems every Russian reader knows by heart, from “To Chaadaev” of 1818 to “The Monument” of 1836: love and friendship, exile and freedom, winter roads and snowstorms. The Russian text, with English translations by Ivan Panin (1888) and new ones made for this edition, and a new illustration for every poem.",
+ "tags": [
+  "Pushkin",
+  "Alexander Pushkin",
+  "Russian poetry",
+  "poems",
+  "classic literature",
+  "public domain"
+ ],
+ "hashtags": "#Pushkin #poetry #russianliterature #publicdomain",
+ "ru": {
+  "title": "Избранные стихи",
+  "author": "Александр Пушкин",
+  "names": {
+   "1": "К Чаадаеву",
+   "2": "Узник",
+   "3": "Птичка",
+   "4": "К морю",
+   "5": "К *** («Я помню чудное мгновенье…»)",
+   "6": "«Если жизнь тебя обманет…»",
+   "7": "Зимний вечер",
+   "8": "Няне",
+   "9": "Пророк",
+   "10": "И. И. Пущину",
+   "11": "Зимняя дорога",
+   "12": "«Во глубине сибирских руд…»",
+   "13": "Арион",
+   "14": "Анчар",
+   "15": "«Я вас любил…»",
+   "16": "«На холмах Грузии…»",
+   "17": "Зимнее утро",
+   "18": "Бесы",
+   "19": "Элегия",
+   "20": "Туча",
+   "21": "«Я памятник себе воздвиг…»"
+  },
+  "note": "Двадцать одно стихотворение из школьной программы, 1818–1836. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Тексты по русской Викитеке, без изменений слов. Названия некоторых стихотворений в содержании сокращены.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "description": "Стихотворения Пушкина, которые учат в школе: «К Чаадаеву», «Узник», «К морю», «Зимний вечер», «Пророк», «Зимнее утро», «Бесы», «Памятник» и другие. С новыми иллюстрациями.",
+  "publication_note": "Стихотворения 1818–1836 годов",
+  "thumb_sub": "СТИХИ<br>АУДИОКНИГА",
+  "hashtags": "#Пушкин #стихи #русскаяклассика",
+  "tags": [
+   "Пушкин",
+   "стихи Пушкина",
+   "стихи",
+   "школьная программа",
+   "аудиокнига",
+   "русская литература"
+  ]
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_chaadaev"
+  },
+  {
+   "id": 4,
+   "art": "02_prisoner"
+  },
+  {
+   "id": 8,
+   "art": "03_bird"
+  },
+  {
+   "id": 11,
+   "art": "04_sea"
+  },
+  {
+   "id": 27,
+   "art": "05_moment"
+  },
+  {
+   "id": 34,
+   "art": "06_album"
+  },
+  {
+   "id": 37,
+   "art": "07_evening"
+  },
+  {
+   "id": 42,
+   "art": "08_nurse"
+  },
+  {
+   "id": 44,
+   "art": "09_prophet"
+  },
+  {
+   "id": 46,
+   "art": "10_friend"
+  },
+  {
+   "id": 49,
+   "art": "11_road"
+  },
+  {
+   "id": 57,
+   "art": "12_siberia"
+  },
+  {
+   "id": 62,
+   "art": "13_arion"
+  },
+  {
+   "id": 64,
+   "art": "14_anchar"
+  },
+  {
+   "id": 74,
+   "art": "15_loved"
+  },
+  {
+   "id": 76,
+   "art": "16_georgia"
+  },
+  {
+   "id": 78,
+   "art": "17_morning"
+  },
+  {
+   "id": 84,
+   "art": "18_demons"
+  },
+  {
+   "id": 92,
+   "art": "19_elegy"
+  },
+  {
+   "id": 95,
+   "art": "20_cloud"
+  },
+  {
+   "id": 99,
+   "art": "21_monument"
+  }
+ ],
+ "focus": {
+  "01_chaadaev": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "02_prisoner": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "03_bird": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "04_sea": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "05_moment": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "06_album": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "07_evening": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "08_nurse": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "09_prophet": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "10_friend": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "11_road": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "12_siberia": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "13_arion": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "14_anchar": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "15_loved": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "16_georgia": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "17_morning": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "18_demons": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "19_elegy": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "20_cloud": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ],
+  "21_monument": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    0.7,
+    0.55
+   ]
+  ]
+ },
+ "fx": {
+  "07_evening": "flicker",
+  "10_friend": "snow",
+  "11_road": "snow",
+  "15_loved": "leaves",
+  "18_demons": "snow",
+  "19_elegy": "flicker"
+ },
+ "music": "calm"
+}

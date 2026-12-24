@@ -1,0 +1,370 @@
+{
+ "slug": "the-white-guard",
+ "prefix": "The_White_Guard",
+ "lang": "en",
+ "title": "The White Guard",
+ "author": "Mikhail Bulgakov",
+ "author_ru": "Михаил Булгаков",
+ "year": 1925,
+ "title_original": "Белая гвардия",
+ "publication_note": "first part in the magazine Rossiya, Moscow, 1925, nos. 4 and 5; complete in two volumes, Paris, 1927 and 1929",
+ "source_note": "Russian text: chapters 1–11 after the Paris edition of 1927 (Concorde), chapters 12–20 after the Pravda edition of 1989. English translation made with AI (Claude) for this edition, complete, paragraph for paragraph. The author numbered the chapters but did not name them; the names are given for this edition.",
+ "translated_from": "the Russian original; translation made with AI (Claude) for this edition",
+ "translation_credit": "English translation made with AI (Claude)",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX"
+ ],
+ "names": {
+  "I": "The House on the Descent",
+  "II": "Talberg Departs",
+  "III": "A Night on Two Floors",
+  "IV": "The City",
+  "V": "The Third Force",
+  "VI": "The Mortar Division",
+  "VII": "Flight from the Palace",
+  "VIII": "The Advance",
+  "IX": "Bolbotun",
+  "X": "Nai-Turs",
+  "XI": "The Crossroads",
+  "XII": "The Wounded Man",
+  "XIII": "Malo-Provalnaya",
+  "XIV": "Lariosik",
+  "XV": "Visitors",
+  "XVI": "Saint Sophia",
+  "XVII": "Nikolka’s Errand",
+  "XVIII": "Elena’s Prayer",
+  "XIX": "Forty-Seven Days",
+  "XX": "The Midnight Cross"
+ },
+ "art": {
+  "I": "01_stove",
+  "II": "02_departure",
+  "IV": "03_city",
+  "VI": "04_school",
+  "VII": "05_hill",
+  "VIII": "06_column",
+  "XI": "07_crossroads",
+  "XIII": "08_garden",
+  "XVI": "09_sophia",
+  "XVIII": "10_icon",
+  "XX": "11_train"
+ },
+ "art_alt": {
+  "01_stove": "The Turbins’ dining room: the tiled stove, the wall clock, the lamp on the table and snow outside the window",
+  "02_departure": "A night train drawing out of a snowy station while a woman stands alone on the platform",
+  "03_city": "The City on its snowy hills above the Dnieper, with golden domes and Saint Vladimir holding the lit cross",
+  "04_school": "Cadets with rifles drawn up in the snow before the long yellow building of the Alexander High School",
+  "05_hill": "Vladimir’s Hill at night: the lit cross, bare trees and a bench under snow",
+  "06_column": "A column of horsemen with a blue banner moving through a snowfield past a forest",
+  "07_crossroads": "A lone cadet at an empty snowy crossroads, torn-off shoulder straps lying on the ground",
+  "08_garden": "A small house with one lit window in a snowbound garden on a moonlit night",
+  "09_sophia": "The crowd on the square before Saint Sophia, with blue and yellow banners round the horseman’s monument",
+  "10_icon": "Elena on her knees before the icon and its little lamp",
+  "11_train": "An armoured train and its sentry under the red star Mars and the midnight cross"
+ },
+ "focus": {
+  "01_stove": [
+   [
+    0.75,
+    0.5
+   ],
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.2,
+    0.35
+   ]
+  ],
+  "02_departure": [
+   [
+    0.76,
+    0.75
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.15,
+    0.45
+   ]
+  ],
+  "03_city": [
+   [
+    0.76,
+    0.25
+   ],
+   [
+    0.2,
+    0.45
+   ],
+   [
+    0.5,
+    0.65
+   ]
+  ],
+  "04_school": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.2,
+    0.8
+   ],
+   [
+    0.75,
+    0.8
+   ]
+  ],
+  "05_hill": [
+   [
+    0.7,
+    0.3
+   ],
+   [
+    0.3,
+    0.85
+   ],
+   [
+    0.85,
+    0.75
+   ]
+  ],
+  "06_column": [
+   [
+    0.75,
+    0.65
+   ],
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.2,
+    0.6
+   ]
+  ],
+  "07_crossroads": [
+   [
+    0.5,
+    0.75
+   ],
+   [
+    0.15,
+    0.4
+   ],
+   [
+    0.85,
+    0.4
+   ]
+  ],
+  "08_garden": [
+   [
+    0.55,
+    0.65
+   ],
+   [
+    0.85,
+    0.2
+   ],
+   [
+    0.2,
+    0.7
+   ]
+  ],
+  "09_sophia": [
+   [
+    0.5,
+    0.6
+   ],
+   [
+    0.22,
+    0.4
+   ],
+   [
+    0.75,
+    0.4
+   ]
+  ],
+  "10_icon": [
+   [
+    0.65,
+    0.45
+   ],
+   [
+    0.52,
+    0.75
+   ],
+   [
+    0.17,
+    0.4
+   ]
+  ],
+  "11_train": [
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.8,
+    0.35
+   ],
+   [
+    0.18,
+    0.18
+   ]
+  ]
+ },
+ "divisions": {
+  "I": [
+   "Part One",
+   "Часть первая"
+  ],
+  "VIII": [
+   "Part Two",
+   "Часть вторая"
+  ],
+  "XII": [
+   "Part Three",
+   "Часть третья"
+  ]
+ },
+ "toc_num_mm": 14,
+ "glossary": [
+  [
+   "the City",
+   "Kiev, which the author never names."
+  ],
+  [
+   "Hetman",
+   "Pavlo Skoropadsky, head of the Ukrainian State set up in 1918 under German occupation."
+  ],
+  [
+   "Petlyura",
+   "Simon Petlyura, leader of the Ukrainian army that took Kiev in December 1918."
+  ],
+  [
+   "junkers, cadets",
+   "pupils of the military colleges, training to be officers."
+  ],
+  [
+   "The Shipwright of Saardam",
+   "a children’s story about Peter the Great working in a Dutch shipyard."
+  ],
+  [
+   "haidamaks, kurens",
+   "names taken from Cossack history for Petlyura’s troops and their battalions."
+  ],
+  [
+   "Warta",
+   "the Hetman’s state guard, or police."
+  ],
+  [
+   "sotnik",
+   "a Cossack officer, commander of a company or squadron."
+  ],
+  [
+   "karbovanets",
+   "the Ukrainian paper money of 1917–1920."
+  ],
+  [
+   "arshin, sazhen, verst",
+   "Russian measures: 71 centimetres, 2.1 metres, 1.07 kilometres."
+  ],
+  [
+   "vint",
+   "a Russian card game like whist."
+  ],
+  [
+   "Yid",
+   "used here where the Russian has an abusive word for a Jew."
+  ]
+ ],
+ "cover_bg": [
+  "#070b1d",
+  "#c4c9d6"
+ ],
+ "thumb_art": "03_city",
+ "thumb_position": "center",
+ "summary": "Kiev in the winter of 1918–19: the three Turbins, their friends and their warm flat with the tiled stove, while the Hetman flees, Petlyura’s army enters the City and the Red Army approaches.",
+ "site_description": "Mikhail Bulgakov’s first novel: the Turbin family and the fall of Kiev in the winter of 1918–19. The complete text, translated with AI (Claude), and the Russian original.",
+ "tags": [
+  "Mikhail Bulgakov",
+  "The White Guard",
+  "Russian literature",
+  "Kyiv",
+  "civil war novel",
+  "classic"
+ ],
+ "hashtags": [
+  "#Bulgakov",
+  "#TheWhiteGuard",
+  "#RussianLiterature"
+ ],
+ "ru": {
+  "title": "Белая гвардия",
+  "author": "Михаил Булгаков",
+  "names": {
+   "I": "Дом на спуске",
+   "II": "Отъезд Тальберга",
+   "III": "Ночь на двух этажах",
+   "IV": "Город",
+   "V": "Третья сила",
+   "VI": "Мортирный дивизион",
+   "VII": "Бегство из дворца",
+   "VIII": "Наступление",
+   "IX": "Болботун",
+   "X": "Най-Турс",
+   "XI": "Перекресток",
+   "XII": "Раненый",
+   "XIII": "Мало-Провальная",
+   "XIV": "Лариосик",
+   "XV": "Гости",
+   "XVI": "У Святой Софии",
+   "XVII": "Долг Николки",
+   "XVIII": "Молитва Елены",
+   "XIX": "Сорок семь дней",
+   "XX": "Полночный крест"
+  },
+  "note": "Роман о семье Турбиных и о Городе зимой 1918–1919 года.",
+  "source_note": "Текст: главы 1–11 по изданию «Дни Турбиных (Белая гвардия)», Париж, Concorde, 1927; главы 12–20 по изданию: М. А. Булгаков. Белая гвардия. Жизнь господина де Мольера. Рассказы. М.: Правда, 1989. Названия глав даны для этого издания.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Роман печатался в журнале «Россия» в 1925 году (первая часть) и вышел полностью в Париже в 1927 и 1929 годах.",
+  "description": "Первый роман Михаила Булгакова: семья Турбиных и Киев зимой 1918–1919 года. Полный текст.",
+  "thumb_sub": "Роман",
+  "hashtags": [
+   "#Булгаков",
+   "#БелаяГвардия",
+   "#классика"
+  ],
+  "tags": [
+   "Булгаков",
+   "Белая гвардия",
+   "аудиокнига",
+   "классика"
+  ]
+ }
+}

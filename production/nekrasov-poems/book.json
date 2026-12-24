@@ -1,0 +1,369 @@
+{
+ "slug": "nekrasov-poems",
+ "prefix": "Selected_Poems",
+ "lang": "en",
+ "title": "Selected Poems",
+ "author": "Nikolai Nekrasov",
+ "author_ru": "Николай Некрасов",
+ "year": 1845,
+ "title_original": "Избранные стихи",
+ "publication_note": "fifteen poems written between 1845 and 1874",
+ "source_note": "The Russian text is that of ru.wikisource.org (which follows the Complete Works, 1981–2000), unchanged. The English translation, line for line, was made for this edition with AI (Claude); it seldom rhymes.",
+ "translated_from": "the Russian original, with AI (Claude) for this edition",
+ "note": "Fifteen poems by Nikolai Nekrasov, the favourites of Russian schoolchildren among them, written between 1845 and 1874.",
+ "text_note": "A new English translation made with AI (Claude), line for line.",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV"
+ ],
+ "names": {
+  "I": "On the Road",
+  "II": "The Troika",
+  "III": "“Yesterday, some time past five”",
+  "IV": "“I do not love your irony”",
+  "V": "The Unreaped Strip",
+  "VI": "“Hearkening to the horrors of war”",
+  "VII": "The Schoolboy",
+  "VIII": "Reflections at the Front Entrance",
+  "IX": "Peasant Children",
+  "X": "“The harvest toil is at its height”",
+  "XI": "The Green Noise",
+  "XII": "The Railway",
+  "XIII": "General Toptygin",
+  "XIV": "Grandfather Mazai and the Hares",
+  "XV": "Elegy"
+ },
+ "art": {
+  "I": "01_road",
+  "II": "02_troika",
+  "III": "03_haymarket",
+  "IV": "04_river_autumn",
+  "V": "05_strip",
+  "VI": "06_mother",
+  "VII": "07_schoolboy",
+  "VIII": "08_entrance",
+  "IX": "09_barn",
+  "X": "10_harvest",
+  "XI": "11_green",
+  "XII": "12_autumn",
+  "XIII": "13_toptygin",
+  "XIV": "14_mazai",
+  "XV": "15_elegy"
+ },
+ "figures": [
+  {
+   "part": "VIII",
+   "after": 5,
+   "art": "08b_volga",
+   "caption": "“Go out to the Volga”",
+   "caption_ru": "«Выдь на Волгу»"
+  },
+  {
+   "part": "IX",
+   "after": 19,
+   "art": "09b_river",
+   "caption": "“The meadow river: they leapt in all in a bunch”",
+   "caption_ru": "«Река луговая: спрыгну́ли гурьбой»"
+  },
+  {
+   "part": "IX",
+   "after": 23,
+   "art": "09c_vlas",
+   "caption": "“A little peasant leads the horse by the bridle”",
+   "caption_ru": "«Лошадку ведет под уздцы мужичок»"
+  },
+  {
+   "part": "XII",
+   "after": 10,
+   "art": "12b_ghosts",
+   "caption": "“What is there? A crowd of the dead!”",
+   "caption_ru": "«Что там? Толпа мертвецов!»"
+  },
+  {
+   "part": "XII",
+   "after": 35,
+   "art": "12c_barrel",
+   "caption": "“I’m setting out a barrel of wine for the workmen”",
+   "caption_ru": "«Бочку рабочим вина выставляю»"
+  },
+  {
+   "part": "XIV",
+   "after": 37,
+   "art": "14b_shore",
+   "caption": "“The squint-eyed rogues had sighted the shore”",
+   "caption_ru": "«Берег завидели плуты косые»"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_road"
+  },
+  {
+   "id": 8,
+   "art": "02_troika"
+  },
+  {
+   "id": 21,
+   "art": "03_haymarket"
+  },
+  {
+   "id": 24,
+   "art": "04_river_autumn"
+  },
+  {
+   "id": 28,
+   "art": "05_strip"
+  },
+  {
+   "id": 44,
+   "art": "06_mother"
+  },
+  {
+   "id": 46,
+   "art": "07_schoolboy"
+  },
+  {
+   "id": 57,
+   "art": "08_entrance"
+  },
+  {
+   "id": 64,
+   "art": "08b_volga"
+  },
+  {
+   "id": 65,
+   "art": "09_barn"
+  },
+  {
+   "id": 86,
+   "art": "09b_river"
+  },
+  {
+   "id": 91,
+   "art": "09c_vlas"
+  },
+  {
+   "id": 96,
+   "art": "10_harvest"
+  },
+  {
+   "id": 106,
+   "art": "11_green"
+  },
+  {
+   "id": 116,
+   "art": "12_autumn"
+  },
+  {
+   "id": 122,
+   "art": "12b_ghosts"
+  },
+  {
+   "id": 153,
+   "art": "12c_barrel"
+  },
+  {
+   "id": 157,
+   "art": "13_toptygin"
+  },
+  {
+   "id": 166,
+   "art": "14_mazai"
+  },
+  {
+   "id": 206,
+   "art": "14b_shore"
+  },
+  {
+   "id": 207,
+   "art": "15_elegy"
+  }
+ ],
+ "art_alt": {
+  "01_road": "A cart drawn by three horses on a country road at evening, a coachman and his passenger",
+  "02_troika": "A dark-haired girl with a red ribbon stands by the road while a troika races past",
+  "03_haymarket": "A poet on the Haymarket square meets his Muse, a pale figure in white",
+  "04_river_autumn": "A man and a woman walk apart by a rough autumn river",
+  "05_strip": "A single strip of unreaped wheat in an empty field, rooks flying away",
+  "06_mother": "A mother in black sits under a weeping willow by the water at dusk",
+  "07_schoolboy": "A barefoot boy with a knapsack and a book walks a road through fir woods beside a cart",
+  "08_entrance": "A doorman on the steps of a grand house; three peasants with knapsacks walk away",
+  "08b_volga": "Barge haulers pull a boat along the Volga on a towline",
+  "09_barn": "A hunter lies in the hay with his dog while children’s eyes peep through the chinks of the barn",
+  "09b_river": "Village children splash in a meadow river",
+  "09c_vlas": "A little boy in big boots leads a horse with a load of brushwood through the snow",
+  "10_harvest": "A woman reaps with a sickle under a burning sun, her baby in a hanging cradle",
+  "11_green": "Cherry orchards in blossom, new birch leaves and a village couple by their hut",
+  "12_autumn": "A train runs through bright autumn woods",
+  "12b_ghosts": "By moonlight the pale figures of the builders walk beside the train",
+  "12c_barrel": "A contractor in a blue caftan sets out a barrel of wine for the workmen",
+  "13_toptygin": "A bear rides alone in a sleigh drawn by three horses up to a posting station",
+  "14_mazai": "Old Mazai in his boat takes hares off a log and a stump in the spring flood",
+  "14b_shore": "Hares leap from Mazai’s boat onto the green shore",
+  "15_elegy": "A poet walks among haycocks at sunset"
+ },
+ "dates": {
+  "I": "1845",
+  "II": "1846",
+  "III": "1848",
+  "IV": "[1850]",
+  "V": "1854",
+  "VI": "1855",
+  "VII": "1856",
+  "VIII": "1858",
+  "IX": "1861",
+  "X": "1862–1863",
+  "XI": "early 1863",
+  "XII": "(1864)",
+  "XIII": "1867–1868",
+  "XIV": "1867–1873",
+  "XV": "1874"
+ },
+ "toc_num_mm": 13,
+ "glossary": [
+  [
+   "sarafan",
+   "a long sleeveless dress worn by peasant women."
+  ],
+  [
+   "Piter",
+   "the familiar name of St Petersburg."
+  ],
+  [
+   "quitrent",
+   "a fixed payment owed by a serf to the master, instead of work in his fields."
+  ],
+  [
+   "Haymarket",
+   "Sennaya, a market square in St Petersburg where punishments were once carried out."
+  ],
+  [
+   "knout",
+   "a heavy whip."
+  ],
+  [
+   "peasant from Archangel",
+   "Mikhail Lomonosov (1711–1765), a fisherman’s son who became a great scholar and poet."
+  ],
+  [
+   "Vavilo, Volochok",
+   "a peasant’s name; Vyshny Volochok, a town between Moscow and Petersburg."
+  ],
+  [
+   "Mordvin, Cheremis",
+   "peoples of the Volga (the Cheremis are the Mari)."
+  ],
+  [
+   "Green Noise",
+   "the people’s name for the waking of nature in spring (Nekrasov’s note)."
+  ],
+  [
+   "Kleinmichel",
+   "Count P. A. Kleinmichel, the minister in charge of building the Petersburg–Moscow railway."
+  ],
+  [
+   "Apollo Belvedere",
+   "a famous ancient statue in the Vatican."
+  ],
+  [
+   "Toptygin",
+   "the bear’s nickname in Russian tales, the “stamper”."
+  ],
+  [
+   "verst, arshin, sazhen",
+   "old measures: about 1.07 km, 71 cm and 2.13 m."
+  ],
+  [
+   "kvass",
+   "a mild drink made from rye bread."
+  ]
+ ],
+ "thumb_art": "14_mazai",
+ "cover_bg": [
+  "#141c42",
+  "#43597c"
+ ],
+ "summary": "Fifteen of Nekrasov’s shorter poems, from “On the Road” to “Grandfather Mazai and the Hares” and “The Railway”.",
+ "site_description": "A coachman tells of his unhappy wife, peasant children peep into a barn, a bear rides to a posting station, old Mazai saves hares from the spring flood: fifteen poems by Nikolai Nekrasov, written between 1845 and 1874, in an English translation made for this edition with AI (Claude), line for line.",
+ "tags": [
+  "Nekrasov",
+  "Nikolai Nekrasov",
+  "Selected Poems",
+  "Grandfather Mazai and the Hares",
+  "The Railway",
+  "Peasant Children",
+  "Russian poetry",
+  "Russian literature",
+  "public domain"
+ ],
+ "hashtags": "#Nekrasov #poetry #russianliterature #publicdomain",
+ "ru": {
+  "title": "Избранные стихи",
+  "author": "Николай Некрасов",
+  "names": {
+   "I": "В дороге",
+   "II": "Тройка",
+   "III": "«Вчерашний день, часу в шестом…»",
+   "IV": "«Я не люблю иронии твоей…»",
+   "V": "Несжатая полоса",
+   "VI": "«Внимая ужасам войны…»",
+   "VII": "Школьник",
+   "VIII": "Размышления у парадного подъезда",
+   "IX": "Крестьянские дети",
+   "X": "«В полном разгаре страда деревенская…»",
+   "XI": "Зелёный Шум",
+   "XII": "Железная дорога",
+   "XIII": "Генерал Топтыгин",
+   "XIV": "Дедушка Мазай и зайцы",
+   "XV": "Элегия"
+  },
+  "dates": {
+   "I": "1845",
+   "II": "1846",
+   "III": "1848",
+   "IV": "[1850]",
+   "V": "1854",
+   "VI": "1855",
+   "VII": "1856",
+   "VIII": "1858",
+   "IX": "1861",
+   "X": "1862—1863",
+   "XI": "Начало 1863 года",
+   "XII": "(1864)",
+   "XIII": "1867—1868",
+   "XIV": "1867—1873",
+   "XV": "1874"
+  },
+  "note": "Пятнадцать стихотворений, написанных с 1845 по 1874 год, среди них — любимые школьные. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Тексты по русской Викитеке (по Полному собранию сочинений и писем Н. А. Некрасова в 15 томах, 1981—2000), без изменений.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Тексты находятся в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Пятнадцать стихотворений Николая Алексеевича Некрасова: «В дороге», «Тройка», «Крестьянские дети», «Железная дорога», «Дедушка Мазай и зайцы» и другие.",
+  "hashtags": "#Некрасов #стихи #поэзия #русскаяклассика",
+  "tags": [
+   "Некрасов",
+   "Николай Некрасов",
+   "стихи Некрасова",
+   "Дедушка Мазай и зайцы",
+   "Железная дорога",
+   "Крестьянские дети",
+   "русская поэзия",
+   "школьная программа"
+  ]
+ }
+}

@@ -1,0 +1,417 @@
+{
+ "slug": "she-who-runs-on-the-waves",
+ "prefix": "She_Who_Runs_on_the_Waves",
+ "lang": "en",
+ "title": "She Who Runs on the Waves",
+ "author": "Alexander Grin",
+ "author_ru": "Александр Грин",
+ "year": 1928,
+ "title_original": "Бегущая по волнам",
+ "publication_note": "first separate edition: Zemlya i Fabrika, Moscow and Leningrad, 1928",
+ "source_note": "English translation made with AI (Claude) for this edition from the Russian text in the Collected Works in six volumes, vol. 5 (Moscow: Pravda, 1980), complete, paragraph for paragraph. The author numbered the chapters but did not name them; the names are given for this edition.",
+ "translated_from": "the Russian original; translation made with AI (Claude) for this edition",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII",
+  "XXIV",
+  "XXV",
+  "XXVI",
+  "XXVII",
+  "XXVIII",
+  "XXIX",
+  "XXX",
+  "XXXI",
+  "XXXII",
+  "XXXIII",
+  "XXXIV",
+  "XXXV",
+  "E"
+ ],
+ "names": {
+  "I": "Liss",
+  "II": "The Unfulfilled",
+  "III": "The Girl on the Suitcases",
+  "IV": "Cards at Sters’s",
+  "V": "The Ship",
+  "VI": "Doctor Philatre",
+  "VII": "Armator and Cargo",
+  "VIII": "Brown",
+  "IX": "Captain Guez",
+  "X": "At Table",
+  "XI": "The Open Sea",
+  "XII": "The Portrait and the Violin",
+  "XIII": "Butler",
+  "XIV": "Dagon",
+  "XV": "The Invitation",
+  "XVI": "The Scandal",
+  "XVII": "Frezi Grant",
+  "XVIII": "The Diver",
+  "XIX": "Daisy",
+  "XX": "The Legend",
+  "XXI": "Gel-Gyu",
+  "XXII": "The Marble Figure",
+  "XXIII": "The Yellow Dress",
+  "XXIV": "Syncrite",
+  "XXV": "The Sail and Steam",
+  "XXVI": "The Unknown Lady",
+  "XXVII": "Peggy’s Evidence",
+  "XXVIII": "Butler’s Confession",
+  "XXIX": "Cook",
+  "XXX": "Daisy’s Farewell",
+  "XXXI": "At Biche’s",
+  "XXXII": "On Board Again",
+  "XXXIII": "The Monument",
+  "XXXIV": "Goodbye, Biche",
+  "XXXV": "The Shop Window",
+  "E": "Epilogue"
+ },
+ "art": {
+  "I": "01_harbour",
+  "III": "02_suitcases",
+  "IV": "03_cards",
+  "V": "04_stern",
+  "XII": "05_violin",
+  "XVII": "06_frezi",
+  "XVIII": "07_diver",
+  "XXI": "08_gelgyu",
+  "XXII": "09_statue",
+  "XXVI": "10_stair",
+  "XXXII": "11_deck",
+  "XXXV": "12_caravel",
+  "E": "13_house"
+ },
+ "art_alt": {
+  "01_harbour": "Evening in the port of Liss: a young man on the pier looks at the cranes, the old houses and a ship under sail",
+  "02_suitcases": "On the quay beside a steamer a girl in a white hat and a blue skirt sits on her suitcases while agents crowd round her",
+  "03_cards": "Three men playing cards by lamplight at a green table",
+  "04_stern": "At night a man on the quay leans towards the gilt lettering on the stern of a sailing ship",
+  "05_violin": "In the captain’s cabin a man in white plays the violin while his passenger listens",
+  "06_frezi": "A girl in an ivory lace dress runs over the moonlit sea, away from a man in a boat; a sailing ship recedes",
+  "07_diver": "Morning on the deck of a small schooner: a girl coils a rope and the rescued passenger stands by the rail",
+  "08_gelgyu": "The town of Gel-Gyu seen from the water on the night of the carnival, with fireworks, lanterns and boats",
+  "09_statue": "A marble girl with outstretched arms on a tall pedestal above the carnival crowd",
+  "10_stair": "A young woman on the outside stair of a white hotel, people looking up at her from the yard",
+  "11_deck": "By lantern light a young woman and two men on the deck of the ship, the lights of the town behind",
+  "12_caravel": "A shop window with a model caravel; behind the man looking at it a girl covers his eyes, a big dog beside them",
+  "13_house": "A small house with verandas in a flowering garden by the sea; a girl in a yellow dress and her husband in front of it"
+ },
+ "focus": {
+  "01_harbour": [
+   [
+    0.2,
+    0.8
+   ],
+   [
+    0.76,
+    0.6
+   ],
+   [
+    0.5,
+    0.6
+   ]
+  ],
+  "02_suitcases": [
+   [
+    0.62,
+    0.66
+   ],
+   [
+    0.25,
+    0.3
+   ],
+   [
+    0.85,
+    0.65
+   ]
+  ],
+  "03_cards": [
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.78,
+    0.3
+   ],
+   [
+    0.28,
+    0.6
+   ]
+  ],
+  "04_stern": [
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.76,
+    0.6
+   ],
+   [
+    0.8,
+    0.2
+   ]
+  ],
+  "05_violin": [
+   [
+    0.56,
+    0.4
+   ],
+   [
+    0.85,
+    0.75
+   ],
+   [
+    0.35,
+    0.65
+   ]
+  ],
+  "06_frezi": [
+   [
+    0.66,
+    0.55
+   ],
+   [
+    0.26,
+    0.75
+   ],
+   [
+    0.15,
+    0.4
+   ]
+  ],
+  "07_diver": [
+   [
+    0.74,
+    0.65
+   ],
+   [
+    0.19,
+    0.65
+   ],
+   [
+    0.5,
+    0.35
+   ]
+  ],
+  "08_gelgyu": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.25,
+    0.2
+   ],
+   [
+    0.78,
+    0.7
+   ]
+  ],
+  "09_statue": [
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.15,
+    0.75
+   ],
+   [
+    0.8,
+    0.75
+   ]
+  ],
+  "10_stair": [
+   [
+    0.57,
+    0.4
+   ],
+   [
+    0.15,
+    0.75
+   ],
+   [
+    0.74,
+    0.75
+   ]
+  ],
+  "11_deck": [
+   [
+    0.45,
+    0.7
+   ],
+   [
+    0.68,
+    0.65
+   ],
+   [
+    0.75,
+    0.45
+   ]
+  ],
+  "12_caravel": [
+   [
+    0.52,
+    0.5
+   ],
+   [
+    0.12,
+    0.6
+   ],
+   [
+    0.86,
+    0.8
+   ]
+  ],
+  "13_house": [
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.63,
+    0.75
+   ],
+   [
+    0.38,
+    0.75
+   ]
+  ]
+ },
+ "toc_num_mm": 17,
+ "glossary": [
+  [
+   "the Unfulfilled",
+   "in the Russian, Nesbyvsheyesya: what has not come true, and may yet."
+  ],
+  [
+   "Liss, Gel-Gyu, Dagon",
+   "ports of Grin’s invented sea country, like San Riol, Zurbagan and Cassette."
+  ],
+  [
+   "Frezi Grant",
+   "the heroine of a sea legend made up by the author."
+  ],
+  [
+   "Armator",
+   "a shipowner, one who fits out ships."
+  ],
+  [
+   "skipper, mate",
+   "the master of a small vessel; the officer next below the captain."
+  ],
+  [
+   "Mary Celeste",
+   "a real ship, found in the Atlantic in 1872 sailing without her crew."
+  ],
+  [
+   "Watteau, Callot",
+   "French artists: painter of elegant festivals (1684–1721); engraver of fantastic scenes (1592–1635)."
+  ],
+  [
+   "Fragonard, Beardsley",
+   "a French painter (1732–1806) and an English illustrator (1872–1898)."
+  ],
+  [
+   "cable",
+   "a sea measure of about 185 metres."
+  ]
+ ],
+ "thumb_art": "06_frezi",
+ "thumb_position": "center",
+ "cover_bg": [
+  "#171c3a",
+  "#141022"
+ ],
+ "summary": "Recovering from a fever in the port of Liss, Thomas Harvey hears a voice say “she who runs on the waves”, and next day sees those words on the stern of a ship. He takes passage in her, and his voyage leads to a night alone in a boat, a town in carnival and two young women.",
+ "site_description": "Thomas Harvey, stranded in the port of Liss after an illness, hears during a game of cards a voice that says “she who runs on the waves”. Next morning he finds a ship of that name and talks her ill-tempered captain into taking him aboard. Put into a boat in the open sea, he meets Frezi Grant, the girl of a sailors’ legend, and goes on to the carnival at Gel-Gyu, where her statue stands. Alexander Grin’s novel of 1928, complete, in a new English translation made with AI (Claude) for this edition.",
+ "tags": [
+  "Alexander Grin",
+  "She Who Runs on the Waves",
+  "Russian literature",
+  "classic literature",
+  "sea story",
+  "novel",
+  "public domain"
+ ],
+ "hashtags": "#SheWhoRunsOnTheWaves #AlexanderGrin #russianliterature #publicdomain",
+ "ru": {
+  "title": "Бегущая по волнам",
+  "author": "Александр Грин",
+  "names": {
+   "I": "Лисс",
+   "II": "Несбывшееся",
+   "III": "Девушка на чемоданах",
+   "IV": "Игра у Стерса",
+   "V": "Корабль",
+   "VI": "Доктор Филатр",
+   "VII": "«Арматор и груз»",
+   "VIII": "Браун",
+   "IX": "Капитан Гез",
+   "X": "За столом",
+   "XI": "В открытом море",
+   "XII": "Портрет и скрипка",
+   "XIII": "Бутлер",
+   "XIV": "Дагон",
+   "XV": "Приглашение",
+   "XVI": "Скандал",
+   "XVII": "Фрези Грант",
+   "XVIII": "«Нырок»",
+   "XIX": "Дэзи",
+   "XX": "Легенда",
+   "XXI": "Гель-Гью",
+   "XXII": "Мраморная фигура",
+   "XXIII": "Желтое платье",
+   "XXIV": "Синкрайт",
+   "XXV": "«Парус и Пар»",
+   "XXVI": "Неизвестная",
+   "XXVII": "Показания Пегги",
+   "XXVIII": "Признание Бутлера",
+   "XXIX": "Кук",
+   "XXX": "Прощание с Дэзи",
+   "XXXI": "У Биче",
+   "XXXII": "Снова на палубе",
+   "XXXIII": "Памятник",
+   "XXXIV": "Прощание с Биче",
+   "XXXV": "Витрина",
+   "E": "Эпилог"
+  },
+  "note": "Роман. Издание для чтения с оригинальными иллюстрациями.",
+  "source_note": "Текст по изданию: А. С. Грин. Собрание сочинений в шести томах. Т. 5. — М.: Правда, 1980. Исправлены явные опечатки электронной копии. Главы у автора не озаглавлены: названия даны для этого издания.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Текст находится в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Томас Гарвей после болезни застревает в порту Лисс и во время игры в карты слышит голос: «Бегущая по волнам». Наутро он видит корабль с этим названием и уговаривает мрачного капитана взять его пассажиром. Высаженный в шлюпку в открытом море, он встречает Фрези Грант из морской легенды, а затем попадает на карнавал в Гель-Гью, где стоит ее статуя. Роман Александра Грина (1928), полный текст.",
+  "thumb_sub": "Роман · 1928",
+  "hashtags": "#БегущаяПоВолнам #АлександрГрин #русскаяклассика #общественноедостояние",
+  "tags": [
+   "Грин",
+   "Александр Грин",
+   "Бегущая по волнам",
+   "русская классика",
+   "роман"
+  ]
+ }
+}

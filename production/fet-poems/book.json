@@ -1,0 +1,574 @@
+{
+ "slug": "fet-poems",
+ "prefix": "Fet_Poems",
+ "lang": "en",
+ "title": "Selected Poems",
+ "author": "Afanasy Fet",
+ "author_ru": "Афанасий Фет",
+ "year": 1842,
+ "title_original": "Избранные стихи",
+ "publication_note": "twenty lyric poems written from 1842 to 1891",
+ "source_note": "The English translation, line for line, was made for this edition with AI (Claude) from the Russian original; it keeps the lines and stanzas of each poem and does not rhyme.",
+ "translated_from": "the Russian original, with AI (Claude) for this edition",
+ "note": "Twenty lyric poems of Afanasy Fet, 1842–1891, among them the best known from the school reading lists, in the order of their writing.",
+ "text_note": "A new English translation made with AI (Claude), line for line.",
+ "parts": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX"
+ ],
+ "names": {
+  "I": "The Mournful Birch",
+  "II": "“The cat sings, narrowing his eyes…”",
+  "III": "“Wondrous picture…”",
+  "IV": "“Do not wake her at daybreak…”",
+  "V": "“In a billowing cloud…”",
+  "VI": "“I have come to you with greetings…”",
+  "VII": "“Whisper, timid breathing…”",
+  "VIII": "“The swallows have vanished…”",
+  "IX": "Evening",
+  "X": "Spring Rain",
+  "XI": "May Night, Once More",
+  "XII": "“The rye ripens over the hot field…”",
+  "XIII": "“The night was shining…”",
+  "XIV": "“This morning, this joy…”",
+  "XV": "“Learn from them…”",
+  "XVI": "“I shall tell you nothing…”",
+  "XVII": "The Autumn Rose",
+  "XVIII": "“With one push to drive a living boat…”",
+  "XIX": "“Mama! Just look out of the window…”",
+  "XX": "“A fir has curtained my path…”"
+ },
+ "art": {
+  "I": "01_birch",
+  "II": "02_cat",
+  "III": "03_plain",
+  "IV": "04_sleep",
+  "V": "05_rider",
+  "VI": "06_sunrise",
+  "VII": "07_stream",
+  "VIII": "08_cranes",
+  "IX": "09_evening",
+  "X": "10_rain",
+  "XI": "11_maynight",
+  "XII": "12_rye",
+  "XIII": "13_piano",
+  "XIV": "14_spring",
+  "XV": "15_oak",
+  "XVI": "16_nightflowers",
+  "XVII": "17_rose",
+  "XVIII": "18_boat",
+  "XIX": "19_mama",
+  "XX": "20_fir"
+ },
+ "art_alt": {
+  "01_birch": "A frosty birch with hanging branches seen through a window at a pink winter dawn",
+  "02_cat": "A cat singing with narrowed eyes beside a boy who dozes on a rug, a snowstorm behind the window",
+  "03_plain": "A white snowy plain under a full moon with one far-off sleigh",
+  "04_sleep": "A young woman asleep on a white pillow, her braids lying on her shoulders, in the first light of morning",
+  "05_rider": "A rider on a galloping horse in a cloud of dust on a far road across the fields",
+  "06_sunrise": "A young man with wild flowers stands under an open window as the sun rises over a waking spring forest",
+  "07_stream": "A nightingale sings on a branch over a sleepy silver brook as the night turns to a rose dawn",
+  "08_cranes": "Cranes fly south over a dark autumn field where a tumbleweed bounces before a hill",
+  "09_evening": "A river winds away to the sunset between meadow and grove, with summer lightning in the sky",
+  "10_rain": "A sunlit curtain of spring rain before a window, a sparrow bathing in the sand and the edge of a forest behind",
+  "11_maynight": "Young birches under a starry May sky, a nightingale singing",
+  "12_rye": "A field of ripe rye in golden waves between a setting sun and a rising crescent moon",
+  "13_piano": "A woman sings by an open grand piano in a dark drawing room, moonlight falling from the garden door",
+  "14_spring": "A bright spring morning: flocks in a blue sky, willows and birches over flowing water, bees and butterflies",
+  "15_oak": "An old oak and a birch stand in a winter blizzard with a strip of clear sky far off",
+  "16_nightflowers": "White night flowers open in the dusk after the sun has gone down behind a grove",
+  "17_rose": "A single pink rose stands in bloom among dahlias blackened by frost in a bare autumn garden",
+  "18_boat": "A boat is pushed off from a smooth sandy shore toward a far shore in blossom",
+  "19_mama": "A child and his mother look out of the window at a yard white with fresh hoarfrost, a cat on the sill",
+  "20_fir": "A fir branch hangs across a forest path where leaves whirl in the wind"
+ },
+ "focus": {
+  "01_birch": [
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.75,
+    0.55
+   ]
+  ],
+  "02_cat": [
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.68,
+    0.7
+   ],
+   [
+    0.55,
+    0.3
+   ]
+  ],
+  "03_plain": [
+   [
+    0.72,
+    0.25
+   ],
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.6,
+    0.65
+   ]
+  ],
+  "04_sleep": [
+   [
+    0.4,
+    0.55
+   ],
+   [
+    0.8,
+    0.3
+   ],
+   [
+    0.6,
+    0.7
+   ]
+  ],
+  "05_rider": [
+   [
+    0.6,
+    0.6
+   ],
+   [
+    0.3,
+    0.65
+   ],
+   [
+    0.5,
+    0.25
+   ]
+  ],
+  "06_sunrise": [
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.72,
+    0.35
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "07_stream": [
+   [
+    0.25,
+    0.35
+   ],
+   [
+    0.6,
+    0.75
+   ],
+   [
+    0.75,
+    0.3
+   ]
+  ],
+  "08_cranes": [
+   [
+    0.55,
+    0.25
+   ],
+   [
+    0.3,
+    0.75
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "09_evening": [
+   [
+    0.6,
+    0.45
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.8,
+    0.25
+   ]
+  ],
+  "10_rain": [
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.6,
+    0.35
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "11_maynight": [
+   [
+    0.3,
+    0.4
+   ],
+   [
+    0.6,
+    0.25
+   ],
+   [
+    0.7,
+    0.65
+   ]
+  ],
+  "12_rye": [
+   [
+    0.25,
+    0.45
+   ],
+   [
+    0.75,
+    0.25
+   ],
+   [
+    0.55,
+    0.75
+   ]
+  ],
+  "13_piano": [
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.55,
+    0.65
+   ],
+   [
+    0.8,
+    0.35
+   ]
+  ],
+  "14_spring": [
+   [
+    0.5,
+    0.25
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.75,
+    0.7
+   ]
+  ],
+  "15_oak": [
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.7,
+    0.55
+   ],
+   [
+    0.85,
+    0.3
+   ]
+  ],
+  "16_nightflowers": [
+   [
+    0.4,
+    0.7
+   ],
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.3,
+    0.35
+   ]
+  ],
+  "17_rose": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.25,
+    0.7
+   ],
+   [
+    0.75,
+    0.6
+   ]
+  ],
+  "18_boat": [
+   [
+    0.35,
+    0.7
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.55,
+    0.55
+   ]
+  ],
+  "19_mama": [
+   [
+    0.28,
+    0.6
+   ],
+   [
+    0.65,
+    0.5
+   ],
+   [
+    0.8,
+    0.3
+   ]
+  ],
+  "20_fir": [
+   [
+    0.3,
+    0.3
+   ],
+   [
+    0.65,
+    0.65
+   ],
+   [
+    0.75,
+    0.4
+   ]
+  ]
+ },
+ "fx": {
+  "01_birch": "snow",
+  "02_cat": "flicker",
+  "06_sunrise": "leaves",
+  "08_cranes": "leaves",
+  "10_rain": "rain",
+  "14_spring": "leaves",
+  "15_oak": "snow",
+  "17_rose": "leaves",
+  "20_fir": "leaves"
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": "01_birch"
+  },
+  {
+   "id": 5,
+   "art": "02_cat"
+  },
+  {
+   "id": 8,
+   "art": "03_plain"
+  },
+  {
+   "id": 10,
+   "art": "04_sleep"
+  },
+  {
+   "id": 15,
+   "art": "05_rider"
+  },
+  {
+   "id": 17,
+   "art": "06_sunrise"
+  },
+  {
+   "id": 21,
+   "art": "07_stream"
+  },
+  {
+   "id": 24,
+   "art": "08_cranes"
+  },
+  {
+   "id": 28,
+   "art": "09_evening"
+  },
+  {
+   "id": 32,
+   "art": "10_rain"
+  },
+  {
+   "id": 36,
+   "art": "11_maynight"
+  },
+  {
+   "id": 41,
+   "art": "12_rye"
+  },
+  {
+   "id": 44,
+   "art": "13_piano"
+  },
+  {
+   "id": 48,
+   "art": "14_spring"
+  },
+  {
+   "id": 51,
+   "art": "15_oak"
+  },
+  {
+   "id": 54,
+   "art": "16_nightflowers"
+  },
+  {
+   "id": 57,
+   "art": "17_rose"
+  },
+  {
+   "id": 61,
+   "art": "18_boat"
+  },
+  {
+   "id": 64,
+   "art": "19_mama"
+  },
+  {
+   "id": 67,
+   "art": "20_fir"
+  }
+ ],
+ "figures": [],
+ "toc_num_mm": 14,
+ "glossary": [
+  [
+   "Fet",
+   "Afanasy Afanasyevich Fet (also Shenshin), 1820–1892, one of the great Russian lyric poets."
+  ],
+  [
+   "nightingale",
+   "a small brown bird that sings at night in spring; in Russian poetry, the bird of love."
+  ],
+  [
+   "lime",
+   "the linden tree, whose flowers smell of honey."
+  ],
+  [
+   "rye",
+   "a grain grown for dark bread."
+  ],
+  [
+   "rook",
+   "a black bird of the crow family that leaves Russia in autumn and returns in spring."
+  ],
+  [
+   "tumbleweed",
+   "a dry, round plant that the wind rolls across the fields."
+  ],
+  [
+   "summer lightning",
+   "distant flashes in the evening sky with no thunder heard."
+  ],
+  [
+   "sled",
+   "a child’s small sledge for sliding down hills."
+  ]
+ ],
+ "thumb_art": "03_plain",
+ "cover_bg": [
+  "#121a40",
+  "#22301f"
+ ],
+ "summary": "Twenty of Afanasy Fet’s best-loved lyric poems, about spring and winter, night, music and love, in a new line-for-line English translation.",
+ "site_description": "Afanasy Fet (1820–1892) wrote of the things a moment is made of: a whisper and a nightingale, frost on a birch, rain at the window, a voice singing until dawn. Twenty of his best-known poems, with a picture for each, in an English translation made for this edition with AI (Claude), line for line.",
+ "tags": [
+  "Fet",
+  "Afanasy Fet",
+  "Russian poetry",
+  "lyric poetry",
+  "Whisper timid breathing",
+  "classic literature",
+  "Russian literature",
+  "public domain"
+ ],
+ "hashtags": "#Fet #poetry #russianliterature #publicdomain",
+ "ru": {
+  "title": "Избранные стихи",
+  "author": "Афанасий Фет",
+  "names": {
+   "I": "Печальная берёза",
+   "II": "«Кот поёт, глаза прищуря…»",
+   "III": "«Чудная картина…»",
+   "IV": "«На заре ты её не буди…»",
+   "V": "«Облаком волнистым…»",
+   "VI": "«Я пришёл к тебе с приветом…»",
+   "VII": "«Шёпот, робкое дыханье…»",
+   "VIII": "«Ласточки пропали…»",
+   "IX": "Вечер",
+   "X": "Весенний дождь",
+   "XI": "Ещё майская ночь",
+   "XII": "«Зреет рожь над жаркой нивой…»",
+   "XIII": "«Сияла ночь. Луной был полон сад…»",
+   "XIV": "«Это утро, радость эта…»",
+   "XV": "«Учись у них — у дуба, у берёзы…»",
+   "XVI": "«Я тебе ничего не скажу…»",
+   "XVII": "Осенняя роза",
+   "XVIII": "«Одним толчком согнать ладью живую…»",
+   "XIX": "«Мама! глянь-ка из окошка…»",
+   "XX": "«Ель рукавом мне тропинку завесила…»"
+  },
+  "note": "Двадцать стихотворений Афанасия Фета 1842—1891 годов, среди них самые известные из школьной программы, в порядке их написания.",
+  "source_note": "Тексты по русской Викитеке (страницы вида «Название (Фет)», 20 страниц), без изменений.",
+  "contents": "Содержание",
+  "back": "О тексте",
+  "small": "Тексты стихотворений находятся в общественном достоянии. Иллюстрации сделаны для этого издания. Набрано шрифтом Lora (SIL Open Font License).",
+  "description": "Двадцать лучших лирических стихотворений Афанасия Фета: «Шёпот, робкое дыханье», «Я пришёл к тебе с приветом», «Это утро, радость эта», «Сияла ночь» и другие — о весне и зиме, о ночи, музыке и любви.",
+  "hashtags": "#Фет #стихи #поэзия #русскаяклассика",
+  "tags": [
+   "Фет",
+   "Афанасий Фет",
+   "стихи Фета",
+   "русская поэзия",
+   "Шёпот робкое дыханье",
+   "школьная программа",
+   "русская классика"
+  ]
+ }
+}

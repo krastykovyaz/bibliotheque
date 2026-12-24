@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""The English translation, made for this edition, one paragraph per Russian paragraph -> translation_en.json. Run in this folder."""
+import json
+TEXT = """A district hospital. The doctor has gone away to get married, and the patients are being seen by the medical assistant, Kuryatin, a stout man of about forty in a shabby tussore jacket and threadbare worsted trousers. His face wears an expression of duty and amiability. Between the forefinger and middle finger of his left hand is a cigar that gives off a stench.
+Into the surgery comes the sexton Vonmiglasov, a tall, thickset old man in a brown cassock with a broad leather belt. His right eye, which has a cataract, is half closed, and on his nose is a wart that from a distance looks like a big fly. For a second the sexton looks about for an icon and, finding none, crosses himself before a bottle of carbolic solution; then he takes a loaf of communion bread out of a red handkerchief and with a bow lays it before the medical assistant.
+“A-a-ah… my respects!” yawns the medical assistant. “What brings you here?”
+“A good Sunday to you, Sergey Kuzmich… I’ve come to your worship… Truly and rightly is it said in the Psalter, saving your presence: ‘I have mingled my drink with weeping.’ I sat down to tea with my old woman the other day, and—oh, dear God—not a drop, not a speck could I take; you might as well lie down and die… The least little sip, and it’s more than I can bear! And it’s not only in the tooth itself, but all down this side… Such an aching, such an aching! It goes right into the ear, saving your presence, as if there were a little nail in it or some other object: such shooting, such shooting! We have sinned and dealt wickedly… For I have defiled my soul with shameful sins and squandered my life in sloth… It’s for my sins, Sergey Kuzmich, for my sins! The reverend father reproaches me after the liturgy: ‘You’ve grown tongue-tied, Efim, and you talk through your nose. You chant, and there’s no making out a word of it.’ And what sort of chanting can there be, judge for yourself, when you can’t open your mouth, and it’s all swollen, saving your presence, and you’ve not slept all night…”
+“H’m, yes… Sit down… Open your mouth!”
+Vonmiglasov sits down and opens his mouth.
+Kuryatin frowns, peers into the mouth, and among the teeth, yellow with age and tobacco, espies one tooth adorned with a gaping hole.
+“The father deacon told me to put vodka and horse-radish on it—it did no good. Glikeria Anisimovna, God grant her health, gave me a little thread from Mount Athos to wear on my arm, and told me to rinse the tooth with warm milk; but I must own that, though I put the thread on, as to the milk I did not comply: I fear God, it’s a fast…”
+“Superstition… (A pause.) It has to come out, Efim Mikheich!”
+“You know best, Sergey Kuzmich. That’s what you’ve been taught for, to understand the business as it is, what has to be pulled out and what can be cured with drops or something of the sort… That’s what you’ve been set over us for, our benefactor, God give you health, so that we should pray for you day and night, our own father… to the end of our days…”
+“A mere trifle…” says the medical assistant modestly, going to the cupboard and rummaging among the instruments. “Surgery is a trifle… It’s all a matter of practice and a firm hand… As easy as spitting… The other day a landowner, Alexandr Ivanych Egipetsky, came to the hospital just as you have… He had a tooth too… An educated man, asks questions about everything, goes into it all, the how and the why. Shakes you by the hand, calls you by your name and your father’s name… Lived seven years in Petersburg, sniffed round all the professors… We were a long time at it, he and I… He implored me in Christ’s name: ‘Pull it out for me, Sergey Kuzmich!’ And why not pull it out? It can be pulled. Only you have to understand the thing, you can’t do it without understanding… There are teeth and teeth. One you pull with the forceps, another with the goat’s foot, a third with the key… It depends.”
+The medical assistant picks up the goat’s foot, looks at it inquiringly for a minute, then puts it down and picks up the forceps.
+“Now then, open your mouth wider…” he says, going up to the sexton with the forceps. “We’ll have it… er… in a moment… As easy as spitting… Only the gum has to be cut a little… traction applied along the vertical axis… and that’s all… (cuts the gum) and that’s all…”
+“You are our benefactor… We fools have no notion of it, but the Lord has enlightened you…”
+“Don’t argue when your mouth’s open…”
+“This one is easy to pull, but sometimes there is nothing but roots… This one—as easy as spitting… (Applies the forceps.) Stop, don’t jerk… Sit still… In the twinkling of an eye… (Applies traction.) The great thing is to get a deep enough hold (pulls)… so that the crown doesn’t break…”
+“Holy fathers… Most Holy Mother… O-o-oh…”
+“Not that… not that… what d’you call it? Don’t catch hold with your hands! Let go! (Pulls.) In a moment… There, there… It’s not an easy job, you know…”
+“Holy fathers… intercessors… (Shouts.) Angels in heaven! Oh-ho-ho… Pull, can’t you, pull! Are you going to be five years tugging at it?”
+“It’s a matter of… surgery… It can’t be done all at once… There, there…”
+Vonmiglasov raises his knees to his elbows, works his fingers, rolls his eyes, breathes in gasps… Sweat stands out on his purple face, tears are in his eyes. Kuryatin snorts, shifts from foot to foot in front of the sexton, and pulls… An agonizing half-minute passes—and the forceps slip off the tooth. The sexton jumps up and thrusts his fingers into his mouth. In his mouth he finds the tooth in its old place.
+“Call that pulling!” he says in a voice at once tearful and jeering. “I hope you’ll be pulled like that in the next world! Thank you most humbly! If you don’t know how to pull teeth, don’t try! I’m in such pain I can’t see…”
+“And what did you catch hold with your hands for?” says the medical assistant angrily. “I’m pulling, and you jog my arm and say all sorts of silly things… Fool!”
+“Fool yourself!”
+“Do you think, you clodhopper, it’s easy to pull a tooth? Just you try! It’s not like climbing up into the belfry and banging away at the bells! (Mimicking him.) ‘You don’t know how, you don’t know how!’ Who are you to tell me, I should like to know! The idea… I pulled one for Mr. Egipetsky, Alexandr Ivanych, and he said nothing, not a word… A better man than you, and he didn’t catch hold with his hands… Sit down! Sit down, I tell you!”
+“I’m in such pain I can’t see… Let me get my breath… Oh! (Sits down.) Only don’t be so long dragging at it, pull it out. Don’t drag, pull… All at once!”
+“Teach your grandmother! Lord, what ignorant people! Live among such folk… it’s enough to drive you out of your wits! Open your mouth… (Applies the forceps.) Surgery, my good man, is no joke… It’s not like reading in the choir… (Applies traction.) Don’t jerk… It seems it’s an old tooth, it has struck its roots deep… (Pulls.)
+“Don’t move… So… so… Don’t move… Now, now… (A crunching sound is heard.) I knew it!”
+Vonmiglasov sits for a minute without moving, as though unconscious. He is stunned… His eyes gaze blankly into space, there is sweat on his pale face.
+“I should have used the goat’s foot…” mutters the medical assistant. “What a business!”
+Coming to himself, the sexton puts his fingers into his mouth, and where the bad tooth was he finds two stumps sticking up.
+“You mangy devil…” he brings out. “They’ve planted you here, you Herods, to be the ruin of us!”
+“You go on swearing at me here…” mutters the medical assistant, putting the forceps away in the cupboard. “Ignorant lout… They didn’t give you enough of the birch at your church school… Mr. Egipetsky, Alexandr Ivanych, lived some seven years in Petersburg… a man of culture… one suit of his costs a hundred roubles… and even he didn’t swear… And what sort of a fine bird are you? It serves you right, you won’t die of it!”
+The sexton takes his communion bread from the table and, holding his hand to his cheek, goes off the way he came…"""
+ru = json.load(open("source_clean.json", encoding="utf-8"))[0]["paragraphs"]
+out = [p.strip() for p in TEXT.split("\n") if p.strip()]
+assert len(out) == len(ru), (len(out), len(ru))
+json.dump({"I": out}, open("translation_en.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print(len(out), "paragraphs")
