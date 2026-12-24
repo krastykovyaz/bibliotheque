@@ -6720,5 +6720,27 @@
       }
     },
     "coverRu": "/covers/nekrasov-poems-ru.webp"
+  },
+  {
+    "id": "fet-poems",
+    "author": {
+      "en": "Afanasy Fet",
+      "ru": "Афанасий Фет"
+    },
+    "year": 1842,
+    "cover": "/covers/fet-poems.webp",
+    "languages": {
+      "en": {
+        "title": "Selected Poems",
+        "description": "Afanasy Fet (1820–1892) wrote of the things a moment is made of: a whisper and a nightingale, frost on a birch, rain at the window, a voice singing until dawn. Twenty of his best-known poems, with a picture for each, in an English translation made for this edition with AI (Claude), line for line.",
+        "youtube": "https://www.youtube.com/watch?v=PLACEHOLDER",
+        "pdf": "/pdf/fet-poems-en.pdf",
+        "text": "texts/fet-poems-en.txt",
+        "booklet": "/pdf/fet-poems-en-booklet.pdf",
+        "bookletDuplex": "/pdf/fet-poems-en-booklet-duplex.pdf",
+        "pdfA4": "/pdf/fet-poems-en-a4.pdf",
+        "textNote": "A new English translation made with AI (Claude), line for line."
+      }
+    }
   }
 ]
