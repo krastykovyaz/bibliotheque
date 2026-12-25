@@ -5,6 +5,7 @@ import Layout from '../layouts/Layout.astro';
 import { asset, type UiLang } from '../lib/i18n';
 import { music, colour, track } from '../lib/music';
 import '../styles/records.css';
+import '../styles/gift.css';
 import GiftKinds from '../components/GiftKinds.astro';
 import GiftPicker from '../components/GiftPicker.astro';
 import { musicPicks } from '../lib/picks';
@@ -21,17 +22,19 @@ const sizes = ['big', '', 'small'];
 ---
 
 <Layout lang={lang} path="/gift/music/" title={s.title} description={s.intro} noindex image={asset(`/gift-og-${lang}.jpg`)} share={{ title: s.shareTitle, description: s.shareText }}>
+  <div class="gift-col">
   <h1>{s.title}</h1>
+  <p data-intro>{s.intro}</p>
   <GiftKinds current="music" lang={lang} />
   <div class="demo" data-demo data-works={JSON.stringify(works)} data-words={JSON.stringify(s)}>
-    <form class="fields" onsubmit="return false">
+    <form class="fields gift-form" onsubmit="return false">
       <GiftPicker lang={lang} picks={musicPicks} />
       <label>{s.pick}<select data-pick>{works.map((c, i) => <option value={c.id}>{c.title} · {c.composer}</option>)}</select></label>
       <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
-      <label>{s.msg}<textarea data-in="msg" rows="3" maxlength="200">{s.msgValue}</textarea></label>
       <label>{s.from}<input data-in="from" value={s.fromValue} maxlength="60" /></label>
-      <p><button type="button" class="btn" data-copy>{s.copy}</button></p>
-      <p><a class="btn btn-secondary" data-see target="_blank" rel="noopener">{s.see}</a></p>
+      <label>{s.msg}<textarea data-in="msg" rows="4" maxlength="200">{s.msgValue}</textarea></label>
+      <button type="button" class="btn" data-copy>{s.copy}</button>
+      <a class="btn btn-secondary" data-see target="_blank" rel="noopener">{s.see}</a>
       <input data-link readonly hidden aria-label={s.link} />
       <p role="status" data-status></p>
     </form>
@@ -60,6 +63,7 @@ const sizes = ['big', '', 'small'];
     </div>
     <p data-received hidden><a href="?">{s.own}</a></p>
     </div>
+  </div>
   </div>
 </Layout>
 
@@ -195,6 +199,7 @@ const sizes = ['big', '', 'small'];
     pick.value = got.get('p')!;
     for (const n of ['to', 'msg', 'from']) q<HTMLInputElement>(`[data-in="${n}"]`).value = (got.get(n) ?? '').slice(0, n === 'msg' ? 200 : 60);
     q('.fields').hidden = true;
+    document.querySelector('[data-intro]')!.setAttribute('hidden', '');
     root.classList.add('received');
     q('[data-received]').hidden = false;
     document.querySelector('h1')!.textContent = t.present;
@@ -207,6 +212,7 @@ const sizes = ['big', '', 'small'];
 </script>
 
 <style>
+  .gift-col:has(.received) h1 { text-align: center; }
   .unwrap { max-width: 28rem; margin: 1.5rem auto; text-align: center; overflow-wrap: anywhere; }
   .scene { overflow: hidden; background: var(--card); border: 2px solid var(--line); border-radius: 1rem; padding: 2rem 1.25rem; animation: appear 0.5s ease-out; }
   .u-line { font-size: 1.25rem; margin: 0.25rem 0; }
@@ -253,17 +259,10 @@ const sizes = ['big', '', 'small'];
   @media (prefers-reduced-motion: reduce) { .nest, .scene { animation: none !important; } .nest.open .doll.head { animation-duration: 0.01s !important; } .doll, .inside, .inside > div { transition: none !important; } }
 
   .demo { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
-  .fields label { display: block; margin-bottom: 0.6rem; font-weight: 800; }
-  .fields input, .fields textarea, .fields select { display: block; width: 100%; font: inherit; padding: 0.5rem; border: 2px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); }
-  .fields input[hidden] { display: none; }
-  .demo { margin-top: 0.75rem; }
   .stagecol { width: 100%; max-width: 28rem; margin: 0 auto; }
   .stagecol .unwrap { margin: 0; max-width: none; }
-  .demo:not(.received) { max-width: 56rem; }
   /* in one column the fields and the frame have the same width */
   @media (max-width: 599px) { .demo { max-width: 28rem; margin-inline: auto; } }
-  .fields p:last-of-type:empty { margin: 0; }
-  .fields label:first-child { margin-top: 0; }
   .scene[hidden] { display: none; }
   /* fields on the left, the gift on the right (one column only on a phone) */
   @media (min-width: 600px) { .demo:not(.received) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
@@ -288,5 +287,4 @@ const sizes = ['big', '', 'small'];
   @media (prefers-reduced-motion: reduce) { .rec.playing .disc { animation: none; } }
   /* one size of the gift frame for a book, a painting and music */
   .unwrap .scene:not([hidden]) { box-sizing: border-box; width: 100%; margin: 0; aspect-ratio: 4 / 5; min-height: 32rem; }
-  .fields a.btn { display: inline-block; text-decoration: none; }
 </style>

@@ -1,0 +1,11 @@
+/* One look for the three gift pages: a book, a painting, music. */
+.gift-col { max-width: 56rem; margin-inline: auto; }
+.gift-form { display: grid; gap: 0.9rem; align-content: start; }
+.gift-form[hidden] { display: none; }
+.gift-form label { display: grid; gap: 0.25rem; font-weight: 700; }
+.gift-form label[hidden] { display: none; }
+.gift-form :is(input:not([type='radio']), textarea, select) { box-sizing: border-box; width: 100%; min-width: 0; font: inherit; padding: 0.55rem 0.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--card); color: var(--text); }
+.gift-form input[hidden] { display: none; }
+.gift-form.gift-form select { appearance: none; min-height: 3rem; border-width: 2px; border-radius: 14px; font-weight: 700; padding-right: 2.5rem; text-overflow: ellipsis; cursor: pointer; background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.5 5l4.5 4.5L11.5 5' fill='none' stroke='%239b444c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 1rem center / 14px; }
+.gift-form .btn { box-sizing: border-box; width: 100%; justify-content: center; text-align: center; text-decoration: none; }
+.gift-form [role='status'] { margin: 0; }

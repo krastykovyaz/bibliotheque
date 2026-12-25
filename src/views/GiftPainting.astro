@@ -6,6 +6,7 @@ import { asset, type UiLang } from '../lib/i18n';
 import { paintings as list } from '../lib/paintings';
 import { music, track } from '../lib/music';
 import moods from '../../data/painting_music.json';
+import '../styles/gift.css';
 import GiftKinds from '../components/GiftKinds.astro';
 import GiftPicker from '../components/GiftPicker.astro';
 import { paintingPicks } from '../lib/picks';
@@ -25,17 +26,19 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
 ---
 
 <Layout lang={lang} path="/gift/painting/" title={s.title} description={s.intro} noindex image={asset(`/gift-og-${lang}.jpg`)} share={{ title: s.shareTitle, description: s.shareText }}>
+  <div class="gift-col">
   <h1>{s.title}</h1>
+  <p data-intro>{s.intro}</p>
   <GiftKinds current="painting" lang={lang} />
   <div class="demo" data-demo data-cards={JSON.stringify(cards)} data-words={JSON.stringify(s)}>
-    <form class="fields" onsubmit="return false">
+    <form class="fields gift-form" onsubmit="return false">
       <GiftPicker lang={lang} picks={paintingPicks} />
       <label>{s.pick}<select data-pick>{cards.map((c, i) => <option value={c.id}>{c.title} · {c.artist}</option>)}</select></label>
       <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
-      <label>{s.msg}<textarea data-in="msg" rows="3" maxlength="200">{s.msgValue}</textarea></label>
       <label>{s.from}<input data-in="from" value={s.fromValue} maxlength="60" /></label>
-      <p><button type="button" class="btn" data-copy>{s.copy}</button></p>
-      <p><a class="btn btn-secondary" data-see target="_blank" rel="noopener">{s.see}</a></p>
+      <label>{s.msg}<textarea data-in="msg" rows="4" maxlength="200">{s.msgValue}</textarea></label>
+      <button type="button" class="btn" data-copy>{s.copy}</button>
+      <a class="btn btn-secondary" data-see target="_blank" rel="noopener">{s.see}</a>
       <input data-link readonly hidden aria-label={s.link} />
       <p role="status" data-status></p>
     </form>
@@ -103,6 +106,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
       <p data-received hidden><button type="button" class="btn btn-secondary" data-again>{s.again}</button> <a href="?">{s.own}</a></p>
     </div>
     </div>
+  </div>
   </div>
 </Layout>
 
@@ -273,6 +277,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
     pick.value = got.get('p')!;
     for (const n of ['to', 'msg', 'from']) q<HTMLInputElement>(`[data-in="${n}"]`).value = (got.get(n) ?? '').slice(0, n === 'msg' ? 200 : 60);
     form.hidden = true;
+    document.querySelector('[data-intro]')!.setAttribute('hidden', '');
     root.classList.add('received');
     q('[data-received]').hidden = false;
     document.querySelector('h1')!.textContent = t.received;
@@ -286,10 +291,8 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
 </script>
 
 <style>
+  .gift-col:has(.received) h1 { text-align: center; }
   .demo { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); align-items: start; }
-  .fields label { display: block; margin-bottom: 0.6rem; font-weight: 800; }
-  .fields input, .fields textarea, .fields select { display: block; width: 100%; font: inherit; padding: 0.5rem; border: 2px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); }
-  .fields input[hidden] { display: none; }
   .quiet { text-align: center; margin: 1rem 0; }
   .quiet[hidden] { display: none; }
   .quiet span { display: block; margin-top: 0.4rem; font-size: 0.8rem; color: var(--muted); }
@@ -387,9 +390,6 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
   @media (prefers-reduced-motion: reduce) { .paint, .side, .env, .seal { animation-duration: 1ms !important; animation-delay: 0ms !important; } }
   /* one size of the gift frame for a book, a painting and music */
   .unwrap .scene:not([hidden]) { box-sizing: border-box; width: 100%; margin: 0; aspect-ratio: 4 / 5; min-height: 32rem; }
-  .demo { margin-top: 0.75rem; }
   .stagecol .unwrap { margin: 0; max-width: none; }
-  .demo:not(.received) { max-width: 56rem; }
   @media (max-width: 599px) { .demo { max-width: 28rem; margin-inline: auto; } }
-  .fields a.btn { display: inline-block; text-decoration: none; }
 </style>

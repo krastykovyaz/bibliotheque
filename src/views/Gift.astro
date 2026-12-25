@@ -11,6 +11,7 @@ import GiftKinds from '../components/GiftKinds.astro';
 import { paintings } from '../lib/paintings';
 import { music, colour } from '../lib/music';
 import '../styles/records.css';
+import '../styles/gift.css';
 
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
@@ -34,7 +35,7 @@ const list = books
 <Layout lang={lang} path="/gift/" title={s.title} description={s.intro} noindex
   image={asset(`/gift-og-${lang}.jpg`)}
   share={lang === 'ru' ? { title: 'Вам подарок в матрёшке', description: 'Откройте матрёшку: внутри поздравление и книга.' } : { title: 'A present in a matryoshka', description: 'Open the matryoshka: a greeting and a book are inside.' }}>
-  <div class="gift" data-gift data-copied={s.copied} data-books={JSON.stringify(list)}>
+  <div class="gift gift-col" data-gift data-copied={s.copied} data-books={JSON.stringify(list)}>
     <h1 data-heading data-gave={s.gave}>{s.title}</h1>
     <p data-intro data-short={s.short}>{s.intro}</p>
     <GiftKinds current="book" lang={lang} />
@@ -431,11 +432,6 @@ const list = books
 <style>
   .gift-grid { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); align-items: start; }
   .is-received .gift-grid { grid-template-columns: minmax(0, 28rem); justify-content: center; }
-  .gift-form[hidden] { display: none; }
-  .gift-form { display: grid; gap: 0.9rem; }
-  .gift-form label[hidden] { display: none; }
-  .gift-form label { display: grid; gap: 0.25rem; font-weight: 700; }
-  .gift-form :is(input:not([type='radio']), textarea) { font: inherit; padding: 0.55rem 0.75rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--card); color: var(--text); width: 100%; min-width: 0; }
   .picker { border: 1px dashed var(--line); border-radius: 0.8rem; padding: 0.5rem 1rem 0.75rem; min-width: 0; }
   .picker[hidden], .picker p[hidden], .picker label[hidden] { display: none; }
   .picker legend { font: 700 1.5rem var(--font-title); padding: 0 0.35rem; }
@@ -525,7 +521,6 @@ const list = books
   .gift-format p { flex: 1 0 100%; text-align: center; font-size: 0.85rem; color: var(--muted); margin: 0; }
   .gift-page img[hidden] { display: none; }
   .gift-link { font-size: 0.85rem; }
-  .gift-see { text-align: center; }
   .gift-page { background: var(--card); border: 1px solid var(--line); border-radius: 0.8rem; padding: 2rem 1.5rem; text-align: center; overflow-wrap: anywhere; }
   .gift-page img { width: 11rem; margin: 0 auto 1rem; border-radius: 0.3rem; }
   .gift-page p { margin: 0.3rem 0; }
@@ -534,12 +529,10 @@ const list = books
   .gift-to { font-size: 1.3rem; margin-top: 1.5rem !important; }
   .gift-msg { font: 700 1.6rem/1.25 var(--font-title); white-space: pre-line; margin: 1rem 0 !important; }
   .gift-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: center; margin-top: 1.25rem; }
-  .gift-form .btn { justify-content: center; }
   /* one size of the gift frame for a book, a painting and music */
   .unwrap .scene:not([hidden]) { box-sizing: border-box; width: 100%; margin: 0; aspect-ratio: 4 / 5; min-height: 32rem; }
   /* the preview card has the size of the frames of the painting and the music */
   .gift-side { container-type: inline-size; width: 100%; max-width: 28rem; margin: 0 auto; }
   .gift-page { box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-height: max(32rem, 125cqw); border-width: 2px; border-radius: 1rem; }
   .gift-page img { width: 9rem; }
-  .gift:not(.is-received) .gift-grid { max-width: 56rem; margin-inline: auto; }
 </style>
