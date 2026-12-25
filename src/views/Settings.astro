@@ -38,7 +38,7 @@ Astro.response.headers.set('Cache-Control', 'no-store');
         <a class="chip" href={`${pageUrl('ru', '/settings/')}?lang=ru`} hreflang="ru" lang="ru" aria-current={lang === 'ru' ? 'true' : undefined}>Русский</a>
       </li>
     </ul>
-    <h2>Grandlivre</h2>
+    <h2>{lang === 'ru' ? 'Книгучет' : 'Grandlivre'}</h2>
     {message && <p class="note settings-note" role="status">{message}</p>}
     <p class="settings-status">
       {t.glStatus}: <strong>{status === 'connected' ? t.glConnected : status === 'reconnect' ? t.glReconnect : t.glNotConnected}</strong>
