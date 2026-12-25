@@ -52,7 +52,9 @@
   "1_square": "The police superintendent in a new grey overcoat crosses the empty market square, a red-haired policeman behind him with a sieve of gooseberries",
   "2_finger": "A half-drunk goldsmith shows the crowd his bleeding finger; a white borzoi puppy sits trembling before the police superintendent",
   "3_coat": "Under a hot sun the policeman takes the superintendent’s overcoat, while the puppy waits",
-  "4_cook": "The General’s cook leads the puppy away; the superintendent turns on the goldsmith"
+  "4_cook": "The General’s cook leads the puppy away; the superintendent turns on the goldsmith",
+  "5_chase": "The goldsmith sprawls on the ground by the woodyard after the running puppy",
+  "6_leaving": "The cook leads the puppy away while the superintendent walks off across the square"
  },
  "glossary": [
   [
@@ -81,7 +83,7 @@
   ]
  ],
  "thumb_art": "2_finger",
- "thumb_position": "50% 50%",
+ "thumb_position": "26% 50%",
  "thumb_sub": "A SKETCH",
  "cover_bg": [
   "#2c4a68",
@@ -110,6 +112,136 @@
   "source_note": "Текст из русской Викитеки (по ПСС 1974–1982), взятый с ilibrary.ru по Полному собранию сочинений и писем в 30 томах (т. 3); сверен с копией ilibrary.ru: расхождений в словах нет (буквы «ё» и «е» не различались). С печатным изданием не сверялся.",
   "contents": "Содержание",
   "back": "О тексте",
-  "description": "Жаркая пустая базарная площадь. Полицейский надзиратель Очумелов разбирает происшествие: щенок укусил за палец золотых дел мастера Хрюкина. Бродячая это собака, которую надо истребить, или генеральская? Мнение надзирателя меняется с каждым голосом из толпы. Сценка Чехова 1884 года с новыми иллюстрациями."
- }
+  "description": "Жаркая пустая базарная площадь. Полицейский надзиратель Очумелов разбирает происшествие: щенок укусил за палец золотых дел мастера Хрюкина. Бродячая это собака, которую надо истребить, или генеральская? Мнение надзирателя меняется с каждым голосом из толпы. Сценка Чехова 1884 года с новыми иллюстрациями.",
+  "publication_note": "Впервые напечатано в журнале «Осколки» в 1884 году",
+  "thumb_sub": "СЦЕНКА<br>АУДИОКНИГА",
+  "hashtags": "#Чехов #аудиокнига #русскаяклассика",
+  "tags": [
+   "Чехов",
+   "Антон Чехов",
+   "Хамелеон",
+   "рассказы Чехова",
+   "аудиокнига",
+   "школьная программа",
+   "русская литература"
+  ]
+ },
+ "scenes": [
+  {
+   "id": 2,
+   "art": "1_square"
+  },
+  {
+   "id": 3,
+   "art": "5_chase"
+  },
+  {
+   "id": 6,
+   "art": "2_finger"
+  },
+  {
+   "id": 11,
+   "art": "3_coat"
+  },
+  {
+   "id": 21,
+   "art": "2_finger"
+  },
+  {
+   "id": 22,
+   "art": "4_cook"
+  },
+  {
+   "id": 29,
+   "art": "6_leaving"
+  }
+ ],
+ "focus": {
+  "1_square": [
+   [
+    0.38,
+    0.6
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.85,
+    0.65
+   ]
+  ],
+  "5_chase": [
+   [
+    0.36,
+    0.75
+   ],
+   [
+    0.7,
+    0.7
+   ],
+   [
+    0.14,
+    0.45
+   ]
+  ],
+  "2_finger": [
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.33,
+    0.6
+   ],
+   [
+    0.48,
+    0.75
+   ]
+  ],
+  "3_coat": [
+   [
+    0.48,
+    0.55
+   ],
+   [
+    0.27,
+    0.6
+   ],
+   [
+    0.66,
+    0.75
+   ]
+  ],
+  "4_cook": [
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.36,
+    0.6
+   ],
+   [
+    0.78,
+    0.8
+   ]
+  ],
+  "6_leaving": [
+   [
+    0.3,
+    0.7
+   ],
+   [
+    0.82,
+    0.6
+   ],
+   [
+    0.55,
+    0.6
+   ]
+  ]
+ },
+ "fx": {},
+ "music": "calm"
 }

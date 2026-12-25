@@ -52,7 +52,10 @@
   "1_sneeze": "In a theatre a small clerk, opera glass in hand, sneezes over the bald head of an old general sitting in front of him",
   "2_reception": "The clerk bows before the general in the reception room while other petitioners wait",
   "3_be_off": "The general, purple with rage, shouts at the clerk, who shrinks back towards the door",
-  "4_sofa": "The clerk lies on the sofa in his uniform, by a lamp, the moon in the window"
+  "4_sofa": "The clerk lies on the sofa in his uniform, by a lamp, the moon in the window",
+  "5_interval": "In the interval the clerk approaches the general in the theatre foyer",
+  "6_home": "At home the clerk tells his wife about the sneeze",
+  "7_street": "The clerk walks home in the evening, thinking about a letter"
  },
  "glossary": [
   [
@@ -85,7 +88,7 @@
   ]
  ],
  "thumb_art": "1_sneeze",
- "thumb_position": "50% 50%",
+ "thumb_position": "24% 50%",
  "thumb_sub": "A STORY",
  "cover_bg": [
   "#2a1c24",
@@ -113,6 +116,155 @@
   "source_note": "Текст из русской Викитеки по Полному собранию сочинений и писем в 30 томах (т. 2); сверен с копией ФЭБ (feb-web.ru): расхождений в словах нет (буквы «ё» и «е» не различались). Примечания редакторов Викитеки опущены. С печатным изданием не сверялся.",
   "contents": "Содержание",
   "back": "О тексте",
-  "description": "В театре мелкий чиновник Червяков чихнул и увидел, что обрызгал лысину сидящего впереди генерала. Он извиняется раз, другой, приходит извиняться на следующий день и ещё раз. Знаменитый короткий рассказ Чехова о страхе перед чином, с новыми иллюстрациями."
- }
+  "description": "В театре мелкий чиновник Червяков чихнул и увидел, что обрызгал лысину сидящего впереди генерала. Он извиняется раз, другой, приходит извиняться на следующий день и ещё раз. Знаменитый короткий рассказ Чехова о страхе перед чином, с новыми иллюстрациями.",
+  "publication_note": "Впервые напечатано в журнале «Осколки» в 1883 году с подзаголовком «Случай»",
+  "thumb_sub": "РАССКАЗ<br>АУДИОКНИГА",
+  "hashtags": "#Чехов #аудиокнига #русскаяклассика",
+  "tags": [
+   "Чехов",
+   "Антон Чехов",
+   "Смерть чиновника",
+   "рассказы Чехова",
+   "аудиокнига",
+   "школьная программа",
+   "русская литература"
+  ]
+ },
+ "scenes": [
+  {
+   "id": 2,
+   "art": "1_sneeze"
+  },
+  {
+   "id": 10,
+   "art": "5_interval"
+  },
+  {
+   "id": 14,
+   "art": "6_home"
+  },
+  {
+   "id": 17,
+   "art": "2_reception"
+  },
+  {
+   "id": 25,
+   "art": "7_street"
+  },
+  {
+   "id": 27,
+   "art": "3_be_off"
+  },
+  {
+   "id": 31,
+   "art": "4_sofa"
+  }
+ ],
+ "focus": {
+  "1_sneeze": [
+   [
+    0.42,
+    0.55
+   ],
+   [
+    0.55,
+    0.55
+   ],
+   [
+    0.84,
+    0.35
+   ]
+  ],
+  "5_interval": [
+   [
+    0.53,
+    0.6
+   ],
+   [
+    0.65,
+    0.5
+   ],
+   [
+    0.15,
+    0.65
+   ]
+  ],
+  "6_home": [
+   [
+    0.28,
+    0.65
+   ],
+   [
+    0.68,
+    0.65
+   ],
+   [
+    0.5,
+    0.7
+   ]
+  ],
+  "2_reception": [
+   [
+    0.53,
+    0.65
+   ],
+   [
+    0.17,
+    0.65
+   ],
+   [
+    0.65,
+    0.55
+   ]
+  ],
+  "7_street": [
+   [
+    0.52,
+    0.65
+   ],
+   [
+    0.6,
+    0.3
+   ],
+   [
+    0.25,
+    0.5
+   ]
+  ],
+  "3_be_off": [
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.22,
+    0.65
+   ],
+   [
+    0.68,
+    0.6
+   ]
+  ],
+  "4_sofa": [
+   [
+    0.38,
+    0.72
+   ],
+   [
+    0.78,
+    0.4
+   ],
+   [
+    0.82,
+    0.8
+   ]
+  ]
+ },
+ "fx": {
+  "1_sneeze": "flicker",
+  "5_interval": "flicker",
+  "6_home": "flicker",
+  "4_sofa": "flicker"
+ },
+ "music": "calm"
 }

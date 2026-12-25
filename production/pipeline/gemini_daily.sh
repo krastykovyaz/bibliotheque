@@ -4,6 +4,7 @@
 # <Prefix>_audiobook.* are never touched) for each book that has none (chunk mode, about 55-60 requests a day over all models), and after a
 # finished book starts its video chain in the background (ru: chain_ru.sh, uploads private; en: pipeline/chain_en_gemini.sh, uploads private; one render at
 # a time). The English chain uploads too (files with the GEMINI infix).
+# Finished videos are uploaded PRIVATE at once, without waiting for review (user, 2026-12-25): HOLD_UPLOAD=no on the chain calls below.
 # Free quota resets at midnight Pacific = 09:00 CET: the cron lines run at 09:10 and 12:10 CET (see `crontab -l`, they are marked
 # "bibliotheque gemini daily"). A book whose voices_gemini.json, Russian script or video_assets_ru is not there yet is skipped for the day.
 # Exit code 3 of the audio script (daily quota used up) stops the whole run; finished chunks are kept and the next run goes on.
@@ -35,7 +36,7 @@ start_chain() {   # slug Prefix [lang]: video + package in the background, one r
     [ -e "$d/$fail_" ] && { log "$slug ($L): the video chain failed earlier ($fail_), not restarting"; return; }
     [ -e "$d/$started" ] && return
     : > "$d/$started"
-    ( cd "$d" && WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ../pipeline/chain_series.sh "$slug" "$P" "$L" > "$log_" 2>&1 < /dev/null & )
+    ( cd "$d" && HOLD_UPLOAD=no WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ../pipeline/chain_series.sh "$slug" "$P" "$L" > "$log_" 2>&1 < /dev/null & )
     log "$slug ($L): series chain started in the background (waits for the render lock)"
     return
   fi
@@ -45,7 +46,7 @@ start_chain() {   # slug Prefix [lang]: video + package in the background, one r
     [ -e "$d/CHAIN_EN_GEMINI_FAILED" ] && { log "$slug (en): the video chain failed earlier (CHAIN_EN_GEMINI_FAILED), not restarting"; return; }
     [ -e "$d/CHAIN_EN_GEMINI_STARTED" ] && return
     : > "$d/CHAIN_EN_GEMINI_STARTED"
-    ( cd "$d" && DELIVER=yes WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ../pipeline/chain_en_gemini.sh "$slug" "$P" > chain_en_gemini.log 2>&1 < /dev/null & )
+    ( cd "$d" && HOLD_UPLOAD=no WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ../pipeline/chain_en_gemini.sh "$slug" "$P" > chain_en_gemini.log 2>&1 < /dev/null & )
     log "$slug (en): video chain started in the background (waits for the render lock)"
     return
   fi
@@ -54,7 +55,7 @@ start_chain() {   # slug Prefix [lang]: video + package in the background, one r
   [ -e "$d/CHAIN_RU_STARTED" ] && [ ! -e "$d/CHAIN_RU_FAILED" ] && return
   [ -e "$d/CHAIN_RU_FAILED" ] && { log "$slug: the video chain failed earlier (CHAIN_RU_FAILED), not restarting"; return; }
   : > "$d/CHAIN_RU_STARTED"
-  ( cd "$d" && DELIVER=yes WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ../pipeline/chain_ru_gemini.sh "$slug" "$P" > chain_ru.log 2>&1 < /dev/null & )
+  ( cd "$d" && HOLD_UPLOAD=no WORKERS=2 setsid nohup flock -x "$ROOT/gemini_render.lock" nice -n 10 ../pipeline/chain_ru_gemini.sh "$slug" "$P" > chain_ru.log 2>&1 < /dev/null & )
   log "$slug: video chain started in the background (waits for the render lock)"
 }
 

@@ -44,7 +44,8 @@
  "art_alt": {
   "1_meeting": "Two old schoolfriends, one fat and one thin, meet with open arms at a railway station; behind the thin man stand his wife, his son and their luggage",
   "2_family": "The thin man presents his family to his friend; the schoolboy holds his cap",
-  "3_bow": "The thin man bows low before his friend; his son stands stiffly, his cap on the floor"
+  "3_bow": "The thin man bows low before his friend; his son stands stiffly, his cap on the floor",
+  "4_farewell": "The fat man turns away and gives his hand behind him; the thin man bows and takes it"
  },
  "glossary": [
   [
@@ -113,6 +114,100 @@
   "source_note": "Текст из русской Викитеки (по ПСС 1975), взятый с ilibrary.ru по Полному собранию сочинений и писем в 30 томах (т. 2); сверен с копией ilibrary.ru: расхождений в словах нет (буквы «ё» и «е» не различались). С печатным изданием не сверялся.",
   "contents": "Содержание",
   "back": "О тексте",
-  "description": "На вокзале встречаются два друга детства, толстый и тонкий, и радостно обнимаются. Но тонкий узнаёт, что его приятель дослужился до тайного советника, — и меняется всё: голос, спина, даже чемоданы. Короткий рассказ Чехова о чинопочитании с новыми иллюстрациями."
- }
+  "description": "На вокзале встречаются два друга детства, толстый и тонкий, и радостно обнимаются. Но тонкий узнаёт, что его приятель дослужился до тайного советника, — и меняется всё: голос, спина, даже чемоданы. Короткий рассказ Чехова о чинопочитании с новыми иллюстрациями.",
+  "publication_note": "Впервые напечатано в 1883 году",
+  "thumb_sub": "РАССКАЗ<br>АУДИОКНИГА",
+  "hashtags": "#Чехов #аудиокнига #русскаяклассика",
+  "tags": [
+   "Чехов",
+   "Антон Чехов",
+   "Толстый и тонкий",
+   "рассказы Чехова",
+   "аудиокнига",
+   "школьная программа",
+   "русская литература"
+  ]
+ },
+ "scenes": [
+  {
+   "id": 2,
+   "art": "1_meeting"
+  },
+  {
+   "id": 6,
+   "art": "2_family"
+  },
+  {
+   "id": 10,
+   "art": "1_meeting"
+  },
+  {
+   "id": 13,
+   "art": "3_bow"
+  },
+  {
+   "id": 17,
+   "art": "4_farewell"
+  }
+ ],
+ "focus": {
+  "1_meeting": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.33,
+    0.55
+   ],
+   [
+    0.8,
+    0.7
+   ]
+  ],
+  "2_family": [
+   [
+    0.72,
+    0.6
+   ],
+   [
+    0.33,
+    0.6
+   ],
+   [
+    0.55,
+    0.55
+   ]
+  ],
+  "3_bow": [
+   [
+    0.45,
+    0.6
+   ],
+   [
+    0.25,
+    0.55
+   ],
+   [
+    0.75,
+    0.65
+   ]
+  ],
+  "4_farewell": [
+   [
+    0.4,
+    0.65
+   ],
+   [
+    0.27,
+    0.55
+   ],
+   [
+    0.72,
+    0.65
+   ]
+  ]
+ },
+ "fx": {},
+ "music": "calm"
 }
