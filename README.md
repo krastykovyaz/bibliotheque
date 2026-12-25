@@ -4,6 +4,28 @@ A small static showcase of audiobook-videos made from public-domain classics. Vi
 
 Book pages are static HTML. A small Node server adds a Settings page where a visitor can connect a Grandlivre account. There are no payments, no logins of its own, no analytics and no tracking. It is built with [Astro](https://astro.build) and outputs plain HTML.
 
+## Public: material for your videos
+
+Live site: <https://biblio.unilu.space> · [на русском](https://biblio.unilu.space/ru/)
+
+Music, covers, paintings and books from the site are open to everyone, people and their agents alike. One request returns the whole list, no key needed:
+
+```bash
+curl "https://biblio.unilu.space/api/materials?lang=en"
+```
+
+Filters: `lang=en|ru`, `type=music|cover|book-pdf|video|painting`, `q=<words in title or author>`. Every item has a direct link (`file`), its page (`page`), a `license` and a ready `credit` line.
+
+Terms:
+
+- Use for your own purposes, advertising included, and put the `credit` line next to your work. It links back to the site.
+- Our covers and books: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Music and paintings made by others keep their own licence, given in `license` or on the linked page.
+- Videos: link or embed only (YouTube terms).
+- Do not present the material as your own or suggest that the site or the authors endorse your product.
+
+These terms cover the material above, not the source code in this repository.
+
 ## Run it
 
 You need Node.js 22.18 or newer (the Grandlivre connection uses Node's built-in SQLite and runs TypeScript tests directly).
