@@ -14,9 +14,21 @@ const off = () => {
 
 if (!off() && !navigator.webdriver) {
   const here = () => '/' + location.pathname.slice(base.length).replace(/^\//, '');
-  const send = (c?: string, b?: string) =>
-    navigator.sendBeacon?.(`${base}api/stat`, new Blob([JSON.stringify({ p: here(), c, b })], { type: 'application/json' }));
-  send();
+  // Where this visit came from (a flyer or the VK post), kept only while the tab is open, and whether
+  // this browser is here for the first time. Neither is an identifier: they only pick which total grows.
+  let f: string | undefined, n: 1 | undefined;
+  try {
+    const ref = new URLSearchParams(location.search).get('ref');
+    if (ref) sessionStorage.setItem('from', ref);
+    f = sessionStorage.getItem('from') ?? undefined;
+    if (!localStorage.getItem('seen')) n = 1;
+    localStorage.setItem('seen', '1');
+  } catch {
+    // storage is closed: the visit is counted without them
+  }
+  const send = (c?: string, b?: string, first?: 1) =>
+    navigator.sendBeacon?.(`${base}api/stat`, new Blob([JSON.stringify({ p: here(), c, b, f, n: first })], { type: 'application/json' }));
+  send(undefined, undefined, n);
   // a gift link that someone opened: only the fact and the book, never the names or words in the link
   if (/\/gift\//.test(here())) {
     const got = new URLSearchParams(location.hash.slice(1));
@@ -34,6 +46,7 @@ if (!off() && !navigator.webdriver) {
     ['.download summary', 'download-open'],
     ['details summary.btn', 'preview'],
     ['[data-play], a.watch-btn', 'listen'],
+    ['button.play', 'music-play'],
     ['[data-copy]', 'gift-copy'],
     ['[data-see]', 'gift-see'],
     ['[data-postcard]', 'gift-postcard'],

@@ -1,4 +1,4 @@
-// POST /api/stat  {"p": "<page path>", "c": "<button name, optional>"}
+// POST /api/stat  {"p": "<page path>", "c": "<button>", "f": "<where from>", "n": 1 for a first visit}; all but p optional
 // The site's own visit counter: daily totals only. No cookies, and no IP address, browser name or other
 // trace of the visitor is stored. Every key is built here from a known page and a known button, so the
 // file cannot be filled with arbitrary text. Read it with: node scripts/site-stats.mjs
@@ -21,7 +21,9 @@ const PIECES: Record<string, Set<string>> = { paintings: new Set(paintings.map((
 // a ceiling on what one minute can add, so a script cannot run the numbers up without limit
 const PER_MINUTE = 300;
 let minute = 0, inMinute = 0;
-const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'give', 'gift-copy', 'gift-see', 'gift-postcard', 'gift-download', 'gift-open']);
+const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'music-play', 'give', 'gift-copy', 'gift-see', 'gift-postcard', 'gift-download', 'gift-open']);
+// the links handed out (?ref=...); what their visitors do is also totalled apart
+const SOURCES = new Set(['flyer-en', 'flyer-ru', 'vk']);
 const BOTS = /bot|crawl|spider|slurp|headless|preview|facebookexternal|curl|wget|python|monitor/i;
 
 type Days = Record<string, Record<string, number>>;
@@ -61,7 +63,7 @@ function page(p: string): [string, string, string] | null {
 export const POST: APIRoute = async ({ request }) => {
   const done = new Response(null, { status: 204 });
   if (BOTS.test(request.headers.get('user-agent') || '')) return done;
-  let body: { p?: unknown; c?: unknown; b?: unknown };
+  let body: { p?: unknown; c?: unknown; b?: unknown; f?: unknown; n?: unknown };
   try {
     const text = await request.text();
     if (text.length > 300) return done;
@@ -80,7 +82,11 @@ export const POST: APIRoute = async ({ request }) => {
   if (now !== minute) [minute, inMinute] = [now, 0];
   if (++inMinute > PER_MINUTE) return done;
   const day = (days[new Date().toISOString().slice(0, 10)] ??= {});
-  day[key] = (day[key] ?? 0) + 1;
+  const from = SOURCES.has(String(body.f)) ? String(body.f) : 'other';
+  const keys = [key];
+  if (from !== 'other') keys.push(`from|${from}|${body.c === undefined ? `view ${kind}` : String(body.c)}`);
+  if (body.n === 1 && body.c === undefined) keys.push(`new|${from}`);
+  for (const k of keys) day[k] = (day[k] ?? 0) + 1;
   save();
   return done;
 };

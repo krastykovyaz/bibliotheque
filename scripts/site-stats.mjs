@@ -14,12 +14,14 @@ if (!days.length) {
   process.exit(0);
 }
 const pictures = {}, pieces = {};
-const views = {}, books = {}, clicks = {}, clicked = {}, perDay = {};
+const views = {}, books = {}, clicks = {}, clicked = {}, perDay = {}, fresh = {}, froms = {};
 const add = (o, k, v) => (o[k] = (o[k] || 0) + v);
 for (const [day, keys] of days)
   for (const [key, v] of Object.entries(keys)) {
     const [type, what, book] = key.split('|');
-    if (type === 'view') {
+    if (type === 'new') add(fresh, what, v);
+    else if (type === 'from') add(froms, `${what}  ${book}`, v);
+    else if (type === 'view') {
       add(views, what, v);
       add(perDay, day, v);
       if (book) add(what === 'painting' ? pictures : what === 'piece' ? pieces : books, book, v);
@@ -35,6 +37,8 @@ const table = (title, o, top = 20) => {
 console.log(`${days[0][0]} to ${days.at(-1)[0]} (UTC days)`);
 console.log('\nPage views per day');
 for (const [d, v] of Object.entries(perDay).sort()) console.log(`${String(v).padStart(7)}  ${d}`);
+table('First visits, by where they came from', fresh);
+table('What visitors from the flyers and VK did', froms, 40);
 table('Pages', views);
 table('Books (book and reading pages)', books);
 table('Paintings (their own pages)', pictures);
