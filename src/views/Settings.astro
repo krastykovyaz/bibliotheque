@@ -23,6 +23,8 @@ const messages: Record<string, string> = {
 };
 const message = messages[Astro.url.searchParams.get('grandlivre') ?? ''];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// the address an agent takes the whole list of the site's materials from
+const api = new URL(`${base}/api/materials?lang=${lang}`, Astro.site ?? Astro.url).href;
 Astro.response.headers.set('Cache-Control', 'no-store');
 ---
 
@@ -65,5 +67,17 @@ Astro.response.headers.set('Cache-Control', 'no-store');
         </>
       )
     }
+    <h2>{lang === 'ru' ? 'Материалы для ваших роликов' : 'Material for your videos'}</h2>
+    <p>{lang === 'ru' ? 'Музыку, обложки, картины и книги агент забирает одним запросом:' : 'Your agent takes the music, covers, paintings and books with one request:'}</p>
+    <p class="settings-api"><a href={api}><code>GET {api}</code></a></p>
+    <p class="settings-hint">
+      {lang === 'ru'
+        ? 'Берите для своих целей, и для рекламы тоже, с подписью из поля credit. Наши обложки и книги: CC BY 4.0, чужие материалы: по их лицензии (поле license), видео: только ссылка.'
+        : 'Use for your own purposes, advertising included, with the line from "credit". Our covers and books: CC BY 4.0; material by others: under its own licence ("license"); videos: link only.'}
+    </p>
   </div>
 </Layout>
+
+<style>
+  .settings-api { overflow-wrap: anywhere; }
+</style>
