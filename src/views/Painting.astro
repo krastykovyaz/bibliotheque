@@ -14,17 +14,27 @@ const next = paintings[(at + 1) % paintings.length];
 const title = ru ? p.title_ru : p.title_en;
 const artist = ru ? p.artist_ru : p.artist_en;
 const s = ru
-  ? { all: '← Все картины', from: 'Источник', full: 'Картина на Викискладе', look: 'Нажмите на картину, чтобы приблизить', back: 'Вся картина', prev: 'Предыдущая', next: 'Следующая' }
-  : { all: '← All paintings', from: 'Source', full: 'The picture on Wikimedia Commons', look: 'Click the picture to look closer', back: 'Whole picture', prev: 'Previous', next: 'Next' };
+  ? { all: '← Все картины', from: 'Источник', full: 'Картина на Викискладе', look: 'Нажмите на картину, чтобы приблизить', back: 'Вся картина', screen: 'На весь экран', close: 'Свернуть', prev: 'Предыдущая', next: 'Следующая' }
+  : { all: '← All paintings', from: 'Source', full: 'The picture on Wikimedia Commons', look: 'Click the picture to look closer', back: 'Whole picture', screen: 'Full screen', close: 'Close', prev: 'Previous', next: 'Next' };
 ---
 
 <Layout lang={lang} path={`/paintings/${p.id}/`} title={`${title} · ${artist}`} description={(ru ? p.hook_ru : p.hook_en) || title} image={p.image} large>
   <article class="painting">
     <p><a href={pageUrl(lang, '/paintings/')}>{s.all}</a></p>
-    <div class="look" data-zoom tabindex="0" aria-label={s.look}>
-      <img src={p.image} alt={`${title}, ${artist}`} draggable="false" />
-      <button type="button" class="btn btn-secondary" data-zoom-out hidden>{s.back}</button>
+    <div class="hung">
+      <div class="look" data-zoom tabindex="0" aria-label={s.look}>
+        <img src={p.image} alt={`${title}, ${artist}`} draggable="false" />
+        <button type="button" class="corner out" data-zoom-out hidden title={s.back} aria-label={s.back}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" /></svg></button>
+      </div>
+      <button type="button" class="corner" data-screen-open title={s.screen} aria-label={s.screen}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg></button>
     </div>
+    <dialog class="screen" data-screen aria-label={`${title}, ${artist}`}>
+      <div class="look" data-zoom tabindex="0">
+        <img alt={`${title}, ${artist}`} draggable="false" data-src={p.image} />
+        <button type="button" class="corner out" data-zoom-out hidden title={s.back} aria-label={s.back}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" /></svg></button>
+      </div>
+      <button type="button" class="corner" data-screen-close title={s.close} aria-label={s.close}>✕</button>
+    </dialog>
     <h1>{title}</h1>
     <p class="card-author">{artist} · {p.year}</p>
     <p>{ru ? p.story_ru : p.story_en}</p>
@@ -42,6 +52,17 @@ const s = ru
 <script>
   import { zoomable } from '../scripts/zoom';
   document.querySelectorAll<HTMLElement>('[data-zoom]').forEach(zoomable);
+
+  // A dialog over the whole window, not the Fullscreen API: iPhones do not give that to pictures.
+  const screen = document.querySelector<HTMLDialogElement>('[data-screen]')!;
+  document.querySelector('[data-screen-open]')!.addEventListener('click', () => {
+    const img = screen.querySelector('img')!;
+    if (!img.getAttribute('src')) img.src = img.dataset.src!;
+    screen.showModal();
+    document.documentElement.style.overflow = 'hidden';
+  });
+  screen.querySelector('[data-screen-close]')!.addEventListener('click', () => screen.close());
+  screen.addEventListener('close', () => (document.documentElement.style.overflow = ''));
 </script>
 
 <style>
@@ -49,8 +70,15 @@ const s = ru
   .look { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; overflow: hidden; border-radius: 14px; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); cursor: zoom-in; touch-action: pan-y; user-select: none; }
   .look.zoomed { cursor: grab; touch-action: none; }
   img { display: block; max-width: 100%; max-height: 75vh; transform-origin: 0 0; }
-  .look button { position: absolute; top: 0.6rem; right: 0.6rem; background: var(--card); }
-  .look button[hidden] { display: none; }
+  .hung { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; }
+  .corner { position: absolute; right: 0.5rem; bottom: 0.5rem; width: 2.2rem; height: 2.2rem; padding: 0; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.55); color: #fff; font-size: 1.15rem; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+  .screen { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #111; }
+  .screen[open] { display: flex; align-items: center; justify-content: center; }
+  .corner.out { top: 0.5rem; bottom: auto; }
+  .corner[hidden] { display: none; }
+  .screen .look { width: 100%; height: 100%; max-width: none; margin: 0; border-radius: 0; box-shadow: none; }
+  .screen img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; }
+  .screen > .corner { bottom: calc(0.8rem + env(safe-area-inset-bottom)); right: 0.8rem; background: rgb(255 255 255 / 0.22); }
   .file { text-decoration: none; font-size: 1.1rem; padding: 0 0.3rem; }
   .walk { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 </style>
