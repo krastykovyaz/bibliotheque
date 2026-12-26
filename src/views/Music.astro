@@ -33,7 +33,7 @@ const s = ru
           </div>
           <div class="row">
             <a class="more" href={pageUrl(lang, `/music/${w.id}/`)}>{s.story}</a>
-            <button type="button" class="play" data-src={track(w, ru).src} data-name={track(w, ru).name} data-who={track(w, ru).who} data-performer={track(w, ru).performer} aria-label={`${s.play}: ${track(w, ru).name}`} data-ico="play"></button>
+            <button type="button" class="play" data-src={track(w, ru).src} data-name={track(w, ru).name} data-who={track(w, ru).who} data-performer={track(w, ru).performer} data-path={track(w, ru).path} aria-label={`${s.play}: ${track(w, ru).name}`} data-ico="play"></button>
           </div>
         </article>
       </li>

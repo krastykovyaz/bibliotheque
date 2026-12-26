@@ -13,4 +13,4 @@ export const music = (list as any[]).map((w) => {
 const colours = ['#2f4a68', '#3d3153', '#8a5a12', '#2f5d45', '#8c3a42'];
 const composers = [...new Set(music.map((w) => w.composer_en))];
 export const colour = (w: any) => colours[composers.indexOf(w.composer_en) % colours.length];
-export const track = (w: any, ru: boolean) => ({ src: w.audio_url as string, name: (ru ? w.title_ru : w.title_en) as string, who: (ru ? w.composer_ru : w.composer_en) as string, performer: (w.performer ?? '') as string });
+export const track = (w: any, ru: boolean) => ({ src: w.audio_url as string, name: (ru ? w.title_ru : w.title_en) as string, who: (ru ? w.composer_ru : w.composer_en) as string, performer: (w.performer ?? '') as string, path: `music/${w.id}/` });

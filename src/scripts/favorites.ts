@@ -8,6 +8,7 @@ const ITEM = /(?:^|\/)((?:book|paintings|music)\/[^/]+\/)$/;
 export const favorites = (): Favorite[] => {
   try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; }
 };
+const CHANGED = 'favorites-changed';
 export const favoriteUrl = (f: Favorite) => `${base}${ru ? 'ru/' : ''}${f.path}`;
 export const itemPath = (href: string) => new URL(href, location.href).pathname.match(ITEM)?.[1];
 
@@ -15,6 +16,7 @@ function toggle(item: Favorite) {
   const list = favorites();
   const rest = list.filter((f) => f.path !== item.path);
   try { localStorage.setItem(KEY, JSON.stringify(rest.length === list.length ? [item, ...list] : rest)); } catch { /* not remembered */ }
+  dispatchEvent(new Event(CHANGED));
 }
 
 export function heart(item: Favorite, after?: () => void) {
@@ -30,6 +32,9 @@ export function heart(item: Favorite, after?: () => void) {
   };
   b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); toggle(item); draw(); after?.(); });
   draw();
+  // the same piece may have a heart on its card and in the player, also across the frame
+  addEventListener(CHANGED, draw);
+  addEventListener('storage', draw);
   return b;
 }
 

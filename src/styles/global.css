@@ -1120,3 +1120,14 @@ body.has-deck .reader-text p { scroll-margin-top: calc(var(--deck-h) + env(safe-
 .pager .btn:disabled { opacity: 0.4; cursor: default; }
 .sort-foot { flex-wrap: wrap; align-items: center; gap: 0.6rem; }
 [data-sortbar] { scroll-margin-top: 6rem; }
+
+/* "save for offline": a small round sign beside the heart (cards, the page of a piece, the player) */
+.save { flex: none; width: 2.75rem; height: 2.75rem; padding: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 2px solid var(--line); background: var(--card); color: var(--accent); cursor: pointer; }
+.save svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.save.kept { background: var(--accent); border-color: var(--accent); color: var(--card); }
+.save.busy svg { animation: saving 1s linear infinite; }
+@keyframes saving { to { transform: rotate(360deg); } }
+.grid > li > .save { position: absolute; top: 0.4rem; right: 3.45rem; z-index: 2; }
+.deck-marks { display: flex; gap: 0.2rem; }
+.deck .deck-marks button { width: 1.9rem; height: 1.9rem; font-size: 1.1rem; }
+.deck .deck-marks .save.kept { background: var(--accent); color: var(--card); }

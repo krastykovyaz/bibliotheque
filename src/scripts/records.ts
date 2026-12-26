@@ -1,8 +1,11 @@
 // The record tiles and the page of one piece: their buttons drive the site's one player and show what it does.
 import { player, clock, type State, type Track } from './player';
+import { offline } from './offline';
+
+offline();
 
 const buttons = () => [...document.querySelectorAll<HTMLButtonElement>('.record .play')];
-const track = (b: HTMLButtonElement): Track => ({ src: b.dataset.src!, name: b.dataset.name!, who: b.dataset.who!, performer: b.dataset.performer ?? '' });
+const track = (b: HTMLButtonElement): Track => ({ src: b.dataset.src!, name: b.dataset.name!, who: b.dataset.who!, performer: b.dataset.performer ?? '', path: b.dataset.path });
 // What plays next: on the page of one piece all of them, on the shelf the records as they stand when Play is pressed.
 const queue = (): Track[] => {
   const all = document.querySelector<HTMLElement>('[data-queue]');

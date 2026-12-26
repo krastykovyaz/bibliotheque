@@ -1,8 +1,10 @@
 // One music player for the whole site. While it plays, links open in a frame that covers the page above the player,
 // so the page that holds the sound is never left. A page inside that frame talks to the player of the page around it.
 import { member as isMember } from './member';
+import { heart } from './favorites';
+import { canSave, saveButton } from './offline';
 
-export interface Track { src: string; name: string; who: string; performer: string }
+export interface Track { src: string; name: string; who: string; performer: string; path?: string }
 export interface State { src: string; playing: boolean; time: number; duration: number }
 export interface Player {
   // card: show the player bar at once; a record played on its own page does without it
@@ -30,6 +32,18 @@ function create(): Player {
   const heard: number[] = []; // for "previous"
   let queue: Track[] = [], at = -1, failures = 0, dragging = false, wanted = false;
   let frame: HTMLIFrameElement | null = null;
+
+  // a heart and "save for offline" for the recording on show, beside the seek bar
+  const marks = document.createElement('span');
+  marks.className = 'deck-marks';
+  q('.deck-seek').append(marks);
+  const keep = canSave() ? saveButton(() => queue[at]?.src ?? '') : null;
+  const mark = () => {
+    const t = queue[at];
+    const like = t?.path ? heart({ path: t.path, title: t.name, sub: t.who, img: '' }) : '';
+    marks.replaceChildren(like, keep?.button ?? '');
+    void keep?.redraw();
+  };
 
   // --- for a reader connected to Grandlivre: shuffle does not repeat, and the music goes on from where it stopped ---
   // (kept in this browser; nothing about what was heard is sent anywhere)
@@ -75,6 +89,7 @@ function create(): Player {
     q('[data-label]').textContent = track.who;
     q('[data-performer]').textContent = track.performer;
     deck.title = `${track.name} · ${track.who}`;
+    mark();
     const before = memory();
     audio.src = track.src;
     // the recording that was broken off goes on from the same second
