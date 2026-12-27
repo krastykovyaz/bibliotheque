@@ -1,7 +1,7 @@
 // One music player for the whole site. While it plays, links open in a frame that covers the page above the player,
 // so the page that holds the sound is never left. A page inside that frame talks to the player of the page around it.
 import { member as isMember } from './member';
-import { heart } from './favorites';
+import { favoriteUrl, heart, share } from './favorites';
 import { canSave, saveButton } from './offline';
 
 export interface Track { src: string; name: string; who: string; performer: string; path?: string }
@@ -33,15 +33,15 @@ function create(): Player {
   let queue: Track[] = [], at = -1, failures = 0, dragging = false, wanted = false;
   let frame: HTMLIFrameElement | null = null;
 
-  // a heart and "save for offline" for the recording on show, beside the seek bar
+  // a heart, "save for offline" and "share" for the recording on show, beside the seek bar
   const marks = document.createElement('span');
   marks.className = 'deck-marks';
   q('.deck-seek').append(marks);
   const keep = canSave() ? saveButton(() => queue[at]?.src ?? '') : null;
   const mark = () => {
     const t = queue[at];
-    const like = t?.path ? heart({ path: t.path, title: t.name, sub: t.who, img: '' }) : '';
-    marks.replaceChildren(like, keep?.button ?? '');
+    const item = t?.path ? { path: t.path, title: t.name, sub: t.who, img: '' } : null;
+    marks.replaceChildren(item ? heart(item) : '', keep?.button ?? '', item ? share(item) : '');
     void keep?.redraw();
   };
 
@@ -84,10 +84,15 @@ function create(): Player {
     at = i;
     if (wanted || frame) reveal();
     const track = queue[at];
-    q('[data-now]').textContent = track.name;
-    q('[data-who]').textContent = track.who;
+    // the names lead to the page of this recording
+    for (const [where, words] of [['[data-now]', track.name], ['[data-who]', track.who], ['[data-performer]', track.performer]]) {
+      if (!track.path) { q(where).textContent = words; continue; }
+      const a = document.createElement('a');
+      a.href = favoriteUrl({ path: track.path, title: track.name, sub: track.who, img: '' });
+      a.textContent = words;
+      q(where).replaceChildren(a);
+    }
     q('[data-label]').textContent = track.who;
-    q('[data-performer]').textContent = track.performer;
     deck.title = `${track.name} · ${track.who}`;
     mark();
     const before = memory();

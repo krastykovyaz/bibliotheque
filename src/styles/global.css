@@ -1133,7 +1133,10 @@ a.fav { text-decoration: none; }
 .dots svg { width: 1.6rem; height: 1.6rem; fill: currentColor; }
 .dots-menu { position: absolute; top: 3.35rem; right: 0.4rem; z-index: 3; display: flex; flex-direction: column; gap: 0.35rem; }
 .dots-menu[hidden] { display: none; }
-.deck-marks { display: flex; gap: 0.2rem; }
+.deck-text a { color: inherit; text-decoration: none; }
+.deck-text a:hover, .deck-text a:focus-visible { text-decoration: underline; }
+.deck-marks { display: flex; gap: 0.2rem; position: relative; }
+.deck-marks .copied { position: absolute; top: calc(100% + 0.4rem); right: 0; z-index: 1; white-space: nowrap; }
 .deck .deck-marks button { width: 1.9rem; height: 1.9rem; font-size: 1.1rem; }
 .deck .deck-marks .save.kept { background: var(--accent); color: var(--card); }
 .dots-menu > .fav, .dots-menu > .fav.share, .dots-menu > .save { position: static; }
