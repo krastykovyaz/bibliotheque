@@ -8,6 +8,8 @@ export interface ChildWork {
   titleRu: string;
   /** Link to the Russian original, only when the page was found and the author confirmed. */
   url?: string;
+  /** The book on the shelf that holds this story, when its title is not the story's own. */
+  book?: string;
 }
 export interface ChildAuthor {
   nameEn: string;
@@ -27,5 +29,5 @@ export const childAuthors: ChildAuthor[] = (list.authors as any[]).map((a) => ({
   nameRu: a.name_ru,
   born: a.born,
   died: a.died,
-  works: a.works.map((w: any) => ({ titleEn: w.title_en, titleRu: w.title_ru, url: link.get(a.name_en + '|' + w.title_ru) })),
+  works: a.works.map((w: any) => ({ titleEn: w.title_en, titleRu: w.title_ru, book: w.book, url: link.get(a.name_en + '|' + w.title_ru) })),
 }));

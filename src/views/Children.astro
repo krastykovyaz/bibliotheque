@@ -12,10 +12,11 @@ interface Props {
 const { lang } = Astro.props;
 const t = ui[lang];
 // The children's books that are on the shelf use the same cards as the home page; the stories that are not made yet follow as plain cards.
-const shelf = books.filter((b) => b.kids);
+const holds = new Set(childAuthors.flatMap((a) => a.works.map((w) => w.book)));
+const shelf = books.filter((b) => b.kids || holds.has(b.id));
 const norm = (s: string) => s.toLowerCase().replace(/^the\s+/, '').replace(/[^a-zа-яё0-9]+/g, ' ').trim();
 const onShelf = new Set(shelf.flatMap((b) => Object.values(b.languages).map((l) => norm(l.title))));
-const planned = childAuthors.flatMap((a) => a.works.filter((w) => !onShelf.has(norm(w.titleEn)) && !onShelf.has(norm(w.titleRu))).map((w) => ({ a, w })));
+const planned = childAuthors.flatMap((a) => a.works.filter((w) => !w.book && !onShelf.has(norm(w.titleEn)) && !onShelf.has(norm(w.titleRu))).map((w) => ({ a, w })));
 ---
 
 <Layout lang={lang} path="/children/" title={`${t.childrenTitle} | ${t.site}`} description={t.childrenIntro.slice(0, 155).replace(/\s+\S*$/, '') + '…'}>

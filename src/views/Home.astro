@@ -23,7 +23,7 @@ const haystack = (book: (typeof books)[number]) =>
 const norm = (x: string) => x.toLowerCase().replace(/^the\s+/, '').replace(/[^a-zа-яё0-9]+/g, ' ').trim();
 const onShelf = new Set(books.flatMap((b) => Object.values(b.languages).map((l) => norm(l.title))));
 // a story that is already a book on the shelf is not listed a second time
-const childWorks = childAuthors.flatMap((a) => a.works.filter((w) => !onShelf.has(norm(w.titleEn)) && !onShelf.has(norm(w.titleRu))).map((w) => ({ a, w })));
+const childWorks = childAuthors.flatMap((a) => a.works.filter((w) => !w.book && !onShelf.has(norm(w.titleEn)) && !onShelf.has(norm(w.titleRu))).map((w) => ({ a, w })));
 const childHaystack = ({ a, w }: (typeof childWorks)[number]) =>
   [w.titleEn, w.titleRu, a.nameEn, a.nameRu, String(a.born), String(a.died), 'children for children детям дети для детей'].join(' ');
 ---
