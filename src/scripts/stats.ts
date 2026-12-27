@@ -35,6 +35,21 @@ if (!off() && !navigator.webdriver) {
     if (got.get('b') || got.get('p')) send('gift-open', got.get('b') ?? undefined);
   }
 
+  // For a visit from a flyer or a post: did the reader stay on the page (10 seconds in view) and
+  // scroll past the first screen, or leave at once? Again only totals.
+  if (f) {
+    let seen = 0;
+    const tick = setInterval(() => {
+      if (document.visibilityState === 'visible' && ++seen === 10) { clearInterval(tick); send('stayed'); }
+    }, 1000);
+    const far = () => {
+      if (scrollY < innerHeight / 2) return;
+      removeEventListener('scroll', far);
+      send('scrolled');
+    };
+    addEventListener('scroll', far, { passive: true });
+  }
+
   // the first rule that matches names the button
   const rules: [string, string][] = [
     ['[data-season] a[href*="/gift/"]', 'season-gift'],
