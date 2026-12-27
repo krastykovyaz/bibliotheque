@@ -63,6 +63,18 @@ export function share(item: Favorite) {
   return b;
 }
 
+// "give as a present": the gift page of this kind, with the work already chosen
+function gift(path: string, title: string) {
+  const [kind, id] = path.split('/');
+  const a = document.createElement('a');
+  a.className = 'fav gift';
+  a.dataset.ico = 'gift';
+  a.href = `${base}${ru ? 'ru/' : ''}gift/${kind === 'book' ? '?book=' : kind === 'paintings' ? 'painting/?w=' : 'music/?w='}${id}`;
+  a.title = ru ? 'Подарить' : 'Give as a present';
+  a.setAttribute('aria-label', `${a.title}: ${title}`);
+  return a;
+}
+
 const text = (root: ParentNode, selector: string) => root.querySelector(selector)?.textContent?.trim() ?? '';
 
 // the cards on the shelves
@@ -93,7 +105,8 @@ function menus() {
   for (const li of document.querySelectorAll<HTMLElement>('.grid > li')) {
     const links = [...li.querySelectorAll<HTMLAnchorElement>('a[href]')];
     const paths = links.map((a) => itemPath(a.href));
-    if (!paths.some((p) => p && /^(book|music|paintings)\//.test(p)) || li.querySelector('.dots')) continue;
+    const path = paths.find((p) => p && /^(book|music|paintings)\//.test(p));
+    if (!path || li.querySelector('.dots')) continue;
     const items = li.querySelectorAll<HTMLElement>(':scope > .fav, :scope > .save');
     if (!items.length) continue;
     const dots = document.createElement('button');
@@ -103,8 +116,8 @@ function menus() {
     dots.setAttribute('aria-label', ru ? 'Действия' : 'Actions');
     const menu = document.createElement('div');
     menu.className = 'dots-menu';
-    // heart, save, share
-    menu.append(...[...items].sort((a, b) => rank(a) - rank(b)));
+    // heart, save, gift, share
+    menu.append(...[...items, gift(path, li.dataset.title ?? '')].sort((a, b) => rank(a) - rank(b)));
     const open = (on: boolean) => { menu.hidden = !on; dots.setAttribute('aria-expanded', String(on)); };
     dots.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); open(menu.hidden); });
     document.addEventListener('click', (e) => { if (!menu.hidden && !li.contains(e.target as Node)) open(false); });
@@ -113,7 +126,7 @@ function menus() {
     li.append(dots, menu);
   }
 }
-const rank = (el: HTMLElement) => (el.classList.contains('share') ? 2 : el.classList.contains('save') ? 1 : 0);
+const rank = (el: HTMLElement) => ['save', 'gift', 'share'].findIndex((c) => el.classList.contains(c)) + 1;
 
 // after every script has run, so that the save button of the music cards is there too
 if (document.readyState === 'complete') menus(); else addEventListener('DOMContentLoaded', menus);
