@@ -86,3 +86,34 @@ if (here && title) {
   line.append(heart(item), share(item));
   title.after(line);
 }
+
+// on book, music and picture cards the actions (heart, save, share) hide behind three dots
+function menus() {
+  const ru = document.documentElement.lang.startsWith('ru');
+  for (const li of document.querySelectorAll<HTMLElement>('.grid > li')) {
+    const links = [...li.querySelectorAll<HTMLAnchorElement>('a[href]')];
+    const paths = links.map((a) => itemPath(a.href));
+    if (!paths.some((p) => p && /^(book|music|paintings)\//.test(p)) || li.querySelector('.dots')) continue;
+    const items = li.querySelectorAll<HTMLElement>(':scope > .fav, :scope > .save');
+    if (!items.length) continue;
+    const dots = document.createElement('button');
+    dots.type = 'button';
+    dots.className = 'dots';
+    dots.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>';
+    dots.setAttribute('aria-label', ru ? 'Действия' : 'Actions');
+    const menu = document.createElement('div');
+    menu.className = 'dots-menu';
+    // heart, save, share
+    menu.append(...[...items].sort((a, b) => rank(a) - rank(b)));
+    const open = (on: boolean) => { menu.hidden = !on; dots.setAttribute('aria-expanded', String(on)); };
+    dots.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); open(menu.hidden); });
+    document.addEventListener('click', (e) => { if (!menu.hidden && !li.contains(e.target as Node)) open(false); });
+    li.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { open(false); dots.focus(); } });
+    open(false);
+    li.append(dots, menu);
+  }
+}
+const rank = (el: HTMLElement) => (el.classList.contains('share') ? 2 : el.classList.contains('save') ? 1 : 0);
+
+// after every script has run, so that the save button of the music cards is there too
+if (document.readyState === 'complete') menus(); else addEventListener('DOMContentLoaded', menus);

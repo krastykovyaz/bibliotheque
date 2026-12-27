@@ -1127,7 +1127,11 @@ body.has-deck .reader-text p { scroll-margin-top: calc(var(--deck-h) + env(safe-
 .save.kept { background: var(--accent); border-color: var(--accent); color: var(--card); }
 .save.busy svg { animation: saving 1s linear infinite; }
 @keyframes saving { to { transform: rotate(360deg); } }
-.grid > li > .save { position: absolute; top: 0.4rem; right: 3.45rem; z-index: 2; }
+.grid > li > .dots { position: absolute; top: 0.4rem; right: 0.4rem; z-index: 3; width: 2.75rem; height: 2.75rem; padding: 0; display: flex; align-items: center; justify-content: center; border: 0; background: radial-gradient(circle, var(--card) 0 1.05rem, transparent 1.1rem); color: var(--accent); cursor: pointer; }
+.dots svg { width: 1.6rem; height: 1.6rem; fill: currentColor; }
+.dots-menu { position: absolute; top: 3.35rem; right: 0.4rem; z-index: 3; display: flex; flex-direction: column; gap: 0.35rem; }
+.dots-menu[hidden] { display: none; }
 .deck-marks { display: flex; gap: 0.2rem; }
 .deck .deck-marks button { width: 1.9rem; height: 1.9rem; font-size: 1.1rem; }
 .deck .deck-marks .save.kept { background: var(--accent); color: var(--card); }
+.dots-menu > .fav, .dots-menu > .fav.share, .dots-menu > .save { position: static; }

@@ -12,8 +12,8 @@ interface Props { lang: UiLang }
 const { lang } = Astro.props;
 const ru = lang === 'ru';
 const s = ru
-  ? { title: 'Музыка', intro: 'Знакомая музыка и короткая история каждой вещи. Нажмите на кнопку, чтобы услышать.', play: 'Слушать', all: 'Слушать всё подряд', shuffle: 'Вперемешку', prev: 'Предыдущая', next: 'Следующая', toggle: 'Пуск или пауза', seek: 'Перемотка', story: 'Читать историю' }
-  : { title: 'Music', intro: 'Well-known music, each piece with its short story. Press the button to listen.', play: 'Play', all: 'Play all', shuffle: 'Shuffle', prev: 'Previous', next: 'Next', toggle: 'Play or pause', seek: 'Seek', story: 'Read the story' };
+  ? { title: 'Музыка', intro: 'Знакомая музыка и короткая история каждой вещи. Нажмите на кнопку, чтобы услышать.', play: 'Слушать', all: 'Слушать всё подряд', shuffle: 'Вперемешку', prev: 'Предыдущая', next: 'Следующая', toggle: 'Пуск или пауза', seek: 'Перемотка' }
+  : { title: 'Music', intro: 'Well-known music, each piece with its short story. Press the button to listen.', play: 'Play', all: 'Play all', shuffle: 'Shuffle', prev: 'Previous', next: 'Next', toggle: 'Play or pause', seek: 'Seek' };
 ---
 
 <Layout lang={lang} path="/music/" title={s.title} description={s.intro}>
@@ -26,13 +26,12 @@ const s = ru
         <article class="record" style={`--c:${colour(w)}`}>
           <span class="disc" aria-hidden="true"><span>{ru ? w.composer_ru : w.composer_en}</span></span>
           <p class="hook">{ru ? w.hook_ru : w.hook_en}</p>
-          <p class="name">{ru ? w.title_ru : w.title_en} · {ru ? w.composer_ru : w.composer_en}</p>
+          <p class="name"><a class="open" href={pageUrl(lang, `/music/${w.id}/`)}>{ru ? w.title_ru : w.title_en} · {ru ? w.composer_ru : w.composer_en}</a></p>
           <div class="seek" hidden>
             <input type="range" min="0" max="1000" value="0" step="1" aria-label={`${s.seek}: ${ru ? w.title_ru : w.title_en}`} />
             <span class="time">0:00</span>
           </div>
           <div class="row">
-            <a class="more" href={pageUrl(lang, `/music/${w.id}/`)}>{s.story}</a>
             <button type="button" class="play" data-src={track(w, ru).src} data-name={track(w, ru).name} data-who={track(w, ru).who} data-performer={track(w, ru).performer} data-path={track(w, ru).path} aria-label={`${s.play}: ${track(w, ru).name}`} data-ico="play"></button>
           </div>
         </article>
@@ -50,6 +49,10 @@ const s = ru
   .record { height: 100%; display: flex; flex-direction: column; gap: 0.5rem; padding: 0.9rem; border-radius: 14px; background: var(--card); border: 2px solid var(--line); }
   .hook { margin: 0; font: 700 1.45rem/1.1 var(--font-title); }
   .name { margin: 0; font-size: 0.85rem; font-weight: 700; }
-  .row { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
-  .more { font-size: 0.85rem; font-weight: 800; color: var(--accent); text-decoration: none; }
+  .row { margin-top: auto; display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; }
+  /* the whole card opens the piece: the title's link is stretched over it, the player's controls stay above */
+  .record { position: relative; }
+  .open { color: inherit; text-decoration: none; }
+  .open::after { content: ''; position: absolute; inset: 0; border-radius: 14px; }
+  .record .seek, .record .play { position: relative; z-index: 1; }
 </style>

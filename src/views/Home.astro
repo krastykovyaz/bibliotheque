@@ -55,16 +55,6 @@ const childHaystack = ({ a, w }: (typeof childWorks)[number]) =>
                 <h2>{b.title}</h2>
                 <span class="card-author">{author}</span>
               </a>
-              <ul class="chips" aria-label={t.audioLang}>
-                {Object.keys(book.languages).map((code) => (
-                  <li>
-                    <a class="chip" href={`${href}?lang=${code}`}>
-                      {code.toUpperCase()}
-                      <span class="visually-hidden">, {fill(t.listenIn, { title: b.title, lang: langName(lang, code) })}</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
             </article>
           </li>
         );
