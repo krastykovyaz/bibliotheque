@@ -9,6 +9,11 @@ export const music = (list as any[]).map((w) => {
   return { ...w, id: n > 1 ? `${base}-${n}` : base };
 });
 
+// the name of the link to the recording's own page: most are on Wikimedia Commons, the old 78 rpm discs on the Internet Archive
+export const fileLabel = (w: any, ru: boolean) => String(w.commons_page).startsWith('https://archive.org/')
+  ? (ru ? 'Запись в Архиве Интернета' : 'The recording on the Internet Archive')
+  : (ru ? 'Запись на Викискладе' : 'The recording on Wikimedia Commons');
+
 // the colour of the record's label, one for each composer
 const colours = ['#2f4a68', '#3d3153', '#8a5a12', '#2f5d45', '#8c3a42'];
 const composers = [...new Set(music.map((w) => w.composer_en))];

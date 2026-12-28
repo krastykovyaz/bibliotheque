@@ -1,9 +1,9 @@
 ---
 // One piece of music given in three matryoshkas. The words travel only after "#" in the link, so they never reach
-// the server; the recording plays from Wikimedia Commons.
+// the server; the recording plays from Wikimedia Commons or the Internet Archive.
 import Layout from '../layouts/Layout.astro';
 import { asset, type UiLang } from '../lib/i18n';
-import { music, colour, track } from '../lib/music';
+import { music, colour, track, fileLabel } from '../lib/music';
 import '../styles/records.css';
 import '../styles/gift.css';
 import GiftKinds from '../components/GiftKinds.astro';
@@ -14,10 +14,10 @@ interface Props { lang: UiLang }
 const { lang } = Astro.props;
 const ru = lang === 'ru';
 const s = ru
-  ? { title: 'Подарить музыкальную матрёшку', intro: 'Выберите музыку, напишите пару слов и отправьте ссылку.', shareTitle: 'Вам подарок в матрёшке', shareText: 'Откройте матрёшку: внутри поздравление и музыка.', pick: 'Композиция', to: 'Кому', msg: 'Поздравление', from: 'От кого', toValue: 'Маша', msgValue: 'С Новым годом! Пусть будет много музыки.', fromValue: 'дедушка Саша', copy: 'Скопировать ссылку на подарок', copied: 'Ссылка скопирована, отправьте её.', restart: 'Начать вручение заново', link: 'Ссылка на подарок', open: 'Открыть матрёшку', next: 'Следующая матрёшка', composer: 'Композитор', toggle: 'Пуск или пауза', save: 'Скачать на телефон', saving: 'Скачиваем…', saved: 'Готово: файл сохранён.', failed: 'Не получилось скачать. Попробуйте ещё раз чуть позже.', performer: 'Исполняет', file: 'Запись на Викискладе', see: 'Посмотреть, что увидят', own: 'Подарить свою музыкальную матрёшку', present: 'Вам подарок', hello: 'С праздником!' }
-  : { title: 'Give music in a matryoshka', intro: 'Choose a piece, write a few words and send the link.', shareTitle: 'A present in a matryoshka', shareText: 'Open the matryoshka: a greeting and music are inside.', pick: 'Piece', to: 'For', msg: 'Greeting', from: 'From', toValue: 'Masha', msgValue: 'Happy New Year! May it be full of music.', fromValue: 'Grandpa Sasha', copy: 'Copy the gift link', copied: 'Link copied, now send it.', restart: 'Start over', link: 'Gift link', open: 'Open the matryoshka', next: 'The next matryoshka', composer: 'Composer', toggle: 'Play or pause', save: 'Download to your phone', saving: 'Downloading…', saved: 'Done: the file is saved.', failed: 'The download failed. Please try again a little later.', performer: 'Performed by', file: 'The recording on Wikimedia Commons', see: 'See what they will get', own: 'Give music yourself', present: 'A present for you', hello: 'Best wishes!' };
+  ? { title: 'Подарить музыкальную матрёшку', intro: 'Выберите музыку, напишите пару слов и отправьте ссылку.', shareTitle: 'Вам подарок в матрёшке', shareText: 'Откройте матрёшку: внутри поздравление и музыка.', pick: 'Композиция', to: 'Кому', msg: 'Поздравление', from: 'От кого', toValue: 'Маша', msgValue: 'С Новым годом! Пусть будет много музыки.', fromValue: 'дедушка Саша', copy: 'Скопировать ссылку на подарок', copied: 'Ссылка скопирована, отправьте её.', restart: 'Начать вручение заново', link: 'Ссылка на подарок', open: 'Открыть матрёшку', next: 'Следующая матрёшка', composer: 'Композитор', toggle: 'Пуск или пауза', save: 'Скачать на телефон', saving: 'Скачиваем…', saved: 'Готово: файл сохранён.', failed: 'Не получилось скачать. Попробуйте ещё раз чуть позже.', performer: 'Исполняет', see: 'Посмотреть, что увидят', own: 'Подарить свою музыкальную матрёшку', present: 'Вам подарок', hello: 'С праздником!' }
+  : { title: 'Give music in a matryoshka', intro: 'Choose a piece, write a few words and send the link.', shareTitle: 'A present in a matryoshka', shareText: 'Open the matryoshka: a greeting and music are inside.', pick: 'Piece', to: 'For', msg: 'Greeting', from: 'From', toValue: 'Masha', msgValue: 'Happy New Year! May it be full of music.', fromValue: 'Grandpa Sasha', copy: 'Copy the gift link', copied: 'Link copied, now send it.', restart: 'Start over', link: 'Gift link', open: 'Open the matryoshka', next: 'The next matryoshka', composer: 'Composer', toggle: 'Play or pause', save: 'Download to your phone', saving: 'Downloading…', saved: 'Done: the file is saved.', failed: 'The download failed. Please try again a little later.', performer: 'Performed by', see: 'See what they will get', own: 'Give music yourself', present: 'A present for you', hello: 'Best wishes!' };
 // one gift, one piece of music: fields on the left, the three matryoshkas on the right
-const works = music.map((w) => ({ id: w.id, composer: ru ? w.composer_ru : w.composer_en, hook: ru ? w.hook_ru : w.hook_en, title: ru ? w.title_ru : w.title_en, c: colour(w), track: track(w, ru), performer: w.performer, license: w.license, page: w.commons_page }));
+const works = music.map((w) => ({ id: w.id, composer: ru ? w.composer_ru : w.composer_en, hook: ru ? w.hook_ru : w.hook_en, title: ru ? w.title_ru : w.title_en, c: colour(w), track: track(w, ru), performer: w.performer, license: w.license, page: w.commons_page, file: fileLabel(w, ru) }));
 const sizes = ['big', '', 'small'];
 ---
 
@@ -58,7 +58,7 @@ const sizes = ['big', '', 'small'];
     <div class="take" data-take hidden>
       <p><button type="button" class="btn" data-save>{s.save}</button></p>
       <p data-save-status role="status"></p>
-      <p class="credit">{s.performer}: <span data-u-performer></span>. <span data-u-license></span>. <a data-u-page target="_blank" rel="noopener noreferrer" title={s.file} aria-label={s.file}>🔗</a></p>
+      <p class="credit">{s.performer}: <span data-u-performer></span>. <span data-u-license></span>. <a data-u-page target="_blank" rel="noopener noreferrer">🔗</a></p>
     </div>
     <p data-received hidden><a href="?">{s.own}</a></p>
     </div>
@@ -70,7 +70,7 @@ const sizes = ['big', '', 'small'];
   import { player, type Track } from '../scripts/player';
   import { knock } from '../scripts/chime';
   const root = document.querySelector<HTMLElement>('[data-demo]')!;
-  const works: { performer: string; license: string; page: string; composer: string; hook: string; title: string; c: string; track: Track }[] = JSON.parse(root.dataset.works!);
+  const works: { performer: string; license: string; page: string; file: string; composer: string; hook: string; title: string; c: string; track: Track }[] = JSON.parse(root.dataset.works!);
   const t: Record<string, string> = JSON.parse(root.dataset.words!);
   const q = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!;
   const box = q('[data-unwrap]'), pick = q<HTMLSelectElement>('[data-pick]');
@@ -93,7 +93,10 @@ const sizes = ['big', '', 'small'];
     q('[data-u-title]').textContent = w.title;
     q('[data-u-performer]').textContent = w.performer;
     q('[data-u-license]').textContent = w.license.replace(/ \(https?:[^)]*\)/, '');
-    q<HTMLAnchorElement>('[data-u-page]').href = w.page;
+    const page = q<HTMLAnchorElement>('[data-u-page]');
+    page.href = w.page;
+    page.title = w.file;
+    page.setAttribute('aria-label', w.file);
     // Everything about the gift is after "#", which the browser never sends to the server.
     const p = new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x));
     q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
@@ -167,7 +170,7 @@ const sizes = ['big', '', 'small'];
       box.querySelectorAll<HTMLElement>('[data-scene]').forEach((s) => (s.hidden = Number(s.dataset.scene) !== i + 1));
     }
   });
-  // The recipient keeps the recording: it is fetched from Wikimedia Commons and saved as a file.
+  // The recipient keeps the recording: it is fetched from its source and saved as a file.
   q('[data-save]').addEventListener('click', async () => {
     const w = chosen(), status = q('[data-save-status]'), button = q<HTMLButtonElement>('[data-save]');
     status.textContent = t.saving;

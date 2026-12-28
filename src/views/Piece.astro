@@ -2,7 +2,7 @@
 import { portraits } from '../lib/portraits';
 // One piece of music: the record, its short story and where the story comes from, with the neighbours to walk on to.
 import Layout from '../layouts/Layout.astro';
-import { music, colour, track } from '../lib/music';
+import { music, colour, track, fileLabel } from '../lib/music';
 import { pageUrl, type UiLang } from '../lib/i18n';
 import '../styles/records.css';
 
@@ -15,8 +15,8 @@ const prev = music[(at - 1 + music.length) % music.length];
 const next = music[(at + 1) % music.length];
 const t = track(w, ru);
 const s = ru
-  ? { all: '← Вся музыка', play: 'Слушать', seek: 'Перемотка', by: 'Исполняет', from: 'Источник', file: 'Запись на Викискладе', prev: 'Предыдущая', next: 'Следующая' }
-  : { all: '← All music', play: 'Play', seek: 'Seek', by: 'Performed by', from: 'Source', file: 'The recording on Wikimedia Commons', prev: 'Previous', next: 'Next' };
+  ? { all: '← Вся музыка', play: 'Слушать', seek: 'Перемотка', by: 'Исполняет', from: 'Источник', prev: 'Предыдущая', next: 'Следующая' }
+  : { all: '← All music', play: 'Play', seek: 'Seek', by: 'Performed by', from: 'Source', prev: 'Previous', next: 'Next' };
 ---
 
 <Layout lang={lang} path={`/music/${w.id}/`} title={`${t.name} · ${t.who}`} description={(ru ? w.hook_ru : w.hook_en) || t.name} image={portraits[w.composer_en]} large>
@@ -36,7 +36,7 @@ const s = ru
     <p class="label">
       {s.from}: {w.sources.map((x: any, k: number) => <>{k > 0 && ', '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a></>)}
       <br />{w.performer && `${s.by}: ${w.performer}. `}{w.license.replace(/ \(https?:[^)]*\)/, '')}
-      {' '}<a class="file" href={w.commons_page} target="_blank" rel="noopener noreferrer" title={s.file} aria-label={s.file}>🔗</a>
+      {' '}<a class="file" href={w.commons_page} target="_blank" rel="noopener noreferrer" title={fileLabel(w, ru)} aria-label={fileLabel(w, ru)}>🔗</a>
     </p>
     <nav class="walk">
       <a class="btn btn-secondary" href={pageUrl(lang, `/music/${prev.id}/`)}>← {s.prev}</a>
