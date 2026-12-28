@@ -45,3 +45,10 @@ table('Paintings (their own pages)', pictures);
 table('Music (their own pages)', pieces);
 table('Buttons', clicks);
 table('Buttons by book', clicked, 30);
+
+// what readers searched for and did not find (src/pages/api/wish.ts), most asked first
+const wished = process.argv.includes('--local')
+  ? (() => { try { return readFileSync('.data/wishes.json', 'utf8'); } catch { return '{}'; } })()
+  : execFileSync('ssh', ['-n', '-i', process.env.SERVER_KEY || `${homedir()}/.ssh/id_ed25519_bibliotheque_server`, '-o', 'IdentitiesOnly=yes', '-o', 'BatchMode=yes', process.env.SERVER || `root@${readFileSync(`${homedir()}/.bibliotheque-server`, 'utf8').trim()}`, 'cat /opt/bibliotheque/.data/wishes.json 2>/dev/null || echo "{}"'], { encoding: 'utf8' });
+console.log('\nAsked for and not found');
+for (const w of Object.values(JSON.parse(wished)).sort((a, b) => b.count - a.count).slice(0, 30)) console.log(`${String(w.count).padStart(7)}  ${w.q}  (last ${w.last})`);

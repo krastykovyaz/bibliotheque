@@ -1140,3 +1140,50 @@ a.fav { text-decoration: none; }
 .deck .deck-marks button { width: 1.9rem; height: 1.9rem; font-size: 1.1rem; }
 .deck .deck-marks .save.kept { background: var(--accent); color: var(--card); }
 .dots-menu > .fav, .dots-menu > .fav.share, .dots-menu > .save { position: static; }
+
+/* "We are looking for it": a small hint under the search box after a search that found nothing */
+.header-search { position: relative; }
+.wish {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  width: max-content;
+  max-width: min(19rem, calc(100vw - 2rem));
+  padding: 0.6rem 2rem 0.65rem 0.8rem;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.14);
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-align: left;
+}
+/* the little pointer towards the box */
+.wish::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  right: 1.1rem;
+  width: 10px;
+  height: 10px;
+  background: var(--card);
+  border: solid var(--line);
+  border-width: 1px 0 0 1px;
+  transform: rotate(45deg);
+}
+.wish[hidden] { display: none; }
+.wish p { margin: 0; }
+.wish .wish-title { font-weight: 700; margin-bottom: 0.2rem; overflow-wrap: anywhere; }
+.wish-close {
+  position: absolute;
+  top: 0.2rem;
+  right: 0.35rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+}

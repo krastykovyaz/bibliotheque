@@ -31,6 +31,37 @@ if (form && input && grid && status && empty) {
   // Children's stories (data-kid) are hidden cards: they show only while something is typed and they match.
   const cards = [...grid.children].map((el) => ({ el: el as HTMLElement, kid: el.hasAttribute('data-kid'), text: norm(el.getAttribute('data-search') ?? '') }));
 
+  // Nothing found: once the typing stops, the request is noted and the reader is told what will happen.
+  const wish = document.querySelector<HTMLElement>('[data-wish]');
+  const asked = new Set<string>();
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const hideWish = () => {
+    if (wish) wish.hidden = true;
+  };
+  wish?.querySelector('[data-wish-close]')?.addEventListener('click', hideWish);
+  // a hint that hangs under the search box, not a window of its own
+  if (wish) form.append(wish);
+  const ask = async () => {
+    const q = input.value.replace(/\s+/g, ' ').trim();
+    if (!wish || q.length < 3 || asked.has(norm(q))) return;
+    asked.add(norm(q));
+    let quiet = false;
+    try {
+      quiet = localStorage.getItem('nostats') === '1';
+    } catch {
+      // storage is closed
+    }
+    const res = await fetch(`${document.documentElement.dataset.base ?? '/'}api/wish`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ q, quiet }) }).catch(() => null);
+    // no answer, a refused text, or the reader has typed on: say nothing
+    if (res?.status !== 200 || input.value.replace(/\s+/g, ' ').trim() !== q) return;
+    const data = (await res.json()) as { protected?: { en: string; ru: string; from: number } };
+    const p = data.protected;
+    const ru = document.documentElement.lang === 'ru';
+    wish.querySelector('[data-wish-title]')!.textContent = (wish.dataset.title ?? '').replace('{q}', () => q);
+    wish.querySelector('[data-wish-text]')!.textContent = p ? (wish.dataset.protected ?? '').replace('{author}', ru ? p.ru : p.en).replace('{year}', String(p.from)) : (wish.dataset.free ?? '');
+    wish.hidden = false;
+  };
+
   const run = () => {
     const words = norm(input.value).split(/\s+/).filter(Boolean);
     let shown = 0;
@@ -40,6 +71,9 @@ if (form && input && grid && status && empty) {
       if (match) shown++;
     }
     empty.hidden = shown > 0;
+    clearTimeout(timer);
+    hideWish();
+    if (!shown && words.length) timer = setTimeout(ask, 1500);
     grid.dispatchEvent(new Event('cardschange'));
     status.textContent = words.length ? (status.dataset.template ?? '').replace('{n}', String(shown)) : '';
     const url = new URL(location.href);
