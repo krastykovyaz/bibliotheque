@@ -2,6 +2,7 @@
 // Old posters, for children or for grown-ups. Our server keeps only data/posters.json and data/children_posters.json (the title and where the poster is);
 // the picture itself comes from Wikimedia Commons in the visitor's browser.
 import Layout from '../layouts/Layout.astro';
+import ShelfToggle from '../components/ShelfToggle.astro';
 import { childrenPosters, grownPosters } from '../lib/posters';
 import SortBar from '../components/SortBar.astro';
 import { pageUrl, type UiLang } from '../lib/i18n';
@@ -20,6 +21,7 @@ if (!kids) Object.assign(s, ru
 ---
 
 <Layout lang={lang} path={path} title={s.title} description={s.intro}>
+  <ShelfToggle lang={lang} current="posters" art={!kids} />
   <h1>{s.title}</h1>
   {!kids && <p>{s.intro}</p>}
   <SortBar lang={lang} />

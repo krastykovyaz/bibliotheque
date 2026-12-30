@@ -2,6 +2,7 @@
 // Public-domain music as record tiles, each with a short story. Our server keeps only data/music.json; the recording
 // plays from Wikimedia Commons or the Internet Archive in the visitor's browser, and nothing is loaded until Play is pressed.
 import Layout from '../layouts/Layout.astro';
+import ShelfToggle from '../components/ShelfToggle.astro';
 import { music as list, colour, track } from '../lib/music';
 import '../styles/records.css';
 import picks from '../../data/children_picks.json';
@@ -20,6 +21,7 @@ if (kids) Object.assign(s, ru ? { title: 'Музыка для детей', intro
 ---
 
 <Layout lang={lang} path={kids ? '/children/music/' : '/music/'} title={s.title} description={s.intro}>
+  {kids && <ShelfToggle lang={lang} current="music" />}
   <h1>{s.title}</h1>
   {!kids && <SeasonBlock kind="music" lang={lang} />}
   <SortBar lang={lang}><button type="button" class="btn" data-all><span data-ico="play" aria-hidden="true"></span> {s.all}</button></SortBar>

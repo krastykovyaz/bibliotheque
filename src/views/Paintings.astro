@@ -2,6 +2,7 @@
 // Paintings as tiles like the books, each with a short story. Our server keeps only data/paintings.json (the story
 // and where the picture is); the picture itself comes from Wikimedia Commons in the visitor's browser.
 import Layout from '../layouts/Layout.astro';
+import ShelfToggle from '../components/ShelfToggle.astro';
 import { paintings as list } from '../lib/paintings';
 import picks from '../../data/children_picks.json';
 import SortBar from '../components/SortBar.astro';
@@ -21,6 +22,7 @@ if (kids) Object.assign(s, ru ? { title: 'Картины для детей', int
 ---
 
 <Layout lang={lang} path={kids ? '/children/paintings/' : '/paintings/'} title={s.title} description={s.intro}>
+  <ShelfToggle lang={lang} current="paintings" art={!kids} />
   <h1>{s.title}</h1>
   {!kids && <SeasonBlock kind="painting" lang={lang} />}
   <SortBar lang={lang} />

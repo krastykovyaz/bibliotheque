@@ -1,0 +1,31 @@
+---
+// On a phone the shelves of one menu (for children, art) are a toggle at the top of each of them.
+import { pageUrl, type UiLang } from '../lib/i18n';
+
+interface Props { lang: UiLang; current: 'books' | 'paintings' | 'posters' | 'music'; art?: boolean }
+const { lang, current, art = false } = Astro.props;
+const ru = lang === 'ru';
+const children = [
+  { id: 'books', path: '/children/', label: ru ? 'Книги' : 'Books' },
+  { id: 'paintings', path: '/children/paintings/', label: ru ? 'Картины' : 'Paintings' },
+  { id: 'posters', path: '/children/posters/', label: ru ? 'Плакаты' : 'Posters' },
+  { id: 'music', path: '/children/music/', label: ru ? 'Музыка' : 'Music' },
+];
+const shelves = art ? [
+  { id: 'paintings', path: '/paintings/', label: ru ? 'Картины' : 'Paintings' },
+  { id: 'posters', path: '/posters/', label: ru ? 'Плакаты' : 'Posters' },
+] : children;
+---
+
+<nav class="shelf-toggle" style={`--n: ${shelves.length}`} aria-label={art ? (ru ? 'Искусство' : 'Art') : ru ? 'Детям' : 'For children'}>
+  {shelves.map((s) => <a href={pageUrl(lang, s.path)} aria-current={s.id === current ? 'page' : undefined}>{s.label}</a>)}
+</nav>
+
+<style>
+  .shelf-toggle { display: none; }
+  @media (max-width: 719px) {
+    .shelf-toggle { display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 2px; margin: 0 0 0.75rem; padding: 3px; background: var(--card); border: 2px solid var(--line); border-radius: 999px; }
+    .shelf-toggle a { display: flex; align-items: center; justify-content: center; min-height: 2.5rem; min-width: 0; border-radius: 999px; font-weight: 800; font-size: 0.85rem; color: inherit; text-decoration: none; }
+    .shelf-toggle a[aria-current] { background: var(--accent); color: var(--on-accent); }
+  }
+</style>

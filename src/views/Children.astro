@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import ShelfToggle from '../components/ShelfToggle.astro';
 import { ui, pageUrl, asset, langName, fill, type UiLang } from '../lib/i18n';
 import { books, inLang, authorIn, coverIn } from '../lib/books';
 import { childAuthors } from '../lib/children';
@@ -20,6 +21,7 @@ const planned = childAuthors.flatMap((a) => a.works.filter((w) => !w.book && !on
 ---
 
 <Layout lang={lang} path="/children/" title={`${t.childrenTitle} | ${t.site}`} description={t.childrenIntro.slice(0, 155).replace(/\s+\S*$/, '') + '…'}>
+  <ShelfToggle lang={lang} current="books" />
   <h1>{t.childrenTitle}</h1>
   <SeasonBlock kind="children" lang={lang} />
   <SortBar lang={lang} />
