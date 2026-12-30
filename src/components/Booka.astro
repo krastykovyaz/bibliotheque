@@ -50,6 +50,13 @@ const path = Astro.url.pathname;
 const section = /\/(gift\/)?music(\/|$)/.test(path) ? 'music' : /\/(gift\/)?painting(s)?(\/|$)/.test(path) ? 'painting' : null;
 const S = section && SECTIONS[section];
 const cfg = {
+  // the second hero, chosen in the settings: the lucky cat
+  cat: {
+    still: asset('/cat.webp'), wave: asset('/cat-wave.webp'), doll: asset('/booka.webp'),
+    name: ru ? 'Котик' : 'Lucky cat',
+    hello: ru ? ['Привет! Я котик удачи.', 'Мур! Загляните, что у нас на полке.', 'Привет, я котик. Я присматриваю за этой полкой.']
+      : ['Hello! I am the lucky cat.', 'Purr… come and see what is on the shelf.', 'Hello, I am the cat. I look after this shelf.'],
+  },
   hello: T.hello, tips: S ? S.tips : T.tips, offers: S ? S.offers : offers,
   gift: S
     ? { text: S.gift, textThis: S.giftThis, url: pageUrl(lang, `/gift/${section}/`), item: section === 'music' ? '/music/([^/]+)' : '/paintings/([^/]+)', param: 'w' }
@@ -84,6 +91,12 @@ const cfg = {
   .booka .mouth { position: absolute; display: none; left: 54.8%; width: 9.6%; top: 47.1%; height: 4.5%; background: #2a2220; border-radius: 2px; transform-origin: 50% 40%; }
   .booka-hero.talk .mouth { display: block; animation: booka-chat .42s ease-in-out infinite; }
   @keyframes booka-chat { 0%, 100% { opacity: 0; transform: scale(1, 1); } 30% { opacity: 1; transform: scale(1.2, 1.45); } 65% { opacity: 1; transform: scale(.8, 1.1); } 85% { opacity: .4; transform: scale(1, 1); } }
+  /* the lucky cat: its own shape, eyelids and mouth */
+  .booka.cat .booka-hero { aspect-ratio: 230 / 285; }
+  .booka.cat .eye { background: #f6efe4; top: 26.8%; width: 14.6%; height: 9.8%; border-bottom-width: 2px; border-radius: 3px; }
+  .booka.cat .eye.l { left: 31.8%; }
+  .booka.cat .eye.r { left: 62%; }
+  .booka.cat .mouth { left: 50%; width: 7.6%; top: 43.8%; height: 4%; background: #6b2b22; border-radius: 0 0 50% 50%; }
   .booka-close { position: absolute; top: -4px; right: 0; width: 24px; height: 24px; border: 0; border-radius: 50%; background: rgba(255, 244, 239, .92); color: var(--muted); font: 700 16px/1 var(--font-body); cursor: pointer; opacity: 0; transition: opacity .2s; box-shadow: 0 1px 4px rgba(61, 38, 32, .3); }
   .booka:hover .booka-close, .booka-close:focus-visible { opacity: 1; }
   .booka-bubble { position: absolute; right: 12px; bottom: 100%; margin-bottom: -4px; width: max-content; max-width: min(260px, 70vw); background: #fff; color: var(--text); border-radius: 16px; padding: 9px 13px; font-size: .9rem; line-height: 1.4; box-shadow: 0 6px 18px rgba(61, 38, 32, .25); opacity: 0; transform: translateY(6px) scale(.95); transform-origin: 80% 100%; transition: opacity .25s, transform .25s; }

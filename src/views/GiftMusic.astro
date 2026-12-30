@@ -51,7 +51,7 @@ const sizes = ['big', '', 'small'];
         </div>
         {i === 2 && <div class="told" data-told hidden><p class="hook" data-u-hook></p><p class="name" data-u-title></p></div>}
         <button type="button" class="btn foot" data-open>{s.open}</button>
-        <button type="button" class="btn foot" data-next hidden>{i < 2 ? s.next : s.restart}</button>
+        {i < 2 && <button type="button" class="btn foot" data-next hidden>{s.next}</button>}
       </div>
     ))}
     </div>
@@ -69,6 +69,7 @@ const sizes = ['big', '', 'small'];
 <script>
   import { player, type Track } from '../scripts/player';
   import { knock } from '../scripts/chime';
+  import { catJump, dress, wrapper, wrapParam } from '../scripts/wrapper';
   const root = document.querySelector<HTMLElement>('[data-demo]')!;
   const works: { performer: string; license: string; page: string; file: string; composer: string; hook: string; title: string; c: string; track: Track }[] = JSON.parse(root.dataset.works!);
   const t: Record<string, string> = JSON.parse(root.dataset.words!);
@@ -98,11 +99,11 @@ const sizes = ['big', '', 'small'];
     page.title = w.file;
     page.setAttribute('aria-label', w.file);
     // Everything about the gift is after "#", which the browser never sends to the server.
-    const p = new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x));
+    const p = wrapParam(new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x)));
     q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
     q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
   }
-  function again() { if (playing()) player.toggle(); q('[data-take]').hidden = true; q('[data-save-status]').textContent = ''; box.innerHTML = fresh; draw(); }
+  function again() { if (playing()) player.toggle(); q('[data-take]').hidden = true; q('[data-save-status]').textContent = ''; box.innerHTML = fresh; dress(); draw(); }
 
   const stop = player.subscribe((s) => {
     box.querySelectorAll<HTMLElement>('[data-scene]').forEach((scene, i) => scene.querySelector('.rec')?.classList.toggle('playing', s.playing && s.src === chosen().track.src));
@@ -143,9 +144,20 @@ const sizes = ['big', '', 'small'];
       rec.style.bottom = `${rest}px`;
       rec.querySelector<HTMLElement>('.disc span')!.style.fontSize = `${Math.round(full * 0.055)}px`;
       if (still) return;
-      const small = (doll.width / k * 0.72) / full;
+      const small = (doll.width / k * (scene.closest('.cat-wrap') ? 0.6 : 0.72)) / full;
       const down = rest - rim; // from the resting place to the edge of the doll
       const at = (y: number) => `translate(0, ${y}px) scale(${small})`;
+      if (scene.closest('.cat-wrap')) {
+        // the record comes up from behind the cat, which is in front of it, so nothing is cut off
+        const behind = down + (doll.height / k) * 0.5;
+        rec.animate([
+          { transform: at(behind), easing: 'ease-in-out' },
+          { transform: at(down), offset: 0.45 },
+          { transform: at(down), offset: 0.55, easing: 'ease-in-out' },
+          { transform: 'none' },
+        ], { duration: 4400, fill: 'backwards' });
+        return;
+      }
       rec.animate([
         { transform: at(down + full * small), clipPath: 'inset(0 0 100% 0)', easing: 'ease-in-out' },
         { transform: at(down), clipPath: 'inset(0 0 0 0)', offset: 0.45 },
@@ -155,7 +167,6 @@ const sizes = ['big', '', 'small'];
     }, still ? 0 : 1900);
     setTimeout(() => {
       const told = scene.querySelector<HTMLElement>('[data-told]')!; told.style.visibility = ''; told.hidden = false; q('[data-take]').hidden = false;
-      scene.querySelector<HTMLElement>('[data-next]')!.hidden = false;
     }, still ? 0 : 6400);
   }
 
@@ -166,8 +177,15 @@ const sizes = ['big', '', 'small'];
     if (el.closest('[data-doll], [data-open]')) open(scene);
     else if (el.closest('[data-rec]')) player.state().src === chosen().track.src ? player.toggle() : start();
     else if (el.closest('[data-next]')) {
-      if (i === 2) return again();
+      // with the lucky cat, the one before fades where it stood and the next jumps forward
+      const body = scene.querySelector<HTMLElement>('.doll:not(.head)')!, from = body.getBoundingClientRect();
       box.querySelectorAll<HTMLElement>('[data-scene]').forEach((s) => (s.hidden = Number(s.dataset.scene) !== i + 1));
+      if (still || !scene.closest('.cat-wrap')) return;
+      const next = box.querySelector<HTMLElement>(`[data-scene="${i + 1}"]`)!, ghost = body.cloneNode(true) as HTMLElement;
+      next.style.animation = 'none';
+      Object.assign(ghost.style, { position: 'fixed', left: `${from.left}px`, top: `${from.top}px`, width: `${from.width}px`, zIndex: '3', pointerEvents: 'none' });
+      box.append(ghost);
+      catJump(ghost, next.querySelector<HTMLElement>('[data-nest]')!);
     }
   });
   // The recipient keeps the recording: it is fetched from its source and saved as a file.
@@ -210,7 +228,7 @@ const sizes = ['big', '', 'small'];
   if (!got.get('p') && works.some((w) => w.id === want)) pick.value = want!;
   if (got.get('p')) document.querySelector('[data-kinds]')?.setAttribute('hidden', '');
   addEventListener('hashchange', () => location.reload());
-  draw();
+  wrapper(draw);
 </script>
 
 <style>

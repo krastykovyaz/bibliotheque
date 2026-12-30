@@ -2,7 +2,7 @@
 // Visitors cannot talk to her. They can only move the mouse (she turns toward it, mouse left: left, right: right)
 // and touch her (hover or tap: she jumps and says something). Everything she says is static text from the page.
 interface Offer { text: string; url: string }
-interface Cfg { hello: string[]; tips: string[]; offers: Offer[]; gift: { text: string; textThis: string; url: string; item: string; param: string } }
+interface Cfg { hello: string[]; tips: string[]; offers: Offer[]; gift: { text: string; textThis: string; url: string; item: string; param: string }; cat: { still: string; wave: string; doll: string; name: string; hello: string[] } }
 
 const root = document.querySelector<HTMLElement>('[data-booka]');
 const reopen = document.querySelector<HTMLElement>('[data-booka-reopen]');
@@ -15,6 +15,23 @@ if (root && reopen) {
   const touch = matchMedia('(hover: none)').matches;
   const pick = <X,>(a: X[]): X => a[Math.floor(Math.random() * a.length)];
 
+  // ---- which hero stands in the corner: the doll or the lucky cat (chosen in the settings)
+  const face = hero.querySelector<HTMLImageElement>('img')!;
+  const small = reopen.querySelector<HTMLImageElement>('img')!;
+  const dollName = root.getAttribute('aria-label') ?? '';
+  let cat = false;
+  const setHero = (name: string | null) => {
+    cat = name === 'cat';
+    root.classList.toggle('cat', cat);
+    face.src = small.src = cat ? cfg.cat.still : cfg.cat.doll;
+    hero.setAttribute('aria-label', cat ? cfg.cat.name : dollName);
+    root.setAttribute('aria-label', cat ? cfg.cat.name : dollName);
+    if (cat && !calm) new Image().src = cfg.cat.wave;
+  };
+  try { setHero(localStorage.getItem('booka-hero')); } catch {}
+  // the cat moves its paw only while it is touched
+  const paw = (on: boolean) => { if (cat && face.getAttribute('src') !== (on ? cfg.cat.wave : cfg.cat.still)) face.src = on ? cfg.cat.wave : cfg.cat.still; };
+
   // ---- hide / show
   const setOff = (off: boolean) => {
     root.toggleAttribute('data-off', off);
@@ -26,6 +43,7 @@ if (root && reopen) {
   setOff(off);
   closeBtn.addEventListener('click', () => { bubble.classList.remove('on'); setOff(true); });
   reopen.addEventListener('click', () => setOff(false));
+  addEventListener('booka-hero', (e) => { setHero((e as CustomEvent<string>).detail); setOff(false); });
 
   // ---- turning toward the mouse
   if (!calm && !touch) {
@@ -50,6 +68,7 @@ if (root && reopen) {
   const speak = (text: string, url?: string) => {
     if (speaking) return;
     speaking = true;
+    if (cat) text = text.replace('я бы выбрала', 'я бы выбрал');
     if (url) { const a = document.createElement('a'); a.href = url; a.textContent = text; bubble.replaceChildren(a); }
     else bubble.textContent = text;
     bubble.classList.add('on');
@@ -62,9 +81,9 @@ if (root && reopen) {
   // Every third time she says hello; otherwise a tip or an offer, different each time.
   const say = () => {
     n++;
-    if (n % 3 === 1) return speak(pick(cfg.hello));
+    if (n % 3 === 1) return speak(pick(cat ? cfg.cat.hello : cfg.hello));
     if (n % 3 === 2 && cfg.offers.length) { const o = pick(cfg.offers); return speak(o.text, o.url); }
-    speak(pick(cfg.tips.length ? cfg.tips : cfg.hello));
+    speak(pick(cfg.tips.length ? cfg.tips : cat ? cfg.cat.hello : cfg.hello));
   };
   // A click or tap on her: she offers to give a book as a present (this one, on a book's own pages).
   const offerGift = () => {
@@ -73,7 +92,13 @@ if (root && reopen) {
     speaking = false;
     speak(id ? cfg.gift.textThis : cfg.gift.text, id ? `${cfg.gift.url}?${cfg.gift.param}=${id}` : cfg.gift.url);
   };
-  const jump = () => { if (calm) return; hero.classList.add('jump'); setTimeout(() => hero.classList.remove('jump'), 1200); };
+  let rest: ReturnType<typeof setTimeout> | undefined;
+  const jump = () => {
+    if (calm) return;
+    hero.classList.add('jump'); paw(true);
+    clearTimeout(rest);
+    rest = setTimeout(() => { hero.classList.remove('jump'); paw(false); }, cat ? 1560 : 1200);
+  };
 
 
   // ---- moving her over the page: press, drag, release (a click without moving is a touch). The place is remembered.
@@ -99,7 +124,7 @@ if (root && reopen) {
     hero.setPointerCapture(e.pointerId);
     const move = (m: PointerEvent) => {
       if (!moved && Math.hypot(m.clientX - sx, m.clientY - sy) < 6) return;
-      if (!moved) { moved = true; root.classList.add('dragging'); hero.classList.remove('jump'); bubble.classList.remove('on'); speaking = false; }
+      if (!moved) { moved = true; root.classList.add('dragging'); hero.classList.remove('jump'); paw(false); bubble.classList.remove('on'); speaking = false; }
       place(m.clientX - dx, m.clientY - dy);
     };
     const up = () => {
@@ -111,8 +136,8 @@ if (root && reopen) {
   });
 
   // Touch: the pointer over her (or a tap) makes her jump; a click or tap makes her speak.
-  hero.addEventListener('mouseenter', () => { if (!calm && !touch && !root.classList.contains('dragging')) hero.classList.add('jump'); });
-  hero.addEventListener('mouseleave', () => hero.classList.remove('jump'));
+  hero.addEventListener('mouseenter', () => { if (!calm && !touch && !root.classList.contains('dragging')) { clearTimeout(rest); hero.classList.add('jump'); paw(true); } });
+  hero.addEventListener('mouseleave', () => { hero.classList.remove('jump'); paw(false); });
   hero.addEventListener('click', () => { if (moved) { moved = false; return; } jump(); offerGift(); });
 
   // On her own, now and then (not while the page is hidden).

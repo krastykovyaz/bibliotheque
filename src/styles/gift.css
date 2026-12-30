@@ -9,3 +9,42 @@
 .gift-form.gift-form select { appearance: none; min-height: 3rem; border-width: 2px; border-radius: 14px; font-weight: 700; padding-right: 2.5rem; text-overflow: ellipsis; cursor: pointer; background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.5 5l4.5 4.5L11.5 5' fill='none' stroke='%239b444c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 1rem center / 14px; }
 .gift-form .btn { box-sizing: border-box; width: 100%; justify-content: center; text-align: center; text-decoration: none; }
 .gift-form [role='status'] { margin: 0; }
+/* The lucky cat is never taken apart. The first button holds the whole figure; the second stays invisible behind it,
+   only to keep the place the pages measure from. When touched, its paw goes down and back up, and then the notes appear,
+   written as with the matryoshka, while gold coins fly up. */
+.cat-wrap.cat-wrap .nest { position: relative; z-index: 2; } /* presents start behind the cat */
+.cat-wrap.cat-wrap .nest .half.top { aspect-ratio: 230 / 285; }
+.cat-wrap.cat-wrap .nest .doll.head { animation: none !important; transform: none; }
+.cat-wrap.cat-wrap .nest .doll:not(.head) { position: absolute !important; left: 0; right: 0; bottom: 0; margin-inline: auto; opacity: 0 !important; pointer-events: none; }
+.cat-wrap.cat-wrap .nest .doll:not(.head) .half { aspect-ratio: 230 / 285; }
+.cat-wrap.cat-wrap .nest .doll:not(.head) img { margin-top: 0; }
+/* when the notes appear the cat becomes smaller to make room for them, but it never disappears */
+.cat-wrap.cat-wrap .nest .doll { width: 100%; margin-inline: auto; transition: width 0.8s ease 1.5s, opacity 3s ease !important; }
+.cat-wrap.cat-wrap .nest.open .doll { width: 90%; }
+.cat-wrap.cat-wrap .nest.big.open .doll { width: 64%; }
+.cat-wrap.cat-wrap .nest.small.open .doll { width: 100%; }
+.cat-wrap.cat-wrap.cat-wrap .nest.open .inside { margin-bottom: 0.75rem !important; transition-delay: 1.5s; }
+.cat-wrap.cat-wrap.cat-wrap .nest.open .inside > div { transition-delay: 1.7s; }
+.cat-wrap.cat-wrap .scene.grown .doll { opacity: 0 !important; }
+/* the painting's envelope is a red one too */
+.cat-wrap.cat-wrap .env-back { background: #8f1f1a; }
+.cat-wrap.cat-wrap .env-front { background: linear-gradient(to top right, #c0342a 49.5%, #d0453a 50%); color: #fff6ee; }
+.cat-wrap.cat-wrap .flap { background: #a9281f; }
+.cat-wrap .seal { background: #e3b23c !important; }
+.cat-wrap .nest.open::after {
+  content: ''; position: absolute; left: 50%; bottom: 35%; width: 16px; height: 16px; border-radius: 50%; pointer-events: none; z-index: 5;
+  background: #f0c24a; border: 2px solid #b8871d; opacity: 0;
+  box-shadow: -90px -20px 0 #f0c24a, 85px -35px 0 #f0c24a, -55px -90px 0 -2px #ffd966, 60px -100px 0 -1px #ffd966, -120px 40px 0 -3px #f0c24a, 118px 25px 0 -2px #f0c24a, 8px -130px 0 -3px #ffd966;
+  animation: coins 2.2s ease-out 1.4s; }
+@keyframes coins { 0% { opacity: 0; transform: translateY(30px) scale(0.3); } 25% { opacity: 1; } 100% { opacity: 0; transform: translateY(-60px) scale(1.25); } }
+/* as with the matryoshka, the cat before stays in front while the next one climbs out from behind it and jumps forward;
+   the pages copy its lower button for that, which here has to show the whole cat */
+.cat-wrap.cat-wrap [data-unwrap] > .doll .half { aspect-ratio: 230 / 285; }
+.cat-wrap.cat-wrap [data-unwrap] > .doll img { margin-top: 0 !important; }
+.cat-wrap .seal img { object-fit: contain; }
+@media (prefers-reduced-motion: reduce) { .cat-wrap .nest.open::after { animation: none; } }
+/* the button of a gift always lies on top of the picture that grows out of it */
+.unwrap .scene > .after { z-index: 6; }
+.gift-page[hidden] { display: none !important; } /* with the cat its frame takes the card's place */
+.gift-actions[hidden], .gift-actions [data-open][hidden] { display: none !important; }
+.gift-side .unwrap { margin: 0; max-width: none; }

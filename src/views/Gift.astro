@@ -155,6 +155,7 @@ const list = books
 
 <script>
   import { knock } from '../scripts/chime';
+  import { catJump, dress, wrapper, wrapParam } from '../scripts/wrapper';
   const root = document.querySelector<HTMLElement>('[data-gift]')!;
   const books: { id: string; title: string; author: string; cover: string; href: string; read: string; size: number }[] = JSON.parse(root.dataset.books!);
   const form = root.querySelector<HTMLFormElement>('[data-form]')!;
@@ -163,20 +164,33 @@ const list = books
   const names = ['b', 'to', 'from', 'm'];
   const received = new URLSearchParams(location.hash.slice(1));
   const isGift = books.some((b) => b.id === received.get('b'));
-  if (isGift) unwrap();
-  function unwrap() {
+  // the frames as they were written, for the preview to start again from
+  const fresh = q('[data-unwrap]').innerHTML;
+  if (isGift) unwrap(received);
+  function unwrap(data: URLSearchParams, preview = false) {
     const box = q('[data-unwrap]');
     const words = JSON.parse(box.dataset.words!);
-    const book = books.find((b) => b.id === received.get('b'))!;
-    const text = (n: string, max: number) => (received.get(n) ?? '').trim().slice(0, max);
+    const book = books.find((b) => b.id === data.get('b'));
+    const text = (n: string, max: number) => (data.get(n) ?? '').trim().slice(0, max);
     q('[data-u-msg]').textContent = text('m', 400) || words.hello;
     q('[data-u-to]').textContent = text('to', 60) ? `${text('to', 60)}!` : words.present;
     q('[data-u-from]').textContent = text('from', 60) ? `— ${text('from', 60)}` : '';
-    q('[data-u-author]').textContent = book.author;
-    q<HTMLImageElement>('[data-u-cover]').src = book.cover;
-    q<HTMLImageElement>('[data-u-cover]').alt = `${book.title}, ${book.author}`; // the title is on the cover itself
-    q<HTMLAnchorElement>('[data-u-open]').href = book.read || book.href;
-    q<HTMLAnchorElement>('[data-u-link]').href = book.read || book.href;
+    if (book) {
+      q('[data-u-author]').textContent = book.author;
+      q<HTMLImageElement>('[data-u-cover]').src = book.cover;
+      q<HTMLImageElement>('[data-u-cover]').alt = `${book.title}, ${book.author}`; // the title is on the cover itself
+      q<HTMLAnchorElement>('[data-u-open]').href = book.read || book.href;
+      q<HTMLAnchorElement>('[data-u-link]').href = book.read || book.href;
+    } else box.querySelector('[data-scene="0"] [data-next]')!.remove(); // no book yet: the first cat only
+    const cat = preview || data.get('h') === 'cat';
+    // With the lucky cat every step has the button the postcard has, not only the first.
+    if (cat) box.querySelectorAll('[data-scene] p[data-hint]').forEach((line) => {
+      const button = box.querySelector<HTMLElement>('[data-scene="0"] [data-hint]')!.cloneNode(true) as HTMLElement;
+      delete button.dataset.openDoll;
+      const scene = line.closest('[data-scene]')!;
+      button.addEventListener('click', () => scene.querySelector<HTMLButtonElement>('[data-doll]')!.click());
+      line.replaceWith(button);
+    });
     box.querySelectorAll('button[data-next]').forEach((btn) => btn.addEventListener('click', () => {
       // The next step follows from the step the button is on, so a repeated press cannot skip past the last one.
       const step = Number(btn.closest<HTMLElement>('[data-scene]')!.dataset.scene) + 1;
@@ -198,6 +212,7 @@ const list = books
       const ghost = body.cloneNode(true) as HTMLElement;
       Object.assign(ghost.style, { position: 'fixed', left: `${from.left}px`, top: `${from.top}px`, width: `${from.width}px`, zIndex: '3', pointerEvents: 'none' });
       box.append(ghost);
+      if (scene.closest('.cat-wrap')) return catJump(ghost, nest);
       // The old body stays in front while the small doll climbs out of it, then leaves it the floor.
       ghost.animate(
         [{ transform: 'none', opacity: 1 }, { transform: 'scale(1.07, 0.9)', opacity: 1, offset: 0.1 }, { transform: 'none', opacity: 1, offset: 0.25 }, { transform: 'none', opacity: 1, offset: 0.55 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0, offset: 0.75 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0 }],
@@ -216,9 +231,11 @@ const list = books
       scene.querySelector<HTMLElement>('[data-hint]')!.hidden = true;
       scene.querySelector<HTMLElement>('.after')!.hidden = false;
       if (scene.dataset.scene === '2') grow(scene);
+      if (preview && scene.dataset.scene === '2') setTimeout(() => (q('.gift-actions').hidden = false), 7600);
     }));
     // The last present, the cover, climbs out of the doll and keeps coming until it nearly fills the card.
     function grow(scene: HTMLElement) {
+      if (cat) return growCat(scene);
       const link = scene.querySelector<HTMLElement>('[data-u-link]')!;
       const inside = scene.querySelector<HTMLElement>('.inside')!;
       const holder = inside.firstElementChild as HTMLElement;
@@ -233,7 +250,8 @@ const list = books
       link.querySelector('img')!.style.borderRadius = '0';
       const x = doll.left + doll.width / 2 - (cover.left + cover.width / 2);
       const from = doll.top + doll.height / 2 - (cover.top + cover.height / 2);
-      const to = card.top + card.height / 2 - (cover.top + cover.height / 2);
+      // centred in the room above the "Open the book" button, so the button is never covered
+      const to = card.top + (card.height - 84) / 2 - (cover.top + cover.height / 2);
       const at = (dx: number, dy: number, size: number) => `translate(${dx}px, ${dy}px) scale(${size / cover.width})`;
       const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
       // The body stays in front while the cover rises from it; then the cover comes forward.
@@ -246,8 +264,41 @@ const list = books
         [{ transform: at(x, from, doll.width * 0.3) }, { transform: at(x, from - doll.height, doll.width * 0.85), offset: 0.3 }, { transform: at(0, to, side) }],
         { duration: still ? 1 : 6000, delay: still ? 0 : 1500, easing: 'ease-in-out', fill: 'both' });
     }
+    // With the lucky cat the cover comes out as the postcard's painting does: after the paw, up from behind the cat,
+    // and only then in front of it.
+    function growCat(scene: HTMLElement) {
+      const link = scene.querySelector<HTMLElement>('[data-u-link]')!;
+      const inside = scene.querySelector<HTMLElement>('.inside')!;
+      const head = scene.querySelector<HTMLElement>('.doll.head')!;
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      inside.style.transition = 'none';
+      Object.assign((inside.firstElementChild as HTMLElement).style, { transition: 'none', opacity: '1', transform: 'none', overflow: 'visible' });
+      link.querySelector('img')!.style.borderRadius = '0';
+      link.style.visibility = 'hidden';
+      Object.assign(head.style, { position: 'relative', zIndex: '3' });
+      Object.assign(inside.style, { position: 'relative', zIndex: '1' });
+      setTimeout(() => {
+        link.style.visibility = '';
+        const card = scene.getBoundingClientRect(), cover = link.getBoundingClientRect(), doll = head.getBoundingClientRect();
+        const small = doll.width * 0.62, tall = (small * cover.height) / cover.width;
+        const x = doll.left + doll.width / 2 - (cover.left + cover.width / 2);
+        const at = (dx: number, middle: number, size: number) => `translate(${dx}px, ${middle - (cover.top + cover.height / 2)}px) scale(${size / cover.width})`;
+        const above = at(x, doll.top - tall / 2, small);
+        const end = at(0, card.top + (card.height - 84) / 2, scene.offsetWidth);
+        const time = { duration: still ? 1 : 5200, fill: 'both' as const };
+        link.animate([
+          { transform: at(x, doll.top + doll.height / 2, small), easing: 'ease-in-out' },
+          { transform: above, offset: 0.52 },
+          { transform: above, offset: 0.64, easing: 'ease-in-out' },
+          { transform: end },
+        ], time);
+        inside.animate([{ zIndex: 1 }, { zIndex: 1, offset: 0.52 }, { zIndex: 4, offset: 0.64 }, { zIndex: 4 }], time);
+        setTimeout(() => scene.classList.add('grown'), still ? 0 : 3300);
+      }, still ? 0 : 2400);
+    }
     box.querySelector('[data-open-doll]')!.addEventListener('click', () => box.querySelector<HTMLButtonElement>('[data-scene="0"] [data-doll]')!.click());
     box.hidden = false;
+    if (preview) return;
     for (const sel of ['.gift-grid', '[data-heading]', '[data-intro]']) q(sel).hidden = true;
     root.querySelector('[data-kinds]')?.setAttribute('hidden', '');
     document.querySelector('[data-booka]')?.setAttribute('data-off', ''); // one matryoshka on the screen at a time
@@ -265,6 +316,22 @@ const list = books
     q('[data-bookfield]').hidden = true; // came from a book page: the book is already chosen
     q('[data-picker]').hidden = true;
     q('[data-intro]').textContent = q('[data-intro]').dataset.short!;
+  }
+  // With the lucky cat the book page starts as the painting and music pages do: the cat in its frame, ready to be tapped.
+  function preview() {
+    const box = q('[data-unwrap]'), cat = !!root.closest('.cat-wrap') || !!root.querySelector('.cat-wrap');
+    q('[data-page]').hidden = cat;
+    // as with the painting and the music, the downloads wait until the last cat is opened
+    q('.gift-actions').hidden = cat;
+    q('[data-open]').hidden = cat; // the last frame has its own "Open the book"
+    box.hidden = !cat;
+    if (!cat) return;
+    // As on the painting page, something is chosen from the start, so the whole path can be walked at once.
+    if (!field('b').value) { field('b').value = (books.find((b) => b.id === 'night-before-christmas') ?? books[0]).id; return draw(); }
+    q('.gift-side').prepend(box);
+    box.innerHTML = fresh;
+    unwrap(new URLSearchParams(names.map((n) => [n, field(n).value.trim() || field(n).placeholder || ''])), true);
+    dress();
   }
   function draw() {
     const book = books.find((b) => b.id === field('b').value); // none until the giver chooses
@@ -296,10 +363,11 @@ const list = books
     }
     if (book) q<HTMLAnchorElement>('[data-open]').href = book.href;
     else q('[data-open]').removeAttribute('href');
-    const p = new URLSearchParams(names.map((n) => [n, field(n).value.trim()]).filter(([, v]) => v));
+    const p = wrapParam(new URLSearchParams(names.map((n) => [n, field(n).value.trim()]).filter(([, v]) => v)));
     q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
     if (book) q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
     else q('[data-see]').removeAttribute('href');
+    if (!isGift) preview();
   }
   const picker = q('[data-picker]');
   const picks: Record<string, Record<string, string[]>> = JSON.parse(picker.dataset.picks!);
@@ -426,7 +494,7 @@ const list = books
     download.removeAttribute('aria-busy');
   });
   window.addEventListener('hashchange', () => location.reload());
-  draw();
+  wrapper(draw);
 </script>
 
 <style>

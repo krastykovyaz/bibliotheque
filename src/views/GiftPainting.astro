@@ -112,6 +112,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
 
 <script>
   import { knock } from '../scripts/chime';
+  import { catJump, dress, wrapper, wrapParam } from '../scripts/wrapper';
   import { softStart, softStop } from '../scripts/softmusic';
   const root = document.querySelector<HTMLElement>('[data-demo]')!;
   const cards: { id: string; title: string; artist: string; year: string; image: string; quiet: { src: string; name: string } }[] = JSON.parse(root.dataset.cards!);
@@ -142,7 +143,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
     q('.reverse').classList.toggle('long', v('msg').length > 90);
     q('[data-u-address]').textContent = [v('to') && `${t.to}: ${v('to')}`, v('from') && `${t.by}: ${v('from')}`].filter(Boolean).join('\n');
     // Everything about the gift is after "#", which the browser never sends to the server.
-    const p = new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x));
+    const p = wrapParam(new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x)));
     q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
     q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
   }
@@ -153,6 +154,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
     silent = false;
     q('[data-quiet-row]').hidden = true;
     take.hidden = true;
+    dress();
     q('[data-download-status]').textContent = '';
     draw();
     box.querySelectorAll('button[data-next]').forEach((btn) => btn.addEventListener('click', () => {
@@ -176,6 +178,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
       const ghost = body.cloneNode(true) as HTMLElement;
       Object.assign(ghost.style, { position: 'fixed', left: `${from.left}px`, top: `${from.top}px`, width: `${from.width}px`, zIndex: '3', pointerEvents: 'none' });
       box.append(ghost);
+      if (scene.closest('.cat-wrap')) return catJump(ghost, nest);
       // The old body stays in front while the small doll climbs out of it, then leaves it the floor.
       ghost.animate(
         [{ transform: 'none', opacity: 1 }, { transform: 'scale(1.07, 0.9)', opacity: 1, offset: 0.1 }, { transform: 'none', opacity: 1, offset: 0.25 }, { transform: 'none', opacity: 1, offset: 0.55 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0, offset: 0.75 }, { transform: 'translateY(20px) scale(0.94)', opacity: 0 }],
@@ -220,6 +223,16 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
         const at = (middle: number) => `translate(${dx}px, ${middle - (frame.top + frame.height / 2)}px) scale(${part})`;
         const below = { transform: at(rim + tall / 2), clipPath: 'inset(0 0 100% 0)' };
         const above = { transform: at(rim - tall / 2 - lift), clipPath: 'inset(0 0 0% 0)' };
+        if (scene.closest('.cat-wrap')) {
+          // the painting comes up from behind the cat and only then moves in front of it
+          full.animate([
+            { transform: at(rim + doll.height * 0.5 - tall / 2), zIndex: 1, easing: 'ease-in-out' },
+            { transform: at(rim - tall / 2), zIndex: 1, offset: 0.52 },
+            { transform: at(rim - tall / 2), zIndex: 5, offset: 0.64, easing: 'ease-in-out' },
+            { transform: 'none', zIndex: 5 },
+          ], { duration: 5200, fill: 'backwards' });
+          return;
+        }
         full.animate([{ ...below, easing: 'ease-in-out' }, { ...above, offset: 0.52 }, { ...above, offset: 0.64, easing: 'ease-in-out' }, { transform: 'none', clipPath: 'inset(0 0 0% 0)' }], { duration: 5200, fill: 'backwards' });
         body.animate([{ opacity: 1 }, { opacity: 0 }], { delay: 3400, duration: 1200, fill: 'forwards' });
       }, still ? 0 : 2400);
@@ -288,6 +301,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
   addEventListener('hashchange', () => location.reload());
   document.querySelector('[data-booka]')?.setAttribute('data-off', ''); // one matryoshka on the screen at a time
   bind();
+  wrapper(draw);
 </script>
 
 <style>

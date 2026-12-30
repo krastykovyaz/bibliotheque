@@ -1,0 +1,86 @@
+// Which figure a present is wrapped in: the matryoshka (Booka) or the lucky cat. The giver chooses it next to
+// "What to give"; the choice travels in the gift link after "#" as h=cat, so the recipient sees the same figure.
+const col = document.querySelector<HTMLElement>('.gift-col')!;
+const pick = col.querySelector<HTMLElement>('[data-wrap]')!;
+const { doll, cat, wave } = pick.dataset as { doll: string; cat: string; wave: string };
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// An opened cat moves its paw down and back up, once. A new address for every cat starts the animation from the
+// beginning; both buttons of one cat share it.
+let beckon: Promise<Blob> | undefined;
+const load = () => (beckon ??= fetch(wave).then((r) => r.blob()));
+new MutationObserver((changes) => {
+  for (const { target } of changes) {
+    const el = target as HTMLElement;
+    if (!isCat || calm || !el.matches('[data-nest].open')) continue;
+    if (el.dataset.beckoned) continue;
+    el.dataset.beckoned = '1';
+    load().then(async (blob) => {
+      const url = URL.createObjectURL(blob);
+      // the moving picture is made ready first, so the cat never blinks out of sight while it is swapped
+      const ready = new Image();
+      ready.src = url;
+      await ready.decode().catch(() => {});
+      el.querySelectorAll<HTMLImageElement>('.half img').forEach((img) => (img.src = url));
+    });
+  }
+}).observe(col, { subtree: true, attributes: true, attributeFilter: ['class'] });
+const got = new URLSearchParams(location.hash.slice(1));
+const stored = () => { try { return localStorage.getItem('gift-wrap') ?? localStorage.getItem('booka-hero'); } catch { return null; } };
+// a received link decides for itself; otherwise the last choice, or the helper chosen in the settings
+let isCat = got.has('b') || got.has('p') ? got.get('h') === 'cat' : stored() === 'cat';
+
+const words: [RegExp, string][] = document.documentElement.lang === 'ru'
+  ? [[/Открыть матрёшку/g, 'Нажать на котика'], [/в матрёшке/g, 'с котиком'], [/Следующая матрёшка/g, 'Следующий котик'], [/матрёшку/g, 'котика'], [/матрёшка/g, 'котик'], [/три матрёшки/g, 'три котика']]
+  : [[/Open the matryoshka/g, 'Push the lucky cat'], [/in a matryoshka/g, 'with the lucky cat'], [/matryoshka/g, 'lucky cat']];
+const original = new WeakMap<Node, string>();
+const say = (text: string) => (isCat ? words.reduce((t, [from, to]) => t.replace(from, to), text) : text);
+// only the page's own words are renamed, never what the giver has written
+const OWN = 'h1, [data-intro], [data-hint], [data-next], [data-open], [data-open-doll]';
+
+export function dress() {
+  col.classList.toggle('cat-wrap', isCat);
+  if (isCat && !calm) load();
+  col.querySelectorAll<HTMLImageElement>('.half img, .seal img').forEach((img) => (img.src = isCat ? cat : doll));
+  col.querySelectorAll<HTMLElement>('[data-doll-src]').forEach((el) => (el.dataset.dollSrc = isCat ? cat : doll));
+  col.querySelectorAll(OWN).forEach((el) => el.childNodes.forEach((node) => {
+    if (node.nodeType !== Node.TEXT_NODE) return;
+    if (!original.has(node)) original.set(node, node.textContent!);
+    node.textContent = say(original.get(node)!);
+  }));
+  col.querySelectorAll<HTMLElement>('[data-doll][aria-label]').forEach((el) => {
+    el.dataset.label ??= el.getAttribute('aria-label')!;
+    el.setAttribute('aria-label', say(el.dataset.label));
+  });
+}
+
+export const wrapParam = (p: URLSearchParams) => { if (isCat) p.set('h', 'cat'); return p; };
+
+// call once with the page's own redraw, which rebuilds the gift link
+export function wrapper(redraw: () => void) {
+  pick.querySelectorAll<HTMLInputElement>('input').forEach((input) => {
+    input.checked = input.value === (isCat ? 'cat' : 'booka');
+    input.addEventListener('change', (e) => {
+      e.stopPropagation();
+      isCat = input.value === 'cat';
+      try { localStorage.setItem('gift-wrap', input.value); } catch {}
+      dress();
+      redraw();
+    });
+  });
+  pick.addEventListener('input', (e) => e.stopPropagation());
+  dress();
+  redraw();
+}
+
+// From one lucky cat to the next: the one before is not shown at all. Only the next, smaller cat appears, far
+// back, and jumps forward to its place.
+export function catJump(old: HTMLElement | null, nest: HTMLElement) {
+  old?.remove();
+  // the cat is there from the first instant: the frame is never empty
+  nest.animate([
+    { transform: 'translateY(-90px) scale(0.55)', easing: 'ease-out' },
+    { transform: 'translateY(-125px) scale(0.8)', offset: 0.45, easing: 'ease-in' },
+    { transform: 'translateY(0) scale(1.08, 0.92)', offset: 0.82 },
+    { transform: 'none' },
+  ], { duration: 1500, fill: 'backwards' });
+}

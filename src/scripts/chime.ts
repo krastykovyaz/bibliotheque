@@ -18,8 +18,36 @@ function tap(out: Float32Array, rate: number, at: number, pitch: number, loud: n
   }
 }
 
+// A coin dropped for luck: a short bright ring of metal, two notes one after the other, with the slightly
+// out-of-tune overtones of a small disc.
+let metal: AudioBuffer | undefined;
+function ring(out: Float32Array, rate: number, at: number, pitch: number, loud: number) {
+  const modes = [[1, 1, 0.22], [2.76, 0.45, 0.12], [5.4, 0.2, 0.05]]; // times the pitch, strength, decay
+  for (let i = 0, start = Math.round(at * rate); i < rate * 0.8 && start + i < out.length; i++) {
+    const t = i / rate;
+    let v = 0;
+    for (const [k, a, d] of modes) v += a * Math.sin(2 * Math.PI * pitch * k * t) * Math.exp(-t / d);
+    out[start + i] += loud * v * Math.min(1, t / 0.001);
+  }
+}
+function coin() {
+  context ??= new AudioContext();
+  void context.resume();
+  if (!metal) {
+    metal = context.createBuffer(1, Math.round(context.sampleRate * 1), context.sampleRate);
+    const out = metal.getChannelData(0);
+    ring(out, context.sampleRate, 0.005, 1976, 0.07);
+    ring(out, context.sampleRate, 0.09, 2637, 0.08);
+  }
+  const source = context.createBufferSource();
+  source.buffer = metal;
+  source.connect(context.destination);
+  source.start();
+}
+
 export function knock() {
   try {
+    if (document.querySelector('.gift-col.cat-wrap')) return coin(); // the lucky cat is pushed, not opened
     context ??= new AudioContext();
     void context.resume();
     if (!wood) {

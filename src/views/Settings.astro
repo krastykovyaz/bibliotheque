@@ -1,7 +1,7 @@
 ---
 // Settings: the Grandlivre connection state for this browser's session. Rendered on the server.
 import Layout from '../layouts/Layout.astro';
-import { ui, pageUrl, type UiLang } from '../lib/i18n';
+import { ui, pageUrl, asset, type UiLang } from '../lib/i18n';
 import { getDeps, readSid } from '../server/context.ts';
 
 interface Props {
@@ -40,6 +40,13 @@ Astro.response.headers.set('Cache-Control', 'no-store');
         <a class="chip" href={`${pageUrl('ru', '/settings/')}?lang=ru`} hreflang="ru" lang="ru" aria-current={lang === 'ru' ? 'true' : undefined}>Русский</a>
       </li>
     </ul>
+    <div class="js-only">
+    <h2 id="ui-hero">{lang === 'ru' ? 'Герой в уголке' : 'Helper in the corner'}</h2>
+    <ul class="chips heroes" aria-labelledby="ui-hero">
+      <li><button type="button" class="chip" data-hero="booka" aria-pressed="true"><img src={asset('/booka.webp')} width="283" height="340" alt="" />{lang === 'ru' ? 'Бука' : 'Booka'}</button></li>
+      <li><button type="button" class="chip" data-hero="cat" aria-pressed="false"><img src={asset('/cat.webp')} width="230" height="285" alt="" />{lang === 'ru' ? 'Котик' : 'Lucky cat'}</button></li>
+    </ul>
+    </div>
     <h2>{lang === 'ru' ? 'Книгучет' : 'Grandlivre'}</h2>
     {message && <p class="note settings-note" role="status">{message}</p>}
     <p class="settings-status">
@@ -78,6 +85,21 @@ Astro.response.headers.set('Cache-Control', 'no-store');
   </div>
 </Layout>
 
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-hero]');
+  const mark = (name: string) => buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.hero === name)));
+  try { mark(localStorage.getItem('booka-hero') === 'cat' ? 'cat' : 'booka'); } catch {}
+  buttons.forEach((b) => b.addEventListener('click', () => {
+    const name = b.dataset.hero!;
+    try { localStorage.setItem('booka-hero', name); } catch {}
+    mark(name);
+    dispatchEvent(new CustomEvent('booka-hero', { detail: name }));
+  }));
+</script>
+
 <style>
   .settings-api { overflow-wrap: anywhere; }
+  .heroes button { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 110px; cursor: pointer; font: inherit; border-radius: 16px; }
+  .heroes img { width: auto; height: 84px; }
+  .heroes button[aria-pressed='true'] { outline: 3px solid var(--accent); outline-offset: -1px; }
 </style>
