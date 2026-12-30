@@ -21,7 +21,7 @@ export interface Hero {
 }
 const moving = (id: string) => ({ still: asset(`/${id}.webp`), wave: asset(`/${id}-move.webp`), beckon: asset(`/${id}-move.webp`), ms: 1400, back: true });
 
-export const HEROES: Hero[] = [
+const ALL: Hero[] = [
   {
     id: 'cat', still: asset('/cat.webp'), wave: asset('/cat-wave.webp'), beckon: asset('/cat-beckon.webp'), ms: 1350, back: false,
     name: { en: 'Lucky cat', ru: 'Котик' }, kind: { en: 'Lucky cat', ru: 'Котик удачи' },
@@ -95,3 +95,7 @@ export const HEROES: Hero[] = [
     mouth: { l: 55.0, t: 57.6, w: 6.0, h: 3.0, c: '#7a3a3a' },
   },
 ];
+
+// The others are drawn and ready, but hidden: beside the matryoshka only the lucky cat is offered.
+const SHOWN = ['cat'];
+export const HEROES = ALL.filter((h) => SHOWN.includes(h.id));

@@ -34,7 +34,7 @@ const tabs = [
   { path: '/gift/', label: lang === 'ru' ? 'Подарить' : 'Gift', icon: 'M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7C9 7 7 6 7 4.5S9 3 10 4s2 3 2 3zm0 0c3 0 5-1 5-2.500S15 3 14 4s-2 3-2 3z' },
 ];
 
-// "For children" opens a list of its sections instead of going straight to one page.
+// In the header "For children" opens a list of its sections; on a phone the pages have a toggle instead.
 const kids = [
   { path: '/children/', label: lang === 'ru' ? 'Книги' : 'Books' },
   { path: '/children/paintings/', label: lang === 'ru' ? 'Картины' : 'Paintings' },
@@ -47,7 +47,6 @@ const art = [
   { path: '/paintings/', label: lang === 'ru' ? 'Картины' : 'Paintings' },
   { path: '/posters/', label: lang === 'ru' ? 'Плакаты' : 'Posters' },
 ];
-const menus: Record<string, typeof art> = { '/children/': kids, '/paintings/': art };
 
 // Decorative shelf of book spines under the header.
 const spineColors = ['#7a2e22', '#2f4a3a', '#b9824a', '#28405c', '#5a3b26', '#a63d4a'];
@@ -134,13 +133,8 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
       <slot />
     </main>
     <nav class="tabbar" aria-label={lang === 'ru' ? 'Разделы' : 'Sections'}>
-      {tabs.map((tab) => menus[tab.path] ? (
-        <details class="drop up" data-current={menus[tab.path].some((k) => path.startsWith(k.path === '/children/' ? '/children/' : k.path)) ? '' : undefined}>
-          <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d={tab.icon} /></svg><span>{tab.label}</span></summary>
-          <ul>{menus[tab.path].map((k) => <li><a href={pageUrl(lang, k.path)} aria-current={path === k.path ? 'page' : undefined}>{k.label}</a></li>)}</ul>
-        </details>
-      ) : (
-        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path.startsWith('/book/') : path.startsWith(tab.path)) ? 'page' : undefined}>
+      {tabs.map((tab) => (
+        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path.startsWith('/book/') : path.startsWith(tab.path) || (tab.path === '/paintings/' && path.startsWith('/posters/'))) ? 'page' : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={tab.icon} /></svg>
           <span>{tab.label}</span>
         </a>

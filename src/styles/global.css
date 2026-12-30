@@ -1090,9 +1090,6 @@ body.in-shell { overflow: hidden; }
   body { padding-bottom: calc(4rem + env(safe-area-inset-bottom)); }
   /* the same sections are not listed twice */
   .site-header .nav > :nth-child(-n+5) { display: none; }
-  .tabbar summary { display: flex; flex-direction: column; align-items: center; gap: 0.1rem; min-height: 3rem; justify-content: center; font-size: 0.72rem; color: var(--text); border-radius: 12px; }
-  .tabbar details[data-current] > summary, .tabbar details[open] > summary { font-weight: 800; background: var(--line); }
-  .tabbar .drop.up ul { top: auto; bottom: calc(100% + 0.5rem); left: 50%; transform: translateX(-50%); }
   html.js body .booka { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 719px) {
