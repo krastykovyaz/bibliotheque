@@ -4,24 +4,27 @@
 import Layout from '../layouts/Layout.astro';
 import { music as list, colour, track } from '../lib/music';
 import '../styles/records.css';
+import picks from '../../data/children_picks.json';
 import SortBar from '../components/SortBar.astro';
 import SeasonBlock from '../components/SeasonBlock.astro';
 import { pageUrl, type UiLang } from '../lib/i18n';
 
-interface Props { lang: UiLang }
-const { lang } = Astro.props;
+interface Props { lang: UiLang; kids?: boolean }
+const { lang, kids = false } = Astro.props;
 const ru = lang === 'ru';
 const s = ru
   ? { title: 'Музыка', intro: 'Знакомая музыка и короткая история каждой вещи. Нажмите на кнопку, чтобы услышать.', play: 'Слушать', all: 'Слушать всё подряд', shuffle: 'Вперемешку', prev: 'Предыдущая', next: 'Следующая', toggle: 'Пуск или пауза', seek: 'Перемотка' }
   : { title: 'Music', intro: 'Well-known music, each piece with its short story. Press the button to listen.', play: 'Play', all: 'Play all', shuffle: 'Shuffle', prev: 'Previous', next: 'Next', toggle: 'Play or pause', seek: 'Seek' };
+const shown = kids ? list.filter((x: any) => (picks.music as string[]).includes(x.title_en)) : list;
+if (kids) Object.assign(s, ru ? { title: 'Музыка для детей', intro: 'Щелкунчик, шмель, маленькие пьесы и песни. Нажмите на кнопку, чтобы услышать.' } : { title: 'Music for children', intro: 'The Nutcracker, the bumblebee, little pieces and songs. Press the button to listen.' });
 ---
 
-<Layout lang={lang} path="/music/" title={s.title} description={s.intro}>
+<Layout lang={lang} path={kids ? '/children/music/' : '/music/'} title={s.title} description={s.intro}>
   <h1>{s.title}</h1>
-  <SeasonBlock kind="music" lang={lang} />
+  {!kids && <SeasonBlock kind="music" lang={lang} />}
   <SortBar lang={lang}><button type="button" class="btn" data-all><span data-ico="play" aria-hidden="true"></span> {s.all}</button></SortBar>
   <ul class="grid" data-sort-grid data-show="all">
-    {list.map((w: any) => (
+    {shown.map((w: any) => (
       <li data-title={ru ? w.title_ru : w.title_en} data-author={ru ? w.composer_ru : w.composer_en} data-year={w.year || undefined}>
         <article class="record" style={`--c:${colour(w)}`}>
           <span class="disc" aria-hidden="true"><span>{ru ? w.composer_ru : w.composer_en}</span></span>

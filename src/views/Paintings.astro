@@ -3,26 +3,29 @@
 // and where the picture is); the picture itself comes from Wikimedia Commons in the visitor's browser.
 import Layout from '../layouts/Layout.astro';
 import { paintings as list } from '../lib/paintings';
+import picks from '../../data/children_picks.json';
 import SortBar from '../components/SortBar.astro';
 import SeasonBlock from '../components/SeasonBlock.astro';
 import { pageUrl, type UiLang } from '../lib/i18n';
 
-interface Props { lang: UiLang }
-const { lang } = Astro.props;
+interface Props { lang: UiLang; kids?: boolean }
+const { lang, kids = false } = Astro.props;
 const ru = lang === 'ru';
 // the first year in the text, for sorting ("1880-1881" counts as 1880)
 const yearOf = (year: unknown) => Number(/[0-9]{4}/.exec(String(year))?.[0]) || undefined;
 const s = ru
   ? { title: 'Картины', intro: 'Знакомые картины и короткая история каждой. Нажмите на картину.' }
   : { title: 'Paintings', intro: 'Well-known Russian paintings, each with its short story. Tap a painting.' };
+const shown = kids ? list.filter((x: any) => (picks.paintings as string[]).includes(x.title_en)) : list;
+if (kids) Object.assign(s, ru ? { title: 'Картины для детей', intro: 'Светлые картины: сказки, природа, игры и школа. Нажмите на картину.' } : { title: 'Paintings for children', intro: 'Bright, friendly pictures: fairy tales, nature, games and school. Tap a painting.' });
 ---
 
-<Layout lang={lang} path="/paintings/" title={s.title} description={s.intro}>
+<Layout lang={lang} path={kids ? '/children/paintings/' : '/paintings/'} title={s.title} description={s.intro}>
   <h1>{s.title}</h1>
-  <SeasonBlock kind="painting" lang={lang} />
+  {!kids && <SeasonBlock kind="painting" lang={lang} />}
   <SortBar lang={lang} />
   <ul class="grid" data-sort-grid data-show="all">
-    {list.map((p, i) => (
+    {shown.map((p, i) => (
       <li data-title={ru ? p.title_ru : p.title_en} data-author={ru ? p.artist_ru : p.artist_en} data-year={yearOf(p.year)}>
         <a class="tile" href={pageUrl(lang, `/paintings/${p.id}/`)}>
           <img src={p.image} alt="" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />

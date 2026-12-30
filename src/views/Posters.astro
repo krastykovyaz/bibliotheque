@@ -1,0 +1,44 @@
+---
+// Old posters, for children or for grown-ups. Our server keeps only data/posters.json and data/children_posters.json (the title and where the poster is);
+// the picture itself comes from Wikimedia Commons in the visitor's browser.
+import Layout from '../layouts/Layout.astro';
+import childrens from '../../data/children_posters.json';
+import grown from '../../data/posters.json';
+import SortBar from '../components/SortBar.astro';
+import type { UiLang } from '../lib/i18n';
+
+interface Props { lang: UiLang; kids?: boolean }
+const { lang, kids = false } = Astro.props;
+const posters = kids ? childrens : grown;
+const path = kids ? '/children/posters/' : '/posters/';
+const ru = lang === 'ru';
+const s = ru
+  ? { title: 'Плакаты для детей', intro: 'Старые плакаты о книгах, чтении, школе, цирке и зоопарке. Нажмите, чтобы открыть на Викискладе.', tab: '(откроется в новой вкладке)' }
+  : { title: 'Posters for children', intro: 'Old posters about books, reading, school, the circus and the zoo. Tap to open on Wikimedia Commons.', tab: '(opens in a new tab)' };
+if (!kids) Object.assign(s, ru
+  ? { title: 'Плакаты', intro: 'Афиши и плакаты начала века: кино, театр, выставки и стройки. Нажмите, чтобы открыть на Викискладе.' }
+  : { title: 'Posters', intro: 'Posters from the start of the century: films, theatre, exhibitions and building the new country. Tap to open on Wikimedia Commons.' });
+---
+
+<Layout lang={lang} path={path} title={s.title} description={s.intro}>
+  <h1>{s.title}</h1>
+  <p>{s.intro}</p>
+  <SortBar lang={lang} />
+  <ul class="grid" data-sort-grid data-show="all">
+    {posters.map((p, i) => (
+      <li data-title={ru ? p.title_ru : p.title_en} data-author="" data-year={p.year}>
+        <a class="poster" href={p.commons_page} target="_blank" rel="noopener noreferrer">
+          <img src={p.image} alt="" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" referrerpolicy="no-referrer" />
+          <span>{ru ? p.title_ru : p.title_en}, {p.year}<span class="visually-hidden"> {s.tab}</span></span>
+        </a>
+        {'story_en' in p && <p class="story">{ru ? (p as any).story_ru : (p as any).story_en}</p>}
+      </li>
+    ))}
+  </ul>
+</Layout>
+
+<style>
+  .story { margin: 0.35rem 0 0; font-size: 0.9rem; line-height: 1.45; }
+  .poster { display: flex; flex-direction: column; gap: 0.4rem; color: inherit; text-decoration: none; font-weight: 700; font-size: 0.9rem; }
+  .poster img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--card); border: 2px solid var(--line); border-radius: 14px; }
+</style>

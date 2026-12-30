@@ -118,6 +118,7 @@ const list = books
             </div>
           </div>
         </div>
+        <figure class="gift-chosen" data-chosen-book hidden><img alt="" decoding="async" /><figcaption></figcaption></figure>
         <label>{s.to}<input name="to" maxlength="60" placeholder={s.toPh} /></label>
         <label>{s.from}<input name="from" maxlength="60" placeholder={s.fromPh} /></label>
         <label>{s.msg}<textarea name="m" rows="4" maxlength="400" placeholder={s.msgPh}></textarea></label>
@@ -182,7 +183,9 @@ const list = books
       q<HTMLAnchorElement>('[data-u-open]').href = book.read || book.href;
       q<HTMLAnchorElement>('[data-u-link]').href = book.read || book.href;
     } else box.querySelector('[data-scene="0"] [data-next]')!.remove(); // no book yet: the first cat only
-    const cat = preview || data.get('h') === 'cat';
+    const h = data.get('h') ?? '';
+    // any figure that is one whole picture (the lucky cat, the Nutcracker…) is opened as the cat is
+    const cat = preview || (h !== 'booka' && [...root.querySelectorAll<HTMLInputElement>('[data-wrap] input')].some((i) => i.value === h));
     // With the lucky cat every step has the button the postcard has, not only the first.
     if (cat) box.querySelectorAll('[data-scene] p[data-hint]').forEach((line) => {
       const button = box.querySelector<HTMLElement>('[data-scene="0"] [data-hint]')!.cloneNode(true) as HTMLElement;
@@ -355,6 +358,13 @@ const list = books
       q<HTMLImageElement>('[data-cover]').src = book.cover;
       q('[data-title]').textContent = book.title;
       q('[data-author]').textContent = book.author;
+    }
+    const shown = q('[data-chosen-book]');
+    shown.hidden = !book;
+    if (book) {
+      shown.querySelector('img')!.src = book.cover;
+      shown.querySelector('img')!.alt = `${book.title}, ${book.author}`;
+      shown.querySelector('figcaption')!.textContent = `${book.title} · ${book.author}`;
     }
     for (const [sel, n] of [['[data-to]', 'to'], ['[data-msg]', 'm'], ['[data-from]', 'from']]) {
       const v = field(n).value.trim() || field(n).placeholder;

@@ -30,6 +30,11 @@ const sizes = ['big', '', 'small'];
     <form class="fields gift-form" onsubmit="return false">
       <GiftPicker lang={lang} picks={musicPicks} />
       <label>{s.pick}<select data-pick>{works.map((c, i) => <option value={c.id}>{c.title} · {c.composer}</option>)}</select></label>
+      <div class="gift-chosen record-preview" data-chosen>
+        <span class="chosen-disc" aria-hidden="true"></span>
+        <div><p data-chosen-name></p><p data-chosen-hook></p></div>
+        <button type="button" class="btn btn-secondary" data-listen data-ico="play" aria-label={ru ? 'Послушать' : 'Listen'}></button>
+      </div>
       <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
       <label>{s.from}<input data-in="from" value={s.fromValue} maxlength="60" /></label>
       <label>{s.msg}<textarea data-in="msg" rows="4" maxlength="200">{s.msgValue}</textarea></label>
@@ -86,6 +91,9 @@ const sizes = ['big', '', 'small'];
   function draw() {
     const w = chosen();
     box.style.setProperty('--c', w.c);
+    q('[data-chosen]').style.setProperty('--c', w.c);
+    q('[data-chosen-name]').textContent = `${w.title} · ${w.composer}`;
+    q('[data-chosen-hook]').textContent = w.hook;
     q('[data-u-to]').textContent = v('to') ? `${v('to')}!` : t.present;
     q('[data-u-msg]').textContent = v('msg') || t.hello;
     q('[data-u-from]').textContent = v('from') ? `— ${v('from')}` : '';
@@ -105,7 +113,10 @@ const sizes = ['big', '', 'small'];
   }
   function again() { if (playing()) player.toggle(); q('[data-take]').hidden = true; q('[data-save-status]').textContent = ''; box.innerHTML = fresh; dress(); draw(); }
 
+  // the giver can hear the piece before sending it
+  q('[data-listen]').addEventListener('click', () => (playing() ? player.toggle() : start()));
   const stop = player.subscribe((s) => {
+    q('[data-listen]').dataset.ico = s.playing && s.src === chosen().track.src ? 'pause' : 'play';
     box.querySelectorAll<HTMLElement>('[data-scene]').forEach((scene, i) => scene.querySelector('.rec')?.classList.toggle('playing', s.playing && s.src === chosen().track.src));
   });
   addEventListener('pagehide', stop);

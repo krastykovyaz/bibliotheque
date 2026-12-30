@@ -7,7 +7,7 @@ import { paintings } from '../lib/paintings';
 
 export const GET: APIRoute = ({ site }) => {
   const paths = [
-    '/', '/children/', '/paintings/', '/music/', '/gift/', '/about/',
+    '/', '/children/', '/children/paintings/', '/children/posters/', '/children/music/', '/paintings/', '/posters/', '/music/', '/gift/', '/about/',
     ...books.map((b) => `/book/${b.id}/`),
     ...paintings.map((p) => `/paintings/${p.id}/`),
     ...music.map((w) => `/music/${w.id}/`),

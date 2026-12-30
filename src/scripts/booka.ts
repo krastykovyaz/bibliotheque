@@ -2,7 +2,9 @@
 // Visitors cannot talk to her. They can only move the mouse (she turns toward it, mouse left: left, right: right)
 // and touch her (hover or tap: she jumps and says something). Everything she says is static text from the page.
 interface Offer { text: string; url: string }
-interface Cfg { hello: string[]; tips: string[]; offers: Offer[]; gift: { text: string; textThis: string; url: string; item: string; param: string }; cat: { still: string; wave: string; doll: string; name: string; hello: string[] } }
+interface Cfg { hello: string[]; tips: string[]; offers: Offer[]; gift: { text: string; textThis: string; url: string; item: string; param: string }; doll: string; heroes: Record<string, Other> }
+interface Box { l: number; t: number; w: number; h: number; c: string }
+interface Other { still: string; wave: string; name: string; hello: string[]; male: boolean; eyes: Box[]; mouth: Box }
 
 const root = document.querySelector<HTMLElement>('[data-booka]');
 const reopen = document.querySelector<HTMLElement>('[data-booka-reopen]');
@@ -19,18 +21,25 @@ if (root && reopen) {
   const face = hero.querySelector<HTMLImageElement>('img')!;
   const small = reopen.querySelector<HTMLImageElement>('img')!;
   const dollName = root.getAttribute('aria-label') ?? '';
-  let cat = false;
+  let cat: Other | undefined;
+  const box = (el: HTMLElement, b: Box | undefined) => {
+    for (const [k, v] of [['left', b?.l], ['top', b?.t], ['width', b?.w], ['height', b?.h]] as const) el.style.setProperty(k, v === undefined ? '' : `${v}%`);
+    el.style.background = b?.c ?? '';
+  };
   const setHero = (name: string | null) => {
-    cat = name === 'cat';
-    root.classList.toggle('cat', cat);
-    face.src = small.src = cat ? cfg.cat.still : cfg.cat.doll;
-    hero.setAttribute('aria-label', cat ? cfg.cat.name : dollName);
-    root.setAttribute('aria-label', cat ? cfg.cat.name : dollName);
-    if (cat && !calm) new Image().src = cfg.cat.wave;
+    cat = cfg.heroes[name ?? ''];
+    root.classList.toggle('cat', !!cat);
+    face.src = small.src = cat ? cat.still : cfg.doll;
+    hero.setAttribute('aria-label', cat ? cat.name : dollName);
+    root.setAttribute('aria-label', cat ? cat.name : dollName);
+    box(hero.querySelector<HTMLElement>('.eye.l')!, cat?.eyes[0]);
+    box(hero.querySelector<HTMLElement>('.eye.r')!, cat?.eyes[1]);
+    box(hero.querySelector<HTMLElement>('.mouth')!, cat?.mouth);
+    if (cat && !calm) new Image().src = cat.wave;
   };
   try { setHero(localStorage.getItem('booka-hero')); } catch {}
   // the cat moves its paw only while it is touched
-  const paw = (on: boolean) => { if (cat && face.getAttribute('src') !== (on ? cfg.cat.wave : cfg.cat.still)) face.src = on ? cfg.cat.wave : cfg.cat.still; };
+  const paw = (on: boolean) => { if (cat && face.getAttribute('src') !== (on ? cat.wave : cat.still)) face.src = on ? cat.wave : cat.still; };
 
   // ---- hide / show
   const setOff = (off: boolean) => {
@@ -68,7 +77,7 @@ if (root && reopen) {
   const speak = (text: string, url?: string) => {
     if (speaking) return;
     speaking = true;
-    if (cat) text = text.replace('я бы выбрала', 'я бы выбрал');
+    if (cat?.male) text = text.replace('я бы выбрала', 'я бы выбрал');
     if (url) { const a = document.createElement('a'); a.href = url; a.textContent = text; bubble.replaceChildren(a); }
     else bubble.textContent = text;
     bubble.classList.add('on');
@@ -81,9 +90,9 @@ if (root && reopen) {
   // Every third time she says hello; otherwise a tip or an offer, different each time.
   const say = () => {
     n++;
-    if (n % 3 === 1) return speak(pick(cat ? cfg.cat.hello : cfg.hello));
+    if (n % 3 === 1) return speak(pick(cat ? cat.hello : cfg.hello));
     if (n % 3 === 2 && cfg.offers.length) { const o = pick(cfg.offers); return speak(o.text, o.url); }
-    speak(pick(cfg.tips.length ? cfg.tips : cat ? cfg.cat.hello : cfg.hello));
+    speak(pick(cfg.tips.length ? cfg.tips : cat ? cat.hello : cfg.hello));
   };
   // A click or tap on her: she offers to give a book as a present (this one, on a book's own pages).
   const offerGift = () => {

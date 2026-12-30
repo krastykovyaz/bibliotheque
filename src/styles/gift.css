@@ -27,11 +27,11 @@
 .cat-wrap.cat-wrap.cat-wrap .nest.open .inside > div { transition-delay: 1.7s; }
 .cat-wrap.cat-wrap .scene.grown .doll { opacity: 0 !important; }
 /* the painting's envelope is a red one too */
-.cat-wrap.cat-wrap .env-back { background: #8f1f1a; }
-.cat-wrap.cat-wrap .env-front { background: linear-gradient(to top right, #c0342a 49.5%, #d0453a 50%); color: #fff6ee; }
-.cat-wrap.cat-wrap .flap { background: #a9281f; }
-.cat-wrap .seal { background: #e3b23c !important; }
-.cat-wrap .nest.open::after {
+.w-cat.w-cat .env-back { background: #8f1f1a; }
+.w-cat.w-cat .env-front { background: linear-gradient(to top right, #c0342a 49.5%, #d0453a 50%); color: #fff6ee; }
+.w-cat.w-cat .flap { background: #a9281f; }
+.w-cat .seal { background: #e3b23c !important; }
+.w-cat .nest.open::after, .w-pinata .nest.open::after {
   content: ''; position: absolute; left: 50%; bottom: 35%; width: 16px; height: 16px; border-radius: 50%; pointer-events: none; z-index: 5;
   background: #f0c24a; border: 2px solid #b8871d; opacity: 0;
   box-shadow: -90px -20px 0 #f0c24a, 85px -35px 0 #f0c24a, -55px -90px 0 -2px #ffd966, 60px -100px 0 -1px #ffd966, -120px 40px 0 -3px #f0c24a, 118px 25px 0 -2px #f0c24a, 8px -130px 0 -3px #ffd966;
@@ -48,3 +48,16 @@
 .gift-page[hidden] { display: none !important; } /* with the cat its frame takes the card's place */
 .gift-actions[hidden], .gift-actions [data-open][hidden] { display: none !important; }
 .gift-side .unwrap { margin: 0; max-width: none; }
+/* the pinata throws paper, not coins */
+.w-pinata .nest.open::after { background: #e94f7a; border-color: #e94f7a; border-radius: 2px;
+  box-shadow: -90px -20px 0 #f2c230, 85px -35px 0 #2fa8a0, -55px -90px 0 -2px #7a5bc0, 60px -100px 0 -1px #e86a2c, -120px 40px 0 -3px #3d9a4a, 118px 25px 0 -2px #3a7bd5, 8px -130px 0 -3px #f2c230; }
+.kinds .wrapper label { padding-inline: 0.7rem; }
+
+/* what has been chosen, right under the list it was chosen from */
+.gift-chosen { margin: 0; display: grid; gap: 0.4rem; justify-items: center; text-align: center; font-weight: 700; font-size: 0.9rem; }
+.gift-chosen[hidden] { display: none; }
+.gift-chosen img { max-width: 100%; max-height: 18rem; width: auto; height: auto; border-radius: 12px; box-shadow: 0 6px 16px rgb(0 0 0 / 0.18); }
+.record-preview { grid-template-columns: auto 1fr auto; align-items: center; justify-items: start; text-align: left; gap: 0.75rem; padding: 0.7rem 0.9rem; background: var(--card); border: 2px solid var(--line); border-radius: 14px; }
+.record-preview p { margin: 0; }
+.record-preview [data-chosen-hook] { font-weight: 400; color: var(--muted); }
+.chosen-disc { width: 3.5rem; height: 3.5rem; border-radius: 50%; background: radial-gradient(circle, var(--c) 0 36%, #241c18 37% 100%); }

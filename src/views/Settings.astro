@@ -2,6 +2,7 @@
 // Settings: the Grandlivre connection state for this browser's session. Rendered on the server.
 import Layout from '../layouts/Layout.astro';
 import { ui, pageUrl, asset, type UiLang } from '../lib/i18n';
+import { HEROES } from '../lib/heroes';
 import { getDeps, readSid } from '../server/context.ts';
 
 interface Props {
@@ -44,7 +45,7 @@ Astro.response.headers.set('Cache-Control', 'no-store');
     <h2 id="ui-hero">{lang === 'ru' ? 'Герой в уголке' : 'Helper in the corner'}</h2>
     <ul class="chips heroes" aria-labelledby="ui-hero">
       <li><button type="button" class="chip" data-hero="booka" aria-pressed="true"><img src={asset('/booka.webp')} width="283" height="340" alt="" />{lang === 'ru' ? 'Бука' : 'Booka'}</button></li>
-      <li><button type="button" class="chip" data-hero="cat" aria-pressed="false"><img src={asset('/cat.webp')} width="230" height="285" alt="" />{lang === 'ru' ? 'Котик' : 'Lucky cat'}</button></li>
+      {HEROES.map((h) => <li><button type="button" class="chip" data-hero={h.id} aria-pressed="false"><img src={h.still} width="230" height="285" alt="" />{h.name[lang]}</button></li>)}
     </ul>
     </div>
     <h2>{lang === 'ru' ? 'Книгучет' : 'Grandlivre'}</h2>
@@ -88,7 +89,7 @@ Astro.response.headers.set('Cache-Control', 'no-store');
 <script>
   const buttons = document.querySelectorAll<HTMLButtonElement>('[data-hero]');
   const mark = (name: string) => buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.hero === name)));
-  try { mark(localStorage.getItem('booka-hero') === 'cat' ? 'cat' : 'booka'); } catch {}
+  try { const saved = localStorage.getItem('booka-hero'); mark([...buttons].some((b) => b.dataset.hero === saved) ? saved! : 'booka'); } catch {}
   buttons.forEach((b) => b.addEventListener('click', () => {
     const name = b.dataset.hero!;
     try { localStorage.setItem('booka-hero', name); } catch {}

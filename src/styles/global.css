@@ -105,6 +105,15 @@ p {
   padding: 0.5rem 0.4rem;
   white-space: nowrap;
 }
+/* "For children" and "Art": a title that drops a short list of sections */
+.drop { position: relative; }
+.drop summary { list-style: none; cursor: pointer; user-select: none; }
+.drop summary::-webkit-details-marker { display: none; }
+.drop ul { position: absolute; z-index: 60; top: 100%; left: 0; min-width: 11rem; margin: 0; padding: 0.35rem; list-style: none; background: var(--card); border: 2px solid var(--line); border-radius: 14px; box-shadow: 0 10px 24px rgb(0 0 0 / 0.18); }
+.drop ul a { display: block; padding: 0.6rem 0.75rem; border-radius: 9px; font-weight: 600; color: var(--text); text-decoration: none; white-space: nowrap; }
+.drop ul a:hover, .drop ul a:focus-visible, .drop ul a[aria-current="page"] { background: var(--line); }
+.nav > .drop > summary { display: block; padding: 0.5rem 0.4rem; font-weight: 600; font-size: 0.95rem; white-space: nowrap; }
+.nav > .drop > summary::after { content: ' ▾'; font-size: 0.75em; }
 .shelf {
   display: flex;
   align-items: flex-end;
@@ -1080,7 +1089,10 @@ body.in-shell { overflow: hidden; }
   .tabbar a[aria-current="page"] { font-weight: 800; background: var(--line); }
   body { padding-bottom: calc(4rem + env(safe-area-inset-bottom)); }
   /* the same sections are not listed twice */
-  .site-header .nav a:nth-child(-n+5) { display: none; }
+  .site-header .nav > :nth-child(-n+5) { display: none; }
+  .tabbar summary { display: flex; flex-direction: column; align-items: center; gap: 0.1rem; min-height: 3rem; justify-content: center; font-size: 0.72rem; color: var(--text); border-radius: 12px; }
+  .tabbar details[data-current] > summary, .tabbar details[open] > summary { font-weight: 800; background: var(--line); }
+  .tabbar .drop.up ul { top: auto; bottom: calc(100% + 0.5rem); left: 50%; transform: translateX(-50%); }
   html.js body .booka { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 719px) {

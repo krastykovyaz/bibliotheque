@@ -34,6 +34,7 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
     <form class="fields gift-form" onsubmit="return false">
       <GiftPicker lang={lang} picks={paintingPicks} />
       <label>{s.pick}<select data-pick>{cards.map((c, i) => <option value={c.id}>{c.title} · {c.artist}</option>)}</select></label>
+      <figure class="gift-chosen"><img data-chosen alt="" decoding="async" /><figcaption data-chosen-name></figcaption></figure>
       <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
       <label>{s.from}<input data-in="from" value={s.fromValue} maxlength="60" /></label>
       <label>{s.msg}<textarea data-in="msg" rows="4" maxlength="200">{s.msgValue}</textarea></label>
@@ -133,6 +134,9 @@ const cards = list.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, 
     q('[data-u-msg]').textContent = v('msg') || t.hello;
     q('[data-u-from]').textContent = v('from') ? `— ${v('from')}` : '';
     q('[data-u-author]').textContent = c.artist;
+    q<HTMLImageElement>('[data-chosen]').src = c.image;
+    q<HTMLImageElement>('[data-chosen]').alt = `${c.title}, ${c.artist}`;
+    q('[data-chosen-name]').textContent = `${c.title} · ${c.artist}${c.year ? `, ${c.year}` : ''}`;
     for (const sel of ['[data-u-cover]', '[data-u-cover2]']) {
       q<HTMLImageElement>(sel).src = c.image;
       q<HTMLImageElement>(sel).alt = `${c.title}, ${c.artist}`;

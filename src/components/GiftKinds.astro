@@ -1,17 +1,20 @@
 ---
 // The three things that can be given in a matryoshka.
 import { asset, pageUrl, type UiLang } from '../lib/i18n';
+import { HEROES } from '../lib/heroes';
 interface Props { current: 'book' | 'painting' | 'music'; lang: UiLang }
 const { current, lang } = Astro.props;
 const ru = lang === 'ru';
 const kinds = [['book', ru ? 'Книгу' : 'A book', '/gift/?kind=book'], ['painting', ru ? 'Картину' : 'A painting', '/gift/painting/'], ['music', ru ? 'Музыку' : 'Music', '/gift/music/']] as const;
+// what the page script needs to dress a present in each figure
+const heroes = Object.fromEntries(HEROES.map((h) => [h.id, { still: h.still, beckon: h.beckon, ms: h.ms, back: h.back, words: ru ? h.ru : h.en }]));
 ---
 <nav class="kinds" aria-label={ru ? 'Что подарить' : 'What to give'} data-kinds>
   {kinds.map(([k, label, path]) => <a href={pageUrl(lang, path)} aria-current={k === current ? 'page' : undefined}>{label}</a>)}
-  <fieldset class="wrapper js-only" data-wrap data-doll={asset('/booka.webp')} data-cat={asset('/cat.webp')} data-wave={asset('/cat-beckon.webp')}>
+  <fieldset class="wrapper js-only" data-wrap data-doll={asset('/booka.webp')} data-heroes={JSON.stringify(heroes)}>
     <legend>{ru ? 'Во что завернуть' : 'Wrap it in'}</legend>
     <label><input type="radio" name="wrap" value="booka" checked /><img src={asset('/booka.webp')} width="283" height="340" alt="" />{ru ? 'Матрёшка' : 'Matryoshka'}</label>
-    <label><input type="radio" name="wrap" value="cat" /><img src={asset('/cat.webp')} width="230" height="285" alt="" />{ru ? 'Котик удачи' : 'Lucky cat'}</label>
+    {HEROES.map((h) => <label><input type="radio" name="wrap" value={h.id} /><img src={h.still} width="230" height="285" alt="" />{h.kind[lang]}</label>)}
   </fieldset>
 </nav>
 
