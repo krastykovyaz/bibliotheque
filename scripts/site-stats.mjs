@@ -13,7 +13,7 @@ if (!days.length) {
   console.log('Nothing counted yet.');
   process.exit(0);
 }
-const pictures = {}, pieces = {};
+const pictures = {}, pieces = {}, sheets = {};
 const views = {}, books = {}, clicks = {}, clicked = {}, perDay = {}, fresh = {}, froms = {};
 const add = (o, k, v) => (o[k] = (o[k] || 0) + v);
 for (const [day, keys] of days)
@@ -24,7 +24,7 @@ for (const [day, keys] of days)
     else if (type === 'view') {
       add(views, what, v);
       add(perDay, day, v);
-      if (book) add(what === 'painting' ? pictures : what === 'piece' ? pieces : books, book, v);
+      if (book) add(what === 'painting' ? pictures : what === 'piece' ? pieces : what === 'poster' ? sheets : books, book, v);
     } else {
       add(clicks, what, v);
       if (book) add(clicked, `${what}  ${book}`, v);
@@ -42,6 +42,7 @@ table('What visitors from the flyers and VK did', froms, 40);
 table('Pages', views);
 table('Books (book and reading pages)', books);
 table('Paintings (their own pages)', pictures);
+table('Posters (their own pages)', sheets);
 table('Music (their own pages)', pieces);
 table('Buttons', clicks);
 table('Buttons by book', clicked, 30);

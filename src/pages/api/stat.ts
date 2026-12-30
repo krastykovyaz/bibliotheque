@@ -9,15 +9,17 @@ import path from 'node:path';
 import { books } from '../../lib/books';
 import { music } from '../../lib/music';
 import { paintings } from '../../lib/paintings';
+import { posters } from '../../lib/posters';
 
 export const prerender = false;
 
 // .data is the one folder the site service may write to; it survives deploys.
 const FILE = process.env.STATS_FILE || path.resolve('.data/stats.json');
 const BOOKS = new Set<string>(books.map((b) => b.id));
-const PAGES = new Set(['', 'children', 'paintings', 'music', 'favorites', 'gift', 'about', 'settings']);
-// the pages of one painting and of one piece of music
-const PIECES: Record<string, Set<string>> = { paintings: new Set(paintings.map((p) => p.id)), music: new Set(music.map((w) => w.id)) };
+const PAGES = new Set(['', 'children', 'paintings', 'posters', 'music', 'favorites', 'gift', 'about', 'settings']);
+// the pages of one painting, one poster and one piece of music
+const PIECES: Record<string, Set<string>> = { paintings: new Set(paintings.map((p) => p.id)), posters: new Set(posters.map((p) => p.id)), music: new Set(music.map((w) => w.id)) };
+const KINDS: Record<string, string> = { paintings: 'painting', posters: 'poster', music: 'piece' };
 // a ceiling on what one minute can add, so a script cannot run the numbers up without limit
 const PER_MINUTE = 300;
 let minute = 0, inMinute = 0;
@@ -55,7 +57,9 @@ function page(p: string): [string, string, string] | null {
   if ((s[0] === 'book' || s[0] === 'read') && BOOKS.has(s[1])) return [s[0], s[1], ui];
   // gifts of music and of a painting are counted apart from gifts of a book
   if (s.length === 2 && s[0] === 'gift' && (s[1] === 'music' || s[1] === 'painting')) return [`gift-${s[1]}`, '', ui];
-  if (s.length === 2 && PIECES[s[0]]?.has(s[1])) return [s[0] === 'music' ? 'piece' : 'painting', s[1], ui];
+  if (s.length === 2 && PIECES[s[0]]?.has(s[1])) return [KINDS[s[0]], s[1], ui];
+  // the children's shelves of paintings, posters and music
+  if (s.length === 2 && s[0] === 'children' && PIECES[s[1]]) return [`children-${s[1]}`, '', ui];
   if (s.length <= 1 && PAGES.has(s[0] ?? '')) return [s[0] || 'home', '', ui];
   return null;
 }
