@@ -1,11 +1,11 @@
 ---
-// The three things that can be given in a matryoshka.
+// The things that can be given in a matryoshka.
 import { asset, pageUrl, type UiLang } from '../lib/i18n';
 import { HEROES } from '../lib/heroes';
-interface Props { current: 'book' | 'painting' | 'music'; lang: UiLang }
+interface Props { current: 'book' | 'painting' | 'poster' | 'music'; lang: UiLang }
 const { current, lang } = Astro.props;
 const ru = lang === 'ru';
-const kinds = [['book', ru ? 'Книгу' : 'A book', '/gift/?kind=book'], ['painting', ru ? 'Картину' : 'A painting', '/gift/painting/'], ['music', ru ? 'Музыку' : 'Music', '/gift/music/']] as const;
+const kinds = [['book', ru ? 'Книгу' : 'A book', '/gift/?kind=book'], ['painting', ru ? 'Картину' : 'A painting', '/gift/painting/'], ['poster', ru ? 'Плакат' : 'A poster', '/gift/poster/'], ['music', ru ? 'Музыку' : 'Music', '/gift/music/']] as const;
 // what the page script needs to dress a present in each figure
 const heroes = Object.fromEntries(HEROES.map((h) => [h.id, { still: h.still, beckon: h.beckon, ms: h.ms, back: h.back, words: ru ? h.ru : h.en }]));
 ---

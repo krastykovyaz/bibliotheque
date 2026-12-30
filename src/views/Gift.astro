@@ -1,6 +1,7 @@
 ---
 // Local demo of "give a book": a gift link and a printable dedication page. The message travels only in the
 // address after "#", so it never reaches the server.
+import { posters } from '../lib/posters';
 import Layout from '../layouts/Layout.astro';
 import { pageUrl, type UiLang } from '../lib/i18n';
 import { books, inLang, authorIn, coverIn } from '../lib/books';
@@ -42,6 +43,7 @@ const list = books
     <ul class="choose" data-choose data-ask={ru ? 'Что вы хотите подарить?' : 'What would you like to give?'} hidden>
         <li><a href="?kind=book"><span class="pic"><img src={asset(coverIn(books.find((b) => b.id === 'night-before-christmas') ?? books[0], lang))} alt="" /></span><b>{ru ? 'Книгу в матрёшке' : 'A book in a matryoshka'}</b><span>{ru ? 'Поздравление и книга, которую можно читать или напечатать.' : 'A greeting and a book to read or print.'}</span></a></li>
         <li><a href={pageUrl(lang, '/gift/painting/')}><span class="pic"><img src={paintings.find((p) => p.title_ru === 'Взятие снежного городка')!.image} alt="" /></span><b>{ru ? 'Картину открыткой' : 'A painting as a postcard'}</b><span>{ru ? 'Известная картина и ваши слова на обороте, в конверте.' : 'A famous painting with your words on the back, in an envelope.'}</span></a></li>
+        <li><a href={pageUrl(lang, '/gift/poster/')}><span class="pic"><img src={posters.find((p) => p.id === 'leningrad-zoo')!.image} alt="" referrerpolicy="no-referrer" /></span><b>{ru ? 'Плакат открыткой' : 'A poster as a postcard'}</b><span>{ru ? 'Старый плакат и ваши слова на обороте, в конверте.' : 'An old poster with your words on the back, in an envelope.'}</span></a></li>
         <li><a href={pageUrl(lang, '/gift/music/')}><span class="pic"><span class="disc" style={`--c:${colour(music[0])}`}><span>{ru ? music[0].composer_ru : music[0].composer_en}</span></span></span><b>{ru ? 'Музыку в матрёшке' : 'Music in a matryoshka'}</b><span>{ru ? 'Одна композиция, которая заиграет из последней матрёшки.' : 'One piece that starts playing from the last matryoshka.'}</span></a></li>
     </ul>
     <div class="unwrap" data-unwrap data-words={JSON.stringify(w)} hidden aria-live="polite">
@@ -523,8 +525,9 @@ const list = books
   .picker-out { display: grid; gap: 0.4rem; }
   .picker-out :global(button) { font: inherit; font-weight: 700; text-align: left; padding: 0.55rem 0.9rem; border-radius: 0.6rem; border: 2px solid var(--accent); background: var(--card); color: var(--accent); cursor: pointer; }
   .picker-out :global(button[aria-pressed='true']) { background: var(--accent); color: var(--on-accent); }
-  .choose { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); padding: 0; margin: 1.5rem 0; list-style: none; }
+  .choose { display: grid; gap: 1.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0; margin: 1.5rem 0; list-style: none; }
   .choose[hidden] { display: none; }
+  @media (max-width: 30rem) { .choose { gap: 0.6rem; } .choose a { padding: 0.75rem !important; font-size: 0.85rem; } .choose .pic { height: 7rem !important; } .choose .disc { width: 6.5rem !important; } }
   .choose a { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; height: 100%; box-sizing: border-box; padding: 1.25rem; border: 2px solid var(--line); border-radius: 1rem; background: var(--card); color: var(--text); text-align: center; text-decoration: none; }
   .choose a:hover, .choose a:focus-visible { border-color: var(--accent); }
   .choose .pic { display: flex; align-items: center; justify-content: center; height: 11rem; width: 100%; }

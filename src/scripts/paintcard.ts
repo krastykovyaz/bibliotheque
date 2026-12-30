@@ -8,8 +8,19 @@ export interface PaintCard { image: string; title: string; artist: string; to: s
 const script = "'Caveat Variable', cursive";
 const serif = "'Lora Variable', Georgia, serif";
 
+// A poster's address only redirects to the file, and a page may not read through that redirect:
+// Commons is asked for the file's own address first.
+async function direct(src: string) {
+  const name = src.match(/Special:FilePath\/([^?]+)/)?.[1];
+  if (!name) return src;
+  const query = `action=query&format=json&formatversion=2&origin=*&prop=imageinfo&iiprop=url&iiurlwidth=1280&titles=File:${name}`;
+  const found = await (await fetch(`https://commons.wikimedia.org/w/api.php?${query}`)).json();
+  const info = found.query?.pages?.[0]?.imageinfo?.[0];
+  return info?.thumburl ?? info?.url ?? src;
+}
+
 async function painting(src: string) {
-  const response = await fetch(src);
+  const response = await fetch(await direct(src));
   if (!response.ok) throw new Error(`painting: ${response.status}`);
   const image = new Image();
   image.src = URL.createObjectURL(await response.blob());

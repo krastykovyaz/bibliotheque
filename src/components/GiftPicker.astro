@@ -27,10 +27,11 @@ const used = [...new Set(Object.values(picks).flatMap((m) => Object.keys(m)))];
 <script>
   const picker = document.querySelector<HTMLElement>('[data-picker]')!;
   const select = document.querySelector<HTMLSelectElement>('select[data-pick]')!;
-  const picks: Record<string, Record<string, string[]>> = JSON.parse(picker.dataset.picks!);
-  const out = picker.querySelector<HTMLElement>('[data-out]')!;
+  // a page without suggestions (posters) has no picker
+  const picks: Record<string, Record<string, string[]>> = JSON.parse(picker?.dataset.picks ?? '{}');
+  const out = picker?.querySelector<HTMLElement>('[data-out]')!;
   const chosen = (n: string) => picker.querySelector<HTMLInputElement>(`input[name="${n}"]:checked`)?.value;
-  picker.addEventListener('change', () => {
+  picker?.addEventListener('change', () => {
     const who = chosen('who');
     if (!who) return;
     picker.querySelector<HTMLElement>('[data-moods]')!.hidden = false;
