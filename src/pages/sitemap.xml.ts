@@ -4,12 +4,14 @@ import { books } from '../lib/books';
 import { pageUrl } from '../lib/i18n';
 import { music } from '../lib/music';
 import { paintings } from '../lib/paintings';
+import { posters } from '../lib/posters';
 
 export const GET: APIRoute = ({ site }) => {
   const paths = [
     '/', '/children/', '/children/paintings/', '/children/posters/', '/children/music/', '/paintings/', '/posters/', '/music/', '/gift/', '/about/',
     ...books.map((b) => `/book/${b.id}/`),
     ...paintings.map((p) => `/paintings/${p.id}/`),
+    ...posters.map((p) => `/posters/${p.id}/`),
     ...music.map((w) => `/music/${w.id}/`),
   ];
   const urls = paths.flatMap((p) => (['en', 'ru'] as const).map((l) => `<url><loc>${new URL(pageUrl(l, p), site).href}</loc></url>`));

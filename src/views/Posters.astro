@@ -2,43 +2,49 @@
 // Old posters, for children or for grown-ups. Our server keeps only data/posters.json and data/children_posters.json (the title and where the poster is);
 // the picture itself comes from Wikimedia Commons in the visitor's browser.
 import Layout from '../layouts/Layout.astro';
-import childrens from '../../data/children_posters.json';
-import grown from '../../data/posters.json';
+import { childrenPosters, grownPosters } from '../lib/posters';
 import SortBar from '../components/SortBar.astro';
-import type { UiLang } from '../lib/i18n';
+import { pageUrl, type UiLang } from '../lib/i18n';
 
 interface Props { lang: UiLang; kids?: boolean }
 const { lang, kids = false } = Astro.props;
-const posters = kids ? childrens : grown;
+const posters = kids ? childrenPosters : grownPosters;
 const path = kids ? '/children/posters/' : '/posters/';
 const ru = lang === 'ru';
 const s = ru
-  ? { title: 'Плакаты для детей', intro: 'Старые плакаты о книгах, чтении, школе, цирке и зоопарке. Нажмите, чтобы открыть на Викискладе.', tab: '(откроется в новой вкладке)' }
-  : { title: 'Posters for children', intro: 'Old posters about books, reading, school, the circus and the zoo. Tap to open on Wikimedia Commons.', tab: '(opens in a new tab)' };
+  ? { title: 'Плакаты для детей', intro: 'Старые плакаты о книгах, чтении, школе, цирке и зоопарке, и короткая история каждого. Нажмите на плакат.' }
+  : { title: 'Posters for children', intro: 'Old posters about books, reading, school, the circus and the zoo, each with its short story. Tap a poster.' };
 if (!kids) Object.assign(s, ru
-  ? { title: 'Плакаты', intro: 'Афиши и плакаты начала века: кино, театр, выставки и стройки. Нажмите, чтобы открыть на Викискладе.' }
-  : { title: 'Posters', intro: 'Posters from the start of the century: films, theatre, exhibitions and building the new country. Tap to open on Wikimedia Commons.' });
+  ? { title: 'Плакаты', intro: 'Афиши и плакаты начала века: кино, театр, выставки и стройки. Нажмите на плакат.' }
+  : { title: 'Posters', intro: 'Posters from the start of the century: films, theatre, exhibitions and building the new country. Tap a poster.' });
 ---
 
 <Layout lang={lang} path={path} title={s.title} description={s.intro}>
   <h1>{s.title}</h1>
-  <p>{s.intro}</p>
+  {!kids && <p>{s.intro}</p>}
   <SortBar lang={lang} />
   <ul class="grid" data-sort-grid data-show="all">
-    {posters.map((p, i) => (
-      <li data-title={ru ? p.title_ru : p.title_en} data-author="" data-year={p.year}>
-        <a class="poster" href={p.commons_page} target="_blank" rel="noopener noreferrer">
-          <img src={p.image} alt="" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" referrerpolicy="no-referrer" />
-          <span>{ru ? p.title_ru : p.title_en}, {p.year}<span class="visually-hidden"> {s.tab}</span></span>
-        </a>
-        {'story_en' in p && <p class="story">{ru ? (p as any).story_ru : (p as any).story_en}</p>}
-      </li>
-    ))}
+    {posters.map((p, i) => {
+      const hook = ru ? p.hook_ru : p.hook_en, title = ru ? p.title_ru : p.title_en;
+      return (
+        <li data-title={title} data-author="" data-year={p.year}>
+          <a class="tile" href={pageUrl(lang, `/posters/${p.id}/`)}>
+            <img src={p.image} alt="" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" referrerpolicy="no-referrer" />
+            <span class="over">
+              <span class="hook">{hook || title}</span>
+              <span>{hook ? `${title}, ${p.year}` : p.year}</span>
+            </span>
+          </a>
+        </li>
+      );
+    })}
   </ul>
 </Layout>
 
 <style>
-  .story { margin: 0.35rem 0 0; font-size: 0.9rem; line-height: 1.45; }
-  .poster { display: flex; flex-direction: column; gap: 0.4rem; color: inherit; text-decoration: none; font-weight: 700; font-size: 0.9rem; }
-  .poster img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--card); border: 2px solid var(--line); border-radius: 14px; }
+  .tile { position: relative; display: block; width: 100%; border: 0; padding: 0; border-radius: 14px; overflow: hidden; background: #2b211c; color: #fff; font: inherit; text-align: left; text-decoration: none; cursor: pointer; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); }
+  .tile img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; transition: transform 0.3s ease; }
+  .tile:hover img, .tile:focus-visible img { transform: scale(1.04); }
+  .over { position: absolute; inset: auto 0 0 0; display: flex; flex-direction: column; gap: 0.35rem; padding: 3.5rem 0.9rem 0.9rem; background: linear-gradient(transparent, rgb(0 0 0 / 0.65) 35%, rgb(0 0 0 / 0.88)); font-size: 0.95rem; }
+  .hook { font-weight: 800; font-size: 1.15rem; line-height: 1.35; }
 </style>

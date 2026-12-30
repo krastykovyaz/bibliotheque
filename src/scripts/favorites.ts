@@ -3,7 +3,7 @@ export interface Favorite { path: string; title: string; sub: string; img: strin
 const KEY = 'favorites';
 const ru = document.documentElement.lang === 'ru';
 const base = document.documentElement.dataset.base || '/';
-const ITEM = /(?:^|\/)((?:book|paintings|music)\/[^/]+\/)$/;
+const ITEM = /(?:^|\/)((?:book|paintings|music|posters)\/[^/]+\/)$/;
 
 export const favorites = (): Favorite[] => {
   try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; }
@@ -105,7 +105,7 @@ function menus() {
   for (const li of document.querySelectorAll<HTMLElement>('.grid > li')) {
     const links = [...li.querySelectorAll<HTMLAnchorElement>('a[href]')];
     const paths = links.map((a) => itemPath(a.href));
-    const path = paths.find((p) => p && /^(book|music|paintings)\//.test(p));
+    const path = paths.find((p) => p && /^(book|music|paintings|posters)\//.test(p));
     if (!path || li.querySelector('.dots')) continue;
     const items = li.querySelectorAll<HTMLElement>(':scope > .fav, :scope > .save');
     if (!items.length) continue;
@@ -117,7 +117,7 @@ function menus() {
     const menu = document.createElement('div');
     menu.className = 'dots-menu';
     // heart, save, gift, share
-    menu.append(...[...items, gift(path, li.dataset.title ?? '')].sort((a, b) => rank(a) - rank(b)));
+    menu.append(...[...items, ...(path.startsWith('posters/') ? [] : [gift(path, li.dataset.title ?? '')])].sort((a, b) => rank(a) - rank(b)));
     const open = (on: boolean) => { menu.hidden = !on; dots.setAttribute('aria-expanded', String(on)); };
     dots.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); open(menu.hidden); });
     document.addEventListener('click', (e) => { if (!menu.hidden && !li.contains(e.target as Node)) open(false); });

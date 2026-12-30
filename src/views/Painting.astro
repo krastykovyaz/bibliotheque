@@ -1,50 +1,60 @@
 ---
-// One painting: the picture, its short story and where the story comes from, with the neighbours to walk on to.
+// One painting or poster: the picture, its short story and where it comes from, with the neighbours to walk on to.
 import Layout from '../layouts/Layout.astro';
 import { paintings } from '../lib/paintings';
+import { childrenPosters, grownPosters, posters } from '../lib/posters';
 import { pageUrl, type UiLang } from '../lib/i18n';
 
 interface Props { lang: UiLang; id: string }
 const { lang, id } = Astro.props;
 const ru = lang === 'ru';
-const at = paintings.findIndex((x) => x.id === id);
-const p = paintings[at];
-const prev = paintings[(at - 1 + paintings.length) % paintings.length];
-const next = paintings[(at + 1) % paintings.length];
+const poster = posters.find((x) => x.id === id);
+const kids = !!poster && childrenPosters.includes(poster);
+// a poster has the same page as a painting; only its shelf, its painter and its source differ
+const shelf: any[] = poster ? (kids ? childrenPosters : grownPosters) : paintings;
+const at = shelf.findIndex((x) => x.id === id);
+const p = shelf[at];
+const prev = shelf[(at - 1 + shelf.length) % shelf.length];
+const next = shelf[(at + 1) % shelf.length];
+const section = poster ? 'posters' : 'paintings';
+const list = `${kids ? '/children' : ''}/${section}/`;
+const image = poster ? p.image.replace('width=500', 'width=1600') : p.image;
 const title = ru ? p.title_ru : p.title_en;
-const artist = ru ? p.artist_ru : p.artist_en;
+const artist = poster ? '' : ru ? p.artist_ru : p.artist_en;
+const sources: { url: string; name: string }[] = poster ? [{ url: p.commons_page, name: 'Wikimedia Commons' }] : p.sources;
 const s = ru
   ? { all: '← Все картины', from: 'Источник', full: 'Картина на Викискладе', look: 'Нажмите на картину, чтобы приблизить', back: 'Вся картина', screen: 'На весь экран', close: 'Свернуть', prev: 'Предыдущая', next: 'Следующая' }
   : { all: '← All paintings', from: 'Source', full: 'The picture on Wikimedia Commons', look: 'Click the picture to look closer', back: 'Whole picture', screen: 'Full screen', close: 'Close', prev: 'Previous', next: 'Next' };
+if (poster) Object.assign(s, ru ? { all: '← Все плакаты', from: 'Картинка', full: 'Плакат на Викискладе' } : { all: '← All posters', from: 'Picture', full: 'The poster on Wikimedia Commons' });
 ---
 
-<Layout lang={lang} path={`/paintings/${p.id}/`} title={`${title} · ${artist}`} description={(ru ? p.hook_ru : p.hook_en) || title} image={p.image} large>
+<Layout lang={lang} path={`/${section}/${p.id}/`} title={`${title} · ${artist || p.year}`} description={(ru ? p.hook_ru : p.hook_en) || title} image={image} large>
   <article class="painting">
-    <p><a href={pageUrl(lang, '/paintings/')}>{s.all}</a></p>
+    <p><a href={pageUrl(lang, list)}>{s.all}</a></p>
     <div class="hung">
       <div class="look" data-zoom tabindex="0" aria-label={s.look}>
-        <img src={p.image} alt={`${title}, ${artist}`} draggable="false" />
+        <img src={image} alt={`${title}, ${artist || p.year}`} draggable="false" referrerpolicy="no-referrer" />
         <button type="button" class="corner out" data-zoom-out hidden title={s.back} aria-label={s.back}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" /></svg></button>
       </div>
       <button type="button" class="corner" data-screen-open title={s.screen} aria-label={s.screen}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg></button>
     </div>
-    <dialog class="screen" data-screen aria-label={`${title}, ${artist}`}>
+    <dialog class="screen" data-screen aria-label={title}>
       <div class="look" data-zoom tabindex="0">
-        <img alt={`${title}, ${artist}`} draggable="false" data-src={p.image} />
+        <img alt={title} draggable="false" referrerpolicy="no-referrer" data-src={image} />
         <button type="button" class="corner out" data-zoom-out hidden title={s.back} aria-label={s.back}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" /></svg></button>
       </div>
       <button type="button" class="corner" data-screen-close title={s.close} aria-label={s.close}>✕</button>
     </dialog>
     <h1>{title}</h1>
-    <p class="card-author">{artist} · {p.year}</p>
+    <p class="card-author">{artist ? `${artist} · ${p.year}` : p.year}</p>
     <p>{ru ? p.story_ru : p.story_en}</p>
     <p class="label">
-      {s.from}: {p.sources.map((x, k) => <>{k > 0 && ', '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a></>)}
+      {s.from}: {sources.map((x, k) => <>{k > 0 && ', '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a></>)}
       {' '}<a class="file" href={p.commons_page} target="_blank" rel="noopener noreferrer" title={s.full} aria-label={s.full}>🔗</a>
     </p>
     <nav class="walk">
-      <a class="btn btn-secondary" href={pageUrl(lang, `/paintings/${prev.id}/`)}>← {s.prev}</a>
-      <a class="btn" href={pageUrl(lang, `/paintings/${next.id}/`)}>{s.next} →</a>
+      <a class="btn btn-secondary" href={pageUrl(lang, `/${section}/${prev.id}/`)}>← {s.prev}</a>
+      <a class="btn" href={pageUrl(lang, `/${section}/${next.id}/`)}>{s.next} →</a>
     </nav>
   </article>
 </Layout>
