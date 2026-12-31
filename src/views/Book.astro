@@ -123,17 +123,12 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
                   </details>
                 )
               )}
-              {/* Full version: optional PDF. Connecting Grandlivre is offered first and can be skipped. */}
+              {/* Full version: optional PDF. */}
               {l.pdf && (
                 <div class="download" lang={lang}>
                   <details>
                     <summary class="btn btn-secondary"><span class="dl-long">{t.download}</span><span class="dl-short">{t.downloadShort}</span></summary>
                     <div class="download-box">
-                      <p>{t.connectText}</p>
-                      <form method="post" action={asset('/grandlivre/connect')}>
-                        <input type="hidden" name="lang" value={lang} />
-                        <button class="btn" type="submit">{t.glConnect}</button>
-                      </form>
                       {l.booklet ? (
                         <div class="seg-links" role="group" aria-label={t.dlFormat}>
                           {l.pdfA4 && <a href={pdfLink(l.pdfA4)} download>{t.fmtReadA4}</a>}

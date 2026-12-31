@@ -1,35 +1,21 @@
 ---
-// Settings: the Grandlivre connection state for this browser's session. Rendered on the server.
+// Settings. Signing in with Grandlivre is switched off for now: everything a reader keeps stays in the browser.
 import Layout from '../layouts/Layout.astro';
 import { ui, pageUrl, asset, type UiLang } from '../lib/i18n';
 import { HEROES } from '../lib/heroes';
-import { getDeps, readSid } from '../server/context.ts';
 
 interface Props {
   lang: UiLang;
 }
 const { lang } = Astro.props;
 const t = ui[lang];
-const deps = getDeps();
-const sid = deps && readSid(Astro.cookies, deps);
-const status = deps && sid ? deps.store.status(sid) : 'none';
-
-const messages: Record<string, string> = {
-  connected: t.glMsgConnected,
-  denied: t.glMsgDenied,
-  state: t.glMsgState,
-  error: t.glMsgError,
-  disconnected: t.glMsgDisconnected,
-  unconfigured: t.glUnconfigured,
-};
-const message = messages[Astro.url.searchParams.get('grandlivre') ?? ''];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 // the address an agent takes the whole list of the site's materials from
 const api = new URL(`${base}/api/materials?lang=${lang}`, Astro.site ?? Astro.url).href;
 Astro.response.headers.set('Cache-Control', 'no-store');
 ---
 
-<Layout lang={lang} path="/settings/" title={`${t.settings} | ${t.site}`} description={t.glIntro} noindex>
+<Layout lang={lang} path="/settings/" title={`${t.settings} | ${t.site}`} description={lang === 'ru' ? 'Язык, герой и история подарков.' : 'Language, helper and the history of presents.'} noindex>
   <div class="prose">
     <h1>{t.settings}</h1>
     <h2 id="ui-language">{t.uiLang}</h2>
@@ -49,33 +35,6 @@ Astro.response.headers.set('Cache-Control', 'no-store');
     </ul>
     </div>
     <h2 id="account">{lang === 'ru' ? 'Аккаунт' : 'Account'}</h2>
-    <h3>{lang === 'ru' ? 'Книгучет' : 'Grandlivre'}</h3>
-    {message && <p class="note settings-note" role="status">{message}</p>}
-    <p class="settings-status">
-      {t.glStatus}: <strong>{status === 'connected' ? t.glConnected : status === 'reconnect' ? t.glReconnect : t.glNotConnected}</strong>
-    </p>
-    {
-      !deps ? (
-        <p>{t.glUnconfigured}</p>
-      ) : status === 'connected' ? (
-        <>
-          <form method="post" action={`${base}/grandlivre/disconnect`}>
-            <input type="hidden" name="lang" value={lang} />
-            <button class="btn btn-secondary" type="submit">{t.glDisconnect}</button>
-          </form>
-          <p class="settings-hint">{t.glDisconnectHint}</p>
-        </>
-      ) : (
-        <>
-          <p>{t.glIntro}</p>
-          <form method="post" action={`${base}/grandlivre/connect`}>
-            <input type="hidden" name="lang" value={lang} />
-            <button class="btn" type="submit">{status === 'reconnect' ? t.glReconnectBtn : t.glConnect}</button>
-          </form>
-          <p class="settings-hint">{t.glCookieHint}</p>
-        </>
-      )
-    }
     <h3 id="gift-journal">{lang === 'ru' ? 'История моих подарков' : 'History of my gifts'}</h3>
     <ul class="journal" data-journal aria-labelledby="gift-journal" data-to={lang === 'ru' ? 'Кому: ' : 'To: '} data-gift={lang === 'ru' ? 'Подарок' : 'A present'} data-drop={lang === 'ru' ? 'Убрать' : 'Remove'}></ul>
     <p class="settings-hint" data-journal-empty>{lang === 'ru' ? 'Здесь появятся подарки, которые вы приготовите. Список хранится только в этом браузере.' : 'The presents you make will appear here. The list is kept only in this browser.'}</p>

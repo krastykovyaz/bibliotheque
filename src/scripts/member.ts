@@ -1,5 +1,3 @@
-// Is the reader connected to Grandlivre? Asked once a page; false when the answer does not come.
-export const member: Promise<boolean> = fetch((document.documentElement.dataset.base || '/') + 'api/me')
-  .then((r) => r.json())
-  .then((me) => !!me.connected)
-  .catch(() => false);
+// Features once kept for a connected reader (a book opens where it was left, music goes on): open to everyone
+// while signing in is switched off. All of it is kept in this browser.
+export const member: Promise<boolean> = Promise.resolve(true);
