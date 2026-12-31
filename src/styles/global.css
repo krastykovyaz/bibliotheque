@@ -1043,6 +1043,8 @@ main.wrap {
 :root { --deck-h: 6.5rem; }
 .deck { position: fixed; top: 0; left: 0; right: 0; z-index: 60; box-sizing: border-box; height: calc(var(--deck-h) + env(safe-area-inset-top)); padding: env(safe-area-inset-top) max(0.75rem, calc((100% - 70rem) / 2)) 0; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-areas: 'disc text controls close' 'seek seek seek seek'; align-content: center; align-items: center; gap: 0.25rem 0.6rem; background: var(--card); color: var(--text); border-bottom: 2px solid var(--line); box-shadow: 0 4px 12px rgb(0 0 0 / 0.15); }
 .deck[hidden] { display: none; }
+/* the installed app on iPhone draws under the clock: the page starts below it (0 in a browser) */
+body { padding-top: env(safe-area-inset-top); }
 body.has-deck { padding-top: calc(var(--deck-h) + env(safe-area-inset-top)); }
 body.has-deck .shell-frame { top: calc(var(--deck-h) + env(safe-area-inset-top)); height: calc(100% - var(--deck-h) - env(safe-area-inset-top)); }
 .deck button { display: flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--accent); cursor: pointer; font: inherit; line-height: 1; padding: 0; width: 2rem; height: 2rem; border-radius: 50%; }
