@@ -14,7 +14,7 @@ import { paintingPicks } from '../lib/picks';
 
 // The same page gives a poster, an old photograph or a stamp: only the list, the words about it and the address differ.
 type Kind = 'painting' | 'poster' | 'photo' | 'stamp' | 'postcard';
-interface Props { lang: UiLang; kind?: Kind }
+interface Props { lang: UiLang; kind?: Kind; wrap?: 'cat' }
 const { lang, kind = 'painting' } = Astro.props;
 const ru = lang === 'ru';
 const s = ru
@@ -43,9 +43,12 @@ const quiet = (title: string) => {
 const shelf = { poster: [...posters, ...ballet], photo: photos, stamp: stamps, postcard: postcards };
 const works: any[] = kind === 'painting' ? list : shelf[kind].map((p) => ({ ...p, artist_ru: kind === 'postcard' ? p.by_ru : String(p.year || 'Год неизвестен'), artist_en: kind === 'postcard' ? p.by : String(p.year || 'Year unknown'), year: '' }));
 const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, artist: ru ? p.artist_ru : p.artist_en, year: p.year, image: p.image, quiet: quiet(p.title_ru) }));
+// on /cat/gift/… the preview a messenger draws shows the lucky cat instead of the matryoshka
+const cat = Astro.props.wrap === 'cat';
+const catShare = lang === 'ru' ? { title: 'Подарок от котика удачи', description: 'Нажмите на котика: внутри поздравление и подарок.' } : { title: 'A present from a lucky cat', description: 'Push the lucky cat: a greeting and a present are inside.' };
 ---
 
-<Layout lang={lang} path={`/gift/${kind}/`} title={s.title} description={s.intro} noindex image={asset(`/gift-og-${lang}.jpg`)} share={{ title: s.shareTitle, description: s.shareText }}>
+<Layout lang={lang} path={`${cat ? '/cat' : ''}/gift/${kind}/`} title={s.title} description={s.intro} noindex image={asset(`/gift-og-${cat ? 'cat-' : ''}${lang}.jpg`)} share={cat ? catShare : { title: s.shareTitle, description: s.shareText }}>
   <div class="gift-col">
   <h1>{s.title}</h1>
   <p data-intro>{s.intro}</p>
@@ -135,7 +138,7 @@ const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en,
   import { knock } from '../scripts/chime';
   import '../scripts/journal';
   import { newYear } from '../scripts/season';
-  import { catJump, dress, wrapper, wrapParam } from '../scripts/wrapper';
+  import { catJump, dress, wrapper, giftLink } from '../scripts/wrapper';
   import { softStart, softStop } from '../scripts/softmusic';
   const root = document.querySelector<HTMLElement>('[data-demo]')!;
   const cards: { id: string; title: string; artist: string; year: string; image: string; quiet: { src: string; name: string } }[] = JSON.parse(root.dataset.cards!);
@@ -170,8 +173,8 @@ const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en,
     q('.reverse').classList.toggle('long', v('msg').length > 90);
     q('[data-u-address]').textContent = [v('to') && `${t.to}: ${v('to')}`, v('from') && `${t.by}: ${v('from')}`].filter(Boolean).join('\n');
     // Everything about the gift is after "#", which the browser never sends to the server.
-    const p = wrapParam(new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x)));
-    q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
+    const p = new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x));
+    q<HTMLInputElement>('[data-link]').value = giftLink(p);
     q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
   }
 

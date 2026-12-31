@@ -14,7 +14,7 @@ import { music, colour } from '../lib/music';
 import '../styles/records.css';
 import '../styles/gift.css';
 
-interface Props { lang: UiLang }
+interface Props { lang: UiLang; wrap?: 'cat' }
 const { lang } = Astro.props;
 const ru = lang === 'ru';
 const s = ru
@@ -31,11 +31,14 @@ const w = ru
 const list = books
   .map((b) => ({ id: b.id, pdf: (inLang(b, lang) as any).pdf ? asset(`/api/book-pdf/${b.id}-${b.languages[lang] ? lang : 'en'}`) : '', booklet: (inLang(b, lang) as any).bookletDuplex ? asset(`/api/book-pdf/${b.id}-${b.languages[lang] ? lang : 'en'}-booklet`) : '', title: inLang(b, lang).title, author: authorIn(b, lang), cover: asset(coverIn(b, lang)), href: pageUrl(lang, `/book/${b.id}/`), read: (inLang(b, lang) as any).readingParts?.length ? pageUrl(lang, `/read/${b.id}/${b.languages[lang] ? lang : 'en'}/`) : '', size: size((inLang(b, lang) as any).text) / (ru ? 2 : 1) }))
   .sort((a, b) => a.title.localeCompare(b.title, lang));
+// on /cat/gift/… the preview a messenger draws shows the lucky cat instead of the matryoshka
+const cat = Astro.props.wrap === 'cat';
+const catShare = lang === 'ru' ? { title: 'Подарок от котика удачи', description: 'Нажмите на котика: внутри поздравление и подарок.' } : { title: 'A present from a lucky cat', description: 'Push the lucky cat: a greeting and a present are inside.' };
 ---
 
-<Layout lang={lang} path="/gift/" title={s.title} description={s.intro} noindex
-  image={asset(`/gift-og-${lang}.jpg`)}
-  share={lang === 'ru' ? { title: 'Вам подарок в матрёшке', description: 'Откройте матрёшку: внутри поздравление и книга.' } : { title: 'A present in a matryoshka', description: 'Open the matryoshka: a greeting and a book are inside.' }}>
+<Layout lang={lang} path={cat ? '/cat/gift/' : '/gift/'} title={s.title} description={s.intro} noindex
+  image={asset(`/gift-og-${cat ? 'cat-' : ''}${lang}.jpg`)}
+  share={cat ? catShare : lang === 'ru' ? { title: 'Вам подарок в матрёшке', description: 'Откройте матрёшку: внутри поздравление и книга.' } : { title: 'A present in a matryoshka', description: 'Open the matryoshka: a greeting and a book are inside.' }}>
   <div class="gift gift-col" data-gift data-copied={s.copied} data-books={JSON.stringify(list)}>
     <h1 data-heading data-gave={s.gave}>{s.title}</h1>
     <p data-intro data-short={s.short}>{s.intro}</p>
@@ -163,7 +166,7 @@ const list = books
   import { knock } from '../scripts/chime';
   import '../scripts/journal';
   import { newYear } from '../scripts/season';
-  import { catJump, dress, wrapper, wrapParam } from '../scripts/wrapper';
+  import { catJump, dress, wrapper, giftLink } from '../scripts/wrapper';
   const root = document.querySelector<HTMLElement>('[data-gift]')!;
   const books: { id: string; title: string; author: string; cover: string; href: string; read: string; size: number }[] = JSON.parse(root.dataset.books!);
   const form = root.querySelector<HTMLFormElement>('[data-form]')!;
@@ -381,8 +384,8 @@ const list = books
     }
     if (book) q<HTMLAnchorElement>('[data-open]').href = book.href;
     else q('[data-open]').removeAttribute('href');
-    const p = wrapParam(new URLSearchParams(names.map((n) => [n, field(n).value.trim()]).filter(([, v]) => v)));
-    q<HTMLInputElement>('[data-link]').value = `${location.origin}${location.pathname}#${p}`;
+    const p = new URLSearchParams(names.map((n) => [n, field(n).value.trim()]).filter(([, v]) => v));
+    q<HTMLInputElement>('[data-link]').value = giftLink(p);
     if (book) q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
     else q('[data-see]').removeAttribute('href');
     if (!isGift) preview();

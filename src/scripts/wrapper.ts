@@ -71,6 +71,13 @@ export function dress() {
 
 export const wrapParam = (p: URLSearchParams) => { if (figure()) p.set('h', kind); return p; };
 
+// The link to send. A messenger draws its preview from the address alone and never sees what follows "#", so a
+// lucky-cat present lives at /cat/gift/…, a copy of the page with the cat on its preview.
+export function giftLink(p: URLSearchParams) {
+  const path = location.pathname.replace('/cat/gift', '/gift');
+  return `${location.origin}${kind === 'cat' && figure() ? path.replace('/gift', '/cat/gift') : path}#${wrapParam(p)}`;
+}
+
 // call once with the page's own redraw, which rebuilds the gift link
 export function wrapper(redraw: () => void) {
   pick.querySelectorAll<HTMLInputElement>('input').forEach((input) => {
