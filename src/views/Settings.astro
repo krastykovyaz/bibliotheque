@@ -77,7 +77,7 @@ Astro.response.headers.set('Cache-Control', 'no-store');
       )
     }
     <h3 id="gift-journal">{lang === 'ru' ? 'История моих подарков' : 'History of my gifts'}</h3>
-    <ul class="journal" data-journal aria-labelledby="gift-journal" data-to={lang === 'ru' ? 'Кому: ' : 'To: '} data-gift={lang === 'ru' ? 'Подарок' : 'A present'}></ul>
+    <ul class="journal" data-journal aria-labelledby="gift-journal" data-to={lang === 'ru' ? 'Кому: ' : 'To: '} data-gift={lang === 'ru' ? 'Подарок' : 'A present'} data-drop={lang === 'ru' ? 'Убрать' : 'Remove'}></ul>
     <p class="settings-hint" data-journal-empty>{lang === 'ru' ? 'Здесь появятся подарки, которые вы приготовите. Список хранится только в этом браузере.' : 'The presents you make will appear here. The list is kept only in this browser.'}</p>
     <h2>{lang === 'ru' ? 'Материалы для ваших роликов' : 'Material for your videos'}</h2>
     <p>{lang === 'ru' ? 'Музыку, обложки, картины и книги агент забирает одним запросом:' : 'Your agent takes the music, covers, paintings and books with one request:'}</p>
@@ -91,7 +91,7 @@ Astro.response.headers.set('Cache-Control', 'no-store');
 </Layout>
 
 <script>
-  import { journal } from '../scripts/journal';
+  import { journal, drop } from '../scripts/journal';
   const list = document.querySelector<HTMLElement>('[data-journal]');
   if (list) for (const g of journal()) {
     if (!g.url.startsWith(location.origin + '/')) continue;
@@ -99,7 +99,13 @@ Astro.response.headers.set('Cache-Control', 'no-store');
     const link = Object.assign(document.createElement('a'), { href: g.url, target: '_blank', rel: 'noopener', textContent: g.title || list.dataset.gift! });
     const note = document.createElement('small');
     note.textContent = [g.to && list.dataset.to + g.to, new Date(g.at).toLocaleDateString(document.documentElement.lang)].filter(Boolean).join(' · ');
-    item.append(link, note);
+    const remove = Object.assign(document.createElement('button'), { type: 'button', className: 'chip', textContent: list.dataset.drop! });
+    remove.addEventListener('click', () => {
+      drop(g.url);
+      item.remove();
+      document.querySelector<HTMLElement>('[data-journal-empty]')!.hidden = list.childElementCount > 0;
+    });
+    item.append(link, note, remove);
     list.append(item);
     document.querySelector<HTMLElement>('[data-journal-empty]')!.hidden = true;
   }
@@ -118,6 +124,7 @@ Astro.response.headers.set('Cache-Control', 'no-store');
 <style>
   .journal { list-style: none; padding: 0; margin: 0; max-height: 24rem; overflow-y: auto; }
   .journal :global(li) { display: flex; flex-direction: column; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+  .journal :global(button) { align-self: flex-start; margin-top: 0.25rem; cursor: pointer; font: inherit; font-size: 0.85rem; }
   .settings-api { overflow-wrap: anywhere; }
   .heroes button { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 110px; cursor: pointer; font: inherit; border-radius: 16px; }
   .heroes img { width: auto; height: 84px; }

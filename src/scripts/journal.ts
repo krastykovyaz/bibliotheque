@@ -4,6 +4,10 @@ const KEY = 'gift-journal';
 export function journal(): Gift[] {
   try { const list = JSON.parse(localStorage.getItem(KEY) ?? '[]'); return Array.isArray(list) ? list : []; } catch { return []; }
 }
+// A present the person decided not to give is taken off the list.
+export function drop(url: string) {
+  try { localStorage.setItem(KEY, JSON.stringify(journal().filter((g) => g.url !== url))); } catch {}
+}
 // A gift is written down when its link is taken: copied, looked at or downloaded as a card.
 document.addEventListener('click', (e) => {
   if (!(e.target instanceof Element) || !e.target.closest('[data-copy], [data-see], [data-postcard], [data-download]')) return;
