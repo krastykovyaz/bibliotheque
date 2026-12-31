@@ -3,14 +3,14 @@
 // the picture itself comes from Wikimedia Commons in the visitor's browser.
 import Layout from '../layouts/Layout.astro';
 import ShelfToggle from '../components/ShelfToggle.astro';
-import { childrenPosters, grownPosters, childrenPhotos, grownPhotos, childrenStamps, grownStamps } from '../lib/posters';
+import { childrenPosters, grownPosters, childrenPhotos, grownPhotos, childrenStamps, grownStamps, childrenPostcards, grownPostcards, ballet as balletList } from '../lib/posters';
 import SortBar from '../components/SortBar.astro';
 import { pageUrl, type UiLang } from '../lib/i18n';
 
-interface Props { lang: UiLang; kids?: boolean; photo?: boolean; stamp?: boolean }
-const { lang, kids = false, photo = false, stamp = false } = Astro.props;
-const posters = stamp ? (kids ? childrenStamps : grownStamps) : photo ? (kids ? childrenPhotos : grownPhotos) : kids ? childrenPosters : grownPosters;
-const section = stamp ? 'stamps' : photo ? 'photos' : 'posters';
+interface Props { lang: UiLang; kids?: boolean; photo?: boolean; stamp?: boolean; ballet?: boolean; postcard?: boolean }
+const { lang, kids = false, photo = false, stamp = false, ballet = false, postcard = false } = Astro.props;
+const posters = postcard ? (kids ? childrenPostcards : grownPostcards) : ballet ? balletList : stamp ? (kids ? childrenStamps : grownStamps) : photo ? (kids ? childrenPhotos : grownPhotos) : kids ? childrenPosters : grownPosters;
+const section = postcard ? 'postcards' : ballet ? 'ballet' : stamp ? 'stamps' : photo ? 'photos' : 'posters';
 const path = `${kids ? '/children' : ''}/${section}/`;
 const ru = lang === 'ru';
 const s = ru
@@ -25,13 +25,19 @@ if (photo) Object.assign(s, ru
 if (stamp) Object.assign(s, ru
   ? { title: kids ? 'Марки для детей' : 'Почтовые марки', intro: 'Старые почтовые марки и их короткие истории. Нажмите на марку.' }
   : { title: kids ? 'Stamps for children' : 'Stamps', intro: 'Old postage stamps and their short stories. Tap a stamp.' });
+if (postcard) Object.assign(s, ru
+  ? { title: kids ? 'Старые открытки для детей' : 'Старые открытки', intro: 'Старинные рисованные открытки: сказки, загадки, праздники, и короткая история каждой. Нажмите на открытку.' }
+  : { title: kids ? 'Old postcards for children' : 'Old postcards', intro: 'Old illustrated postcards of tales, riddles and holidays, each with its short story. Tap a postcard.' });
+if (ballet) Object.assign(s, ru
+  ? { title: 'Балет', intro: 'Эскизы костюмов и декораций Леона Бакста для русского балета.' }
+  : { title: 'Ballet', intro: 'Léon Bakst’s costume and stage designs for the Russian ballet.' });
 ---
 
 <Layout lang={lang} path={path} title={s.title} description={s.intro}>
   <ShelfToggle lang={lang} current={section} art={!kids} />
   <h1>{s.title}</h1>
   <SortBar lang={lang} />
-  <ul class="grid" data-sort-grid data-show="all" data-stamps={stamp || undefined}>
+  <ul class="grid" data-sort-grid data-show="all" data-stamps={stamp || ballet || postcard || undefined}>
     {posters.map((p, i) => {
       const hook = ru ? p.hook_ru : p.hook_en, title = ru ? p.title_ru : p.title_en;
       return (
@@ -40,7 +46,7 @@ if (stamp) Object.assign(s, ru
             <img src={p.image} alt="" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" referrerpolicy="no-referrer" />
             <span class="over">
               <span class="hook">{hook || title}</span>
-              <span>{hook ? `${title}, ${p.year}` : p.year || (p as any).by}</span>
+              <span>{hook ? [title, p.year].filter(Boolean).join(', ') : p.year || (p as any).by || 'Léon Bakst'}</span>
             </span>
           </a>
         </li>

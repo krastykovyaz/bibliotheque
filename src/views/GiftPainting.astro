@@ -4,7 +4,7 @@
 import Layout from '../layouts/Layout.astro';
 import { asset, type UiLang } from '../lib/i18n';
 import { paintings as list } from '../lib/paintings';
-import { posters, photos, stamps } from '../lib/posters';
+import { posters, photos, stamps, postcards, ballet } from '../lib/posters';
 import { music, track } from '../lib/music';
 import moods from '../../data/painting_music.json';
 import '../styles/gift.css';
@@ -13,7 +13,7 @@ import GiftPicker from '../components/GiftPicker.astro';
 import { paintingPicks } from '../lib/picks';
 
 // The same page gives a poster, an old photograph or a stamp: only the list, the words about it and the address differ.
-type Kind = 'painting' | 'poster' | 'photo' | 'stamp';
+type Kind = 'painting' | 'poster' | 'photo' | 'stamp' | 'postcard';
 interface Props { lang: UiLang; kind?: Kind }
 const { lang, kind = 'painting' } = Astro.props;
 const ru = lang === 'ru';
@@ -24,11 +24,13 @@ const own: Record<Exclude<Kind, 'painting'>, Partial<typeof s>> = ru
   ? {
     poster: { title: 'Подарить плакат открыткой', intro: 'Выберите плакат, напишите пару слов и отправьте ссылку.', shareText: 'Откройте матрёшку: внутри поздравление и плакат.', pick: 'Плакат', painter: 'Год' },
     photo: { title: 'Подарить старую фотографию открыткой', intro: 'Выберите фотографию, напишите пару слов и отправьте ссылку.', shareText: 'Откройте матрёшку: внутри поздравление и старая фотография.', pick: 'Фотография', painter: 'Год' },
+    postcard: { title: 'Подарить старинную открытку', intro: 'Выберите открытку, напишите пару слов и отправьте ссылку.', shareText: 'Откройте матрёшку: внутри поздравление и старинная открытка.', pick: 'Открытка', painter: 'Художник' },
     stamp: { title: 'Подарить марку открыткой', intro: 'Выберите марку, напишите пару слов и отправьте ссылку.', shareText: 'Откройте матрёшку: внутри поздравление и марка.', pick: 'Марка', painter: 'Год' },
   }
   : {
     poster: { title: 'Give a poster as a postcard', intro: 'Choose a poster, write a few words and send the link.', shareText: 'Open the matryoshka: a greeting and a poster are inside.', pick: 'Poster', painter: 'Year' },
     photo: { title: 'Give an old photograph as a postcard', intro: 'Choose a photograph, write a few words and send the link.', shareText: 'Open the matryoshka: a greeting and an old photograph are inside.', pick: 'Photograph', painter: 'Year' },
+    postcard: { title: 'Give an old postcard', intro: 'Choose a postcard, write a few words and send the link.', shareText: 'Open the matryoshka: a greeting and an old postcard are inside.', pick: 'Postcard', painter: 'Artist' },
     stamp: { title: 'Give a stamp as a postcard', intro: 'Choose a stamp, write a few words and send the link.', shareText: 'Open the matryoshka: a greeting and a stamp are inside.', pick: 'Stamp', painter: 'Year' },
   };
 if (kind !== 'painting') Object.assign(s, own[kind]);
@@ -38,8 +40,8 @@ const quiet = (title: string) => {
   return { src: track(w, ru).src, name: `${ru ? w.composer_ru : w.composer_en}: ${ru ? w.title_ru : w.title_en}` };
 };
 // some old photographs have no known year
-const shelf = { poster: posters, photo: photos, stamp: stamps };
-const works: any[] = kind === 'painting' ? list : shelf[kind].map((p) => ({ ...p, artist_ru: String(p.year || 'Год неизвестен'), artist_en: String(p.year || 'Year unknown'), year: '' }));
+const shelf = { poster: [...posters, ...ballet], photo: photos, stamp: stamps, postcard: postcards };
+const works: any[] = kind === 'painting' ? list : shelf[kind].map((p) => ({ ...p, artist_ru: kind === 'postcard' ? p.by_ru : String(p.year || 'Год неизвестен'), artist_en: kind === 'postcard' ? p.by : String(p.year || 'Year unknown'), year: '' }));
 const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, artist: ru ? p.artist_ru : p.artist_en, year: p.year, image: p.image, quiet: quiet(p.title_ru) }));
 ---
 
@@ -48,7 +50,7 @@ const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en,
   <h1>{s.title}</h1>
   <p data-intro>{s.intro}</p>
   <GiftKinds current={kind} lang={lang} />
-  <div class:list={['demo', { whole: kind === 'photo' || kind === 'stamp' }]} data-demo data-cards={JSON.stringify(cards)} data-words={JSON.stringify(s)}>
+  <div class:list={['demo', { whole: kind === 'photo' || kind === 'stamp' || kind === 'postcard' }]} data-demo data-cards={JSON.stringify(cards)} data-words={JSON.stringify(s)}>
     <form class="fields gift-form" onsubmit="return false">
       {kind === 'painting' && <GiftPicker lang={lang} picks={paintingPicks} />}
       <label>{s.pick}<select data-pick>{cards.map((c, i) => <option value={c.id}>{c.title} · {c.artist}</option>)}</select></label>

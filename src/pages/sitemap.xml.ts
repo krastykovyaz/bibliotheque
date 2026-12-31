@@ -4,7 +4,7 @@ import { books } from '../lib/books';
 import { pageUrl } from '../lib/i18n';
 import { music } from '../lib/music';
 import { paintings } from '../lib/paintings';
-import { posters, photos, stamps } from '../lib/posters';
+import { posters, photos, stamps, postcards, ballet } from '../lib/posters';
 
 export const GET: APIRoute = ({ site }) => {
   const paths = [
@@ -15,6 +15,10 @@ export const GET: APIRoute = ({ site }) => {
     ...photos.map((p) => `/photos/${p.id}/`),
     '/stamps/', '/children/stamps/',
     ...stamps.map((p) => `/stamps/${p.id}/`),
+    '/postcards/', '/children/postcards/',
+    ...postcards.map((p) => `/postcards/${p.id}/`),
+    ...(ballet.length ? ['/ballet/'] : []),
+    ...ballet.map((p) => `/ballet/${p.id}/`),
     ...posters.map((p) => `/posters/${p.id}/`),
     ...music.map((w) => `/music/${w.id}/`),
   ];

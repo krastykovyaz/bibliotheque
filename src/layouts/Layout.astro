@@ -4,6 +4,7 @@ import '@fontsource-variable/nunito';
 import '../styles/global.css';
 import Booka from '../components/Booka.astro';
 import { ui, pageUrl, asset, type UiLang } from '../lib/i18n';
+import { ballet } from '../lib/posters';
 
 interface Props {
   lang: UiLang;
@@ -41,6 +42,7 @@ const kids = [
   { path: '/children/posters/', label: lang === 'ru' ? 'Плакаты' : 'Posters' },
   { path: '/children/photos/', label: lang === 'ru' ? 'Фото' : 'Photos' },
   { path: '/children/stamps/', label: lang === 'ru' ? 'Марки' : 'Stamps' },
+  { path: '/children/postcards/', label: lang === 'ru' ? 'Открытки' : 'Postcards' },
   { path: '/children/music/', label: lang === 'ru' ? 'Музыка' : 'Music' },
 ];
 
@@ -50,6 +52,8 @@ const art = [
   { path: '/posters/', label: lang === 'ru' ? 'Плакаты' : 'Posters' },
   { path: '/photos/', label: lang === 'ru' ? 'Фото' : 'Photos' },
   { path: '/stamps/', label: lang === 'ru' ? 'Марки' : 'Stamps' },
+  { path: '/postcards/', label: lang === 'ru' ? 'Открытки' : 'Postcards' },
+  ...(ballet.length ? [{ path: '/ballet/', label: lang === 'ru' ? 'Балет' : 'Ballet' }] : []),
 ];
 
 // Decorative shelf of book spines under the header.
@@ -138,7 +142,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     </main>
     <nav class="tabbar" aria-label={lang === 'ru' ? 'Разделы' : 'Sections'}>
       {tabs.map((tab) => (
-        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path.startsWith('/book/') : path.startsWith(tab.path) || (tab.path === '/paintings/' && /^\/(posters|photos|stamps)\//.test(path))) ? 'page' : undefined}>
+        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path.startsWith('/book/') : path.startsWith(tab.path) || (tab.path === '/paintings/' && /^\/(posters|photos|stamps|postcards|ballet)\//.test(path))) ? 'page' : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={tab.icon} /></svg>
           <span>{tab.label}</span>
         </a>

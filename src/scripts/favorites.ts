@@ -3,7 +3,7 @@ export interface Favorite { path: string; title: string; sub: string; img: strin
 const KEY = 'favorites';
 const ru = document.documentElement.lang === 'ru';
 const base = document.documentElement.dataset.base || '/';
-const ITEM = /(?:^|\/)((?:book|paintings|music|posters|photos|stamps)\/[^/]+\/)$/;
+const ITEM = /(?:^|\/)((?:book|paintings|music|posters|photos|stamps|postcards|ballet)\/[^/]+\/)$/;
 
 export const favorites = (): Favorite[] => {
   try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; }
@@ -69,7 +69,7 @@ function gift(path: string, title: string) {
   const a = document.createElement('a');
   a.className = 'fav gift';
   a.dataset.ico = 'gift';
-  a.href = `${base}${ru ? 'ru/' : ''}gift/${kind === 'book' ? '?book=' : kind === 'paintings' ? 'painting/?w=' : kind === 'posters' ? 'poster/?w=' : kind === 'photos' ? 'photo/?w=' : kind === 'stamps' ? 'stamp/?w=' : 'music/?w='}${id}`;
+  a.href = `${base}${ru ? 'ru/' : ''}gift/${kind === 'book' ? '?book=' : kind === 'paintings' ? 'painting/?w=' : kind === 'posters' ? 'poster/?w=' : kind === 'photos' ? 'photo/?w=' : kind === 'stamps' ? 'stamp/?w=' : kind === 'postcards' ? 'postcard/?w=' : kind === 'ballet' ? 'poster/?w=' : 'music/?w='}${id}`;
   a.title = ru ? 'Подарить' : 'Give as a present';
   a.setAttribute('aria-label', `${a.title}: ${title}`);
   return a;
@@ -105,7 +105,7 @@ function menus() {
   for (const li of document.querySelectorAll<HTMLElement>('.grid > li')) {
     const links = [...li.querySelectorAll<HTMLAnchorElement>('a[href]')];
     const paths = links.map((a) => itemPath(a.href));
-    const path = paths.find((p) => p && /^(book|music|paintings|posters|photos|stamps)\//.test(p));
+    const path = paths.find((p) => p && /^(book|music|paintings|posters|photos|stamps|postcards|ballet)\//.test(p));
     if (!path || li.querySelector('.dots')) continue;
     const items = li.querySelectorAll<HTMLElement>(':scope > .fav, :scope > .save');
     if (!items.length) continue;

@@ -1,7 +1,7 @@
 ---
 // Local demo of "give a book": a gift link and a printable dedication page. The message travels only in the
 // address after "#", so it never reaches the server.
-import { posters, photos, stamps } from '../lib/posters';
+import { posters, photos, stamps, postcards } from '../lib/posters';
 import Layout from '../layouts/Layout.astro';
 import { pageUrl, type UiLang } from '../lib/i18n';
 import { books, inLang, authorIn, coverIn } from '../lib/books';
@@ -46,6 +46,7 @@ const list = books
         <li><a href={pageUrl(lang, '/gift/poster/')}><span class="pic"><img src={posters.find((p) => p.id === 'leningrad-zoo')!.image} alt="" referrerpolicy="no-referrer" /></span><b>{ru ? 'Плакат открыткой' : 'A poster as a postcard'}</b><span>{ru ? 'Старый плакат и ваши слова на обороте, в конверте.' : 'An old poster with your words on the back, in an envelope.'}</span></a></li>
         <li><a href={pageUrl(lang, '/gift/photo/')}><span class="pic"><img src={photos[0].image} alt="" referrerpolicy="no-referrer" /></span><b>{ru ? 'Старое фото открыткой' : 'An old photo as a postcard'}</b><span>{ru ? 'Фотография прежней России и ваши слова на обороте.' : 'A photograph of old Russia with your words on the back.'}</span></a></li>
         <li><a href={pageUrl(lang, '/gift/stamp/')}><span class="pic"><img src={stamps[0].image} alt="" referrerpolicy="no-referrer" /></span><b>{ru ? 'Марку открыткой' : 'A stamp as a postcard'}</b><span>{ru ? 'Старая почтовая марка и ваши слова на обороте.' : 'An old postage stamp with your words on the back.'}</span></a></li>
+        <li><a href={pageUrl(lang, '/gift/postcard/')}><span class="pic"><img src={postcards[0].image} alt="" referrerpolicy="no-referrer" /></span><b>{ru ? 'Старинную открытку' : 'An old postcard'}</b><span>{ru ? 'Рисованная открытка прежних лет и ваши слова на обороте.' : 'An illustrated card of long ago with your words on the back.'}</span></a></li>
         <li><a href={pageUrl(lang, '/gift/music/')}><span class="pic"><span class="disc" style={`--c:${colour(music[0])}`}><span>{ru ? music[0].composer_ru : music[0].composer_en}</span></span></span><b>{ru ? 'Музыку в матрёшке' : 'Music in a matryoshka'}</b><span>{ru ? 'Одна композиция, которая заиграет из последней матрёшки.' : 'One piece that starts playing from the last matryoshka.'}</span></a></li>
     </ul>
     <div class="unwrap" data-unwrap data-words={JSON.stringify(w)} hidden aria-live="polite">

@@ -1,8 +1,9 @@
 ---
 // On a phone the shelves of one menu (for children, art) are a toggle at the top of each of them.
 import { pageUrl, type UiLang } from '../lib/i18n';
+import { ballet } from '../lib/posters';
 
-interface Props { lang: UiLang; current: 'books' | 'paintings' | 'posters' | 'photos' | 'stamps' | 'music'; art?: boolean }
+interface Props { lang: UiLang; current: 'books' | 'paintings' | 'posters' | 'photos' | 'stamps' | 'postcards' | 'ballet' | 'music'; art?: boolean }
 const { lang, current, art = false } = Astro.props;
 const ru = lang === 'ru';
 const children = [
@@ -11,6 +12,7 @@ const children = [
   { id: 'posters', path: '/children/posters/', label: ru ? 'Плакаты' : 'Posters' },
   { id: 'photos', path: '/children/photos/', label: ru ? 'Фото' : 'Photos' },
   { id: 'stamps', path: '/children/stamps/', label: ru ? 'Марки' : 'Stamps' },
+  { id: 'postcards', path: '/children/postcards/', label: ru ? 'Открытки' : 'Postcards' },
   { id: 'music', path: '/children/music/', label: ru ? 'Музыка' : 'Music' },
 ];
 const shelves = art ? [
@@ -18,6 +20,8 @@ const shelves = art ? [
   { id: 'posters', path: '/posters/', label: ru ? 'Плакаты' : 'Posters' },
   { id: 'photos', path: '/photos/', label: ru ? 'Фото' : 'Photos' },
   { id: 'stamps', path: '/stamps/', label: ru ? 'Марки' : 'Stamps' },
+  { id: 'postcards', path: '/postcards/', label: ru ? 'Открытки' : 'Postcards' },
+  ...(ballet.length ? [{ id: 'ballet', path: '/ballet/', label: ru ? 'Балет' : 'Ballet' }] : []),
 ] : children;
 ---
 

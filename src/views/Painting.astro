@@ -1,8 +1,10 @@
 ---
+import colourised from '../../data/colourised.json';
+import shorts from '../../data/shorts.json';
 // One painting or poster: the picture, its short story and where it comes from, with the neighbours to walk on to.
 import Layout from '../layouts/Layout.astro';
 import { paintings } from '../lib/paintings';
-import { childrenPosters, grownPosters, posters, childrenPhotos, grownPhotos, photos, childrenStamps, grownStamps, stamps } from '../lib/posters';
+import { childrenPosters, grownPosters, posters, childrenPhotos, grownPhotos, photos, childrenStamps, grownStamps, stamps, childrenPostcards, grownPostcards, postcards, ballet } from '../lib/posters';
 import { pageUrl, type UiLang } from '../lib/i18n';
 
 interface Props { lang: UiLang; id: string }
@@ -10,19 +12,26 @@ const { lang, id } = Astro.props;
 const ru = lang === 'ru';
 const shot = photos.find((x) => x.id === id);
 const mark = stamps.find((x) => x.id === id);
-const poster = shot ?? mark ?? posters.find((x) => x.id === id);
-const kids = !!poster && (shot ? childrenPhotos : mark ? childrenStamps : childrenPosters).includes(poster);
+const dance = ballet.find((x) => x.id === id);
+const card = postcards.find((x) => x.id === id);
+const poster = shot ?? mark ?? card ?? dance ?? posters.find((x) => x.id === id);
+const kids = !!poster && (shot ? childrenPhotos : mark ? childrenStamps : card ? childrenPostcards : childrenPosters).includes(poster);
 // a poster has the same page as a painting; only its shelf, its painter and its source differ
-const shelf: any[] = shot ? (kids ? childrenPhotos : grownPhotos) : mark ? (kids ? childrenStamps : grownStamps) : poster ? (kids ? childrenPosters : grownPosters) : paintings;
+const shelf: any[] = card ? (kids ? childrenPostcards : grownPostcards) : dance ? ballet : shot ? (kids ? childrenPhotos : grownPhotos) : mark ? (kids ? childrenStamps : grownStamps) : poster ? (kids ? childrenPosters : grownPosters) : paintings;
 const at = shelf.findIndex((x) => x.id === id);
 const p = shelf[at];
 const prev = shelf[(at - 1 + shelf.length) % shelf.length];
 const next = shelf[(at + 1) % shelf.length];
-const section = shot ? 'photos' : mark ? 'stamps' : poster ? 'posters' : 'paintings';
+const section = card ? 'postcards' : dance ? 'ballet' : shot ? 'photos' : mark ? 'stamps' : poster ? 'posters' : 'paintings';
 const list = `${kids ? '/children' : ''}/${section}/`;
 const image = poster ? p.image.replace('width=500', 'width=1600') : p.image;
 const title = ru ? p.title_ru : p.title_en;
-const artist = shot ? (shot as any).by : poster ? '' : ru ? p.artist_ru : p.artist_en;
+const tinted = !!shot && colourised.includes(p.id);
+// The second slide of the card: a photograph in colour, or a short film about a painting.
+const film = !poster && shorts.includes(p.id);
+const second = tinted || film;
+const [first, then] = film ? (ru ? ['Картина', 'Видео'] : ['Painting', 'Video']) : ru ? ['Как было снято', 'В цвете'] : ['As photographed', 'In colour'];
+const artist = card ? (ru ? card.by_ru : card.by) : dance ? (ru ? 'Леон Бакст' : 'Léon Bakst') : shot ? (shot as any).by : poster ? '' : ru ? p.artist_ru : p.artist_en;
 const sources: { url: string; name: string }[] = poster ? [{ url: p.commons_page, name: 'Wikimedia Commons' }] : p.sources;
 const s = ru
   ? { all: '← Все картины', from: 'Источник', full: 'Картина на Викискладе', look: 'Нажмите на картину, чтобы приблизить', back: 'Вся картина', screen: 'На весь экран', close: 'Свернуть', prev: 'Предыдущая', next: 'Следующая' }
@@ -30,17 +39,49 @@ const s = ru
 if (poster) Object.assign(s, ru ? { all: '← Все плакаты', from: 'Картинка', full: 'Плакат на Викискладе' } : { all: '← All posters', from: 'Picture', full: 'The poster on Wikimedia Commons' });
 if (shot) Object.assign(s, ru ? { all: '← Все фотографии', full: 'Фотография на Викискладе' } : { all: '← All photos', full: 'The photograph on Wikimedia Commons' });
 if (mark) Object.assign(s, ru ? { all: '← Все марки', full: 'Марка на Викискладе' } : { all: '← All stamps', full: 'The stamp on Wikimedia Commons' });
+if (card) Object.assign(s, ru ? { all: '← Все открытки', full: 'Открытка на Викискладе' } : { all: '← All postcards', full: 'The postcard on Wikimedia Commons' });
+if (dance) Object.assign(s, ru ? { all: '← Весь балет', full: 'Эскиз на Викискладе' } : { all: '← All ballet designs', full: 'The design on Wikimedia Commons' });
 ---
 
 <Layout lang={lang} path={`/${section}/${p.id}/`} title={`${title} · ${artist || p.year}`} description={(ru ? p.hook_ru : p.hook_en) || title} image={image} large>
   <article class="painting">
     <p><a href={pageUrl(lang, list)}>{s.all}</a></p>
+    <div class:list={[second && 'carousel']} data-carousel={second || undefined}>
+      <div class="stage">
+      <div class="track">
     <div class="hung">
       <div class="look" data-zoom tabindex="0" aria-label={s.look}>
         <img src={image} alt={`${title}, ${artist || p.year}`} draggable="false" referrerpolicy="no-referrer" />
         <button type="button" class="corner out" data-zoom-out hidden title={s.back} aria-label={s.back}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" /></svg></button>
       </div>
       <button type="button" class="corner" data-screen-open title={s.screen} aria-label={s.screen}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg></button>
+    </div>
+      {tinted && (
+        <div class="slide">
+          <img src={`/colourised/${p.id}.webp`} alt={title} loading="lazy" draggable="false" />
+        </div>
+      )}
+      {film && (
+        <div class="slide">
+          <video src={`/shorts/${p.id}.mp4`} poster={image} controls playsinline preload="none" aria-label={title}></video>
+        </div>
+      )}
+      </div>
+      {second && (
+        <>
+          <button type="button" class="arrow prev" data-to="0" hidden aria-label={first}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+          <button type="button" class="arrow next" data-to="1" aria-label={then}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+        </>
+      )}
+      </div>
+      {second && (
+        <>
+          <p class="switch">
+            <button type="button" data-to="0" aria-pressed="true">{first}</button>
+            <button type="button" data-to="1" aria-pressed="false">{then}</button>
+          </p>
+        </>
+      )}
     </div>
     <dialog class="screen" data-screen aria-label={title}>
       <div class="look" data-zoom tabindex="0">
@@ -67,6 +108,28 @@ if (mark) Object.assign(s, ru ? { all: '← Все марки', full: 'Марк�
   import { zoomable } from '../scripts/zoom';
   document.querySelectorAll<HTMLElement>('[data-zoom]').forEach(zoomable);
 
+  // Two slides: the photograph, then how it might have looked in colour. Swipe, arrows or the two buttons.
+  document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((car) => {
+    const track = car.querySelector<HTMLElement>('.track')!;
+    const show = () => {
+      const at = Math.round(track.scrollLeft / track.clientWidth);
+      car.querySelectorAll<HTMLElement>('.switch [data-to]').forEach((x) => x.setAttribute('aria-pressed', String(Number(x.dataset.to) === at)));
+      car.querySelectorAll<HTMLElement>('.arrow').forEach((x) => (x.hidden = Number(x.dataset.to) === at));
+      if (at === 0) car.querySelector('video')?.pause();
+    };
+    track.addEventListener('scroll', show, { passive: true });
+    // As wide as the photograph itself: both slides are then the same size and the arrows sit on the picture.
+    const photo = track.querySelector<HTMLImageElement>('.hung img')!;
+    const fit = () => {
+      car.style.maxWidth = '';
+      if (photo.offsetWidth) car.style.maxWidth = `${photo.offsetWidth}px`;
+      show();
+    };
+    if (photo.complete) fit(); else photo.addEventListener('load', fit);
+    addEventListener('resize', fit);
+    car.querySelectorAll<HTMLElement>('[data-to]').forEach((x) => x.addEventListener('click', () => track.scrollTo({ left: Number(x.dataset.to) * track.clientWidth, behavior: 'smooth' })));
+  });
+
   // A dialog over the whole window, not the Fullscreen API: iPhones do not give that to pictures.
   const screen = document.querySelector<HTMLDialogElement>('[data-screen]')!;
   document.querySelector('[data-screen-open]')!.addEventListener('click', () => {
@@ -80,6 +143,22 @@ if (mark) Object.assign(s, ru ? { all: '← Все марки', full: 'Марк�
 </script>
 
 <style>
+  .carousel { position: relative; margin: 0 auto; }
+  .carousel .track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; align-items: center; }
+  .carousel .track::-webkit-scrollbar { display: none; }
+  .carousel .track > * { flex: 0 0 100%; scroll-snap-align: center; }
+  .carousel .hung { width: 100%; }
+  .carousel .look:not(.zoomed) { touch-action: pan-x pan-y; }
+  .slide video { display: block; width: 100%; max-height: 75vh; border-radius: 14px; background: #000; }
+  .slide img { width: 100%; max-height: 75vh; object-fit: contain; margin: 0 auto; border-radius: 14px; }
+  .stage { position: relative; }
+  .arrow { position: absolute; top: calc(50% - 1.2rem); width: 2.4rem; height: 2.4rem; padding: 0; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.55); color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+  .arrow[hidden] { display: none; }
+  .arrow.prev { left: 0.4rem; }
+  .arrow.next { right: 0.4rem; }
+  .switch { display: flex; justify-content: center; gap: 0.5rem; margin: 0.75rem 0 0; }
+  .switch button { border: 2px solid currentColor; border-radius: 999px; background: none; color: inherit; font: inherit; font-weight: 700; padding: 0.3rem 0.9rem; cursor: pointer; opacity: 0.55; }
+  .switch button[aria-pressed='true'] { opacity: 1; }
   .painting { max-width: 46rem; margin: 0 auto; }
   .look { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; overflow: hidden; border-radius: 14px; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); cursor: zoom-in; touch-action: pan-y; user-select: none; }
   .look.zoomed { cursor: grab; touch-action: none; }
