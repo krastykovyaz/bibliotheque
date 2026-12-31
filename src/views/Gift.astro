@@ -26,8 +26,8 @@ const h = ru
 // Size of the reading text in the reader's language, to tell a short story from a long novel.
 const size = (t?: string) => { try { return t ? statSync(`data/${t}`).size : 0; } catch { return 0; } };
 const w = ru
-  ? { hello: 'С днём рождения!', present: 'Вам подарок', open: 'Открыть матрёшку', next: 'Нажмите на матрёшку', author: 'Автор', book: 'Книга', read: 'Открыть книгу', more: 'Следующая матрёшка' }
-  : { hello: 'Happy birthday!', present: 'A present for you', open: 'Open the matryoshka', next: 'Tap the matryoshka', author: 'Author', book: 'The book', read: 'Open the book', more: 'The next matryoshka' };
+  ? { hello: 'С днём рождения!', newYear: 'С Новым годом!', newYearPh: 'С Новым годом! Пусть эта история будет с тобой.', present: 'Вам подарок', open: 'Открыть матрёшку', next: 'Нажмите на матрёшку', author: 'Автор', book: 'Книга', read: 'Открыть книгу', more: 'Следующая матрёшка' }
+  : { hello: 'Happy birthday!', newYear: 'Happy New Year!', newYearPh: 'Happy New Year! May this story stay with you.', present: 'A present for you', open: 'Open the matryoshka', next: 'Tap the matryoshka', author: 'Author', book: 'The book', read: 'Open the book', more: 'The next matryoshka' };
 const list = books
   .map((b) => ({ id: b.id, pdf: (inLang(b, lang) as any).pdf ? asset(`/api/book-pdf/${b.id}-${b.languages[lang] ? lang : 'en'}`) : '', booklet: (inLang(b, lang) as any).bookletDuplex ? asset(`/api/book-pdf/${b.id}-${b.languages[lang] ? lang : 'en'}-booklet`) : '', title: inLang(b, lang).title, author: authorIn(b, lang), cover: asset(coverIn(b, lang)), href: pageUrl(lang, `/book/${b.id}/`), read: (inLang(b, lang) as any).readingParts?.length ? pageUrl(lang, `/read/${b.id}/${b.languages[lang] ? lang : 'en'}/`) : '', size: size((inLang(b, lang) as any).text) / (ru ? 2 : 1) }))
   .sort((a, b) => a.title.localeCompare(b.title, lang));
@@ -161,6 +161,8 @@ const list = books
 
 <script>
   import { knock } from '../scripts/chime';
+  import '../scripts/journal';
+  import { newYear } from '../scripts/season';
   import { catJump, dress, wrapper, wrapParam } from '../scripts/wrapper';
   const root = document.querySelector<HTMLElement>('[data-gift]')!;
   const books: { id: string; title: string; author: string; cover: string; href: string; read: string; size: number }[] = JSON.parse(root.dataset.books!);
@@ -172,13 +174,14 @@ const list = books
   const isGift = books.some((b) => b.id === received.get('b'));
   // the frames as they were written, for the preview to start again from
   const fresh = q('[data-unwrap]').innerHTML;
+  if (newYear()) field('m').placeholder = JSON.parse(q('[data-unwrap]').dataset.words!).newYearPh;
   if (isGift) unwrap(received);
   function unwrap(data: URLSearchParams, preview = false) {
     const box = q('[data-unwrap]');
     const words = JSON.parse(box.dataset.words!);
     const book = books.find((b) => b.id === data.get('b'));
     const text = (n: string, max: number) => (data.get(n) ?? '').trim().slice(0, max);
-    q('[data-u-msg]').textContent = text('m', 400) || words.hello;
+    q('[data-u-msg]').textContent = text('m', 400) || (newYear() ? words.newYear : words.hello);
     q('[data-u-to]').textContent = text('to', 60) ? `${text('to', 60)}!` : words.present;
     q('[data-u-from]').textContent = text('from', 60) ? `— ${text('from', 60)}` : '';
     if (book) {

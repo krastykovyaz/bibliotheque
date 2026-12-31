@@ -48,7 +48,8 @@ Astro.response.headers.set('Cache-Control', 'no-store');
       {HEROES.map((h) => <li><button type="button" class="chip" data-hero={h.id} aria-pressed="false"><img src={h.still} width="230" height="285" alt="" />{h.name[lang]}</button></li>)}
     </ul>
     </div>
-    <h2>{lang === 'ru' ? 'Книгучет' : 'Grandlivre'}</h2>
+    <h2 id="account">{lang === 'ru' ? 'Аккаунт' : 'Account'}</h2>
+    <h3>{lang === 'ru' ? 'Книгучет' : 'Grandlivre'}</h3>
     {message && <p class="note settings-note" role="status">{message}</p>}
     <p class="settings-status">
       {t.glStatus}: <strong>{status === 'connected' ? t.glConnected : status === 'reconnect' ? t.glReconnect : t.glNotConnected}</strong>
@@ -75,6 +76,9 @@ Astro.response.headers.set('Cache-Control', 'no-store');
         </>
       )
     }
+    <h3 id="gift-journal">{lang === 'ru' ? 'История моих подарков' : 'History of my gifts'}</h3>
+    <ul class="journal" data-journal aria-labelledby="gift-journal" data-to={lang === 'ru' ? 'Кому: ' : 'To: '} data-gift={lang === 'ru' ? 'Подарок' : 'A present'}></ul>
+    <p class="settings-hint" data-journal-empty>{lang === 'ru' ? 'Здесь появятся подарки, которые вы приготовите. Список хранится только в этом браузере.' : 'The presents you make will appear here. The list is kept only in this browser.'}</p>
     <h2>{lang === 'ru' ? 'Материалы для ваших роликов' : 'Material for your videos'}</h2>
     <p>{lang === 'ru' ? 'Музыку, обложки, картины и книги агент забирает одним запросом:' : 'Your agent takes the music, covers, paintings and books with one request:'}</p>
     <p class="settings-api"><a href={api}><code>GET {api}</code></a></p>
@@ -87,6 +91,19 @@ Astro.response.headers.set('Cache-Control', 'no-store');
 </Layout>
 
 <script>
+  import { journal } from '../scripts/journal';
+  const list = document.querySelector<HTMLElement>('[data-journal]');
+  if (list) for (const g of journal()) {
+    if (!g.url.startsWith(location.origin + '/')) continue;
+    const item = document.createElement('li');
+    const link = Object.assign(document.createElement('a'), { href: g.url, target: '_blank', rel: 'noopener', textContent: g.title || list.dataset.gift! });
+    const note = document.createElement('small');
+    note.textContent = [g.to && list.dataset.to + g.to, new Date(g.at).toLocaleDateString(document.documentElement.lang)].filter(Boolean).join(' · ');
+    item.append(link, note);
+    list.append(item);
+    document.querySelector<HTMLElement>('[data-journal-empty]')!.hidden = true;
+  }
+
   const buttons = document.querySelectorAll<HTMLButtonElement>('[data-hero]');
   const mark = (name: string) => buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.hero === name)));
   try { const saved = localStorage.getItem('booka-hero'); mark([...buttons].some((b) => b.dataset.hero === saved) ? saved! : 'booka'); } catch {}
@@ -99,6 +116,8 @@ Astro.response.headers.set('Cache-Control', 'no-store');
 </script>
 
 <style>
+  .journal { list-style: none; padding: 0; margin: 0; max-height: 24rem; overflow-y: auto; }
+  .journal :global(li) { display: flex; flex-direction: column; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
   .settings-api { overflow-wrap: anywhere; }
   .heroes button { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 110px; cursor: pointer; font: inherit; border-radius: 16px; }
   .heroes img { width: auto; height: 84px; }
