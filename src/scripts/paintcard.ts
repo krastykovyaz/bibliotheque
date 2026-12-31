@@ -3,7 +3,7 @@
 import { PDFDocument } from 'pdf-lib';
 import { lines, qr, save } from './giftpdf';
 
-export interface PaintCard { image: string; title: string; artist: string; to: string; from: string; message: string; link: string; file: string }
+export interface PaintCard { image: string; title: string; artist: string; to: string; from: string; message: string; link: string; file: string; extra?: boolean }
 
 const script = "'Caveat Variable', cursive";
 const serif = "'Lora Variable', Georgia, serif";
@@ -81,6 +81,40 @@ export async function downloadScreenCard(g: PaintCard) {
   save(await file(canvas, 'image/png'), `${g.file}.png`);
 }
 
+/** The second sheet of a card that comes with a subscription: a card to cut out, with room to write the code by hand. */
+function spotifyCard(g: PaintCard) {
+  const W = 2480;
+  const { canvas, c } = sheet(W, 3508);
+  const x = 240, y = 500, w = W - 480, h = 2300;
+  c.fillStyle = '#10231a';
+  c.beginPath();
+  c.roundRect(x, y, w, h, 80);
+  c.fill();
+  c.fillStyle = '#1db954';
+  c.font = `700 150px ${serif}`;
+  c.fillText('Spotify subscription', W / 2, y + 330, w - 200);
+  c.fillStyle = '#fffaf1';
+  c.font = `700 130px ${script}`;
+  c.fillText(g.to ? `A gift for ${g.to}` : 'A gift for you', W / 2, y + 540, w - 200);
+  c.fillRect(x + 250, y + 720, w - 500, 220);
+  c.font = `60px ${serif}`;
+  c.fillText('Code', W / 2, y + 1040);
+  const code = qr(['https://www.spotify.com/redeem']), n = code.getModuleCount(), cell = Math.floor(620 / n), side = cell * n;
+  const left = (W - side) / 2, top = y + 1140;
+  c.fillStyle = '#fffaf1';
+  c.fillRect(left - 50, top - 50, side + 100, side + 100);
+  c.fillStyle = '#10231a';
+  for (let row = 0; row < n; row++) for (let col = 0; col < n; col++) if (code.isDark(row, col)) c.fillRect(left + col * cell, top + row * cell, cell, cell);
+  c.fillStyle = '#fffaf1';
+  c.font = `64px ${serif}`;
+  c.fillText('Scan, or open spotify.com/redeem', W / 2, top + side + 200);
+  if (g.from) {
+    c.font = `700 110px ${script}`;
+    c.fillText(`— ${g.from}`, W / 2, y + h - 120);
+  }
+  return canvas;
+}
+
 export async function downloadPrintCard(g: PaintCard) {
   const image = await ready(g);
   const W = 2480, H = 3508, half = H / 2; // A4 at 300 dpi
@@ -107,5 +141,9 @@ export async function downloadPrintCard(g: PaintCard) {
   const page = pdf.addPage([595.28, 841.89]);
   const jpg = await pdf.embedJpg(new Uint8Array(await (await file(canvas, 'image/jpeg')).arrayBuffer()));
   page.drawImage(jpg, { x: 0, y: 0, width: 595.28, height: 841.89 });
+  if (g.extra) {
+    const card = await pdf.embedJpg(new Uint8Array(await (await file(spotifyCard(g), 'image/jpeg')).arrayBuffer()));
+    pdf.addPage([595.28, 841.89]).drawImage(card, { x: 0, y: 0, width: 595.28, height: 841.89 });
+  }
   save(new Blob([(await pdf.save()) as BlobPart], { type: 'application/pdf' }), `${g.file}-print.pdf`);
 }

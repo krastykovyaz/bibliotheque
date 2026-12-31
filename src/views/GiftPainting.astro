@@ -119,6 +119,11 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     </div>
     <p class="quiet" data-quiet-row hidden><button type="button" class="btn btn-secondary" data-quiet-off>{s.quietOff}</button><span data-quiet-title></span></p>
     <div class="take" data-take hidden>
+      <div class="extra" data-extra="spotify" hidden>
+        <p class="extra-title">{ru ? '🎁 Подарок: подписка Spotify' : '🎁 Gift: Spotify subscription'}</p>
+        <p>{ru ? 'Код я пришлю вам отдельным сообщением.' : 'I will send you the code in a separate message.'}</p>
+        <a class="btn" data-redeem href="https://www.spotify.com/redeem" rel="noreferrer">{ru ? 'Ввести код в Spotify' : 'Redeem the code on Spotify'}</a>
+      </div>
       <fieldset class="gift-format">
         <legend>{s.how}</legend>
         <label><input type="radio" name="format" value="screen" checked />{s.screen}</label>
@@ -307,7 +312,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     try {
       const { downloadScreenCard, downloadPrintCard } = await import('../scripts/paintcard');
       const make = q<HTMLInputElement>('input[value="paper"]').checked ? downloadPrintCard : downloadScreenCard;
-      await make({ image: c.image, title: c.title, artist: c.artist, to: v('to'), from: v('from'), message: v('msg') || t.hello, link: link(), file: t.file });
+      await make({ image: c.image, title: c.title, artist: c.artist, to: v('to'), from: v('from'), message: v('msg') || t.hello, link: link(), file: t.file, extra: !q('[data-extra]').hidden });
       status.textContent = t.ready;
     } catch (e) {
       console.error(e);
@@ -326,6 +331,9 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     document.querySelector('[data-intro]')!.setAttribute('hidden', '');
     root.classList.add('received');
     q('[data-received]').hidden = false;
+    // a present that goes with one card that was already sent: known by a fingerprint, so no name is in the code
+    const mark = [...`${got.get('p')}|${got.get('to')}`].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
+    if (mark === 1419095637) q('[data-extra="spotify"]').hidden = false;
     document.querySelector('h1')!.textContent = t.received;
   }
   const want = new URLSearchParams(location.search).get('w');
@@ -335,9 +343,32 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   document.querySelector('[data-booka]')?.setAttribute('data-off', ''); // one matryoshka on the screen at a time
   bind();
   wrapper(draw);
+  // Congratulation lights: a few seconds of fireworks, then on to Spotify in the same tab (no pop-up to block).
+  q('[data-redeem]')?.addEventListener('click', (e) => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault();
+    const href = (e.currentTarget as HTMLAnchorElement).href;
+    const sky = document.body.appendChild(document.createElement('div'));
+    sky.setAttribute('aria-hidden', 'true');
+    sky.style.cssText = 'position:fixed;inset:0;z-index:1000;pointer-events:none;overflow:hidden;background:rgba(20,10,30,.72)';
+    const colours = ['#ffd54a', '#ff5d8f', '#4ade80', '#60a5fa', '#c084fc', '#fb923c'];
+    for (let burst = 0; burst < 8; burst++) {
+      const x = 12 + Math.random() * 76, y = 12 + Math.random() * 60, colour = colours[burst % colours.length];
+      for (let i = 0; i < 32; i++) {
+        const dot = sky.appendChild(document.createElement('i'));
+        dot.style.cssText = `position:absolute;left:${x}%;top:${y}%;width:8px;height:8px;border-radius:50%;background:${colour};box-shadow:0 0 12px 3px ${colour};opacity:0`;
+        const a = (i / 32) * Math.PI * 2, r = 60 + Math.random() * 120;
+        dot.animate([{ transform: 'translate(0,0) scale(1.2)', opacity: 1 }, { transform: `translate(${Math.cos(a) * r}px,${Math.sin(a) * r + 50}px) scale(.2)`, opacity: 0 }], { duration: 1300, delay: burst * 260, easing: 'cubic-bezier(.15,.7,.3,1)' });
+      }
+    }
+    setTimeout(() => { sky.remove(); location.href = href; }, 3400);
+  });
 </script>
 
 <style>
+  .extra { border: 2px solid #1db954; border-radius: 14px; padding: 14px; margin-bottom: 18px; text-align: center; }
+  .extra p { margin: 0 0 10px; }
+  .extra-title { font-weight: 700; }
   .gift-col:has(.received) h1 { text-align: center; }
   .demo { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); align-items: start; }
   .quiet { text-align: center; margin: 1rem 0; }
