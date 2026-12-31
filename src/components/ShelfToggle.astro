@@ -2,22 +2,26 @@
 // On a phone the shelves of one menu (for children, art) are a toggle at the top of each of them.
 import { pageUrl, type UiLang } from '../lib/i18n';
 
-interface Props { lang: UiLang; current: 'books' | 'paintings' | 'posters' | 'music'; art?: boolean }
+interface Props { lang: UiLang; current: 'books' | 'paintings' | 'posters' | 'photos' | 'stamps' | 'music'; art?: boolean }
 const { lang, current, art = false } = Astro.props;
 const ru = lang === 'ru';
 const children = [
   { id: 'books', path: '/children/', label: ru ? 'Книги' : 'Books' },
   { id: 'paintings', path: '/children/paintings/', label: ru ? 'Картины' : 'Paintings' },
   { id: 'posters', path: '/children/posters/', label: ru ? 'Плакаты' : 'Posters' },
+  { id: 'photos', path: '/children/photos/', label: ru ? 'Фото' : 'Photos' },
+  { id: 'stamps', path: '/children/stamps/', label: ru ? 'Марки' : 'Stamps' },
   { id: 'music', path: '/children/music/', label: ru ? 'Музыка' : 'Music' },
 ];
 const shelves = art ? [
   { id: 'paintings', path: '/paintings/', label: ru ? 'Картины' : 'Paintings' },
   { id: 'posters', path: '/posters/', label: ru ? 'Плакаты' : 'Posters' },
+  { id: 'photos', path: '/photos/', label: ru ? 'Фото' : 'Photos' },
+  { id: 'stamps', path: '/stamps/', label: ru ? 'Марки' : 'Stamps' },
 ] : children;
 ---
 
-<nav class="shelf-toggle" style={`--n: ${shelves.length}`} aria-label={art ? (ru ? 'Искусство' : 'Art') : ru ? 'Детям' : 'For children'}>
+<nav class:list={['shelf-toggle', { many: shelves.length > 4 }]} style={`--n: ${shelves.length}`} aria-label={art ? (ru ? 'Искусство' : 'Art') : ru ? 'Детям' : 'For children'}>
   {shelves.map((s) => <a href={pageUrl(lang, s.path)} aria-current={s.id === current ? 'page' : undefined}>{s.label}</a>)}
 </nav>
 
@@ -29,5 +33,7 @@ const shelves = art ? [
     /* the toggle already names the page: the heading stays only for screen readers */
     .shelf-toggle + :global(h1) { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .shelf-toggle a[aria-current] { background: var(--accent); color: var(--on-accent); }
+    /* five or six names do not fit in one line: two rows of three */
+    .shelf-toggle.many { grid-template-columns: repeat(3, 1fr); border-radius: 1.4rem; }
   }
 </style>

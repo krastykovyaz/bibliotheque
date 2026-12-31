@@ -39,6 +39,8 @@ const kids = [
   { path: '/children/', label: lang === 'ru' ? 'Книги' : 'Books' },
   { path: '/children/paintings/', label: lang === 'ru' ? 'Картины' : 'Paintings' },
   { path: '/children/posters/', label: lang === 'ru' ? 'Плакаты' : 'Posters' },
+  { path: '/children/photos/', label: lang === 'ru' ? 'Фото' : 'Photos' },
+  { path: '/children/stamps/', label: lang === 'ru' ? 'Марки' : 'Stamps' },
   { path: '/children/music/', label: lang === 'ru' ? 'Музыка' : 'Music' },
 ];
 
@@ -46,6 +48,8 @@ const kids = [
 const art = [
   { path: '/paintings/', label: lang === 'ru' ? 'Картины' : 'Paintings' },
   { path: '/posters/', label: lang === 'ru' ? 'Плакаты' : 'Posters' },
+  { path: '/photos/', label: lang === 'ru' ? 'Фото' : 'Photos' },
+  { path: '/stamps/', label: lang === 'ru' ? 'Марки' : 'Stamps' },
 ];
 
 // Decorative shelf of book spines under the header.
@@ -134,7 +138,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     </main>
     <nav class="tabbar" aria-label={lang === 'ru' ? 'Разделы' : 'Sections'}>
       {tabs.map((tab) => (
-        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path.startsWith('/book/') : path.startsWith(tab.path) || (tab.path === '/paintings/' && path.startsWith('/posters/'))) ? 'page' : undefined}>
+        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path.startsWith('/book/') : path.startsWith(tab.path) || (tab.path === '/paintings/' && /^\/(posters|photos|stamps)\//.test(path))) ? 'page' : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={tab.icon} /></svg>
           <span>{tab.label}</span>
         </a>

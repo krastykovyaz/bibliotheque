@@ -3,14 +3,15 @@
 // the picture itself comes from Wikimedia Commons in the visitor's browser.
 import Layout from '../layouts/Layout.astro';
 import ShelfToggle from '../components/ShelfToggle.astro';
-import { childrenPosters, grownPosters } from '../lib/posters';
+import { childrenPosters, grownPosters, childrenPhotos, grownPhotos, childrenStamps, grownStamps } from '../lib/posters';
 import SortBar from '../components/SortBar.astro';
 import { pageUrl, type UiLang } from '../lib/i18n';
 
-interface Props { lang: UiLang; kids?: boolean }
-const { lang, kids = false } = Astro.props;
-const posters = kids ? childrenPosters : grownPosters;
-const path = kids ? '/children/posters/' : '/posters/';
+interface Props { lang: UiLang; kids?: boolean; photo?: boolean; stamp?: boolean }
+const { lang, kids = false, photo = false, stamp = false } = Astro.props;
+const posters = stamp ? (kids ? childrenStamps : grownStamps) : photo ? (kids ? childrenPhotos : grownPhotos) : kids ? childrenPosters : grownPosters;
+const section = stamp ? 'stamps' : photo ? 'photos' : 'posters';
+const path = `${kids ? '/children' : ''}/${section}/`;
 const ru = lang === 'ru';
 const s = ru
   ? { title: 'Плакаты для детей', intro: 'Старые плакаты о книгах, чтении, школе, цирке и зоопарке, и короткая история каждого. Нажмите на плакат.' }
@@ -18,22 +19,28 @@ const s = ru
 if (!kids) Object.assign(s, ru
   ? { title: 'Плакаты', intro: 'Афиши и плакаты начала века: кино, театр, выставки и стройки. Нажмите на плакат.' }
   : { title: 'Posters', intro: 'Posters from the start of the century: films, theatre, exhibitions and building the new country. Tap a poster.' });
+if (photo) Object.assign(s, ru
+  ? { title: kids ? 'Фотографии для детей' : 'Фотографии', intro: 'Старые фотографии: цветные снимки Прокудина-Горского, Петербург Буллы и другие.' }
+  : { title: kids ? 'Photos for children' : 'Photos', intro: 'Old photographs: Prokudin-Gorsky’s colour pictures, Bulla’s St Petersburg and others.' });
+if (stamp) Object.assign(s, ru
+  ? { title: kids ? 'Марки для детей' : 'Почтовые марки', intro: 'Старые почтовые марки и их короткие истории. Нажмите на марку.' }
+  : { title: kids ? 'Stamps for children' : 'Stamps', intro: 'Old postage stamps and their short stories. Tap a stamp.' });
 ---
 
 <Layout lang={lang} path={path} title={s.title} description={s.intro}>
-  <ShelfToggle lang={lang} current="posters" art={!kids} />
+  <ShelfToggle lang={lang} current={section} art={!kids} />
   <h1>{s.title}</h1>
   <SortBar lang={lang} />
-  <ul class="grid" data-sort-grid data-show="all">
+  <ul class="grid" data-sort-grid data-show="all" data-stamps={stamp || undefined}>
     {posters.map((p, i) => {
       const hook = ru ? p.hook_ru : p.hook_en, title = ru ? p.title_ru : p.title_en;
       return (
-        <li data-title={title} data-author="" data-year={p.year}>
-          <a class="tile" href={pageUrl(lang, `/posters/${p.id}/`)}>
+        <li data-title={title} data-author="" data-year={p.year || undefined}>
+          <a class="tile" href={pageUrl(lang, `/${section}/${p.id}/`)}>
             <img src={p.image} alt="" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" referrerpolicy="no-referrer" />
             <span class="over">
               <span class="hook">{hook || title}</span>
-              <span>{hook ? `${title}, ${p.year}` : p.year}</span>
+              <span>{hook ? `${title}, ${p.year}` : p.year || (p as any).by}</span>
             </span>
           </a>
         </li>
@@ -46,6 +53,8 @@ if (!kids) Object.assign(s, ru
   .tile { position: relative; display: block; width: 100%; border: 0; padding: 0; border-radius: 14px; overflow: hidden; background: #2b211c; color: #fff; font: inherit; text-align: left; text-decoration: none; cursor: pointer; box-shadow: 0 6px 16px rgb(0 0 0 / 0.2); }
   .tile img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; transition: transform 0.3s ease; }
   .tile:hover img, .tile:focus-visible img { transform: scale(1.04); }
+  /* a stamp is shown whole, above its words */
+  [data-stamps] .tile img { box-sizing: border-box; object-fit: contain; object-position: top; padding: 0.8rem 0.8rem 5rem; }
   .over { position: absolute; inset: auto 0 0 0; display: flex; flex-direction: column; gap: 0.35rem; padding: 3.5rem 0.9rem 0.9rem; background: linear-gradient(transparent, rgb(0 0 0 / 0.65) 35%, rgb(0 0 0 / 0.88)); font-size: 0.95rem; }
   .hook { font-weight: 800; font-size: 1.15rem; line-height: 1.35; }
 </style>

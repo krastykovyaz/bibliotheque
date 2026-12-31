@@ -4,13 +4,17 @@ import { books } from '../lib/books';
 import { pageUrl } from '../lib/i18n';
 import { music } from '../lib/music';
 import { paintings } from '../lib/paintings';
-import { posters } from '../lib/posters';
+import { posters, photos, stamps } from '../lib/posters';
 
 export const GET: APIRoute = ({ site }) => {
   const paths = [
     '/', '/children/', '/children/paintings/', '/children/posters/', '/children/music/', '/paintings/', '/posters/', '/music/', '/gift/', '/about/',
     ...books.map((b) => `/book/${b.id}/`),
     ...paintings.map((p) => `/paintings/${p.id}/`),
+    '/photos/', '/children/photos/',
+    ...photos.map((p) => `/photos/${p.id}/`),
+    '/stamps/', '/children/stamps/',
+    ...stamps.map((p) => `/stamps/${p.id}/`),
     ...posters.map((p) => `/posters/${p.id}/`),
     ...music.map((w) => `/music/${w.id}/`),
   ];

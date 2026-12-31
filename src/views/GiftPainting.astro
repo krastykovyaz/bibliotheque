@@ -4,7 +4,7 @@
 import Layout from '../layouts/Layout.astro';
 import { asset, type UiLang } from '../lib/i18n';
 import { paintings as list } from '../lib/paintings';
-import { posters } from '../lib/posters';
+import { posters, stamps } from '../lib/posters';
 import { music, track } from '../lib/music';
 import moods from '../../data/painting_music.json';
 import '../styles/gift.css';
@@ -27,7 +27,7 @@ const quiet = (title: string) => {
   const w = music.find((x) => x.title_ru === ((moods as Record<string, string>)[title] ?? 'Времена года: Июнь (Баркарола)'))!;
   return { src: track(w, ru).src, name: `${ru ? w.composer_ru : w.composer_en}: ${ru ? w.title_ru : w.title_en}` };
 };
-const works: any[] = poster ? posters.map((p) => ({ ...p, artist_ru: String(p.year), artist_en: String(p.year), year: '' })) : list;
+const works: any[] = poster ? [...posters, ...stamps].map((p) => ({ ...p, artist_ru: String(p.year), artist_en: String(p.year), year: '' })) : list;
 const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, artist: ru ? p.artist_ru : p.artist_en, year: p.year, image: p.image, quiet: quiet(p.title_ru) }));
 ---
 

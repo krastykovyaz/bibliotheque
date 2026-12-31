@@ -1,0 +1,7 @@
+---
+import Painting from '../../views/Painting.astro';
+import { stamps } from '../../lib/posters';
+export const getStaticPaths = () => stamps.map((p) => ({ params: { id: p.id } }));
+---
+
+<Painting lang="en" id={Astro.params.id!} />

@@ -7,4 +7,14 @@ export interface Poster { id: string; title_ru: string; title_en: string; year: 
 const found = Object.values(import.meta.glob<{ children: Poster[]; adults: Poster[] }>('../../data/poster_candidates.json', { eager: true, import: 'default' }))[0];
 export const childrenPosters = [...(childrens as Poster[]), ...(found?.children ?? [])];
 export const grownPosters = [...(grown as Poster[]), ...(found?.adults ?? [])];
+// Old photographs, shown with the same cards and pages.
+const shots = Object.values(import.meta.glob<{ children: Poster[]; adults: Poster[] }>('../../data/photos.json', { eager: true, import: 'default' }))[0];
+export const childrenPhotos = shots?.children ?? [];
+export const grownPhotos = shots?.adults ?? [];
+export const photos = [...childrenPhotos, ...grownPhotos];
+// Old postage stamps, the same way.
+const stampFile = Object.values(import.meta.glob<{ children: Poster[]; adults: Poster[] }>('../../data/stamps.json', { eager: true, import: 'default' }))[0];
+export const childrenStamps = stampFile?.children ?? [];
+export const grownStamps = stampFile?.adults ?? [];
+export const stamps = [...childrenStamps, ...grownStamps];
 export const posters = [...childrenPosters, ...grownPosters];
