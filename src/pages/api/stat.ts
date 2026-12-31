@@ -56,7 +56,7 @@ function page(p: string): [string, string, string] | null {
   const ui = s[0] === 'ru' ? (s.shift(), 'ru') : 'en';
   if ((s[0] === 'book' || s[0] === 'read') && BOOKS.has(s[1])) return [s[0], s[1], ui];
   // gifts of music and of a painting are counted apart from gifts of a book
-  if (s.length === 2 && s[0] === 'gift' && (s[1] === 'music' || s[1] === 'painting' || s[1] === 'poster')) return [`gift-${s[1]}`, '', ui];
+  if (s.length === 2 && s[0] === 'gift' && ['music', 'painting', 'poster', 'photo', 'stamp'].includes(s[1])) return [`gift-${s[1]}`, '', ui];
   if (s.length === 2 && PIECES[s[0]]?.has(s[1])) return [KINDS[s[0]], s[1], ui];
   // the children's shelves of paintings, posters and music
   if (s.length === 2 && s[0] === 'children' && PIECES[s[1]]) return [`children-${s[1]}`, '', ui];

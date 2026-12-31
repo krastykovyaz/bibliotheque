@@ -4,7 +4,7 @@
 import Layout from '../layouts/Layout.astro';
 import { asset, type UiLang } from '../lib/i18n';
 import { paintings as list } from '../lib/paintings';
-import { posters, stamps } from '../lib/posters';
+import { posters, photos, stamps } from '../lib/posters';
 import { music, track } from '../lib/music';
 import moods from '../../data/painting_music.json';
 import '../styles/gift.css';
@@ -12,33 +12,45 @@ import GiftKinds from '../components/GiftKinds.astro';
 import GiftPicker from '../components/GiftPicker.astro';
 import { paintingPicks } from '../lib/picks';
 
-// The same page gives a poster: only the list, the words about it and the address differ.
-interface Props { lang: UiLang; poster?: boolean }
-const { lang, poster = false } = Astro.props;
+// The same page gives a poster, an old photograph or a stamp: only the list, the words about it and the address differ.
+type Kind = 'painting' | 'poster' | 'photo' | 'stamp';
+interface Props { lang: UiLang; kind?: Kind }
+const { lang, kind = 'painting' } = Astro.props;
 const ru = lang === 'ru';
 const s = ru
   ? { title: 'Подарить картину открыткой', intro: 'Выберите картину, напишите пару слов и отправьте ссылку.', shareTitle: 'Вам подарок в матрёшке', shareText: 'Откройте матрёшку: внутри поздравление и картина.', pick: 'Картина', to: 'Кому', msg: 'Поздравление', from: 'От кого', by: 'От', toValue: 'Маша', msgValue: 'С Новым годом! Пусть будет много света.', fromValue: 'дедушка Саша', copy: 'Скопировать ссылку на подарок', copied: 'Ссылка скопирована, отправьте её.', restart: 'Начать вручение заново', link: 'Ссылка на подарок', open: 'Открыть матрёшку', tap: 'Нажмите на матрёшку', next: 'Следующая матрёшка', painter: 'Художник', pack: 'Убрать в конверт', how: 'Как забрать подарок', screen: 'Электронная открытка', paper: 'Для печати', paperHint: 'Лист A4: распечатайте с одной стороны и сложите пополам по пунктиру. С одной стороны будет картина, с другой поздравление и QR-код электронного подарка.', download: 'Скачать', again: 'Открыть ещё раз', see: 'Посмотреть, что увидят', own: 'Подарить свою открытку', present: 'Вам подарок', hello: 'С праздником!', making: 'Готовим…', ready: 'Открытка скачана.', failed: 'Не получилось скачать. Попробуйте ещё раз.', received: 'Вам открытка', file: 'otkrytka', quietOff: 'Выключить музыку', quietOn: 'Включить музыку' }
   : { title: 'Give a painting as a postcard', intro: 'Choose a painting, write a few words and send the link.', shareTitle: 'A present in a matryoshka', shareText: 'Open the matryoshka: a greeting and a painting are inside.', pick: 'Painting', to: 'For', msg: 'Greeting', from: 'From', by: 'From', toValue: 'Masha', msgValue: 'Happy New Year! May it be full of light.', fromValue: 'Grandpa Sasha', copy: 'Copy the gift link', copied: 'Link copied, now send it.', restart: 'Start over', link: 'Gift link', open: 'Open the matryoshka', tap: 'Tap the matryoshka', next: 'The next matryoshka', painter: 'Painter', pack: 'Put it in the envelope', how: 'How to keep your present', screen: 'Electronic postcard', paper: 'To print', paperHint: 'One A4 sheet: print it on one side and fold in half along the dashed line. The painting is on one side, the greeting and a QR code of the electronic gift on the other.', download: 'Download', again: 'Open again', see: 'See what they will get', own: 'Send a postcard yourself', present: 'A present for you', hello: 'Best wishes!', making: 'Preparing…', ready: 'The postcard is downloaded.', failed: 'The download failed. Please try again.', received: 'A postcard for you', file: 'postcard', quietOff: 'Turn the music off', quietOn: 'Turn the music on' };
-if (poster) Object.assign(s, ru
-  ? { title: 'Подарить плакат открыткой', intro: 'Выберите плакат, напишите пару слов и отправьте ссылку.', shareText: 'Откройте матрёшку: внутри поздравление и плакат.', pick: 'Плакат', painter: 'Год' }
-  : { title: 'Give a poster as a postcard', intro: 'Choose a poster, write a few words and send the link.', shareText: 'Open the matryoshka: a greeting and a poster are inside.', pick: 'Poster', painter: 'Year' });
+const own: Record<Exclude<Kind, 'painting'>, Partial<typeof s>> = ru
+  ? {
+    poster: { title: 'Подарить плакат открыткой', intro: 'Выберите плакат, напишите пару слов и отправьте ссылку.', shareText: 'Откройте матрёшку: внутри поздравление и плакат.', pick: 'Плакат', painter: 'Год' },
+    photo: { title: 'Подарить старую фотографию открыткой', intro: 'Выберите фотографию, напишите пару слов и отправьте ссылку.', shareText: 'Откройте матрёшку: внутри поздравление и старая фотография.', pick: 'Фотография', painter: 'Год' },
+    stamp: { title: 'Подарить марку открыткой', intro: 'Выберите марку, напишите пару слов и отправьте ссылку.', shareText: 'Откройте матрёшку: внутри поздравление и марка.', pick: 'Марка', painter: 'Год' },
+  }
+  : {
+    poster: { title: 'Give a poster as a postcard', intro: 'Choose a poster, write a few words and send the link.', shareText: 'Open the matryoshka: a greeting and a poster are inside.', pick: 'Poster', painter: 'Year' },
+    photo: { title: 'Give an old photograph as a postcard', intro: 'Choose a photograph, write a few words and send the link.', shareText: 'Open the matryoshka: a greeting and an old photograph are inside.', pick: 'Photograph', painter: 'Year' },
+    stamp: { title: 'Give a stamp as a postcard', intro: 'Choose a stamp, write a few words and send the link.', shareText: 'Open the matryoshka: a greeting and a stamp are inside.', pick: 'Stamp', painter: 'Year' },
+  };
+if (kind !== 'painting') Object.assign(s, own[kind]);
 // the quiet piece under each painting, chosen for its mood
 const quiet = (title: string) => {
   const w = music.find((x) => x.title_ru === ((moods as Record<string, string>)[title] ?? 'Времена года: Июнь (Баркарола)'))!;
   return { src: track(w, ru).src, name: `${ru ? w.composer_ru : w.composer_en}: ${ru ? w.title_ru : w.title_en}` };
 };
-const works: any[] = poster ? [...posters, ...stamps].map((p) => ({ ...p, artist_ru: String(p.year), artist_en: String(p.year), year: '' })) : list;
+// some old photographs have no known year
+const shelf = { poster: posters, photo: photos, stamp: stamps };
+const works: any[] = kind === 'painting' ? list : shelf[kind].map((p) => ({ ...p, artist_ru: String(p.year || 'Год неизвестен'), artist_en: String(p.year || 'Year unknown'), year: '' }));
 const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en, artist: ru ? p.artist_ru : p.artist_en, year: p.year, image: p.image, quiet: quiet(p.title_ru) }));
 ---
 
-<Layout lang={lang} path={poster ? '/gift/poster/' : '/gift/painting/'} title={s.title} description={s.intro} noindex image={asset(`/gift-og-${lang}.jpg`)} share={{ title: s.shareTitle, description: s.shareText }}>
+<Layout lang={lang} path={`/gift/${kind}/`} title={s.title} description={s.intro} noindex image={asset(`/gift-og-${lang}.jpg`)} share={{ title: s.shareTitle, description: s.shareText }}>
   <div class="gift-col">
   <h1>{s.title}</h1>
   <p data-intro>{s.intro}</p>
-  <GiftKinds current={poster ? 'poster' : 'painting'} lang={lang} />
-  <div class="demo" data-demo data-cards={JSON.stringify(cards)} data-words={JSON.stringify(s)}>
+  <GiftKinds current={kind} lang={lang} />
+  <div class:list={['demo', { whole: kind === 'photo' || kind === 'stamp' }]} data-demo data-cards={JSON.stringify(cards)} data-words={JSON.stringify(s)}>
     <form class="fields gift-form" onsubmit="return false">
-      {!poster && <GiftPicker lang={lang} picks={paintingPicks} />}
+      {kind === 'painting' && <GiftPicker lang={lang} picks={paintingPicks} />}
       <label>{s.pick}<select data-pick>{cards.map((c, i) => <option value={c.id}>{c.title} · {c.artist}</option>)}</select></label>
       <figure class="gift-chosen"><img data-chosen alt="" decoding="async" /><figcaption data-chosen-name></figcaption></figure>
       <label>{s.to}<input data-in="to" value={s.toValue} maxlength="60" /></label>
@@ -296,6 +308,9 @@ const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en,
   });
   // Opened by a gift link: only the matryoshka, then the choice of how to take it.
   const got = new URLSearchParams(location.hash.slice(1));
+  // stamps used to be given from the poster page: such a link moves on to the stamp page
+  const asked = got.get('p') ?? new URLSearchParams(location.search).get('w') ?? '';
+  if (/\/gift\/poster\/?$/.test(location.pathname) && asked.startsWith('stamp-')) location.replace(location.pathname.replace(/poster\/?$/, 'stamp/') + location.search + location.hash);
   if (cards.some((x) => x.id === got.get('p'))) {
     pick.value = got.get('p')!;
     for (const n of ['to', 'msg', 'from']) q<HTMLInputElement>(`[data-in="${n}"]`).value = (got.get(n) ?? '').slice(0, n === 'msg' ? 200 : 60);
@@ -333,6 +348,7 @@ const cards = works.map((p) => ({ id: p.id, title: ru ? p.title_ru : p.title_en,
   .full[hidden] { display: none; }
   .scene > .after { z-index: 8; }
   .full img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .demo.whole .full img, .demo.whole .side img { object-fit: contain; }
 
   .unwrap { max-width: 28rem; margin: 1.5rem auto; text-align: center; overflow-wrap: anywhere; }
   .scene { overflow: hidden; background: var(--card); border: 2px solid var(--line); border-radius: 1rem; padding: 2rem 1.25rem; animation: appear 0.5s ease-out; }

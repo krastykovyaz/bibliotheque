@@ -69,7 +69,7 @@ function gift(path: string, title: string) {
   const a = document.createElement('a');
   a.className = 'fav gift';
   a.dataset.ico = 'gift';
-  a.href = `${base}${ru ? 'ru/' : ''}gift/${kind === 'book' ? '?book=' : kind === 'paintings' ? 'painting/?w=' : kind === 'posters' || kind === 'stamps' ? 'poster/?w=' : 'music/?w='}${id}`;
+  a.href = `${base}${ru ? 'ru/' : ''}gift/${kind === 'book' ? '?book=' : kind === 'paintings' ? 'painting/?w=' : kind === 'posters' ? 'poster/?w=' : kind === 'photos' ? 'photo/?w=' : kind === 'stamps' ? 'stamp/?w=' : 'music/?w='}${id}`;
   a.title = ru ? 'Подарить' : 'Give as a present';
   a.setAttribute('aria-label', `${a.title}: ${title}`);
   return a;
@@ -117,7 +117,7 @@ function menus() {
     const menu = document.createElement('div');
     menu.className = 'dots-menu';
     // heart, save, gift, share
-    menu.append(...[...items, ...(path.startsWith('photos/') ? [] : [gift(path, li.dataset.title ?? '')])].sort((a, b) => rank(a) - rank(b)));
+    menu.append(...[...items, gift(path, li.dataset.title ?? '')].sort((a, b) => rank(a) - rank(b)));
     const open = (on: boolean) => { menu.hidden = !on; dots.setAttribute('aria-expanded', String(on)); };
     dots.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); open(menu.hidden); });
     document.addEventListener('click', (e) => { if (!menu.hidden && !li.contains(e.target as Node)) open(false); });
