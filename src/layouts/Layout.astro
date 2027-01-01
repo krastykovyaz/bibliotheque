@@ -190,6 +190,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     addEventListener('pointerdown', (e) => shut(e.target as Node));
     addEventListener('keydown', (e) => { if (e.key === 'Escape') shut(); });
     import '../scripts/lang.ts';
+    import '../scripts/keyboard.ts';
     import '../scripts/search.ts';
     import '../scripts/booka.ts';
     import '../scripts/stats.ts';
