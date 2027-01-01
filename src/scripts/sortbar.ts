@@ -1,8 +1,8 @@
 // Sorting, "how many to show" and the number of cards shown, above a card grid (home page and Children page).
 // Cards carry data-title, data-author and data-year. The choices are kept in the address (?sort=..&show=..), no storage.
-// The search box (search.ts) hides cards (hidden) and sends "cardschange"; the limit hides the rest with data-cut.
+// The limit hides the cards of the other pages with data-cut.
 const bar = document.querySelector<HTMLElement>('[data-sortbar]');
-const grid = document.querySelector<HTMLElement>('[data-search-grid], [data-sort-grid]');
+const grid = document.querySelector<HTMLElement>('[data-sort-grid]');
 const count = bar?.querySelector<HTMLElement>('[data-count]');
 
 type Item = { el: HTMLElement; i: number; title: string; author: string; year: number | null };
@@ -168,7 +168,7 @@ if (bar && grid && count) {
     const url = new URL(location.href);
     if (sort === 'shelf') url.searchParams.delete('sort');
     else url.searchParams.set('sort', sort);
-    if (show === (grid.dataset.show ?? '48')) url.searchParams.delete('show');
+    if (show === (grid.dataset.show ?? '24')) url.searchParams.delete('show');
     else url.searchParams.set('show', show);
     history.replaceState(null, '', url);
     refresh();
@@ -176,15 +176,10 @@ if (bar && grid && count) {
 
   const params = new URL(location.href).searchParams;
   sort = sorters[params.get('sort') ?? ''] ? (params.get('sort') as string) : 'shelf';
-  const usual = grid.dataset.show ?? '48'; // a grid may ask for its own default
+  const usual = grid.dataset.show ?? '24'; // a grid may ask for its own default
   show = limits.includes(params.get('show') ?? '') ? (params.get('show') as string) : usual;
   page = Math.max(0, (Number(params.get('page')) || 1) - 1);
   dropdown(bar.querySelector<HTMLElement>('[data-dd=sort]')!, sort, (v) => ((sort = v), (page = 0), remember(), apply()));
   dropdown(bar.querySelector<HTMLElement>('[data-dd=show]')!, show, (v) => ((show = v), (page = 0), remember(), apply()));
-  grid.addEventListener('cardschange', () => {
-    page = 0;
-    remember();
-    refresh();
-  });
   apply();
 }

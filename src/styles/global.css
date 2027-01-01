@@ -173,16 +173,26 @@ main.wrap {
 /* Home grid: 1 column on phones, 2 on tablets, 3-4 on desktop */
 .grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
   list-style: none;
   margin: 0;
   padding: 0;
 }
-@media (min-width: 600px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+/* two in a row on a phone: everything on the card a little smaller */
+@media (max-width: 599px) {
+  .sort-field:has([data-dd='show']) { display: none; } /* always 24 at a time */
+  .grid { gap: 0.75rem; }
+  .grid .card { padding: 0.55rem; gap: 0.5rem; }
+  .grid .card h2 { font-size: 1.05rem; line-height: 1.2; overflow-wrap: anywhere; }
+  .grid .card-link img { margin-bottom: 0.5rem; }
+  .grid .card-author { font-size: 0.82rem; }
+  .grid .tile .over { padding: 2.5rem 0.6rem 0.6rem; font-size: 0.78rem; gap: 0.2rem; }
+  .grid .tile .hook { font-size: 0.92rem; line-height: 1.25; }
+  .grid .record { padding: 0.6rem; }
+  .grid .record .hook { font-size: 1.15rem; }
+  .grid .record .name { font-size: 0.78rem; }
+  .grid .cover-soon .cs-title { font-size: 1.1rem; }
 }
 @media (min-width: 900px) {
   .grid {
@@ -234,17 +244,19 @@ main.wrap {
 }
 .book-cover img {
   width: 100%;
-  max-width: 20rem;
+  max-width: 11rem;
   margin: 0 auto;
   border-radius: 6px;
 }
 @media (min-width: 720px) {
+  .book-cover img { max-width: 20rem; }
   .book {
     grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
     gap: 2.5rem;
     align-items: start;
   }
 }
+.book .description { margin: 1.25rem 0; }
 .book-meta {
   color: var(--accent);
   font-weight: 700;
@@ -537,6 +549,38 @@ main.wrap {
   font: 700 1.9rem/1.15 var(--font-title);
 }
 
+/* EN / RU beside the search */
+.lang-switch { display: flex; margin: 0; border: 2px solid var(--line); border-radius: 999px; background: var(--card); font-weight: 800; font-size: 0.85rem; }
+.lang-switch > * { display: flex; align-items: center; justify-content: center; min-width: 2.5rem; height: 2.5rem; border-radius: 999px; color: var(--text); text-decoration: none; }
+.lang-switch > [aria-current] { background: var(--accent); color: var(--on-accent); }
+.lang-offer { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 1rem; margin: 0.75rem 0 0; padding: 0.5rem 0.5rem 0.5rem 1rem; background: var(--card); border: 2px solid var(--line); border-radius: 14px; font-weight: 700; }
+.lang-offer[hidden] { display: none; }
+.lang-offer button { margin-left: auto; width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--muted); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+@media (max-width: 1099px) {
+  /* the name, the language and the search stay on one line; the other pages are on the line below */
+  .header-row > .nav { order: 1; flex-basis: 100%; }
+}
+@media (max-width: 719px) { .header-row > .nav { justify-content: space-between; gap: 0; } .header-row > .nav > a { font-size: 0.88rem; padding-inline: 0.25rem; } }
+
+/* A book that can be listened to */
+.has-audio { display: inline-flex; align-items: center; line-height: 1.2; gap: 0.35rem; margin-top: 0.4rem; font-weight: 800; font-size: 0.82rem; color: var(--accent); }
+[data-ico='listen'] { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 15v-2a8 8 0 0 1 16 0v2M4 15h3v5H5a1 1 0 0 1-1-1zM20 15h-3v5h2a1 1 0 0 0 1-1z'/%3E%3C/svg%3E"); }
+
+/* What the search finds: under the box while typing, and on the search page */
+.found-drop { position: absolute; z-index: 70; top: calc(100% + 0.4rem); right: 0; width: max(var(--search-w, 100%), 100%); box-sizing: border-box; max-height: min(70vh, 30rem); overflow-y: auto; padding: 0.35rem; background: var(--card); border: 2px solid var(--line); border-radius: 14px; box-shadow: 0 12px 28px rgba(61, 38, 32, 0.25); }
+.found-drop[hidden] { display: none; }
+.found-drop a, .found-grid a { display: flex; align-items: center; gap: 0.7rem; padding: 0.4rem 0.5rem; border-radius: 9px; color: var(--text); text-decoration: none; }
+.found-drop a:hover, .found-drop a:focus-visible { background: var(--line); }
+.found-grid a:hover b { color: var(--accent); }
+.found-drop img, .found-drop .found-disc { flex: none; width: 2.6rem; height: 3.2rem; object-fit: cover; border-radius: 5px; background: var(--line); }
+.found-grid img, .found-grid .found-disc { flex: none; width: 4rem; height: 5rem; object-fit: cover; border-radius: 6px; background: var(--line); }
+.found-drop .found-disc, .found-grid .found-disc { height: auto; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, var(--c) 0 36%, #241c18 37% 100%); }
+.found-drop a > span:last-child, .found-grid a > span:last-child { min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
+.found-drop b, .found-grid b { overflow-wrap: anywhere; }
+.found-drop small, .found-grid small { color: var(--muted); font-size: 0.82rem; }
+.found-all { margin: 0; padding: 0.6rem 0.5rem; font-weight: 800; }
+.found-drop a.found-all { color: var(--accent); justify-content: center; }
+
 /* Search in the top bar: a magnifier that opens smoothly into a field over the menu.
    Nothing around it moves: the field grows in place and the menu fades out behind it. */
 .header-search {
@@ -596,9 +640,11 @@ main.wrap {
   opacity: 0;
   pointer-events: none;
 }
-@media (min-width: 1100px) {
+@media (min-width: 1280px) {
   .header-search {
-    width: 15rem;
+    flex: 1 1 11rem; /* takes what the menu leaves, longer in Russian */
+    max-width: 15rem;
+    min-width: 0;
   }
   .header-search input,
   .header-search input:focus {
@@ -845,14 +891,6 @@ main.wrap {
   outline-offset: -5px;
 }
 
-.video-soon {
-  margin: 1.25rem 0 0;
-  padding: 0.9rem 1.1rem;
-  border: 2px dashed var(--accent);
-  border-radius: 14px;
-  color: var(--accent);
-  font-weight: 700;
-}
 
 /* A series: one compact row per part until it is played */
 .parts .player:not(.is-playing) {
@@ -1091,7 +1129,7 @@ body.in-shell { overflow: hidden; }
   .tabbar a[aria-current="page"] { font-weight: 800; background: var(--line); }
   body { padding-bottom: calc(4rem + env(safe-area-inset-bottom)); }
   /* the same sections are not listed twice */
-  .site-header .nav > :nth-child(-n+5) { display: none; }
+  .site-header .nav > .in-tabs { display: none; }
   html.js body .booka { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 719px) {

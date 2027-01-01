@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { ui, type UiLang } from '../lib/i18n';
+import { ui, pageUrl, type UiLang } from '../lib/i18n';
 
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
@@ -9,6 +9,12 @@ const title = ru ? 'Избранное' : 'Favourites';
 ---
 <Layout lang={lang} path="/favorites/" title={`${title} | ${ui[lang].site}`} description={title} noindex>
   <h1>{title}</h1>
+  <div class="note" data-fav-empty hidden>
+    <p>{ru ? 'Здесь пока пусто.' : 'Nothing here yet.'}</p>
+    <p>{ru ? 'Чтобы сохранить книгу, картину или музыку, нажмите на сердечко' : 'To keep a book, a picture or a piece of music, press the heart'} <span class="fav" data-ico="heart" aria-hidden="true"></span>. {ru ? 'Оно под названием на странице и за тремя точками на карточке.' : 'It is under the title on a page, and behind the three dots on a card.'}</p>
+    <p>{ru ? 'Список хранится только в этом браузере.' : 'The list is kept only in this browser.'}</p>
+    <p><a class="btn" href={pageUrl(lang, '/books/')}>{ru ? 'Выбрать книгу' : 'Find a book'}</a></p>
+  </div>
   <ul class="grid fav-grid" data-fav-grid></ul>
 </Layout>
 
@@ -17,6 +23,7 @@ const title = ru ? 'Избранное' : 'Favourites';
   const grid = document.querySelector<HTMLElement>('[data-fav-grid]')!;
   function draw() {
     const list = favorites();
+    document.querySelector<HTMLElement>('[data-fav-empty]')!.hidden = list.length > 0;
     grid.replaceChildren(...list.map((f) => {
       const li = document.createElement('li');
       li.className = 'has-fav';

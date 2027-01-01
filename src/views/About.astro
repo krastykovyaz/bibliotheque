@@ -7,6 +7,9 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = ui[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// the address an agent takes the whole list of the site's materials from
+const api = new URL(`${base}/api/materials?lang=${lang}`, Astro.site ?? Astro.url).href;
 ---
 
 <Layout lang={lang} path="/about/" title={`${t.aboutTitle} | ${t.site}`} description={t.aboutP1.slice(0, 150).replace(/\s+\S*$/, '') + '…'}>
@@ -20,5 +23,17 @@ const t = ui[lang];
         : 'We count which pages are opened and which buttons are pressed: daily totals only, with no cookies and nothing about the visitor. We also note whether the visit came from one of our flyers or posts, whether it is the first, and whether such a visitor stays on the page and scrolls: your browser remembers that itself, with no visitor number. If a search finds nothing, we keep the words searched for (with nothing about who searched), so that we know what to add.'}
       {lang === 'ru' ? ' Изображения на странице «Картины» ваш браузер загружает с серверов Викимедиа; истории пересказаны с помощью ИИ, источник указан у каждой.' : ' On the Paintings page your browser loads the pictures from Wikimedia servers; the stories are retold with AI, each with its source.'}
     </p>
+    <h2>{lang === 'ru' ? 'Материалы для ваших роликов' : 'Material for your videos'}</h2>
+    <p>{lang === 'ru' ? 'Музыку, обложки, картины и книги агент забирает одним запросом:' : 'Your agent takes the music, covers, paintings and books with one request:'}</p>
+    <p class="settings-api"><a href={api}><code>GET {api}</code></a></p>
+    <p class="settings-hint">
+      {lang === 'ru'
+        ? 'Берите для своих целей, и для рекламы тоже, с подписью из поля credit. Наши обложки и книги: CC BY 4.0, чужие материалы: по их лицензии (поле license), видео: только ссылка.'
+        : 'Use for your own purposes, advertising included, with the line from "credit". Our covers and books: CC BY 4.0; material by others: under its own licence ("license"); videos: link only.'}
+    </p>
   </div>
 </Layout>
+
+<style>
+  .settings-api { overflow-wrap: anywhere; }
+</style>

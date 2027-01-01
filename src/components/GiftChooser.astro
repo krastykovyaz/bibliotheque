@@ -1,0 +1,20 @@
+---
+// Step 1 of a present: choose it by its picture. The page's own script fills the list (src/scripts/chooser.ts).
+// What is put inside ("Not sure what to give?") stands above the pictures.
+import type { UiLang } from '../lib/i18n';
+interface Props { lang: UiLang; title: string; none?: string }
+const { lang, title, none } = Astro.props;
+const ru = lang === 'ru';
+---
+<section class="chooser" data-chooser>
+  <h2 class="step"><span>1</span> {title}</h2>
+  <div data-chooser-open>
+    <slot />
+    <input type="search" data-chooser-find autocomplete="off" aria-label={ru ? 'Найти' : 'Find'} placeholder={ru ? 'Найти по названию или автору' : 'Find by title or author'} />
+    <ul class="chooser-list" data-chooser-list></ul>
+    <p data-chooser-none hidden>{none ?? (ru ? 'Ничего не найдено' : 'Nothing found')}</p>
+    <button type="button" class="btn btn-secondary" data-chooser-more hidden>{ru ? 'Показать ещё' : 'Show more'}</button>
+  </div>
+  <div data-chooser-chosen hidden><slot name="chosen" /></div>
+  <button type="button" class="btn btn-secondary" data-chooser-again hidden>{ru ? 'Выбрать другое' : 'Choose another'}</button>
+</section>

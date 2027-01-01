@@ -1,0 +1,20 @@
+---
+// One book on a shelf: the cover, the title, the author and, when it can be listened to, a mark.
+import { ui, pageUrl, asset, fill, type UiLang } from '../lib/i18n';
+import { inLang, authorIn, coverIn, type Book } from '../lib/books';
+import { audioOf } from '../lib/audio';
+interface Props { lang: UiLang; book: Book; eager?: boolean }
+const { lang, book, eager = false } = Astro.props;
+const ru = lang === 'ru';
+const b = inLang(book, lang), author = authorIn(book, lang);
+const audio = await audioOf(book);
+const mark = audio.includes(lang) ? (ru ? 'Аудио' : 'Audio') : audio.length ? (ru ? 'Аудио на английском' : 'Audio in Russian') : '';
+---
+<article class="card">
+  <a class="card-link" href={pageUrl(lang, `/book/${book.id}/`)}>
+    <img src={asset(coverIn(book, lang))} width={book.coverWidth} height={book.coverHeight} alt={fill(ui[lang].coverAlt, { title: b.title, author })} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+    <h2>{b.title}</h2>
+    <span class="card-author">{author}</span>
+    {mark && <span class="has-audio" data-ico="listen">{mark}</span>}
+  </a>
+</article>

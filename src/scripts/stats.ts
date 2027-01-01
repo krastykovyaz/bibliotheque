@@ -63,6 +63,7 @@ if (!off() && !navigator.webdriver) {
     ['[data-play], a.watch-btn', 'listen'],
     ['button.play', 'music-play'],
     ['[data-copy]', 'gift-copy'],
+    ['[data-send]', 'gift-share'],
     ['[data-see]', 'gift-see'],
     ['[data-postcard]', 'gift-postcard'],
     ['[data-download]', 'gift-download'],

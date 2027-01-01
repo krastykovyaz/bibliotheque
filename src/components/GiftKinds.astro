@@ -1,33 +1,25 @@
 ---
 // The things that can be given in a matryoshka.
-import { asset, pageUrl, type UiLang } from '../lib/i18n';
-import { HEROES } from '../lib/heroes';
+import { pageUrl, type UiLang } from '../lib/i18n';
 interface Props { current: 'book' | 'painting' | 'poster' | 'photo' | 'stamp' | 'postcard' | 'music'; lang: UiLang }
 const { current, lang } = Astro.props;
 const ru = lang === 'ru';
 const kinds = [['book', ru ? 'Книгу' : 'A book', '/gift/?kind=book'], ['painting', ru ? 'Картину' : 'A painting', '/gift/painting/'], ['poster', ru ? 'Плакат' : 'A poster', '/gift/poster/'], ['photo', ru ? 'Фото' : 'A photo', '/gift/photo/'], ['stamp', ru ? 'Марку' : 'A stamp', '/gift/stamp/'], ['postcard', ru ? 'Открытку' : 'A postcard', '/gift/postcard/'], ['music', ru ? 'Музыку' : 'Music', '/gift/music/']] as const;
-// what the page script needs to dress a present in each figure
-const heroes = Object.fromEntries(HEROES.map((h) => [h.id, { still: h.still, beckon: h.beckon, ms: h.ms, back: h.back, words: ru ? h.ru : h.en }]));
 ---
 <nav class="kinds" aria-label={ru ? 'Что подарить' : 'What to give'} data-kinds>
   {kinds.map(([k, label, path]) => <a href={pageUrl(lang, path)} aria-current={k === current ? 'page' : undefined}>{label}</a>)}
-  <fieldset class="wrapper js-only" data-wrap data-doll={asset('/booka.webp')} data-heroes={JSON.stringify(heroes)}>
-    <legend>{ru ? 'Во что завернуть' : 'Wrap it in'}</legend>
-    <label><input type="radio" name="wrap" value="booka" checked /><img src={asset('/booka.webp')} width="283" height="340" alt="" />{ru ? 'Матрёшка' : 'Matryoshka'}</label>
-    {HEROES.map((h) => <label><input type="radio" name="wrap" value={h.id} /><img src={h.still} width="230" height="285" alt="" />{h.kind[lang]}</label>)}
-  </fieldset>
 </nav>
+
+<script>
+  // on a phone the kinds are one sliding row: bring the current one into sight
+  const row = document.querySelector<HTMLElement>('[data-kinds]')!, now = row.querySelector<HTMLElement>('[aria-current]');
+  if (now) row.scrollLeft = now.offsetLeft - row.offsetLeft - (row.clientWidth - now.offsetWidth) / 2;
+</script>
 
 <style>
   .kinds { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1rem; }
+  @media (max-width: 719px) { .kinds { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.35rem; } .kinds a { flex: none; } }
   .kinds[hidden] { display: none; }
   a { padding: 0.45rem 1.1rem; border: 2px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-weight: 800; text-decoration: none; }
   a[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--card); }
-  .wrapper { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.25rem 0 0; padding: 0; border: 0; }
-  .wrapper legend { font-weight: 800; margin-bottom: 0.35rem; }
-  .wrapper label { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0.9rem; border: 2px solid var(--line); border-radius: 999px; background: var(--card); cursor: pointer; font-weight: 700; }
-  .wrapper label:has(:checked) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
-  .wrapper label:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .wrapper input { position: absolute; opacity: 0; }
-  .wrapper img { width: auto; height: 40px; }
 </style>

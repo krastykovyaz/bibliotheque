@@ -1,7 +1,7 @@
 // Offline support for the installed app. Pages: the network first, the saved copy when there is none.
 // Pictures, styles and scripts: the saved copy first. Video, PDFs and the server routes are left to the network.
 // A recording the reader saved (src/scripts/offline.ts) is played from the saved copy; other audio from the network.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const MUSIC = 'music-v1'; // saved by the reader, kept across versions
 const SHELL = 'shell-v1';
 const PAGES = 'pages-' + VERSION;

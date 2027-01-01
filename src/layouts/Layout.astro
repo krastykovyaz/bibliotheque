@@ -17,9 +17,10 @@ interface Props {
   share?: { title: string; description: string };
   ogType?: string;
   noindex?: boolean;
+  quiet?: boolean; // reading pages: no helper in the corner, no snow
   large?: boolean; // the link preview shows the picture large (a book, a painting, a piece of music)
 }
-const { lang, path, title, description, image, ogType = 'website', noindex = false, share, large = false } = Astro.props;
+const { lang, path, title, description, image, ogType = 'website', noindex = false, share, large = false, quiet = false } = Astro.props;
 const t = ui[lang];
 const enUrl = pageUrl('en', path);
 const ruUrl = pageUrl('ru', path);
@@ -67,7 +68,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
 ---
 
 <!doctype html>
-<html lang={lang} data-base={pageUrl('en', '/')}>
+<html lang={lang} data-base={pageUrl('en', '/')} data-quiet={quiet ? '' : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -111,22 +112,28 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
       <div class="wrap header-row">
         <a class="logo" href={pageUrl(lang, '/')}>{t.site}</a>
         <nav class="nav" aria-label={t.site}>
-          <a href={pageUrl(lang, '/')}>{t.home}</a>
-          <details class="drop">
+          <a class="in-tabs" href={pageUrl(lang, '/')}>{t.home}</a>
+          <a href={pageUrl(lang, '/books/')}>{t.books}</a>
+          <details class="drop in-tabs">
             <summary>{t.children}</summary>
             <ul>{kids.map((k) => <li><a href={pageUrl(lang, k.path)} aria-current={path === k.path ? 'page' : undefined}>{k.label}</a></li>)}</ul>
           </details>
-          <details class="drop">
+          <details class="drop in-tabs">
             <summary>{lang === 'ru' ? 'Искусство' : 'Art'}</summary>
             <ul>{art.map((k) => <li><a href={pageUrl(lang, k.path)} aria-current={path === k.path ? 'page' : undefined}>{k.label}</a></li>)}</ul>
           </details>
-          <a href={pageUrl(lang, '/music/')}>{lang === 'ru' ? 'Музыка' : 'Music'}</a>
-          <a href={pageUrl(lang, '/gift/')}>{lang === 'ru' ? 'Подарить' : 'Gift'}</a>
+          <a class="in-tabs" href={pageUrl(lang, '/music/')}>{lang === 'ru' ? 'Музыка' : 'Music'}</a>
+          <a class="in-tabs" href={pageUrl(lang, '/gift/')}>{lang === 'ru' ? 'Подарить' : 'Gift'}</a>
           <a href={pageUrl(lang, '/favorites/')}>{lang === 'ru' ? 'Избранное' : 'Favourites'}</a>
           <a href={pageUrl(lang, '/about/')}>{t.about}</a>
           <a href={pageUrl(lang, '/settings/')}>{t.settings}</a>
         </nav>
-        <form class="header-search js-only" role="search" action={pageUrl(lang, '/')} method="get">
+        <p class="lang-switch" aria-label={t.uiLang}>
+          {(['en', 'ru'] as const).map((l) => l === lang
+            ? <span aria-current="true">{l.toUpperCase()}</span>
+            : <a href={l === 'ru' ? ruUrl : enUrl} hreflang={l} lang={l} data-to-lang={l} title={l === 'ru' ? 'Русский' : 'English'}>{l.toUpperCase()}</a>)}
+        </p>
+        <form class="header-search js-only" role="search" action={pageUrl(lang, '/search/')} method="get">
           <label class="visually-hidden" for="book-search">{t.searchLabel}</label>
           <input id="book-search" type="search" name="q" autocomplete="off" placeholder={t.searchPlaceholder} />
         </form>
@@ -137,18 +144,25 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
         </div>
       </div>
     </header>
+    {lang === 'en' && (
+      <div class="wrap"><p class="lang-offer" lang="ru" data-lang-offer hidden>
+        <span>Этот сайт есть и на русском.</span>
+        <a class="btn" href={ruUrl} hreflang="ru" data-to-lang="ru">Открыть по-русски</a>
+        <button type="button" data-lang-no aria-label="Закрыть">×</button>
+      </p></div>
+    )}
     <main id="main" class="wrap">
       <slot />
     </main>
     <nav class="tabbar" aria-label={lang === 'ru' ? 'Разделы' : 'Sections'}>
       {tabs.map((tab) => (
-        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path.startsWith('/book/') : path.startsWith(tab.path) || (tab.path === '/paintings/' && /^\/(posters|photos|stamps|postcards|ballet)\//.test(path))) ? 'page' : undefined}>
+        <a href={pageUrl(lang, tab.path)} aria-current={(tab.path === '/' ? path === '/' || path === '/books/' || path.startsWith('/book/') : path.startsWith(tab.path) || (tab.path === '/paintings/' && /^\/(posters|photos|stamps|postcards|ballet)\//.test(path))) ? 'page' : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d={tab.icon} /></svg>
           <span>{tab.label}</span>
         </a>
       ))}
     </nav>
-    <Booka lang={lang} />
+    {!quiet && <Booka lang={lang} />}
     <div class="deck" data-deck hidden>
       <div class="deck-head">
         <span class="deck-disc" aria-hidden="true"><span data-label></span></span>
@@ -175,6 +189,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     const shut = (keep?: Node) => document.querySelectorAll<HTMLDetailsElement>('details.drop[open]').forEach((d) => { if (!keep || !d.contains(keep)) d.open = false; });
     addEventListener('pointerdown', (e) => shut(e.target as Node));
     addEventListener('keydown', (e) => { if (e.key === 'Escape') shut(); });
+    import '../scripts/lang.ts';
     import '../scripts/search.ts';
     import '../scripts/booka.ts';
     import '../scripts/stats.ts';

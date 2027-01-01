@@ -17,7 +17,6 @@ if (root) {
       .then((j) => {
         if (!j || !j.public) return;
         player.hidden = false;
-        player.parentElement?.querySelector<HTMLElement>('[data-soon]')?.setAttribute('hidden', '');
       })
       .catch(() => {});
   });

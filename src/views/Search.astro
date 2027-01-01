@@ -1,0 +1,40 @@
+---
+// All answers of the site's one search: books, music and pictures together (src/scripts/search.ts fills the page).
+import Layout from '../layouts/Layout.astro';
+import { ui, pageUrl, type UiLang } from '../lib/i18n';
+interface Props { lang: UiLang }
+const { lang } = Astro.props;
+const t = ui[lang], ru = lang === 'ru';
+const title = ru ? 'Поиск' : 'Search';
+---
+<Layout lang={lang} path="/search/" title={`${title} | ${t.site}`} description={t.searchLabel} noindex>
+  <div data-search-page>
+    <h1>{title}</h1>
+    <form class="search-form" role="search" action={pageUrl(lang, '/search/')}>
+      <input type="search" name="q" data-search-box autocomplete="off" aria-label={t.searchLabel} placeholder={t.searchPlaceholder} />
+    </form>
+    <noscript><p class="note">{ru ? 'Для поиска нужен JavaScript.' : 'The search needs JavaScript.'} <a href={pageUrl(lang, '/books/')}>{t.backHome}</a></p></noscript>
+    <p class="found-count" role="status" data-search-status data-template={t.searchStatus} data-failed={ru ? 'Поиск не загрузился. Проверьте соединение и попробуйте ещё раз.' : 'The search did not load. Check the connection and try again.'}></p>
+    <div class="chips" data-search-kinds></div>
+    <p class="note" data-search-empty hidden>{t.searchEmpty}</p>
+    <aside class="wish" data-wish hidden role="status" data-title={t.wishTitle} data-free={t.wishFree} data-protected={t.wishProtected}>
+      <button type="button" class="wish-close" data-wish-close aria-label={t.wishClose}>×</button>
+      <p class="wish-title" data-wish-title></p>
+      <p data-wish-text></p>
+    </aside>
+    <ul class="found-grid" data-search-results></ul>
+    <p><button type="button" class="btn btn-secondary" data-search-more hidden>{ru ? 'Показать ещё' : 'Show more'}</button></p>
+  </div>
+</Layout>
+<style is:global>
+  .search-form { position: relative; max-width: 36rem; }
+  .search-form > input { box-sizing: border-box; width: 100%; font: inherit; font-size: 1.1rem; padding: 0.7rem 1.1rem; border: 2px solid var(--text); border-radius: 999px; background: var(--card); color: var(--text); }
+  .search-form .wish { right: auto; left: 0; }
+  .search-form .wish::before { right: auto; left: 1.4rem; }
+  .found-count { color: var(--muted); font-weight: 700; min-height: 1.5em; margin: 0.75rem 0; }
+  [data-search-kinds] { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+  [data-search-kinds] .chip { cursor: pointer; font: inherit; font-weight: 700; }
+  [data-search-kinds] .chip[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .found-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+  .found-grid a { height: 100%; box-sizing: border-box; background: var(--card); border: 2px solid var(--line); border-radius: 12px; }
+</style>

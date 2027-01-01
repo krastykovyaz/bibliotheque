@@ -31,10 +31,10 @@ export async function unpack(text: string): Promise<number> {
 }
 // A gift is written down when its link is taken: copied, looked at or downloaded as a card.
 document.addEventListener('click', (e) => {
-  if (!(e.target instanceof Element) || !e.target.closest('[data-copy], [data-see], [data-postcard], [data-download]')) return;
+  if (!(e.target instanceof Element) || !e.target.closest('[data-copy], [data-send], [data-see], [data-postcard], [data-download]')) return;
   const url = document.querySelector<HTMLInputElement>('[data-link]')?.value;
   if (!url) return;
-  const title = document.querySelector('.gift-chosen figcaption')?.textContent?.trim() ?? '';
-  const to = document.querySelector<HTMLInputElement>('input[name="to"]')?.value.trim() ?? '';
+  const title = document.querySelector('.gift-chosen figcaption, [data-chosen-name]')?.textContent?.trim() ?? '';
+  const to = document.querySelector<HTMLInputElement>('input[name="to"], [data-in="to"]')?.value.trim() ?? '';
   try { localStorage.setItem(KEY, JSON.stringify([{ url, title, to, at: Date.now() }, ...journal().filter((g) => g.url !== url)].slice(0, 1000))); } catch {}
 });

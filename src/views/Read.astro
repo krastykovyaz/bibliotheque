@@ -36,7 +36,7 @@ const title = `${l.title}, ${author}: ${t.readTitle}${pageNo > 1 ? `, ${label.to
 const description = pageNo > 1 ? `${l.title}, ${author}: ${label}.` : `${l.title}, ${author}: ${t.readTitle}. ${first.slice(0, 120).replace(/\s+\S*$/, '')}…`;
 ---
 
-<Layout lang={lang} path={path} title={title} description={description}>
+<Layout lang={lang} path={path} title={title} description={description} quiet>
   <article class="reader" lang={code}>
     <p class="reader-small" lang={lang}><a href={bookUrl}>← {t.readBack}</a></p>
     {

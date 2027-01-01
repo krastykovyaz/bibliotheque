@@ -1,0 +1,20 @@
+---
+// Step 3 of a present: look at it, then send the link (src/scripts/send.ts).
+import { asset, type UiLang } from '../lib/i18n';
+interface Props { lang: UiLang; see: string; copy: string; link: string }
+const { lang, see, copy, link } = Astro.props;
+const ru = lang === 'ru';
+---
+<h2 class="step"><span>3</span> {ru ? 'Отправьте' : 'Send it'}</h2>
+<a class="btn btn-secondary" data-see target="_blank" rel="noopener">{see}</a>
+<div class="send-row" data-present={ru ? 'Вам подарок' : 'A present for you'}>
+  <button type="button" class="btn send-main" data-send="share" hidden>{ru ? 'Поделиться' : 'Share'}</button>
+  <a class="btn" data-send="whatsapp" href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="btn" data-send="telegram" href="https://t.me/share/url" target="_blank" rel="noopener noreferrer">Telegram</a>
+  <button type="button" class="btn send-main" data-copy>{copy}</button>
+</div>
+<input class="gift-link" data-link readonly hidden aria-label={link} />
+<p role="status" data-status></p>
+<script>
+  import '../scripts/send';
+</script>

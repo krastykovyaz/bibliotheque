@@ -1,86 +1,99 @@
 ---
-import SeasonBlock from '../components/SeasonBlock.astro';
+// The front page: four ways in. Each shows a few things and leads to all of them.
 import Layout from '../layouts/Layout.astro';
-import { ui, pageUrl, asset, langName, fill, type UiLang } from '../lib/i18n';
-import { books, inLang, authorIn, coverIn } from '../lib/books';
-import { childAuthors } from '../lib/children';
-import SortBar from '../components/SortBar.astro';
+import SeasonBlock from '../components/SeasonBlock.astro';
+import BookCard from '../components/BookCard.astro';
+import { ui, pageUrl, asset, type UiLang } from '../lib/i18n';
+import { books } from '../lib/books';
+import { audioOf } from '../lib/audio';
+import { music, colour } from '../lib/music';
+import { paintings } from '../lib/paintings';
+import { postcards } from '../lib/posters';
+import '../styles/records.css';
 
-interface Props {
-  lang: UiLang;
-}
+interface Props { lang: UiLang }
 const { lang } = Astro.props;
-const t = ui[lang];
-// Everything a visitor might type for a book: titles and authors in every language, year, audio language names.
-const haystack = (book: (typeof books)[number]) =>
-  [
-    ...Object.values(book.languages).map((l) => l.title),
-    ...Object.values(book.author),
-    String(book.year),
-    ...Object.keys(book.languages).flatMap((c) => [c, langName('en', c), langName('ru', c)]),
-  ].join(' ');
-// The children's stories are searched too: they are hidden cards in the same grid, shown only when a search matches them.
-const norm = (x: string) => x.toLowerCase().replace(/^the\s+/, '').replace(/[^a-zа-яё0-9]+/g, ' ').trim();
-const onShelf = new Set(books.flatMap((b) => Object.values(b.languages).map((l) => norm(l.title))));
-// a story that is already a book on the shelf is not listed a second time
-const childWorks = childAuthors.flatMap((a) => a.works.filter((w) => !w.book && !onShelf.has(norm(w.titleEn)) && !onShelf.has(norm(w.titleRu))).map((w) => ({ a, w })));
-const childHaystack = ({ a, w }: (typeof childWorks)[number]) =>
-  [w.titleEn, w.titleRu, a.nameEn, a.nameRu, String(a.born), String(a.died), 'children for children детям дети для детей'].join(' ');
+const t = ui[lang], ru = lang === 'ru';
+const byId = (ids: string[]) => ids.map((id) => books.find((b) => b.id === id)).filter((b) => b !== undefined);
+const heard: typeof books = [];
+for (const b of books) if ((await audioOf(b)).includes(lang)) heard.push(b);
+const listen = heard.slice(0, 8);
+// the best known, picked by hand; a book that is already above is not shown twice
+const fresh = (list: typeof books, used: typeof books, n: number) => list.filter((b) => !used.includes(b)).slice(0, n);
+const read = fresh(byId(['war-and-peace', 'crime-and-punishment', 'anna-karenina', 'eugene-onegin', 'lady-with-the-little-dog', 'the-overcoat', 'the-queen-of-spades', 'dead-souls', 'a-hero-of-our-time', 'fathers-and-sons', 'the-nose', 'olesya', 'mumu', 'the-gentleman-from-san-francisco', 'the-bronze-horseman', 'how-much-land', 'the-blizzard', 'childhood']), listen, 8);
+const young = fresh([...byId(['the-three-bears', 'the-scarlet-flower', 'kashtanka', 'the-tale-of-tsar-saltan', 'moroz-ivanovich', 'the-tale-of-the-golden-cockerel', 'grey-neck', 'filipok']), ...books.filter((b) => b.kids)].filter((b, i, all) => all.indexOf(b) === i), [...listen, ...read], 8);
+const tunes = music.slice(0, 1);
+const snow = paintings.find((p) => p.title_ru === 'Взятие снежного городка') ?? paintings[0];
+const gifts = [
+  { path: '/gift/?kind=book', img: asset(ru ? (byId(['night-before-christmas'])[0]?.coverRu ?? books[0].cover) : (byId(['night-before-christmas'])[0]?.cover ?? books[0].cover)), name: ru ? 'Книгу' : 'A book' },
+  { path: '/gift/painting/', img: snow.image, name: ru ? 'Картину' : 'A painting' },
+  { path: '/gift/postcard/', img: postcards[0]?.image, name: ru ? 'Открытку' : 'A postcard' },
+  { path: '/gift/music/', disc: colour(tunes[0]), name: ru ? 'Музыку' : 'Music' },
+];
 ---
 
 <Layout lang={lang} path="/" title={`${t.site}: ${t.tagline}`} description={t.intro}>
+  <script is:inline define:vars={{ search: pageUrl(lang, '/search/'), shelf: pageUrl(lang, '/books/') }}>
+    // older links to a search or to a page of the shelf, which was here before
+    var old = new URLSearchParams(location.search);
+    if (old.get('q')) location.replace(search + location.search);
+    else if (old.get('page') || old.get('sort') || old.get('show')) location.replace(shelf + location.search);
+  </script>
   <h1>{t.tagline}</h1>
   <SeasonBlock kind="book" lang={lang} />
-  <p class="visually-hidden" role="status" data-search-status data-template={t.searchStatus}></p>
-  <p class="note js-only" data-search-empty hidden>{t.searchEmpty}</p>
-  <aside class="wish" data-wish hidden role="status" data-title={t.wishTitle} data-free={t.wishFree} data-protected={t.wishProtected}>
-    <button type="button" class="wish-close" data-wish-close aria-label={t.wishClose}>×</button>
-    <p class="wish-title" data-wish-title></p>
-    <p data-wish-text></p>
-  </aside>
-  <SortBar lang={lang} />
-  <ul class="grid" data-search-grid>
-    {
-      books.map((book, i) => {
-        const b = inLang(book, lang);
-        const author = authorIn(book, lang);
-        const href = pageUrl(lang, `/book/${book.id}/`);
-        return (
-          <li data-search={haystack(book)} data-title={b.title} data-author={author} data-year={book.year}>
-            <article class="card">
-              <a class="card-link" href={href}>
-                <img
-                  src={asset(coverIn(book, lang))}
-                  width={book.coverWidth}
-                  height={book.coverHeight}
-                  alt={fill(t.coverAlt, { title: b.title, author })}
-                  loading={i === 0 ? 'eager' : 'lazy'}
-                  decoding="async"
-                />
-                <h2>{b.title}</h2>
-                <span class="card-author">{author}</span>
-              </a>
-            </article>
-          </li>
-        );
-      })
-      }
-      {
-        childWorks.map(({ a, w }) => (
-          <li data-search={childHaystack({ a, w })} data-title={lang === 'ru' ? w.titleRu : w.titleEn} data-author={lang === 'ru' ? a.nameRu : a.nameEn} data-kid hidden>
-            <article class="card">
-              <p class="label">{t.children}</p>
-              <h2>{lang === 'ru' ? w.titleRu : w.titleEn}</h2>
-              <span class="card-author">{lang === 'ru' ? a.nameRu : a.nameEn}</span>
-              {w.url && (
-                <a href={w.url} target="_blank" rel="noopener noreferrer" lang="ru">
-                  {t.childrenOriginal} <span aria-hidden="true">↗</span>
-                  <span class="visually-hidden">{t.newTab}</span>
-                </a>
-              )}
-            </article>
-          </li>
-        ))
-      }
-  </ul>
+
+  <section class="way" aria-labelledby="way-listen">
+    <h2 id="way-listen">{ru ? 'Слушать' : 'Listen'}</h2>
+    <p class="way-all"><a href={pageUrl(lang, '/music/')}>{ru ? 'Вся музыка' : 'All music'} →</a></p>
+    <ul class="strip">
+      {listen.map((book, i) => <li><BookCard lang={lang} book={book} eager={i < 2} /></li>)}
+    </ul>
+  </section>
+
+  <section class="way" aria-labelledby="way-read">
+    <h2 id="way-read">{ru ? 'Читать' : 'Read'}</h2>
+    <p class="way-all"><a href={pageUrl(lang, '/books/')}>{ru ? `Все книги: ${books.length}` : `All ${books.length} books`} →</a></p>
+    <ul class="strip">{read.map((book) => <li><BookCard lang={lang} book={book} /></li>)}</ul>
+  </section>
+
+  <section class="way" aria-labelledby="way-young">
+    <h2 id="way-young">{t.children}</h2>
+    <p class="way-all"><a href={pageUrl(lang, '/children/')}>{ru ? 'Всё для детей' : 'All for children'} →</a></p>
+    <ul class="strip">{young.map((book) => <li><BookCard lang={lang} book={book} /></li>)}</ul>
+  </section>
+
+  <section class="way" aria-labelledby="way-give">
+    <h2 id="way-give">{ru ? 'Подарить' : 'Give a present'}</h2>
+    <p class="way-all"><a href={pageUrl(lang, '/gift/')}>{ru ? 'Все подарки' : 'All presents'} →</a></p>
+    <ul class="give">
+      {gifts.map((g) => (
+        <li><a href={pageUrl(lang, g.path)}>
+          <span class="pic">{g.disc ? <span class="disc" style={`--c:${g.disc}`} aria-hidden="true"><span></span></span> : <img src={g.img} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" />}</span>
+          <b>{g.name}</b>
+        </a></li>
+      ))}
+    </ul>
+  </section>
 </Layout>
+
+<style>
+  .way { display: grid; grid-template-columns: 1fr auto; align-items: baseline; margin: 0 0 1.75rem; }
+  .way h2 { margin: 0; font: 700 2rem/1.1 var(--font-title); }
+  .way-all { margin: 0; font-weight: 700; }
+  .way-all a { display: inline-block; padding: 0.6rem 0; }
+  .strip, .give { grid-column: 1 / -1; min-width: 0; list-style: none; margin: 0.5rem 0 0; }
+  /* one row that slides sideways under the finger; the card cut by the edge shows that there is more */
+  .strip { display: grid; grid-auto-flow: column; grid-auto-columns: min(42%, 11.5rem); gap: 0.75rem; overflow-x: auto; scroll-snap-type: x proximity; padding: 0 0 0.75rem; }
+  @media (hover: none) { .strip { scrollbar-width: none; } }
+  .strip li { scroll-snap-align: start; min-width: 0; }
+  .strip :global(.card) { padding: 0.6rem; }
+  .strip :global(h2) { font-size: 1.05rem; line-height: 1.2; overflow-wrap: anywhere; }
+  .strip :global(.card-author) { font-size: 0.85rem; }
+  .give { display: grid; gap: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0; }
+  @media (min-width: 720px) { .give { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .give a { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 0.75rem; background: var(--card); border: 2px solid var(--line); border-radius: 14px; color: var(--text); text-decoration: none; text-align: center; }
+  .give a:hover { border-color: var(--accent); }
+  .give .pic { display: flex; align-items: center; justify-content: center; width: 100%; height: 8rem; }
+  .give img { max-width: 100%; max-height: 100%; border-radius: 6px; }
+  .give .disc { width: 7.5rem; }
+</style>

@@ -97,7 +97,6 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
               <p class="book-meta" lang={lang}>
                 {author} · {book.year}
               </p>
-              <p class="description">{l.description}</p>
               {live[code] && (
                 <a class="btn watch-btn" href={l.playlist ?? l.youtube} target="_blank" rel="noopener noreferrer" lang={lang}>
                   {t.watch} <span aria-hidden="true">↗</span>
@@ -109,7 +108,7 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
               {/* Reading: the whole text on its own page, or, when only an excerpt exists, the short preview. No registration. */}
               {l.readingParts && l.readingParts.length ? (
                 <div class="preview" lang={lang}>
-                  <a class="btn btn-secondary" href={pageUrl(lang, `/read/${book.id}/${code}/`)}>{t.read}</a>
+                  <a class="btn" href={pageUrl(lang, `/read/${book.id}/${code}/`)}>{t.read}</a>
                 </div>
               ) : (
                 l.previewParagraphs && (
@@ -143,6 +142,7 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
                 </div>
               )}
               </div>
+              <p class="description">{l.description}</p>
               <p class="gift-row" lang={lang}>
                 <a class="btn btn-secondary" href={`${pageUrl(lang, '/gift/')}?book=${book.id}`}>{lang === 'ru' ? 'Подарить эту книгу в матрёшке' : 'Give this book in a matryoshka'}</a>
               </p>
@@ -158,7 +158,6 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
                       <p class="player-hint">{t.playHint}</p>
                     </div>
                   ))}
-                  {!live[code] && <p class="video-soon" data-soon lang={lang}>{t.videoSoon}</p>}
                 </div>
               ) : (
                 <>
@@ -170,7 +169,6 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
                       <p class="player-hint">{t.playHint}</p>
                     </div>
                   )}
-                  {!live[code] && <p class="video-soon" data-soon lang={lang}>{t.videoSoon}</p>}
                 </>
               )}
             </section>

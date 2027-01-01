@@ -1,0 +1,21 @@
+---
+// All the books on one shelf.
+import Layout from '../layouts/Layout.astro';
+import BookCard from '../components/BookCard.astro';
+import SortBar from '../components/SortBar.astro';
+import { ui, type UiLang } from '../lib/i18n';
+import { books, inLang, authorIn } from '../lib/books';
+interface Props { lang: UiLang }
+const { lang } = Astro.props;
+const t = ui[lang], ru = lang === 'ru';
+const title = ru ? 'Все книги' : 'All books';
+---
+<Layout lang={lang} path="/books/" title={`${title} | ${t.site}`} description={ru ? `Русская классика: ${books.length} книг, которые можно читать онлайн или напечатать.` : `Russian classics: ${books.length} books to read online or print.`}>
+  <h1>{title}</h1>
+  <SortBar lang={lang} />
+  <ul class="grid" data-sort-grid>
+    {books.map((book, i) => (
+      <li data-title={inLang(book, lang).title} data-author={authorIn(book, lang)} data-year={book.year}><BookCard lang={lang} book={book} eager={i < 4} /></li>
+    ))}
+  </ul>
+</Layout>

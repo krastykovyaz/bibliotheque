@@ -23,7 +23,7 @@ const KINDS: Record<string, string> = { paintings: 'painting', posters: 'poster'
 // a ceiling on what one minute can add, so a script cannot run the numbers up without limit
 const PER_MINUTE = 300;
 let minute = 0, inMinute = 0;
-const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'music-play', 'give', 'gift-copy', 'gift-see', 'gift-postcard', 'gift-download', 'gift-open', 'stayed', 'scrolled']);
+const CLICKS = new Set(['cover', 'season-read', 'season-gift', 'read', 'preview', 'download-open', 'pdf-screen', 'pdf-a4', 'pdf-booklet', 'listen', 'music-play', 'give', 'gift-copy', 'gift-share', 'gift-see', 'gift-postcard', 'gift-download', 'gift-open', 'stayed', 'scrolled']);
 // the links handed out (?ref=...); what their visitors do is also totalled apart
 const SOURCES = new Set(['flyer-en', 'flyer-ru', 'vk', 'yt-en']);
 const BOTS = /bot|crawl|spider|slurp|headless|preview|facebookexternal|curl|wget|python|monitor/i;

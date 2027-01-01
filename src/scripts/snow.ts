@@ -3,7 +3,7 @@
 const now = new Date();
 const season = now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 15);
 
-if (season && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+if (season && !document.documentElement.hasAttribute('data-quiet') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const canvas = document.createElement('canvas');
   canvas.setAttribute('aria-hidden', 'true');
   canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60';

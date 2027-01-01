@@ -1,0 +1,24 @@
+---
+// What the present is wrapped in: the matryoshka or another figure (src/scripts/wrapper.ts).
+import { asset, type UiLang } from '../lib/i18n';
+import { HEROES } from '../lib/heroes';
+interface Props { lang: UiLang }
+const { lang } = Astro.props;
+const ru = lang === 'ru';
+// what the page script needs to dress a present in each figure
+const heroes = Object.fromEntries(HEROES.map((h) => [h.id, { still: h.still, beckon: h.beckon, ms: h.ms, back: h.back, words: ru ? h.ru : h.en }]));
+---
+<fieldset class="wrapper js-only" data-wrap data-doll={asset('/booka.webp')} data-heroes={JSON.stringify(heroes)}>
+  <legend>{ru ? 'Во что завернуть' : 'Wrap it in'}</legend>
+  <label><input type="radio" name="wrap" value="booka" checked /><img src={asset('/booka.webp')} width="283" height="340" alt="" />{ru ? 'Матрёшка' : 'Matryoshka'}</label>
+  {HEROES.map((h) => <label><input type="radio" name="wrap" value={h.id} /><img src={h.still} width="230" height="285" alt="" />{h.kind[lang]}</label>)}
+</fieldset>
+<style is:global>
+  .wrapper { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; border: 0; min-width: 0; }
+  .wrapper legend { font-weight: 700; margin-bottom: 0.35rem; }
+  .gift-form .wrapper label { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0.7rem; border: 2px solid var(--line); border-radius: 999px; background: var(--card); cursor: pointer; font-weight: 700; }
+  .gift-form .wrapper label:has(:checked) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  .gift-form .wrapper label:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .gift-form .wrapper input { position: absolute; opacity: 0; width: auto; }
+  .wrapper img { width: auto; height: 40px; }
+</style>

@@ -8,7 +8,7 @@ import { posters, photos, stamps, postcards, ballet } from '../lib/posters';
 
 export const GET: APIRoute = ({ site }) => {
   const paths = [
-    '/', '/children/', '/children/paintings/', '/children/posters/', '/children/music/', '/paintings/', '/posters/', '/music/', '/gift/', '/about/',
+    '/', '/books/', '/children/', '/children/paintings/', '/children/posters/', '/children/music/', '/paintings/', '/posters/', '/music/', '/gift/', '/about/',
     ...books.map((b) => `/book/${b.id}/`),
     ...paintings.map((p) => `/paintings/${p.id}/`),
     '/photos/', '/children/photos/',

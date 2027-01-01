@@ -10,7 +10,8 @@ const track = (b: HTMLButtonElement): Track => ({ src: b.dataset.src!, name: b.d
 const queue = (): Track[] => {
   const all = document.querySelector<HTMLElement>('[data-queue]');
   if (all) return JSON.parse(all.dataset.queue!);
-  return buttons().filter((b) => { const li = b.closest('li')!; return !li.hidden && li.offsetParent !== null; }).map(track);
+  const place = (b: HTMLElement) => Number(b.closest('li')!.style.order) || 0; // as sorted, the other pages of the list included
+  return buttons().sort((a, b) => place(a) - place(b)).map(track);
 };
 let dragging = false;
 

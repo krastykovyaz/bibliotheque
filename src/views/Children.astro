@@ -1,9 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import ShelfToggle from '../components/ShelfToggle.astro';
-import { ui, pageUrl, asset, langName, fill, type UiLang } from '../lib/i18n';
-import { books, inLang, authorIn, coverIn } from '../lib/books';
+import { ui, type UiLang } from '../lib/i18n';
+import { books, inLang, authorIn } from '../lib/books';
 import { childAuthors } from '../lib/children';
+import BookCard from '../components/BookCard.astro';
 import SortBar from '../components/SortBar.astro';
 import SeasonBlock from '../components/SeasonBlock.astro';
 
@@ -27,29 +28,9 @@ const planned = childAuthors.flatMap((a) => a.works.filter((w) => !w.book && !on
   <SortBar lang={lang} />
   <ul class="grid" data-sort-grid>
     {
-      shelf.map((book, i) => {
-        const b = inLang(book, lang);
-        const author = authorIn(book, lang);
-        const href = pageUrl(lang, `/book/${book.id}/`);
-        return (
-          <li data-title={b.title} data-author={author} data-year={book.year}>
-            <article class="card">
-              <a class="card-link" href={href}>
-                <img
-                  src={asset(coverIn(book, lang))}
-                  width={book.coverWidth}
-                  height={book.coverHeight}
-                  alt={fill(t.coverAlt, { title: b.title, author })}
-                  loading={i === 0 ? 'eager' : 'lazy'}
-                  decoding="async"
-                />
-                <h2>{b.title}</h2>
-                <span class="card-author">{author}</span>
-              </a>
-            </article>
-          </li>
-        );
-      })
+      shelf.map((book, i) => (
+        <li data-title={inLang(book, lang).title} data-author={authorIn(book, lang)} data-year={book.year}><BookCard lang={lang} book={book} eager={i < 4} /></li>
+      ))
     }
     {
       planned.map(({ a, w }) => (
