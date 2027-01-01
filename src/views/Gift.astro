@@ -13,7 +13,7 @@ import GiftWrap from '../components/GiftWrap.astro';
 import { picks } from '../lib/picks';
 import GiftKinds from '../components/GiftKinds.astro';
 import { paintings } from '../lib/paintings';
-import { music, colour } from '../lib/music';
+import { music, colour, track } from '../lib/music';
 import '../styles/records.css';
 import '../styles/gift.css';
 
@@ -26,11 +26,18 @@ const s = ru
 const h = ru
   ? { head: 'Не знаете, что подарить?', who: 'Кому', child: 'Ребёнку', adult: 'Взрослому', mood: 'Что любит', warm: 'Доброе', funny: 'Смешное', magic: 'Сказки и чудеса', love: 'Про любовь', adventure: 'Приключения', deep: 'Подумать о жизни', long: 'Читать', any: 'Неважно', short: 'За вечер', big: 'Долго' }
   : { head: 'Not sure what to give?', who: 'For', child: 'A child', adult: 'A grown-up', mood: 'They like', warm: 'Something kind', funny: 'Something funny', magic: 'Fairy tales', love: 'Love stories', adventure: 'Adventure', deep: 'Big questions', long: 'Length', any: 'Any', short: 'One evening', big: 'A long read' };
+// The quiet piece under a book, as under a painting: the troika for winter books, the barcarolle for the rest.
+const winter = ['night-before-christmas', 'the-blizzard', 'wonderful-doctor', 'morozko', 'red-nosed-frost', 'the-girl-snow-maiden', 'the-tale-of-tsar-saltan'];
+const piece = (title: string) => {
+  const p = music.find((x) => x.title_ru === title)!;
+  return { src: track(p, ru).src, name: `${ru ? p.composer_ru : p.composer_en}: ${ru ? p.title_ru : p.title_en}` };
+};
+const tunes = { june: piece('Времена года: Июнь (Баркарола)'), november: piece('Времена года: Ноябрь (На тройке)') };
 // Size of the reading text in the reader's language, to tell a short story from a long novel.
 const size = (t?: string) => { try { return t ? statSync(`data/${t}`).size : 0; } catch { return 0; } };
 const w = ru
-  ? { hello: 'С праздником!', newYear: 'С Новым годом!', newYearPh: 'С Новым годом! Пусть эта история будет с тобой.', present: 'Вам подарок', open: 'Открыть матрёшку', next: 'Нажмите на матрёшку', author: 'Автор', book: 'Книга', read: 'Открыть книгу', more: 'Следующая матрёшка' }
-  : { hello: 'Best wishes!', newYear: 'Happy New Year!', newYearPh: 'Happy New Year! May this story stay with you.', present: 'A present for you', open: 'Open the matryoshka', next: 'Tap the matryoshka', author: 'Author', book: 'The book', read: 'Open the book', more: 'The next matryoshka' };
+  ? { quietOn: 'Включить музыку', quietOff: 'Выключить музыку', hello: 'С праздником!', newYear: 'С Новым годом!', newYearPh: 'С Новым годом! Пусть эта история будет с тобой.', present: 'Вам подарок', open: 'Открыть матрёшку', next: 'Нажмите на матрёшку', author: 'Автор', book: 'Книга', read: 'Открыть книгу', more: 'Следующая матрёшка' }
+  : { quietOn: 'Turn the music on', quietOff: 'Turn the music off', hello: 'Best wishes!', newYear: 'Happy New Year!', newYearPh: 'Happy New Year! May this story stay with you.', present: 'A present for you', open: 'Open the matryoshka', next: 'Tap the matryoshka', author: 'Author', book: 'The book', read: 'Open the book', more: 'The next matryoshka' };
 const list = books
   .map((b) => ({ id: b.id, pdf: (inLang(b, lang) as any).pdf ? asset(`/api/book-pdf/${b.id}-${b.languages[lang] ? lang : 'en'}`) : '', booklet: (inLang(b, lang) as any).bookletDuplex ? asset(`/api/book-pdf/${b.id}-${b.languages[lang] ? lang : 'en'}-booklet`) : '', title: inLang(b, lang).title, author: authorIn(b, lang), cover: asset(coverIn(b, lang)), href: pageUrl(lang, `/book/${b.id}/`), read: (inLang(b, lang) as any).readingParts?.length ? pageUrl(lang, `/read/${b.id}/${b.languages[lang] ? lang : 'en'}/`) : '', size: size((inLang(b, lang) as any).text) / (ru ? 2 : 1) }))
   .sort((a, b) => a.title.localeCompare(b.title, lang));
@@ -55,7 +62,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
         <li><a href={pageUrl(lang, '/gift/postcard/')}><span class="pic"><img src={postcards[0].image} alt="" referrerpolicy="no-referrer" /></span><b>{ru ? 'Старинную открытку' : 'An old postcard'}</b><span>{ru ? 'Рисованная открытка прежних лет и ваши слова на обороте.' : 'An illustrated card of long ago with your words on the back.'}</span></a></li>
         <li><a href={pageUrl(lang, '/gift/music/')}><span class="pic"><span class="disc" style={`--c:${colour(music[0])}`}><span>{ru ? music[0].composer_ru : music[0].composer_en}</span></span></span><b>{ru ? 'Музыку в матрёшке' : 'Music in a matryoshka'}</b><span>{ru ? 'Одна композиция, которая заиграет из последней матрёшки.' : 'One piece that starts playing from the last matryoshka.'}</span></a></li>
     </ul>
-    <div class="unwrap" data-unwrap data-words={JSON.stringify(w)} hidden aria-live="polite">
+    <div class="unwrap" data-unwrap data-words={JSON.stringify(w)} data-tunes={JSON.stringify(tunes)} data-winter={JSON.stringify(winter)} hidden aria-live="polite">
       <div class="scene" data-scene="0">
         <div class="nest big" data-nest>
           <div class="inside"><div>
@@ -92,6 +99,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
         <p class="u-hint" data-hint>{w.next}</p>
         <a class="btn after" data-u-open hidden>{w.read}</a>
       </div>
+      <p class="quiet" data-quiet-row hidden><button type="button" class="btn btn-secondary"></button><span></span></p>
     </div>
     <div class="gift-grid">
       <form class="gift-form" data-form>
@@ -150,6 +158,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   import { backToForm } from '../scripts/back';
   import { chooser } from '../scripts/chooser';
   import { knock } from '../scripts/chime';
+  import { softStart, softStop } from '../scripts/softmusic';
   import '../scripts/journal';
   import { newYear } from '../scripts/season';
   import { catJump, dress, wrapper, giftLink } from '../scripts/wrapper';
@@ -165,6 +174,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   // the frames as they were written, for the preview to start again from
   const fresh = q('[data-unwrap]').innerHTML;
   if (newYear()) field('m').placeholder = JSON.parse(q('[data-unwrap]').dataset.words!).newYearPh;
+  addEventListener('pagehide', softStop);
   if (isGift) { backToForm(); unwrap(received); }
   function unwrap(data: URLSearchParams, preview = false) {
     const box = q('[data-unwrap]');
@@ -232,9 +242,28 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
       doll.closest('[data-nest]')!.classList.add('open');
       scene.querySelector<HTMLElement>('[data-hint]')!.hidden = true;
       scene.querySelector<HTMLElement>('.after')!.hidden = false;
-      if (scene.dataset.scene === '2') grow(scene);
+      if (scene.dataset.scene === '2') {
+        grow(scene);
+        play(); // at once, while this is still the visitor's own tap
+      }
       if (preview && scene.dataset.scene === '2') setTimeout(() => (q('.gift-actions').hidden = false), 7600);
     }));
+    function play() {
+      const tunes = JSON.parse(box.dataset.tunes!);
+      const tune = JSON.parse(box.dataset.winter!).includes(data.get('b')) ? tunes.november : tunes.june;
+      const row = box.querySelector<HTMLElement>('[data-quiet-row]')!;
+      const off = row.querySelector<HTMLButtonElement>('button')!;
+      let silent = false;
+      softStart(tune.src);
+      row.hidden = false;
+      off.textContent = words.quietOff;
+      row.querySelector('span')!.textContent = tune.name;
+      off.onclick = () => {
+        silent = !silent;
+        if (silent) softStop(); else softStart(tune.src);
+        off.textContent = silent ? words.quietOn : words.quietOff;
+      };
+    }
     // The last present, the cover, climbs out of the doll and keeps coming until it nearly fills the card.
     function grow(scene: HTMLElement) {
       if (cat) return growCat(scene);
@@ -329,6 +358,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     // As on the painting page, something is chosen from the start, so the whole path can be walked at once.
     if (!field('b').value) { field('b').value = (books.find((b) => b.id === 'night-before-christmas') ?? books[0]).id; return draw(); }
     q('.gift-side').prepend(box);
+    softStop();
     box.innerHTML = fresh;
     unwrap(new URLSearchParams(names.map((n) => [n, field(n).value.trim()])), true);
     dress();
@@ -436,6 +466,10 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
 </script>
 
 <style>
+  /* the music line under the present; :global because the preview rewrites this part of the page */
+  :global(.unwrap .quiet) { text-align: center; margin: 1rem 0; }
+  :global(.unwrap .quiet[hidden]) { display: none; }
+  :global(.unwrap .quiet span) { display: block; margin-top: 0.4rem; font-size: 0.8rem; color: var(--muted); }
   .gift-grid { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); align-items: start; }
   .is-received .gift-grid { grid-template-columns: minmax(0, 28rem); justify-content: center; }
   .picker { border: 1px dashed var(--line); border-radius: 0.8rem; padding: 0.5rem 1rem 0.75rem; min-width: 0; }
