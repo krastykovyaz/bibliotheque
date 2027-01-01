@@ -81,11 +81,15 @@ export async function downloadScreenCard(g: PaintCard) {
   save(await file(canvas, 'image/png'), `${g.file}.png`);
 }
 
-/** The second sheet of a card that comes with a subscription: the top half of A4 is a card to cut out. */
+/** The second sheet of a card that comes with a subscription: a small card to cut out of the top half of A4. */
 function spotifyCard(g: PaintCard) {
   const W = 2480, H = 3508, half = H / 2;
   const { canvas, c } = sheet(W, H);
   const x = 120, y = 110, w = W - 240, h = half - 220;
+  // Drawn for the whole half page, then printed at half that size in the middle of it.
+  c.save();
+  c.translate(W / 4, half / 4);
+  c.scale(0.5, 0.5);
   c.fillStyle = '#10231a';
   c.beginPath();
   c.roundRect(x, y, w, h, 80);
@@ -102,13 +106,12 @@ function spotifyCard(g: PaintCard) {
     c.font = `700 120px ${script}`;
     c.fillText(`— ${g.from}`, W / 2, y + h - 180, w - 200);
   }
+  c.restore();
+  // the line to cut along, just outside the card
   c.strokeStyle = '#be9182';
   c.lineWidth = 3;
   c.setLineDash([24, 18]);
-  c.beginPath();
-  c.moveTo(0, half);
-  c.lineTo(W, half);
-  c.stroke();
+  c.strokeRect(W / 4 + x / 2 - 30, half / 4 + y / 2 - 30, w / 2 + 60, h / 2 + 60);
   return canvas;
 }
 
