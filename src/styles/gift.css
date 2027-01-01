@@ -61,3 +61,10 @@
 .record-preview p { margin: 0; }
 .record-preview [data-chosen-hook] { font-weight: 400; color: var(--muted); }
 .chosen-disc { width: 3.5rem; height: 3.5rem; border-radius: 50%; background: radial-gradient(circle, var(--c) 0 36%, #241c18 37% 100%); }
+/* a long greeting: the frame keeps its look but grows with the text instead of holding the fixed shape, so nothing is
+   cut off (see scripts/roomy.ts) */
+.unwrap.unwrap.unwrap .scene.free:not([hidden]) { aspect-ratio: auto; height: auto; flex-shrink: 0; }
+.unwrap.unwrap .scene.free .u-hello { font-size: 1.9rem; }
+h1.with-back { position: relative; padding-inline: 3rem; }
+.btn.back-to-form { display: flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; min-height: 0; padding: 0; margin: 0 0 0.75rem; border-radius: 50%; font: 700 1.3rem/1 var(--font-body, sans-serif); }
+h1.with-back .btn.back-to-form { position: absolute; left: 0; top: 50%; translate: 0 -50%; margin: 0; }

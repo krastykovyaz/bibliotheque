@@ -139,6 +139,8 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
 </Layout>
 
 <script>
+  import { roomy, signature } from '../scripts/roomy';
+  import { backToForm } from '../scripts/back';
   import { knock } from '../scripts/chime';
   import '../scripts/journal';
   import { newYear } from '../scripts/season';
@@ -162,7 +164,8 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     const v = (n: string) => q<HTMLInputElement>(`[data-in="${n}"]`).value.trim();
     q('[data-u-to]').textContent = v('to') ? `${v('to')}!` : t.present;
     q('[data-u-msg]').textContent = v('msg') || t.hello;
-    q('[data-u-from]').textContent = v('from') ? `— ${v('from')}` : '';
+    roomy(q('[data-u-msg]'));
+    q('[data-u-from]').textContent = signature(v('msg'), v('from'));
     q('[data-u-author]').textContent = c.artist;
     q<HTMLImageElement>('[data-chosen]').src = c.image;
     q<HTMLImageElement>('[data-chosen]').alt = `${c.title}, ${c.artist}`;
@@ -173,13 +176,13 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     }
     q('[data-u-back-to]').textContent = v('to') ? `${v('to')}!` : '';
     q('[data-u-back-msg]').textContent = v('msg') || t.hello;
-    q('[data-u-back-from]').textContent = v('from') ? `— ${v('from')}` : '';
+    q('[data-u-back-from]').textContent = signature(v('msg'), v('from'));
     q('.reverse').classList.toggle('long', v('msg').length > 90);
     q('[data-u-address]').textContent = [v('to') && `${t.to}: ${v('to')}`, v('from') && `${t.by}: ${v('from')}`].filter(Boolean).join('\n');
     // Everything about the gift is after "#", which the browser never sends to the server.
     const p = new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x));
     q<HTMLInputElement>('[data-link]').value = giftLink(p);
-    q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
+    q<HTMLAnchorElement>('[data-see]').href = `${q<HTMLInputElement>('[data-link]').value}&mine=1`;
   }
 
   function bind() {
@@ -331,6 +334,9 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   if (cards.some((x) => x.id === got.get('p'))) {
     pick.value = got.get('p')!;
     for (const n of ['to', 'msg', 'from']) q<HTMLInputElement>(`[data-in="${n}"]`).value = (got.get(n) ?? '').slice(0, n === 'msg' ? 200 : 60);
+  }
+  if (got.get('p') && !got.has('edit')) {
+    backToForm();
     form.hidden = true;
     document.querySelector('[data-intro]')!.setAttribute('hidden', '');
     root.classList.add('received');
@@ -342,7 +348,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   }
   const want = new URLSearchParams(location.search).get('w');
   if (!got.get('p') && cards.some((x) => x.id === want)) pick.value = want!;
-  if (got.get('p')) document.querySelector('[data-kinds]')?.setAttribute('hidden', '');
+  if (got.get('p') && !got.has('edit')) document.querySelector('[data-kinds]')?.setAttribute('hidden', '');
   addEventListener('hashchange', () => location.reload());
   document.querySelector('[data-booka]')?.setAttribute('data-off', ''); // one matryoshka on the screen at a time
   bind();

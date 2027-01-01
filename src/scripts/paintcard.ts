@@ -1,5 +1,6 @@
 // The painting postcard to take away: a picture for the screen, or an A4 sheet to print and fold in half.
 // Drawn in the browser, so the names and the greeting are never sent anywhere.
+import { signature } from './roomy.ts';
 import { PDFDocument } from 'pdf-lib';
 import { lines, qr, save } from './giftpdf';
 
@@ -62,7 +63,7 @@ function greeting(c: CanvasRenderingContext2D, g: PaintCard, x: number, y: numbe
   let size = start;
   const block = () => {
     c.font = `700 ${size}px ${script}`;
-    return [...(g.to ? [`${g.to}!`] : []), ...lines(c, g.message || 'С праздником!', w), ...(g.from ? [`— ${g.from}`] : [])];
+    return [...(g.to ? [`${g.to}!`] : []), ...lines(c, g.message || 'С праздником!', w), ...(signature(g.message, g.from) ? [signature(g.message, g.from)] : [])];
   };
   while (size > 30 && block().length * size * 1.2 > h) size -= 2;
   const text = block();
@@ -102,7 +103,7 @@ function spotifyCard(g: PaintCard) {
   c.fillStyle = '#fffaf1';
   c.font = `700 170px ${script}`;
   c.fillText(g.to ? `A gift for ${g.to}` : 'A gift for you', W / 2, y + 820, w - 200);
-  if (g.from) {
+  if (signature(g.message, g.from)) {
     c.font = `700 120px ${script}`;
     c.fillText(`— ${g.from}`, W / 2, y + h - 180, w - 200);
   }

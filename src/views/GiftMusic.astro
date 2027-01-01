@@ -75,6 +75,8 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
 </Layout>
 
 <script>
+  import { roomy, signature } from '../scripts/roomy';
+  import { backToForm } from '../scripts/back';
   import { player, type Track } from '../scripts/player';
   import { knock } from '../scripts/chime';
   import '../scripts/journal';
@@ -102,7 +104,8 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     q('[data-chosen-hook]').textContent = w.hook;
     q('[data-u-to]').textContent = v('to') ? `${v('to')}!` : t.present;
     q('[data-u-msg]').textContent = v('msg') || t.hello;
-    q('[data-u-from]').textContent = v('from') ? `— ${v('from')}` : '';
+    roomy(q('[data-u-msg]'));
+    q('[data-u-from]').textContent = signature(v('msg'), v('from'));
     box.querySelectorAll('[data-u-author]').forEach((el) => (el.textContent = w.composer));
     q('[data-u-hook]').textContent = w.hook;
     q('[data-u-title]').textContent = w.title;
@@ -115,7 +118,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     // Everything about the gift is after "#", which the browser never sends to the server.
     const p = new URLSearchParams([['p', pick.value], ...['to', 'msg', 'from'].map((n) => [n, v(n)])].filter(([, x]) => x));
     q<HTMLInputElement>('[data-link]').value = giftLink(p);
-    q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
+    q<HTMLAnchorElement>('[data-see]').href = `${q<HTMLInputElement>('[data-link]').value}&mine=1`;
   }
   function again() { if (playing()) player.toggle(); q('[data-take]').hidden = true; q('[data-save-status]').textContent = ''; box.innerHTML = fresh; dress(); draw(); }
 
@@ -235,6 +238,9 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   if (works.some((w) => w.id === got.get('p'))) {
     pick.value = got.get('p')!;
     for (const n of ['to', 'msg', 'from']) q<HTMLInputElement>(`[data-in="${n}"]`).value = (got.get(n) ?? '').slice(0, n === 'msg' ? 200 : 60);
+  }
+  if (got.get('p') && !got.has('edit')) {
+    backToForm();
     q('.fields').hidden = true;
     document.querySelector('[data-intro]')!.setAttribute('hidden', '');
     root.classList.add('received');
@@ -243,7 +249,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   }
   const want = new URLSearchParams(location.search).get('w');
   if (!got.get('p') && works.some((w) => w.id === want)) pick.value = want!;
-  if (got.get('p')) document.querySelector('[data-kinds]')?.setAttribute('hidden', '');
+  if (got.get('p') && !got.has('edit')) document.querySelector('[data-kinds]')?.setAttribute('hidden', '');
   addEventListener('hashchange', () => location.reload());
   wrapper(draw);
 </script>

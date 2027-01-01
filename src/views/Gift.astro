@@ -163,6 +163,8 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
 </Layout>
 
 <script>
+  import { roomy, signature } from '../scripts/roomy';
+  import { backToForm } from '../scripts/back';
   import { knock } from '../scripts/chime';
   import '../scripts/journal';
   import { newYear } from '../scripts/season';
@@ -174,19 +176,21 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
   const names = ['b', 'to', 'from', 'm'];
   const received = new URLSearchParams(location.hash.slice(1));
-  const isGift = books.some((b) => b.id === received.get('b'));
+  const isGift = !received.has('edit') && books.some((b) => b.id === received.get('b'));
+  if (received.has('edit')) for (const n of names) field(n).value = (received.get(n) ?? '').slice(0, n === 'm' ? 400 : 60);
   // the frames as they were written, for the preview to start again from
   const fresh = q('[data-unwrap]').innerHTML;
   if (newYear()) field('m').placeholder = JSON.parse(q('[data-unwrap]').dataset.words!).newYearPh;
-  if (isGift) unwrap(received);
+  if (isGift) { backToForm(); unwrap(received); }
   function unwrap(data: URLSearchParams, preview = false) {
     const box = q('[data-unwrap]');
     const words = JSON.parse(box.dataset.words!);
     const book = books.find((b) => b.id === data.get('b'));
     const text = (n: string, max: number) => (data.get(n) ?? '').trim().slice(0, max);
     q('[data-u-msg]').textContent = text('m', 400) || (newYear() ? words.newYear : words.hello);
+    roomy(q('[data-u-msg]'));
     q('[data-u-to]').textContent = text('to', 60) ? `${text('to', 60)}!` : words.present;
-    q('[data-u-from]').textContent = text('from', 60) ? `— ${text('from', 60)}` : '';
+    q('[data-u-from]').textContent = signature(text('m', 400), text('from', 60));
     if (book) {
       q('[data-u-author]').textContent = book.author;
       q<HTMLImageElement>('[data-u-cover]').src = book.cover;
@@ -386,7 +390,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
     else q('[data-open]').removeAttribute('href');
     const p = new URLSearchParams(names.map((n) => [n, field(n).value.trim()]).filter(([, v]) => v));
     q<HTMLInputElement>('[data-link]').value = giftLink(p);
-    if (book) q<HTMLAnchorElement>('[data-see]').href = q<HTMLInputElement>('[data-link]').value;
+    if (book) q<HTMLAnchorElement>('[data-see]').href = `${q<HTMLInputElement>('[data-link]').value}&mine=1`;
     else q('[data-see]').removeAttribute('href');
     if (!isGift) preview();
   }
