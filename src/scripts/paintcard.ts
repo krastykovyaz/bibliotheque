@@ -81,37 +81,34 @@ export async function downloadScreenCard(g: PaintCard) {
   save(await file(canvas, 'image/png'), `${g.file}.png`);
 }
 
-/** The second sheet of a card that comes with a subscription: a card to cut out, with room to write the code by hand. */
+/** The second sheet of a card that comes with a subscription: the top half of A4 is a card to cut out. */
 function spotifyCard(g: PaintCard) {
-  const W = 2480;
-  const { canvas, c } = sheet(W, 3508);
-  const x = 240, y = 500, w = W - 480, h = 2300;
+  const W = 2480, H = 3508, half = H / 2;
+  const { canvas, c } = sheet(W, H);
+  const x = 120, y = 110, w = W - 240, h = half - 220;
   c.fillStyle = '#10231a';
   c.beginPath();
   c.roundRect(x, y, w, h, 80);
   c.fill();
   c.fillStyle = '#1db954';
   c.font = `700 150px ${serif}`;
-  c.fillText('Spotify subscription', W / 2, y + 330, w - 200);
+  c.fillText('Spotify subscription', W / 2, y + 240, w - 200);
+  c.font = `90px ${serif}`;
+  c.fillText('for 1 year', W / 2, y + 380, w - 200);
   c.fillStyle = '#fffaf1';
-  c.font = `700 130px ${script}`;
-  c.fillText(g.to ? `A gift for ${g.to}` : 'A gift for you', W / 2, y + 540, w - 200);
-  c.fillRect(x + 250, y + 720, w - 500, 220);
-  c.font = `60px ${serif}`;
-  c.fillText('Code', W / 2, y + 1040);
-  const code = qr(['https://www.spotify.com/redeem']), n = code.getModuleCount(), cell = Math.floor(620 / n), side = cell * n;
-  const left = (W - side) / 2, top = y + 1140;
-  c.fillStyle = '#fffaf1';
-  c.fillRect(left - 50, top - 50, side + 100, side + 100);
-  c.fillStyle = '#10231a';
-  for (let row = 0; row < n; row++) for (let col = 0; col < n; col++) if (code.isDark(row, col)) c.fillRect(left + col * cell, top + row * cell, cell, cell);
-  c.fillStyle = '#fffaf1';
-  c.font = `64px ${serif}`;
-  c.fillText('Scan, or open spotify.com/redeem', W / 2, top + side + 200);
+  c.font = `700 170px ${script}`;
+  c.fillText(g.to ? `A gift for ${g.to}` : 'A gift for you', W / 2, y + 820, w - 200);
   if (g.from) {
-    c.font = `700 110px ${script}`;
-    c.fillText(`— ${g.from}`, W / 2, y + h - 120);
+    c.font = `700 120px ${script}`;
+    c.fillText(`— ${g.from}`, W / 2, y + h - 180, w - 200);
   }
+  c.strokeStyle = '#be9182';
+  c.lineWidth = 3;
+  c.setLineDash([24, 18]);
+  c.beginPath();
+  c.moveTo(0, half);
+  c.lineTo(W, half);
+  c.stroke();
   return canvas;
 }
 
