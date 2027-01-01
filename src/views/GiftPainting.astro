@@ -321,6 +321,12 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
   });
   // Opened by a gift link: only the matryoshka, then the choice of how to take it.
   const got = new URLSearchParams(location.hash.slice(1));
+  // A link pasted into the middle of its own greeting: drop the inner address and join the greeting again.
+  const signed = got.getAll('from'), note = got.get('msg') ?? '', inner = note.search(/https?:\/\//);
+  if (inner >= 0 && signed.length > 1 && signed[0].startsWith(signed.at(-1)!)) {
+    got.set('msg', note.slice(0, inner) + signed[0].slice(signed.at(-1)!.length));
+    got.set('from', signed.at(-1)!);
+  }
   // stamps used to be given from the poster page: such a link moves on to the stamp page
   const asked = got.get('p') ?? new URLSearchParams(location.search).get('w') ?? '';
   if (/\/gift\/poster\/?$/.test(location.pathname) && asked.startsWith('stamp-')) location.replace(location.pathname.replace(/poster\/?$/, 'stamp/') + location.search + location.hash);
