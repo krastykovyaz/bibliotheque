@@ -15,6 +15,6 @@ const mark = lang === 'zh' ? (audio.includes('en') ? '英语有声' : audio.leng
     <img src={asset(coverIn(book, lang))} width={book.coverWidth} height={book.coverHeight} alt={fill(ui[lang].coverAlt, { title: b.title, author })} loading={eager ? 'eager' : 'lazy'} decoding="async" />
     <h2>{b.title}</h2>
     <span class="card-author">{author}</span>
-    {mark && <span class="has-audio" data-ico="listen">{mark}</span>}
+    {mark && <span class="has-audio" data-ico="listen" role="img" aria-label={mark} title={mark}></span>}
   </a>
 </article>
