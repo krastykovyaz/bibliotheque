@@ -641,6 +641,11 @@ main.wrap {
   pointer-events: none;
 }
 @media (min-width: 1280px) {
+  /* the Russian menu is the longest: a little tighter, so the search stays on the same line */
+  :root:lang(ru) .header-row > .nav { gap: 0; }
+  :root:lang(ru) .header-row > .nav > a,
+  :root:lang(ru) .header-row > .nav > .drop > summary { padding-inline: 0.3rem; }
+  :root:lang(ru) .header-search input::placeholder { font-size: 0.9rem; }
   .header-search {
     flex: 1 1 11rem; /* takes what the menu leaves, longer in Russian */
     max-width: 15rem;
