@@ -12,6 +12,8 @@ const icon = (d: string) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d
 const ARROW = icon('M12 4v11M7 11l5 5 5-5M5 20h14'), TICK = icon('M5 12.5l4.5 4.5L19 7.5'), RING = icon('M12 4a8 8 0 1 1-8 8'), WRONG = icon('M12 6v8M12 18h.01');
 const text = () => (document.documentElement.lang.startsWith('ru')
   ? { save: 'Сохранить, чтобы слушать без интернета', busy: 'Сохраняю…', failed: 'Не вышло сохранить, нажмите ещё раз', remove: 'Сохранено. Нажмите, чтобы удалить' }
+  : document.documentElement.lang.startsWith('zh')
+  ? { save: '保存，离线收听', busy: '正在保存……', failed: '没有保存成功，再点一次', remove: '已保存，点击移除' }
   : { save: 'Save to listen without internet', busy: 'Saving…', failed: 'Not saved, tap to try again', remove: 'Saved. Tap to remove' });
 
 // the page itself and its scripts and styles, so that it opens without internet

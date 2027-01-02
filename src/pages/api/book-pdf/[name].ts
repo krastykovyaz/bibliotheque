@@ -2,6 +2,7 @@
 // browser (GitHub does not let another site's script read the file). Streamed: nothing is kept on the server.
 import type { APIRoute } from 'astro';
 import raw from '../../../../data/books.json';
+import zhBooks from '../../../../data/zh/books.json';
 import { pdfLink } from '../../../lib/i18n';
 
 export const prerender = false;
@@ -13,6 +14,7 @@ const files = new Map<string, string>(
     ...(l.bookletDuplex ? [[`${b.id}-${code}-booklet`, l.bookletDuplex] as [string, string]] : []),
   ])),
 );
+for (const id of Object.keys(zhBooks)) files.set(`${id}-zh`, `/pdf/${id}-zh.pdf`);
 
 export const GET: APIRoute = async ({ params }) => {
   const path = files.get(params.name ?? '');

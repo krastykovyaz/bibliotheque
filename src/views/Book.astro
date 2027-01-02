@@ -10,12 +10,12 @@ interface Props {
 }
 const { lang, book } = Astro.props;
 const t = ui[lang];
-const codes = Object.keys(book.languages);
+const codes = [...Object.keys(book.languages), ...(book.languages.zh ? ['zh'] : [])];
 const hasUiLang = codes.includes(lang);
 const active = hasUiLang ? lang : 'en';
 const main = inLang(book, lang);
 const author = authorIn(book, lang);
-const names = Object.fromEntries([...new Set([...codes, 'en', 'ru'])].map((c) => [c, langName(lang, c)]));
+const names = Object.fromEntries([...new Set([...codes, 'en', 'ru', 'zh'])].map((c) => [c, langName(lang, c)]));
 
 // Which videos are public already (asked at build time; the page asks again in the browser for the others).
 const live: Record<string, boolean> = Object.fromEntries(
@@ -71,7 +71,7 @@ const short = (s: string) => (s.length <= 158 ? s : s.slice(0, 155).replace(/\s+
                 data-lang={code}
                 aria-current={code === active ? 'true' : undefined}
               >
-                {code.toUpperCase()}
+                {code === 'zh' ? '中' : code.toUpperCase()}
                 <span class="visually-hidden">, {langName(lang, code)}</span>
               </a>
             </li>

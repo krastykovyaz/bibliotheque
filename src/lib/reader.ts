@@ -18,6 +18,9 @@ const TARGET = 220;
 const NEARLY_EMPTY = 80;
 const MAX = 300; // a long paragraph that would take a page past this starts the next page instead
 
+// Chinese has no spaces between words: about 1.7 characters are worth one English word.
+const count = (p: string) => (/[\u4e00-\u9fff]/.test(p) ? Math.ceil(p.length / 1.7) : p.split(/\s+/).length);
+
 export function paginate(parts: ReadingPart[]): { pages: ReaderPage[]; partPage: number[] } {
   const pages: ReaderPage[] = [];
   const partPage: number[] = [];
@@ -31,7 +34,7 @@ export function paginate(parts: ReadingPart[]): { pages: ReaderPage[]; partPage:
     let sec: PageSection | null = null;
     let first = true;
     for (const p of part.paragraphs) {
-      const w = p.split(/\s+/).length;
+      const w = count(p);
       if (cur.words >= 100 && cur.words + w > MAX) {
         flush();
         sec = null;

@@ -38,9 +38,11 @@ new MutationObserver((changes) => {
 }).observe(col, { subtree: true, attributes: true, attributeFilter: ['class'] });
 
 const russian = document.documentElement.lang === 'ru';
+const chinese = document.documentElement.lang.startsWith('zh');
 function words(): [RegExp, string][] {
   const w = figure()?.words;
   if (!w) return [];
+  if (chinese) return [[/打开套娃/g, w.push], [/套娃/g, w.noun!]];
   return russian
     ? [[/Открыть матрёшку/g, w.push], [/в матрёшке/g, w.with!], [/Следующая матрёшка/g, w.next!], [/три матрёшки/g, w.three!], [/матрёшку/g, w.acc!], [/матрёшка/g, w.nom!]]
     : [[/Open the matryoshka/g, w.push], [/in a matryoshka/g, `with the ${w.noun}`], [/matryoshka/g, w.noun!]];

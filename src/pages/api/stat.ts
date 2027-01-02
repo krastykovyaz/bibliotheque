@@ -53,7 +53,7 @@ function save() {
 // "/ru/book/<id>/" -> ["book", "<id>", "ru"]; unknown pages give null
 function page(p: string): [string, string, string] | null {
   const s = p.split('/').filter(Boolean);
-  const ui = s[0] === 'ru' ? (s.shift(), 'ru') : 'en';
+  const ui = s[0] === 'ru' || s[0] === 'zh' ? s.shift()! : 'en';
   if ((s[0] === 'book' || s[0] === 'read') && BOOKS.has(s[1])) return [s[0], s[1], ui];
   // gifts of music and of a painting are counted apart from gifts of a book
   if (s.length === 2 && s[0] === 'gift' && ['music', 'painting', 'poster', 'photo', 'stamp', 'postcard'].includes(s[1])) return [`gift-${s[1]}`, '', ui];

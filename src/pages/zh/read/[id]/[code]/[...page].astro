@@ -1,0 +1,14 @@
+---
+import Read from '../../../../../views/Read.astro';
+import { readingPage } from '../../../../../lib/reading-page';
+
+// Built when someone opens it, not in advance: over 100,000 prebuilt pages did not fit on the server's disk.
+// /read/<id>/<language>/ is page 1, then .../2/, .../3/ and so on.
+export const prerender = false;
+
+const found = readingPage(Astro.params);
+if (!found) return new Response(null, { status: 404 });
+Astro.response.headers.set('cache-control', 'public, max-age=300');
+---
+
+<Read lang="zh" book={found.book} code={found.code} pageNo={found.pageNo} />

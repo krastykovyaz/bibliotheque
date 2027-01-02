@@ -32,7 +32,7 @@ export function slips(a: string, b: string, max: number): number {
 function fit(q: string, w: string): number {
   if (q === w) return 10;
   if (w.startsWith(q)) return 7;
-  if (q.length >= 3 && w.includes(q)) return 4;
+  if ((q.length >= 3 || /\p{sc=Han}/u.test(q)) && w.includes(q)) return 4; // Chinese is written without spaces
   const max = q.length >= 8 ? 2 : q.length >= 4 ? 1 : 0;
   if (!max || w.length < 3) return 0;
   const n = slips(q, w, max);

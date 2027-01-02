@@ -116,6 +116,7 @@ if (bar && grid && count) {
 
   // previous and next, under the cards, when they do not all fit
   const ru = lang === 'ru';
+  const zh = lang.startsWith('zh');
   const turn = (label: string, step: number) => {
     const b = document.createElement('button');
     b.type = 'button';
@@ -129,8 +130,8 @@ if (bar && grid && count) {
     });
     return b;
   };
-  const prev = turn(ru ? '← Назад' : '← Previous', -1);
-  const next = turn(ru ? 'Дальше →' : 'Next →', 1);
+  const prev = turn(ru ? '← Назад' : zh ? '← 上一页' : '← Previous', -1);
+  const next = turn(ru ? 'Дальше →' : zh ? '下一页 →' : 'Next →', 1);
   const pager = document.createElement('div');
   pager.className = 'pager';
   pager.append(prev, next);

@@ -6,18 +6,19 @@ type Row = [kind: string, path: string, en: string, ru: string, byEn: string, by
 const form = document.querySelector<HTMLFormElement>('.header-search');
 const input = document.querySelector<HTMLInputElement>('#book-search');
 const page = document.querySelector<HTMLElement>('[data-search-page]');
-const ru = document.documentElement.lang === 'ru';
+const ru = document.documentElement.lang === 'ru', zh = document.documentElement.lang.startsWith('zh');
 const base = document.documentElement.dataset.base ?? '/';
 const KINDS: Record<string, [one: string, many: string]> = ru
   ? { book: ['Книга', 'Книги'], music: ['Музыка', 'Музыка'], painting: ['Картина', 'Картины'], poster: ['Плакат', 'Плакаты'], photo: ['Фото', 'Фото'], stamp: ['Марка', 'Марки'], postcard: ['Открытка', 'Открытки'], story: ['Оригинал', 'Оригиналы'] }
+  : zh ? { book: ['图书', '图书'], music: ['音乐', '音乐'], painting: ['绘画', '绘画'], poster: ['海报', '海报'], photo: ['照片', '照片'], stamp: ['邮票', '邮票'], postcard: ['明信片', '明信片'], story: ['俄文原作', '俄文原作'] }
   : { book: ['Book', 'Books'], music: ['Music', 'Music'], painting: ['Painting', 'Paintings'], poster: ['Poster', 'Posters'], photo: ['Photo', 'Photos'], stamp: ['Stamp', 'Stamps'], postcard: ['Postcard', 'Postcards'], story: ['Original in Russian', 'Originals in Russian'] };
 
 let index: Promise<(q: string) => Row[]> | undefined;
-const load = () => (index ??= fetch(`${base}search-index.json`).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+const load = () => (index ??= fetch(`${base}${zh ? 'zh/' : ''}search-index.json`).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
   .then((rows: Row[]) => finder(rows, (r) => [`${r[2]} ${r[3]}`, `${r[4]} ${r[5]}`, `${r[8]} ${KINDS[r[0]].join(' ')}`], (r) => (r[0] === 'book' ? 1.3 : r[0] === 'music' ? 1.1 : 1)))
   .catch((e) => { index = undefined; throw e; }));
 
-const href = (r: Row) => (r[0] === 'story' ? r[1] : `${base}${ru ? 'ru/' : ''}${r[1].slice(1)}`);
+const href = (r: Row) => (r[0] === 'story' ? r[1] : `${base}${ru ? 'ru/' : zh ? 'zh/' : ''}${r[1].slice(1)}`);
 const title = (r: Row) => (ru ? r[3] : r[2]);
 const by = (r: Row) => (ru ? r[5] : r[4]);
 function picture(r: Row) {
@@ -73,7 +74,7 @@ if (form && input && !page) {
     const list = find(q);
     const all = document.createElement(list.length ? 'a' : 'p');
     all.className = 'found-all';
-    all.textContent = list.length ? (ru ? `Все результаты: ${list.length}` : `All results: ${list.length}`) : ru ? 'Ничего не найдено' : 'Nothing found';
+    all.textContent = list.length ? (ru ? `Все результаты: ${list.length}` : zh ? `全部结果：${list.length}` : `All results: ${list.length}`) : ru ? 'Ничего не найдено' : zh ? '什么也没找到' : 'Nothing found';
     if (list.length) (all as HTMLAnchorElement).href = `${form.action}?q=${encodeURIComponent(q)}`;
     drop.replaceChildren(...list.slice(0, 6).map(answer), all);
     drop.hidden = false;
@@ -122,7 +123,7 @@ if (input && page) {
       b.addEventListener('click', () => { kind = k; shown = STEP; draw(); });
       return b;
     };
-    chips.replaceChildren(...(have.length > 1 ? [chip('', ru ? 'Всё' : 'All', found.length), ...have.map((k) => chip(k, KINDS[k][1], found.filter((r) => r[0] === k).length))] : []));
+    chips.replaceChildren(...(have.length > 1 ? [chip('', ru ? 'Всё' : zh ? '全部' : 'All', found.length), ...have.map((k) => chip(k, KINDS[k][1], found.filter((r) => r[0] === k).length))] : []));
   };
   more.addEventListener('click', () => {
     const at = shown;

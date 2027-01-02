@@ -8,7 +8,15 @@ import { music } from '../lib/music';
 import { HEROES } from '../lib/heroes';
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
+const ZH = {
+  name: '布卡', close: '收起布卡', open: '叫出布卡',
+  gift: '要不要把一本书装进套娃，送给别人？', giftThis: '要不要把这本书装进套娃，送给别人？',
+  hello: ['你好！我是布卡。', '你好呀，我是布卡。来看看书架上有什么。', '你好，我是布卡。这个书架归我照看。'],
+  tips: ['今晚可以从一个短篇开始。', '我喜欢读完后让人轻轻叹一口气的书。', '这里的书都是免费的，属于公有领域。'],
+  offers: ['嘘……你读过《{b}》吗？', '试试《{b}》吧，我想你会喜欢。', '今晚我会选《{b}》。', '《{b}》正在书架上等你。'],
+};
 const T = {
+  zh: ZH,
   en: {
     name: 'Booka', close: 'Hide Booka', open: 'Show Booka',
     gift: 'Give someone a book in a matryoshka?', giftThis: 'Give this book to someone in a matryoshka?',
@@ -53,7 +61,7 @@ const S = section && SECTIONS[section];
 const cfg = {
   // the other helpers, chosen in the settings
   doll: asset('/booka.webp'),
-  heroes: Object.fromEntries(HEROES.map((h) => [h.id, { still: h.still, wave: h.wave, name: h.name[lang], hello: h.hello[lang], male: h.ru.male, eyes: h.eyes, mouth: h.mouth }])),
+  heroes: Object.fromEntries(HEROES.map((h) => [h.id, { still: h.still, wave: h.wave, name: h.name[lang] ?? h.name.en, hello: h.hello[lang] ?? h.hello.en, male: h.ru.male, eyes: h.eyes, mouth: h.mouth }])),
   hello: T.hello, tips: S ? S.tips : T.tips, offers: S ? S.offers : offers,
   gift: S
     ? { text: S.gift, textThis: S.giftThis, url: pageUrl(lang, `/gift/${section}/`), item: section === 'music' ? '/music/([^/]+)' : '/paintings/([^/]+)', param: 'w' }

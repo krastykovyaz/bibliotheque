@@ -19,11 +19,15 @@ import '../styles/gift.css';
 
 interface Props { lang: UiLang; wrap?: 'cat' }
 const { lang } = Astro.props;
+const zh = lang === 'zh';
 const ru = lang === 'ru';
-const s = ru
+const zs = { title: '把一本书装进套娃送人', intro: '选一本书，写几句话，把链接发出去。', short: '写几句话，把链接发出去。', book: '书', pick: '选一本书', find: '书名或作者', none: '没有这本书', to: '送给', from: '来自', msg: '赠言', copy: '复制赠书链接', copied: '链接已复制，发出去吧', see: '看看对方会收到什么', postcard: '下载明信片', postcardReady: '明信片已下载，可以发送或打印。', download: '下载赠书版（PDF）', format: '阅读方式', screen: '在屏幕上阅读', paper: '打印成小册子', paperHint: 'A4 纸双面打印，沿长边翻转，然后把整叠纸对折。', readyPaper: '小册子已下载，赠言在封面背面。', making: '正在准备，可能需要一分钟……', ready: '书已下载，赠言在第二页。', failed: '下载失败，请再试一次。', open: '打开这本书', for: '送给', by: '来自', gave: '有人送了你一本书', own: '我也送一本', toPh: '小明', fromPh: '爷爷', msgPh: '生日快乐！愿这个故事陪着你。' };
+const s = zh ? zs : ru
   ? { title: 'Подарить книгу в матрёшке', intro: 'Выберите книгу, напишите пару слов и отправьте ссылку.', short: 'Напишите пару слов и отправьте ссылку.', book: 'Книга', pick: 'Выберите книгу', find: 'Название или автор', none: 'Такой книги нет', to: 'Кому', from: 'От кого', msg: 'Посвящение', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована, отправьте её', see: 'Посмотреть, что увидят', postcard: 'Скачать открытку', postcardReady: 'Открытка скачана, её можно отправить или напечатать.', download: 'Скачать книгу в подарок (PDF)', format: 'В каком виде', screen: 'Читать с экрана', paper: 'Напечатать книжечкой', paperHint: 'Листы A4, печать с двух сторон с переворотом по длинному краю. Сложите стопку пополам.', readyPaper: 'Книжка скачана, посвящение на обороте обложки.', making: 'Готовим книгу, это может занять минуту…', ready: 'Книга скачана, посвящение на второй странице.', failed: 'Не получилось скачать книгу. Попробуйте ещё раз.', open: 'Открыть книгу', for: 'Кому:', by: 'Дарит:', gave: 'Вам подарили книгу', own: 'Подарить свою', toPh: 'Маша', fromPh: 'дедушка Саша', msgPh: 'С днём рождения! Пусть эта история будет с тобой.' }
   : { title: 'Give a book in a matryoshka', intro: 'Choose a book, write a few words and send the link.', short: 'Write a few words and send the link.', book: 'Book', pick: 'Choose a book', find: 'Title or author', none: 'No such book', to: 'For', from: 'From', msg: 'Dedication', copy: 'Copy the gift link', copied: 'Link copied, now send it', see: 'See what they will get', postcard: 'Download a postcard', postcardReady: 'The postcard is downloaded; send it or print it.', download: 'Download the book as a gift (PDF)', format: 'Format', screen: 'To read on a screen', paper: 'To print as a little book', paperHint: 'A4 sheets, printed on both sides, flipped on the long edge. Fold the stack in half.', readyPaper: 'The booklet is downloaded; your dedication is inside the cover.', making: 'Preparing the book, this may take a minute…', ready: 'The book is downloaded; your dedication is on page two.', failed: 'The book could not be downloaded. Please try again.', open: 'Open the book', for: 'For', by: 'From', gave: 'You have been given a book', own: 'Give one yourself', toPh: 'Masha', fromPh: 'Grandpa Sasha', msgPh: 'Happy birthday! May this story stay with you.' };
-const h = ru
+const h = zh
+  ? { head: '不知道送什么？', who: '送给', child: '孩子', adult: '大人', mood: '喜欢', warm: '温暖的', funny: '好笑的', magic: '童话和奇迹', love: '爱情', adventure: '冒险', deep: '思考人生', long: '篇幅', any: '都可以', short: '一晚读完', big: '长篇' }
+  : ru
   ? { head: 'Не знаете, что подарить?', who: 'Кому', child: 'Ребёнку', adult: 'Взрослому', mood: 'Что любит', warm: 'Доброе', funny: 'Смешное', magic: 'Сказки и чудеса', love: 'Про любовь', adventure: 'Приключения', deep: 'Подумать о жизни', long: 'Читать', any: 'Неважно', short: 'За вечер', big: 'Долго' }
   : { head: 'Not sure what to give?', who: 'For', child: 'A child', adult: 'A grown-up', mood: 'They like', warm: 'Something kind', funny: 'Something funny', magic: 'Fairy tales', love: 'Love stories', adventure: 'Adventure', deep: 'Big questions', long: 'Length', any: 'Any', short: 'One evening', big: 'A long read' };
 // The quiet piece under a book, as under a painting: the troika for winter books, the barcarolle for the rest.
@@ -35,7 +39,9 @@ const piece = (title: string) => {
 const tunes = { june: piece('Времена года: Июнь (Баркарола)'), november: piece('Времена года: Ноябрь (На тройке)') };
 // Size of the reading text in the reader's language, to tell a short story from a long novel.
 const size = (t?: string) => { try { return t ? statSync(`data/${t}`).size : 0; } catch { return 0; } };
-const w = ru
+const w = zh
+  ? { quietOn: '打开音乐', quietOff: '关掉音乐', hello: '祝你好运！', newYear: '新年快乐！', newYearPh: '新年快乐！愿这个故事陪着你。', present: '送你一份礼物', open: '打开套娃', next: '点一下套娃', author: '作者', book: '这本书', read: '打开这本书', more: '下一个套娃' }
+  : ru
   ? { quietOn: 'Включить музыку', quietOff: 'Выключить музыку', hello: 'С праздником!', newYear: 'С Новым годом!', newYearPh: 'С Новым годом! Пусть эта история будет с тобой.', present: 'Вам подарок', open: 'Открыть матрёшку', next: 'Нажмите на матрёшку', author: 'Автор', book: 'Книга', read: 'Открыть книгу', more: 'Следующая матрёшка' }
   : { quietOn: 'Turn the music on', quietOff: 'Turn the music off', hello: 'Best wishes!', newYear: 'Happy New Year!', newYearPh: 'Happy New Year! May this story stay with you.', present: 'A present for you', open: 'Open the matryoshka', next: 'Tap the matryoshka', author: 'Author', book: 'The book', read: 'Open the book', more: 'The next matryoshka' };
 const list = books
@@ -47,8 +53,8 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
 ---
 
 <Layout lang={lang} path={cat ? '/cat/gift/' : '/gift/'} title={s.title} description={s.intro} noindex
-  image={asset(`/gift-og-${cat ? 'cat-' : ''}${lang}.jpg`)}
-  share={cat ? catShare : lang === 'ru' ? { title: 'Вам подарок в матрёшке', description: 'Откройте матрёшку: внутри поздравление и книга.' } : { title: 'A present in a matryoshka', description: 'Open the matryoshka: a greeting and a book are inside.' }}>
+  image={asset(`/gift-og-${cat ? 'cat-' : ''}${lang === 'ru' ? 'ru' : 'en'}.jpg`)}
+  share={zh ? { title: '送你一个套娃礼物', description: '打开套娃：里面有祝福和一本书。' } : cat ? catShare : lang === 'ru' ? { title: 'Вам подарок в матрёшке', description: 'Откройте матрёшку: внутри поздравление и книга.' } : { title: 'A present in a matryoshka', description: 'Open the matryoshka: a greeting and a book are inside.' }}>
   <div class="gift gift-col" data-gift data-copied={s.copied} data-books={JSON.stringify(list)}>
     <h1 data-heading data-gave={s.gave}>{s.title}</h1>
     <p data-intro data-short={s.short}>{s.intro}</p>
@@ -119,7 +125,7 @@ const catShare = lang === 'ru' ? { title: 'Подарок от котика уд
           <figure class="gift-chosen" data-chosen-book slot="chosen"><img alt="" decoding="async" /><figcaption></figcaption></figure>
         </GiftChooser>
         <input type="hidden" name="b" value="" />
-        <h2 class="step"><span>2</span> {ru ? 'Напишите пару слов' : 'Write a few words'}</h2>
+        <h2 class="step"><span>2</span> {zh ? '写几句话' : ru ? 'Напишите пару слов' : 'Write a few words'}</h2>
         <label>{s.to}<input name="to" maxlength="60" placeholder={s.toPh} /></label>
         <label>{s.from}<input name="from" maxlength="60" placeholder={s.fromPh} /></label>
         <label>{s.msg}<textarea name="m" rows="3" maxlength="400" placeholder={s.msgPh}></textarea></label>

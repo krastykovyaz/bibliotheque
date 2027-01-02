@@ -5,6 +5,7 @@ import { imageSize } from 'image-size';
 import raw from '../../data/books.json';
 import { validateBooks, parseYouTubeId } from './validate.mjs';
 import type { UiLang } from './i18n';
+import { toZh, zhLanguage } from './zh';
 
 export interface BookLanguage {
   title: string;
@@ -95,12 +96,17 @@ export const books: Book[] = (raw as any[]).map((b) => {
     if (l.text) Object.defineProperty(language, 'readingParts', { enumerable: true, get: () => cachedText(l.text) });
     languages[code] = language;
   }
-  return { ...b, coverWidth: size.width, coverHeight: size.height, languages };
+  // Chinese is kept out of lists of the languages (Object.keys): those are the ones with a video, a release PDF and so on
+  const zh = zhLanguage(b.id, cachedText);
+  if (zh) Object.defineProperty(languages, 'zh', { value: zh.language });
+  return { ...b, author: { ...b.author, zh: zh?.author ?? toZh(b.author.en) ?? b.author.en }, coverWidth: size.width, coverHeight: size.height, languages };
 });
 
 /** The cover to show for an interface language: the Russian one on the Russian pages when the book has it. */
 export const coverIn = (book: Book, lang: string): string => (lang === 'ru' && book.coverRu ? book.coverRu : book.cover);
 
 /** Texts of a book in the interface language, or English when the book has no such language. */
-export const inLang = (book: Book, lang: UiLang) => book.languages[lang] ?? book.languages.en;
+export const inLang = (book: Book, lang: UiLang): BookLanguage => book.languages[lang]
+  // a book without a Chinese text still has its Chinese title on the shelf
+  ?? (lang === 'zh' ? Object.create(book.languages.en, { title: { value: toZh(book.languages.en.title) ?? book.languages.en.title } }) : book.languages.en);
 export const authorIn = (book: Book, lang: UiLang) => book.author[lang] ?? book.author.en;

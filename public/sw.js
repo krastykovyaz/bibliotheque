@@ -9,7 +9,7 @@ const FILES = 'files-' + VERSION;
 const BASE = new URL('./', self.location).pathname;
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(PAGES).then((c) => c.addAll([BASE, BASE + 'ru/'])).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(PAGES).then((c) => c.addAll([BASE, BASE + 'ru/', BASE + 'zh/'])).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -55,7 +55,7 @@ self.addEventListener('fetch', (e) => {
   if (request.method === 'GET' && request.destination === 'audio') { e.respondWith(play(request)); return; }
   if (request.method !== 'GET' || url.origin !== self.location.origin || request.headers.has('range')) return;
   const path = url.pathname.slice(BASE.length);
-  if (/^(ru\/)?(api|settings|grandlivre)(\/|$)/.test(path)) return;
+  if (/^((ru|zh)\/)?(api|settings|grandlivre)(\/|$)/.test(path)) return;
 
   if (request.mode === 'navigate') {
     e.respondWith(
@@ -64,7 +64,7 @@ self.addEventListener('fetch', (e) => {
           if (r.ok) e.waitUntil(keep(PAGES, 80, request, r.clone()));
           return r;
         })
-        .catch(async () => (await caches.match(request, { ignoreSearch: true })) || (await caches.match(BASE + (path.startsWith('ru') ? 'ru/' : ''))) || Response.error()),
+        .catch(async () => (await caches.match(request, { ignoreSearch: true })) || (await caches.match(BASE + (/^(ru|zh)(\/|$)/.test(path) ? path.slice(0, 2) + '/' : ''))) || Response.error()),
     );
   } else if (/\.(css|js|woff2|webp|jpg|png|svg|webmanifest)$/.test(url.pathname)) {
     e.respondWith(

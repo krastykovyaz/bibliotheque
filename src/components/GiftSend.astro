@@ -3,12 +3,13 @@
 import { asset, type UiLang } from '../lib/i18n';
 interface Props { lang: UiLang; see: string; copy: string; link: string }
 const { lang, see, copy, link } = Astro.props;
+const zh = lang === 'zh';
 const ru = lang === 'ru';
 ---
-<h2 class="step"><span>3</span> {ru ? 'Отправьте' : 'Send it'}</h2>
+<h2 class="step"><span>3</span> {zh ? '发送' : ru ? 'Отправьте' : 'Send it'}</h2>
 <a class="btn btn-secondary" data-see target="_blank" rel="noopener">{see}</a>
-<div class="send-row" data-present={ru ? 'Вам подарок' : 'A present for you'}>
-  <button type="button" class="btn send-main" data-send="share" hidden>{ru ? 'Поделиться' : 'Share'}</button>
+<div class="send-row" data-present={zh ? '送你一份礼物' : ru ? 'Вам подарок' : 'A present for you'}>
+  <button type="button" class="btn send-main" data-send="share" hidden>{zh ? '分享' : ru ? 'Поделиться' : 'Share'}</button>
   <a class="btn" data-send="whatsapp" href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
   <a class="btn" data-send="telegram" href="https://t.me/share/url" target="_blank" rel="noopener noreferrer">Telegram</a>
   <button type="button" class="btn send-main" data-copy>{copy}</button>

@@ -4,7 +4,7 @@ import { member } from './member';
 interface Place { page: number; para: number }
 const KEY = 'reading-places';
 const READ = /^(.*\/read\/[^/]+\/[^/]+\/)(?:(\d+)\/)?$/;
-const ru = document.documentElement.lang === 'ru';
+const ru = document.documentElement.lang === 'ru', zh = document.documentElement.lang.startsWith('zh');
 
 const places = (): Record<string, Place> => {
   try { return JSON.parse(localStorage.getItem(KEY) ?? '{}'); } catch { return {}; }
@@ -28,7 +28,7 @@ function reading(base: string, key: string, page: number) {
     const link = document.createElement('a');
     link.className = 'btn';
     link.href = address(base, before);
-    link.textContent = ru ? `Продолжить со страницы ${before.page} →` : `Continue from page ${before.page} →`;
+    link.textContent = ru ? `Продолжить со страницы ${before.page} →` : zh ? `从第 ${before.page} 页继续 →` : `Continue from page ${before.page} →`;
     const line = document.createElement('p');
     line.append(link);
     document.querySelector('.reader-nav')!.before(line);
@@ -53,6 +53,6 @@ member.then((yes) => {
     const place = link && !link[2] ? places()[bookKey(link[1])] : undefined;
     if (!place || (place.page === 1 && place.para === 0)) continue;
     a.href = address(link![1], place);
-    a.textContent = ru ? `Продолжить чтение (стр. ${place.page})` : `Continue reading (p. ${place.page})`;
+    a.textContent = ru ? `Продолжить чтение (стр. ${place.page})` : zh ? `继续阅读（第 ${place.page} 页）` : `Continue reading (p. ${place.page})`;
   }
 });

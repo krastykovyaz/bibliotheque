@@ -1,9 +1,10 @@
 ---
 import { ui, type UiLang } from '../lib/i18n';
 interface Props {
-  lang: UiLang;
+  lang: UiLang
 }
-const t = ui[(Astro.props as Props).lang];
+const { lang } = Astro.props as Props;
+const t = ui[lang];
 const dropdowns = [
   {
     key: 'sort',

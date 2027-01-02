@@ -1,6 +1,6 @@
 // Interface strings (English and Russian) and URL helpers.
-export type UiLang = 'en' | 'ru';
-export const UI_LANGS: UiLang[] = ['en', 'ru'];
+export type UiLang = 'en' | 'ru' | 'zh';
+export const UI_LANGS: UiLang[] = ['en', 'ru', 'zh'];
 
 import pdf2Slugs from '../../data/pdf2-slugs.json';
 import pdf3Slugs from '../../data/pdf3-slugs.json';
@@ -17,11 +17,13 @@ const PDF_BASE = import.meta.env.PUBLIC_PDF_BASE || 'https://raw.githubuserconte
 const PDF_RELEASE2 = 'https://github.com/krastykovyaz/bibliotheque/releases/download/pdf2';
 const PDF_RELEASE3 = 'https://github.com/krastykovyaz/bibliotheque/releases/download/pdf3';
 const listed = (slugs: string[], p: string) => slugs.some((s) => p.startsWith('/pdf/' + s + '-'));
-const release = (p: string) => (listed(pdf3Slugs as string[], p) ? PDF_RELEASE3 : listed(pdf2Slugs as string[], p) ? PDF_RELEASE2 : PDF_RELEASE);
+// the Chinese books are in a release of their own
+const PDF_RELEASE_ZH = 'https://github.com/krastykovyaz/bibliotheque/releases/download/pdf-zh';
+const release = (p: string) => (p.endsWith('-zh.pdf') ? PDF_RELEASE_ZH : listed(pdf3Slugs as string[], p) ? PDF_RELEASE3 : listed(pdf2Slugs as string[], p) ? PDF_RELEASE2 : PDF_RELEASE);
 export const pdfLink = (p: string) => (import.meta.env.PUBLIC_PDF_BASE ? PDF_BASE + p : p.startsWith('/pdf/') ? release(p) + p.slice(4) : PDF_BASE + p);
 
 /** URL of a page ("/", "/about/", "/book/<id>/") in the given interface language. */
-export const pageUrl = (lang: UiLang, p: string) => BASE + (lang === 'ru' ? '/ru' : '') + p;
+export const pageUrl = (lang: UiLang, p: string) => BASE + (lang === 'en' ? '' : `/${lang}`) + p;
 
 export const ui = {
   en: {
@@ -206,11 +208,103 @@ export const ui = {
     notFoundText: 'Такой страницы на полке нет.',
     backHome: 'Ко всем книгам',
   },
+  zh: {
+    site: 'Bibliothèque',
+    tagline: '俄罗斯经典：可读，可听，可赠',
+    intro: '俄罗斯经典作品，免费阅读，属于公有领域：图书可在线阅读或打印，部分有朗读；还有音乐、绘画、照片、邮票和明信片，可以欣赏，也可以送人。',
+    home: '首页',
+    books: '图书',
+    about: '关于',
+    children: '儿童',
+    childrenTitle: '给孩子的经典',
+    childrenIntro: '俄罗斯作家写给孩子的童话和故事，配有插图，可在线阅读或打印，有些还可以听。',
+    childrenSoon: '即将推出',
+    searchLabel: '全站搜索',
+    searchPlaceholder: '图书、图片、音乐……',
+    searchEmpty: '什么也没找到，换个词试试。',
+    searchStatus: '找到 {n} 项',
+    wishTitle: '我们正在寻找“{q}”',
+    wishFree: '谢谢你的提议，我们已经记下：如果这部作品可以自由出版，接下来就会着手制作。',
+    wishProtected: '谢谢你的提议。{author} 的作品仍受版权保护：{year} 年 1 月 1 日起在俄罗斯和欧盟进入公有领域。',
+    wishClose: '关闭',
+    sortLabel: '排序',
+    sortShelf: '书架顺序',
+    sortTitle: '按名称',
+    sortAuthor: '按作者',
+    sortYearOld: '年份从早到晚',
+    sortYearNew: '年份从晚到早',
+    showing: '显示 {n} / {total}',
+    showLabel: '显示',
+    showAll: '全部',
+    nextTitle: '书架上的下一本',
+    childrenOriginal: '原文（俄语）',
+    childrenYears: '{born}–{died}',
+    skip: '跳到正文',
+    uiLang: '界面语言',
+    audioLang: '语言',
+    watch: '在 YouTube 上观看',
+    newTab: '（在新标签页中打开）',
+    play: '在这里播放',
+    playHint: '点击之后才会从 youtube-nocookie.com 加载播放器。',
+    playerTitle: 'YouTube 播放器',
+    preview: '试读',
+    read: '阅读',
+    readTitle: '在线阅读',
+    readBack: '返回图书页',
+    readParts: '章节',
+    readTime: '约 {min} 分钟',
+    readEnd: '全文完。',
+    readPage: '第 {n} 页，共 {total} 页',
+    readPrev: '上一页',
+    readNext: '下一页',
+    readPages: '页码',
+    readDownload: '下载 PDF，离线阅读',
+    download: '下载完整版（PDF）',
+    downloadShort: '下载 PDF',
+    dlFormat: '文件格式',
+    fmtRead: '阅读版（A5）',
+    fmtReadA4: '阅读版（A4）',
+    fmtPrint: '单面打印（A5）',
+    fmtPrintDuplex: '双面打印（A5）',
+    dlGo: '下载',
+    connectText: '如果愿意，可以先连接你的 Grandlivre 账户，也可以跳过。连接时会在此浏览器中设置一个 cookie，之后你会回到设置页。',
+    skipBtn: '跳过并下载 PDF',
+    dlRead: '跳过并下载阅读版（A5）',
+    dlBooklet: '跳过并下载打印版（A4 小册子）',
+    settings: '设置',
+    glIntro: '将你的 Grandlivre 账户连接到 Bibliothèque。你可以在 Grandlivre 上选择允许或拒绝。',
+    glStatus: '状态',
+    glConnected: '已连接',
+    glNotConnected: '未连接',
+    glReconnect: '重新连接 Grandlivre',
+    glConnect: '连接 Grandlivre',
+    glReconnectBtn: '重新连接 Grandlivre',
+    glDisconnect: '断开连接',
+    glDisconnectHint: '断开后，Bibliothèque 会忘记访问权限。你也可以在 Grandlivre 中查看并关闭连接：Profile > Money > API keys。',
+    glCookieHint: '连接时会在此浏览器中设置一个 cookie，让网站记住连接。',
+    glMsgConnected: '已连接 Grandlivre。',
+    glMsgDenied: '未连接：访问在 Grandlivre 上被拒绝。',
+    glMsgState: '未连接：无法验证请求，请再试一次。',
+    glMsgError: '未连接：Grandlivre 未完成连接，请再试一次。',
+    glMsgDisconnected: '已断开 Grandlivre。',
+    glUnconfigured: '此服务器尚未设置 Grandlivre 连接。',
+    noVideo: '这本书还没有{lang}版，这里显示的是英文版。',
+    coverAlt: '{author}《{title}》封面',
+    listenIn: '{title}：{lang}',
+    footer: '文本属于公有领域。翻译和朗读由 AI 制作。',
+    aboutTitle: '关于本站',
+    aboutP1: 'Bibliothèque 收藏已进入公有领域的俄罗斯经典作品。图书可以在线阅读或打印，有俄文和英文，许多也有中文。部分图书有朗读，录音还在不断增加。书籍之外，还有音乐、绘画、海报、照片、邮票和明信片，每一件都有自己的小故事，也都可以送人。',
+    aboutP2: '翻译和朗读由 AI 制作。我们会检查结果，但机器翻译和合成语音仍可能有错误，或在某些地方听起来不自然。原作属于所有人。本站不设置 cookie，也不会在网上跟踪你。',
+    notFound: '页面不存在',
+    notFoundText: '书架上没有这一页。',
+    backHome: '返回全部图书',
+  },
 } satisfies Record<UiLang, Record<string, string>>;
 
 const names: Record<UiLang, Record<string, string>> = {
   en: { en: 'English', ru: 'Russian', de: 'German', fr: 'French', es: 'Spanish', it: 'Italian', pt: 'Portuguese', zh: 'Chinese', ja: 'Japanese', uk: 'Ukrainian', pl: 'Polish', tr: 'Turkish' },
   ru: { en: 'английский', ru: 'русский', de: 'немецкий', fr: 'французский', es: 'испанский', it: 'итальянский', pt: 'португальский', zh: 'китайский', ja: 'японский', uk: 'украинский', pl: 'польский', tr: 'турецкий' },
+  zh: { en: '英文', ru: '俄文', de: '德文', fr: '法文', es: '西班牙文', it: '意大利文', pt: '葡萄牙文', zh: '中文', ja: '日文', uk: '乌克兰文', pl: '波兰文', tr: '土耳其文' },
 };
 
 /** Human name of an audio language, in the interface language. Unknown codes fall back to "XX". */

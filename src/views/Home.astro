@@ -16,7 +16,7 @@ const { lang } = Astro.props;
 const t = ui[lang], ru = lang === 'ru';
 const byId = (ids: string[]) => ids.map((id) => books.find((b) => b.id === id)).filter((b) => b !== undefined);
 const heard: typeof books = [];
-for (const b of books) if ((await audioOf(b)).includes(lang)) heard.push(b);
+for (const b of books) if ((await audioOf(b)).includes(lang === 'zh' ? 'en' : lang)) heard.push(b);
 const listen = heard.slice(0, 8);
 // the best known, picked by hand; a book that is already above is not shown twice
 const fresh = (list: typeof books, used: typeof books, n: number) => list.filter((b) => !used.includes(b)).slice(0, n);

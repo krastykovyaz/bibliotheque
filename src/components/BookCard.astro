@@ -8,7 +8,7 @@ const { lang, book, eager = false } = Astro.props;
 const ru = lang === 'ru';
 const b = inLang(book, lang), author = authorIn(book, lang);
 const audio = await audioOf(book);
-const mark = audio.includes(lang) ? (ru ? 'Аудио' : 'Audio') : audio.length ? (ru ? 'Аудио на английском' : 'Audio in Russian') : '';
+const mark = lang === 'zh' ? (audio.includes('en') ? '英语有声' : audio.length ? '俄语有声' : '') : audio.includes(lang) ? (ru ? 'Аудио' : 'Audio') : audio.length ? (ru ? 'Аудио на английском' : 'Audio in Russian') : '';
 ---
 <article class="card">
   <a class="card-link" href={pageUrl(lang, `/book/${book.id}/`)}>

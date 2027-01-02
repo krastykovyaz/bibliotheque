@@ -2,6 +2,7 @@
 export interface Favorite { path: string; title: string; sub: string; img: string }
 const KEY = 'favorites';
 const ru = document.documentElement.lang === 'ru';
+const zh = document.documentElement.lang.startsWith('zh');
 const base = document.documentElement.dataset.base || '/';
 const ITEM = /(?:^|\/)((?:book|paintings|music|posters|photos|stamps|postcards|ballet)\/[^/]+\/)$/;
 
@@ -9,7 +10,7 @@ export const favorites = (): Favorite[] => {
   try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; }
 };
 const CHANGED = 'favorites-changed';
-export const favoriteUrl = (f: Favorite) => `${base}${ru ? 'ru/' : ''}${f.path}`;
+export const favoriteUrl = (f: Favorite) => `${base}${ru ? 'ru/' : zh ? 'zh/' : ''}${f.path}`;
 export const itemPath = (href: string) => new URL(href, location.href).pathname.match(ITEM)?.[1];
 
 function toggle(item: Favorite) {
@@ -29,6 +30,7 @@ export function heart(item: Favorite, after?: () => void) {
     b.dataset.ico = on ? 'heart-on' : 'heart';
     b.setAttribute('aria-label', `${ru ? (on ? 'Убрать из избранного' : 'В избранное') : on ? 'Remove from favourites' : 'Add to favourites'}: ${item.title}`);
     b.title = ru ? (on ? 'Убрать из избранного' : 'В избранное') : on ? 'Remove from favourites' : 'Add to favourites';
+    if (zh) { b.title = on ? '取消收藏' : '收藏'; b.setAttribute('aria-label', `${b.title}：${item.title}`); }
   };
   b.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); toggle(item); draw(); after?.(); });
   draw();
@@ -44,7 +46,7 @@ export function share(item: Favorite) {
   b.type = 'button';
   b.className = 'fav share';
   b.dataset.ico = 'share';
-  b.title = ru ? 'Поделиться' : 'Share';
+  b.title = ru ? 'Поделиться' : zh ? '分享' : 'Share';
   b.setAttribute('aria-label', `${b.title}: ${item.title}`);
   b.addEventListener('click', async (e) => {
     e.preventDefault(); e.stopPropagation();
@@ -55,7 +57,7 @@ export function share(item: Favorite) {
       const done = document.createElement('span');
       done.className = 'copied';
       done.setAttribute('role', 'status');
-      done.textContent = ru ? 'Ссылка скопирована' : 'Link copied';
+      done.textContent = ru ? 'Ссылка скопирована' : zh ? '链接已复制' : 'Link copied';
       b.after(done);
       setTimeout(() => done.remove(), 2500);
     } catch { /* the sheet was closed */ }
@@ -69,8 +71,8 @@ function gift(path: string, title: string) {
   const a = document.createElement('a');
   a.className = 'fav gift';
   a.dataset.ico = 'gift';
-  a.href = `${base}${ru ? 'ru/' : ''}gift/${kind === 'book' ? '?book=' : kind === 'paintings' ? 'painting/?w=' : kind === 'posters' ? 'poster/?w=' : kind === 'photos' ? 'photo/?w=' : kind === 'stamps' ? 'stamp/?w=' : kind === 'postcards' ? 'postcard/?w=' : kind === 'ballet' ? 'poster/?w=' : 'music/?w='}${id}`;
-  a.title = ru ? 'Подарить' : 'Give as a present';
+  a.href = `${base}${ru ? 'ru/' : zh ? 'zh/' : ''}gift/${kind === 'book' ? '?book=' : kind === 'paintings' ? 'painting/?w=' : kind === 'posters' ? 'poster/?w=' : kind === 'photos' ? 'photo/?w=' : kind === 'stamps' ? 'stamp/?w=' : kind === 'postcards' ? 'postcard/?w=' : kind === 'ballet' ? 'poster/?w=' : 'music/?w='}${id}`;
+  a.title = ru ? 'Подарить' : zh ? '赠送' : 'Give as a present';
   a.setAttribute('aria-label', `${a.title}: ${title}`);
   return a;
 }
@@ -113,7 +115,7 @@ function menus() {
     dots.type = 'button';
     dots.className = 'dots';
     dots.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>';
-    dots.setAttribute('aria-label', ru ? 'Действия' : 'Actions');
+    dots.setAttribute('aria-label', ru ? 'Действия' : zh ? '操作' : 'Actions');
     const menu = document.createElement('div');
     menu.className = 'dots-menu';
     // heart, save, gift, share

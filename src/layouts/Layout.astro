@@ -24,8 +24,14 @@ const { lang, path, title, description, image, ogType = 'website', noindex = fal
 const t = ui[lang];
 const enUrl = pageUrl('en', path);
 const ruUrl = pageUrl('ru', path);
+const zhUrl = pageUrl('zh', path);
+const LANGS = [
+  { code: 'en', url: enUrl, sign: 'EN', name: 'English', tag: 'en' },
+  { code: 'ru', url: ruUrl, sign: 'RU', name: 'Русский', tag: 'ru' },
+  { code: 'zh', url: zhUrl, sign: '中', name: '中文', tag: 'zh-CN' },
+];
 const abs = (p: string) => new URL(p, Astro.site).href;
-const canonical = abs(lang === 'ru' ? ruUrl : enUrl);
+const canonical = abs(pageUrl(lang, path));
 
 // Bottom bar on phones (and in the installed app): the five main sections.
 const tabs = [
@@ -68,7 +74,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
 ---
 
 <!doctype html>
-<html lang={lang} data-base={pageUrl('en', '/')} data-quiet={quiet ? '' : undefined}>
+<html lang={lang === 'zh' ? 'zh-CN' : lang} data-base={pageUrl('en', '/')} data-quiet={quiet ? '' : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -78,6 +84,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="en" href={abs(enUrl)} />
     <link rel="alternate" hreflang="ru" href={abs(ruUrl)} />
+    <link rel="alternate" hreflang="zh-CN" href={abs(zhUrl)} />
     <link rel="alternate" hreflang="x-default" href={abs(enUrl)} />
     <link rel="icon" type="image/svg+xml" href={asset('/favicon.svg')} />
     <meta name="theme-color" content="#f6e0d8" />
@@ -89,7 +96,7 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
     <meta property="og:title" content={share?.title ?? title} />
     <meta property="og:description" content={share?.description ?? description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:locale" content={lang === 'ru' ? 'ru_RU' : 'en_US'} />
+    <meta property="og:locale" content={{ en: 'en_US', ru: 'ru_RU', zh: 'zh_CN' }[lang]} />
     {image && <meta property="og:image" content={abs(image)} />}
     <meta name="twitter:card" content={share || large ? 'summary_large_image' : 'summary'} />
     {share && <meta property="og:image:width" content="1200" />}
@@ -98,11 +105,11 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
       /* Runs before paint: marks JS as available and honours a shared ?lang=en|ru link
          by moving to the same page in that interface language. */
     }
-    <script is:inline define:vars={{ lang, enUrl, ruUrl }}>
+    <script is:inline define:vars={{ lang, urls: { en: enUrl, ru: ruUrl, zh: zhUrl } }}>
       document.documentElement.classList.add('js');
       var p = new URLSearchParams(location.search).get('lang');
-      if ((p === 'en' || p === 'ru') && p !== lang) {
-        location.replace((p === 'ru' ? ruUrl : enUrl) + location.search + location.hash);
+      if (p && Object.hasOwn(urls, p) && p !== lang) {
+        location.replace(urls[p] + location.search + location.hash);
       }
     </script>
   </head>
@@ -129,9 +136,9 @@ const spines = Array.from({ length: 80 }, (_, i) => ({
           <a href={pageUrl(lang, '/settings/')}>{t.settings}</a>
         </nav>
         <p class="lang-switch" aria-label={t.uiLang}>
-          {(['en', 'ru'] as const).map((l) => l === lang
-            ? <span aria-current="true">{l.toUpperCase()}</span>
-            : <a href={l === 'ru' ? ruUrl : enUrl} hreflang={l} lang={l} data-to-lang={l} title={l === 'ru' ? 'Русский' : 'English'}>{l.toUpperCase()}</a>)}
+          {LANGS.map((l) => l.code === lang
+            ? <span aria-current="true">{l.sign}</span>
+            : <a href={l.url} hreflang={l.tag} lang={l.tag} data-to-lang={l.code} title={l.name}>{l.sign}</a>)}
         </p>
         <form class="header-search js-only" role="search" action={pageUrl(lang, '/search/')} method="get">
           <label class="visually-hidden" for="book-search">{t.searchLabel}</label>

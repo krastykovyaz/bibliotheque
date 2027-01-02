@@ -9,7 +9,7 @@ export function backToForm() {
   b.type = 'button';
   b.className = 'btn btn-secondary back-to-form';
   b.textContent = '←';
-  b.title = document.documentElement.lang === 'ru' ? 'Изменить' : 'Go back and change';
+  b.title = document.documentElement.lang === 'ru' ? 'Изменить' : document.documentElement.lang.startsWith('zh') ? '返回修改' : 'Go back and change';
   b.setAttribute('aria-label', b.title);
   b.addEventListener('click', () => { history.replaceState(null, '', `#${p}`); location.reload(); });
   // on the heading's row; added after the page has finished writing the heading, which would otherwise remove it

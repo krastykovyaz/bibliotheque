@@ -22,6 +22,6 @@ export const GET: APIRoute = ({ site }) => {
     ...posters.map((p) => `/posters/${p.id}/`),
     ...music.map((w) => `/music/${w.id}/`),
   ];
-  const urls = paths.flatMap((p) => (['en', 'ru'] as const).map((l) => `<url><loc>${new URL(pageUrl(l, p), site).href}</loc></url>`));
+  const urls = paths.flatMap((p) => (['en', 'ru', 'zh'] as const).map((l) => `<url><loc>${new URL(pageUrl(l, p), site).href}</loc></url>`));
   return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`, { headers: { 'Content-Type': 'application/xml' } });
 };

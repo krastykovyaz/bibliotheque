@@ -1,0 +1,11 @@
+---
+// The gift pages once more, for lucky-cat presents: the same page, with the cat on the link preview.
+import Gift from '../../../../views/Gift.astro';
+import Music from '../../../../views/GiftMusic.astro';
+import Painting from '../../../../views/GiftPainting.astro';
+
+export const getStaticPaths = () => [undefined, 'music', 'painting', 'poster', 'photo', 'postcard', 'stamp'].map((kind) => ({ params: { kind } }));
+const { kind } = Astro.params;
+---
+
+{!kind ? <Gift lang="zh" wrap="cat" /> : kind === 'music' ? <Music lang="zh" wrap="cat" /> : <Painting lang="zh" kind={kind as any} wrap="cat" />}

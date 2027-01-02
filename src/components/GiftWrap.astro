@@ -4,14 +4,15 @@ import { asset, type UiLang } from '../lib/i18n';
 import { HEROES } from '../lib/heroes';
 interface Props { lang: UiLang }
 const { lang } = Astro.props;
+const zh = lang === 'zh';
 const ru = lang === 'ru';
 // what the page script needs to dress a present in each figure
 const heroes = Object.fromEntries(HEROES.map((h) => [h.id, { still: h.still, beckon: h.beckon, ms: h.ms, back: h.back, words: ru ? h.ru : h.en }]));
 ---
 <fieldset class="wrapper js-only" data-wrap data-doll={asset('/booka.webp')} data-heroes={JSON.stringify(heroes)}>
-  <legend>{ru ? 'Во что завернуть' : 'Wrap it in'}</legend>
-  <label><input type="radio" name="wrap" value="booka" checked /><img src={asset('/booka.webp')} width="283" height="340" alt="" />{ru ? 'Матрёшка' : 'Matryoshka'}</label>
-  {HEROES.map((h) => <label><input type="radio" name="wrap" value={h.id} /><img src={h.still} width="230" height="285" alt="" />{h.kind[lang]}</label>)}
+  <legend>{zh ? '用什么包装' : ru ? 'Во что завернуть' : 'Wrap it in'}</legend>
+  <label><input type="radio" name="wrap" value="booka" checked /><img src={asset('/booka.webp')} width="283" height="340" alt="" />{zh ? '套娃' : ru ? 'Матрёшка' : 'Matryoshka'}</label>
+  {HEROES.map((h) => <label><input type="radio" name="wrap" value={h.id} /><img src={h.still} width="230" height="285" alt="" />{h.kind[lang] ?? h.kind.en}</label>)}
 </fieldset>
 <style is:global>
   .wrapper { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; border: 0; min-width: 0; }

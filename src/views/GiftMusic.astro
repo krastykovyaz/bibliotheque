@@ -27,7 +27,7 @@ const cat = Astro.props.wrap === 'cat';
 const catShare = lang === 'ru' ? { title: 'Подарок от котика удачи', description: 'Нажмите на котика: внутри поздравление и подарок.' } : { title: 'A present from a lucky cat', description: 'Push the lucky cat: a greeting and a present are inside.' };
 ---
 
-<Layout lang={lang} path={cat ? '/cat/gift/music/' : '/gift/music/'} title={s.title} description={s.intro} noindex image={asset(`/gift-og-${cat ? 'cat-' : ''}${lang}.jpg`)} share={cat ? catShare : { title: s.shareTitle, description: s.shareText }}>
+<Layout lang={lang} path={cat ? '/cat/gift/music/' : '/gift/music/'} title={s.title} description={s.intro} noindex image={asset(`/gift-og-${cat ? 'cat-' : ''}${lang === 'ru' ? 'ru' : 'en'}.jpg`)} share={cat ? catShare : { title: s.shareTitle, description: s.shareText }}>
   <div class="gift-col">
   <h1>{s.title}</h1>
   <p data-intro>{s.intro}</p>
